@@ -111,6 +111,9 @@ pub struct Asset {
     /// Half the width of the drawn profile (m).
     pub half_width: f32,
     pub lanes: (u8, u8, u8),
+    /// Each `[path]` in its order (what a path rule's number counts): its kind (0 cars, 1
+    /// pedestrians, 2 rail) and the way it runs (0 along the spline, 1 against, 2 both).
+    pub spline_paths: Vec<(i32, i32)>,
 }
 
 /// Messages of the background scan.
@@ -323,6 +326,7 @@ pub fn roads_for_tests(list: &[(&str, f32)]) -> Library {
             paths: 0,
             half_width: *half,
             lanes: (0, 0, 0),
+            spline_paths: Vec::new(),
         };
         lib.assets.push(a);
     }
@@ -355,6 +359,7 @@ fn describe(root: &Path, path: &Path, kind: Kind, from_content: bool) -> Option<
         paths: 0,
         half_width: 0.0,
         lanes: (0, 0, 0),
+        spline_paths: Vec::new(),
     };
     let mut groups = String::new();
     match kind {
@@ -419,6 +424,7 @@ fn describe(root: &Path, path: &Path, kind: Kind, from_content: bool) -> Option<
                 }
             }
             a.lanes = (st, sw, rl);
+            a.spline_paths = sli.paths.iter().map(|p| (p.kind, p.direction)).collect();
             let visible = sli.profiles.iter().any(|p| p.points.len() >= 2) && !sli.only_editor;
             a.category = if !visible {
                 Category::Technical

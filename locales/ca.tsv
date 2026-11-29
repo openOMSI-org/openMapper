@@ -3227,3 +3227,26 @@ Right footway texture	Textura de la vorera dreta
 Left footway texture	Textura de la vorera esquerra
 like the left one	com l'esquerra
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Els camins dels carrils van com en un mapa de conducció per l'esquerra (una carretera d'un sol sentit conserva el seu sentit)
+Path rules on the selection	Regles de camins a la selecció
+Rules on many paths	Regles en molts camins
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Una regla posada als camins (carrils) triats de cada via seleccionada en un sol pas: selecciona primer un tram de via (un requadre, Ctrl + clic o la via sencera)
+Against the road	En contra de la via
+By number	Per número
+The paths whose traffic goes from the road's start to its end	Els camins on el trànsit va de l'inici de la via al seu final
+The paths whose traffic goes from the road's end to its start	Els camins on el trànsit va del final de la via al seu inici
+paths:	camins:
+roads:	vies:
+Set on the paths	Posar als camins
+In place of a rule of this kind already there	En lloc d'una regla d'aquest tipus que ja hi sigui
+Remove it	Treure-la
+The rules of this kind taken off the paths	Les regles d'aquest tipus es treuen dels camins
+Remove all their rules	Treure totes les seves regles
+Copy and paste	Copiar i enganxar
+A path of the road shown first	Un camí de la via mostrada primer
+Copy its rules	Copiar les seves regles
+That path has no rules	Aquest camí no té regles
+Paste on the paths	Enganxar als camins
+Presets	Predefinits
+Save the copied rules	Desar les regles copiades
+Copy a path's rules and give them a name first	Copia primer les regles d'un camí i dona'ls un nom
+Roads changed:	Vies canviades:

@@ -120,6 +120,9 @@ pub struct Prefs {
     /// The status bar's snapping switches, as they were left.
     #[serde(default)]
     pub snap: SnapBar,
+    /// Sets of path rules kept under a name, to put on other roads (`crate::path_rules`).
+    #[serde(default)]
+    pub rule_presets: Vec<crate::path_rules::Preset>,
 }
 
 /// The status bar's switches (Auto-Align, Surface, the knife, the ruler, and the rest).

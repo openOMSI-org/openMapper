@@ -4,6 +4,17 @@ Releases are tagged `v<version>`; the downloads are on the
 [Releases](https://github.com/openOMSI-org/openMapper/releases) page, each with the notes of its
 version from this file.
 
+## 0.2.5 - 2026-11-29
+
+### Added
+- **Path rules on many roads at once** (#151): with roads selected, "Rules on many paths" in their properties picks all their paths, those along or against the road, or paths by number (lanes, tracks, footpaths), and sets or removes a speed limit, traffic density, priority, trucks, cars or buses on every one of them in one undoable step. One path's rules can be copied and pasted onto the selection, and kept under a name to put on other roads later.
+
+### Fixed
+- **Ground painted in more than nine layers shows** (#153): the layers past the eighth painted one were left out of the view (the car park at Augustaplatz on Bad Hügelsdorf stood unpainted). Up to 64 layers are drawn.
+- **A zebra crossing's path runs on to the footways** (#150): it ended on the kerb, linked to nothing, and the pedestrians who came onto it stood there holding up the traffic.
+- **A street meeting the road just past a junction joins it** (#152): the piece of road left between the two was too short to keep, and both junctions were made into curves. The street now becomes an arm of that junction, whose middle moves halfway towards it; a street drawn on over the road there joins it the same way.
+- **Junctions of five or six roads have whole footways** (#152): roads joined to a junction at sharp angles left corners rounded tighter than their footways were wide, and the paving folded over itself in steps. Each road is now cut back far enough for every corner.
+
 ## 0.2.4 - 2026-11-25
 
 ### Added

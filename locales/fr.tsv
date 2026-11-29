@@ -3225,3 +3225,26 @@ Right footway texture	Texture du trottoir droit
 Left footway texture	Texture du trottoir gauche
 like the left one	comme le gauche
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Les trajets des voies vont comme sur une carte à circulation à gauche (une rue à sens unique garde son sens)
+Path rules on the selection	Règles de chemin sur la sélection
+Rules on many paths	Règles sur plusieurs voies
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Une règle posée sur les voies choisies de chaque route sélectionnée en une seule étape : sélectionnez d'abord un tronçon de route (un cadre, Ctrl + clic ou la route entière)
+Against the road	À contresens de la route
+By number	Par numéro
+The paths whose traffic goes from the road's start to its end	Les voies dont la circulation va du début de la route à sa fin
+The paths whose traffic goes from the road's end to its start	Les voies dont la circulation va de la fin de la route à son début
+paths:	voies :
+roads:	routes :
+Set on the paths	Poser sur les voies
+In place of a rule of this kind already there	À la place d'une règle de ce type déjà présente
+Remove it	La retirer
+The rules of this kind taken off the paths	Les règles de ce type sont retirées des voies
+Remove all their rules	Retirer toutes leurs règles
+Copy and paste	Copier et coller
+A path of the road shown first	Une voie de la route affichée en premier
+Copy its rules	Copier ses règles
+That path has no rules	Cette voie n'a aucune règle
+Paste on the paths	Coller sur les voies
+Presets	Préréglages
+Save the copied rules	Enregistrer les règles copiées
+Copy a path's rules and give them a name first	Copiez d'abord les règles d'une voie et donnez-leur un nom
+Roads changed:	Routes modifiées :

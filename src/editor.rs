@@ -5295,6 +5295,26 @@ impl Editor {
             // (each cut back as far as its corners ask, and clear of the other roads' roadways:
             // the road run in stops at the kerb of a wide one whatever the corner style)
             let back = crate::junction::cut_back(doc, assets, &[p, q, Some((nk, nid, at_end))], r);
+            // (a side of the road too short to be left between this junction and one made
+            // before: the road run in joins that one, an arm off its middle)
+            if let Some(n) = (0..2).find(|&n| [p, q][n].is_some_and(|x| plate_beside(doc, assets, &content, x, back[n]).is_some())) {
+                let x = [p, q][n].unwrap();
+                let (jk, jid) = plate_beside(doc, assets, &content, x, back[n]).unwrap();
+                self.history.touch_tile(doc, jk);
+                let held = fold_into_plate(doc, assets, &content, jk, jid, centre);
+                let _ = doc.trim(x.0, x.1, x.2, chain_far_end(doc, x).map(|e| e.0).unwrap_or(0.0) + 1.0);
+                let other = [p, q][1 - n].and_then(|y| doc.trim(y.0, y.1, y.2, back[1 - n]));
+                let mine_arm = doc.trim(nk, nid, at_end, back[2]);
+                if let Some(c) = mine_arm {
+                    mine.push(c.1);
+                }
+                let arms = self.pending_arms.entry(jid).or_default();
+                arms.extend(held);
+                arms.extend([other, mine_arm].into_iter().flatten().map(|x| crate::junction::Arm { key: x.0, id: x.1, at_end: x.2 }));
+                self.pending_rebuild.push(jid);
+                count += 1;
+                continue;
+            }
             let arms = [p.and_then(|p| doc.trim(p.0, p.1, p.2, back[0])), q.and_then(|q| doc.trim(q.0, q.1, q.2, back[1])), doc.trim(nk, nid, at_end, back[2])];
             log::debug!("T junction at {at:.1} on {id} (r {r:.1}, cut back {back:.1?}): arms {:?}", arms);
             for x in arms.iter().flatten() {
@@ -5411,6 +5431,26 @@ impl Editor {
             }
             // (each cut back as far as its corners ask, and clear of the other road's roadway)
             let back = crate::junction::cut_back(doc, assets, &[p1, q1, p2, q2], r);
+            // (the same where it crosses a road just beside a junction made before)
+            if let Some(n) = (2..4).find(|&n| [p1, q1, p2, q2][n].is_some_and(|x| plate_beside(doc, assets, &content, x, back[n]).is_some())) {
+                let sides = [p1, q1, p2, q2];
+                let x = sides[n].unwrap();
+                let (jk, jid) = plate_beside(doc, assets, &content, x, back[n]).unwrap();
+                self.history.touch_tile(doc, jk);
+                let held = fold_into_plate(doc, assets, &content, jk, jid, centre);
+                let _ = doc.trim(x.0, x.1, x.2, chain_far_end(doc, x).map(|e| e.0).unwrap_or(0.0) + 1.0);
+                let kept: Vec<(usize, (TileKey, i64, bool))> = (0..4).filter(|&m| m != n).filter_map(|m| sides[m].and_then(|y| doc.trim(y.0, y.1, y.2, back[m])).map(|y| (m, y))).collect();
+                for (_, a) in kept.iter().filter(|(m, _)| *m < 2) {
+                    mine.push(a.1);
+                }
+                skip.push((id1, id2));
+                let arms = self.pending_arms.entry(jid).or_default();
+                arms.extend(held);
+                arms.extend(kept.into_iter().map(|(_, x)| crate::junction::Arm { key: x.0, id: x.1, at_end: x.2 }));
+                self.pending_rebuild.push(jid);
+                count += 1;
+                continue;
+            }
             let arms = [p1.and_then(|x| doc.trim(x.0, x.1, x.2, back[0])), q1.and_then(|x| doc.trim(x.0, x.1, x.2, back[1])), p2.and_then(|x| doc.trim(x.0, x.1, x.2, back[2])), q2.and_then(|x| doc.trim(x.0, x.1, x.2, back[3]))];
             for a in arms.iter().take(2).flatten() {
                 mine.push(a.1);
@@ -10775,6 +10815,26 @@ impl Editor {
         }
         doc.delete_object(jk, id);
         self.junction_options.remove(&id);
+        // (roads joined to it at sharp angles: cut back further, for the corners between them
+        // to be rounded off round their footways)
+        // (a few times over: an arm cut back can bring the kerb lines of its other corner to
+        // meet inside the plate, where before they met beyond it)
+        for _ in 0..(if arms.len() >= 3 { 4 } else { 0 }) {
+            let extra = crate::junction::corner_room(doc, assets, &arms, 30.0);
+            let mut cut = false;
+            for (a, e) in arms.iter_mut().zip(extra) {
+                let e = e.min(reach_along(doc, a.key, a.id, a.at_end) - 3.0);
+                if e > 0.05 {
+                    if let Some(x) = doc.trim(a.key, a.id, a.at_end, e) {
+                        *a = crate::junction::Arm { key: x.0, id: x.1, at_end: x.2 };
+                        cut = true;
+                    }
+                }
+            }
+            if !cut {
+                break;
+            }
+        }
         match arms.len() {
             n if n >= 3 => match crate::junction::make_with(doc, assets, &content, asphalt.as_deref(), centre, &arms, &opts) {
                 Ok(new) => {
@@ -11460,6 +11520,75 @@ pub(crate) fn reach_along(doc: &Document, k: TileKey, id: i64, at_end: bool) -> 
         }
     }
     total
+}
+
+/// The far end of the chain of splines running on from one end of a spline (`x`: tile, id,
+/// that end is its end): how far it runs and where it stops.
+fn chain_far_end(doc: &Document, x: (TileKey, i64, bool)) -> Option<(f64, DVec2)> {
+    let (mut cur, mut total) = (x, 0.0);
+    for _ in 0..16 {
+        let s = doc.spline(cur.0, cur.1)?;
+        total += s.length;
+        let next = if cur.2 { s.prev_id } else { s.next_id };
+        match doc.find_spline(next) {
+            Some((nk, n)) => cur = (nk, n.id, n.next_id == cur.1),
+            None => {
+                let c = omsi_geometry::SplineCurve::from_map(s, tile_origin(cur.0));
+                return Some((total, if cur.2 { c.point_at(0.0) } else { c.end_point() }.truncate()));
+            }
+        }
+    }
+    None
+}
+
+/// One of openMapper's junctions that the road running on from `x` ends at, when that road
+/// would be cut back to nothing (`back`): a junction made just beside one made before. Left
+/// so, the road between them was taken away, and both were left with two arms and made
+/// into bends (#152).
+fn plate_beside(doc: &Document, assets: &mut Assets, content: &Path, x: (TileKey, i64, bool), back: f64) -> Option<(TileKey, i64)> {
+    let (len, far) = chain_far_end(doc, x)?;
+    if len >= back + 3.0 {
+        return None;
+    }
+    for (k, t) in &doc.tiles {
+        for o in t.tile.objects.iter().filter(|o| is_own_junction(&o.file)) {
+            if (tile_origin(*k) + DVec2::new(o.pos[0], o.pos[1]) - far).length() > 150.0 {
+                continue;
+            }
+            let Some((abs, helpers)) = plate_helpers(content, assets, &o.file) else { continue };
+            if selection::helper_points(doc, *k, o.id, abs, &helpers).iter().any(|(p, _)| (p.truncate() - far).length() < 1.5) {
+                return Some((*k, o.id));
+            }
+        }
+    }
+    None
+}
+
+/// Make ready a junction to take in roads meeting just beside it at `at`: its middle moved
+/// halfway there, so the old arms and the new lie round it alike. Gives back the arms it
+/// holds now (it is found again by them when it is made anew; its helpers move with it).
+fn fold_into_plate(doc: &mut Document, assets: &mut Assets, content: &Path, k: TileKey, id: i64, at: DVec3) -> Vec<crate::junction::Arm> {
+    let Some(file) = doc.object(k, id).map(|o| o.file.clone()) else { return Vec::new() };
+    let Some((abs, helpers)) = plate_helpers(content, assets, &file) else { return Vec::new() };
+    let pts = selection::helper_points(doc, k, id, abs, &helpers);
+    let mut held: Vec<crate::junction::Arm> = Vec::new();
+    for a in selection::arms_of(doc, &pts) {
+        if let Some((ak, sid, at_end)) = selection::free_end_at(doc, a.pos.truncate()) {
+            if !held.iter().any(|x| x.id == sid && x.at_end == at_end) {
+                held.push(crate::junction::Arm { key: ak, id: sid, at_end });
+            }
+        }
+    }
+    let org = tile_origin(k);
+    if let Some(t) = doc.tiles.get_mut(&k) {
+        if let Some(o) = t.tile.objects.iter_mut().find(|o| o.id == id) {
+            let mid = (org + DVec2::new(o.pos[0], o.pos[1]) + at.truncate()) * 0.5;
+            o.pos[0] = mid.x - org.x;
+            o.pos[1] = mid.y - org.y;
+        }
+        t.touch_content();
+    }
+    held
 }
 
 /// Join the two arms left of a junction: roads of different width get a plate that tapers
@@ -17474,6 +17603,162 @@ mod tests {
             assert_eq!(j, 1);
             assert_eq!(ends, 4, "a fourth arm");
             ed.undo();
+        }
+        let _ = std::fs::remove_dir_all(content);
+    }
+
+    /// Six streets into one junction, three of them at sharp angles to the others: each road is
+    /// cut back far enough for every corner's kerb to be rounded off wider than its footway. The
+    /// footways of a junction of more than four roads were folded over at its sharp corners and
+    /// fanned out in steps (#152).
+    #[test]
+    fn a_junction_of_six_roads_has_room_for_its_footways_round_every_corner() {
+        let road = "Splines\\Marcel\\str_3spur_12m_Stresowstr2.sli";
+        let Some(omsi) = crate::install::find_omsi_root(&Default::default()) else { return };
+        let content = std::env::temp_dir().join(format!("om-six-{}", std::process::id()));
+        std::fs::create_dir_all(&content).unwrap();
+        let mut assets = Assets::new(omsi, content.clone());
+        for _ in 0..500 { if assets.spline(road).is_some() { break; } assets.poll(); std::thread::sleep(std::time::Duration::from_millis(10)); }
+        if assets.spline(road).is_none() { return }
+        let mut doc = flat_map(1);
+        doc.dir = content.join("maps").join("SIX");
+        let mut ed = Editor::default();
+        ed.content_dir = Some(content.clone());
+        ed.open(doc);
+        ed.set_tool(Tool::Roads);
+        ed.road_type = Some(road.into());
+        ed.snap_angle = false;
+        let lib = Library::default();
+        let click = |ed: &mut Editor, a: &mut Assets, x: f64, y: f64| {
+            ed.cursor = Some(DVec3::new(x, y, 0.0));
+            ed.plan_road(a);
+            ed.road_click(a, &lib);
+            ed.tick(a, 0.0, false);
+        };
+        let settle = |ed: &mut Editor, a: &mut Assets| {
+            for _ in 0..80 { a.poll(); ed.tick(a, 0.0, false); std::thread::sleep(std::time::Duration::from_millis(10)); }
+        };
+        let c = DVec2::new(150.0, 150.0);
+        click(&mut ed, &mut assets, 30.0, 150.0);
+        click(&mut ed, &mut assets, 270.0, 150.0);
+        ed.right_click();
+        click(&mut ed, &mut assets, 150.0, 270.0);
+        click(&mut ed, &mut assets, 150.0, 150.0);
+        ed.right_click();
+        settle(&mut ed, &mut assets);
+        // (each new plate read in before the next road is drawn into it)
+        let plate_ready = |ed: &mut Editor, a: &mut Assets| {
+            for _ in 0..500 { a.poll(); ed.tick(a, 0.0, false); if ed.plate_at(a, c).is_some() { break; } std::thread::sleep(std::time::Duration::from_millis(10)); }
+        };
+        // three more, into its middle from between the others, 40° off them
+        for out in [50.0f64, 220.0, 140.0] {
+            plate_ready(&mut ed, &mut assets);
+            let from = c + crate::roads::dir(out) * 100.0;
+            click(&mut ed, &mut assets, from.x, from.y);
+            click(&mut ed, &mut assets, c.x, c.y);
+            ed.right_click();
+            settle(&mut ed, &mut assets);
+        }
+        let doc = ed.doc.as_ref().unwrap();
+        let plates: Vec<(TileKey, MapObject)> = doc.tiles.iter().flat_map(|(k, t)| t.tile.objects.iter().filter(|o| o.file.contains("junction_")).map(move |o| (*k, o.clone()))).collect();
+        assert_eq!(plates.len(), 1, "one junction");
+        let (k, o) = &plates[0];
+        let (abs, helpers) = plate_helpers(&content, &mut assets, &o.file).expect("its helpers");
+        let pts = selection::helper_points(doc, *k, o.id, abs, &helpers);
+        let arms: Vec<crate::junction::Arm> = selection::arms_of(doc, &pts).iter().filter_map(|a| selection::free_end_at(doc, a.pos.truncate())).map(|(ak, id, at_end)| crate::junction::Arm { key: ak, id, at_end }).collect();
+        eprintln!("{} arms: {:?}", arms.len(), ed.junction_arms(*k, o.id));
+        assert_eq!(arms.len(), 6, "six roads");
+        let more = crate::junction::corner_room(doc, &mut assets, &arms, 30.0);
+        assert!(more.iter().all(|m| *m < 0.1), "corners still too tight for their footways: {more:?}");
+        let _ = std::fs::remove_dir_all(content);
+    }
+
+    /// A street drawn onto the road across just beside a junction, a little past its plate (the
+    /// street across is offset): the piece of road left between the two was too short to keep,
+    /// both junctions were left with two roads each, and both were made into curves (#152).
+    #[test]
+    fn a_road_meeting_the_road_just_past_a_junction_does_not_turn_it_into_curves() {
+        let road = "Splines\\Marcel\\str_3spur_12m_Stresowstr2.sli";
+        let Some(omsi) = crate::install::find_omsi_root(&Default::default()) else { return };
+        let content = std::env::temp_dir().join(format!("om-tjnear-{}", std::process::id()));
+        std::fs::create_dir_all(&content).unwrap();
+        let mut assets = Assets::new(omsi, content.clone());
+        for _ in 0..500 { if assets.spline(road).is_some() { break; } assets.poll(); std::thread::sleep(std::time::Duration::from_millis(10)); }
+        if assets.spline(road).is_none() { return }
+        let mut doc = flat_map(1);
+        doc.dir = content.join("maps").join("TJNEAR");
+        let mut ed = Editor::default();
+        ed.content_dir = Some(content.clone());
+        ed.open(doc);
+        ed.set_tool(Tool::Roads);
+        ed.road_type = Some(road.into());
+        ed.snap_angle = false;
+        let lib = Library::default();
+        let click = |ed: &mut Editor, a: &mut Assets, x: f64, y: f64| {
+            ed.cursor = Some(DVec3::new(x, y, 0.0));
+            ed.plan_road(a);
+            ed.road_click(a, &lib);
+            ed.tick(a, 0.0, false);
+        };
+        let settle = |ed: &mut Editor, a: &mut Assets| {
+            for _ in 0..50 { a.poll(); ed.tick(a, 0.0, false); std::thread::sleep(std::time::Duration::from_millis(10)); }
+        };
+        click(&mut ed, &mut assets, 52.6, 150.0);
+        click(&mut ed, &mut assets, 247.4, 150.0);
+        ed.right_click();
+        click(&mut ed, &mut assets, 150.0, 265.2);
+        click(&mut ed, &mut assets, 150.0, 150.0);
+        ed.right_click();
+        settle(&mut ed, &mut assets);
+        let centre = {
+            let doc = ed.doc.as_ref().unwrap();
+            let o = doc.tiles[&(0, 0)].tile.objects.iter().find(|o| o.file.contains("junction_")).expect("a junction");
+            DVec2::new(o.pos[0], o.pos[1])
+        };
+        let r = {
+            let mut r = None;
+            for _ in 0..500 { assets.poll(); ed.tick(&mut assets, 0.0, false); r = ed.plate_at(&mut assets, centre).map(|p| p.2); if r.is_some() { break; } std::thread::sleep(std::time::Duration::from_millis(10)); }
+            r.expect("the plate")
+        };
+        for dx in [r + 1.0, r + 4.0, r + 8.0, r + 40.0] {
+            // (from the south, straight north, onto the road across just past the junction)
+            click(&mut ed, &mut assets, centre.x + dx, centre.y - 90.0);
+            click(&mut ed, &mut assets, centre.x + dx, centre.y);
+            ed.right_click();
+            settle(&mut ed, &mut assets);
+            let doc = ed.doc.as_ref().unwrap();
+            let plates: Vec<DVec2> = doc.tiles[&(0, 0)].tile.objects.iter().filter(|o| o.file.contains("junction_")).map(|o| DVec2::new(o.pos[0], o.pos[1])).collect();
+            // (the road across still runs east and west: no piece of it turned north or south)
+            let bent: Vec<(f64, f64, f64)> = doc.tiles[&(0, 0)].tile.splines.iter().filter(|s| !s.deleted && s.radius.abs() > 1e-6).map(|s| (s.pos[0], s.pos[1], s.radius)).collect();
+            eprintln!("dx {dx:.1}: plates {plates:?}, curved pieces {bent:?}");
+            assert!(bent.is_empty(), "dx {dx}: the junctions were made into curves: {bent:?}");
+            assert!(!plates.is_empty(), "dx {dx}: no junction left");
+            // (one junction of four roads, or, far enough apart, two of three: no road end
+            // left loose round them)
+            let ends = plates.iter().map(|p| crate::selection::tests::free_ends_near(doc, *p, 2.0 * r)).sum::<usize>();
+            assert_eq!(ends, 2 + 2 * plates.len(), "dx {dx}: {} junctions, {ends} road ends", plates.len());
+            if plates.len() == 1 {
+                assert!((plates[0].x - (centre.x + dx * 0.5)).abs() < 2.0, "dx {dx}: one junction between the two meeting points: {plates:?}");
+            }
+            ed.undo();
+            settle(&mut ed, &mut assets);
+        }
+        // (and a street drawn on over the road across, just beside the junction: one junction
+        // of five roads)
+        for dx in [r + 2.0, r + 6.0] {
+            click(&mut ed, &mut assets, centre.x + dx, centre.y - 90.0);
+            click(&mut ed, &mut assets, centre.x + dx, centre.y + 60.0);
+            ed.right_click();
+            settle(&mut ed, &mut assets);
+            let doc = ed.doc.as_ref().unwrap();
+            let plates: Vec<DVec2> = doc.tiles[&(0, 0)].tile.objects.iter().filter(|o| o.file.contains("junction_")).map(|o| DVec2::new(o.pos[0], o.pos[1])).collect();
+            let bent = doc.tiles[&(0, 0)].tile.splines.iter().filter(|s| !s.deleted && s.radius.abs() > 1e-6).count();
+            let ends = plates.iter().map(|p| crate::selection::tests::free_ends_near(doc, *p, 2.0 * r)).sum::<usize>();
+            eprintln!("across, dx {dx:.1}: plates {plates:?}, {bent} curved pieces, {ends} road ends");
+            assert_eq!(bent, 0, "dx {dx}: the junctions were made into curves");
+            assert_eq!((plates.len(), ends), (1, 5), "dx {dx}: one junction of five roads");
+            ed.undo();
+            settle(&mut ed, &mut assets);
         }
         let _ = std::fs::remove_dir_all(content);
     }

@@ -3227,3 +3227,26 @@ Right footway texture	Textura de la acera derecha
 Left footway texture	Textura de la acera izquierda
 like the left one	como la izquierda
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Las rutas de los carriles van como en un mapa de conducción por la izquierda (una calle de sentido único conserva su sentido)
+Path rules on the selection	Reglas de trayectos en la selección
+Rules on many paths	Reglas en muchos trayectos
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Una regla puesta en los trayectos (carriles) elegidos de cada vía seleccionada en un solo paso: selecciona primero un tramo de vía (un recuadro, Ctrl + clic o la vía entera)
+Against the road	En contra de la vía
+By number	Por número
+The paths whose traffic goes from the road's start to its end	Los trayectos cuyo tráfico va del inicio de la vía a su final
+The paths whose traffic goes from the road's end to its start	Los trayectos cuyo tráfico va del final de la vía a su inicio
+paths:	trayectos:
+roads:	vías:
+Set on the paths	Poner en los trayectos
+In place of a rule of this kind already there	En lugar de una regla de este tipo que ya esté
+Remove it	Quitarla
+The rules of this kind taken off the paths	Las reglas de este tipo se quitan de los trayectos
+Remove all their rules	Quitar todas sus reglas
+Copy and paste	Copiar y pegar
+A path of the road shown first	Un trayecto de la vía mostrada primero
+Copy its rules	Copiar sus reglas
+That path has no rules	Ese trayecto no tiene reglas
+Paste on the paths	Pegar en los trayectos
+Presets	Preajustes
+Save the copied rules	Guardar las reglas copiadas
+Copy a path's rules and give them a name first	Copia primero las reglas de un trayecto y ponles un nombre
+Roads changed:	Vías cambiadas:

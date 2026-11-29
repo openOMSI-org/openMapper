@@ -288,6 +288,26 @@ fn paths(lanes: &[LaneEnd], centre: DVec3, light_of: &[Option<usize>]) -> Vec<Pa
     out
 }
 
+/// A footpath along `points` (object frame), straight from one to the next, both ways. A
+/// point too near the one before it is left out, the piece before it ending there instead: its
+/// ends stay where they were asked to be, so the paths they meet link up.
+fn footpath(points: &[DVec3]) -> Vec<PathRec> {
+    let mut keep: Vec<DVec3> = Vec::new();
+    for (i, p) in points.iter().enumerate() {
+        match keep.last() {
+            Some(q) if (p.truncate() - q.truncate()).length() <= 0.5 => {
+                if i + 1 == points.len() && keep.len() > 1 {
+                    *keep.last_mut().unwrap() = *p;
+                }
+            }
+            _ => keep.push(*p),
+        }
+    }
+    keep.windows(2)
+        .filter_map(|w| roads::straight(w[0].truncate(), w[1].truncate()).map(|seg| PathRec { seg, z0: w[0].z, z1: w[1].z, kind: 1, width: 3.0, direction: 2, blinker: 0, light: None }))
+        .collect()
+}
+
 /// One side of a road's cross-section beyond its kerb line (kerb, footway...): the
 /// points in order outward, as (distance past the kerb line, height, u, v scale).
 #[derive(Clone)]
@@ -1035,6 +1055,52 @@ pub fn cut_back(doc: &Document, assets: &mut Assets, ends: &[Option<(TileKey, i6
         .collect()
 }
 
+/// How much further each arm must be cut back (m) for every corner of the junction to be
+/// rounded off wider than the footway round it. A kerb rounded tighter than its footway is wide
+/// swept the footway over itself: arms added to a junction one by one at sharp angles (five or
+/// six roads) left its corners folded, the paving fanned out in steps (#152). At most `most`.
+pub fn corner_room(doc: &Document, assets: &mut Assets, arms: &[Arm], most: f64) -> Vec<f64> {
+    let geo: Vec<Option<ArmGeo>> = arms.iter().map(|a| arm_geometry(doc, assets, a)).collect();
+    let mut extra = vec![0.0f64; arms.len()];
+    let mut order: Vec<usize> = (0..arms.len()).filter(|i| geo[*i].is_some()).collect();
+    if order.len() < 3 {
+        return extra;
+    }
+    let ang = |i: usize| { let d = roads::dir(geo[i].as_ref().unwrap().out); d.y.atan2(d.x) };
+    order.sort_by(|a, b| ang(*a).total_cmp(&ang(*b)));
+    let reach = |v: &[SideProfile]| v.iter().flat_map(|p| p.points.iter()).map(|q| q.0).fold(0.0, f64::max);
+    for k in 0..order.len() {
+        let (i, j) = (order[k], order[(k + 1) % order.len()]);
+        let (a, b) = (geo[i].as_ref().unwrap(), geo[j].as_ref().unwrap());
+        // (the kerb lines of the corner, as `kerb_round` carries them in)
+        let (da, db) = (roads::dir(a.out), roads::dir(b.out));
+        let from = a.end.truncate() - roads::right(a.out) * a.left_w;
+        let to = b.end.truncate() + roads::right(b.out) * b.right_w;
+        let denom = da.perp_dot(db);
+        if denom.abs() < 0.05 {
+            continue;
+        }
+        let u = (to - from).perp_dot(db) / denom;
+        let v = (to - from).perp_dot(da) / denom;
+        if u > 0.01 || v > 0.01 {
+            continue;
+        }
+        // (a circle touching both lines `t` from where they meet has the radius t·tan(φ/2))
+        let half = da.dot(db).clamp(-1.0, 1.0).acos() * 0.5;
+        if half < 0.05 {
+            continue;
+        }
+        let wide = reach(&a.left).max(reach(&b.right));
+        if wide <= 0.0 {
+            continue;
+        }
+        let need = (wide + 0.5) / half.tan();
+        extra[i] = extra[i].max(need + u);
+        extra[j] = extra[j].max(need + v);
+    }
+    extra.iter().map(|e| e.clamp(0.0, most)).collect()
+}
+
 /// How far into the plate an arm's roadway runs clear of the other arms' (m, at most `most`):
 /// each other arm's `band` (its lateral span, right of its way out) carried on in to the
 /// middle and past it by the widest road, except the arm that carries this road straight on
@@ -1585,15 +1651,32 @@ pub fn make_with(doc: &mut Document, assets: &mut Assets, content: &Path, asphal
     let mut recs = paths(&plate.lanes, DVec3::ZERO, &plate_lights);
     // zebra crossings: a footway across each arm chosen, a step inside its end
     let mut zebras: Vec<(DVec2, f64, f64, f64)> = Vec::new();
-    for g in plate.arms.iter().filter(|g| opts.crossing_at(g.out)) {
+    for (n, g) in plate.arms.iter().enumerate().filter(|(_, g)| opts.crossing_at(g.out)) {
         let r = roads::right(g.out);
         let mid = g.end.truncate() - roads::dir(g.out) * 2.0;
         let (a, b) = (mid - r * (g.left_w + 0.5), mid + r * (g.right_w + 0.5));
-        if let Some(seg) = roads::straight(a, b) {
-            let z = g.end.z;
-            recs.push(PathRec { seg, z0: z, z1: z, kind: 1, width: 3.0, direction: 2, blinker: 0, light: None });
-            zebras.push((mid, g.out, g.left_w, g.right_w));
+        if roads::straight(a, b).is_none() {
+            continue;
         }
+        let z = g.end.z;
+        let mut way = vec![DVec3::new(a.x, a.y, z), DVec3::new(b.x, b.y, z)];
+        // (and on to the arm's footways either side, where the footways round the corners
+        // begin: a crossing ending on the kerb leaves its pedestrians standing there)
+        let footway = |end: DVec2, sign: f64| {
+            plate.lanes
+                .iter()
+                .filter(|l| l.arm == n && l.kind == 1 && (l.pos.truncate() - mid).dot(r) * sign > 0.0)
+                .min_by(|p, q| (p.pos.truncate() - end).length().total_cmp(&(q.pos.truncate() - end).length()))
+                .map(|l| l.pos)
+        };
+        if let Some(f) = footway(a, -1.0) {
+            way.insert(0, f);
+        }
+        if let Some(f) = footway(b, 1.0) {
+            way.push(f);
+        }
+        recs.extend(footpath(&way));
+        zebras.push((mid, g.out, g.left_w, g.right_w));
     }
     let id = doc.new_id();
     let folder = folder_name(doc);
@@ -2120,6 +2203,43 @@ mod tests {
             assert!(inner.len() >= 12, "{}", inner.len());
             assert!(inner.iter().all(|e| e.linked), "{centre:?} {inner:?}");
         }
+        let _ = std::fs::remove_dir_all(&content);
+    }
+
+    /// Zebra crossings on a junction of roads with footways: the crossing's path runs on to the
+    /// footways either side, so a pedestrian walking over the road can leave it (it ended on the
+    /// kerb, linked to nothing, and the pedestrians stood on the crossing holding the traffic up).
+    #[test]
+    fn a_crossing_runs_on_to_the_footways() {
+        let roots = crate::doc::tests::scratch("junction-crossing");
+        let content = roots.content.clone();
+        std::fs::create_dir_all(content.join("Sceneryobjects")).unwrap();
+        let mut doc = crate::selection::tests::flat_map(1);
+        doc.dir = content.join("maps").join("crossing");
+        let mut assets = Assets::new(roots.omsi.clone(), content.clone());
+        let mut road = test_road();
+        for x in [5.5f32, -5.5] {
+            road.def.paths.push(omsi_scenery::PathDef { kind: 1, start: [x, 0.0, 0.15], width: 2.0, direction: 2, ..Default::default() });
+        }
+        road.def.profiles[0].points[0].x = -7.0;
+        road.def.profiles[0].points[1].x = 7.0;
+        assets.splines.insert("splines\\road.sli".into(), crate::assets::Slot::Ready(std::sync::Arc::new(road)));
+        let centre = DVec2::new(100.0, 100.0);
+        let mut arms = Vec::new();
+        for (out, id) in [(0.0, 1), (90.0, 2), (180.0, 3), (270.0, 4)] {
+            let p = centre + roads::dir(out) * 14.0;
+            crate::selection::tests::add_spline(&mut doc, (0, 0), id, p.x, p.y, out, 30.0, 0, 0);
+            arms.push(Arm { key: (0, 0), id, at_end: false });
+        }
+        let opts = Options { crossings: vec![0.0, 90.0, 180.0, 270.0], ..Options::default() };
+        let id = make_with(&mut doc, &mut assets, &content, None, DVec3::new(centre.x, centre.y, 0.0), &arms, &opts).unwrap();
+        let file = doc.tiles[&(0, 0)].tile.objects.iter().find(|o| o.id == id).unwrap().file.clone();
+        assets.object_wait(&file, 5000).expect("the object reads back");
+        let (_, ends) = crate::lanes::near(&doc, &mut assets, centre, 17.0);
+        let walks: Vec<_> = ends.iter().filter(|e| e.kind == 1 && (e.pos.truncate() - centre).length() < 15.5).collect();
+        // (four crossings, four footways round the corners, each crossing on to two footways)
+        assert!(walks.len() >= 2 * (4 + 4 + 8), "{}", walks.len());
+        assert!(walks.iter().all(|e| e.linked), "{:?}", walks.iter().filter(|e| !e.linked).map(|e| e.pos).collect::<Vec<_>>());
         let _ = std::fs::remove_dir_all(&content);
     }
 

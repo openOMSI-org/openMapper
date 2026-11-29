@@ -3227,3 +3227,26 @@ Right footway texture	พื้นผิวทางเท้าขวา
 Left footway texture	พื้นผิวทางเท้าซ้าย
 like the left one	เหมือนทางซ้าย
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	เส้นทางของเลนวิ่งแบบแผนที่ขับชิดซ้าย (ถนนเดินรถทางเดียวยังคงทิศทางเดิม)
+Path rules on the selection	กฎเส้นทางบนส่วนที่เลือก
+Rules on many paths	กฎบนหลายเส้นทาง
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	กฎหนึ่งข้อใส่ให้เส้นทาง (ช่องจราจร) ที่เลือกของทุกถนนที่เลือกในขั้นตอนเดียว: เลือกช่วงถนนก่อน (ลากกรอบ, Ctrl + คลิก หรือทั้งถนน)
+Against the road	สวนทิศทางถนน
+By number	ตามหมายเลข
+The paths whose traffic goes from the road's start to its end	เส้นทางที่การจราจรวิ่งจากต้นถนนไปปลายถนน
+The paths whose traffic goes from the road's end to its start	เส้นทางที่การจราจรวิ่งจากปลายถนนไปต้นถนน
+paths:	เส้นทาง:
+roads:	ถนน:
+Set on the paths	ใส่ให้เส้นทาง
+In place of a rule of this kind already there	แทนกฎชนิดนี้ที่มีอยู่แล้ว
+Remove it	เอาออก
+The rules of this kind taken off the paths	กฎชนิดนี้จะถูกเอาออกจากเส้นทาง
+Remove all their rules	เอากฎทั้งหมดของมันออก
+Copy and paste	คัดลอกและวาง
+A path of the road shown first	เส้นทางหนึ่งของถนนที่แสดงเป็นอันแรก
+Copy its rules	คัดลอกกฎของมัน
+That path has no rules	เส้นทางนั้นไม่มีกฎ
+Paste on the paths	วางลงบนเส้นทาง
+Presets	ชุดที่ตั้งไว้
+Save the copied rules	บันทึกกฎที่คัดลอก
+Copy a path's rules and give them a name first	คัดลอกกฎของเส้นทางและตั้งชื่อก่อน
+Roads changed:	ถนนที่เปลี่ยน:

@@ -3227,3 +3227,26 @@ Right footway texture	A jobb oldali járda textúrája
 Left footway texture	A bal oldali járda textúrája
 like the left one	mint a bal
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	A sávok pályái úgy futnak, ahogy a balra hajtós térképeken (az egyirányú út megtartja az irányát)
+Path rules on the selection	Útvonalszabályok a kijelölésen
+Rules on many paths	Szabályok sok útvonalon
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Egy szabály minden kijelölt út választott útvonalaira (sávjaira) egy lépésben: előbb jelöljön ki egy útszakaszt (kerettel, Ctrl + kattintással vagy az egész utat)
+Against the road	Az út irányával szemben
+By number	Szám szerint
+The paths whose traffic goes from the road's start to its end	Az útvonalak, amelyeken a forgalom az út elejétől a végéig halad
+The paths whose traffic goes from the road's end to its start	Az útvonalak, amelyeken a forgalom az út végétől az elejéig halad
+paths:	útvonal:
+roads:	út:
+Set on the paths	Beállítás az útvonalakra
+In place of a rule of this kind already there	Az ott már meglévő ilyen fajta szabály helyett
+Remove it	Eltávolítás
+The rules of this kind taken off the paths	Az ilyen fajta szabályok lekerülnek az útvonalakról
+Remove all their rules	Minden szabályuk eltávolítása
+Copy and paste	Másolás és beillesztés
+A path of the road shown first	Az elsőként mutatott út egyik útvonala
+Copy its rules	Szabályainak másolása
+That path has no rules	Ennek az útvonalnak nincsenek szabályai
+Paste on the paths	Beillesztés az útvonalakra
+Presets	Készletek
+Save the copied rules	A másolt szabályok mentése
+Copy a path's rules and give them a name first	Előbb másolja ki egy útvonal szabályait, és adjon nekik nevet
+Roads changed:	Módosított utak:

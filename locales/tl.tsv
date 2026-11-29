@@ -3227,3 +3227,26 @@ Right footway texture	Texture ng kanang bangketa
 Left footway texture	Texture ng kaliwang bangketa
 like the left one	tulad ng kaliwa
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Ang mga daan ng linya ay tumatakbo tulad ng sa mapa na kaliwa ang takbo (ang isang-daang kalsada ay nananatili sa direksyon nito)
+Path rules on the selection	Mga patakaran ng daan sa napili
+Rules on many paths	Mga patakaran sa maraming daan
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Isang patakaran na inilalagay sa mga napiling daan (linya) ng bawat napiling kalsada sa isang hakbang: pumili muna ng bahagi ng kalsada (isang kahon, Ctrl + click, o ang buong kalsada)
+Against the road	Salungat sa kalsada
+By number	Ayon sa numero
+The paths whose traffic goes from the road's start to its end	Ang mga daan na ang trapiko ay mula sa simula ng kalsada hanggang sa dulo nito
+The paths whose traffic goes from the road's end to its start	Ang mga daan na ang trapiko ay mula sa dulo ng kalsada hanggang sa simula nito
+paths:	mga daan:
+roads:	mga kalsada:
+Set on the paths	Ilagay sa mga daan
+In place of a rule of this kind already there	Kapalit ng patakarang ganitong uri na naroon na
+Remove it	Alisin ito
+The rules of this kind taken off the paths	Inaalis sa mga daan ang mga patakarang ganitong uri
+Remove all their rules	Alisin ang lahat ng patakaran nila
+Copy and paste	Kopyahin at i-paste
+A path of the road shown first	Isang daan ng kalsadang unang ipinapakita
+Copy its rules	Kopyahin ang mga patakaran nito
+That path has no rules	Walang patakaran ang daang iyon
+Paste on the paths	I-paste sa mga daan
+Presets	Mga preset
+Save the copied rules	I-save ang mga kinopyang patakaran
+Copy a path's rules and give them a name first	Kopyahin muna ang mga patakaran ng isang daan at bigyan ng pangalan
+Roads changed:	Mga kalsadang binago:

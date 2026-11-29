@@ -3228,3 +3228,26 @@ Right footway texture	Textuur van het rechtervoetpad
 Left footway texture	Textuur van het linkervoetpad
 like the left one	zoals links
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	De paden van de rijstroken lopen zoals op een kaart met links rijden (een eenrichtingsweg houdt zijn richting)
+Path rules on the selection	Padregels op de selectie
+Rules on many paths	Regels op veel paden
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Eén regel op de gekozen paden (rijstroken) van elke geselecteerde weg in één stap: selecteer eerst een stuk weg (een kader, Ctrl + klik of de hele weg)
+Against the road	Tegen de weg in
+By number	Op nummer
+The paths whose traffic goes from the road's start to its end	De paden waarop het verkeer van het begin van de weg naar het einde gaat
+The paths whose traffic goes from the road's end to its start	De paden waarop het verkeer van het einde van de weg naar het begin gaat
+paths:	paden:
+roads:	wegen:
+Set on the paths	Op de paden zetten
+In place of a rule of this kind already there	In plaats van een regel van deze soort die er al is
+Remove it	Verwijderen
+The rules of this kind taken off the paths	De regels van deze soort gaan van de paden af
+Remove all their rules	Al hun regels verwijderen
+Copy and paste	Kopiëren en plakken
+A path of the road shown first	Een pad van de weg die als eerste getoond wordt
+Copy its rules	Zijn regels kopiëren
+That path has no rules	Dat pad heeft geen regels
+Paste on the paths	Op de paden plakken
+Presets	Voorinstellingen
+Save the copied rules	Gekopieerde regels opslaan
+Copy a path's rules and give them a name first	Kopieer eerst de regels van een pad en geef ze een naam
+Roads changed:	Gewijzigde wegen:

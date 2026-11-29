@@ -3227,3 +3227,26 @@ Right footway texture	Tekstur laluan pejalan kaki kanan
 Left footway texture	Tekstur laluan pejalan kaki kiri
 like the left one	seperti yang kiri
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Laluan lorong berjalan seperti pada peta lalu lintas kiri (jalan sehala kekal arahnya)
+Path rules on the selection	Peraturan laluan pada pilihan
+Rules on many paths	Peraturan pada banyak laluan
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Satu peraturan diletakkan pada laluan (lorong) yang dipilih bagi setiap jalan yang dipilih dalam satu langkah: pilih dahulu satu bahagian jalan (kotak, Ctrl + klik, atau seluruh jalan)
+Against the road	Melawan arah jalan
+By number	Mengikut nombor
+The paths whose traffic goes from the road's start to its end	Laluan yang trafiknya bergerak dari permulaan jalan ke hujungnya
+The paths whose traffic goes from the road's end to its start	Laluan yang trafiknya bergerak dari hujung jalan ke permulaannya
+paths:	laluan:
+roads:	jalan:
+Set on the paths	Letak pada laluan
+In place of a rule of this kind already there	Menggantikan peraturan jenis ini yang sudah ada
+Remove it	Buang
+The rules of this kind taken off the paths	Peraturan jenis ini dibuang daripada laluan
+Remove all their rules	Buang semua peraturannya
+Copy and paste	Salin dan tampal
+A path of the road shown first	Satu laluan jalan yang ditunjukkan dahulu
+Copy its rules	Salin peraturannya
+That path has no rules	Laluan itu tiada peraturan
+Paste on the paths	Tampal pada laluan
+Presets	Pratetap
+Save the copied rules	Simpan peraturan yang disalin
+Copy a path's rules and give them a name first	Salin dahulu peraturan satu laluan dan beri nama
+Roads changed:	Jalan diubah:
