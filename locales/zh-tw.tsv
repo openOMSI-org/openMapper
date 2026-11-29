@@ -3223,3 +3223,26 @@ Right footway texture	右側行人路材質
 Left footway texture	左側行人路材質
 like the left one	與左側相同
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	行車線路徑依靠左行駛地圖的方向走(單向道路維持原方向)
+Path rules on the selection	所選內容的路徑規則
+Rules on many paths	多條路徑的規則
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	一步為每條選取道路的所選路徑（行車線）設定規則：請先選取一段道路（框選、Ctrl + 點擊或整條道路）
+Against the road	逆道路方向
+By number	依編號
+The paths whose traffic goes from the road's start to its end	交通從道路起點駛向終點的路徑
+The paths whose traffic goes from the road's end to its start	交通從道路終點駛向起點的路徑
+paths:	路徑：
+roads:	道路：
+Set on the paths	設定到路徑
+In place of a rule of this kind already there	取代已有的同類規則
+Remove it	移除
+The rules of this kind taken off the paths	從路徑上移除此類規則
+Remove all their rules	移除它們的所有規則
+Copy and paste	複製與貼上
+A path of the road shown first	最先顯示的道路的一條路徑
+Copy its rules	複製它的規則
+That path has no rules	該路徑沒有規則
+Paste on the paths	貼上到路徑
+Presets	預設集
+Save the copied rules	儲存複製的規則
+Copy a path's rules and give them a name first	請先複製一條路徑的規則並為其命名
+Roads changed:	已變更的道路：

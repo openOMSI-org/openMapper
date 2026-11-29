@@ -141,6 +141,8 @@ pub enum Action {
     FocusSelection,
     /// Star a catalogue entry or take its star away.
     ToggleFavourite(String),
+    /// The sets of path rules kept under a name, as they are now (saved in the preferences).
+    RulePresets(Vec<crate::path_rules::Preset>),
     /// A catalogue entry was chosen (for the recently used list).
     UsedAsset(String),
     /// The 3D view becomes the map's picture (`picture.jpg`).
@@ -273,6 +275,8 @@ pub struct UiState {
     /// The preferences' starred and recently used assets, for the catalogue.
     pub favourites: Vec<String>,
     pub recent_assets: Vec<String>,
+    /// The preferences' sets of path rules kept under a name.
+    pub rule_presets: Vec<crate::path_rules::Preset>,
     /// The selected object's file and whether its textures' PBR maps were made here.
     pub pbr_made: Option<(String, bool)>,
     /// The selected object's model, for its properties.
@@ -346,6 +350,7 @@ impl Default for UiState {
             versions_open: false,
             history_open: false,
             favourites: Vec::new(),
+            rule_presets: Vec::new(),
             recent_assets: Vec::new(),
             pbr_made: None,
             obj_info: None,
@@ -2427,6 +2432,8 @@ fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Librar
     };
     if ed.selection().len() > 1 {
         crate::ui_edit::group_properties(ui, ed, lib, st.parent_lights.as_ref(), actions);
+        let presets = st.rule_presets.clone();
+        crate::ui_path_rules::section(ui, ed, lib, &presets, actions);
         let objects = ed.selection().iter().filter(|s| !matches!(s, Sel::Spline(..))).count();
         let splines = ed.selection().len() - objects;
         Frame::new().inner_margin(Margin::same(8)).show(ui, |ui| crate::ui_mesh::many_panel(ui, &mut st.keep_cutters, objects, splines, actions));
@@ -3171,6 +3178,8 @@ fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Librar
                 ed.set_spline_extra(k, id, a, b, mode);
             }
             crate::ui_edit::rules_section(ui, ed, sel);
+            let presets = st.rule_presets.clone();
+            crate::ui_path_rules::section(ui, ed, lib, &presets, actions);
             crate::ui_edit::rows_section(ui, ed, lib);
             crate::ui_edit::paint_along_section(ui, ed, lib);
             crate::ui_profile::profile_section(ui, ed, actions);

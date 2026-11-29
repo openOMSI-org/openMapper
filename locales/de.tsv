@@ -3225,3 +3225,26 @@ Right footway texture	Textur des rechten Gehwegs
 Left footway texture	Textur des linken Gehwegs
 like the left one	wie links
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Die Pfade der Fahrstreifen laufen so, wie eine Karte mit Linksverkehr sie hat (eine Einbahnstraße behält ihre Richtung)
+Path rules on the selection	Pfadregeln auf der Auswahl
+Rules on many paths	Regeln auf vielen Pfaden
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Eine Regel auf die gewählten Pfade (Spuren) jeder ausgewählten Straße in einem Schritt: zuerst ein Straßenstück auswählen (Rahmen, Strg + Klick oder die ganze Straße)
+Against the road	Gegen die Straßenrichtung
+By number	Nach Nummer
+The paths whose traffic goes from the road's start to its end	Die Pfade, deren Verkehr vom Anfang der Straße zu ihrem Ende fährt
+The paths whose traffic goes from the road's end to its start	Die Pfade, deren Verkehr vom Ende der Straße zu ihrem Anfang fährt
+paths:	Pfade:
+roads:	Straßen:
+Set on the paths	Auf die Pfade setzen
+In place of a rule of this kind already there	Anstelle einer schon vorhandenen Regel dieser Art
+Remove it	Entfernen
+The rules of this kind taken off the paths	Die Regeln dieser Art werden von den Pfaden genommen
+Remove all their rules	Alle ihre Regeln entfernen
+Copy and paste	Kopieren und einfügen
+A path of the road shown first	Ein Pfad der zuerst gezeigten Straße
+Copy its rules	Seine Regeln kopieren
+That path has no rules	Dieser Pfad hat keine Regeln
+Paste on the paths	Auf die Pfade einfügen
+Presets	Vorlagen
+Save the copied rules	Kopierte Regeln speichern
+Copy a path's rules and give them a name first	Zuerst die Regeln eines Pfads kopieren und ihnen einen Namen geben
+Roads changed:	Geänderte Straßen:

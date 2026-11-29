@@ -3225,3 +3225,26 @@ Right footway texture	Текстура правого тротуару
 Left footway texture	Текстура лівого тротуару
 like the left one	як у лівого
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Шляхи смуг ідуть так, як на карті з лівобічним рухом (одностороння дорога залишається як є)
+Path rules on the selection	Правила шляхів на виділенні
+Rules on many paths	Правила на багатьох шляхах
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Правило ставиться на вибрані шляхи (смуги) всіх виділених доріг за один крок: спершу виділіть ділянку дороги (рамкою, Ctrl + клік або всю дорогу)
+Against the road	Проти напрямку дороги
+By number	За номером
+The paths whose traffic goes from the road's start to its end	Шляхи, рух якими йде від початку дороги до її кінця
+The paths whose traffic goes from the road's end to its start	Шляхи, рух якими йде від кінця дороги до її початку
+paths:	шляхів:
+roads:	доріг:
+Set on the paths	Поставити на шляхи
+In place of a rule of this kind already there	Замість уже наявного правила цього виду
+Remove it	Прибрати його
+The rules of this kind taken off the paths	Правила цього виду знімаються зі шляхів
+Remove all their rules	Прибрати всі їхні правила
+Copy and paste	Копіювати і вставити
+A path of the road shown first	Шлях дороги, показаної першою
+Copy its rules	Копіювати його правила
+That path has no rules	Цей шлях не має правил
+Paste on the paths	Вставити на шляхи
+Presets	Набори
+Save the copied rules	Зберегти скопійовані
+Copy a path's rules and give them a name first	Спершу скопіюйте правила шляху і дайте їм назву
+Roads changed:	Змінено доріг:

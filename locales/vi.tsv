@@ -3227,3 +3227,26 @@ Right footway texture	Kết cấu vỉa hè bên phải
 Left footway texture	Kết cấu vỉa hè bên trái
 like the left one	giống bên trái
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Đường đi của các làn chạy như trên bản đồ đi bên trái (đường một chiều giữ nguyên chiều)
+Path rules on the selection	Quy tắc làn trên vùng chọn
+Rules on many paths	Quy tắc trên nhiều làn
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Một quy tắc đặt lên các làn đã chọn của mọi đường được chọn trong một bước: hãy chọn trước một đoạn đường (khung chọn, Ctrl + nhấp, hoặc cả con đường)
+Against the road	Ngược chiều đường
+By number	Theo số
+The paths whose traffic goes from the road's start to its end	Các làn có xe đi từ đầu đường đến cuối đường
+The paths whose traffic goes from the road's end to its start	Các làn có xe đi từ cuối đường về đầu đường
+paths:	làn:
+roads:	đường:
+Set on the paths	Đặt lên các làn
+In place of a rule of this kind already there	Thay cho quy tắc cùng loại đã có ở đó
+Remove it	Gỡ bỏ
+The rules of this kind taken off the paths	Các quy tắc loại này được gỡ khỏi các làn
+Remove all their rules	Gỡ mọi quy tắc của chúng
+Copy and paste	Sao chép và dán
+A path of the road shown first	Một làn của con đường hiện đầu tiên
+Copy its rules	Sao chép quy tắc của nó
+That path has no rules	Làn đó không có quy tắc
+Paste on the paths	Dán lên các làn
+Presets	Mẫu đặt sẵn
+Save the copied rules	Lưu các quy tắc đã sao chép
+Copy a path's rules and give them a name first	Hãy sao chép quy tắc của một làn và đặt tên trước
+Roads changed:	Số đường đã đổi:

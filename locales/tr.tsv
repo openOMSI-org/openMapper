@@ -3227,3 +3227,26 @@ Right footway texture	Sağ kaldırım dokusu
 Left footway texture	Sol kaldırım dokusu
 like the left one	soldaki gibi
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Şerit yolları soldan trafikli bir haritadaki gibi gider (tek yönlü yol yönünü korur)
+Path rules on the selection	Seçimdeki yol kuralları
+Rules on many paths	Birçok yolda kurallar
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Seçili her yolun seçilen şeritlerine tek adımda bir kural: önce bir yol parçası seçin (bir çerçeve, Ctrl + tık veya yolun tamamı)
+Against the road	Yolun yönüne karşı
+By number	Numaraya göre
+The paths whose traffic goes from the road's start to its end	Trafiğin yolun başından sonuna gittiği şeritler
+The paths whose traffic goes from the road's end to its start	Trafiğin yolun sonundan başına gittiği şeritler
+paths:	şerit:
+roads:	yol:
+Set on the paths	Şeritlere koy
+In place of a rule of this kind already there	Orada zaten olan bu türden bir kuralın yerine
+Remove it	Kaldır
+The rules of this kind taken off the paths	Bu türden kurallar şeritlerden kaldırılır
+Remove all their rules	Tüm kurallarını kaldır
+Copy and paste	Kopyala ve yapıştır
+A path of the road shown first	İlk gösterilen yolun bir şeridi
+Copy its rules	Kurallarını kopyala
+That path has no rules	Bu şeridin kuralı yok
+Paste on the paths	Şeritlere yapıştır
+Presets	Hazır ayarlar
+Save the copied rules	Kopyalanan kuralları kaydet
+Copy a path's rules and give them a name first	Önce bir şeridin kurallarını kopyalayın ve onlara bir ad verin
+Roads changed:	Değişen yollar:

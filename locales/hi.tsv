@@ -3227,3 +3227,26 @@ Right footway texture	दाएँ फुटपाथ की बनावट
 Left footway texture	बाएँ फुटपाथ की बनावट
 like the left one	बाएँ जैसा
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	लेन के पथ वैसे चलते हैं जैसे बाएँ-हाथ यातायात वाले नक्शे में होते हैं (एकतरफ़ा सड़क अपनी दिशा रखती है)
+Path rules on the selection	चयन पर पथ नियम
+Rules on many paths	कई पथों पर नियम
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	हर चुनी गई सड़क के चुने हुए पथों (लेनों) पर एक ही चरण में एक नियम: पहले सड़क का एक हिस्सा चुनें (बॉक्स, Ctrl + क्लिक, या पूरी सड़क)
+Against the road	सड़क की दिशा के विपरीत
+By number	संख्या से
+The paths whose traffic goes from the road's start to its end	वे पथ जिन पर यातायात सड़क की शुरुआत से उसके अंत की ओर जाता है
+The paths whose traffic goes from the road's end to its start	वे पथ जिन पर यातायात सड़क के अंत से उसकी शुरुआत की ओर जाता है
+paths:	पथ:
+roads:	सड़कें:
+Set on the paths	पथों पर लगाएँ
+In place of a rule of this kind already there	इस प्रकार के पहले से लगे नियम की जगह
+Remove it	इसे हटाएँ
+The rules of this kind taken off the paths	इस प्रकार के नियम पथों से हटाए जाते हैं
+Remove all their rules	उनके सभी नियम हटाएँ
+Copy and paste	कॉपी और पेस्ट
+A path of the road shown first	पहले दिखाई गई सड़क का एक पथ
+Copy its rules	इसके नियम कॉपी करें
+That path has no rules	उस पथ पर कोई नियम नहीं है
+Paste on the paths	पथों पर पेस्ट करें
+Presets	प्रीसेट
+Save the copied rules	कॉपी किए नियम सहेजें
+Copy a path's rules and give them a name first	पहले किसी पथ के नियम कॉपी करें और उन्हें नाम दें
+Roads changed:	बदली गई सड़कें:

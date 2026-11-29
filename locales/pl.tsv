@@ -3227,3 +3227,26 @@ Right footway texture	Tekstura prawego chodnika
 Left footway texture	Tekstura lewego chodnika
 like the left one	jak lewy
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Ścieżki pasów biegną tak, jak na mapie z ruchem lewostronnym (droga jednokierunkowa zachowuje kierunek)
+Path rules on the selection	Reguły ścieżek na zaznaczeniu
+Rules on many paths	Reguły na wielu ścieżkach
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Reguła nakładana na wybrane ścieżki (pasy) każdej zaznaczonej drogi w jednym kroku: najpierw zaznacz odcinek drogi (ramką, Ctrl + klik lub całą drogę)
+Against the road	Pod prąd drogi
+By number	Według numeru
+The paths whose traffic goes from the road's start to its end	Ścieżki, po których ruch idzie od początku drogi do jej końca
+The paths whose traffic goes from the road's end to its start	Ścieżki, po których ruch idzie od końca drogi do jej początku
+paths:	ścieżek:
+roads:	dróg:
+Set on the paths	Ustaw na ścieżkach
+In place of a rule of this kind already there	W miejsce istniejącej już reguły tego rodzaju
+Remove it	Usuń ją
+The rules of this kind taken off the paths	Reguły tego rodzaju są zdejmowane ze ścieżek
+Remove all their rules	Usuń wszystkie ich reguły
+Copy and paste	Kopiuj i wklej
+A path of the road shown first	Ścieżka drogi pokazanej jako pierwsza
+Copy its rules	Kopiuj jej reguły
+That path has no rules	Ta ścieżka nie ma reguł
+Paste on the paths	Wklej na ścieżki
+Presets	Zestawy
+Save the copied rules	Zapisz skopiowane reguły
+Copy a path's rules and give them a name first	Najpierw skopiuj reguły ścieżki i nadaj im nazwę
+Roads changed:	Zmienione drogi:

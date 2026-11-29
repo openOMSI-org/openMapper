@@ -5140,6 +5140,7 @@ Main
             paths,
             half_width: 0.0,
             lanes: (0, 0, 0),
+            spline_paths: Vec::new(),
         };
         let mut lib = Library::default();
         lib.assets.push(mk("Traffic_Light\\Head.sco", Category::Junctions, 0));

@@ -3227,3 +3227,26 @@ Right footway texture	Texture del marciapiede destro
 Left footway texture	Texture del marciapiede sinistro
 like the left one	come il sinistro
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	I percorsi delle corsie vanno come su una mappa a guida a sinistra (una strada a senso unico mantiene il suo senso)
+Path rules on the selection	Regole dei percorsi sulla selezione
+Rules on many paths	Regole su molti percorsi
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Una regola messa sui percorsi (corsie) scelti di ogni strada selezionata in un solo passo: seleziona prima un tratto di strada (un riquadro, Ctrl + clic o l'intera strada)
+Against the road	Contro il senso della strada
+By number	Per numero
+The paths whose traffic goes from the road's start to its end	I percorsi il cui traffico va dall'inizio della strada alla sua fine
+The paths whose traffic goes from the road's end to its start	I percorsi il cui traffico va dalla fine della strada al suo inizio
+paths:	percorsi:
+roads:	strade:
+Set on the paths	Imposta sui percorsi
+In place of a rule of this kind already there	Al posto di una regola di questo tipo già presente
+Remove it	Toglila
+The rules of this kind taken off the paths	Le regole di questo tipo vengono tolte dai percorsi
+Remove all their rules	Togli tutte le loro regole
+Copy and paste	Copia e incolla
+A path of the road shown first	Un percorso della strada mostrata per prima
+Copy its rules	Copia le sue regole
+That path has no rules	Quel percorso non ha regole
+Paste on the paths	Incolla sui percorsi
+Presets	Preimpostazioni
+Save the copied rules	Salva le regole copiate
+Copy a path's rules and give them a name first	Copia prima le regole di un percorso e dagli un nome
+Roads changed:	Strade cambiate:

@@ -3227,3 +3227,26 @@ Right footway texture	Tekstur trotoar kanan
 Left footway texture	Tekstur trotoar kiri
 like the left one	seperti yang kiri
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Jalur lajur berjalan seperti pada peta lalu lintas jalur kiri (jalan satu arah tetap pada arahnya)
+Path rules on the selection	Aturan jalur pada pilihan
+Rules on many paths	Aturan pada banyak jalur
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Satu aturan dipasang pada jalur (lajur) terpilih dari setiap jalan yang dipilih dalam satu langkah: pilih dulu satu ruas jalan (kotak, Ctrl + klik, atau seluruh jalan)
+Against the road	Berlawanan arah jalan
+By number	Menurut nomor
+The paths whose traffic goes from the road's start to its end	Jalur yang lalu lintasnya berjalan dari awal jalan ke ujungnya
+The paths whose traffic goes from the road's end to its start	Jalur yang lalu lintasnya berjalan dari ujung jalan ke awalnya
+paths:	jalur:
+roads:	jalan:
+Set on the paths	Pasang pada jalur
+In place of a rule of this kind already there	Menggantikan aturan jenis ini yang sudah ada
+Remove it	Hapus
+The rules of this kind taken off the paths	Aturan jenis ini dilepas dari jalur
+Remove all their rules	Hapus semua aturannya
+Copy and paste	Salin dan tempel
+A path of the road shown first	Jalur dari jalan yang ditampilkan pertama
+Copy its rules	Salin aturannya
+That path has no rules	Jalur itu tidak punya aturan
+Paste on the paths	Tempel pada jalur
+Presets	Preset
+Save the copied rules	Simpan aturan yang disalin
+Copy a path's rules and give them a name first	Salin dulu aturan suatu jalur dan beri nama
+Roads changed:	Jalan yang diubah:

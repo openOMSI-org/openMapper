@@ -3227,3 +3227,26 @@ Right footway texture	Det högra trottoarens textur
 Left footway texture	Det vänstra trottoarens textur
 like the left one	som den vänstra
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Filernas banor går som på en karta med vänstertrafik (en enkelriktad väg behåller sin riktning)
+Path rules on the selection	Vägregler på markeringen
+Rules on many paths	Regler på många vägar
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	En regel på de valda vägarna (körfälten) för varje markerad gata i ett steg: markera först en gatusträcka (en ram, Ctrl + klick eller hela gatan)
+Against the road	Mot gatans riktning
+By number	Efter nummer
+The paths whose traffic goes from the road's start to its end	Vägarna där trafiken går från gatans början till dess slut
+The paths whose traffic goes from the road's end to its start	Vägarna där trafiken går från gatans slut till dess början
+paths:	vägar:
+roads:	gator:
+Set on the paths	Sätt på vägarna
+In place of a rule of this kind already there	I stället för en regel av det här slaget som redan finns
+Remove it	Ta bort den
+The rules of this kind taken off the paths	Reglerna av det här slaget tas bort från vägarna
+Remove all their rules	Ta bort alla deras regler
+Copy and paste	Kopiera och klistra in
+A path of the road shown first	En väg på gatan som visas först
+Copy its rules	Kopiera dess regler
+That path has no rules	Den vägen har inga regler
+Paste on the paths	Klistra in på vägarna
+Presets	Förval
+Save the copied rules	Spara de kopierade reglerna
+Copy a path's rules and give them a name first	Kopiera först en vägs regler och ge dem ett namn
+Roads changed:	Ändrade gator:

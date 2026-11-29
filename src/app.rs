@@ -344,6 +344,7 @@ impl App {
         self.maps_scan = Some(rx);
         self.ui.favourites = self.prefs.favourites.clone();
         self.ui.recent_assets = self.prefs.recent_assets.clone();
+        self.ui.rule_presets = self.prefs.rule_presets.clone();
         self.scan_textures(&roots);
         self.ed.content_dir = Some(roots.content.clone());
         self.ed.road_styles = crate::road_maker::Styles::load(&roots.content);
@@ -2052,6 +2053,11 @@ impl App {
             Action::ToggleFavourite(rel) => {
                 self.prefs.toggle_favourite(&rel);
                 self.ui.favourites = self.prefs.favourites.clone();
+            }
+            Action::RulePresets(list) => {
+                self.prefs.rule_presets = list.clone();
+                self.ui.rule_presets = list;
+                self.prefs.save();
             }
             Action::UsedAsset(rel) => {
                 self.prefs.push_recent_asset(&rel);

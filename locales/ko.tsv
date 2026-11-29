@@ -3227,3 +3227,26 @@ Right footway texture	오른쪽 인도 텍스처
 Left footway texture	왼쪽 인도 텍스처
 like the left one	왼쪽과 같게
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	차선 경로가 좌측통행 지도처럼 진행합니다(일방통행 도로는 방향 유지)
+Path rules on the selection	선택 영역의 경로 규칙
+Rules on many paths	여러 경로의 규칙
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	선택한 모든 도로의 고른 경로(차선)에 한 번에 규칙을 넣습니다. 먼저 도로 구간을 선택하세요(상자, Ctrl + 클릭 또는 도로 전체)
+Against the road	도로 방향의 반대
+By number	번호로
+The paths whose traffic goes from the road's start to its end	교통이 도로의 시작에서 끝으로 가는 경로
+The paths whose traffic goes from the road's end to its start	교통이 도로의 끝에서 시작으로 가는 경로
+paths:	경로:
+roads:	도로:
+Set on the paths	경로에 설정
+In place of a rule of this kind already there	이미 있는 같은 종류의 규칙 대신
+Remove it	제거
+The rules of this kind taken off the paths	이 종류의 규칙을 경로에서 뺍니다
+Remove all their rules	그 규칙 모두 제거
+Copy and paste	복사 및 붙여넣기
+A path of the road shown first	처음 표시된 도로의 경로
+Copy its rules	그 규칙 복사
+That path has no rules	그 경로에는 규칙이 없습니다
+Paste on the paths	경로에 붙여넣기
+Presets	프리셋
+Save the copied rules	복사한 규칙 저장
+Copy a path's rules and give them a name first	먼저 경로의 규칙을 복사하고 이름을 붙이세요
+Roads changed:	변경된 도로:

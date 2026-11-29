@@ -3227,3 +3227,26 @@ Right footway texture	Оң жақ жаяу жүргінші жолының те�
 Left footway texture	Сол жақ жаяу жүргінші жолының текстурасы
 like the left one	сол жақтағыдай
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Жолақ жолдары сол жақты қозғалысы бар картадағыдай жүреді (бір бағытты жол өз бағытын сақтайды)
+Path rules on the selection	Таңдаудағы жол ережелері
+Rules on many paths	Көп жолдағы ережелер
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Ереже таңдалған әр жолдың таңдалған жолдарына (белдеулеріне) бір қадамда қойылады: алдымен жол бөлігін таңдаңыз (рамкамен, Ctrl + шерту немесе бүкіл жолды)
+Against the road	Жол бағытына қарсы
+By number	Нөмірі бойынша
+The paths whose traffic goes from the road's start to its end	Қозғалысы жолдың басынан соңына қарай жүретін жолдар
+The paths whose traffic goes from the road's end to its start	Қозғалысы жолдың соңынан басына қарай жүретін жолдар
+paths:	жолдар:
+roads:	көшелер:
+Set on the paths	Жолдарға қою
+In place of a rule of this kind already there	Осы түрдегі бұрыннан бар ереженің орнына
+Remove it	Оны алып тастау
+The rules of this kind taken off the paths	Осы түрдегі ережелер жолдардан алынады
+Remove all their rules	Олардың барлық ережелерін алып тастау
+Copy and paste	Көшіру және қою
+A path of the road shown first	Бірінші көрсетілген көшенің жолы
+Copy its rules	Оның ережелерін көшіру
+That path has no rules	Бұл жолда ереже жоқ
+Paste on the paths	Жолдарға қою (көшірілгенді)
+Presets	Жинақтар
+Save the copied rules	Көшірілген ережелерді сақтау
+Copy a path's rules and give them a name first	Алдымен жолдың ережелерін көшіріп, оларға атау беріңіз
+Roads changed:	Өзгертілген көшелер:

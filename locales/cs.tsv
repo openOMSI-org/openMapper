@@ -3227,3 +3227,26 @@ Right footway texture	Textura pravého chodníku
 Left footway texture	Textura levého chodníku
 like the left one	jako levý
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Dráhy pruhů vedou tak, jak je má mapa s levostranným provozem (jednosměrná silnice si směr ponechá)
+Path rules on the selection	Pravidla cest na výběru
+Rules on many paths	Pravidla na mnoha cestách
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Pravidlo se nastaví na zvolené cesty (pruhy) všech vybraných silnic jedním krokem: nejdřív vyberte úsek silnice (rámečkem, Ctrl + klik nebo celou silnici)
+Against the road	Proti směru silnice
+By number	Podle čísla
+The paths whose traffic goes from the road's start to its end	Cesty, po kterých jede provoz od začátku silnice k jejímu konci
+The paths whose traffic goes from the road's end to its start	Cesty, po kterých jede provoz od konce silnice k jejímu začátku
+paths:	cest:
+roads:	silnic:
+Set on the paths	Nastavit na cesty
+In place of a rule of this kind already there	Místo pravidla tohoto druhu, které tam už je
+Remove it	Odebrat ho
+The rules of this kind taken off the paths	Pravidla tohoto druhu se z cest odeberou
+Remove all their rules	Odebrat všechna jejich pravidla
+Copy and paste	Kopírovat a vložit
+A path of the road shown first	Cesta silnice zobrazené jako první
+Copy its rules	Kopírovat její pravidla
+That path has no rules	Tato cesta nemá žádná pravidla
+Paste on the paths	Vložit na cesty
+Presets	Předvolby
+Save the copied rules	Uložit zkopírovaná pravidla
+Copy a path's rules and give them a name first	Nejdřív zkopírujte pravidla cesty a pojmenujte je
+Roads changed:	Změněno silnic:
