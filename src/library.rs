@@ -326,7 +326,7 @@ pub fn roads_for_tests(list: &[(&str, f32)]) -> Library {
             paths: 0,
             half_width: *half,
             lanes: (0, 0, 0),
-        spline_paths: Vec::new(),
+            spline_paths: Vec::new(),
         };
         lib.assets.push(a);
     }
