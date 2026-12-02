@@ -4,7 +4,7 @@ Releases are tagged `v<version>`; the downloads are on the
 [Releases](https://github.com/openOMSI-org/openMapper/releases) page, each with the notes of its
 version from this file.
 
-## Unreleased
+## 0.2.6 - 2026-12-01
 
 ### Added
 - **Fork tool: one road splitting in two** (Roads tool > Fork Tool): a click on a road's free end splits it there, as a Y or with a slip road leaving it to the right or left (a motorway exit). Two branch roads are laid side by side, their edges meeting at a narrow gore so that nothing lies over anything else (no flickering roadways drawn on one another), and the gap is filled by a plate of its own with the road's asphalt, kerbs and markings. Its AI paths send each lane into the branch on its side, with the blinker on for the branch that turns off, and bring the branches' lanes back into the road; none leads from one branch into the other. The angle between the branches, their length and the fork's length can be set, and an exit's slip road can be of the road type chosen in the Roads tool. All of it is one undo step, and the plate stays a fork when it is made again. Draw on from the branches' ends with the Roads tool.
