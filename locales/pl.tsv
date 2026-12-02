@@ -3255,3 +3255,11 @@ rows:	rzędów:
 Take turns side to side	Na przemian po obu stronach
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Rząd po drugiej stronie zaczyna się pół kroku dalej: obiekty stoją na przemian po jednej i drugiej stronie, jak często stoją latarnie
 Objects to place:	Obiektów do umieszczenia:
+The map is reloaded when its files change on disk	Mapa jest wczytywana ponownie, gdy jej pliki na dysku się zmienią
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Mapa nie jest już wczytywana ponownie sama: Plik > Wczytaj ponownie z dysku ją wczyta
+Objects and textures are reloaded when their files change	Obiekty i tekstury są wczytywane ponownie, gdy ich pliki się zmienią
+Objects and textures are no longer reloaded by themselves	Obiekty i tekstury nie są już wczytywane ponownie same
+Reload the map when its files change	Wczytuj ponownie mapę, gdy zmienią się jej pliki
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Włączone: to, co inny program (edytor OMSI 2, narzędzie) zapisze w plikach mapy, jest wczytywane samo co dwie sekundy. Wyłączone: mapa zostaje taka, jaka jest, dopóki nie wybierzesz Wczytaj ponownie z dysku
+Reload objects and textures when their files change	Wczytuj ponownie obiekty i tekstury, gdy zmienią się ich pliki
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Włączone: obiekty, drogi i tekstury dodane lub zmienione w folderze zawartości lub w instalacji same pojawiają się w katalogu i w widoku. Wyłączone: są wczytywane przy następnym otwarciu mapy

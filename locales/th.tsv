@@ -3255,3 +3255,11 @@ rows:	แถว:
 Take turns side to side	สลับซ้ายขวา
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	แถวอีกฝั่งเริ่มถัดไปครึ่งช่วง: วัตถุอยู่สลับกันทีละฝั่ง เหมือนเสาไฟถนนที่มักตั้งอยู่
 Objects to place:	วัตถุที่จะวาง:
+The map is reloaded when its files change on disk	แผนที่จะโหลดใหม่เมื่อไฟล์บนดิสก์เปลี่ยน
+The map is no longer reloaded by itself: File > Reload from disk reads it in	แผนที่ไม่โหลดใหม่เองอีกแล้ว: ไฟล์ > โหลดใหม่จากดิสก์ จะอ่านเข้ามา
+Objects and textures are reloaded when their files change	วัตถุและเท็กซ์เจอร์จะโหลดใหม่เมื่อไฟล์เปลี่ยน
+Objects and textures are no longer reloaded by themselves	วัตถุและเท็กซ์เจอร์ไม่โหลดใหม่เองอีกแล้ว
+Reload the map when its files change	โหลดแผนที่ใหม่เมื่อไฟล์เปลี่ยน
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	เปิด: สิ่งที่โปรแกรมอื่น (ตัวแก้ไขของ OMSI 2 หรือเครื่องมือ) เขียนลงไฟล์ของแผนที่จะถูกอ่านเข้ามาเองทุกสองวินาที ปิด: แผนที่จะคงอยู่อย่างนั้นจนกว่าคุณจะเลือก โหลดใหม่จากดิสก์
+Reload objects and textures when their files change	โหลดวัตถุและเท็กซ์เจอร์ใหม่เมื่อไฟล์เปลี่ยน
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	เปิด: วัตถุ ถนน และเท็กซ์เจอร์ที่เพิ่มหรือเปลี่ยนในโฟลเดอร์เนื้อหาหรือในที่ติดตั้งจะปรากฏในแค็ตตาล็อกและมุมมองเอง ปิด: จะอ่านเมื่อเปิดแผนที่อีกครั้ง

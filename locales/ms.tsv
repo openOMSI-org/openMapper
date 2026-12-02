@@ -3255,3 +3255,11 @@ rows:	barisan:
 Take turns side to side	Berselang-seli kiri dan kanan
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Barisan di sebelah lain bermula setengah langkah lebih jauh: satu objek di setiap sisi secara bergilir, seperti lampu jalan yang sering dipasang
 Objects to place:	Objek yang akan diletakkan:
+The map is reloaded when its files change on disk	Peta dimuat semula apabila failnya berubah pada cakera
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Peta tidak lagi dimuat semula sendiri: Fail > Muat semula dari cakera membacanya
+Objects and textures are reloaded when their files change	Objek dan tekstur dimuat semula apabila failnya berubah
+Objects and textures are no longer reloaded by themselves	Objek dan tekstur tidak lagi dimuat semula sendiri
+Reload the map when its files change	Muat semula peta apabila failnya berubah
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Hidup: apa yang ditulis program lain (editor OMSI 2, sesuatu alat) ke dalam fail peta dibaca sendiri setiap dua saat. Mati: peta kekal seperti sedia ada sehingga anda memilih Muat semula dari cakera
+Reload objects and textures when their files change	Muat semula objek dan tekstur apabila failnya berubah
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Hidup: objek, jalan dan tekstur yang ditambah atau diubah dalam folder kandungan atau pemasangan muncul sendiri dalam katalog dan paparan. Mati: ia dibaca apabila peta dibuka semula

@@ -3253,3 +3253,11 @@ rows:	Reihen:
 Take turns side to side	Abwechselnd links und rechts
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Die Reihe auf der anderen Seite beginnt einen halben Schritt weiter: abwechselnd ein Objekt auf jeder Seite, wie Straßenlaternen oft stehen
 Objects to place:	Zu setzende Objekte:
+The map is reloaded when its files change on disk	Die Karte wird neu geladen, wenn sich ihre Dateien auf der Festplatte ändern
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Die Karte wird nicht mehr von selbst neu geladen: Datei > Von der Festplatte neu laden liest sie ein
+Objects and textures are reloaded when their files change	Objekte und Texturen werden neu geladen, wenn sich ihre Dateien ändern
+Objects and textures are no longer reloaded by themselves	Objekte und Texturen werden nicht mehr von selbst neu geladen
+Reload the map when its files change	Karte neu laden, wenn sich ihre Dateien ändern
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	An: Was ein anderes Programm (der Editor von OMSI 2, ein Werkzeug) in die Dateien der Karte schreibt, wird alle zwei Sekunden von selbst eingelesen. Aus: Die Karte bleibt, wie sie ist, bis Sie „Von der Festplatte neu laden“ wählen
+Reload objects and textures when their files change	Objekte und Texturen neu laden, wenn sich ihre Dateien ändern
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	An: Objekte, Straßen und Texturen, die im Content-Ordner oder in der Installation hinzukommen oder sich ändern, erscheinen von selbst im Katalog und in der Ansicht. Aus: Sie werden beim nächsten Öffnen der Karte gelesen

@@ -3255,3 +3255,11 @@ rows:	hanay:
 Take turns side to side	Salitan sa magkabilang gilid
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Ang hanay sa kabilang gilid ay nagsisimula nang kalahating hakbang pa: tig-isang object sa bawat gilid nang salitan, gaya ng karaniwang ayos ng mga ilaw sa kalye
 Objects to place:	Mga object na ilalagay:
+The map is reloaded when its files change on disk	Nire-reload ang mapa kapag nagbago ang mga file nito sa disk
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Hindi na kusang nire-reload ang mapa: binabasa ito ng File > I-reload mula sa disk
+Objects and textures are reloaded when their files change	Nire-reload ang mga object at texture kapag nagbago ang mga file nila
+Objects and textures are no longer reloaded by themselves	Hindi na kusang nire-reload ang mga object at texture
+Reload the map when its files change	I-reload ang mapa kapag nagbago ang mga file nito
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Naka-on: ang isinusulat ng ibang program (editor ng OMSI 2, isang tool) sa mga file ng mapa ay kusang binabasa tuwing dalawang segundo. Naka-off: nananatili ang mapa hangga't hindi mo pinipili ang I-reload mula sa disk
+Reload objects and textures when their files change	I-reload ang mga object at texture kapag nagbago ang mga file nila
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Naka-on: ang mga object, kalsada at texture na idinagdag o binago sa content folder o sa installation ay kusang lumilitaw sa catalogue at sa view. Naka-off: binabasa sila kapag binuksan muli ang mapa

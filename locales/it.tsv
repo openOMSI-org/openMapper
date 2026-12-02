@@ -3255,3 +3255,11 @@ rows:	file:
 Take turns side to side	Alternati da un lato all'altro
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	La fila sull'altro lato parte mezzo passo più avanti: un oggetto per lato a turno, come spesso stanno i lampioni
 Objects to place:	Oggetti da posizionare:
+The map is reloaded when its files change on disk	La mappa viene ricaricata quando i suoi file cambiano sul disco
+The map is no longer reloaded by itself: File > Reload from disk reads it in	La mappa non si ricarica più da sola: File > Ricarica dal disco la rilegge
+Objects and textures are reloaded when their files change	Oggetti e texture vengono ricaricati quando i loro file cambiano
+Objects and textures are no longer reloaded by themselves	Oggetti e texture non si ricaricano più da soli
+Reload the map when its files change	Ricarica la mappa quando i suoi file cambiano
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Attivo: ciò che un altro programma (l'editor di OMSI 2, uno strumento) scrive nei file della mappa viene letto da solo, ogni due secondi. Disattivo: la mappa resta com'è finché non scegli Ricarica dal disco
+Reload objects and textures when their files change	Ricarica oggetti e texture quando i loro file cambiano
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Attivo: oggetti, strade e texture aggiunti o modificati nella cartella dei contenuti o nell'installazione compaiono da soli nel catalogo e nella vista. Disattivo: vengono letti alla prossima apertura della mappa

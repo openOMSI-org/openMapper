@@ -3255,3 +3255,11 @@ rows:	줄:
 Take turns side to side	좌우 번갈아
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	반대쪽 줄이 반 칸 뒤에서 시작합니다: 가로등이 흔히 서 있는 것처럼 양쪽에 하나씩 번갈아 놓입니다
 Objects to place:	배치할 오브젝트:
+The map is reloaded when its files change on disk	디스크의 파일이 바뀌면 맵을 다시 불러옵니다
+The map is no longer reloaded by itself: File > Reload from disk reads it in	맵을 더 이상 자동으로 다시 불러오지 않습니다: 파일 > 디스크에서 다시 불러오기로 읽을 수 있습니다
+Objects and textures are reloaded when their files change	파일이 바뀌면 오브젝트와 텍스처를 다시 불러옵니다
+Objects and textures are no longer reloaded by themselves	오브젝트와 텍스처를 더 이상 자동으로 다시 불러오지 않습니다
+Reload the map when its files change	파일이 바뀌면 맵 다시 불러오기
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	켜기: 다른 프로그램(OMSI 2 에디터, 도구)이 맵 파일에 쓴 내용을 2초마다 자동으로 읽어 옵니다. 끄기: 디스크에서 다시 불러오기를 고를 때까지 맵이 그대로 있습니다
+Reload objects and textures when their files change	파일이 바뀌면 오브젝트와 텍스처 다시 불러오기
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	켜기: 콘텐츠 폴더나 설치 폴더에 추가되거나 바뀐 오브젝트, 도로, 텍스처가 카탈로그와 화면에 자동으로 나타납니다. 끄기: 맵을 다시 열 때 읽습니다

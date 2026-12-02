@@ -3255,3 +3255,11 @@ rows:	hàng:
 Take turns side to side	Xen kẽ hai bên
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Hàng ở bên kia bắt đầu xa hơn nửa bước: mỗi bên một đối tượng xen kẽ, như đèn đường thường được đặt
 Objects to place:	Đối tượng sẽ đặt:
+The map is reloaded when its files change on disk	Bản đồ được tải lại khi tệp của nó trên đĩa thay đổi
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Bản đồ không còn tự tải lại: Tệp > Tải lại từ đĩa sẽ đọc nó
+Objects and textures are reloaded when their files change	Đối tượng và kết cấu được tải lại khi tệp của chúng thay đổi
+Objects and textures are no longer reloaded by themselves	Đối tượng và kết cấu không còn tự tải lại
+Reload the map when its files change	Tải lại bản đồ khi tệp của nó thay đổi
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Bật: những gì chương trình khác (trình soạn thảo của OMSI 2, một công cụ) ghi vào tệp bản đồ sẽ tự được đọc vào mỗi hai giây. Tắt: bản đồ giữ nguyên cho đến khi bạn chọn Tải lại từ đĩa
+Reload objects and textures when their files change	Tải lại đối tượng và kết cấu khi tệp của chúng thay đổi
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Bật: đối tượng, đường và kết cấu được thêm hoặc thay đổi trong thư mục nội dung hoặc bản cài đặt tự hiện trong danh mục và khung nhìn. Tắt: chúng được đọc khi bản đồ được mở lại

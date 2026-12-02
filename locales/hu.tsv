@@ -3255,3 +3255,11 @@ rows:	sor:
 Take turns side to side	Felváltva a két oldalon
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	A másik oldali sor fél lépéssel később kezdődik: felváltva egy-egy objektum mindkét oldalon, ahogy az utcai lámpák gyakran állnak
 Objects to place:	Elhelyezendő objektumok:
+The map is reloaded when its files change on disk	A térkép újratöltődik, ha a fájljai megváltoznak a lemezen
+The map is no longer reloaded by itself: File > Reload from disk reads it in	A térkép már nem töltődik újra magától: Fájl > Újratöltés lemezről beolvassa
+Objects and textures are reloaded when their files change	Az objektumok és textúrák újratöltődnek, ha a fájljaik megváltoznak
+Objects and textures are no longer reloaded by themselves	Az objektumok és textúrák már nem töltődnek újra maguktól
+Reload the map when its files change	Térkép újratöltése, ha a fájljai megváltoznak
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Be: amit egy másik program (az OMSI 2 szerkesztője, egy eszköz) a térkép fájljaiba ír, az magától beolvasódik kétmásodpercenként. Ki: a térkép úgy marad, amíg nem választja az Újratöltés lemezről parancsot
+Reload objects and textures when their files change	Objektumok és textúrák újratöltése, ha a fájljaik megváltoznak
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Be: a tartalommappában vagy a telepítésben hozzáadott vagy módosított objektumok, utak és textúrák maguktól megjelennek a katalógusban és a nézetben. Ki: a térkép következő megnyitásakor olvasódnak be

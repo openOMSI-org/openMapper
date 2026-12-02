@@ -3255,3 +3255,11 @@ rows:	řad:
 Take turns side to side	Střídavě vlevo a vpravo
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Řada na druhé straně začíná o půl kroku dál: objekty stojí střídavě na jedné a na druhé straně, jak často stojí pouliční lampy
 Objects to place:	Objektů k umístění:
+The map is reloaded when its files change on disk	Mapa se znovu načte, když se její soubory na disku změní
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Mapa se už sama znovu nenačítá: Soubor > Znovu načíst z disku ji načte
+Objects and textures are reloaded when their files change	Objekty a textury se znovu načtou, když se jejich soubory změní
+Objects and textures are no longer reloaded by themselves	Objekty a textury se už samy znovu nenačítají
+Reload the map when its files change	Znovu načíst mapu při změně jejích souborů
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Zapnuto: co jiný program (editor OMSI 2, nástroj) zapíše do souborů mapy, se samo načte každé dvě sekundy. Vypnuto: mapa zůstane, jak je, dokud nezvolíte Znovu načíst z disku
+Reload objects and textures when their files change	Znovu načíst objekty a textury při změně jejich souborů
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Zapnuto: objekty, silnice a textury přidané nebo změněné ve složce obsahu nebo v instalaci se samy objeví v katalogu a v pohledu. Vypnuto: načtou se při dalším otevření mapy

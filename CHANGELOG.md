@@ -8,6 +8,7 @@ version from this file.
 
 ### Added
 - **Objects along the road take turns side to side**: with "Both sides" on, "Take turns side to side" starts the row on the other side half a step on, one object on each side in turn, as street lamps often stand. The panel says how many objects a click will place, and the message after it counts the objects, not only the rows.
+- **Switch off reloading the map by itself** (File menu): "Reload the map when its files change" stops openMapper reading the map in again every time another program writes its files; "Reload objects and textures when their files change" does the same for the catalogue and the models. Both are on by default and remembered; File > Reload from disk still reads the map in by hand, and switched back on, what changed meanwhile is read in (asked first where the map has changes not saved).
 - **The map check brings back rows the game refused for their road's chain**: where a row along a road is not shown because the road counts its chain from too short a distance, "Fix" gives the road the distance its links say, and the row stands where it was meant to.
 
 ### Fixed

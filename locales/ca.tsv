@@ -3255,3 +3255,11 @@ rows:	fileres:
 Take turns side to side	Alternar a banda i banda
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	La filera de l'altra banda comença mig pas més enllà: un objecte a cada banda per torns, com sovint hi ha els fanals
 Objects to place:	Objectes a col·locar:
+The map is reloaded when its files change on disk	El mapa es torna a carregar quan els seus fitxers canvien al disc
+The map is no longer reloaded by itself: File > Reload from disk reads it in	El mapa ja no es torna a carregar sol: Fitxer > Torna a carregar des del disc el llegeix
+Objects and textures are reloaded when their files change	Els objectes i les textures es tornen a carregar quan els seus fitxers canvien
+Objects and textures are no longer reloaded by themselves	Els objectes i les textures ja no es tornen a carregar sols
+Reload the map when its files change	Torna a carregar el mapa quan els seus fitxers canviïn
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Activat: el que un altre programa (l'editor d'OMSI 2, una eina) escriu als fitxers del mapa es llegeix sol, cada dos segons. Desactivat: el mapa es queda com està fins que triïs Torna a carregar des del disc
+Reload objects and textures when their files change	Torna a carregar objectes i textures quan els seus fitxers canviïn
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Activat: els objectes, carreteres i textures afegits o canviats a la carpeta de contingut o a la instal·lació apareixen sols al catàleg i a la vista. Desactivat: es llegeixen quan es torna a obrir el mapa

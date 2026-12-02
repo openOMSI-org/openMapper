@@ -3255,3 +3255,11 @@ rows:	列：
 Take turns side to side	左右交互に
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	反対側の列を半ステップずらして始めます：街灯によくあるように、左右に交互に1つずつ並びます
 Objects to place:	配置するオブジェクト：
+The map is reloaded when its files change on disk	ディスク上のファイルが変わるとマップを再読み込みします
+The map is no longer reloaded by itself: File > Reload from disk reads it in	マップは自動で再読み込みされなくなりました：ファイル > ディスクから再読み込み で読み込めます
+Objects and textures are reloaded when their files change	ファイルが変わるとオブジェクトとテクスチャを再読み込みします
+Objects and textures are no longer reloaded by themselves	オブジェクトとテクスチャは自動で再読み込みされなくなりました
+Reload the map when its files change	ファイルが変わったらマップを再読み込み
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	オン：他のプログラム（OMSI 2のエディター、ツール）がマップのファイルに書いた内容を2秒ごとに自動で読み込みます。オフ：「ディスクから再読み込み」を選ぶまでマップはそのままです
+Reload objects and textures when their files change	ファイルが変わったらオブジェクトとテクスチャを再読み込み
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	オン：コンテンツフォルダーやインストール先で追加・変更されたオブジェクト、道路、テクスチャが自動でカタログとビューに表示されます。オフ：次にマップを開いたときに読み込まれます

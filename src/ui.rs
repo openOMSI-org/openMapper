@@ -186,6 +186,10 @@ pub enum Action {
     RestoreBackup(PathBuf),
     /// File > Reload from disk: the map read again from its files.
     ReloadFromDisk,
+    /// Read the open map in again by itself when its files change on disk (or not).
+    SetMapWatch(bool),
+    /// Read the catalogue and the models in again by themselves when their files change (or not).
+    SetContentWatch(bool),
     /// Open or close the Traffic and AI window.
     Traffic,
     /// Open or close the Satellite and terrain window.
@@ -956,6 +960,14 @@ fn menu_bar(root: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, can_undo: bo
                 }
                 if menu_item(ui, Icon::Refresh, tr("Reload from disk", "Загрузить с диска"), "", ed.doc.as_ref().map(|d| !d.fresh).unwrap_or(false)) {
                     actions.push(Action::ReloadFromDisk);
+                }
+                let mut map_watch = !prefs.map_watch_off;
+                if check(ui, &mut map_watch, tr("Reload the map when its files change", "Перезагружать карту при изменении её файлов")).on_hover_text(tr("On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk", "Включено: то, что другая программа (редактор OMSI 2, утилита) записала в файлы карты, подгружается само каждые две секунды. Выключено: карта остаётся как есть, пока вы не выберете «Загрузить с диска»")).clicked() {
+                    actions.push(Action::SetMapWatch(map_watch));
+                }
+                let mut content_watch = !prefs.content_watch_off;
+                if check(ui, &mut content_watch, tr("Reload objects and textures when their files change", "Перезагружать объекты и текстуры при изменении их файлов")).on_hover_text(tr("On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again", "Включено: объекты, дороги и текстуры, добавленные или изменённые в папке контента или в установке, сами появляются в каталоге и на виде. Выключено: они читаются при следующем открытии карты")).clicked() {
+                    actions.push(Action::SetContentWatch(content_watch));
                 }
                 if menu_item(ui, Icon::Share, tr("Export map for sharing…", "Экспорт карты для обмена…"), "", true) {
                     actions.push(Action::Export);

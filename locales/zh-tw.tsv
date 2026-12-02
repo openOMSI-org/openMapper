@@ -3251,3 +3251,11 @@ rows:	排：
 Take turns side to side	兩側交錯
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	另一側的那排往後錯開半個間距：物件左右輪流各放一個，就像路燈常見的排法
 Objects to place:	將放置的物件：
+The map is reloaded when its files change on disk	地圖的檔案在磁碟上變更時會重新載入地圖
+The map is no longer reloaded by itself: File > Reload from disk reads it in	地圖不再自動重新載入：檔案 > 從磁碟重新載入 可讀入
+Objects and textures are reloaded when their files change	物件與材質的檔案變更時會重新載入
+Objects and textures are no longer reloaded by themselves	物件與材質不再自動重新載入
+Reload the map when its files change	檔案變更時重新載入地圖
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	開啟：其他程式（OMSI 2 的編輯器、工具）寫入地圖檔案的內容，每兩秒自動讀入。關閉：在您選擇「從磁碟重新載入」之前，地圖保持不變
+Reload objects and textures when their files change	檔案變更時重新載入物件與材質
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	開啟：在內容資料夾或安裝目錄中新增或變更的物件、道路與材質，會自動出現在目錄與檢視中。關閉：下次開啟地圖時才讀入

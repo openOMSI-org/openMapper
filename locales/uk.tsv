@@ -3253,3 +3253,11 @@ rows:	рядів:
 Take turns side to side	По черзі зліва і справа
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Ряд на іншому боці починається на пів кроку далі: об'єкти стоять по черзі то з одного, то з іншого боку, як часто стоять ліхтарі
 Objects to place:	Буде розставлено об'єктів:
+The map is reloaded when its files change on disk	Карта перезавантажується, коли її файли на диску змінюються
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Карта більше не перезавантажується сама: Файл > Завантажити з диска підвантажить її
+Objects and textures are reloaded when their files change	Об'єкти й текстури перезавантажуються, коли їхні файли змінюються
+Objects and textures are no longer reloaded by themselves	Об'єкти й текстури більше не перезавантажуються самі
+Reload the map when its files change	Перезавантажувати карту при зміні її файлів
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Увімкнено: те, що інша програма (редактор OMSI 2, утиліта) записала у файли карти, підвантажується саме кожні дві секунди. Вимкнено: карта лишається як є, доки ви не виберете «Завантажити з диска»
+Reload objects and textures when their files change	Перезавантажувати об'єкти й текстури при зміні їхніх файлів
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Увімкнено: об'єкти, дороги й текстури, додані або змінені в теці контенту чи в установці, самі з'являються в каталозі й на виді. Вимкнено: вони читаються під час наступного відкриття карти

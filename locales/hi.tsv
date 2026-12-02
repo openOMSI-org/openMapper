@@ -3255,3 +3255,11 @@ rows:	कतारें:
 Take turns side to side	बारी-बारी से दोनों ओर
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	दूसरी ओर की कतार आधा कदम आगे से शुरू होती है: हर ओर बारी-बारी से एक ऑब्जेक्ट, जैसे अक्सर स्ट्रीट लैंप लगे होते हैं
 Objects to place:	रखे जाने वाले ऑब्जेक्ट:
+The map is reloaded when its files change on disk	डिस्क पर फ़ाइलें बदलने पर मैप फिर लोड होता है
+The map is no longer reloaded by itself: File > Reload from disk reads it in	मैप अब अपने आप फिर लोड नहीं होता: फ़ाइल > डिस्क से फिर लोड करें उसे पढ़ता है
+Objects and textures are reloaded when their files change	फ़ाइलें बदलने पर ऑब्जेक्ट और टेक्सचर फिर लोड होते हैं
+Objects and textures are no longer reloaded by themselves	ऑब्जेक्ट और टेक्सचर अब अपने आप फिर लोड नहीं होते
+Reload the map when its files change	फ़ाइलें बदलने पर मैप फिर लोड करें
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	चालू: कोई दूसरा प्रोग्राम (OMSI 2 का एडिटर, कोई टूल) मैप की फ़ाइलों में जो लिखता है, वह हर दो सेकंड में अपने आप पढ़ा जाता है। बंद: मैप वैसा ही रहता है जब तक आप डिस्क से फिर लोड करें नहीं चुनते
+Reload objects and textures when their files change	फ़ाइलें बदलने पर ऑब्जेक्ट और टेक्सचर फिर लोड करें
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	चालू: कंटेंट फ़ोल्डर या इंस्टॉलेशन में जोड़े या बदले गए ऑब्जेक्ट, सड़कें और टेक्सचर अपने आप कैटलॉग और व्यू में दिखते हैं। बंद: वे मैप फिर खोलने पर पढ़े जाते हैं

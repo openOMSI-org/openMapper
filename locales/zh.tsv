@@ -3251,3 +3251,11 @@ rows:	行：
 Take turns side to side	两侧交错
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	另一侧的那行往后错开半个间距：物体左右轮流各放一个，就像路灯常见的排法
 Objects to place:	将放置的物体：
+The map is reloaded when its files change on disk	地图文件在磁盘上更改时会重新加载地图
+The map is no longer reloaded by itself: File > Reload from disk reads it in	地图不再自动重新加载：文件 > 从磁盘重新加载 可读入
+Objects and textures are reloaded when their files change	物体和纹理的文件更改时会重新加载
+Objects and textures are no longer reloaded by themselves	物体和纹理不再自动重新加载
+Reload the map when its files change	文件更改时重新加载地图
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	开启：其他程序（OMSI 2 的编辑器、工具）写入地图文件的内容，每两秒自动读入。关闭：在你选择“从磁盘重新加载”之前，地图保持不变
+Reload objects and textures when their files change	文件更改时重新加载物体和纹理
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	开启：在内容文件夹或安装目录中新增或更改的物体、道路和纹理，会自动出现在目录和视图中。关闭：下次打开地图时才读入

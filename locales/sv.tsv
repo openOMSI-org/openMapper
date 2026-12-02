@@ -3255,3 +3255,11 @@ rows:	rader:
 Take turns side to side	Växelvis på båda sidor
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Raden på andra sidan börjar ett halvt steg längre fram: ett objekt på varje sida i tur och ordning, som gatlyktor ofta står
 Objects to place:	Objekt att placera:
+The map is reloaded when its files change on disk	Kartan läses in igen när dess filer ändras på disken
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Kartan läses inte längre in igen av sig själv: Arkiv > Läs in från disken igen läser in den
+Objects and textures are reloaded when their files change	Objekt och texturer läses in igen när deras filer ändras
+Objects and textures are no longer reloaded by themselves	Objekt och texturer läses inte längre in igen av sig själva
+Reload the map when its files change	Läs in kartan igen när dess filer ändras
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	På: det som ett annat program (OMSI 2:s redigerare, ett verktyg) skriver i kartans filer läses in av sig själv varannan sekund. Av: kartan stannar som den är tills du väljer Läs in från disken igen
+Reload objects and textures when their files change	Läs in objekt och texturer igen när deras filer ändras
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	På: objekt, vägar och texturer som läggs till eller ändras i innehållsmappen eller installationen syns av sig själva i katalogen och vyn. Av: de läses när kartan öppnas igen

@@ -3255,3 +3255,11 @@ rows:	қатар:
 Take turns side to side	Кезекпен екі жақта
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Екінші жақтағы қатар жарты қадам әрі басталады: нысандар кезекпен бір жақта, бір жақта тұрады, шамдар жиі осылай тұрады
 Objects to place:	Қойылатын нысандар:
+The map is reloaded when its files change on disk	Дискідегі файлдары өзгергенде карта қайта жүктеледі
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Карта енді өздігінен қайта жүктелмейді: Файл > Дискіден жүктеу оны оқиды
+Objects and textures are reloaded when their files change	Файлдары өзгергенде нысандар мен текстуралар қайта жүктеледі
+Objects and textures are no longer reloaded by themselves	Нысандар мен текстуралар енді өздігінен қайта жүктелмейді
+Reload the map when its files change	Файлдары өзгергенде картаны қайта жүктеу
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Қосулы: басқа бағдарлама (OMSI 2 редакторы, утилита) карта файлдарына жазғаны әр екі секунд сайын өздігінен оқылады. Өшірулі: «Дискіден жүктеу» таңдалғанша карта сол күйінде қалады
+Reload objects and textures when their files change	Файлдары өзгергенде нысандар мен текстураларды қайта жүктеу
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Қосулы: контент қалтасында немесе орнатуда қосылған не өзгертілген нысандар, жолдар мен текстуралар каталогта және көріністе өздігінен шығады. Өшірулі: олар карта қайта ашылғанда оқылады

@@ -3255,3 +3255,11 @@ rows:	sıra:
 Take turns side to side	Sırayla iki yanda
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Öbür yandaki sıra yarım adım ileriden başlar: sokak lambalarının sık durduğu gibi, nesneler sırayla bir o yanda bir bu yanda durur
 Objects to place:	Yerleştirilecek nesne:
+The map is reloaded when its files change on disk	Haritanın dosyaları diskte değişince harita yeniden yüklenir
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Harita artık kendiliğinden yeniden yüklenmiyor: Dosya > Diskten yeniden yükle onu okur
+Objects and textures are reloaded when their files change	Dosyaları değişince nesneler ve dokular yeniden yüklenir
+Objects and textures are no longer reloaded by themselves	Nesneler ve dokular artık kendiliğinden yeniden yüklenmiyor
+Reload the map when its files change	Dosyaları değişince haritayı yeniden yükle
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Açık: başka bir programın (OMSI 2'nin editörü, bir araç) haritanın dosyalarına yazdığı her iki saniyede bir kendiliğinden okunur. Kapalı: siz Diskten yeniden yükle'yi seçene kadar harita olduğu gibi kalır
+Reload objects and textures when their files change	Dosyaları değişince nesneleri ve dokuları yeniden yükle
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Açık: içerik klasöründe ya da kurulumda eklenen veya değişen nesneler, yollar ve dokular katalogda ve görünümde kendiliğinden belirir. Kapalı: harita yeniden açılınca okunurlar

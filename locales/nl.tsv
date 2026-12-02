@@ -3256,3 +3256,11 @@ rows:	rijen:
 Take turns side to side	Om en om aan beide kanten
 The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	De rij aan de andere kant begint een halve stap verder: om beurten een object aan elke kant, zoals lantaarnpalen vaak staan
 Objects to place:	Te plaatsen objecten:
+The map is reloaded when its files change on disk	De kaart wordt opnieuw geladen als de bestanden op schijf veranderen
+The map is no longer reloaded by itself: File > Reload from disk reads it in	De kaart wordt niet meer vanzelf opnieuw geladen: Bestand > Opnieuw laden van schijf leest haar in
+Objects and textures are reloaded when their files change	Objecten en texturen worden opnieuw geladen als hun bestanden veranderen
+Objects and textures are no longer reloaded by themselves	Objecten en texturen worden niet meer vanzelf opnieuw geladen
+Reload the map when its files change	Kaart opnieuw laden als de bestanden veranderen
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Aan: wat een ander programma (de editor van OMSI 2, een hulpmiddel) in de bestanden van de kaart schrijft, wordt elke twee seconden vanzelf ingelezen. Uit: de kaart blijft zoals ze is tot u Opnieuw laden van schijf kiest
+Reload objects and textures when their files change	Objecten en texturen opnieuw laden als hun bestanden veranderen
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Aan: objecten, wegen en texturen die in de contentmap of de installatie zijn toegevoegd of gewijzigd, verschijnen vanzelf in de catalogus en de weergave. Uit: ze worden ingelezen als de kaart opnieuw wordt geopend
