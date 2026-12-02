@@ -3231,3 +3231,70 @@ Right footway texture	Textuur van het rechtervoetpad
 Left footway texture	Textuur van het linkervoetpad
 like the left one	zoals links
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	De paden van de rijstroken lopen zoals op een kaart met links rijden (een eenrichtingsweg houdt zijn richting)
+Path rules on the selection	Padregels op de selectie
+Rules on many paths	Regels op veel paden
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Eén regel op de gekozen paden (rijstroken) van elke geselecteerde weg in één stap: selecteer eerst een stuk weg (een kader, Ctrl + klik of de hele weg)
+Against the road	Tegen de weg in
+By number	Op nummer
+The paths whose traffic goes from the road's start to its end	De paden waarop het verkeer van het begin van de weg naar het einde gaat
+The paths whose traffic goes from the road's end to its start	De paden waarop het verkeer van het einde van de weg naar het begin gaat
+paths:	paden:
+roads:	wegen:
+Set on the paths	Op de paden zetten
+In place of a rule of this kind already there	In plaats van een regel van deze soort die er al is
+Remove it	Verwijderen
+The rules of this kind taken off the paths	De regels van deze soort gaan van de paden af
+Remove all their rules	Al hun regels verwijderen
+Copy and paste	Kopiëren en plakken
+A path of the road shown first	Een pad van de weg die als eerste getoond wordt
+Copy its rules	Zijn regels kopiëren
+That path has no rules	Dat pad heeft geen regels
+Paste on the paths	Op de paden plakken
+Presets	Voorinstellingen
+Save the copied rules	Gekopieerde regels opslaan
+Copy a path's rules and give them a name first	Kopieer eerst de regels van een pad en geef ze een naam
+Roads changed:	Gewijzigde wegen:
+Objects placed:	Objecten geplaatst:
+rows:	rijen:
+Take turns side to side	Om en om aan beide kanten
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	De rij aan de andere kant begint een halve stap verder: om beurten een object aan elke kant, zoals lantaarnpalen vaak staan
+Objects to place:	Te plaatsen objecten:
+The map is reloaded when its files change on disk	De kaart wordt opnieuw geladen als de bestanden op schijf veranderen
+The map is no longer reloaded by itself: File > Reload from disk reads it in	De kaart wordt niet meer vanzelf opnieuw geladen: Bestand > Opnieuw laden van schijf leest haar in
+Objects and textures are reloaded when their files change	Objecten en texturen worden opnieuw geladen als hun bestanden veranderen
+Objects and textures are no longer reloaded by themselves	Objecten en texturen worden niet meer vanzelf opnieuw geladen
+Reload the map when its files change	Kaart opnieuw laden als de bestanden veranderen
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Aan: wat een ander programma (de editor van OMSI 2, een hulpmiddel) in de bestanden van de kaart schrijft, wordt elke twee seconden vanzelf ingelezen. Uit: de kaart blijft zoals ze is tot u Opnieuw laden van schijf kiest
+Reload objects and textures when their files change	Objecten en texturen opnieuw laden als hun bestanden veranderen
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Aan: objecten, wegen en texturen die in de contentmap of de installatie zijn toegevoegd of gewijzigd, verschijnen vanzelf in de catalogus en de weergave. Uit: ze worden ingelezen als de kaart opnieuw wordt geopend
+Press on a road's free end	Druk op het vrije einde van een weg
+The fork's plate needs a content folder to be written into	De plaat van de splitsing heeft een contentmap nodig om in te schrijven
+The road type could not be read	Het wegtype kon niet worden gelezen
+The fork leaves the map: add tiles there first	De splitsing gaat buiten de kaart: voeg daar eerst tegels toe
+Fork	Splitsing
+The branches could not be laid	De takken konden niet worden gelegd
+Fork made: draw on from the branches' ends with the Roads tool	Splitsing gemaakt: teken verder vanaf de einden van de takken met het Wegen-gereedschap
+The fork's plate could not be made	De plaat van de splitsing kon niet worden gemaakt
+Fork Tool	Splitsing-gereedschap
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Vink aan en druk op het vrije einde van een weg: de weg splitst zich daar in tweeën, als Y of met een afrit, verbonden door een plaat met eigen asfalt, stoepranden en AI-paden naar beide takken. Teken verder vanaf de einden van de takken met het Wegen-gereedschap
+Y	Y
+Both branches turn away, one each side	Beide takken buigen af, één naar elke kant
+Exit right	Afrit rechts
+The road goes on straight; a slip road leaves it to the right	De weg gaat rechtdoor; een afrit gaat er rechts vanaf
+Exit left	Afrit links
+The road goes on straight; a slip road leaves it to the left	De weg gaat rechtdoor; een afrit gaat er links vanaf
+Angle between branches	Hoek tussen de takken
+Branch length	Lengte van de takken
+Fork length	Lengte van de splitsing
+From the road's end to where the branches start; auto: a taper of 1 in 4	Van het einde van de weg tot waar de takken beginnen; auto: een overgang van 1 op 4
+Slip road of the chosen road type	Afrit van het gekozen wegtype
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	De afrit krijgt het type dat in het Wegen-gereedschap is gekozen (een smallere eenrichtingsafrit); uit: dat van de weg zelf
+Click a tile first (Shift+click adds more)	Klik eerst op een tegel (Shift+klik voegt er meer toe)
+Export tiles as OBJ	Tegels exporteren als OBJ
+nothing there has a model to export	daar is geen model om te exporteren
+still loading, left out	worden nog geladen, overgeslagen
+Tiles chosen:	Gekozen tegels:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+klik voegt er nog een toe. Rechtsklik haalt een tegel van de kaart.
+Export objects and splines as OBJ…	Objecten en splines exporteren als OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Klik een tegel, Shift+klik voegt er meer toe. Schrijft elk object, elke weg en elke rij objecten van die tegels in één OBJ voor Blender.
+Chosen:	Gekozen:

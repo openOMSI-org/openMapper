@@ -3230,3 +3230,70 @@ Right footway texture	Textura de la vorera dreta
 Left footway texture	Textura de la vorera esquerra
 like the left one	com l'esquerra
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Els camins dels carrils van com en un mapa de conducció per l'esquerra (una carretera d'un sol sentit conserva el seu sentit)
+Path rules on the selection	Regles de camins a la selecció
+Rules on many paths	Regles en molts camins
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Una regla posada als camins (carrils) triats de cada via seleccionada en un sol pas: selecciona primer un tram de via (un requadre, Ctrl + clic o la via sencera)
+Against the road	En contra de la via
+By number	Per número
+The paths whose traffic goes from the road's start to its end	Els camins on el trànsit va de l'inici de la via al seu final
+The paths whose traffic goes from the road's end to its start	Els camins on el trànsit va del final de la via al seu inici
+paths:	camins:
+roads:	vies:
+Set on the paths	Posar als camins
+In place of a rule of this kind already there	En lloc d'una regla d'aquest tipus que ja hi sigui
+Remove it	Treure-la
+The rules of this kind taken off the paths	Les regles d'aquest tipus es treuen dels camins
+Remove all their rules	Treure totes les seves regles
+Copy and paste	Copiar i enganxar
+A path of the road shown first	Un camí de la via mostrada primer
+Copy its rules	Copiar les seves regles
+That path has no rules	Aquest camí no té regles
+Paste on the paths	Enganxar als camins
+Presets	Predefinits
+Save the copied rules	Desar les regles copiades
+Copy a path's rules and give them a name first	Copia primer les regles d'un camí i dona'ls un nom
+Roads changed:	Vies canviades:
+Objects placed:	Objectes col·locats:
+rows:	fileres:
+Take turns side to side	Alternar a banda i banda
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	La filera de l'altra banda comença mig pas més enllà: un objecte a cada banda per torns, com sovint hi ha els fanals
+Objects to place:	Objectes a col·locar:
+The map is reloaded when its files change on disk	El mapa es torna a carregar quan els seus fitxers canvien al disc
+The map is no longer reloaded by itself: File > Reload from disk reads it in	El mapa ja no es torna a carregar sol: Fitxer > Torna a carregar des del disc el llegeix
+Objects and textures are reloaded when their files change	Els objectes i les textures es tornen a carregar quan els seus fitxers canvien
+Objects and textures are no longer reloaded by themselves	Els objectes i les textures ja no es tornen a carregar sols
+Reload the map when its files change	Torna a carregar el mapa quan els seus fitxers canviïn
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Activat: el que un altre programa (l'editor d'OMSI 2, una eina) escriu als fitxers del mapa es llegeix sol, cada dos segons. Desactivat: el mapa es queda com està fins que triïs Torna a carregar des del disc
+Reload objects and textures when their files change	Torna a carregar objectes i textures quan els seus fitxers canviïn
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Activat: els objectes, carreteres i textures afegits o canviats a la carpeta de contingut o a la instal·lació apareixen sols al catàleg i a la vista. Desactivat: es llegeixen quan es torna a obrir el mapa
+Press on a road's free end	Prem sobre l'extrem lliure d'una carretera
+The fork's plate needs a content folder to be written into	La plataforma de la bifurcació necessita una carpeta de contingut on escriure's
+The road type could not be read	No s'ha pogut llegir el tipus de carretera
+The fork leaves the map: add tiles there first	La bifurcació surt del mapa: primer afegeix-hi tessel·les
+Fork	Bifurcació
+The branches could not be laid	No s'han pogut traçar les branques
+Fork made: draw on from the branches' ends with the Roads tool	Bifurcació feta: continua des dels extrems de les branques amb l'eina Carreteres
+The fork's plate could not be made	No s'ha pogut fer la plataforma de la bifurcació
+Fork Tool	Eina Bifurcació
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Activa-la i prem sobre l'extrem lliure d'una carretera: la carretera s'hi divideix en dues, en Y o amb una sortida, unides per una plataforma amb el seu propi asfalt, vorades i camins d'IA cap a les dues branques. Continua des dels extrems de les branques amb l'eina Carreteres
+Y	Y
+Both branches turn away, one each side	Les dues branques se separen, una a cada costat
+Exit right	Sortida a la dreta
+The road goes on straight; a slip road leaves it to the right	La carretera continua recta; una sortida se'n separa cap a la dreta
+Exit left	Sortida a l'esquerra
+The road goes on straight; a slip road leaves it to the left	La carretera continua recta; una sortida se'n separa cap a l'esquerra
+Angle between branches	Angle entre branques
+Branch length	Longitud de les branques
+Fork length	Longitud de la bifurcació
+From the road's end to where the branches start; auto: a taper of 1 in 4	De l'extrem de la carretera fins on comencen les branques; auto: una transició d'1 a 4
+Slip road of the chosen road type	Sortida del tipus de carretera triat
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	La sortida és del tipus triat a l'eina Carreteres (un ramal estret d'un sol sentit); desactivat, del mateix tipus que la carretera
+Click a tile first (Shift+click adds more)	Primer fes clic en una tessel·la (Maj+clic n'afegeix més)
+Export tiles as OBJ	Exporta les tessel·les com a OBJ
+nothing there has a model to export	allà no hi ha cap model per exportar
+still loading, left out	encara es carreguen, omesos
+Tiles chosen:	Tessel·les triades:
+Shift+click adds another. Right-click removes a tile from the map.	Maj+clic n'afegeix una altra. El clic dret elimina una tessel·la del mapa.
+Export objects and splines as OBJ…	Exporta objectes i splines com a OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Fes clic en una tessel·la; Maj+clic n'afegeix més. Escriu cada objecte, carretera i filera d'objectes d'aquestes tessel·les en un OBJ per al Blender.
+Chosen:	Triades:

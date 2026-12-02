@@ -3230,3 +3230,70 @@ Right footway texture	Textura de la acera derecha
 Left footway texture	Textura de la acera izquierda
 like the left one	como la izquierda
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Las rutas de los carriles van como en un mapa de conducción por la izquierda (una calle de sentido único conserva su sentido)
+Path rules on the selection	Reglas de trayectos en la selección
+Rules on many paths	Reglas en muchos trayectos
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Una regla puesta en los trayectos (carriles) elegidos de cada vía seleccionada en un solo paso: selecciona primero un tramo de vía (un recuadro, Ctrl + clic o la vía entera)
+Against the road	En contra de la vía
+By number	Por número
+The paths whose traffic goes from the road's start to its end	Los trayectos cuyo tráfico va del inicio de la vía a su final
+The paths whose traffic goes from the road's end to its start	Los trayectos cuyo tráfico va del final de la vía a su inicio
+paths:	trayectos:
+roads:	vías:
+Set on the paths	Poner en los trayectos
+In place of a rule of this kind already there	En lugar de una regla de este tipo que ya esté
+Remove it	Quitarla
+The rules of this kind taken off the paths	Las reglas de este tipo se quitan de los trayectos
+Remove all their rules	Quitar todas sus reglas
+Copy and paste	Copiar y pegar
+A path of the road shown first	Un trayecto de la vía mostrada primero
+Copy its rules	Copiar sus reglas
+That path has no rules	Ese trayecto no tiene reglas
+Paste on the paths	Pegar en los trayectos
+Presets	Preajustes
+Save the copied rules	Guardar las reglas copiadas
+Copy a path's rules and give them a name first	Copia primero las reglas de un trayecto y ponles un nombre
+Roads changed:	Vías cambiadas:
+Objects placed:	Objetos colocados:
+rows:	filas:
+Take turns side to side	Alternar a un lado y otro
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	La fila del otro lado empieza medio paso más allá: un objeto a cada lado por turnos, como suelen estar las farolas
+Objects to place:	Objetos a colocar:
+The map is reloaded when its files change on disk	El mapa se recarga cuando sus archivos cambian en el disco
+The map is no longer reloaded by itself: File > Reload from disk reads it in	El mapa ya no se recarga solo: Archivo > Recargar desde el disco lo lee
+Objects and textures are reloaded when their files change	Los objetos y las texturas se recargan cuando sus archivos cambian
+Objects and textures are no longer reloaded by themselves	Los objetos y las texturas ya no se recargan solos
+Reload the map when its files change	Recargar el mapa cuando cambien sus archivos
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Activado: lo que otro programa (el editor de OMSI 2, una herramienta) escribe en los archivos del mapa se lee solo, cada dos segundos. Desactivado: el mapa se queda como está hasta que elijas Recargar desde el disco
+Reload objects and textures when their files change	Recargar objetos y texturas cuando cambien sus archivos
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Activado: los objetos, carreteras y texturas añadidos o cambiados en la carpeta de contenido o en la instalación aparecen solos en el catálogo y en la vista. Desactivado: se leen al volver a abrir el mapa
+Press on a road's free end	Pulsa sobre el extremo libre de una carretera
+The fork's plate needs a content folder to be written into	La plataforma de la bifurcación necesita una carpeta de contenido donde escribirse
+The road type could not be read	No se pudo leer el tipo de carretera
+The fork leaves the map: add tiles there first	La bifurcación sale del mapa: añade primero casillas allí
+Fork	Bifurcación
+The branches could not be laid	No se pudieron trazar las ramas
+Fork made: draw on from the branches' ends with the Roads tool	Bifurcación hecha: continúa desde los extremos de las ramas con la herramienta Carreteras
+The fork's plate could not be made	No se pudo hacer la plataforma de la bifurcación
+Fork Tool	Herramienta Bifurcación
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Actívala y pulsa sobre el extremo libre de una carretera: la carretera se divide allí en dos, en Y o con una salida, unidas por una plataforma con su propio asfalto, bordillos y caminos de IA hacia ambas ramas. Continúa desde los extremos de las ramas con la herramienta Carreteras
+Y	Y
+Both branches turn away, one each side	Las dos ramas se separan, una a cada lado
+Exit right	Salida a la derecha
+The road goes on straight; a slip road leaves it to the right	La carretera sigue recta; una salida se separa hacia la derecha
+Exit left	Salida a la izquierda
+The road goes on straight; a slip road leaves it to the left	La carretera sigue recta; una salida se separa hacia la izquierda
+Angle between branches	Ángulo entre ramas
+Branch length	Longitud de las ramas
+Fork length	Longitud de la bifurcación
+From the road's end to where the branches start; auto: a taper of 1 in 4	Desde el extremo de la carretera hasta donde empiezan las ramas; auto: una transición de 1 a 4
+Slip road of the chosen road type	Salida del tipo de carretera elegido
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	La salida es del tipo elegido en la herramienta Carreteras (un ramal estrecho de un sentido); desactivado, del mismo tipo que la carretera
+Click a tile first (Shift+click adds more)	Primero haz clic en un tile (Mayús+clic añade más)
+Export tiles as OBJ	Exportar tiles como OBJ
+nothing there has a model to export	ahí no hay ningún modelo que exportar
+still loading, left out	aún se cargan, omitidos
+Tiles chosen:	Tiles elegidos:
+Shift+click adds another. Right-click removes a tile from the map.	Mayús+clic añade otro. El clic derecho quita un tile del mapa.
+Export objects and splines as OBJ…	Exportar objetos y splines como OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Haz clic en un tile; Mayús+clic añade más. Escribe cada objeto, carretera y fila de objetos de esos tiles en un OBJ para Blender.
+Chosen:	Elegidos:

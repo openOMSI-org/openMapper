@@ -112,6 +112,8 @@ pub enum Action {
     PbrForSpline(String),
     /// The selected roads' lanes made into AI paths of their own.
     DetachLanes,
+    /// Objects and splines of the tiles chosen with the Tiles tool, written as one OBJ.
+    ExportTiles,
     /// The Logic tool's AI paths drawn as rail lanes, from the openMapper spline made for it.
     RailPathType,
     /// The relief of the whole map taken away, roads and paths laid on the flat ground.
@@ -141,6 +143,8 @@ pub enum Action {
     FocusSelection,
     /// Star a catalogue entry or take its star away.
     ToggleFavourite(String),
+    /// The sets of path rules kept under a name, as they are now (saved in the preferences).
+    RulePresets(Vec<crate::path_rules::Preset>),
     /// A catalogue entry was chosen (for the recently used list).
     UsedAsset(String),
     /// The 3D view becomes the map's picture (`picture.jpg`).
@@ -184,6 +188,10 @@ pub enum Action {
     RestoreBackup(PathBuf),
     /// File > Reload from disk: the map read again from its files.
     ReloadFromDisk,
+    /// Read the open map in again by itself when its files change on disk (or not).
+    SetMapWatch(bool),
+    /// Read the catalogue and the models in again by themselves when their files change (or not).
+    SetContentWatch(bool),
     /// Open or close the Traffic and AI window.
     Traffic,
     /// Open or close the Satellite and terrain window.
@@ -273,6 +281,8 @@ pub struct UiState {
     /// The preferences' starred and recently used assets, for the catalogue.
     pub favourites: Vec<String>,
     pub recent_assets: Vec<String>,
+    /// The preferences' sets of path rules kept under a name.
+    pub rule_presets: Vec<crate::path_rules::Preset>,
     /// The selected object's file and whether its textures' PBR maps were made here.
     pub pbr_made: Option<(String, bool)>,
     /// The selected object's model, for its properties.
@@ -346,6 +356,7 @@ impl Default for UiState {
             versions_open: false,
             history_open: false,
             favourites: Vec::new(),
+            rule_presets: Vec::new(),
             recent_assets: Vec::new(),
             pbr_made: None,
             obj_info: None,
@@ -951,6 +962,14 @@ fn menu_bar(root: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, can_undo: bo
                 }
                 if menu_item(ui, Icon::Refresh, tr("Reload from disk", "Загрузить с диска"), "", ed.doc.as_ref().map(|d| !d.fresh).unwrap_or(false)) {
                     actions.push(Action::ReloadFromDisk);
+                }
+                let mut map_watch = !prefs.map_watch_off;
+                if check(ui, &mut map_watch, tr("Reload the map when its files change", "Перезагружать карту при изменении её файлов")).on_hover_text(tr("On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk", "Включено: то, что другая программа (редактор OMSI 2, утилита) записала в файлы карты, подгружается само каждые две секунды. Выключено: карта остаётся как есть, пока вы не выберете «Загрузить с диска»")).clicked() {
+                    actions.push(Action::SetMapWatch(map_watch));
+                }
+                let mut content_watch = !prefs.content_watch_off;
+                if check(ui, &mut content_watch, tr("Reload objects and textures when their files change", "Перезагружать объекты и текстуры при изменении их файлов")).on_hover_text(tr("On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again", "Включено: объекты, дороги и текстуры, добавленные или изменённые в папке контента или в установке, сами появляются в каталоге и на виде. Выключено: они читаются при следующем открытии карты")).clicked() {
+                    actions.push(Action::SetContentWatch(content_watch));
                 }
                 if menu_item(ui, Icon::Share, tr("Export map for sharing…", "Экспорт карты для обмена…"), "", true) {
                     actions.push(Action::Export);
@@ -1639,6 +1658,13 @@ fn tool_panel(
                 let added = ed.grow_map();
                 ed.toast(format!("{} {added}", tr("Tiles added:", "Тайлов добавлено:")));
             }
+            let marked = ed.tile_marks.len();
+            if ui.button(icons::labelled(Icon::UploadFile, tr("Export objects and splines as OBJ…", "Экспорт объектов и сплайнов в OBJ…"))).on_hover_text(tr("Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.", "Клик по тайлу, Shift+клик добавляет ещё. Все объекты, дороги и ряды объектов этих тайлов пишутся в один OBJ для Blender.")).clicked() {
+                actions.push(Action::ExportTiles);
+            }
+            if marked > 0 {
+                ui.label(RichText::new(format!("{} {marked}", tr("Chosen:", "Выбрано:"))).small().color(pal().text_dim));
+            }
             water_panel(ui, ed);
             crate::ui_geo::tiles_panel(ui, &mut st.geo);
         }
@@ -1853,6 +1879,7 @@ fn catalogue_of(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Libr
         check(ui, &mut ed.follow_ground, tr("Shape the ground under the road", "Подгонять землю под дорогу"));
         crate::ui_edit::road_options(ui, ed);
         crate::ui_edit::pocket_options(ui, ed);
+        crate::ui_edit::fork_options(ui, ed);
         check(ui, &mut ed.keep_drawing, tr("Go on drawing from the end of the road just built", "Продолжать рисовать с конца построенной дороги"));
         check(ui, &mut ed.snap_roads, tr("Join road ends, roads and junction pieces near the cursor", "Пристыковывать к концам дорог, дорогам и деталям перекрёстков у курсора"));
         ui.label(RichText::new(tr("Hold Ctrl while drawing to join nothing. Cables, fences and footpaths never join roads or junctions.", "Удерживайте Ctrl при рисовании, чтобы ничего не присоединять. Кабели, заборы и тропы никогда не присоединяются к дорогам и перекрёсткам.")).small().color(pal().text_dim));
@@ -2427,6 +2454,8 @@ fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Librar
     };
     if ed.selection().len() > 1 {
         crate::ui_edit::group_properties(ui, ed, lib, st.parent_lights.as_ref(), actions);
+        let presets = st.rule_presets.clone();
+        crate::ui_path_rules::section(ui, ed, lib, &presets, actions);
         let objects = ed.selection().iter().filter(|s| !matches!(s, Sel::Spline(..))).count();
         let splines = ed.selection().len() - objects;
         Frame::new().inner_margin(Margin::same(8)).show(ui, |ui| crate::ui_mesh::many_panel(ui, &mut st.keep_cutters, objects, splines, actions));
@@ -3171,6 +3200,8 @@ fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Librar
                 ed.set_spline_extra(k, id, a, b, mode);
             }
             crate::ui_edit::rules_section(ui, ed, sel);
+            let presets = st.rule_presets.clone();
+            crate::ui_path_rules::section(ui, ed, lib, &presets, actions);
             crate::ui_edit::rows_section(ui, ed, lib);
             crate::ui_edit::paint_along_section(ui, ed, lib);
             crate::ui_profile::profile_section(ui, ed, actions);

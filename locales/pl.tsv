@@ -3230,3 +3230,70 @@ Right footway texture	Tekstura prawego chodnika
 Left footway texture	Tekstura lewego chodnika
 like the left one	jak lewy
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Ścieżki pasów biegną tak, jak na mapie z ruchem lewostronnym (droga jednokierunkowa zachowuje kierunek)
+Path rules on the selection	Reguły ścieżek na zaznaczeniu
+Rules on many paths	Reguły na wielu ścieżkach
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Reguła nakładana na wybrane ścieżki (pasy) każdej zaznaczonej drogi w jednym kroku: najpierw zaznacz odcinek drogi (ramką, Ctrl + klik lub całą drogę)
+Against the road	Pod prąd drogi
+By number	Według numeru
+The paths whose traffic goes from the road's start to its end	Ścieżki, po których ruch idzie od początku drogi do jej końca
+The paths whose traffic goes from the road's end to its start	Ścieżki, po których ruch idzie od końca drogi do jej początku
+paths:	ścieżek:
+roads:	dróg:
+Set on the paths	Ustaw na ścieżkach
+In place of a rule of this kind already there	W miejsce istniejącej już reguły tego rodzaju
+Remove it	Usuń ją
+The rules of this kind taken off the paths	Reguły tego rodzaju są zdejmowane ze ścieżek
+Remove all their rules	Usuń wszystkie ich reguły
+Copy and paste	Kopiuj i wklej
+A path of the road shown first	Ścieżka drogi pokazanej jako pierwsza
+Copy its rules	Kopiuj jej reguły
+That path has no rules	Ta ścieżka nie ma reguł
+Paste on the paths	Wklej na ścieżki
+Presets	Zestawy
+Save the copied rules	Zapisz skopiowane reguły
+Copy a path's rules and give them a name first	Najpierw skopiuj reguły ścieżki i nadaj im nazwę
+Roads changed:	Zmienione drogi:
+Objects placed:	Umieszczono obiektów:
+rows:	rzędów:
+Take turns side to side	Na przemian po obu stronach
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Rząd po drugiej stronie zaczyna się pół kroku dalej: obiekty stoją na przemian po jednej i drugiej stronie, jak często stoją latarnie
+Objects to place:	Obiektów do umieszczenia:
+The map is reloaded when its files change on disk	Mapa jest wczytywana ponownie, gdy jej pliki na dysku się zmienią
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Mapa nie jest już wczytywana ponownie sama: Plik > Wczytaj ponownie z dysku ją wczyta
+Objects and textures are reloaded when their files change	Obiekty i tekstury są wczytywane ponownie, gdy ich pliki się zmienią
+Objects and textures are no longer reloaded by themselves	Obiekty i tekstury nie są już wczytywane ponownie same
+Reload the map when its files change	Wczytuj ponownie mapę, gdy zmienią się jej pliki
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Włączone: to, co inny program (edytor OMSI 2, narzędzie) zapisze w plikach mapy, jest wczytywane samo co dwie sekundy. Wyłączone: mapa zostaje taka, jaka jest, dopóki nie wybierzesz Wczytaj ponownie z dysku
+Reload objects and textures when their files change	Wczytuj ponownie obiekty i tekstury, gdy zmienią się ich pliki
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Włączone: obiekty, drogi i tekstury dodane lub zmienione w folderze zawartości lub w instalacji same pojawiają się w katalogu i w widoku. Wyłączone: są wczytywane przy następnym otwarciu mapy
+Press on a road's free end	Naciśnij na wolny koniec drogi
+The fork's plate needs a content folder to be written into	Płyta rozwidlenia potrzebuje folderu zawartości, do którego zostanie zapisana
+The road type could not be read	Nie udało się wczytać typu drogi
+The fork leaves the map: add tiles there first	Rozwidlenie wychodzi poza mapę: najpierw dodaj tam kafelki
+Fork	Rozwidlenie
+The branches could not be laid	Nie udało się ułożyć odgałęzień
+Fork made: draw on from the branches' ends with the Roads tool	Rozwidlenie gotowe: rysuj dalej od końców odgałęzień narzędziem Drogi
+The fork's plate could not be made	Nie udało się zrobić płyty rozwidlenia
+Fork Tool	Narzędzie Rozwidlenie
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Zaznacz i naciśnij na wolny koniec drogi: droga rozdzieli się tam na dwie, w kształcie Y lub ze zjazdem, połączone płytą z własnym asfaltem, krawężnikami i ścieżkami SI do obu odgałęzień. Rysuj dalej od końców odgałęzień narzędziem Drogi
+Y	Y
+Both branches turn away, one each side	Oba odgałęzienia skręcają, po jednym w każdą stronę
+Exit right	Zjazd w prawo
+The road goes on straight; a slip road leaves it to the right	Droga biegnie prosto; zjazd odchodzi od niej w prawo
+Exit left	Zjazd w lewo
+The road goes on straight; a slip road leaves it to the left	Droga biegnie prosto; zjazd odchodzi od niej w lewo
+Angle between branches	Kąt między odgałęzieniami
+Branch length	Długość odgałęzień
+Fork length	Długość rozwidlenia
+From the road's end to where the branches start; auto: a taper of 1 in 4	Od końca drogi do początku odgałęzień; auto: przejście 1 do 4
+Slip road of the chosen road type	Zjazd wybranego typu drogi
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Zjazd będzie typu wybranego w narzędziu Drogi (węższa jednokierunkowa łącznica); wyłączone: tego samego typu co droga
+Click a tile first (Shift+click adds more)	Najpierw kliknij kafelek (Shift+klik dodaje kolejne)
+Export tiles as OBJ	Eksport kafelków do OBJ
+nothing there has a model to export	nie ma tam modelu do eksportu
+still loading, left out	jeszcze się wczytują, pominięte
+Tiles chosen:	Wybrane kafelki:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+klik dodaje kolejny. Prawy klik usuwa kafelek z mapy.
+Export objects and splines as OBJ…	Eksport obiektów i splajnów do OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Kliknij kafelek, Shift+klik dodaje kolejne. Zapisuje każdy obiekt, drogę i rząd obiektów tych kafelków do jednego OBJ dla Blendera.
+Chosen:	Wybrane:

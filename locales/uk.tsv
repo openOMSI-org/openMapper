@@ -3228,3 +3228,70 @@ Right footway texture	Текстура правого тротуару
 Left footway texture	Текстура лівого тротуару
 like the left one	як у лівого
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Шляхи смуг ідуть так, як на карті з лівобічним рухом (одностороння дорога залишається як є)
+Path rules on the selection	Правила шляхів на виділенні
+Rules on many paths	Правила на багатьох шляхах
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Правило ставиться на вибрані шляхи (смуги) всіх виділених доріг за один крок: спершу виділіть ділянку дороги (рамкою, Ctrl + клік або всю дорогу)
+Against the road	Проти напрямку дороги
+By number	За номером
+The paths whose traffic goes from the road's start to its end	Шляхи, рух якими йде від початку дороги до її кінця
+The paths whose traffic goes from the road's end to its start	Шляхи, рух якими йде від кінця дороги до її початку
+paths:	шляхів:
+roads:	доріг:
+Set on the paths	Поставити на шляхи
+In place of a rule of this kind already there	Замість уже наявного правила цього виду
+Remove it	Прибрати його
+The rules of this kind taken off the paths	Правила цього виду знімаються зі шляхів
+Remove all their rules	Прибрати всі їхні правила
+Copy and paste	Копіювати і вставити
+A path of the road shown first	Шлях дороги, показаної першою
+Copy its rules	Копіювати його правила
+That path has no rules	Цей шлях не має правил
+Paste on the paths	Вставити на шляхи
+Presets	Набори
+Save the copied rules	Зберегти скопійовані
+Copy a path's rules and give them a name first	Спершу скопіюйте правила шляху і дайте їм назву
+Roads changed:	Змінено доріг:
+Objects placed:	Розставлено об'єктів:
+rows:	рядів:
+Take turns side to side	По черзі зліва і справа
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Ряд на іншому боці починається на пів кроку далі: об'єкти стоять по черзі то з одного, то з іншого боку, як часто стоять ліхтарі
+Objects to place:	Буде розставлено об'єктів:
+The map is reloaded when its files change on disk	Карта перезавантажується, коли її файли на диску змінюються
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Карта більше не перезавантажується сама: Файл > Завантажити з диска підвантажить її
+Objects and textures are reloaded when their files change	Об'єкти й текстури перезавантажуються, коли їхні файли змінюються
+Objects and textures are no longer reloaded by themselves	Об'єкти й текстури більше не перезавантажуються самі
+Reload the map when its files change	Перезавантажувати карту при зміні її файлів
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Увімкнено: те, що інша програма (редактор OMSI 2, утиліта) записала у файли карти, підвантажується саме кожні дві секунди. Вимкнено: карта лишається як є, доки ви не виберете «Завантажити з диска»
+Reload objects and textures when their files change	Перезавантажувати об'єкти й текстури при зміні їхніх файлів
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Увімкнено: об'єкти, дороги й текстури, додані або змінені в теці контенту чи в установці, самі з'являються в каталозі й на виді. Вимкнено: вони читаються під час наступного відкриття карти
+Press on a road's free end	Натисніть на вільний кінець дороги
+The fork's plate needs a content folder to be written into	Майданчику розвилки потрібна тека контенту, куди його записати
+The road type could not be read	Не вдалося прочитати тип дороги
+The fork leaves the map: add tiles there first	Розвилка виходить за карту: спершу додайте там тайли
+Fork	Розвилка
+The branches could not be laid	Не вдалося прокласти гілки
+Fork made: draw on from the branches' ends with the Roads tool	Розвилку зроблено: продовжуйте дороги від кінців гілок інструментом «Дороги»
+The fork's plate could not be made	Не вдалося зробити майданчик розвилки
+Fork Tool	Інструмент «Розвилка»
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Увімкніть і натисніть на вільний кінець дороги: дорога там розділиться на дві, літерою Y або зі з'їздом, з'єднані майданчиком із власним асфальтом, бордюрами та шляхами ШІ в обидві гілки. Продовжуйте дороги від кінців гілок інструментом «Дороги»
+Y	Y
+Both branches turn away, one each side	Обидві гілки відходять убік, по одній з кожного боку
+Exit right	З'їзд праворуч
+The road goes on straight; a slip road leaves it to the right	Дорога йде прямо; з'їзд відходить від неї праворуч
+Exit left	З'їзд ліворуч
+The road goes on straight; a slip road leaves it to the left	Дорога йде прямо; з'їзд відходить від неї ліворуч
+Angle between branches	Кут між гілками
+Branch length	Довжина гілок
+Fork length	Довжина розвилки
+From the road's end to where the branches start; auto: a taper of 1 in 4	Від кінця дороги до початку гілок; авто: перехід 1 до 4
+Slip road of the chosen road type	З'їзд вибраного типу дороги
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	З'їзд буде вибраного в інструменті «Дороги» типу (вужчий односторонній); вимкнено — того самого типу, що дорога
+Click a tile first (Shift+click adds more)	Спершу клацніть тайл (Shift+клац додає ще)
+Export tiles as OBJ	Експорт тайлів в OBJ
+nothing there has a model to export	там немає моделі для експорту
+still loading, left out	ще завантажуються, пропущені
+Tiles chosen:	Тайлів вибрано:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+клац додає ще один. Правий клац прибирає тайл з карти.
+Export objects and splines as OBJ…	Експорт об'єктів і сплайнів в OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Клацніть тайл, Shift+клац додає ще. Усі об'єкти, дороги й ряди об'єктів цих тайлів записуються в один OBJ для Blender.
+Chosen:	Вибрано:

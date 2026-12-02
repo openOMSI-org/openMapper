@@ -5,7 +5,7 @@
 
 use std::path::{Path, PathBuf};
 
-use glam::{DVec3, Vec2, Vec3};
+use glam::{DVec2, DVec3, Vec2, Vec3};
 use openmapper_mesh::edit::{self, Delete, MergeAt, SelectMode, Selection};
 use openmapper_mesh::{Material, Mesh};
 use winit::keyboard::KeyCode;
@@ -604,8 +604,109 @@ impl App {
                 }
             }
         }
-        if waiting > 0 && scene.objects.is_empty() {
-            anyhow::bail!("{}", tr("the models are still loading: try again in a moment", "модели ещё загружаются: попробуйте через мгновение"));
+        self.write_scene(scene, textures, waiting, format, path)
+    }
+
+    /// Every object, road and row of objects on the tiles chosen with the Tiles tool, as one OBJ.
+    pub(super) fn export_tiles(&mut self) -> anyhow::Result<()> {
+        use openmapper_mesh::export::{ExportObject, Format, Scene};
+        let mut keys = self.ed.tile_marks.clone();
+        keys.retain(|k| self.ed.doc.as_ref().map(|d| d.tiles.contains_key(k)).unwrap_or(false));
+        if keys.is_empty() {
+            anyhow::bail!("{}", tr("Click a tile first (Shift+click adds more)", "Сначала кликните тайл (Shift+клик добавляет ещё)"));
+        }
+        let stem = if keys.len() == 1 { format!("tile_{}_{}", keys[0].0, keys[0].1) } else { "tiles".into() };
+        let Some(path) = rfd::FileDialog::new().set_title(tr("Export tiles as OBJ", "Экспорт тайлов в OBJ")).set_file_name(format!("{stem}.obj")).add_filter("OBJ", &["obj"]).save_file() else { return Ok(()) };
+        let path = if path.extension().is_none() {
+            let mut p = path;
+            p.set_extension("obj");
+            p
+        } else {
+            path
+        };
+        let (Some(doc), Some(assets)) = (self.ed.doc.as_ref(), self.assets.as_mut()) else { return Ok(()) };
+        let mut centre = DVec2::ZERO;
+        for k in &keys {
+            centre += tile_origin(*k) + DVec2::splat(crate::doc::tile_size() * 0.5);
+        }
+        centre /= keys.len() as f64;
+        let origin = DVec3::new(centre.x, centre.y, doc.ground(centre));
+        let mut scene = Scene::default();
+        let mut textures: std::collections::HashMap<String, PathBuf> = std::collections::HashMap::new();
+        let mut waiting = 0;
+        let rows = crate::place::row_index(doc);
+        let stem_of = |file: &str, end: &str| file.rsplit(['\\', '/']).next().unwrap_or("object").trim_end_matches(end).to_string();
+        for k in &keys {
+            let Some(tile) = doc.tiles.get(k) else { continue };
+            let org = tile_origin(*k);
+            for o in &tile.tile.objects {
+                let Some(model) = assets.object(&o.file) else {
+                    waiting += 1;
+                    continue;
+                };
+                let world = doc.object_world(*k, o, model.abs_height);
+                let place = editable::placement(world - origin, o.rot).as_mat4();
+                for part in &model.parts {
+                    let mesh = mesh_of(&part.mesh, &part.materials, &mut scene.materials, &mut textures);
+                    scene.objects.push(ExportObject { name: format!("{}_{}", stem_of(&o.file, ".sco"), o.id), mesh, transform: place });
+                }
+            }
+            for sp in tile.tile.splines.iter().filter(|s| !s.deleted) {
+                let Some(model) = assets.spline(&sp.file) else {
+                    waiting += 1;
+                    continue;
+                };
+                let Some(md) = crate::render::build_spline(&model, sp, org) else { continue };
+                let mut mesh = mesh_of(&md, &model.materials, &mut scene.materials, &mut textures);
+                mesh.transform(glam::Mat4::from_translation(Vec3::new((org.x - origin.x) as f32, (org.y - origin.y) as f32, -origin.z as f32)));
+                scene.objects.push(ExportObject { name: format!("{}_{}", stem_of(&sp.file, ".sli"), sp.id), mesh, transform: glam::Mat4::IDENTITY });
+            }
+            let mut parents: std::collections::HashMap<i64, (crate::place::Pose, std::sync::Arc<crate::assets::ObjectModel>)> = std::collections::HashMap::new();
+            for o in &tile.tile.objects {
+                let Some(model) = assets.object(&o.file) else { continue };
+                let world = doc.object_world(*k, o, model.abs_height);
+                parents.insert(o.id, (crate::place::Pose::of_object(world, o.rot), model));
+            }
+            for a in &tile.tile.spline_attachments {
+                let Some(model) = assets.object(&a.file) else {
+                    waiting += 1;
+                    continue;
+                };
+                let copies = crate::place::row_objects(a, &tile.tile.splines, org, &rows);
+                let first = copies.iter().map(|o| o.index).min();
+                for ro in &copies {
+                    if a.repeater.is_none() && Some(ro.index) == first {
+                        parents.entry(a.id).or_insert((ro.pose, model.clone()));
+                    }
+                    for part in &model.parts {
+                        let mesh = mesh_of(&part.mesh, &part.materials, &mut scene.materials, &mut textures);
+                        scene.objects.push(ExportObject { name: format!("{}_{}_{}", stem_of(&a.file, ".sco"), a.id, ro.index), mesh, transform: ro.pose.matrix_from(origin) });
+                    }
+                }
+            }
+            for o in &tile.tile.attach_objects {
+                let Some(model) = assets.object(&o.file) else {
+                    waiting += 1;
+                    continue;
+                };
+                let Some((parent, pmodel)) = o.parent_id.and_then(|p| parents.get(&p)).cloned() else { continue };
+                let attach = pmodel.attachments.get(o.attach_index).copied().unwrap_or(glam::Mat4::IDENTITY);
+                let pose = parent.attached(&attach, omsi_geometry::map_rotation(o.rot));
+                parents.insert(o.id, (pose, model.clone()));
+                for part in &model.parts {
+                    let mesh = mesh_of(&part.mesh, &part.materials, &mut scene.materials, &mut textures);
+                    scene.objects.push(ExportObject { name: format!("{}_{}", stem_of(&o.file, ".sco"), o.id), mesh, transform: pose.matrix_from(origin) });
+                }
+            }
+        }
+        self.write_scene(scene, textures, waiting, Format::Obj, path)
+    }
+
+    /// Write a gathered scene. Pictures that are not PNG or JPEG become PNG when the format needs it.
+    fn write_scene(&mut self, mut scene: openmapper_mesh::export::Scene, mut textures: std::collections::HashMap<String, PathBuf>, waiting: usize, format: openmapper_mesh::export::Format, path: PathBuf) -> anyhow::Result<()> {
+        use openmapper_mesh::export::Format;
+        if scene.objects.is_empty() {
+            anyhow::bail!("{}", if waiting > 0 { tr("the models are still loading: try again in a moment", "модели ещё загружаются: попробуйте через мгновение") } else { tr("nothing there has a model to export", "там нечего экспортировать") });
         }
         // (glTF, USD and 3MF take only PNG and JPEG: the others go in as PNG)
         let needs_png = matches!(format, Format::Gltf | Format::Glb | Format::Usda | Format::ThreeMf);
@@ -629,7 +730,8 @@ impl App {
         }
         let written = openmapper_mesh::export::export(&scene, format, &path, &|name| textures.get(name).cloned())?;
         let _ = std::fs::remove_dir_all(&tmp);
-        self.ed.toast(format!("{} {} ({} {})", tr("Exported:", "Экспортировано:"), path.display(), written.len(), tr("files", "файлов")));
+        let note = if waiting > 0 { format!(" ({} {})", waiting, tr("still loading, left out", "ещё загружаются, пропущены")) } else { String::new() };
+        self.ed.toast(format!("{} {} ({} {}){note}", tr("Exported:", "Экспортировано:"), path.display(), written.len(), tr("files", "файлов")));
         Ok(())
     }
 

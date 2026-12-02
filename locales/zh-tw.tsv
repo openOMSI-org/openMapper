@@ -3226,3 +3226,70 @@ Right footway texture	右側行人路材質
 Left footway texture	左側行人路材質
 like the left one	與左側相同
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	行車線路徑依靠左行駛地圖的方向走(單向道路維持原方向)
+Path rules on the selection	所選內容的路徑規則
+Rules on many paths	多條路徑的規則
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	一步為每條選取道路的所選路徑（行車線）設定規則：請先選取一段道路（框選、Ctrl + 點擊或整條道路）
+Against the road	逆道路方向
+By number	依編號
+The paths whose traffic goes from the road's start to its end	交通從道路起點駛向終點的路徑
+The paths whose traffic goes from the road's end to its start	交通從道路終點駛向起點的路徑
+paths:	路徑：
+roads:	道路：
+Set on the paths	設定到路徑
+In place of a rule of this kind already there	取代已有的同類規則
+Remove it	移除
+The rules of this kind taken off the paths	從路徑上移除此類規則
+Remove all their rules	移除它們的所有規則
+Copy and paste	複製與貼上
+A path of the road shown first	最先顯示的道路的一條路徑
+Copy its rules	複製它的規則
+That path has no rules	該路徑沒有規則
+Paste on the paths	貼上到路徑
+Presets	預設集
+Save the copied rules	儲存複製的規則
+Copy a path's rules and give them a name first	請先複製一條路徑的規則並為其命名
+Roads changed:	已變更的道路：
+Objects placed:	已放置物件：
+rows:	排：
+Take turns side to side	兩側交錯
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	另一側的那排往後錯開半個間距：物件左右輪流各放一個，就像路燈常見的排法
+Objects to place:	將放置的物件：
+The map is reloaded when its files change on disk	地圖的檔案在磁碟上變更時會重新載入地圖
+The map is no longer reloaded by itself: File > Reload from disk reads it in	地圖不再自動重新載入：檔案 > 從磁碟重新載入 可讀入
+Objects and textures are reloaded when their files change	物件與材質的檔案變更時會重新載入
+Objects and textures are no longer reloaded by themselves	物件與材質不再自動重新載入
+Reload the map when its files change	檔案變更時重新載入地圖
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	開啟：其他程式（OMSI 2 的編輯器、工具）寫入地圖檔案的內容，每兩秒自動讀入。關閉：在您選擇「從磁碟重新載入」之前，地圖保持不變
+Reload objects and textures when their files change	檔案變更時重新載入物件與材質
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	開啟：在內容資料夾或安裝目錄中新增或變更的物件、道路與材質，會自動出現在目錄與檢視中。關閉：下次開啟地圖時才讀入
+Press on a road's free end	按下道路的空閒端點
+The fork's plate needs a content folder to be written into	分岔的路面板需要可寫入的內容資料夾
+The road type could not be read	無法讀取道路類型
+The fork leaves the map: add tiles there first	分岔超出地圖：請先在那裡新增圖塊
+Fork	分岔
+The branches could not be laid	無法鋪設分支
+Fork made: draw on from the branches' ends with the Roads tool	已建立分岔：用道路工具從分支端點繼續繪製
+The fork's plate could not be made	無法建立分岔的路面板
+Fork Tool	分岔工具
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	勾選後按下道路的空閒端點：道路會在該處分成兩條，呈 Y 字形或帶出口匝道，由一塊有自己的柏油、路緣石及通往兩條分支的 AI 路徑的路面板相連。用道路工具從分支端點繼續繪製
+Y	Y
+Both branches turn away, one each side	兩條分支向兩側分開，每側一條
+Exit right	右側出口
+The road goes on straight; a slip road leaves it to the right	道路直行；出口匝道向右分出
+Exit left	左側出口
+The road goes on straight; a slip road leaves it to the left	道路直行；出口匝道向左分出
+Angle between branches	分支間的角度
+Branch length	分支長度
+Fork length	分岔長度
+From the road's end to where the branches start; auto: a taper of 1 in 4	從道路端點到分支起點；自動：1 比 4 的漸變段
+Slip road of the chosen road type	出口匝道使用所選道路類型
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	出口匝道會使用道路工具中所選的類型（較窄的單向匝道）；關閉時與原道路相同
+Click a tile first (Shift+click adds more)	請先點選一個圖塊（按住 Shift 再點可多選）
+Export tiles as OBJ	將圖塊匯出為 OBJ
+nothing there has a model to export	這裡沒有可匯出的模型
+still loading, left out	仍在載入，已略過
+Tiles chosen:	已選圖塊：
+Shift+click adds another. Right-click removes a tile from the map.	按住 Shift 再點可再加一個。右鍵點擊可從地圖移除圖塊。
+Export objects and splines as OBJ…	將物件與Spline匯出為 OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	點選一個圖塊，按住 Shift 再點可多選。把這些圖塊上的每個物件、道路與沿路物件列寫進一個 OBJ，供 Blender 使用。
+Chosen:	已選：

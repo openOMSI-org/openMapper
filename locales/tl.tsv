@@ -3230,3 +3230,70 @@ Right footway texture	Texture ng kanang bangketa
 Left footway texture	Texture ng kaliwang bangketa
 like the left one	tulad ng kaliwa
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Ang mga daan ng linya ay tumatakbo tulad ng sa mapa na kaliwa ang takbo (ang isang-daang kalsada ay nananatili sa direksyon nito)
+Path rules on the selection	Mga patakaran ng daan sa napili
+Rules on many paths	Mga patakaran sa maraming daan
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Isang patakaran na inilalagay sa mga napiling daan (linya) ng bawat napiling kalsada sa isang hakbang: pumili muna ng bahagi ng kalsada (isang kahon, Ctrl + click, o ang buong kalsada)
+Against the road	Salungat sa kalsada
+By number	Ayon sa numero
+The paths whose traffic goes from the road's start to its end	Ang mga daan na ang trapiko ay mula sa simula ng kalsada hanggang sa dulo nito
+The paths whose traffic goes from the road's end to its start	Ang mga daan na ang trapiko ay mula sa dulo ng kalsada hanggang sa simula nito
+paths:	mga daan:
+roads:	mga kalsada:
+Set on the paths	Ilagay sa mga daan
+In place of a rule of this kind already there	Kapalit ng patakarang ganitong uri na naroon na
+Remove it	Alisin ito
+The rules of this kind taken off the paths	Inaalis sa mga daan ang mga patakarang ganitong uri
+Remove all their rules	Alisin ang lahat ng patakaran nila
+Copy and paste	Kopyahin at i-paste
+A path of the road shown first	Isang daan ng kalsadang unang ipinapakita
+Copy its rules	Kopyahin ang mga patakaran nito
+That path has no rules	Walang patakaran ang daang iyon
+Paste on the paths	I-paste sa mga daan
+Presets	Mga preset
+Save the copied rules	I-save ang mga kinopyang patakaran
+Copy a path's rules and give them a name first	Kopyahin muna ang mga patakaran ng isang daan at bigyan ng pangalan
+Roads changed:	Mga kalsadang binago:
+Objects placed:	Mga object na nailagay:
+rows:	hanay:
+Take turns side to side	Salitan sa magkabilang gilid
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Ang hanay sa kabilang gilid ay nagsisimula nang kalahating hakbang pa: tig-isang object sa bawat gilid nang salitan, gaya ng karaniwang ayos ng mga ilaw sa kalye
+Objects to place:	Mga object na ilalagay:
+The map is reloaded when its files change on disk	Nire-reload ang mapa kapag nagbago ang mga file nito sa disk
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Hindi na kusang nire-reload ang mapa: binabasa ito ng File > I-reload mula sa disk
+Objects and textures are reloaded when their files change	Nire-reload ang mga object at texture kapag nagbago ang mga file nila
+Objects and textures are no longer reloaded by themselves	Hindi na kusang nire-reload ang mga object at texture
+Reload the map when its files change	I-reload ang mapa kapag nagbago ang mga file nito
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Naka-on: ang isinusulat ng ibang program (editor ng OMSI 2, isang tool) sa mga file ng mapa ay kusang binabasa tuwing dalawang segundo. Naka-off: nananatili ang mapa hangga't hindi mo pinipili ang I-reload mula sa disk
+Reload objects and textures when their files change	I-reload ang mga object at texture kapag nagbago ang mga file nila
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Naka-on: ang mga object, kalsada at texture na idinagdag o binago sa content folder o sa installation ay kusang lumilitaw sa catalogue at sa view. Naka-off: binabasa sila kapag binuksan muli ang mapa
+Press on a road's free end	Pindutin ang malayang dulo ng kalsada
+The fork's plate needs a content folder to be written into	Kailangan ng plato ng sangandaan ng content folder na pagsusulatan
+The road type could not be read	Hindi mabasa ang uri ng kalsada
+The fork leaves the map: add tiles there first	Lumalabas sa mapa ang sangandaan: magdagdag muna ng tile doon
+Fork	Sangandaan
+The branches could not be laid	Hindi mailatag ang mga sanga
+Fork made: draw on from the branches' ends with the Roads tool	Nagawa ang sangandaan: ituloy mula sa mga dulo ng sanga gamit ang tool na Mga kalsada
+The fork's plate could not be made	Hindi magawa ang plato ng sangandaan
+Fork Tool	Tool na Sangandaan
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Lagyan ng tsek, saka pindutin ang malayang dulo ng kalsada: doon nahahati sa dalawa ang kalsada, hugis Y o may labasan, pinagdugtong ng platong may sariling aspalto, gilid at mga AI path papunta sa dalawang sanga. Ituloy mula sa mga dulo ng sanga gamit ang tool na Mga kalsada
+Y	Y
+Both branches turn away, one each side	Lumilihis ang dalawang sanga, isa sa bawat gilid
+Exit right	Labasan sa kanan
+The road goes on straight; a slip road leaves it to the right	Diretso ang kalsada; may labasang humihiwalay pakanan
+Exit left	Labasan sa kaliwa
+The road goes on straight; a slip road leaves it to the left	Diretso ang kalsada; may labasang humihiwalay pakaliwa
+Angle between branches	Anggulo sa pagitan ng mga sanga
+Branch length	Haba ng mga sanga
+Fork length	Haba ng sangandaan
+From the road's end to where the branches start; auto: a taper of 1 in 4	Mula sa dulo ng kalsada hanggang sa simula ng mga sanga; auto: paglipat na 1 sa 4
+Slip road of the chosen road type	Labasang may napiling uri ng kalsada
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Ang labasan ay may uring pinili sa tool na Mga kalsada (mas makitid na one-way na ramp); kapag naka-off, kapareho ng kalsada
+Click a tile first (Shift+click adds more)	I-click muna ang isang tile (Shift+click para magdagdag)
+Export tiles as OBJ	I-export ang mga tile bilang OBJ
+nothing there has a model to export	walang model doon na mae-export
+still loading, left out	nilo-load pa, hindi kasama
+Tiles chosen:	Mga napiling tile:
+Shift+click adds another. Right-click removes a tile from the map.	Ang Shift+click ay nagdadagdag pa. Ang right-click ay nag-aalis ng tile sa mapa.
+Export objects and splines as OBJ…	I-export ang mga object at spline bilang OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	I-click ang isang tile, Shift+click para magdagdag. Isinusulat ang bawat object, kalsada, at hanay ng object sa mga tile na iyon sa isang OBJ para sa Blender.
+Chosen:	Napili:

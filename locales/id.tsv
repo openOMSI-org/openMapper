@@ -3230,3 +3230,70 @@ Right footway texture	Tekstur trotoar kanan
 Left footway texture	Tekstur trotoar kiri
 like the left one	seperti yang kiri
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Jalur lajur berjalan seperti pada peta lalu lintas jalur kiri (jalan satu arah tetap pada arahnya)
+Path rules on the selection	Aturan jalur pada pilihan
+Rules on many paths	Aturan pada banyak jalur
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Satu aturan dipasang pada jalur (lajur) terpilih dari setiap jalan yang dipilih dalam satu langkah: pilih dulu satu ruas jalan (kotak, Ctrl + klik, atau seluruh jalan)
+Against the road	Berlawanan arah jalan
+By number	Menurut nomor
+The paths whose traffic goes from the road's start to its end	Jalur yang lalu lintasnya berjalan dari awal jalan ke ujungnya
+The paths whose traffic goes from the road's end to its start	Jalur yang lalu lintasnya berjalan dari ujung jalan ke awalnya
+paths:	jalur:
+roads:	jalan:
+Set on the paths	Pasang pada jalur
+In place of a rule of this kind already there	Menggantikan aturan jenis ini yang sudah ada
+Remove it	Hapus
+The rules of this kind taken off the paths	Aturan jenis ini dilepas dari jalur
+Remove all their rules	Hapus semua aturannya
+Copy and paste	Salin dan tempel
+A path of the road shown first	Jalur dari jalan yang ditampilkan pertama
+Copy its rules	Salin aturannya
+That path has no rules	Jalur itu tidak punya aturan
+Paste on the paths	Tempel pada jalur
+Presets	Preset
+Save the copied rules	Simpan aturan yang disalin
+Copy a path's rules and give them a name first	Salin dulu aturan suatu jalur dan beri nama
+Roads changed:	Jalan yang diubah:
+Objects placed:	Objek ditempatkan:
+rows:	deretan:
+Take turns side to side	Bergantian sisi ke sisi
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Deretan di sisi lain dimulai setengah langkah lebih jauh: satu objek di tiap sisi bergantian, seperti lampu jalan yang sering dipasang
+Objects to place:	Objek yang akan ditempatkan:
+The map is reloaded when its files change on disk	Peta dimuat ulang saat berkasnya berubah di disk
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Peta tidak lagi dimuat ulang sendiri: File > Muat ulang dari disk membacanya
+Objects and textures are reloaded when their files change	Objek dan tekstur dimuat ulang saat berkasnya berubah
+Objects and textures are no longer reloaded by themselves	Objek dan tekstur tidak lagi dimuat ulang sendiri
+Reload the map when its files change	Muat ulang peta saat berkasnya berubah
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Aktif: apa yang ditulis program lain (editor OMSI 2, sebuah alat) ke berkas peta dibaca sendiri setiap dua detik. Nonaktif: peta tetap seperti adanya sampai Anda memilih Muat ulang dari disk
+Reload objects and textures when their files change	Muat ulang objek dan tekstur saat berkasnya berubah
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Aktif: objek, jalan, dan tekstur yang ditambahkan atau diubah di folder konten atau instalasi muncul sendiri di katalog dan tampilan. Nonaktif: dibaca saat peta dibuka lagi
+Press on a road's free end	Tekan ujung bebas sebuah jalan
+The fork's plate needs a content folder to be written into	Pelat percabangan butuh folder konten untuk ditulis
+The road type could not be read	Jenis jalan tidak dapat dibaca
+The fork leaves the map: add tiles there first	Percabangan keluar dari peta: tambahkan tile di sana dulu
+Fork	Percabangan
+The branches could not be laid	Cabang tidak dapat dipasang
+Fork made: draw on from the branches' ends with the Roads tool	Percabangan dibuat: lanjutkan dari ujung cabang dengan alat Jalan
+The fork's plate could not be made	Pelat percabangan tidak dapat dibuat
+Fork Tool	Alat Percabangan
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Centang, lalu tekan ujung bebas sebuah jalan: jalan terbelah dua di sana, berbentuk Y atau dengan jalur keluar, disambung pelat dengan aspal, kerb, dan jalur AI sendiri ke kedua cabang. Lanjutkan dari ujung cabang dengan alat Jalan
+Y	Y
+Both branches turn away, one each side	Kedua cabang berbelok, satu di tiap sisi
+Exit right	Keluar kanan
+The road goes on straight; a slip road leaves it to the right	Jalan terus lurus; jalur keluar memisah ke kanan
+Exit left	Keluar kiri
+The road goes on straight; a slip road leaves it to the left	Jalan terus lurus; jalur keluar memisah ke kiri
+Angle between branches	Sudut antar cabang
+Branch length	Panjang cabang
+Fork length	Panjang percabangan
+From the road's end to where the branches start; auto: a taper of 1 in 4	Dari ujung jalan sampai awal cabang; otomatis: transisi 1 banding 4
+Slip road of the chosen road type	Jalur keluar dengan jenis jalan terpilih
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Jalur keluar memakai jenis yang dipilih di alat Jalan (ramp satu arah yang lebih sempit); mati: jenis jalan itu sendiri
+Click a tile first (Shift+click adds more)	Klik sebuah tile dulu (Shift+klik menambah lagi)
+Export tiles as OBJ	Ekspor tile sebagai OBJ
+nothing there has a model to export	tidak ada model di sana untuk diekspor
+still loading, left out	masih dimuat, dilewati
+Tiles chosen:	Tile yang dipilih:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+klik menambah satu lagi. Klik kanan menghapus tile dari peta.
+Export objects and splines as OBJ…	Ekspor objek dan spline sebagai OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Klik sebuah tile, Shift+klik untuk menambah. Menulis setiap objek, jalan, dan baris objek pada tile itu ke dalam satu OBJ untuk Blender.
+Chosen:	Dipilih:

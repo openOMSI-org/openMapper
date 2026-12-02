@@ -3230,3 +3230,70 @@ Right footway texture	오른쪽 인도 텍스처
 Left footway texture	왼쪽 인도 텍스처
 like the left one	왼쪽과 같게
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	차선 경로가 좌측통행 지도처럼 진행합니다(일방통행 도로는 방향 유지)
+Path rules on the selection	선택 영역의 경로 규칙
+Rules on many paths	여러 경로의 규칙
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	선택한 모든 도로의 고른 경로(차선)에 한 번에 규칙을 넣습니다. 먼저 도로 구간을 선택하세요(상자, Ctrl + 클릭 또는 도로 전체)
+Against the road	도로 방향의 반대
+By number	번호로
+The paths whose traffic goes from the road's start to its end	교통이 도로의 시작에서 끝으로 가는 경로
+The paths whose traffic goes from the road's end to its start	교통이 도로의 끝에서 시작으로 가는 경로
+paths:	경로:
+roads:	도로:
+Set on the paths	경로에 설정
+In place of a rule of this kind already there	이미 있는 같은 종류의 규칙 대신
+Remove it	제거
+The rules of this kind taken off the paths	이 종류의 규칙을 경로에서 뺍니다
+Remove all their rules	그 규칙 모두 제거
+Copy and paste	복사 및 붙여넣기
+A path of the road shown first	처음 표시된 도로의 경로
+Copy its rules	그 규칙 복사
+That path has no rules	그 경로에는 규칙이 없습니다
+Paste on the paths	경로에 붙여넣기
+Presets	프리셋
+Save the copied rules	복사한 규칙 저장
+Copy a path's rules and give them a name first	먼저 경로의 규칙을 복사하고 이름을 붙이세요
+Roads changed:	변경된 도로:
+Objects placed:	배치한 오브젝트:
+rows:	줄:
+Take turns side to side	좌우 번갈아
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	반대쪽 줄이 반 칸 뒤에서 시작합니다: 가로등이 흔히 서 있는 것처럼 양쪽에 하나씩 번갈아 놓입니다
+Objects to place:	배치할 오브젝트:
+The map is reloaded when its files change on disk	디스크의 파일이 바뀌면 맵을 다시 불러옵니다
+The map is no longer reloaded by itself: File > Reload from disk reads it in	맵을 더 이상 자동으로 다시 불러오지 않습니다: 파일 > 디스크에서 다시 불러오기로 읽을 수 있습니다
+Objects and textures are reloaded when their files change	파일이 바뀌면 오브젝트와 텍스처를 다시 불러옵니다
+Objects and textures are no longer reloaded by themselves	오브젝트와 텍스처를 더 이상 자동으로 다시 불러오지 않습니다
+Reload the map when its files change	파일이 바뀌면 맵 다시 불러오기
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	켜기: 다른 프로그램(OMSI 2 에디터, 도구)이 맵 파일에 쓴 내용을 2초마다 자동으로 읽어 옵니다. 끄기: 디스크에서 다시 불러오기를 고를 때까지 맵이 그대로 있습니다
+Reload objects and textures when their files change	파일이 바뀌면 오브젝트와 텍스처 다시 불러오기
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	켜기: 콘텐츠 폴더나 설치 폴더에 추가되거나 바뀐 오브젝트, 도로, 텍스처가 카탈로그와 화면에 자동으로 나타납니다. 끄기: 맵을 다시 열 때 읽습니다
+Press on a road's free end	도로의 빈 끝을 누르세요
+The fork's plate needs a content folder to be written into	분기 판을 쓸 콘텐츠 폴더가 필요합니다
+The road type could not be read	도로 종류를 읽을 수 없습니다
+The fork leaves the map: add tiles there first	분기가 맵 밖으로 나갑니다: 먼저 그곳에 타일을 추가하세요
+Fork	분기
+The branches could not be laid	가지 도로를 놓을 수 없습니다
+Fork made: draw on from the branches' ends with the Roads tool	분기를 만들었습니다: 도로 도구로 가지 도로 끝에서 이어 그리세요
+The fork's plate could not be made	분기 판을 만들 수 없습니다
+Fork Tool	분기 도구
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	체크한 뒤 도로의 빈 끝을 누르면, 그곳에서 도로가 Y자나 나들목 모양으로 둘로 나뉘고, 자체 아스팔트·연석과 두 가지 도로로 가는 AI 경로를 가진 판으로 이어집니다. 도로 도구로 가지 도로 끝에서 이어 그리세요
+Y	Y
+Both branches turn away, one each side	두 가지 도로가 양쪽으로 하나씩 갈라집니다
+Exit right	오른쪽 출구
+The road goes on straight; a slip road leaves it to the right	도로는 곧게 이어지고, 진출로가 오른쪽으로 갈라집니다
+Exit left	왼쪽 출구
+The road goes on straight; a slip road leaves it to the left	도로는 곧게 이어지고, 진출로가 왼쪽으로 갈라집니다
+Angle between branches	가지 도로 사이 각도
+Branch length	가지 도로 길이
+Fork length	분기 길이
+From the road's end to where the branches start; auto: a taper of 1 in 4	도로 끝에서 가지 도로가 시작하는 곳까지; 자동: 1:4 접속 구간
+Slip road of the chosen road type	진출로를 선택한 도로 종류로
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	진출로는 도로 도구에서 선택한 종류(좁은 일방통행 램프 등)가 됩니다. 끄면 원래 도로와 같은 종류
+Click a tile first (Shift+click adds more)	먼저 타일을 클릭하세요 (Shift+클릭으로 더 추가)
+Export tiles as OBJ	타일을 OBJ로 내보내기
+nothing there has a model to export	내보낼 모델이 없습니다
+still loading, left out	아직 불러오는 중이라 빠짐
+Tiles chosen:	선택한 타일:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+클릭으로 하나 더 추가합니다. 오른쪽 클릭하면 타일이 지도에서 제거됩니다.
+Export objects and splines as OBJ…	오브젝트와 스플라인을 OBJ로 내보내기…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	타일을 클릭하고 Shift+클릭으로 더 추가합니다. 그 타일의 오브젝트, 도로, 늘어선 오브젝트를 Blender용 OBJ 하나로 씁니다.
+Chosen:	선택:

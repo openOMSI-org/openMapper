@@ -3230,3 +3230,70 @@ Right footway texture	A jobb oldali járda textúrája
 Left footway texture	A bal oldali járda textúrája
 like the left one	mint a bal
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	A sávok pályái úgy futnak, ahogy a balra hajtós térképeken (az egyirányú út megtartja az irányát)
+Path rules on the selection	Útvonalszabályok a kijelölésen
+Rules on many paths	Szabályok sok útvonalon
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Egy szabály minden kijelölt út választott útvonalaira (sávjaira) egy lépésben: előbb jelöljön ki egy útszakaszt (kerettel, Ctrl + kattintással vagy az egész utat)
+Against the road	Az út irányával szemben
+By number	Szám szerint
+The paths whose traffic goes from the road's start to its end	Az útvonalak, amelyeken a forgalom az út elejétől a végéig halad
+The paths whose traffic goes from the road's end to its start	Az útvonalak, amelyeken a forgalom az út végétől az elejéig halad
+paths:	útvonal:
+roads:	út:
+Set on the paths	Beállítás az útvonalakra
+In place of a rule of this kind already there	Az ott már meglévő ilyen fajta szabály helyett
+Remove it	Eltávolítás
+The rules of this kind taken off the paths	Az ilyen fajta szabályok lekerülnek az útvonalakról
+Remove all their rules	Minden szabályuk eltávolítása
+Copy and paste	Másolás és beillesztés
+A path of the road shown first	Az elsőként mutatott út egyik útvonala
+Copy its rules	Szabályainak másolása
+That path has no rules	Ennek az útvonalnak nincsenek szabályai
+Paste on the paths	Beillesztés az útvonalakra
+Presets	Készletek
+Save the copied rules	A másolt szabályok mentése
+Copy a path's rules and give them a name first	Előbb másolja ki egy útvonal szabályait, és adjon nekik nevet
+Roads changed:	Módosított utak:
+Objects placed:	Elhelyezett objektumok:
+rows:	sor:
+Take turns side to side	Felváltva a két oldalon
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	A másik oldali sor fél lépéssel később kezdődik: felváltva egy-egy objektum mindkét oldalon, ahogy az utcai lámpák gyakran állnak
+Objects to place:	Elhelyezendő objektumok:
+The map is reloaded when its files change on disk	A térkép újratöltődik, ha a fájljai megváltoznak a lemezen
+The map is no longer reloaded by itself: File > Reload from disk reads it in	A térkép már nem töltődik újra magától: Fájl > Újratöltés lemezről beolvassa
+Objects and textures are reloaded when their files change	Az objektumok és textúrák újratöltődnek, ha a fájljaik megváltoznak
+Objects and textures are no longer reloaded by themselves	Az objektumok és textúrák már nem töltődnek újra maguktól
+Reload the map when its files change	Térkép újratöltése, ha a fájljai megváltoznak
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Be: amit egy másik program (az OMSI 2 szerkesztője, egy eszköz) a térkép fájljaiba ír, az magától beolvasódik kétmásodpercenként. Ki: a térkép úgy marad, amíg nem választja az Újratöltés lemezről parancsot
+Reload objects and textures when their files change	Objektumok és textúrák újratöltése, ha a fájljaik megváltoznak
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Be: a tartalommappában vagy a telepítésben hozzáadott vagy módosított objektumok, utak és textúrák maguktól megjelennek a katalógusban és a nézetben. Ki: a térkép következő megnyitásakor olvasódnak be
+Press on a road's free end	Kattintson egy út szabad végére
+The fork's plate needs a content folder to be written into	Az elágazás lapjához tartalommappa kell, ahová írható
+The road type could not be read	Az úttípust nem sikerült beolvasni
+The fork leaves the map: add tiles there first	Az elágazás kilóg a térképről: előbb adjon hozzá csempéket
+Fork	Elágazás
+The branches could not be laid	Az ágakat nem sikerült lefektetni
+Fork made: draw on from the branches' ends with the Roads tool	Elágazás kész: az Utak eszközzel folytassa az ágak végeitől
+The fork's plate could not be made	Az elágazás lapját nem sikerült elkészíteni
+Fork Tool	Elágazás eszköz
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Jelölje be, majd kattintson egy út szabad végére: az út ott kettéválik, Y alakban vagy lehajtóval, amelyeket saját aszfalttal, szegélyekkel és mindkét ágba vezető MI-útvonalakkal rendelkező lap köt össze. Az Utak eszközzel folytassa az ágak végeitől
+Y	Y
+Both branches turn away, one each side	Mindkét ág elfordul, egy-egy oldalra
+Exit right	Lehajtó jobbra
+The road goes on straight; a slip road leaves it to the right	Az út egyenesen megy tovább; egy lehajtó jobbra ágazik le
+Exit left	Lehajtó balra
+The road goes on straight; a slip road leaves it to the left	Az út egyenesen megy tovább; egy lehajtó balra ágazik le
+Angle between branches	Ágak közötti szög
+Branch length	Ágak hossza
+Fork length	Elágazás hossza
+From the road's end to where the branches start; auto: a taper of 1 in 4	Az út végétől az ágak kezdetéig; auto: 1:4-es átmenet
+Slip road of the chosen road type	Lehajtó a választott úttípusból
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	A lehajtó az Utak eszközben választott típusú lesz (keskenyebb egyirányú rámpa); kikapcsolva az út saját típusa
+Click a tile first (Shift+click adds more)	Először kattints egy csempére (Shift+kattintás még hozzáad)
+Export tiles as OBJ	Csempék exportálása OBJ-ként
+nothing there has a model to export	ott nincs exportálható modell
+still loading, left out	még töltődnek, kihagyva
+Tiles chosen:	Kiválasztott csempék:
+Shift+click adds another. Right-click removes a tile from the map.	A Shift+kattintás még egyet hozzáad. A jobb kattintás levesz egy csempét a térképről.
+Export objects and splines as OBJ…	Objektumok és spline-ok exportálása OBJ-ként…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Kattints egy csempére, a Shift+kattintás még hozzáad. A csempék minden objektumát, útját és objektumsorát egy OBJ-be írja a Blender számára.
+Chosen:	Kiválasztva:

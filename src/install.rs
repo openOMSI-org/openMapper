@@ -84,6 +84,14 @@ pub struct Prefs {
     /// editor (None: not asked yet; the default is off).
     #[serde(default)]
     pub tile_streaming: Option<bool>,
+    /// The open map is not read in again by itself when another program changes its files
+    /// (File > Reload from disk still does it).
+    #[serde(default)]
+    pub map_watch_off: bool,
+    /// The catalogue and the models are not read in again by themselves when files of the
+    /// content folder or the installation change.
+    #[serde(default)]
+    pub content_watch_off: bool,
     /// How many tiles one window of streaming holds (0: 100).
     #[serde(default)]
     pub stream_tiles: u32,
@@ -120,6 +128,9 @@ pub struct Prefs {
     /// The status bar's snapping switches, as they were left.
     #[serde(default)]
     pub snap: SnapBar,
+    /// Sets of path rules kept under a name, to put on other roads (`crate::path_rules`).
+    #[serde(default)]
+    pub rule_presets: Vec<crate::path_rules::Preset>,
 }
 
 /// The status bar's switches (Auto-Align, Surface, the knife, the ruler, and the rest).

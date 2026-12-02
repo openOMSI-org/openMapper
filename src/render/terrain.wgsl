@@ -9,13 +9,14 @@ struct TileU {
 
 struct Ground {
     // per layer: texture repeats per tile, detail repeats, 0, 0
-    layers: array<vec4<f32>, 9>,
+    layers: array<vec4<f32>, 64>,
     count: vec4<f32>,
 };
 
 @group(1) @binding(0) var<uniform> tile: TileU;
-@group(1) @binding(1) var mask_a: texture_2d<f32>;
-@group(1) @binding(2) var mask_b: texture_2d<f32>;
+// the paint masks, four layers a page (r g b a: layers 1-4, 5-8, …); as many pages as the
+// tile's highest painted layer needs
+@group(1) @binding(1) var masks: texture_2d_array<f32>;
 @group(1) @binding(3) var mask_sampler: sampler;
 // where the ground is cut away under roads and junctions (alpha 0; row 0 is the south edge)
 @group(1) @binding(4) var cut: texture_2d<f32>;
@@ -69,14 +70,16 @@ fn fs(i: VsOut) -> @location(0) vec4<f32> {
     // (masks: row 0 is the north edge)
     let muv = vec2<f32>(uv.x, 1.0 - uv.y);
     let keep = textureSample(cut, mask_sampler, uv).a;
-    let ma = textureSample(mask_a, mask_sampler, muv);
-    let mb = textureSample(mask_b, mask_sampler, muv);
     let n_layers = i32(ground.count.x);
+    let pages = i32(textureNumLayers(masks));
     var c = layer(0, uv);
-    var masks = array<f32, 8>(ma.r, ma.g, ma.b, ma.a, mb.r, mb.g, mb.b, mb.a);
-    for (var k = 1; k < 9; k = k + 1) {
-        if (k < n_layers) {
-            c = mix(c, layer(k, uv), masks[k - 1]);
+    for (var page = 0; page < pages; page = page + 1) {
+        let m = textureSample(masks, mask_sampler, muv, page);
+        for (var ch = 0; ch < 4; ch = ch + 1) {
+            let k = 1 + page * 4 + ch;
+            if (k < n_layers) {
+                c = mix(c, layer(k, uv), m[ch]);
+            }
         }
     }
     let sat = textureSample(imagery, imagery_sampler, muv);

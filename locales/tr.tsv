@@ -3230,3 +3230,70 @@ Right footway texture	Sağ kaldırım dokusu
 Left footway texture	Sol kaldırım dokusu
 like the left one	soldaki gibi
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	Şerit yolları soldan trafikli bir haritadaki gibi gider (tek yönlü yol yönünü korur)
+Path rules on the selection	Seçimdeki yol kuralları
+Rules on many paths	Birçok yolda kurallar
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	Seçili her yolun seçilen şeritlerine tek adımda bir kural: önce bir yol parçası seçin (bir çerçeve, Ctrl + tık veya yolun tamamı)
+Against the road	Yolun yönüne karşı
+By number	Numaraya göre
+The paths whose traffic goes from the road's start to its end	Trafiğin yolun başından sonuna gittiği şeritler
+The paths whose traffic goes from the road's end to its start	Trafiğin yolun sonundan başına gittiği şeritler
+paths:	şerit:
+roads:	yol:
+Set on the paths	Şeritlere koy
+In place of a rule of this kind already there	Orada zaten olan bu türden bir kuralın yerine
+Remove it	Kaldır
+The rules of this kind taken off the paths	Bu türden kurallar şeritlerden kaldırılır
+Remove all their rules	Tüm kurallarını kaldır
+Copy and paste	Kopyala ve yapıştır
+A path of the road shown first	İlk gösterilen yolun bir şeridi
+Copy its rules	Kurallarını kopyala
+That path has no rules	Bu şeridin kuralı yok
+Paste on the paths	Şeritlere yapıştır
+Presets	Hazır ayarlar
+Save the copied rules	Kopyalanan kuralları kaydet
+Copy a path's rules and give them a name first	Önce bir şeridin kurallarını kopyalayın ve onlara bir ad verin
+Roads changed:	Değişen yollar:
+Objects placed:	Yerleştirilen nesne:
+rows:	sıra:
+Take turns side to side	Sırayla iki yanda
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Öbür yandaki sıra yarım adım ileriden başlar: sokak lambalarının sık durduğu gibi, nesneler sırayla bir o yanda bir bu yanda durur
+Objects to place:	Yerleştirilecek nesne:
+The map is reloaded when its files change on disk	Haritanın dosyaları diskte değişince harita yeniden yüklenir
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Harita artık kendiliğinden yeniden yüklenmiyor: Dosya > Diskten yeniden yükle onu okur
+Objects and textures are reloaded when their files change	Dosyaları değişince nesneler ve dokular yeniden yüklenir
+Objects and textures are no longer reloaded by themselves	Nesneler ve dokular artık kendiliğinden yeniden yüklenmiyor
+Reload the map when its files change	Dosyaları değişince haritayı yeniden yükle
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Açık: başka bir programın (OMSI 2'nin editörü, bir araç) haritanın dosyalarına yazdığı her iki saniyede bir kendiliğinden okunur. Kapalı: siz Diskten yeniden yükle'yi seçene kadar harita olduğu gibi kalır
+Reload objects and textures when their files change	Dosyaları değişince nesneleri ve dokuları yeniden yükle
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Açık: içerik klasöründe ya da kurulumda eklenen veya değişen nesneler, yollar ve dokular katalogda ve görünümde kendiliğinden belirir. Kapalı: harita yeniden açılınca okunurlar
+Press on a road's free end	Bir yolun boştaki ucuna basın
+The fork's plate needs a content folder to be written into	Çatalın plakasının yazılacağı bir içerik klasörü gerekir
+The road type could not be read	Yol türü okunamadı
+The fork leaves the map: add tiles there first	Çatal haritanın dışına çıkıyor: önce oraya karolar ekleyin
+Fork	Çatal
+The branches could not be laid	Kollar döşenemedi
+Fork made: draw on from the branches' ends with the Roads tool	Çatal yapıldı: Yollar aracıyla kolların uçlarından devam edin
+The fork's plate could not be made	Çatalın plakası yapılamadı
+Fork Tool	Çatal Aracı
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	İşaretleyip bir yolun boştaki ucuna basın: yol orada Y biçiminde ya da bir çıkışla ikiye ayrılır, kendi asfaltı, bordürleri ve iki kola giden YZ yolları olan bir plakayla birleşir. Yollar aracıyla kolların uçlarından devam edin
+Y	Y
+Both branches turn away, one each side	İki kol da sapar, her yana bir tane
+Exit right	Sağa çıkış
+The road goes on straight; a slip road leaves it to the right	Yol düz devam eder; bir çıkış yolu sağa ayrılır
+Exit left	Sola çıkış
+The road goes on straight; a slip road leaves it to the left	Yol düz devam eder; bir çıkış yolu sola ayrılır
+Angle between branches	Kollar arasındaki açı
+Branch length	Kol uzunluğu
+Fork length	Çatal uzunluğu
+From the road's end to where the branches start; auto: a taper of 1 in 4	Yolun ucundan kolların başladığı yere; oto: 1'e 4 geçiş
+Slip road of the chosen road type	Seçilen yol türünde çıkış
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Çıkış, Yollar aracında seçilen türde olur (daha dar tek yönlü bir rampa); kapalıyken yolun kendi türünde
+Click a tile first (Shift+click adds more)	Önce bir karoya tıklayın (Shift+tıklama daha ekler)
+Export tiles as OBJ	Karoları OBJ olarak dışa aktar
+nothing there has a model to export	orada dışa aktarılacak model yok
+still loading, left out	hâlâ yükleniyor, atlandı
+Tiles chosen:	Seçilen karolar:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+tıklama bir tane daha ekler. Sağ tıklama bir karoyu haritadan kaldırır.
+Export objects and splines as OBJ…	Nesneleri ve spline'ları OBJ olarak dışa aktar…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Bir karoya tıklayın, Shift+tıklama daha ekler. O karolardaki her nesneyi, yolu ve nesne sırasını Blender için tek bir OBJ'ye yazar.
+Chosen:	Seçilen:

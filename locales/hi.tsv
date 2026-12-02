@@ -3230,3 +3230,70 @@ Right footway texture	दाएँ फुटपाथ की बनावट
 Left footway texture	बाएँ फुटपाथ की बनावट
 like the left one	बाएँ जैसा
 The lanes' paths run the way a left-hand map has them (a one-way road keeps its way)	लेन के पथ वैसे चलते हैं जैसे बाएँ-हाथ यातायात वाले नक्शे में होते हैं (एकतरफ़ा सड़क अपनी दिशा रखती है)
+Path rules on the selection	चयन पर पथ नियम
+Rules on many paths	कई पथों पर नियम
+A rule put on the chosen paths (lanes) of every selected road in one step: select a stretch of road first (a box, Ctrl + click, or the whole road)	हर चुनी गई सड़क के चुने हुए पथों (लेनों) पर एक ही चरण में एक नियम: पहले सड़क का एक हिस्सा चुनें (बॉक्स, Ctrl + क्लिक, या पूरी सड़क)
+Against the road	सड़क की दिशा के विपरीत
+By number	संख्या से
+The paths whose traffic goes from the road's start to its end	वे पथ जिन पर यातायात सड़क की शुरुआत से उसके अंत की ओर जाता है
+The paths whose traffic goes from the road's end to its start	वे पथ जिन पर यातायात सड़क के अंत से उसकी शुरुआत की ओर जाता है
+paths:	पथ:
+roads:	सड़कें:
+Set on the paths	पथों पर लगाएँ
+In place of a rule of this kind already there	इस प्रकार के पहले से लगे नियम की जगह
+Remove it	इसे हटाएँ
+The rules of this kind taken off the paths	इस प्रकार के नियम पथों से हटाए जाते हैं
+Remove all their rules	उनके सभी नियम हटाएँ
+Copy and paste	कॉपी और पेस्ट
+A path of the road shown first	पहले दिखाई गई सड़क का एक पथ
+Copy its rules	इसके नियम कॉपी करें
+That path has no rules	उस पथ पर कोई नियम नहीं है
+Paste on the paths	पथों पर पेस्ट करें
+Presets	प्रीसेट
+Save the copied rules	कॉपी किए नियम सहेजें
+Copy a path's rules and give them a name first	पहले किसी पथ के नियम कॉपी करें और उन्हें नाम दें
+Roads changed:	बदली गई सड़कें:
+Objects placed:	रखे गए ऑब्जेक्ट:
+rows:	कतारें:
+Take turns side to side	बारी-बारी से दोनों ओर
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	दूसरी ओर की कतार आधा कदम आगे से शुरू होती है: हर ओर बारी-बारी से एक ऑब्जेक्ट, जैसे अक्सर स्ट्रीट लैंप लगे होते हैं
+Objects to place:	रखे जाने वाले ऑब्जेक्ट:
+The map is reloaded when its files change on disk	डिस्क पर फ़ाइलें बदलने पर मैप फिर लोड होता है
+The map is no longer reloaded by itself: File > Reload from disk reads it in	मैप अब अपने आप फिर लोड नहीं होता: फ़ाइल > डिस्क से फिर लोड करें उसे पढ़ता है
+Objects and textures are reloaded when their files change	फ़ाइलें बदलने पर ऑब्जेक्ट और टेक्सचर फिर लोड होते हैं
+Objects and textures are no longer reloaded by themselves	ऑब्जेक्ट और टेक्सचर अब अपने आप फिर लोड नहीं होते
+Reload the map when its files change	फ़ाइलें बदलने पर मैप फिर लोड करें
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	चालू: कोई दूसरा प्रोग्राम (OMSI 2 का एडिटर, कोई टूल) मैप की फ़ाइलों में जो लिखता है, वह हर दो सेकंड में अपने आप पढ़ा जाता है। बंद: मैप वैसा ही रहता है जब तक आप डिस्क से फिर लोड करें नहीं चुनते
+Reload objects and textures when their files change	फ़ाइलें बदलने पर ऑब्जेक्ट और टेक्सचर फिर लोड करें
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	चालू: कंटेंट फ़ोल्डर या इंस्टॉलेशन में जोड़े या बदले गए ऑब्जेक्ट, सड़कें और टेक्सचर अपने आप कैटलॉग और व्यू में दिखते हैं। बंद: वे मैप फिर खोलने पर पढ़े जाते हैं
+Press on a road's free end	सड़क के खाली सिरे पर दबाएँ
+The fork's plate needs a content folder to be written into	कांटे की प्लेट लिखने के लिए कंटेंट फ़ोल्डर चाहिए
+The road type could not be read	सड़क का प्रकार पढ़ा नहीं जा सका
+The fork leaves the map: add tiles there first	कांटा मैप से बाहर जाता है: पहले वहाँ टाइलें जोड़ें
+Fork	कांटा
+The branches could not be laid	शाखाएँ नहीं बिछाई जा सकीं
+Fork made: draw on from the branches' ends with the Roads tool	कांटा बन गया: सड़कें टूल से शाखाओं के सिरों से आगे बनाएँ
+The fork's plate could not be made	कांटे की प्लेट नहीं बनाई जा सकी
+Fork Tool	कांटा टूल
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	इसे चुनें, फिर सड़क के खाली सिरे पर दबाएँ: सड़क वहाँ दो में बँटती है, Y की तरह या एक निकास के साथ, जिन्हें अपने डामर, किनारों और दोनों शाखाओं में AI रास्तों वाली प्लेट जोड़ती है। सड़कें टूल से शाखाओं के सिरों से आगे बनाएँ
+Y	Y
+Both branches turn away, one each side	दोनों शाखाएँ मुड़ती हैं, हर ओर एक
+Exit right	दाएँ निकास
+The road goes on straight; a slip road leaves it to the right	सड़क सीधी चलती है; एक निकास दाईं ओर निकलता है
+Exit left	बाएँ निकास
+The road goes on straight; a slip road leaves it to the left	सड़क सीधी चलती है; एक निकास बाईं ओर निकलता है
+Angle between branches	शाखाओं के बीच कोण
+Branch length	शाखाओं की लंबाई
+Fork length	कांटे की लंबाई
+From the road's end to where the branches start; auto: a taper of 1 in 4	सड़क के सिरे से शाखाओं की शुरुआत तक; ऑटो: 1 में 4 का ढलान
+Slip road of the chosen road type	चुने गए सड़क प्रकार का निकास
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	निकास सड़कें टूल में चुने गए प्रकार का होगा (संकरा एकतरफ़ा रैंप); बंद: सड़क के अपने प्रकार का
+Click a tile first (Shift+click adds more)	पहले एक टाइल पर क्लिक करें (Shift+क्लिक और जोड़ता है)
+Export tiles as OBJ	टाइलें OBJ के रूप में एक्सपोर्ट करें
+nothing there has a model to export	वहाँ एक्सपोर्ट करने के लिए कोई मॉडल नहीं है
+still loading, left out	अभी लोड हो रहे हैं, छोड़ दिए गए
+Tiles chosen:	चुनी हुई टाइलें:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+क्लिक एक और जोड़ता है। राइट-क्लिक टाइल को नक्शे से हटाता है।
+Export objects and splines as OBJ…	ऑब्जेक्ट और स्पलाइन OBJ के रूप में एक्सपोर्ट करें…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	एक टाइल पर क्लिक करें, Shift+क्लिक से और जुड़ती हैं। उन टाइलों की हर वस्तु, सड़क और वस्तुओं की पंक्ति एक OBJ में लिखी जाती है, Blender के लिए।
+Chosen:	चुनी हुई:

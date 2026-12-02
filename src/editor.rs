@@ -376,7 +376,7 @@ pub(crate) fn attach_hint(n: usize) -> &'static str {
 pub enum VertexSnapStage {
     /// Select a reference vertex on the selected object.
     PickSource,
-    /// Select a target vertex on another object or road end to snap to.
+    /// Select a target vertex on another object, or on a spline's profile, to snap to.
     PickTarget { source: DVec3 },
     /// Select a second reference vertex on the selected object to align rotation.
     PickSource2 { anchor: DVec3 },
@@ -397,7 +397,7 @@ pub struct VertexSnap {
 pub enum EdgeSnapStage {
     /// Select a reference edge on the selected object.
     PickSource,
-    /// Select a target edge or road segment to align to.
+    /// Select a target edge, on an object or along a spline's profile, to align to.
     PickTarget { source: [DVec3; 2] },
 }
 
@@ -561,6 +561,10 @@ pub struct Editor {
     /// switched off. The road type of the pocket (one made with a pocket lane) and the length
     /// of the bay where it is full width (m).
     pub bus_pocket: bool,
+    /// The Roads tool's fork tool: a click on a road's free end splits it in two there
+    /// (`crate::fork`), until it is switched off; and how.
+    pub fork_tool: bool,
+    pub fork: crate::fork::Params,
     /// The custom junctions saved (read when first needed) and whether automatic junctions
     /// use those that fit.
     pub custom_layouts: Option<Vec<crate::cjunction::Layout>>,
@@ -734,6 +738,8 @@ pub struct Editor {
     hover_tile: Option<TileKey>,
     /// The tile clicked last with the Tiles tool (its overlay shown in the panel).
     pub picked_tile: Option<TileKey>,
+    /// Tiles chosen for export (click one, Shift+click adds or takes one away).
+    pub tile_marks: Vec<TileKey>,
     drag: Drag,
     /// The selection taken hold of by G (Blender's grab): it follows the pointer until Enter,
     /// a click, or Esc.
@@ -857,6 +863,8 @@ impl Default for Editor {
             replan: false,
             roundabout: false,
             bus_pocket: false,
+            fork_tool: false,
+            fork: Default::default(),
             custom_layouts: None,
             use_custom: true,
             pocket_type: None,
@@ -946,6 +954,7 @@ impl Default for Editor {
             junction_search: String::new(),
             hover_tile: None,
             picked_tile: None,
+            tile_marks: Vec::new(),
             drag: Drag::None,
             grab: None,
             rot: None,
@@ -1302,6 +1311,79 @@ fn ray_near_piece(o: DVec3, d: DVec3, a: DVec3, b: DVec3) -> Option<(f64, f64)> 
     let lat = (rel - d * along).length();
     let cross = if d.z.abs() > 0.1 { rel.z / d.z } else { along };
     Some((lat, cross))
+}
+
+/// How well a point sits on a ray: smaller is closer to the aim. None when it is behind the
+/// eye, too far, off to the side, or hidden under the ground the ray already met.
+fn ray_point_score(o: DVec3, dir: DVec3, p: DVec3, max_dist: f64, ground: Option<DVec3>) -> Option<f64> {
+    let to = p - o;
+    let t = to.dot(dir);
+    if t <= 0.1 || t > max_dist {
+        return None;
+    }
+    if let Some(g) = ground {
+        if t > (g - o).length() + 3.0 && p.z < g.z - 0.5 {
+            return None;
+        }
+    }
+    let ang = (to - dir * t).length() / t;
+    if ang >= 0.045 {
+        return None;
+    }
+    Some(ang + (t / 100.0) * 0.015)
+}
+
+/// A spline passes near the ray (a few samples of its line), so its profile is worth walking.
+fn spline_near_ray(curve: &omsi_geometry::SplineCurve, length: f64, o: DVec3, dir: DVec3, max_dist: f64) -> bool {
+    if length <= 1e-3 {
+        return false;
+    }
+    (0..=4).any(|i| {
+        let p = curve.point_at(length * i as f64 / 4.0);
+        let to = p - o;
+        let t = to.dot(dir);
+        t > -30.0 && t < max_dist + 40.0 && (to - dir * t.max(0.0)).length() < 80.0
+    })
+}
+
+/// One drawn ribbon of a spline, station by station, each station the profile points there.
+/// The centre line is always one ribbon. A type with no profile also gets its two edges.
+fn spline_profiles(sp: &MapSpline, origin: DVec2, model: Option<&crate::assets::SplineModel>) -> Vec<Vec<Vec<DVec3>>> {
+    if sp.length <= 1e-3 {
+        return Vec::new();
+    }
+    let mut curve = omsi_geometry::SplineCurve::from_map(sp, origin);
+    let mirror = if sp.mirror { -1.0 } else { 1.0 };
+    let mut ribs: Vec<Vec<(f64, f64)>> = Vec::new();
+    let n = if let Some(m) = model {
+        curve = curve.with_sli(&m.def);
+        for p in m.def.profiles.iter().filter(|p| p.points.len() >= 2) {
+            ribs.push(p.points.iter().map(|q| (q.x as f64 * mirror, q.z as f64)).collect());
+        }
+        omsi_geometry::spline_station_count(&m.def, &curve).clamp(1, 48)
+    } else {
+        (sp.length / 8.0).ceil().clamp(1.0, 48.0) as usize
+    };
+    if ribs.is_empty() {
+        if let Some(m) = model {
+            let (x0, x1, _, _) = m.surface_span();
+            let (x0, x1) = if sp.mirror { (-(x1 as f64), -(x0 as f64)) } else { (x0 as f64, x1 as f64) };
+            if (x1 - x0).abs() > 0.05 {
+                ribs.push(vec![(x0, 0.0), (x1, 0.0)]);
+            }
+        }
+    }
+    ribs.push(vec![(0.0, 0.0)]);
+    ribs.into_iter()
+        .map(|rib| {
+            (0..=n)
+                .map(|i| {
+                    let s = curve.length * i as f64 / n as f64;
+                    rib.iter().map(|(x, z)| omsi_geometry::skewed_point(&curve, s, *x, *z).0).collect()
+                })
+                .collect()
+        })
+        .collect()
 }
 
 fn ray_near_edge(o: DVec3, d: DVec3, a: DVec3, b: DVec3) -> Option<(f64, f64, DVec3)> {
@@ -2739,6 +2821,7 @@ impl Editor {
                 self.drag = Drag::Brush;
             }
             Tool::Roads if self.bus_pocket && !self.drawing_paths() => self.pocket_click(assets),
+            Tool::Roads if self.fork_tool && !self.drawing_paths() => self.fork_click(assets),
             Tool::Roads if self.roundabout && !self.drawing_paths() => self.ring_click(assets),
             Tool::Roads => self.road_click(assets, lib),
             Tool::Objects if self.tool == Tool::Logic && self.logic == LogicMode::Parking && self.parking_row => self.parking_click(assets, lib),
@@ -2768,7 +2851,7 @@ impl Editor {
             Tool::Objects => {
                 self.place_object(lib, shift);
             }
-            Tool::Tiles => self.tile_click(),
+            Tool::Tiles => self.tile_click(shift),
             Tool::Logic => {}
         }
     }
@@ -4776,7 +4859,7 @@ impl Editor {
 
     /// The splines of a road, cut into pieces (`roads::split`), put into the map, linked to
     /// what its ends meet; inside an open step that keeps every tile.
-    fn lay_road(&mut self, assets: &mut Assets, rel: &str, pieces: &[Seg], z0: f64, z1: f64, start: Anchor, end: Option<Anchor>, half: f64) -> Option<Vec<(TileKey, i64)>> {
+    pub(crate) fn lay_road(&mut self, assets: &mut Assets, rel: &str, pieces: &[Seg], z0: f64, z1: f64, start: Anchor, end: Option<Anchor>, half: f64) -> Option<Vec<(TileKey, i64)>> {
         self.lay_road_with(assets, rel, pieces, z0, z1, start, end, half, None)
     }
 
@@ -4883,6 +4966,14 @@ impl Editor {
                     if let Some(t) = doc.tiles.get_mut(&last.0) {
                         if let Some(s) = t.tile.splines.iter_mut().find(|s| s.id == last.1) {
                             s.next_id = id;
+                        }
+                    }
+                    // (drawn into a road's start: that road's chain goes on from the new one's,
+                    // or the rows put on it are refused by the game, #155)
+                    if let Some((ek, _, false)) = e.spline {
+                        for (k, sid, to) in crate::rows::chain_carried_on(doc, last, ek, id) {
+                            self.history.touch_tile(doc, k);
+                            crate::rows::set_chain_offset(doc, k, sid, to);
                         }
                     }
                 }
@@ -5295,6 +5386,26 @@ impl Editor {
             // (each cut back as far as its corners ask, and clear of the other roads' roadways:
             // the road run in stops at the kerb of a wide one whatever the corner style)
             let back = crate::junction::cut_back(doc, assets, &[p, q, Some((nk, nid, at_end))], r);
+            // (a side of the road too short to be left between this junction and one made
+            // before: the road run in joins that one, an arm off its middle)
+            if let Some(n) = (0..2).find(|&n| [p, q][n].is_some_and(|x| plate_beside(doc, assets, &content, x, back[n]).is_some())) {
+                let x = [p, q][n].unwrap();
+                let (jk, jid) = plate_beside(doc, assets, &content, x, back[n]).unwrap();
+                self.history.touch_tile(doc, jk);
+                let held = fold_into_plate(doc, assets, &content, jk, jid, centre);
+                let _ = doc.trim(x.0, x.1, x.2, chain_far_end(doc, x).map(|e| e.0).unwrap_or(0.0) + 1.0);
+                let other = [p, q][1 - n].and_then(|y| doc.trim(y.0, y.1, y.2, back[1 - n]));
+                let mine_arm = doc.trim(nk, nid, at_end, back[2]);
+                if let Some(c) = mine_arm {
+                    mine.push(c.1);
+                }
+                let arms = self.pending_arms.entry(jid).or_default();
+                arms.extend(held);
+                arms.extend([other, mine_arm].into_iter().flatten().map(|x| crate::junction::Arm { key: x.0, id: x.1, at_end: x.2 }));
+                self.pending_rebuild.push(jid);
+                count += 1;
+                continue;
+            }
             let arms = [p.and_then(|p| doc.trim(p.0, p.1, p.2, back[0])), q.and_then(|q| doc.trim(q.0, q.1, q.2, back[1])), doc.trim(nk, nid, at_end, back[2])];
             log::debug!("T junction at {at:.1} on {id} (r {r:.1}, cut back {back:.1?}): arms {:?}", arms);
             for x in arms.iter().flatten() {
@@ -5411,6 +5522,26 @@ impl Editor {
             }
             // (each cut back as far as its corners ask, and clear of the other road's roadway)
             let back = crate::junction::cut_back(doc, assets, &[p1, q1, p2, q2], r);
+            // (the same where it crosses a road just beside a junction made before)
+            if let Some(n) = (2..4).find(|&n| [p1, q1, p2, q2][n].is_some_and(|x| plate_beside(doc, assets, &content, x, back[n]).is_some())) {
+                let sides = [p1, q1, p2, q2];
+                let x = sides[n].unwrap();
+                let (jk, jid) = plate_beside(doc, assets, &content, x, back[n]).unwrap();
+                self.history.touch_tile(doc, jk);
+                let held = fold_into_plate(doc, assets, &content, jk, jid, centre);
+                let _ = doc.trim(x.0, x.1, x.2, chain_far_end(doc, x).map(|e| e.0).unwrap_or(0.0) + 1.0);
+                let kept: Vec<(usize, (TileKey, i64, bool))> = (0..4).filter(|&m| m != n).filter_map(|m| sides[m].and_then(|y| doc.trim(y.0, y.1, y.2, back[m])).map(|y| (m, y))).collect();
+                for (_, a) in kept.iter().filter(|(m, _)| *m < 2) {
+                    mine.push(a.1);
+                }
+                skip.push((id1, id2));
+                let arms = self.pending_arms.entry(jid).or_default();
+                arms.extend(held);
+                arms.extend(kept.into_iter().map(|(_, x)| crate::junction::Arm { key: x.0, id: x.1, at_end: x.2 }));
+                self.pending_rebuild.push(jid);
+                count += 1;
+                continue;
+            }
             let arms = [p1.and_then(|x| doc.trim(x.0, x.1, x.2, back[0])), q1.and_then(|x| doc.trim(x.0, x.1, x.2, back[1])), p2.and_then(|x| doc.trim(x.0, x.1, x.2, back[2])), q2.and_then(|x| doc.trim(x.0, x.1, x.2, back[3]))];
             for a in arms.iter().take(2).flatten() {
                 mine.push(a.1);
@@ -6057,12 +6188,23 @@ impl Editor {
 
     // ---------------------------------------------------------------- tiles
 
-    fn tile_click(&mut self) {
+    fn tile_click(&mut self, shift: bool) {
         let Some(k) = self.hover_tile else { return };
         let Some(doc) = self.doc.as_mut() else { return };
         if doc.tiles.contains_key(&k) {
             self.picked_tile = Some(k);
-            self.toast(tr("Right-click a tile to remove it", "Правый клик по тайлу: удалить его"));
+            if shift {
+                if let Some(i) = self.tile_marks.iter().position(|t| *t == k) {
+                    self.tile_marks.remove(i);
+                } else {
+                    self.tile_marks.push(k);
+                }
+            } else {
+                self.tile_marks.clear();
+                self.tile_marks.push(k);
+            }
+            let n = self.tile_marks.len();
+            self.toast(format!("{} {n}. {}", tr("Tiles chosen:", "Тайлов выбрано:"), tr("Shift+click adds another. Right-click removes a tile from the map.", "Shift+клик добавляет ещё. Правый клик удаляет тайл с карты.")));
             return;
         }
         let near = doc.tiles.is_empty() || [(-1, 0), (1, 0), (0, -1), (0, 1)].iter().any(|(dx, dy)| doc.tiles.contains_key(&(k.0 + dx, k.1 + dy)));
@@ -6222,6 +6364,10 @@ impl Editor {
         }
         self.history.touch_global(doc);
         doc.remove_tile(k);
+        self.tile_marks.retain(|t| *t != k);
+        if self.picked_tile == Some(k) {
+            self.picked_tile = None;
+        }
         self.history.commit();
         if self.selection().iter().any(|s| matches!(s, Sel::Object(t, _) | Sel::Spline(t, _) | Sel::Attached(t, _) if *t == k)) {
             self.select(None);
@@ -6725,6 +6871,18 @@ impl Editor {
             }
             Tool::Tiles => {
                 x.highlight_tile = self.hover_tile;
+                let ts = tile_size();
+                for k in &self.tile_marks {
+                    if !doc.tiles.contains_key(k) {
+                        continue;
+                    }
+                    let o = tile_origin(*k);
+                    let h = doc.ground(o + DVec2::splat(ts * 0.5)) + 0.5;
+                    let pts = [DVec3::new(o.x, o.y, h), DVec3::new(o.x + ts, o.y, h), DVec3::new(o.x + ts, o.y + ts, h), DVec3::new(o.x, o.y + ts, h)];
+                    for i in 0..4 {
+                        line(&mut x.overlay, cam, pts[i], pts[(i + 1) % 4], w * 2.5, [0.35, 0.8, 1.0, 1.0]);
+                    }
+                }
                 if let Some(k) = self.hover_tile {
                     if !doc.tiles.contains_key(&k) {
                         let o = tile_origin(k);
@@ -9348,26 +9506,23 @@ impl Editor {
                     }
                 }
 
-                // Spline endpoints and road vertices
+                // Spline profile vertices (and the centre line), not only the two ends.
                 for (k, t) in doc.tiles.iter() {
                     for sp in t.tile.splines.iter().filter(|s| !s.deleted) {
-                        let curve = omsi_geometry::SplineCurve::from_map(sp, tile_origin(*k));
-                        for pt in [curve.point_at(0.0), curve.end_point()] {
-                            let to_v = pt - o;
-                            let t = to_v.dot(dir);
-                            if t <= 0.1 || t > max_dist {
-                                continue;
-                            }
-                            if is_occluded(pt, t) {
-                                continue;
-                            }
-                            let dist = (to_v - dir * t).length();
-                            let ang = dist / t;
-                            if ang < 0.045 {
-                                let score = ang + (t / 100.0) * 0.015;
-                                if score < best_score {
-                                    best_score = score;
-                                    best_pt = Some(pt);
+                        let origin = tile_origin(*k);
+                        let curve = omsi_geometry::SplineCurve::from_map(sp, origin);
+                        if !spline_near_ray(&curve, sp.length, o, dir, max_dist) {
+                            continue;
+                        }
+                        let model = assets.spline(&sp.file);
+                        for profile in spline_profiles(sp, origin, model.as_deref()) {
+                            for station in profile {
+                                for pt in station {
+                                    let Some(score) = ray_point_score(o, dir, pt, max_dist, g) else { continue };
+                                    if score < best_score {
+                                        best_score = score;
+                                        best_pt = Some(pt);
+                                    }
                                 }
                             }
                         }
@@ -9646,85 +9801,43 @@ impl Editor {
                 }
             }
 
-            // 2. Road splines (centerline and curb edges)
-            for (k, t) in doc.tiles.iter() {
-                for sp in t.tile.splines.iter().filter(|s| !s.deleted) {
-                    let curve = omsi_geometry::SplineCurve::from_map(sp, tile_origin(*k));
-                    let step = 8.0f64;
-                    let n = (sp.length / step).ceil().max(1.0) as usize;
-                    let (sx0, sx1) = assets.spline(&sp.file).map(|m| {
-                        let (x0, x1, _, _) = m.surface_span();
-                        if sp.mirror { (-(x1 as f64), -(x0 as f64)) } else { (x0 as f64, x1 as f64) }
-                    }).unwrap_or((0.0, 0.0));
-                    let has_width = (sx1 - sx0).abs() > 0.05;
-
-                    for i in 0..n {
-                        let s0 = sp.length * i as f64 / n as f64;
-                        let s1 = sp.length * (i + 1) as f64 / n as f64;
-                        let p0 = curve.point_at(s0);
-                        let p1 = curve.point_at(s1);
-
-                        // Centerline segment
-                        if let Some((lat, along, p)) = ray_near_edge(o, dir, p0, p1) {
-                            if along > 0.1 && along <= max_dist {
-                                if let Some(gd) = ground_dist {
-                                    if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
-                                        continue;
-                                    }
-                                }
-                                let ang = lat / along;
-                                if ang <= 0.045 {
-                                    let score = ang + (along / 100.0) * 0.015;
-                                    if score < best_score {
-                                        best_score = score;
-                                        best_edge = Some(([p0, p1], p));
-                                    }
-                                }
+            // 2. Spline edges: each profile's outline, along the spline and across it.
+            for (k, tile) in doc.tiles.iter() {
+                for sp in tile.tile.splines.iter().filter(|s| !s.deleted) {
+                    let origin = tile_origin(*k);
+                    let curve = omsi_geometry::SplineCurve::from_map(sp, origin);
+                    if !spline_near_ray(&curve, sp.length, o, dir, max_dist) {
+                        continue;
+                    }
+                    let model = assets.spline(&sp.file);
+                    let consider = |a: DVec3, b: DVec3, best_score: &mut f64, best_edge: &mut Option<([DVec3; 2], DVec3)>| {
+                        let Some((lat, along, p)) = ray_near_edge(o, dir, a, b) else { return };
+                        if along <= 0.1 || along > max_dist {
+                            return;
+                        }
+                        if let Some(gd) = ground_dist {
+                            if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
+                                return;
                             }
                         }
-
-                        if has_width {
-                            let h0 = curve.heading_at(s0).to_radians();
-                            let h1 = curve.heading_at(s1).to_radians();
-                            let r0 = DVec3::new(h0.cos(), -h0.sin(), 0.0);
-                            let r1 = DVec3::new(h1.cos(), -h1.sin(), 0.0);
-                            let left_0 = p0 + r0 * sx0;
-                            let left_1 = p1 + r1 * sx0;
-                            let right_0 = p0 + r0 * sx1;
-                            let right_1 = p1 + r1 * sx1;
-
-                            if let Some((lat, along, p)) = ray_near_edge(o, dir, left_0, left_1) {
-                                if along > 0.1 && along <= max_dist {
-                                    if let Some(gd) = ground_dist {
-                                        if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
-                                            continue;
-                                        }
-                                    }
-                                    let ang = lat / along;
-                                    if ang <= 0.045 {
-                                        let score = ang + (along / 100.0) * 0.015;
-                                        if score < best_score {
-                                            best_score = score;
-                                            best_edge = Some(([left_0, left_1], p));
-                                        }
-                                    }
-                                }
+                        let ang = lat / along;
+                        if ang > 0.045 {
+                            return;
+                        }
+                        let score = ang + (along / 100.0) * 0.015;
+                        if score < *best_score {
+                            *best_score = score;
+                            *best_edge = Some(([a, b], p));
+                        }
+                    };
+                    for profile in spline_profiles(sp, origin, model.as_deref()) {
+                        for (i, station) in profile.iter().enumerate() {
+                            for w in station.windows(2) {
+                                consider(w[0], w[1], &mut best_score, &mut best_edge);
                             }
-                            if let Some((lat, along, p)) = ray_near_edge(o, dir, right_0, right_1) {
-                                if along > 0.1 && along <= max_dist {
-                                    if let Some(gd) = ground_dist {
-                                        if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
-                                            continue;
-                                        }
-                                    }
-                                    let ang = lat / along;
-                                    if ang <= 0.045 {
-                                        let score = ang + (along / 100.0) * 0.015;
-                                        if score < best_score {
-                                            best_score = score;
-                                            best_edge = Some(([right_0, right_1], p));
-                                        }
-                                    }
+                            if let Some(next) = profile.get(i + 1) {
+                                for (a, b) in station.iter().zip(next.iter()) {
+                                    consider(*a, *b, &mut best_score, &mut best_edge);
                                 }
                             }
                         }
@@ -10775,6 +10888,26 @@ impl Editor {
         }
         doc.delete_object(jk, id);
         self.junction_options.remove(&id);
+        // (roads joined to it at sharp angles: cut back further, for the corners between them
+        // to be rounded off round their footways)
+        // (a few times over: an arm cut back can bring the kerb lines of its other corner to
+        // meet inside the plate, where before they met beyond it)
+        for _ in 0..(if arms.len() >= 3 { 4 } else { 0 }) {
+            let extra = crate::junction::corner_room(doc, assets, &arms, 30.0);
+            let mut cut = false;
+            for (a, e) in arms.iter_mut().zip(extra) {
+                let e = e.min(reach_along(doc, a.key, a.id, a.at_end) - 3.0);
+                if e > 0.05 {
+                    if let Some(x) = doc.trim(a.key, a.id, a.at_end, e) {
+                        *a = crate::junction::Arm { key: x.0, id: x.1, at_end: x.2 };
+                        cut = true;
+                    }
+                }
+            }
+            if !cut {
+                break;
+            }
+        }
         match arms.len() {
             n if n >= 3 => match crate::junction::make_with(doc, assets, &content, asphalt.as_deref(), centre, &arms, &opts) {
                 Ok(new) => {
@@ -10903,9 +11036,16 @@ impl Editor {
             self.history.touch_tile(doc, *k);
         }
         self.history.touch_global(doc);
+        // (splines whose chain distance the game would refuse the new rows by: given the one
+        // their tile's links say, in the same step, #155)
+        for (k, id, to) in crate::rows::chain_repairs(doc, &chains) {
+            self.history.touch_tile(doc, k);
+            crate::rows::set_chain_offset(doc, k, id, to);
+        }
+        let objects = crate::rows::objects_in(&rows);
         let n = crate::rows::add(doc, rows);
         self.history.commit();
-        self.toast(format!("{} {n}", tr("Rows of objects added:", "Добавлено рядов объектов:")));
+        self.toast(format!("{} {objects} ({} {n})", tr("Objects placed:", "Расставлено объектов:"), tr("rows:", "рядов:")));
     }
 
     /// Change a row (the road's properties): one step while a number is dragged.
@@ -11460,6 +11600,80 @@ pub(crate) fn reach_along(doc: &Document, k: TileKey, id: i64, at_end: bool) -> 
         }
     }
     total
+}
+
+/// The far end of the chain of splines running on from one end of a spline (`x`: tile, id,
+/// that end is its end): how far it runs and where it stops.
+fn chain_far_end(doc: &Document, x: (TileKey, i64, bool)) -> Option<(f64, DVec2)> {
+    let (mut cur, mut total) = (x, 0.0);
+    for _ in 0..16 {
+        let s = doc.spline(cur.0, cur.1)?;
+        total += s.length;
+        let next = if cur.2 { s.prev_id } else { s.next_id };
+        match doc.find_spline(next) {
+            Some((nk, n)) => cur = (nk, n.id, n.next_id == cur.1),
+            None => {
+                let c = omsi_geometry::SplineCurve::from_map(s, tile_origin(cur.0));
+                return Some((total, if cur.2 { c.point_at(0.0) } else { c.end_point() }.truncate()));
+            }
+        }
+    }
+    None
+}
+
+/// The shortest piece of road left between two junctions (m): nearer, they are made one. A
+/// few metres of road between two plates looked like a junction cut off between two others.
+const SHORTEST_BETWEEN_JUNCTIONS: f64 = 10.0;
+
+/// One of openMapper's junctions that the road running on from `x` ends at, when that road
+/// would be cut back (`back`) to less than [`SHORTEST_BETWEEN_JUNCTIONS`]: a junction made just
+/// beside one made before. Cut back to nothing, the road between them was taken away, and both
+/// were left with two arms and made into bends (#152); to a few metres, a sliver of road stood
+/// between the two plates.
+fn plate_beside(doc: &Document, assets: &mut Assets, content: &Path, x: (TileKey, i64, bool), back: f64) -> Option<(TileKey, i64)> {
+    let (len, far) = chain_far_end(doc, x)?;
+    if len >= back + SHORTEST_BETWEEN_JUNCTIONS {
+        return None;
+    }
+    for (k, t) in &doc.tiles {
+        for o in t.tile.objects.iter().filter(|o| is_own_junction(&o.file)) {
+            if (tile_origin(*k) + DVec2::new(o.pos[0], o.pos[1]) - far).length() > 150.0 {
+                continue;
+            }
+            let Some((abs, helpers)) = plate_helpers(content, assets, &o.file) else { continue };
+            if selection::helper_points(doc, *k, o.id, abs, &helpers).iter().any(|(p, _)| (p.truncate() - far).length() < 1.5) {
+                return Some((*k, o.id));
+            }
+        }
+    }
+    None
+}
+
+/// Make ready a junction to take in roads meeting just beside it at `at`: its middle moved
+/// halfway there, so the old arms and the new lie round it alike. Gives back the arms it
+/// holds now (it is found again by them when it is made anew; its helpers move with it).
+fn fold_into_plate(doc: &mut Document, assets: &mut Assets, content: &Path, k: TileKey, id: i64, at: DVec3) -> Vec<crate::junction::Arm> {
+    let Some(file) = doc.object(k, id).map(|o| o.file.clone()) else { return Vec::new() };
+    let Some((abs, helpers)) = plate_helpers(content, assets, &file) else { return Vec::new() };
+    let pts = selection::helper_points(doc, k, id, abs, &helpers);
+    let mut held: Vec<crate::junction::Arm> = Vec::new();
+    for a in selection::arms_of(doc, &pts) {
+        if let Some((ak, sid, at_end)) = selection::free_end_at(doc, a.pos.truncate()) {
+            if !held.iter().any(|x| x.id == sid && x.at_end == at_end) {
+                held.push(crate::junction::Arm { key: ak, id: sid, at_end });
+            }
+        }
+    }
+    let org = tile_origin(k);
+    if let Some(t) = doc.tiles.get_mut(&k) {
+        if let Some(o) = t.tile.objects.iter_mut().find(|o| o.id == id) {
+            let mid = (org + DVec2::new(o.pos[0], o.pos[1]) + at.truncate()) * 0.5;
+            o.pos[0] = mid.x - org.x;
+            o.pos[1] = mid.y - org.y;
+        }
+        t.touch_content();
+    }
+    held
 }
 
 /// Join the two arms left of a junction: roads of different width get a plate that tapers
@@ -16324,6 +16538,42 @@ mod tests {
         assert_eq!(doc.spline(made[0].0, made[0].1).unwrap().map_chain_offset, Some(30.0));
     }
 
+    /// A road drawn into the start of one laid before carries its chain on into it, and a row
+    /// put along both stands whole: the road met kept counting from 0, every row on it lay
+    /// before its spline in the game's eyes and was not drawn (#155).
+    #[test]
+    fn objects_along_a_road_drawn_into_another_all_stand() {
+        let mut ed = editor();
+        ed.follow_ground = false;
+        ed.doc.as_mut().unwrap().tiles.get_mut(&(0, 0)).unwrap().tile.splines[0].map_chain_offset = Some(0.0);
+        let mut assets = Assets::new(std::env::temp_dir().join("openmapper-no-omsi"), std::env::temp_dir().join("openmapper-no-content"));
+        // (north from (50, 10) into spline 3's start at (50, 50))
+        let seg = roads::straight(DVec2::new(50.0, 10.0), DVec2::new(50.0, 50.0)).unwrap();
+        let start = Anchor { pos: DVec3::new(50.0, 10.0, 0.0), heading: 0.0, ..Default::default() };
+        let end = Anchor { pos: DVec3::new(50.0, 50.0, 0.0), heading: 180.0, spline: Some(((0, 0), 3, false)), ..Default::default() };
+        let made = ed.build_road(&mut assets, "Splines\\road.sli", &[seg], 0.0, 0.0, start, Some(end), 4.0).unwrap();
+        ed.history.commit();
+        let doc = ed.doc.as_ref().unwrap();
+        assert_eq!(doc.spline((0, 0), 3).unwrap().prev_id, made.last().unwrap().1);
+        assert_eq!(doc.spline((0, 0), 3).unwrap().map_chain_offset, Some(40.0));
+        let mut sel: Vec<Sel> = made.iter().map(|m| Sel::Spline(m.0, m.1)).collect();
+        sel.push(Sel::Spline((0, 0), 3));
+        ed.set_selection(sel);
+        ed.object_type = Some("Sceneryobjects\\lamp.sco".into());
+        ed.row_params = crate::rows::RowParams { interval: 10.0, offset: 3.0, margin_start: 5.0, margin_end: 5.0, ..Default::default() };
+        ed.place_rows();
+        let doc = ed.doc.as_ref().unwrap();
+        let t = &doc.tiles[&(0, 0)].tile;
+        let ix = crate::place::row_index(doc);
+        let mut ys: Vec<f64> = t.spline_attachments.iter().flat_map(|a| crate::place::row_objects(a, &t.splines, tile_origin((0, 0)), &ix)).map(|o| o.pose.pos.y).collect();
+        ys.sort_by(f64::total_cmp);
+        // (every 10 m from 15 to 75)
+        assert_eq!(ys.len(), 7, "{ys:?}");
+        for (i, y) in ys.iter().enumerate() {
+            assert!((y - (15.0 + 10.0 * i as f64)).abs() < 1e-3, "{ys:?}");
+        }
+    }
+
     /// An end that already continues into another piece is left as it is: the new road
     /// does not become that next piece.
     #[test]
@@ -17478,6 +17728,171 @@ mod tests {
         let _ = std::fs::remove_dir_all(content);
     }
 
+    /// Six streets into one junction, three of them at sharp angles to the others: each road is
+    /// cut back far enough for every corner's kerb to be rounded off wider than its footway. The
+    /// footways of a junction of more than four roads were folded over at its sharp corners and
+    /// fanned out in steps (#152).
+    #[test]
+    fn a_junction_of_six_roads_has_room_for_its_footways_round_every_corner() {
+        let road = "Splines\\Marcel\\str_3spur_12m_Stresowstr2.sli";
+        let Some(omsi) = crate::install::find_omsi_root(&Default::default()) else { return };
+        let content = std::env::temp_dir().join(format!("om-six-{}", std::process::id()));
+        std::fs::create_dir_all(&content).unwrap();
+        let mut assets = Assets::new(omsi, content.clone());
+        for _ in 0..500 { if assets.spline(road).is_some() { break; } assets.poll(); std::thread::sleep(std::time::Duration::from_millis(10)); }
+        if assets.spline(road).is_none() { return }
+        let mut doc = flat_map(1);
+        doc.dir = content.join("maps").join("SIX");
+        let mut ed = Editor::default();
+        ed.content_dir = Some(content.clone());
+        ed.open(doc);
+        ed.set_tool(Tool::Roads);
+        ed.road_type = Some(road.into());
+        ed.snap_angle = false;
+        let lib = Library::default();
+        let click = |ed: &mut Editor, a: &mut Assets, x: f64, y: f64| {
+            ed.cursor = Some(DVec3::new(x, y, 0.0));
+            ed.plan_road(a);
+            ed.road_click(a, &lib);
+            ed.tick(a, 0.0, false);
+        };
+        let settle = |ed: &mut Editor, a: &mut Assets| {
+            for _ in 0..80 { a.poll(); ed.tick(a, 0.0, false); std::thread::sleep(std::time::Duration::from_millis(10)); }
+        };
+        let c = DVec2::new(150.0, 150.0);
+        click(&mut ed, &mut assets, 30.0, 150.0);
+        click(&mut ed, &mut assets, 270.0, 150.0);
+        ed.right_click();
+        click(&mut ed, &mut assets, 150.0, 270.0);
+        click(&mut ed, &mut assets, 150.0, 150.0);
+        ed.right_click();
+        settle(&mut ed, &mut assets);
+        // (each new plate read in before the next road is drawn into it)
+        let plate_ready = |ed: &mut Editor, a: &mut Assets| {
+            for _ in 0..500 { a.poll(); ed.tick(a, 0.0, false); if ed.plate_at(a, c).is_some() { break; } std::thread::sleep(std::time::Duration::from_millis(10)); }
+        };
+        // three more, into its middle from between the others, 40° off them
+        for out in [50.0f64, 220.0, 140.0] {
+            plate_ready(&mut ed, &mut assets);
+            let from = c + crate::roads::dir(out) * 100.0;
+            click(&mut ed, &mut assets, from.x, from.y);
+            click(&mut ed, &mut assets, c.x, c.y);
+            ed.right_click();
+            settle(&mut ed, &mut assets);
+        }
+        let doc = ed.doc.as_ref().unwrap();
+        let plates: Vec<(TileKey, MapObject)> = doc.tiles.iter().flat_map(|(k, t)| t.tile.objects.iter().filter(|o| o.file.contains("junction_")).map(move |o| (*k, o.clone()))).collect();
+        assert_eq!(plates.len(), 1, "one junction");
+        let (k, o) = &plates[0];
+        let (abs, helpers) = plate_helpers(&content, &mut assets, &o.file).expect("its helpers");
+        let pts = selection::helper_points(doc, *k, o.id, abs, &helpers);
+        let arms: Vec<crate::junction::Arm> = selection::arms_of(doc, &pts).iter().filter_map(|a| selection::free_end_at(doc, a.pos.truncate())).map(|(ak, id, at_end)| crate::junction::Arm { key: ak, id, at_end }).collect();
+        eprintln!("{} arms: {:?}", arms.len(), ed.junction_arms(*k, o.id));
+        assert_eq!(arms.len(), 6, "six roads");
+        let more = crate::junction::corner_room(doc, &mut assets, &arms, 30.0);
+        assert!(more.iter().all(|m| *m < 0.1), "corners still too tight for their footways: {more:?}");
+        let _ = std::fs::remove_dir_all(content);
+    }
+
+    /// A street drawn onto the road across just beside a junction, a little past its plate (the
+    /// street across is offset): the piece of road left between the two was too short to keep,
+    /// both junctions were left with two roads each, and both were made into curves (#152).
+    #[test]
+    fn a_road_meeting_the_road_just_past_a_junction_does_not_turn_it_into_curves() {
+        let road = "Splines\\Marcel\\str_3spur_12m_Stresowstr2.sli";
+        let Some(omsi) = crate::install::find_omsi_root(&Default::default()) else { return };
+        let content = std::env::temp_dir().join(format!("om-tjnear-{}", std::process::id()));
+        std::fs::create_dir_all(&content).unwrap();
+        let mut assets = Assets::new(omsi, content.clone());
+        for _ in 0..500 { if assets.spline(road).is_some() { break; } assets.poll(); std::thread::sleep(std::time::Duration::from_millis(10)); }
+        if assets.spline(road).is_none() { return }
+        let mut doc = flat_map(1);
+        doc.dir = content.join("maps").join("TJNEAR");
+        let mut ed = Editor::default();
+        ed.content_dir = Some(content.clone());
+        ed.open(doc);
+        ed.set_tool(Tool::Roads);
+        ed.road_type = Some(road.into());
+        ed.snap_angle = false;
+        let lib = Library::default();
+        let click = |ed: &mut Editor, a: &mut Assets, x: f64, y: f64| {
+            ed.cursor = Some(DVec3::new(x, y, 0.0));
+            ed.plan_road(a);
+            ed.road_click(a, &lib);
+            ed.tick(a, 0.0, false);
+        };
+        let settle = |ed: &mut Editor, a: &mut Assets| {
+            for _ in 0..50 { a.poll(); ed.tick(a, 0.0, false); std::thread::sleep(std::time::Duration::from_millis(10)); }
+        };
+        click(&mut ed, &mut assets, 52.6, 150.0);
+        click(&mut ed, &mut assets, 247.4, 150.0);
+        ed.right_click();
+        click(&mut ed, &mut assets, 150.0, 265.2);
+        click(&mut ed, &mut assets, 150.0, 150.0);
+        ed.right_click();
+        settle(&mut ed, &mut assets);
+        let centre = {
+            let doc = ed.doc.as_ref().unwrap();
+            let o = doc.tiles[&(0, 0)].tile.objects.iter().find(|o| o.file.contains("junction_")).expect("a junction");
+            DVec2::new(o.pos[0], o.pos[1])
+        };
+        let r = {
+            let mut r = None;
+            for _ in 0..500 { assets.poll(); ed.tick(&mut assets, 0.0, false); r = ed.plate_at(&mut assets, centre).map(|p| p.2); if r.is_some() { break; } std::thread::sleep(std::time::Duration::from_millis(10)); }
+            r.expect("the plate")
+        };
+        // (r + 17.5 and r + 21: once two junctions with a few metres of road between them, a
+        // junction cut off between two others)
+        for dx in [r + 1.0, r + 4.0, r + 8.0, r + 17.5, r + 21.0, r + 40.0] {
+            // (from the south, straight north, onto the road across just past the junction)
+            click(&mut ed, &mut assets, centre.x + dx, centre.y - 90.0);
+            click(&mut ed, &mut assets, centre.x + dx, centre.y);
+            ed.right_click();
+            settle(&mut ed, &mut assets);
+            let doc = ed.doc.as_ref().unwrap();
+            let plates: Vec<DVec2> = doc.tiles[&(0, 0)].tile.objects.iter().filter(|o| o.file.contains("junction_")).map(|o| DVec2::new(o.pos[0], o.pos[1])).collect();
+            // (the road across still runs east and west: no piece of it turned north or south)
+            let bent: Vec<(f64, f64, f64)> = doc.tiles[&(0, 0)].tile.splines.iter().filter(|s| !s.deleted && s.radius.abs() > 1e-6).map(|s| (s.pos[0], s.pos[1], s.radius)).collect();
+            eprintln!("dx {dx:.1}: plates {plates:?}, curved pieces {bent:?}");
+            assert!(bent.is_empty(), "dx {dx}: the junctions were made into curves: {bent:?}");
+            assert!(!plates.is_empty(), "dx {dx}: no junction left");
+            // (one junction of four roads, or, far enough apart, two of three: no road end
+            // left loose round them; one plate for both meeting points reaches half the way
+            // between them further each side)
+            let reach = 2.0 * r + if plates.len() == 1 { dx * 0.5 } else { 0.0 };
+            let ends = plates.iter().map(|p| crate::selection::tests::free_ends_near(doc, *p, reach)).sum::<usize>();
+            assert_eq!(ends, 2 + 2 * plates.len(), "dx {dx}: {} junctions, {ends} road ends", plates.len());
+            if plates.len() == 1 {
+                assert!((plates[0].x - (centre.x + dx * 0.5)).abs() < 2.0, "dx {dx}: one junction between the two meeting points: {plates:?}");
+            } else {
+                // (two junctions: a proper piece of road between them)
+                let (w, e) = (plates[0].x.min(plates[1].x), plates[0].x.max(plates[1].x));
+                let between: f64 = doc.tiles[&(0, 0)].tile.splines.iter().filter(|s| !s.deleted && (s.heading - 90.0).abs() < 1.0 && s.pos[0] > w && s.pos[0] + s.length < e).map(|s| s.length).sum();
+                assert!(between >= SHORTEST_BETWEEN_JUNCTIONS - 0.5, "dx {dx}: {between:.1} m of road between the two junctions");
+            }
+            ed.undo();
+            settle(&mut ed, &mut assets);
+        }
+        // (and a street drawn on over the road across, just beside the junction: one junction
+        // of five roads)
+        for dx in [r + 2.0, r + 6.0] {
+            click(&mut ed, &mut assets, centre.x + dx, centre.y - 90.0);
+            click(&mut ed, &mut assets, centre.x + dx, centre.y + 60.0);
+            ed.right_click();
+            settle(&mut ed, &mut assets);
+            let doc = ed.doc.as_ref().unwrap();
+            let plates: Vec<DVec2> = doc.tiles[&(0, 0)].tile.objects.iter().filter(|o| o.file.contains("junction_")).map(|o| DVec2::new(o.pos[0], o.pos[1])).collect();
+            let bent = doc.tiles[&(0, 0)].tile.splines.iter().filter(|s| !s.deleted && s.radius.abs() > 1e-6).count();
+            let ends = plates.iter().map(|p| crate::selection::tests::free_ends_near(doc, *p, 2.0 * r)).sum::<usize>();
+            eprintln!("across, dx {dx:.1}: plates {plates:?}, {bent} curved pieces, {ends} road ends");
+            assert_eq!(bent, 0, "dx {dx}: the junctions were made into curves");
+            assert_eq!((plates.len(), ends), (1, 5), "dx {dx}: one junction of five roads");
+            ed.undo();
+            settle(&mut ed, &mut assets);
+        }
+        let _ = std::fs::remove_dir_all(content);
+    }
+
     /// A street drawn into a T junction's open side a few metres off its middle (the street
     /// across is offset, as in many towns) runs in straight as an arm of its own, not bent
     /// round to the junction's centre (#142).
@@ -17707,6 +18122,43 @@ mod tests {
             eprintln!("grab follow (chain) {i}: {:?}", t.elapsed());
         }
         ed.grab_cancel();
+    }
+
+    #[test]
+    fn vertex_and_edge_snap_hit_a_spline_profile() {
+        let mut doc = flat_map(1);
+        add_spline(&mut doc, (0, 0), 7, 100.0, 100.0, 0.0, 40.0, 0, 0);
+        let mut ed = Editor::default();
+        ed.open(doc);
+        let mut assets = Assets::new(std::env::temp_dir().join("openmapper-no-omsi"), std::env::temp_dir().join("openmapper-no-content"));
+        let model = crate::assets::SplineModel {
+            def: omsi_scenery::Spline {
+                profiles: vec![omsi_scenery::SplineProfile {
+                    points: vec![
+                        omsi_scenery::SplineProfilePoint { x: -2.0, z: 0.0, ..Default::default() },
+                        omsi_scenery::SplineProfilePoint { x: 2.0, z: 1.0, ..Default::default() },
+                    ],
+                    ..Default::default()
+                }],
+                ..Default::default()
+            },
+            materials: Vec::new(),
+            half_width: 2.0,
+        };
+        assets.splines.insert("splines/road.sli".into(), crate::assets::Slot::Ready(std::sync::Arc::new(model)));
+        // heading 0 runs north: the right profile point at 20 m is (102, 120, 1)
+        let vertex = DVec3::new(102.0, 120.0, 1.0);
+        let eye = vertex + DVec3::new(0.15, 0.0, 30.0);
+        let dir = (vertex - eye).normalize();
+        let hit = ed.vertex_at_ray(&mut assets, eye, dir, None, Some(DVec3::ZERO)).expect("a spline vertex");
+        assert!((hit - vertex).length() < 0.4, "snaps to the profile vertex, got {hit}");
+        // midway between stations the aim meets the edge, not only a vertex
+        let on_edge = DVec3::new(102.0, 115.0, 1.0);
+        let eye = on_edge + DVec3::new(0.0, 0.0, 25.0);
+        let dir = (on_edge - eye).normalize();
+        let (edge, at) = ed.edge_at_ray(&mut assets, eye, dir, None, true).expect("a spline edge");
+        assert!((at - on_edge).length() < 0.4, "the hit lies on the edge, got {at}");
+        assert!((edge[0].x - 102.0).abs() < 0.05 && (edge[1].x - 102.0).abs() < 0.05, "the edge is the profile's, got {edge:?}");
     }
 
     #[test]

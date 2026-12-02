@@ -129,9 +129,13 @@ struct TileUniform {
 #[repr(C)]
 #[derive(Clone, Copy, Pod, Zeroable)]
 struct GroundUniform {
-    layers: [[f32; 4]; 9],
+    layers: [[f32; 4]; GROUND_LAYERS],
     count: [f32; 4],
 }
+
+/// Ground layers the terrain shader draws (the base and up to 63 painted ones; OMSI maps such
+/// as Bad Hügelsdorf paint well past the eighth). Keep `terrain.wgsl`'s `Ground` the same size.
+const GROUND_LAYERS: usize = 64;
 
 /// The brush circle drawn on the ground.
 #[derive(Clone, Copy)]
@@ -203,7 +207,9 @@ struct GpuTile {
     uniform: wgpu::Buffer,
     /// Its own paint masks, made when it has paint (else the shared blank one: a tile of
     /// plain ground costs the GPU its terrain alone, so a map of thousands of tiles fits).
-    masks: Option<[wgpu::Texture; 2]>,
+    /// One page holds four layers' masks (`r g b a`, layers 1-4, 5-8, …): as many pages as its
+    /// highest painted layer needs.
+    masks: Option<(wgpu::Texture, u32)>,
     /// Where the ground is cut away under roads (alpha 0), `CUT` texels a side; its own only
     /// while something is cut (else the shared uncut one).
     cut: Option<wgpu::Texture>,
@@ -221,7 +227,7 @@ struct GpuTile {
     uniform_now: [f32; 8],
     /// Its paint masks' and ground cut's views (the bind group is made again with them
     /// when its imagery changes) and the imagery's revision bound.
-    views: [wgpu::TextureView; 3],
+    views: [wgpu::TextureView; 2],
     imagery_rev: u64,
     /// Its box relative to the render anchor.
     bbox: Aabb,
@@ -601,16 +607,15 @@ fn upload_image(device: &wgpu::Device, queue: &wgpu::Queue, img: &omsi_texture::
 }
 
 /// A tile's bind group: its uniform, paint masks, ground cut and imagery.
-fn tile_bind(device: &wgpu::Device, layout: &wgpu::BindGroupLayout, uniform: &wgpu::Buffer, views: &[wgpu::TextureView; 3], mask_sampler: &wgpu::Sampler, imagery: &imagery::Imagery, k: TileKey) -> wgpu::BindGroup {
+fn tile_bind(device: &wgpu::Device, layout: &wgpu::BindGroupLayout, uniform: &wgpu::Buffer, views: &[wgpu::TextureView; 2], mask_sampler: &wgpu::Sampler, imagery: &imagery::Imagery, k: TileKey) -> wgpu::BindGroup {
     device.create_bind_group(&wgpu::BindGroupDescriptor {
         label: Some("tile"),
         layout,
         entries: &[
             wgpu::BindGroupEntry { binding: 0, resource: uniform.as_entire_binding() },
             wgpu::BindGroupEntry { binding: 1, resource: wgpu::BindingResource::TextureView(&views[0]) },
-            wgpu::BindGroupEntry { binding: 2, resource: wgpu::BindingResource::TextureView(&views[1]) },
             wgpu::BindGroupEntry { binding: 3, resource: wgpu::BindingResource::Sampler(mask_sampler) },
-            wgpu::BindGroupEntry { binding: 4, resource: wgpu::BindingResource::TextureView(&views[2]) },
+            wgpu::BindGroupEntry { binding: 4, resource: wgpu::BindingResource::TextureView(&views[1]) },
             wgpu::BindGroupEntry { binding: 5, resource: wgpu::BindingResource::TextureView(imagery.view(k).0) },
             wgpu::BindGroupEntry { binding: 6, resource: wgpu::BindingResource::Sampler(&imagery.sampler) },
         ],
@@ -760,7 +765,7 @@ impl Renderer {
         let (shadow_globals, shadow_globals_bind) = mk_globals(&no_shadow);
         let tile_layout = device.create_bind_group_layout(&wgpu::BindGroupLayoutDescriptor {
             label: Some("tile"),
-            entries: &[uniform_entry(0), texture_entry(1, wgpu::TextureViewDimension::D2), texture_entry(2, wgpu::TextureViewDimension::D2), sampler_entry(3), texture_entry(4, wgpu::TextureViewDimension::D2), texture_entry(5, wgpu::TextureViewDimension::D2), sampler_entry(6)],
+            entries: &[uniform_entry(0), texture_entry(1, wgpu::TextureViewDimension::D2Array), sampler_entry(3), texture_entry(4, wgpu::TextureViewDimension::D2), texture_entry(5, wgpu::TextureViewDimension::D2), sampler_entry(6)],
         });
         let ground_layout = device.create_bind_group_layout(&wgpu::BindGroupLayoutDescriptor {
             label: Some("ground"),
@@ -952,7 +957,24 @@ impl Renderer {
         let white = solid_texture(device, queue, [255, 255, 255, 255], true);
         let flat_normal = solid_texture(device, queue, [128, 128, 255, 255], false);
         let default_orm = solid_texture(device, queue, [255, 200, 0, 255], false);
-        let zero_mask = solid_texture(device, queue, [0, 0, 0, 0], false);
+        let zero_mask = {
+            let t = device.create_texture_with_data(
+                queue,
+                &wgpu::TextureDescriptor {
+                    label: Some("zero mask"),
+                    size: wgpu::Extent3d { width: 1, height: 1, depth_or_array_layers: 1 },
+                    mip_level_count: 1,
+                    sample_count: 1,
+                    dimension: wgpu::TextureDimension::D2,
+                    format: wgpu::TextureFormat::Rgba8Unorm,
+                    usage: wgpu::TextureUsages::TEXTURE_BINDING,
+                    view_formats: &[],
+                },
+                wgpu::util::TextureDataOrder::LayerMajor,
+                &[0, 0, 0, 0],
+            );
+            t.create_view(&wgpu::TextureViewDescriptor { dimension: Some(wgpu::TextureViewDimension::D2Array), ..Default::default() })
+        };
         let uncut = solid_texture(device, queue, [255; 4], false);
         let tree_mesh = upload_mesh(device, &crate::assets::tree_mesh());
         let marker = upload_mesh(device, &marker_mesh());
@@ -1467,7 +1489,7 @@ impl Renderer {
             if need_new {
                 let vb = device.create_buffer(&wgpu::BufferDescriptor { label: Some("tile vb"), size: (TERRAIN_SAMPLES * TERRAIN_SAMPLES * std::mem::size_of::<TerrainVertex>()) as u64, usage: wgpu::BufferUsages::VERTEX | wgpu::BufferUsages::COPY_DST, mapped_at_creation: false });
                 let uniform = device.create_buffer(&wgpu::BufferDescriptor { label: Some("tile u"), size: std::mem::size_of::<TileUniform>() as u64, usage: wgpu::BufferUsages::UNIFORM | wgpu::BufferUsages::COPY_DST, mapped_at_creation: false });
-                let views = [self.zero_mask.clone(), self.zero_mask.clone(), self.uncut.clone()];
+                let views = [self.zero_mask.clone(), self.uncut.clone()];
                 let bind = tile_bind(device, &self.tile_layout, &uniform, &views, &self.mask_sampler, &self.imagery, k);
                 let imagery_rev = self.imagery.view(k).1;
                 self.tiles.insert(k, GpuTile { vb, uniform, masks: None, cut: None, cut_key: 0, bind, terrain_rev: 0, mask_rev: 0, walls: None, fitted: None, uniform_now: [f32::NAN; 8], views, imagery_rev, bbox: Aabb::ALL });
@@ -1495,52 +1517,52 @@ impl Renderer {
             }
             if gt.mask_rev != t.mask_rev {
                 gt.mask_rev = t.mask_rev;
-                let painted = (1..9).any(|layer| matches!(t.masks.get(layer), Some(Some(_))) && doc.global.ground_textures.get(layer).is_some());
-                if !painted {
-                    // (no paint: the shared blank mask)
-                    if gt.masks.take().is_some() {
-                        gt.views[0] = self.zero_mask.clone();
-                        gt.views[1] = self.zero_mask.clone();
-                        gt.bind = tile_bind(device, &self.tile_layout, &gt.uniform, &gt.views, &self.mask_sampler, &self.imagery, k);
+                let top = (1..GROUND_LAYERS.min(doc.global.ground_textures.len())).rev().find(|&layer| matches!(t.masks.get(layer), Some(Some(_))));
+                match top {
+                    None => {
+                        // (no paint: the shared blank mask)
+                        if gt.masks.take().is_some() {
+                            gt.views[0] = self.zero_mask.clone();
+                            gt.bind = tile_bind(device, &self.tile_layout, &gt.uniform, &gt.views, &self.mask_sampler, &self.imagery, k);
+                        }
                     }
-                } else {
-                    if gt.masks.is_none() {
-                        let mk = || {
-                            device.create_texture(&wgpu::TextureDescriptor {
+                    Some(top) => {
+                        let pages = (top as u32 - 1) / 4 + 1;
+                        if gt.masks.as_ref().map(|m| m.1) != Some(pages) {
+                            let tex = device.create_texture(&wgpu::TextureDescriptor {
                                 label: Some("mask"),
-                                size: wgpu::Extent3d { width: 256, height: 256, depth_or_array_layers: 1 },
+                                size: wgpu::Extent3d { width: 256, height: 256, depth_or_array_layers: pages },
                                 mip_level_count: 1,
                                 sample_count: 1,
                                 dimension: wgpu::TextureDimension::D2,
                                 format: wgpu::TextureFormat::Rgba8Unorm,
                                 usage: wgpu::TextureUsages::TEXTURE_BINDING | wgpu::TextureUsages::COPY_DST,
                                 view_formats: &[],
-                            })
-                        };
-                        let masks = [mk(), mk()];
-                        gt.views[0] = masks[0].create_view(&Default::default());
-                        gt.views[1] = masks[1].create_view(&Default::default());
-                        gt.masks = Some(masks);
-                        gt.bind = tile_bind(device, &self.tile_layout, &gt.uniform, &gt.views, &self.mask_sampler, &self.imagery, k);
-                    }
-                    for (half, tex) in gt.masks.as_ref().unwrap().iter().enumerate() {
-                        let mut data = vec![0u8; 256 * 256 * 4];
-                        for ch in 0..4 {
-                            let layer = 1 + half * 4 + ch;
-                            let (Some(Some(m)), Some(g)) = (t.masks.get(layer), doc.global.ground_textures.get(layer)) else { continue };
-                            let size = crate::doc::mask_size(g);
-                            for y in 0..256 {
-                                for x in 0..256 {
-                                    data[(y * 256 + x) * 4 + ch] = m[(y * size / 256) * size + x * size / 256];
+                            });
+                            gt.views[0] = tex.create_view(&wgpu::TextureViewDescriptor { dimension: Some(wgpu::TextureViewDimension::D2Array), ..Default::default() });
+                            gt.masks = Some((tex, pages));
+                            gt.bind = tile_bind(device, &self.tile_layout, &gt.uniform, &gt.views, &self.mask_sampler, &self.imagery, k);
+                        }
+                        let tex = &gt.masks.as_ref().unwrap().0;
+                        for page in 0..pages {
+                            let mut data = vec![0u8; 256 * 256 * 4];
+                            for ch in 0..4 {
+                                let layer = 1 + page as usize * 4 + ch;
+                                let (Some(Some(m)), Some(g)) = (t.masks.get(layer), doc.global.ground_textures.get(layer)) else { continue };
+                                let size = crate::doc::mask_size(g);
+                                for y in 0..256 {
+                                    for x in 0..256 {
+                                        data[(y * 256 + x) * 4 + ch] = m[(y * size / 256) * size + x * size / 256];
+                                    }
                                 }
                             }
+                            queue.write_texture(
+                                wgpu::TexelCopyTextureInfo { texture: tex, mip_level: 0, origin: wgpu::Origin3d { x: 0, y: 0, z: page }, aspect: wgpu::TextureAspect::All },
+                                &data,
+                                wgpu::TexelCopyBufferLayout { offset: 0, bytes_per_row: Some(256 * 4), rows_per_image: Some(256) },
+                                wgpu::Extent3d { width: 256, height: 256, depth_or_array_layers: 1 },
+                            );
                         }
-                        queue.write_texture(
-                            wgpu::TexelCopyTextureInfo { texture: tex, mip_level: 0, origin: wgpu::Origin3d::ZERO, aspect: wgpu::TextureAspect::All },
-                            &data,
-                            wgpu::TexelCopyBufferLayout { offset: 0, bytes_per_row: Some(256 * 4), rows_per_image: Some(256) },
-                            wgpu::Extent3d { width: 256, height: 256, depth_or_array_layers: 1 },
-                        );
                     }
                 }
             }
@@ -2175,7 +2197,7 @@ impl Renderer {
             // or plates take the ground away)
             if cut.rgba.iter().all(|&b| b == 255) {
                 if g.cut.take().is_some() {
-                    g.views[2] = self.uncut.clone();
+                    g.views[1] = self.uncut.clone();
                     g.bind = tile_bind(&gpu.device, &self.tile_layout, &g.uniform, &g.views, &self.mask_sampler, &self.imagery, key);
                 }
                 continue;
@@ -2191,7 +2213,7 @@ impl Renderer {
                     usage: wgpu::TextureUsages::TEXTURE_BINDING | wgpu::TextureUsages::COPY_DST,
                     view_formats: &[],
                 });
-                g.views[2] = tex.create_view(&Default::default());
+                g.views[1] = tex.create_view(&Default::default());
                 g.cut = Some(tex);
                 g.bind = tile_bind(&gpu.device, &self.tile_layout, &g.uniform, &g.views, &self.mask_sampler, &self.imagery, key);
             }
@@ -2317,7 +2339,7 @@ impl Renderer {
             }
             None
         };
-        let layers: Vec<_> = doc.global.ground_textures.iter().take(9).collect();
+        let layers: Vec<_> = doc.global.ground_textures.iter().take(GROUND_LAYERS).collect();
         let mut key = seasons.join("|");
         let mut imgs = Vec::new();
         for g in &layers {
@@ -2362,7 +2384,7 @@ impl Renderer {
         };
         let tex = mk_array(512, &|i| imgs.get(i).and_then(|x| x.0.as_ref()).map(|t| t.image.clone()), [96, 120, 70, 255]);
         let det = mk_array(256, &|i| imgs.get(i).and_then(|x| x.1.as_ref()).map(|t| t.image.clone()), [255, 255, 255, 255]);
-        let mut u = GroundUniform { layers: [[1.0, 1.0, 0.0, 0.0]; 9], count: [imgs.len() as f32, 0.0, 0.0, 0.0] };
+        let mut u = GroundUniform { layers: [[1.0, 1.0, 0.0, 0.0]; GROUND_LAYERS], count: [imgs.len() as f32, 0.0, 0.0, 0.0] };
         for (i, x) in imgs.iter().enumerate() {
             u.layers[i] = [x.2, x.3, 0.0, 0.0];
         }
@@ -3202,6 +3224,18 @@ mod tests {
         assert!(bytes <= 256 * 1024 * 1024, "{bytes} bytes is more than a 256 MB buffer");
         // (and the paths round the crossing stay well inside it)
         assert!(NEIGHBOUR_POINTS * std::mem::size_of::<OverlayVertex>() <= 16 * 1024 * 1024);
+    }
+
+    /// Bad Hügelsdorf paints its ground in more than nine layers: those past the eighth were
+    /// left out, and the car park at Augustaplatz stood unpainted. The shader takes all the
+    /// layers the renderer hands it, and still compiles.
+    #[test]
+    fn the_terrain_shader_takes_every_ground_layer() {
+        let src = format!("{COMMON}\n{}", include_str!("terrain.wgsl"));
+        let module = wgpu::naga::front::wgsl::parse_str(&src).expect("terrain.wgsl parses");
+        wgpu::naga::valid::Validator::new(wgpu::naga::valid::ValidationFlags::all(), wgpu::naga::valid::Capabilities::all()).validate(&module).expect("terrain.wgsl validates");
+        assert!(src.contains(&format!("layers: array<vec4<f32>, {GROUND_LAYERS}>")), "terrain.wgsl's Ground holds GROUND_LAYERS layers");
+        assert!(GROUND_LAYERS > 9);
     }
 
     fn a_material(alpha: Alpha, texture: Option<&str>) -> Material {

@@ -367,7 +367,7 @@ mod tests {
         let a_while_ago = || Some(std::time::Instant::now() - std::time::Duration::from_millis(500));
         m.built = a_while_ago();
         let first = m.key;
-        lib.assets.push(Asset { kind: Kind::Spline, rel: "Splines\\road.sli".into(), name: "road".into(), dir: String::new(), category: Category::Roads, haystack: String::new(), from_content: false, is_bus_stop: false, is_entry_point: false, is_car_park: false, abs_height: false, lamp: false, light_head: false, light_program: false, helpers: Vec::new(), paths: 0, half_width: 0.0, lanes: (0, 0, 0) });
+        lib.assets.push(Asset { kind: Kind::Spline, rel: "Splines\\road.sli".into(), name: "road".into(), dir: String::new(), category: Category::Roads, haystack: String::new(), from_content: false, is_bus_stop: false, is_entry_point: false, is_car_park: false, abs_height: false, lamp: false, light_head: false, light_program: false, helpers: Vec::new(), paths: 0, half_width: 0.0, lanes: (0, 0, 0), spline_paths: Vec::new() });
         lib.reindex_for_tests();
         m.rebuild(&doc, &lib, false);
         assert_eq!(m.key, first, "not made again for the catalogue alone");
