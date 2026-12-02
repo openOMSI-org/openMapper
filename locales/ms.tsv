@@ -3285,3 +3285,12 @@ Fork length	Panjang simpang cabang
 From the road's end to where the branches start; auto: a taper of 1 in 4	Dari hujung jalan hingga permulaan cabang; auto: peralihan 1 dalam 4
 Slip road of the chosen road type	Susur keluar jenis jalan yang dipilih
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Susur keluar adalah jenis yang dipilih dalam alat Jalan (tanjakan sehala yang lebih sempit); mati: jenis jalan itu sendiri
+Click a tile first (Shift+click adds more)	Klik jubin dahulu (Shift+klik menambah lagi)
+Export tiles as OBJ	Eksport jubin sebagai OBJ
+nothing there has a model to export	tiada model di situ untuk dieksport
+still loading, left out	masih dimuatkan, ditinggalkan
+Tiles chosen:	Jubin dipilih:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+klik menambah satu lagi. Klik kanan membuang jubin daripada peta.
+Export objects and splines as OBJ…	Eksport objek dan spline sebagai OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Klik satu jubin, Shift+klik untuk menambah. Menulis setiap objek, jalan dan barisan objek pada jubin itu ke dalam satu OBJ untuk Blender.
+Chosen:	Dipilih:

@@ -3285,3 +3285,12 @@ Fork length	ความยาวทางแยก
 From the road's end to where the branches start; auto: a taper of 1 in 4	จากปลายถนนถึงจุดเริ่มกิ่ง; อัตโนมัติ: ช่วงเปลี่ยน 1 ต่อ 4
 Slip road of the chosen road type	ทางออกเป็นชนิดถนนที่เลือก
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	ทางออกจะเป็นชนิดที่เลือกในเครื่องมือถนน (ทางลาดเดินรถทางเดียวที่แคบกว่า) ปิด: ชนิดเดียวกับถนน
+Click a tile first (Shift+click adds more)	คลิกไทล์ก่อน (Shift+คลิกเพื่อเพิ่มอีก)
+Export tiles as OBJ	ส่งออกไทล์เป็น OBJ
+nothing there has a model to export	ไม่มีโมเดลให้ส่งออก
+still loading, left out	ยังโหลดอยู่ จึงไม่ได้ใส่
+Tiles chosen:	ไทล์ที่เลือก:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+คลิกเพื่อเพิ่มอีกหนึ่ง คลิกขวาเพื่อลบไทล์ออกจากแผนที่
+Export objects and splines as OBJ…	ส่งออกวัตถุและสไปลน์เป็น OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	คลิกไทล์ แล้ว Shift+คลิกเพื่อเพิ่มอีก เขียนวัตถุ ถนน และแถววัตถุบนไทล์เหล่านั้นลงใน OBJ เดียวสำหรับ Blender
+Chosen:	ที่เลือก:

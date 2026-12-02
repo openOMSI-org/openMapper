@@ -3285,3 +3285,12 @@ Fork length	分岐の長さ
 From the road's end to where the branches start; auto: a taper of 1 in 4	道路の端から枝道の始まりまで。自動：1対4のすりつけ
 Slip road of the chosen road type	出口ランプを選んだ道路の種類にする
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	出口ランプは道路ツールで選んだ種類（狭い一方通行のランプなど）になります。オフ：元の道路と同じ種類
+Click a tile first (Shift+click adds more)	先にタイルをクリックしてください（Shift+クリックで追加）
+Export tiles as OBJ	タイルを OBJ としてエクスポート
+nothing there has a model to export	書き出せるモデルがありません
+still loading, left out	まだ読み込み中のため除外
+Tiles chosen:	選んだタイル:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+クリックでもう一つ追加します。右クリックでタイルを地図から削除します。
+Export objects and splines as OBJ…	オブジェクトとスプラインを OBJ としてエクスポート…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	タイルをクリックし、Shift+クリックで追加します。そのタイルのオブジェクト、道路、並んだオブジェクトを Blender 用の一つの OBJ に書き出します。
+Chosen:	選択:

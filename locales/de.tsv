@@ -3283,3 +3283,12 @@ Fork length	Länge der Gabelung
 From the road's end to where the branches start; auto: a taper of 1 in 4	Vom Straßenende bis zum Beginn der Äste; auto: ein Übergang von 1 zu 4
 Slip road of the chosen road type	Ausfahrt im gewählten Straßentyp
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Die Ausfahrt hat den im Straßen-Werkzeug gewählten Typ (eine schmalere Einbahn-Rampe); aus: den der Straße
+Click a tile first (Shift+click adds more)	Zuerst eine Kachel anklicken (Umschalt+Klick fügt weitere hinzu)
+Export tiles as OBJ	Kacheln als OBJ exportieren
+nothing there has a model to export	dort gibt es kein Modell zum Exportieren
+still loading, left out	werden noch geladen, ausgelassen
+Tiles chosen:	Kacheln gewählt:
+Shift+click adds another. Right-click removes a tile from the map.	Umschalt+Klick fügt eine weitere hinzu. Rechtsklick entfernt eine Kachel von der Karte.
+Export objects and splines as OBJ…	Objekte und Splines als OBJ exportieren…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Eine Kachel anklicken, Umschalt+Klick fügt weitere hinzu. Schreibt jedes Objekt, jede Straße und jede Objekt-Reihe dieser Kacheln in eine OBJ für Blender.
+Chosen:	Gewählt:
