@@ -3264,3 +3264,25 @@ Reload the map when its files change	Kaart opnieuw laden als de bestanden verand
 On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Aan: wat een ander programma (de editor van OMSI 2, een hulpmiddel) in de bestanden van de kaart schrijft, wordt elke twee seconden vanzelf ingelezen. Uit: de kaart blijft zoals ze is tot u Opnieuw laden van schijf kiest
 Reload objects and textures when their files change	Objecten en texturen opnieuw laden als hun bestanden veranderen
 On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Aan: objecten, wegen en texturen die in de contentmap of de installatie zijn toegevoegd of gewijzigd, verschijnen vanzelf in de catalogus en de weergave. Uit: ze worden ingelezen als de kaart opnieuw wordt geopend
+Press on a road's free end	Druk op het vrije einde van een weg
+The fork's plate needs a content folder to be written into	De plaat van de splitsing heeft een contentmap nodig om in te schrijven
+The road type could not be read	Het wegtype kon niet worden gelezen
+The fork leaves the map: add tiles there first	De splitsing gaat buiten de kaart: voeg daar eerst tegels toe
+Fork	Splitsing
+The branches could not be laid	De takken konden niet worden gelegd
+Fork made: draw on from the branches' ends with the Roads tool	Splitsing gemaakt: teken verder vanaf de einden van de takken met het Wegen-gereedschap
+The fork's plate could not be made	De plaat van de splitsing kon niet worden gemaakt
+Fork Tool	Splitsing-gereedschap
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Vink aan en druk op het vrije einde van een weg: de weg splitst zich daar in tweeën, als Y of met een afrit, verbonden door een plaat met eigen asfalt, stoepranden en AI-paden naar beide takken. Teken verder vanaf de einden van de takken met het Wegen-gereedschap
+Y	Y
+Both branches turn away, one each side	Beide takken buigen af, één naar elke kant
+Exit right	Afrit rechts
+The road goes on straight; a slip road leaves it to the right	De weg gaat rechtdoor; een afrit gaat er rechts vanaf
+Exit left	Afrit links
+The road goes on straight; a slip road leaves it to the left	De weg gaat rechtdoor; een afrit gaat er links vanaf
+Angle between branches	Hoek tussen de takken
+Branch length	Lengte van de takken
+Fork length	Lengte van de splitsing
+From the road's end to where the branches start; auto: a taper of 1 in 4	Van het einde van de weg tot waar de takken beginnen; auto: een overgang van 1 op 4
+Slip road of the chosen road type	Afrit van het gekozen wegtype
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	De afrit krijgt het type dat in het Wegen-gereedschap is gekozen (een smallere eenrichtingsafrit); uit: dat van de weg zelf

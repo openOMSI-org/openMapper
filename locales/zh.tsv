@@ -3259,3 +3259,25 @@ Reload the map when its files change	文件更改时重新加载地图
 On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	开启：其他程序（OMSI 2 的编辑器、工具）写入地图文件的内容，每两秒自动读入。关闭：在你选择“从磁盘重新加载”之前，地图保持不变
 Reload objects and textures when their files change	文件更改时重新加载物体和纹理
 On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	开启：在内容文件夹或安装目录中新增或更改的物体、道路和纹理，会自动出现在目录和视图中。关闭：下次打开地图时才读入
+Press on a road's free end	按下道路的空闲端点
+The fork's plate needs a content folder to be written into	分岔的路面板需要可写入的内容文件夹
+The road type could not be read	无法读取道路类型
+The fork leaves the map: add tiles there first	分岔超出地图：请先在那里添加图块
+Fork	分岔
+The branches could not be laid	无法铺设分支
+Fork made: draw on from the branches' ends with the Roads tool	已创建分岔：用道路工具从分支端点继续绘制
+The fork's plate could not be made	无法创建分岔的路面板
+Fork Tool	分岔工具
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	勾选后按下道路的空闲端点：道路会在该处分成两条，呈 Y 字形或带出口匝道，由一块有自己的沥青、路缘石及通往两条分支的 AI 路径的路面板相连。用道路工具从分支端点继续绘制
+Y	Y
+Both branches turn away, one each side	两条分支向两侧分开，每侧一条
+Exit right	右侧出口
+The road goes on straight; a slip road leaves it to the right	道路直行；出口匝道向右分出
+Exit left	左侧出口
+The road goes on straight; a slip road leaves it to the left	道路直行；出口匝道向左分出
+Angle between branches	分支间的角度
+Branch length	分支长度
+Fork length	分岔长度
+From the road's end to where the branches start; auto: a taper of 1 in 4	从道路端点到分支起点；自动：1 比 4 的渐变段
+Slip road of the chosen road type	出口匝道使用所选道路类型
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	出口匝道会使用道路工具中所选的类型（较窄的单向匝道）；关闭时与原道路相同

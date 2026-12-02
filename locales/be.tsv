@@ -3263,3 +3263,25 @@ Reload the map when its files change	Перазагружаць карту пр�
 On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Уключана: тое, што іншая праграма (рэдактар OMSI 2, утыліта) запісала ў файлы карты, падгружаецца само кожныя дзве секунды. Выключана: карта застаецца як ёсць, пакуль вы не выбераце «Загрузіць з дыска»
 Reload objects and textures when their files change	Перазагружаць аб'екты і тэкстуры пры змене іх файлаў
 On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Уключана: аб'екты, дарогі і тэкстуры, дададзеныя або змененыя ў папцы кантэнту ці ва ўсталёўцы, самі з'яўляюцца ў каталогу і на выглядзе. Выключана: яны чытаюцца пры наступным адкрыцці карты
+Press on a road's free end	Націсніце на свабодны канец дарогі
+The fork's plate needs a content folder to be written into	Для пляцоўкі развілкі патрэбна папка кантэнту
+The road type could not be read	Не ўдалося прачытаць тып дарогі
+The fork leaves the map: add tiles there first	Развілка выходзіць за карту: спачатку дадайце тайлы
+Fork	Развілка
+The branches could not be laid	Не ўдалося пракласці галіны
+Fork made: draw on from the branches' ends with the Roads tool	Развілка зроблена: працягвайце дарогі ад канцоў галін інструментам «Дарогі»
+The fork's plate could not be made	Не ўдалося зрабіць пляцоўку развілкі
+Fork Tool	Інструмент «Развілка»
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Уключыце і націсніце на свабодны канец дарогі: дарога падзеліцца там на дзве, літарай Y або са з'ездам, злучаныя пляцоўкай са сваім асфальтам, бардзюрамі і шляхамі ІІ у абедзве галіны. Працягвайце дарогі ад канцоў галін інструментам «Дарогі»
+Y	Y
+Both branches turn away, one each side	Абедзве галіны адыходзяць убок, па адной з кожнага боку
+Exit right	З'езд управа
+The road goes on straight; a slip road leaves it to the right	Дарога ідзе прама; з'езд адыходзіць ад яе ўправа
+Exit left	З'езд улева
+The road goes on straight; a slip road leaves it to the left	Дарога ідзе прама; з'езд адыходзіць ад яе ўлева
+Angle between branches	Вугал паміж галінамі
+Branch length	Даўжыня галін
+Fork length	Даўжыня развілкі
+From the road's end to where the branches start; auto: a taper of 1 in 4	Ад канца дарогі да пачатку галін; аўта: пераход 1 да 4
+Slip road of the chosen road type	З'езд выбранага тыпу дарогі
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	З'езд будзе выбранага ў інструменце «Дарогі» тыпу (напрыклад, вузкі аднабаковы); выключана — таго ж тыпу, што дарога

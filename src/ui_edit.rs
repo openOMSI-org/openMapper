@@ -1056,8 +1056,46 @@ pub fn road_options(ui: &mut egui::Ui, ed: &mut Editor) {
 
 /// The Roads tool's bus pocket tool: with the box ticked a click on a road lays a pocket
 /// there, again and again, until it is switched off.
+/// The Roads tool's fork tool: with the box ticked a click on a road's free end splits the
+/// road in two there (`crate::fork`), until it is switched off.
+pub fn fork_options(ui: &mut egui::Ui, ed: &mut Editor) {
+    use crate::fork::Shape;
+    let r = check(ui, &mut ed.fork_tool, icons::labelled(Icon::Crossing, tr("Fork Tool", "Инструмент «Развилка»")));
+    if r.on_hover_text(tr("Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool", "Включите и нажмите на свободный конец дороги: дорога разделится там на две, буквой Y или со съездом, соединённые площадкой со своим асфальтом, бордюрами и путями ИИ в обе ветви. Продолжайте дороги от концов ветвей инструментом «Дороги»")).changed() && ed.fork_tool {
+        ed.bus_pocket = false;
+    }
+    if !ed.fork_tool {
+        return;
+    }
+    let p = &mut ed.fork;
+    egui::Frame::new().inner_margin(Margin { left: 18, ..Default::default() }).show(ui, |ui| {
+        ui.horizontal_wrapped(|ui| {
+            ui.selectable_value(&mut p.shape, Shape::Y, tr("Y", "Y")).on_hover_text(tr("Both branches turn away, one each side", "Обе ветви уходят в стороны, по одной с каждой стороны"));
+            ui.selectable_value(&mut p.shape, Shape::ExitRight, tr("Exit right", "Съезд вправо")).on_hover_text(tr("The road goes on straight; a slip road leaves it to the right", "Дорога идёт прямо; съезд уходит от неё вправо"));
+            ui.selectable_value(&mut p.shape, Shape::ExitLeft, tr("Exit left", "Съезд влево")).on_hover_text(tr("The road goes on straight; a slip road leaves it to the left", "Дорога идёт прямо; съезд уходит от неё влево"));
+        });
+        egui::Grid::new("fork").num_columns(2).spacing(Vec2::new(6.0, 4.0)).show(ui, |ui| {
+            prop_row(ui, tr("Angle between branches", "Угол между ветвями"), |ui| {
+                ui.add(egui::DragValue::new(&mut p.angle).range(5.0..=90.0).speed(0.5).suffix("°"));
+            });
+            prop_row(ui, tr("Branch length", "Длина ветвей"), |ui| {
+                ui.add(egui::DragValue::new(&mut p.branch).range(5.0..=500.0).speed(0.5).suffix(" m"));
+            });
+            prop_row(ui, tr("Fork length", "Длина развилки"), |ui| {
+                ui.add(egui::DragValue::new(&mut p.length).range(0.0..=150.0).speed(0.5).suffix(" m").custom_formatter(move |v, _| if v <= 0.5 { tr("auto", "авто").to_string() } else { format!("{v:.1} m") })).on_hover_text(tr("From the road's end to where the branches start; auto: a taper of 1 in 4", "От конца дороги до начала ветвей; авто: переход 1 к 4"));
+            });
+        });
+        if p.shape != Shape::Y {
+            check(ui, &mut p.slip_type, tr("Slip road of the chosen road type", "Съезд выбранного типа дороги")).on_hover_text(tr("The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own", "Съезд будет выбранного в инструменте «Дороги» типа (например, узкий односторонний); выключено — того же типа, что дорога"));
+        }
+    });
+}
+
 pub fn pocket_options(ui: &mut egui::Ui, ed: &mut Editor) {
     let r = check(ui, &mut ed.bus_pocket, icons::labelled(Icon::Road, tr("Bus Pocket Tool", "Инструмент «Автобусный карман»")));
+    if r.changed() && ed.bus_pocket {
+        ed.fork_tool = false;
+    }
     r.on_hover_text(tr("Tick it, then press on a road: a bus pocket is laid there, on the kerb the road's own traffic keeps to. It stays on, pocket after pocket, until you untick it", "Включите и нажимайте на дорогу: там появится автобусный карман, со стороны бордюра, к которому прижимается движение дороги. Инструмент работает, пока вы его не выключите"));
     if !ed.bus_pocket {
         return;

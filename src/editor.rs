@@ -561,6 +561,10 @@ pub struct Editor {
     /// switched off. The road type of the pocket (one made with a pocket lane) and the length
     /// of the bay where it is full width (m).
     pub bus_pocket: bool,
+    /// The Roads tool's fork tool: a click on a road's free end splits it in two there
+    /// (`crate::fork`), until it is switched off; and how.
+    pub fork_tool: bool,
+    pub fork: crate::fork::Params,
     /// The custom junctions saved (read when first needed) and whether automatic junctions
     /// use those that fit.
     pub custom_layouts: Option<Vec<crate::cjunction::Layout>>,
@@ -857,6 +861,8 @@ impl Default for Editor {
             replan: false,
             roundabout: false,
             bus_pocket: false,
+            fork_tool: false,
+            fork: Default::default(),
             custom_layouts: None,
             use_custom: true,
             pocket_type: None,
@@ -2739,6 +2745,7 @@ impl Editor {
                 self.drag = Drag::Brush;
             }
             Tool::Roads if self.bus_pocket && !self.drawing_paths() => self.pocket_click(assets),
+            Tool::Roads if self.fork_tool && !self.drawing_paths() => self.fork_click(assets),
             Tool::Roads if self.roundabout && !self.drawing_paths() => self.ring_click(assets),
             Tool::Roads => self.road_click(assets, lib),
             Tool::Objects if self.tool == Tool::Logic && self.logic == LogicMode::Parking && self.parking_row => self.parking_click(assets, lib),
@@ -4776,7 +4783,7 @@ impl Editor {
 
     /// The splines of a road, cut into pieces (`roads::split`), put into the map, linked to
     /// what its ends meet; inside an open step that keeps every tile.
-    fn lay_road(&mut self, assets: &mut Assets, rel: &str, pieces: &[Seg], z0: f64, z1: f64, start: Anchor, end: Option<Anchor>, half: f64) -> Option<Vec<(TileKey, i64)>> {
+    pub(crate) fn lay_road(&mut self, assets: &mut Assets, rel: &str, pieces: &[Seg], z0: f64, z1: f64, start: Anchor, end: Option<Anchor>, half: f64) -> Option<Vec<(TileKey, i64)>> {
         self.lay_road_with(assets, rel, pieces, z0, z1, start, end, half, None)
     }
 

@@ -3263,3 +3263,25 @@ Reload the map when its files change	Ricarica la mappa quando i suoi file cambia
 On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Attivo: ciò che un altro programma (l'editor di OMSI 2, uno strumento) scrive nei file della mappa viene letto da solo, ogni due secondi. Disattivo: la mappa resta com'è finché non scegli Ricarica dal disco
 Reload objects and textures when their files change	Ricarica oggetti e texture quando i loro file cambiano
 On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Attivo: oggetti, strade e texture aggiunti o modificati nella cartella dei contenuti o nell'installazione compaiono da soli nel catalogo e nella vista. Disattivo: vengono letti alla prossima apertura della mappa
+Press on a road's free end	Premi sull'estremità libera di una strada
+The fork's plate needs a content folder to be written into	La piastra della biforcazione ha bisogno di una cartella dei contenuti in cui essere scritta
+The road type could not be read	Non è stato possibile leggere il tipo di strada
+The fork leaves the map: add tiles there first	La biforcazione esce dalla mappa: aggiungi prima delle tessere lì
+Fork	Biforcazione
+The branches could not be laid	Non è stato possibile posare i rami
+Fork made: draw on from the branches' ends with the Roads tool	Biforcazione fatta: prosegui dalle estremità dei rami con lo strumento Strade
+The fork's plate could not be made	Non è stato possibile fare la piastra della biforcazione
+Fork Tool	Strumento Biforcazione
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Spuntalo, poi premi sull'estremità libera di una strada: lì la strada si divide in due, a Y o con un'uscita, unite da una piastra con asfalto, cordoli e percorsi IA propri verso entrambi i rami. Prosegui dalle estremità dei rami con lo strumento Strade
+Y	Y
+Both branches turn away, one each side	Entrambi i rami si allontanano, uno per lato
+Exit right	Uscita a destra
+The road goes on straight; a slip road leaves it to the right	La strada prosegue dritta; una rampa se ne stacca a destra
+Exit left	Uscita a sinistra
+The road goes on straight; a slip road leaves it to the left	La strada prosegue dritta; una rampa se ne stacca a sinistra
+Angle between branches	Angolo tra i rami
+Branch length	Lunghezza dei rami
+Fork length	Lunghezza della biforcazione
+From the road's end to where the branches start; auto: a taper of 1 in 4	Dall'estremità della strada all'inizio dei rami; auto: un raccordo di 1 su 4
+Slip road of the chosen road type	Rampa del tipo di strada scelto
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	La rampa è del tipo scelto nello strumento Strade (una rampa più stretta a senso unico); disattivato, dello stesso tipo della strada

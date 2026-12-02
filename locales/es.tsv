@@ -3263,3 +3263,25 @@ Reload the map when its files change	Recargar el mapa cuando cambien sus archivo
 On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Activado: lo que otro programa (el editor de OMSI 2, una herramienta) escribe en los archivos del mapa se lee solo, cada dos segundos. Desactivado: el mapa se queda como está hasta que elijas Recargar desde el disco
 Reload objects and textures when their files change	Recargar objetos y texturas cuando cambien sus archivos
 On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Activado: los objetos, carreteras y texturas añadidos o cambiados en la carpeta de contenido o en la instalación aparecen solos en el catálogo y en la vista. Desactivado: se leen al volver a abrir el mapa
+Press on a road's free end	Pulsa sobre el extremo libre de una carretera
+The fork's plate needs a content folder to be written into	La plataforma de la bifurcación necesita una carpeta de contenido donde escribirse
+The road type could not be read	No se pudo leer el tipo de carretera
+The fork leaves the map: add tiles there first	La bifurcación sale del mapa: añade primero casillas allí
+Fork	Bifurcación
+The branches could not be laid	No se pudieron trazar las ramas
+Fork made: draw on from the branches' ends with the Roads tool	Bifurcación hecha: continúa desde los extremos de las ramas con la herramienta Carreteras
+The fork's plate could not be made	No se pudo hacer la plataforma de la bifurcación
+Fork Tool	Herramienta Bifurcación
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Actívala y pulsa sobre el extremo libre de una carretera: la carretera se divide allí en dos, en Y o con una salida, unidas por una plataforma con su propio asfalto, bordillos y caminos de IA hacia ambas ramas. Continúa desde los extremos de las ramas con la herramienta Carreteras
+Y	Y
+Both branches turn away, one each side	Las dos ramas se separan, una a cada lado
+Exit right	Salida a la derecha
+The road goes on straight; a slip road leaves it to the right	La carretera sigue recta; una salida se separa hacia la derecha
+Exit left	Salida a la izquierda
+The road goes on straight; a slip road leaves it to the left	La carretera sigue recta; una salida se separa hacia la izquierda
+Angle between branches	Ángulo entre ramas
+Branch length	Longitud de las ramas
+Fork length	Longitud de la bifurcación
+From the road's end to where the branches start; auto: a taper of 1 in 4	Desde el extremo de la carretera hasta donde empiezan las ramas; auto: una transición de 1 a 4
+Slip road of the chosen road type	Salida del tipo de carretera elegido
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	La salida es del tipo elegido en la herramienta Carreteras (un ramal estrecho de un sentido); desactivado, del mismo tipo que la carretera

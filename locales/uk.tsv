@@ -3261,3 +3261,25 @@ Reload the map when its files change	Перезавантажувати карт
 On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Увімкнено: те, що інша програма (редактор OMSI 2, утиліта) записала у файли карти, підвантажується саме кожні дві секунди. Вимкнено: карта лишається як є, доки ви не виберете «Завантажити з диска»
 Reload objects and textures when their files change	Перезавантажувати об'єкти й текстури при зміні їхніх файлів
 On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Увімкнено: об'єкти, дороги й текстури, додані або змінені в теці контенту чи в установці, самі з'являються в каталозі й на виді. Вимкнено: вони читаються під час наступного відкриття карти
+Press on a road's free end	Натисніть на вільний кінець дороги
+The fork's plate needs a content folder to be written into	Майданчику розвилки потрібна тека контенту, куди його записати
+The road type could not be read	Не вдалося прочитати тип дороги
+The fork leaves the map: add tiles there first	Розвилка виходить за карту: спершу додайте там тайли
+Fork	Розвилка
+The branches could not be laid	Не вдалося прокласти гілки
+Fork made: draw on from the branches' ends with the Roads tool	Розвилку зроблено: продовжуйте дороги від кінців гілок інструментом «Дороги»
+The fork's plate could not be made	Не вдалося зробити майданчик розвилки
+Fork Tool	Інструмент «Розвилка»
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Увімкніть і натисніть на вільний кінець дороги: дорога там розділиться на дві, літерою Y або зі з'їздом, з'єднані майданчиком із власним асфальтом, бордюрами та шляхами ШІ в обидві гілки. Продовжуйте дороги від кінців гілок інструментом «Дороги»
+Y	Y
+Both branches turn away, one each side	Обидві гілки відходять убік, по одній з кожного боку
+Exit right	З'їзд праворуч
+The road goes on straight; a slip road leaves it to the right	Дорога йде прямо; з'їзд відходить від неї праворуч
+Exit left	З'їзд ліворуч
+The road goes on straight; a slip road leaves it to the left	Дорога йде прямо; з'їзд відходить від неї ліворуч
+Angle between branches	Кут між гілками
+Branch length	Довжина гілок
+Fork length	Довжина розвилки
+From the road's end to where the branches start; auto: a taper of 1 in 4	Від кінця дороги до початку гілок; авто: перехід 1 до 4
+Slip road of the chosen road type	З'їзд вибраного типу дороги
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	З'їзд буде вибраного в інструменті «Дороги» типу (вужчий односторонній); вимкнено — того самого типу, що дорога
