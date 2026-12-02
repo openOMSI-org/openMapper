@@ -3285,3 +3285,12 @@ Fork length	분기 길이
 From the road's end to where the branches start; auto: a taper of 1 in 4	도로 끝에서 가지 도로가 시작하는 곳까지; 자동: 1:4 접속 구간
 Slip road of the chosen road type	진출로를 선택한 도로 종류로
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	진출로는 도로 도구에서 선택한 종류(좁은 일방통행 램프 등)가 됩니다. 끄면 원래 도로와 같은 종류
+Click a tile first (Shift+click adds more)	먼저 타일을 클릭하세요 (Shift+클릭으로 더 추가)
+Export tiles as OBJ	타일을 OBJ로 내보내기
+nothing there has a model to export	내보낼 모델이 없습니다
+still loading, left out	아직 불러오는 중이라 빠짐
+Tiles chosen:	선택한 타일:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+클릭으로 하나 더 추가합니다. 오른쪽 클릭하면 타일이 지도에서 제거됩니다.
+Export objects and splines as OBJ…	오브젝트와 스플라인을 OBJ로 내보내기…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	타일을 클릭하고 Shift+클릭으로 더 추가합니다. 그 타일의 오브젝트, 도로, 늘어선 오브젝트를 Blender용 OBJ 하나로 씁니다.
+Chosen:	선택:

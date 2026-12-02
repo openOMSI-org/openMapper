@@ -376,7 +376,7 @@ pub(crate) fn attach_hint(n: usize) -> &'static str {
 pub enum VertexSnapStage {
     /// Select a reference vertex on the selected object.
     PickSource,
-    /// Select a target vertex on another object or road end to snap to.
+    /// Select a target vertex on another object, or on a spline's profile, to snap to.
     PickTarget { source: DVec3 },
     /// Select a second reference vertex on the selected object to align rotation.
     PickSource2 { anchor: DVec3 },
@@ -397,7 +397,7 @@ pub struct VertexSnap {
 pub enum EdgeSnapStage {
     /// Select a reference edge on the selected object.
     PickSource,
-    /// Select a target edge or road segment to align to.
+    /// Select a target edge, on an object or along a spline's profile, to align to.
     PickTarget { source: [DVec3; 2] },
 }
 
@@ -738,6 +738,8 @@ pub struct Editor {
     hover_tile: Option<TileKey>,
     /// The tile clicked last with the Tiles tool (its overlay shown in the panel).
     pub picked_tile: Option<TileKey>,
+    /// Tiles chosen for export (click one, Shift+click adds or takes one away).
+    pub tile_marks: Vec<TileKey>,
     drag: Drag,
     /// The selection taken hold of by G (Blender's grab): it follows the pointer until Enter,
     /// a click, or Esc.
@@ -952,6 +954,7 @@ impl Default for Editor {
             junction_search: String::new(),
             hover_tile: None,
             picked_tile: None,
+            tile_marks: Vec::new(),
             drag: Drag::None,
             grab: None,
             rot: None,
@@ -1308,6 +1311,79 @@ fn ray_near_piece(o: DVec3, d: DVec3, a: DVec3, b: DVec3) -> Option<(f64, f64)> 
     let lat = (rel - d * along).length();
     let cross = if d.z.abs() > 0.1 { rel.z / d.z } else { along };
     Some((lat, cross))
+}
+
+/// How well a point sits on a ray: smaller is closer to the aim. None when it is behind the
+/// eye, too far, off to the side, or hidden under the ground the ray already met.
+fn ray_point_score(o: DVec3, dir: DVec3, p: DVec3, max_dist: f64, ground: Option<DVec3>) -> Option<f64> {
+    let to = p - o;
+    let t = to.dot(dir);
+    if t <= 0.1 || t > max_dist {
+        return None;
+    }
+    if let Some(g) = ground {
+        if t > (g - o).length() + 3.0 && p.z < g.z - 0.5 {
+            return None;
+        }
+    }
+    let ang = (to - dir * t).length() / t;
+    if ang >= 0.045 {
+        return None;
+    }
+    Some(ang + (t / 100.0) * 0.015)
+}
+
+/// A spline passes near the ray (a few samples of its line), so its profile is worth walking.
+fn spline_near_ray(curve: &omsi_geometry::SplineCurve, length: f64, o: DVec3, dir: DVec3, max_dist: f64) -> bool {
+    if length <= 1e-3 {
+        return false;
+    }
+    (0..=4).any(|i| {
+        let p = curve.point_at(length * i as f64 / 4.0);
+        let to = p - o;
+        let t = to.dot(dir);
+        t > -30.0 && t < max_dist + 40.0 && (to - dir * t.max(0.0)).length() < 80.0
+    })
+}
+
+/// One drawn ribbon of a spline, station by station, each station the profile points there.
+/// The centre line is always one ribbon. A type with no profile also gets its two edges.
+fn spline_profiles(sp: &MapSpline, origin: DVec2, model: Option<&crate::assets::SplineModel>) -> Vec<Vec<Vec<DVec3>>> {
+    if sp.length <= 1e-3 {
+        return Vec::new();
+    }
+    let mut curve = omsi_geometry::SplineCurve::from_map(sp, origin);
+    let mirror = if sp.mirror { -1.0 } else { 1.0 };
+    let mut ribs: Vec<Vec<(f64, f64)>> = Vec::new();
+    let n = if let Some(m) = model {
+        curve = curve.with_sli(&m.def);
+        for p in m.def.profiles.iter().filter(|p| p.points.len() >= 2) {
+            ribs.push(p.points.iter().map(|q| (q.x as f64 * mirror, q.z as f64)).collect());
+        }
+        omsi_geometry::spline_station_count(&m.def, &curve).clamp(1, 48)
+    } else {
+        (sp.length / 8.0).ceil().clamp(1.0, 48.0) as usize
+    };
+    if ribs.is_empty() {
+        if let Some(m) = model {
+            let (x0, x1, _, _) = m.surface_span();
+            let (x0, x1) = if sp.mirror { (-(x1 as f64), -(x0 as f64)) } else { (x0 as f64, x1 as f64) };
+            if (x1 - x0).abs() > 0.05 {
+                ribs.push(vec![(x0, 0.0), (x1, 0.0)]);
+            }
+        }
+    }
+    ribs.push(vec![(0.0, 0.0)]);
+    ribs.into_iter()
+        .map(|rib| {
+            (0..=n)
+                .map(|i| {
+                    let s = curve.length * i as f64 / n as f64;
+                    rib.iter().map(|(x, z)| omsi_geometry::skewed_point(&curve, s, *x, *z).0).collect()
+                })
+                .collect()
+        })
+        .collect()
 }
 
 fn ray_near_edge(o: DVec3, d: DVec3, a: DVec3, b: DVec3) -> Option<(f64, f64, DVec3)> {
@@ -2775,7 +2851,7 @@ impl Editor {
             Tool::Objects => {
                 self.place_object(lib, shift);
             }
-            Tool::Tiles => self.tile_click(),
+            Tool::Tiles => self.tile_click(shift),
             Tool::Logic => {}
         }
     }
@@ -6112,12 +6188,23 @@ impl Editor {
 
     // ---------------------------------------------------------------- tiles
 
-    fn tile_click(&mut self) {
+    fn tile_click(&mut self, shift: bool) {
         let Some(k) = self.hover_tile else { return };
         let Some(doc) = self.doc.as_mut() else { return };
         if doc.tiles.contains_key(&k) {
             self.picked_tile = Some(k);
-            self.toast(tr("Right-click a tile to remove it", "Правый клик по тайлу: удалить его"));
+            if shift {
+                if let Some(i) = self.tile_marks.iter().position(|t| *t == k) {
+                    self.tile_marks.remove(i);
+                } else {
+                    self.tile_marks.push(k);
+                }
+            } else {
+                self.tile_marks.clear();
+                self.tile_marks.push(k);
+            }
+            let n = self.tile_marks.len();
+            self.toast(format!("{} {n}. {}", tr("Tiles chosen:", "Тайлов выбрано:"), tr("Shift+click adds another. Right-click removes a tile from the map.", "Shift+клик добавляет ещё. Правый клик удаляет тайл с карты.")));
             return;
         }
         let near = doc.tiles.is_empty() || [(-1, 0), (1, 0), (0, -1), (0, 1)].iter().any(|(dx, dy)| doc.tiles.contains_key(&(k.0 + dx, k.1 + dy)));
@@ -6277,6 +6364,10 @@ impl Editor {
         }
         self.history.touch_global(doc);
         doc.remove_tile(k);
+        self.tile_marks.retain(|t| *t != k);
+        if self.picked_tile == Some(k) {
+            self.picked_tile = None;
+        }
         self.history.commit();
         if self.selection().iter().any(|s| matches!(s, Sel::Object(t, _) | Sel::Spline(t, _) | Sel::Attached(t, _) if *t == k)) {
             self.select(None);
@@ -6780,6 +6871,18 @@ impl Editor {
             }
             Tool::Tiles => {
                 x.highlight_tile = self.hover_tile;
+                let ts = tile_size();
+                for k in &self.tile_marks {
+                    if !doc.tiles.contains_key(k) {
+                        continue;
+                    }
+                    let o = tile_origin(*k);
+                    let h = doc.ground(o + DVec2::splat(ts * 0.5)) + 0.5;
+                    let pts = [DVec3::new(o.x, o.y, h), DVec3::new(o.x + ts, o.y, h), DVec3::new(o.x + ts, o.y + ts, h), DVec3::new(o.x, o.y + ts, h)];
+                    for i in 0..4 {
+                        line(&mut x.overlay, cam, pts[i], pts[(i + 1) % 4], w * 2.5, [0.35, 0.8, 1.0, 1.0]);
+                    }
+                }
                 if let Some(k) = self.hover_tile {
                     if !doc.tiles.contains_key(&k) {
                         let o = tile_origin(k);
@@ -9403,26 +9506,23 @@ impl Editor {
                     }
                 }
 
-                // Spline endpoints and road vertices
+                // Spline profile vertices (and the centre line), not only the two ends.
                 for (k, t) in doc.tiles.iter() {
                     for sp in t.tile.splines.iter().filter(|s| !s.deleted) {
-                        let curve = omsi_geometry::SplineCurve::from_map(sp, tile_origin(*k));
-                        for pt in [curve.point_at(0.0), curve.end_point()] {
-                            let to_v = pt - o;
-                            let t = to_v.dot(dir);
-                            if t <= 0.1 || t > max_dist {
-                                continue;
-                            }
-                            if is_occluded(pt, t) {
-                                continue;
-                            }
-                            let dist = (to_v - dir * t).length();
-                            let ang = dist / t;
-                            if ang < 0.045 {
-                                let score = ang + (t / 100.0) * 0.015;
-                                if score < best_score {
-                                    best_score = score;
-                                    best_pt = Some(pt);
+                        let origin = tile_origin(*k);
+                        let curve = omsi_geometry::SplineCurve::from_map(sp, origin);
+                        if !spline_near_ray(&curve, sp.length, o, dir, max_dist) {
+                            continue;
+                        }
+                        let model = assets.spline(&sp.file);
+                        for profile in spline_profiles(sp, origin, model.as_deref()) {
+                            for station in profile {
+                                for pt in station {
+                                    let Some(score) = ray_point_score(o, dir, pt, max_dist, g) else { continue };
+                                    if score < best_score {
+                                        best_score = score;
+                                        best_pt = Some(pt);
+                                    }
                                 }
                             }
                         }
@@ -9701,85 +9801,43 @@ impl Editor {
                 }
             }
 
-            // 2. Road splines (centerline and curb edges)
-            for (k, t) in doc.tiles.iter() {
-                for sp in t.tile.splines.iter().filter(|s| !s.deleted) {
-                    let curve = omsi_geometry::SplineCurve::from_map(sp, tile_origin(*k));
-                    let step = 8.0f64;
-                    let n = (sp.length / step).ceil().max(1.0) as usize;
-                    let (sx0, sx1) = assets.spline(&sp.file).map(|m| {
-                        let (x0, x1, _, _) = m.surface_span();
-                        if sp.mirror { (-(x1 as f64), -(x0 as f64)) } else { (x0 as f64, x1 as f64) }
-                    }).unwrap_or((0.0, 0.0));
-                    let has_width = (sx1 - sx0).abs() > 0.05;
-
-                    for i in 0..n {
-                        let s0 = sp.length * i as f64 / n as f64;
-                        let s1 = sp.length * (i + 1) as f64 / n as f64;
-                        let p0 = curve.point_at(s0);
-                        let p1 = curve.point_at(s1);
-
-                        // Centerline segment
-                        if let Some((lat, along, p)) = ray_near_edge(o, dir, p0, p1) {
-                            if along > 0.1 && along <= max_dist {
-                                if let Some(gd) = ground_dist {
-                                    if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
-                                        continue;
-                                    }
-                                }
-                                let ang = lat / along;
-                                if ang <= 0.045 {
-                                    let score = ang + (along / 100.0) * 0.015;
-                                    if score < best_score {
-                                        best_score = score;
-                                        best_edge = Some(([p0, p1], p));
-                                    }
-                                }
+            // 2. Spline edges: each profile's outline, along the spline and across it.
+            for (k, tile) in doc.tiles.iter() {
+                for sp in tile.tile.splines.iter().filter(|s| !s.deleted) {
+                    let origin = tile_origin(*k);
+                    let curve = omsi_geometry::SplineCurve::from_map(sp, origin);
+                    if !spline_near_ray(&curve, sp.length, o, dir, max_dist) {
+                        continue;
+                    }
+                    let model = assets.spline(&sp.file);
+                    let consider = |a: DVec3, b: DVec3, best_score: &mut f64, best_edge: &mut Option<([DVec3; 2], DVec3)>| {
+                        let Some((lat, along, p)) = ray_near_edge(o, dir, a, b) else { return };
+                        if along <= 0.1 || along > max_dist {
+                            return;
+                        }
+                        if let Some(gd) = ground_dist {
+                            if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
+                                return;
                             }
                         }
-
-                        if has_width {
-                            let h0 = curve.heading_at(s0).to_radians();
-                            let h1 = curve.heading_at(s1).to_radians();
-                            let r0 = DVec3::new(h0.cos(), -h0.sin(), 0.0);
-                            let r1 = DVec3::new(h1.cos(), -h1.sin(), 0.0);
-                            let left_0 = p0 + r0 * sx0;
-                            let left_1 = p1 + r1 * sx0;
-                            let right_0 = p0 + r0 * sx1;
-                            let right_1 = p1 + r1 * sx1;
-
-                            if let Some((lat, along, p)) = ray_near_edge(o, dir, left_0, left_1) {
-                                if along > 0.1 && along <= max_dist {
-                                    if let Some(gd) = ground_dist {
-                                        if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
-                                            continue;
-                                        }
-                                    }
-                                    let ang = lat / along;
-                                    if ang <= 0.045 {
-                                        let score = ang + (along / 100.0) * 0.015;
-                                        if score < best_score {
-                                            best_score = score;
-                                            best_edge = Some(([left_0, left_1], p));
-                                        }
-                                    }
-                                }
+                        let ang = lat / along;
+                        if ang > 0.045 {
+                            return;
+                        }
+                        let score = ang + (along / 100.0) * 0.015;
+                        if score < *best_score {
+                            *best_score = score;
+                            *best_edge = Some(([a, b], p));
+                        }
+                    };
+                    for profile in spline_profiles(sp, origin, model.as_deref()) {
+                        for (i, station) in profile.iter().enumerate() {
+                            for w in station.windows(2) {
+                                consider(w[0], w[1], &mut best_score, &mut best_edge);
                             }
-                            if let Some((lat, along, p)) = ray_near_edge(o, dir, right_0, right_1) {
-                                if along > 0.1 && along <= max_dist {
-                                    if let Some(gd) = ground_dist {
-                                        if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
-                                            continue;
-                                        }
-                                    }
-                                    let ang = lat / along;
-                                    if ang <= 0.045 {
-                                        let score = ang + (along / 100.0) * 0.015;
-                                        if score < best_score {
-                                            best_score = score;
-                                            best_edge = Some(([right_0, right_1], p));
-                                        }
-                                    }
+                            if let Some(next) = profile.get(i + 1) {
+                                for (a, b) in station.iter().zip(next.iter()) {
+                                    consider(*a, *b, &mut best_score, &mut best_edge);
                                 }
                             }
                         }
@@ -18064,6 +18122,43 @@ mod tests {
             eprintln!("grab follow (chain) {i}: {:?}", t.elapsed());
         }
         ed.grab_cancel();
+    }
+
+    #[test]
+    fn vertex_and_edge_snap_hit_a_spline_profile() {
+        let mut doc = flat_map(1);
+        add_spline(&mut doc, (0, 0), 7, 100.0, 100.0, 0.0, 40.0, 0, 0);
+        let mut ed = Editor::default();
+        ed.open(doc);
+        let mut assets = Assets::new(std::env::temp_dir().join("openmapper-no-omsi"), std::env::temp_dir().join("openmapper-no-content"));
+        let model = crate::assets::SplineModel {
+            def: omsi_scenery::Spline {
+                profiles: vec![omsi_scenery::SplineProfile {
+                    points: vec![
+                        omsi_scenery::SplineProfilePoint { x: -2.0, z: 0.0, ..Default::default() },
+                        omsi_scenery::SplineProfilePoint { x: 2.0, z: 1.0, ..Default::default() },
+                    ],
+                    ..Default::default()
+                }],
+                ..Default::default()
+            },
+            materials: Vec::new(),
+            half_width: 2.0,
+        };
+        assets.splines.insert("splines/road.sli".into(), crate::assets::Slot::Ready(std::sync::Arc::new(model)));
+        // heading 0 runs north: the right profile point at 20 m is (102, 120, 1)
+        let vertex = DVec3::new(102.0, 120.0, 1.0);
+        let eye = vertex + DVec3::new(0.15, 0.0, 30.0);
+        let dir = (vertex - eye).normalize();
+        let hit = ed.vertex_at_ray(&mut assets, eye, dir, None, Some(DVec3::ZERO)).expect("a spline vertex");
+        assert!((hit - vertex).length() < 0.4, "snaps to the profile vertex, got {hit}");
+        // midway between stations the aim meets the edge, not only a vertex
+        let on_edge = DVec3::new(102.0, 115.0, 1.0);
+        let eye = on_edge + DVec3::new(0.0, 0.0, 25.0);
+        let dir = (on_edge - eye).normalize();
+        let (edge, at) = ed.edge_at_ray(&mut assets, eye, dir, None, true).expect("a spline edge");
+        assert!((at - on_edge).length() < 0.4, "the hit lies on the edge, got {at}");
+        assert!((edge[0].x - 102.0).abs() < 0.05 && (edge[1].x - 102.0).abs() < 0.05, "the edge is the profile's, got {edge:?}");
     }
 
     #[test]

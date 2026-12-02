@@ -3285,3 +3285,12 @@ Fork length	Chiều dài ngã ba
 From the road's end to where the branches start; auto: a taper of 1 in 4	Từ đầu đường đến chỗ các nhánh bắt đầu; tự động: đoạn chuyển tiếp 1 trên 4
 Slip road of the chosen road type	Lối ra theo loại đường đã chọn
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Lối ra sẽ là loại đã chọn trong công cụ Đường (đường dẫn một chiều hẹp hơn); tắt: cùng loại với đường
+Click a tile first (Shift+click adds more)	Hãy nhấp một ô trước (Shift+nhấp để thêm)
+Export tiles as OBJ	Xuất các ô thành OBJ
+nothing there has a model to export	ở đó không có mô hình nào để xuất
+still loading, left out	vẫn đang tải, đã bỏ qua
+Tiles chosen:	Ô đã chọn:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+nhấp thêm một ô. Nhấp chuột phải để xóa ô khỏi bản đồ.
+Export objects and splines as OBJ…	Xuất đối tượng và spline thành OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Nhấp một ô, Shift+nhấp để thêm. Ghi mọi đối tượng, đường và hàng đối tượng trên các ô đó vào một OBJ cho Blender.
+Chosen:	Đã chọn:

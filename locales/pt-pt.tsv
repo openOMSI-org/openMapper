@@ -3285,3 +3285,12 @@ Fork length	Comprimento da bifurcação
 From the road's end to where the branches start; auto: a taper of 1 in 4	Da extremidade da estrada até onde começam os ramos; auto: uma transição de 1 para 4
 Slip road of the chosen road type	Saída do tipo de estrada escolhido
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	A saída é do tipo escolhido na ferramenta Estradas (um ramal mais estreito de sentido único); desligado, do tipo da própria estrada
+Click a tile first (Shift+click adds more)	Clique primeiro num mosaico (Shift+clique adiciona mais)
+Export tiles as OBJ	Exportar mosaicos como OBJ
+nothing there has a model to export	não há ali nenhum modelo para exportar
+still loading, left out	ainda a carregar, omitidos
+Tiles chosen:	Mosaicos escolhidos:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+clique adiciona outro. O clique direito remove um mosaico do mapa.
+Export objects and splines as OBJ…	Exportar objetos e splines como OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Clique num mosaico; Shift+clique adiciona mais. Grava cada objeto, estrada e fila de objetos desses mosaicos num OBJ para o Blender.
+Chosen:	Escolhidos:

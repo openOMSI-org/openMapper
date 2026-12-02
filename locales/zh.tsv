@@ -3281,3 +3281,12 @@ Fork length	分岔长度
 From the road's end to where the branches start; auto: a taper of 1 in 4	从道路端点到分支起点；自动：1 比 4 的渐变段
 Slip road of the chosen road type	出口匝道使用所选道路类型
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	出口匝道会使用道路工具中所选的类型（较窄的单向匝道）；关闭时与原道路相同
+Click a tile first (Shift+click adds more)	请先点选一个图块（按住 Shift 再点可多选）
+Export tiles as OBJ	将图块导出为 OBJ
+nothing there has a model to export	这里没有可导出的模型
+still loading, left out	仍在加载，已略过
+Tiles chosen:	已选图块：
+Shift+click adds another. Right-click removes a tile from the map.	按住 Shift 再点可再加一个。右键点击可从地图移除图块。
+Export objects and splines as OBJ…	将对象与样条导出为 OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	点选一个图块，按住 Shift 再点可多选。把这些图块上的每个对象、道路和沿路对象列写入一个 OBJ，供 Blender 使用。
+Chosen:	已选：

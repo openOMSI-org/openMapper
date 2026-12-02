@@ -3285,3 +3285,12 @@ Fork length	Długość rozwidlenia
 From the road's end to where the branches start; auto: a taper of 1 in 4	Od końca drogi do początku odgałęzień; auto: przejście 1 do 4
 Slip road of the chosen road type	Zjazd wybranego typu drogi
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Zjazd będzie typu wybranego w narzędziu Drogi (węższa jednokierunkowa łącznica); wyłączone: tego samego typu co droga
+Click a tile first (Shift+click adds more)	Najpierw kliknij kafelek (Shift+klik dodaje kolejne)
+Export tiles as OBJ	Eksport kafelków do OBJ
+nothing there has a model to export	nie ma tam modelu do eksportu
+still loading, left out	jeszcze się wczytują, pominięte
+Tiles chosen:	Wybrane kafelki:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+klik dodaje kolejny. Prawy klik usuwa kafelek z mapy.
+Export objects and splines as OBJ…	Eksport obiektów i splajnów do OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Kliknij kafelek, Shift+klik dodaje kolejne. Zapisuje każdy obiekt, drogę i rząd obiektów tych kafelków do jednego OBJ dla Blendera.
+Chosen:	Wybrane:

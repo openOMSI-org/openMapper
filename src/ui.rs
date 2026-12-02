@@ -112,6 +112,8 @@ pub enum Action {
     PbrForSpline(String),
     /// The selected roads' lanes made into AI paths of their own.
     DetachLanes,
+    /// Objects and splines of the tiles chosen with the Tiles tool, written as one OBJ.
+    ExportTiles,
     /// The Logic tool's AI paths drawn as rail lanes, from the openMapper spline made for it.
     RailPathType,
     /// The relief of the whole map taken away, roads and paths laid on the flat ground.
@@ -1655,6 +1657,13 @@ fn tool_panel(
             if ui.button(icons::labelled(Icon::Add, tr("A ring of tiles round the map", "Кольцо тайлов вокруг карты"))).on_hover_text(tr("Every free place beside the map, corners too, gets a tile at the height of its neighbours", "Каждое свободное место рядом с картой, и углы тоже, получает тайл на высоте соседей")).clicked() {
                 let added = ed.grow_map();
                 ed.toast(format!("{} {added}", tr("Tiles added:", "Тайлов добавлено:")));
+            }
+            let marked = ed.tile_marks.len();
+            if ui.button(icons::labelled(Icon::UploadFile, tr("Export objects and splines as OBJ…", "Экспорт объектов и сплайнов в OBJ…"))).on_hover_text(tr("Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.", "Клик по тайлу, Shift+клик добавляет ещё. Все объекты, дороги и ряды объектов этих тайлов пишутся в один OBJ для Blender.")).clicked() {
+                actions.push(Action::ExportTiles);
+            }
+            if marked > 0 {
+                ui.label(RichText::new(format!("{} {marked}", tr("Chosen:", "Выбрано:"))).small().color(pal().text_dim));
             }
             water_panel(ui, ed);
             crate::ui_geo::tiles_panel(ui, &mut st.geo);

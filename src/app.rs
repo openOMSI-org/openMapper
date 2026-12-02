@@ -1686,6 +1686,11 @@ impl App {
                 }
             }
             Action::Mesh(a) => self.mesh_action(a),
+            Action::ExportTiles => {
+                if let Err(e) = self.export_tiles() {
+                    self.ed.error(e.to_string());
+                }
+            },
             Action::Import => {
                 let files = rfd::FileDialog::new().add_filter(tr("Mods, models and pictures", "Моды, модели и картинки"), &["zip", "obj", "gltf", "glb", "fbx", "x", "o3d", "sco", "sli", "png", "jpg", "jpeg", "webp", "bmp", "tga", "tif"]).set_title(tr("Import assets", "Импорт ассетов")).pick_files();
                 if let Some(f) = files {
@@ -3322,7 +3327,7 @@ impl App {
                 self.tt.overlay(&self.ed, &self.cam, &mut extras);
                 g.renderer.profile.add("extras", crate::render::profile::ms(t_x));
                 let t_geo = Instant::now();
-                self.geo.feed(&mut g.renderer.imagery, &g.gpu, &self.ed, DVec2::new(self.cam.target.x, self.cam.target.y));
+                self.geo.feed(&mut g.renderer.imagery, &g.gpu, &self.ed, camera_on_map(&self.cam));
                 g.renderer.profile.add("geo.feed", crate::render::profile::ms(t_geo));
                 g.renderer.daytime = self.ui.daytime.map(|h| crate::render::daylight::at_map(h, &doc.traffic.timezone));
                 if let Some((set, stamp)) = stream_window(doc, self.prefs.tile_streaming == Some(true), stream_count(self.prefs.stream_tiles), &mut self.stream_at, &self.cam, self.stream_set.as_ref().map(|s| s.1)) {
@@ -4438,18 +4443,26 @@ fn stream_count(setting: u32) -> usize {
     if setting == 0 { STREAM_TILES } else { setting.clamp(4, 2000) as usize }
 }
 
-/// The tiles to load, when that changed: the nearest `count` to the camera, so they lie in
-/// a circle and move with it. The window recentres when the camera enters another tile.
-/// `Some((None, _))`: everything (streaming off, or a map that small).
+/// Where the camera itself stands, on the map. Turning the view swings the point looked at
+/// and leaves the eye where it is; tiles and aerial photos follow the eye, not that point.
+fn camera_on_map(cam: &Camera) -> DVec2 {
+    let e = cam.wanted_eye();
+    DVec2::new(e.x, e.y)
+}
+
+/// The tiles to load, when that changed: the nearest `count` to where the camera stands, so
+/// they lie in a circle round the eye and move when the eye does. Turning the view does not
+/// move the eye, so the tiles under it stay. The window recentres when the eye enters
+/// another tile. `Some((None, _))`: everything (streaming off, or a map that small).
 fn stream_window(doc: &Document, on: bool, count: usize, at: &mut Option<DVec2>, cam: &Camera, seen: Option<(usize, u64, u64)>) -> Option<(Option<std::collections::HashSet<crate::doc::TileKey>>, (usize, u64, u64))> {
     if on {
-        let cam_at = DVec2::new(cam.target.x, cam.target.y);
+        let cam_at = camera_on_map(cam);
         let moved = at.map(|p| crate::doc::tile_of(p) != crate::doc::tile_of(cam_at)).unwrap_or(true);
         if moved {
             *at = Some(cam_at);
         }
     }
-    let centre = if on { at.unwrap_or(DVec2::new(cam.target.x, cam.target.y)) } else { *at = None; DVec2::ZERO };
+    let centre = if on { at.unwrap_or_else(|| camera_on_map(cam)) } else { *at = None; DVec2::ZERO };
     let stamp = if on { (doc.tiles.len() + count * 1_000_000_000, centre.x.to_bits(), centre.y.to_bits()) } else { (0, 0, 0) };
     if seen == Some(stamp) {
         return None;
@@ -4591,6 +4604,30 @@ pub(crate) fn read_frame(gpu: &Gpu, tex: &wgpu::Texture) -> anyhow::Result<image
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// Turning the view swings the point looked at and leaves the eye. The tiles stay round
+    /// the eye: the ones under the camera must not drop because the aim moved.
+    #[test]
+    fn turning_the_view_keeps_the_tiles_under_the_camera() {
+        let doc = crate::selection::tests::flat_map(12);
+        let mut cam = Camera::default();
+        // looking steeply down: the eye stands on tile (2, 0), the point looked at is there too
+        cam.jump_to(DVec3::new(750.0, 150.0, 0.0), 80.0);
+        cam.pitch = 75.0;
+        cam.yaw = 15.0;
+        cam.snap();
+        let eye_tile = crate::doc::tile_of(cam.wanted_eye().truncate());
+        assert_eq!(eye_tile, (2, 0), "the camera stands on tile (2, 0)");
+        let mut at = None;
+        let first = stream_window(&doc, true, 4, &mut at, &cam, None).expect("a window");
+        let set = first.0.expect("streaming a large map");
+        assert!(set.contains(&eye_tile), "the tile under the camera is loaded: {eye_tile:?} not in {set:?}");
+        for _ in 0..40 {
+            cam.look_pixels(30.0, -8.0);
+        }
+        assert_eq!(crate::doc::tile_of(cam.wanted_eye().truncate()), eye_tile, "turning leaves the camera where it stands");
+        assert!(stream_window(&doc, true, 4, &mut at, &cam, Some(first.1)).is_none(), "turning does not load another window");
+    }
 
     /// A green end gathered on the map is handed to the paths in the object's frame: where it
     /// is and the way it runs both turned back. Taken as it stands (the map's frame), a joint
