@@ -1022,7 +1022,18 @@ pub fn rows_section(ui: &mut egui::Ui, ed: &mut Editor, lib: &Library) {
             });
         });
         check(ui, &mut p.both, tr("Both sides", "С обеих сторон"));
+        if p.both {
+            ui.indent("stagger", |ui| {
+                check(ui, &mut p.stagger, tr("Take turns side to side", "Поочерёдно слева и справа")).on_hover_text(tr("The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand", "Ряд на другой стороне начинается на полшага дальше: объекты стоят по очереди то с одной, то с другой стороны, как часто стоят фонари"));
+            });
+        }
         check(ui, &mut p.tilt, tr("Lean with the road", "Наклон вместе с дорогой"));
+        // (how many it will be, before it is placed)
+        if let (Some(t), Some(doc)) = (ed.object_type.as_ref(), ed.doc.as_ref()) {
+            let rows: Vec<_> = crate::rows::chains(doc, &sels).iter().flat_map(|c| crate::rows::plan(doc, c, t, &ed.row_params)).collect();
+            let n = crate::rows::objects_in(&rows);
+            ui.label(RichText::new(format!("{} {n}", tr("Objects to place:", "Будет расставлено объектов:"))).small().color(pal().text_dim));
+        }
         ui.horizontal_wrapped(|ui| {
             if ui.add_enabled(ed.object_type.is_some(), egui::Button::new(icons::labelled(Icon::Add, tr("Place along the road", "Расставить вдоль дороги")))).clicked() {
                 ed.place_rows();

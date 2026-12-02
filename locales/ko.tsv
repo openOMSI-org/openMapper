@@ -3250,3 +3250,8 @@ Presets	프리셋
 Save the copied rules	복사한 규칙 저장
 Copy a path's rules and give them a name first	먼저 경로의 규칙을 복사하고 이름을 붙이세요
 Roads changed:	변경된 도로:
+Objects placed:	배치한 오브젝트:
+rows:	줄:
+Take turns side to side	좌우 번갈아
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	반대쪽 줄이 반 칸 뒤에서 시작합니다: 가로등이 흔히 서 있는 것처럼 양쪽에 하나씩 번갈아 놓입니다
+Objects to place:	배치할 오브젝트:

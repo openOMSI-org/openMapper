@@ -3250,3 +3250,8 @@ Presets	Készletek
 Save the copied rules	A másolt szabályok mentése
 Copy a path's rules and give them a name first	Előbb másolja ki egy útvonal szabályait, és adjon nekik nevet
 Roads changed:	Módosított utak:
+Objects placed:	Elhelyezett objektumok:
+rows:	sor:
+Take turns side to side	Felváltva a két oldalon
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	A másik oldali sor fél lépéssel később kezdődik: felváltva egy-egy objektum mindkét oldalon, ahogy az utcai lámpák gyakran állnak
+Objects to place:	Elhelyezendő objektumok:

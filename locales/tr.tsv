@@ -3250,3 +3250,8 @@ Presets	Hazır ayarlar
 Save the copied rules	Kopyalanan kuralları kaydet
 Copy a path's rules and give them a name first	Önce bir şeridin kurallarını kopyalayın ve onlara bir ad verin
 Roads changed:	Değişen yollar:
+Objects placed:	Yerleştirilen nesne:
+rows:	sıra:
+Take turns side to side	Sırayla iki yanda
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Öbür yandaki sıra yarım adım ileriden başlar: sokak lambalarının sık durduğu gibi, nesneler sırayla bir o yanda bir bu yanda durur
+Objects to place:	Yerleştirilecek nesne:

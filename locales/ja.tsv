@@ -3250,3 +3250,8 @@ Presets	プリセット
 Save the copied rules	コピーしたルールを保存
 Copy a path's rules and give them a name first	まず経路のルールをコピーして名前を付けてください
 Roads changed:	変更した道路：
+Objects placed:	配置したオブジェクト：
+rows:	列：
+Take turns side to side	左右交互に
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	反対側の列を半ステップずらして始めます：街灯によくあるように、左右に交互に1つずつ並びます
+Objects to place:	配置するオブジェクト：

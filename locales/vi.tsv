@@ -3250,3 +3250,8 @@ Presets	Mẫu đặt sẵn
 Save the copied rules	Lưu các quy tắc đã sao chép
 Copy a path's rules and give them a name first	Hãy sao chép quy tắc của một làn và đặt tên trước
 Roads changed:	Số đường đã đổi:
+Objects placed:	Đã đặt đối tượng:
+rows:	hàng:
+Take turns side to side	Xen kẽ hai bên
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Hàng ở bên kia bắt đầu xa hơn nửa bước: mỗi bên một đối tượng xen kẽ, như đèn đường thường được đặt
+Objects to place:	Đối tượng sẽ đặt:

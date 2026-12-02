@@ -77,6 +77,9 @@ pub enum Fix {
     OwnDepot(String),
     /// Give a bus stop a name no stop far from it has.
     UniqueStopName(TileKey, i64),
+    /// Give a road (tile, its IDCode) the distance along its chain its links say, its rows
+    /// moved with it: they counted from a shorter one and the game refused them (#155).
+    ChainFromLinks(TileKey, i64),
 }
 
 #[derive(Debug, Clone)]
@@ -224,7 +227,9 @@ struct Snapshot {
     stops: Vec<(TileKey, crate::stops::Found)>,
     /// Rows the game does not draw (their first object before their own spline): tile,
     /// IDCode, file, where their spline starts.
-    refused_rows: Vec<(TileKey, i64, String, DVec2)>,
+    /// (tile, row, file, where, the row's road when giving it its chain distance brings
+    /// the row back)
+    refused_rows: Vec<(TileKey, i64, String, DVec2, Option<i64>)>,
 }
 
 /// What the catalogue says of a file.
@@ -346,7 +351,10 @@ fn snapshot(doc: &Document, lib: &Library) -> Snapshot {
                 let splines = &t.tile.splines;
                 t.tile.spline_attachments.iter().filter(|a| a.repeater.is_none() && omsi_world::map_index::row_starts_before_its_spline(a, splines)).map(move |a| {
                     let s = &splines[a.spline_index.max(0) as usize];
-                    (*k, a.id, a.file.clone(), tile_origin(*k) + DVec2::new(s.pos[0], s.pos[1]))
+                    // (the row starts on its road as its road counts: only the road's own
+                    // distance is short)
+                    let fix = (a.offset[2] - crate::place::chain_offset_of(doc, s) >= -1e-6 && crate::rows::chain_repair(doc, *k, s.id).is_some()).then_some(s.id);
+                    (*k, a.id, a.file.clone(), tile_origin(*k) + DVec2::new(s.pos[0], s.pos[1]), fix)
                 })
             })
             .collect(),
@@ -738,8 +746,8 @@ fn run(s: Snapshot, roots: Vec<PathBuf>) -> Vec<Issue> {
         let file = s.objects.iter().find(|o| o.id == *id).map(|o| short(&o.file)).unwrap_or_default();
         out.push(issue(Severity::Warning, Kind::LinkLost, file, format!("[varparent] {p}"), Some(*at), Some(Sel::Object(*k, *id)), Some(Fix::DropVarParent(*k, *id))));
     }
-    for (k, id, file, at) in &s.refused_rows {
-        out.push(issue(Severity::Warning, Kind::RowBeforeSpline, short(file), format!("IDCode {id}"), Some(*at), Some(Sel::Attached(*k, *id)), None));
+    for (k, id, file, at, road) in &s.refused_rows {
+        out.push(issue(Severity::Warning, Kind::RowBeforeSpline, short(file), format!("IDCode {id}"), Some(*at), Some(Sel::Attached(*k, *id)), road.map(|r| Fix::ChainFromLinks(*k, r))));
     }
     out.sort_by(|a, b| a.severity.cmp(&b.severity).then(a.kind.cmp(&b.kind)));
     out
@@ -1049,6 +1057,14 @@ pub fn apply(ed: &mut Editor, fix: &Fix) -> bool {
                 _ => false,
             }
         }
+        Fix::ChainFromLinks(k, id) => match crate::rows::chain_repair(doc, *k, *id) {
+            Some(to) => {
+                ed.history.touch_tile(doc, *k);
+                crate::rows::set_chain_offset(doc, *k, *id, to);
+                true
+            }
+            None => false,
+        },
         Fix::DropVarParent(k, id) => {
             ed.history.touch_tile(doc, *k);
             let cleared = if let Some(o) = crate::selection::any_object_mut(doc, *k, *id) {
@@ -1700,6 +1716,36 @@ mod tests {
         let issues = run(snapshot(&doc, &Library::default()), Vec::new());
         let rows: Vec<_> = issues.iter().filter(|i| i.kind == Kind::RowBeforeSpline).map(|i| i.sel).collect();
         assert_eq!(rows, vec![Some(Sel::Attached((0, 0), 5))]);
+        // (one that starts before its road: no fix brings it back where it was meant)
+        assert!(issues.iter().all(|i| i.kind != Kind::RowBeforeSpline || i.fix.is_none()));
+    }
+
+    /// A row refused because its road counts its chain from 0 though a road was drawn into
+    /// its start: the fix gives the road the distance its links say, and the row is drawn
+    /// where it was meant to stand, 5 m along its road (#155).
+    #[test]
+    fn a_row_refused_for_its_road_s_chain_is_put_right() {
+        use crate::selection::tests::{add_spline, flat_map};
+        let mut doc = flat_map(1);
+        add_spline(&mut doc, (0, 0), 1, 100.0, 0.0, 0.0, 20.0, 0, 2);
+        add_spline(&mut doc, (0, 0), 2, 100.0, 20.0, 0.0, 40.0, 1, 0);
+        for (i, c) in [0.0, 0.0].into_iter().enumerate() {
+            doc.tiles.get_mut(&(0, 0)).unwrap().tile.splines[i].map_chain_offset = Some(c);
+        }
+        let row = omsi_map::SplineAttachment { file: "Sceneryobjects\\lamp.sco".into(), id: 5, spline_index: 1, offset: [3.0, 0.0, 5.0], ..Default::default() };
+        doc.tiles.get_mut(&(0, 0)).unwrap().tile.spline_attachments = vec![row];
+        let mut ed = Editor::default();
+        ed.open(doc);
+        let issues = run(snapshot(ed.doc.as_ref().unwrap(), &Library::default()), Vec::new());
+        let fix = issues.iter().find(|i| i.kind == Kind::RowBeforeSpline).and_then(|i| i.fix.clone());
+        assert_eq!(fix, Some(Fix::ChainFromLinks((0, 0), 2)));
+        assert!(apply(&mut ed, &fix.unwrap()));
+        let doc = ed.doc.as_ref().unwrap();
+        let t = &doc.tiles[&(0, 0)].tile;
+        let objs = crate::place::row_objects(&t.spline_attachments[0], &t.splines, tile_origin((0, 0)), &crate::place::row_index(doc));
+        assert_eq!(objs.len(), 1);
+        assert!((objs[0].pose.pos.truncate() - DVec2::new(103.0, 25.0)).length() < 1e-6, "{:?}", objs[0].pose.pos);
+        assert!(run(snapshot(doc, &Library::default()), Vec::new()).iter().all(|i| i.kind != Kind::RowBeforeSpline));
     }
 
     #[test]

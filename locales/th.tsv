@@ -3250,3 +3250,8 @@ Presets	ชุดที่ตั้งไว้
 Save the copied rules	บันทึกกฎที่คัดลอก
 Copy a path's rules and give them a name first	คัดลอกกฎของเส้นทางและตั้งชื่อก่อน
 Roads changed:	ถนนที่เปลี่ยน:
+Objects placed:	วางวัตถุแล้ว:
+rows:	แถว:
+Take turns side to side	สลับซ้ายขวา
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	แถวอีกฝั่งเริ่มถัดไปครึ่งช่วง: วัตถุอยู่สลับกันทีละฝั่ง เหมือนเสาไฟถนนที่มักตั้งอยู่
+Objects to place:	วัตถุที่จะวาง:

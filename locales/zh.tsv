@@ -3246,3 +3246,8 @@ Presets	预设
 Save the copied rules	保存复制的规则
 Copy a path's rules and give them a name first	请先复制一条路径的规则并为其命名
 Roads changed:	已更改的道路：
+Objects placed:	已放置物体：
+rows:	行：
+Take turns side to side	两侧交错
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	另一侧的那行往后错开半个间距：物体左右轮流各放一个，就像路灯常见的排法
+Objects to place:	将放置的物体：

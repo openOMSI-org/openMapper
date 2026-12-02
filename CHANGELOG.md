@@ -4,6 +4,15 @@ Releases are tagged `v<version>`; the downloads are on the
 [Releases](https://github.com/openOMSI-org/openMapper/releases) page, each with the notes of its
 version from this file.
 
+## Unreleased
+
+### Added
+- **Objects along the road take turns side to side**: with "Both sides" on, "Take turns side to side" starts the row on the other side half a step on, one object on each side in turn, as street lamps often stand. The panel says how many objects a click will place, and the message after it counts the objects, not only the rows.
+- **The map check brings back rows the game refused for their road's chain**: where a row along a road is not shown because the road counts its chain from too short a distance, "Fix" gives the road the distance its links say, and the row stands where it was meant to.
+
+### Fixed
+- **Every object placed along a road stands** (#155): on a road that another road was later drawn into the start of, the road kept counting its chain from 0 while its links said it lay further along, and the game (and the view) refused every row put on it, so whole stretches stood empty. Placing objects along the road now gives such roads the distance their links say first, and a road drawn into another's start carries its chain on into it.
+
 ## 0.2.5 - 2026-11-29
 
 ### Added

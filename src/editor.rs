@@ -4885,6 +4885,14 @@ impl Editor {
                             s.next_id = id;
                         }
                     }
+                    // (drawn into a road's start: that road's chain goes on from the new one's,
+                    // or the rows put on it are refused by the game, #155)
+                    if let Some((ek, _, false)) = e.spline {
+                        for (k, sid, to) in crate::rows::chain_carried_on(doc, last, ek, id) {
+                            self.history.touch_tile(doc, k);
+                            crate::rows::set_chain_offset(doc, k, sid, to);
+                        }
+                    }
                 }
             }
         }
@@ -10963,9 +10971,16 @@ impl Editor {
             self.history.touch_tile(doc, *k);
         }
         self.history.touch_global(doc);
+        // (splines whose chain distance the game would refuse the new rows by: given the one
+        // their tile's links say, in the same step, #155)
+        for (k, id, to) in crate::rows::chain_repairs(doc, &chains) {
+            self.history.touch_tile(doc, k);
+            crate::rows::set_chain_offset(doc, k, id, to);
+        }
+        let objects = crate::rows::objects_in(&rows);
         let n = crate::rows::add(doc, rows);
         self.history.commit();
-        self.toast(format!("{} {n}", tr("Rows of objects added:", "Добавлено рядов объектов:")));
+        self.toast(format!("{} {objects} ({} {n})", tr("Objects placed:", "Расставлено объектов:"), tr("rows:", "рядов:")));
     }
 
     /// Change a row (the road's properties): one step while a number is dragged.
@@ -16451,6 +16466,42 @@ mod tests {
         assert_eq!(objs.len(), 1, "drawn: {:?}", a.offset);
         assert!((objs[0].pose.pos.truncate() - DVec2::new(52.0, 85.0)).length() < 1e-3, "where it stood: {:?}", objs[0].pose.pos);
         assert_eq!(doc.spline(made[0].0, made[0].1).unwrap().map_chain_offset, Some(30.0));
+    }
+
+    /// A road drawn into the start of one laid before carries its chain on into it, and a row
+    /// put along both stands whole: the road met kept counting from 0, every row on it lay
+    /// before its spline in the game's eyes and was not drawn (#155).
+    #[test]
+    fn objects_along_a_road_drawn_into_another_all_stand() {
+        let mut ed = editor();
+        ed.follow_ground = false;
+        ed.doc.as_mut().unwrap().tiles.get_mut(&(0, 0)).unwrap().tile.splines[0].map_chain_offset = Some(0.0);
+        let mut assets = Assets::new(std::env::temp_dir().join("openmapper-no-omsi"), std::env::temp_dir().join("openmapper-no-content"));
+        // (north from (50, 10) into spline 3's start at (50, 50))
+        let seg = roads::straight(DVec2::new(50.0, 10.0), DVec2::new(50.0, 50.0)).unwrap();
+        let start = Anchor { pos: DVec3::new(50.0, 10.0, 0.0), heading: 0.0, ..Default::default() };
+        let end = Anchor { pos: DVec3::new(50.0, 50.0, 0.0), heading: 180.0, spline: Some(((0, 0), 3, false)), ..Default::default() };
+        let made = ed.build_road(&mut assets, "Splines\\road.sli", &[seg], 0.0, 0.0, start, Some(end), 4.0).unwrap();
+        ed.history.commit();
+        let doc = ed.doc.as_ref().unwrap();
+        assert_eq!(doc.spline((0, 0), 3).unwrap().prev_id, made.last().unwrap().1);
+        assert_eq!(doc.spline((0, 0), 3).unwrap().map_chain_offset, Some(40.0));
+        let mut sel: Vec<Sel> = made.iter().map(|m| Sel::Spline(m.0, m.1)).collect();
+        sel.push(Sel::Spline((0, 0), 3));
+        ed.set_selection(sel);
+        ed.object_type = Some("Sceneryobjects\\lamp.sco".into());
+        ed.row_params = crate::rows::RowParams { interval: 10.0, offset: 3.0, margin_start: 5.0, margin_end: 5.0, ..Default::default() };
+        ed.place_rows();
+        let doc = ed.doc.as_ref().unwrap();
+        let t = &doc.tiles[&(0, 0)].tile;
+        let ix = crate::place::row_index(doc);
+        let mut ys: Vec<f64> = t.spline_attachments.iter().flat_map(|a| crate::place::row_objects(a, &t.splines, tile_origin((0, 0)), &ix)).map(|o| o.pose.pos.y).collect();
+        ys.sort_by(f64::total_cmp);
+        // (every 10 m from 15 to 75)
+        assert_eq!(ys.len(), 7, "{ys:?}");
+        for (i, y) in ys.iter().enumerate() {
+            assert!((y - (15.0 + 10.0 * i as f64)).abs() < 1e-3, "{ys:?}");
+        }
     }
 
     /// An end that already continues into another piece is left as it is: the new road
