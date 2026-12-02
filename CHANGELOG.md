@@ -13,6 +13,7 @@ version from this file.
 - **The map check brings back rows the game refused for their road's chain**: where a row along a road is not shown because the road counts its chain from too short a distance, "Fix" gives the road the distance its links say, and the row stands where it was meant to.
 
 ### Fixed
+- **No junction cut off between two others** (#152): a street meeting the road a little further past a junction than the 0.2.5 fix reached left a sliver of road a few metres long between two plates. Junctions with less than 10 m of road between them are now made one. Such a plate, its streets coming in offset from one another, had its roadway folded over itself and over the footways at its corners; it is now laid once over, and its footways run along its long kerbs at their full width instead of narrowing and tilting where a road type lists the kerb and the footway in a different order on each side.
 - **Every object placed along a road stands** (#155): on a road that another road was later drawn into the start of, the road kept counting its chain from 0 while its links said it lay further along, and the game (and the view) refused every row put on it, so whole stretches stood empty. Placing objects along the road now gives such roads the distance their links say first, and a road drawn into another's start carries its chain on into it.
 
 ## 0.2.5 - 2026-11-29

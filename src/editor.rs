@@ -11563,13 +11563,18 @@ fn chain_far_end(doc: &Document, x: (TileKey, i64, bool)) -> Option<(f64, DVec2)
     None
 }
 
+/// The shortest piece of road left between two junctions (m): nearer, they are made one. A
+/// few metres of road between two plates looked like a junction cut off between two others.
+const SHORTEST_BETWEEN_JUNCTIONS: f64 = 10.0;
+
 /// One of openMapper's junctions that the road running on from `x` ends at, when that road
-/// would be cut back to nothing (`back`): a junction made just beside one made before. Left
-/// so, the road between them was taken away, and both were left with two arms and made
-/// into bends (#152).
+/// would be cut back (`back`) to less than [`SHORTEST_BETWEEN_JUNCTIONS`]: a junction made just
+/// beside one made before. Cut back to nothing, the road between them was taken away, and both
+/// were left with two arms and made into bends (#152); to a few metres, a sliver of road stood
+/// between the two plates.
 fn plate_beside(doc: &Document, assets: &mut Assets, content: &Path, x: (TileKey, i64, bool), back: f64) -> Option<(TileKey, i64)> {
     let (len, far) = chain_far_end(doc, x)?;
-    if len >= back + 3.0 {
+    if len >= back + SHORTEST_BETWEEN_JUNCTIONS {
         return None;
     }
     for (k, t) in &doc.tiles {
@@ -17778,7 +17783,9 @@ mod tests {
             for _ in 0..500 { assets.poll(); ed.tick(&mut assets, 0.0, false); r = ed.plate_at(&mut assets, centre).map(|p| p.2); if r.is_some() { break; } std::thread::sleep(std::time::Duration::from_millis(10)); }
             r.expect("the plate")
         };
-        for dx in [r + 1.0, r + 4.0, r + 8.0, r + 40.0] {
+        // (r + 17.5 and r + 21: once two junctions with a few metres of road between them, a
+        // junction cut off between two others)
+        for dx in [r + 1.0, r + 4.0, r + 8.0, r + 17.5, r + 21.0, r + 40.0] {
             // (from the south, straight north, onto the road across just past the junction)
             click(&mut ed, &mut assets, centre.x + dx, centre.y - 90.0);
             click(&mut ed, &mut assets, centre.x + dx, centre.y);
@@ -17792,11 +17799,18 @@ mod tests {
             assert!(bent.is_empty(), "dx {dx}: the junctions were made into curves: {bent:?}");
             assert!(!plates.is_empty(), "dx {dx}: no junction left");
             // (one junction of four roads, or, far enough apart, two of three: no road end
-            // left loose round them)
-            let ends = plates.iter().map(|p| crate::selection::tests::free_ends_near(doc, *p, 2.0 * r)).sum::<usize>();
+            // left loose round them; one plate for both meeting points reaches half the way
+            // between them further each side)
+            let reach = 2.0 * r + if plates.len() == 1 { dx * 0.5 } else { 0.0 };
+            let ends = plates.iter().map(|p| crate::selection::tests::free_ends_near(doc, *p, reach)).sum::<usize>();
             assert_eq!(ends, 2 + 2 * plates.len(), "dx {dx}: {} junctions, {ends} road ends", plates.len());
             if plates.len() == 1 {
                 assert!((plates[0].x - (centre.x + dx * 0.5)).abs() < 2.0, "dx {dx}: one junction between the two meeting points: {plates:?}");
+            } else {
+                // (two junctions: a proper piece of road between them)
+                let (w, e) = (plates[0].x.min(plates[1].x), plates[0].x.max(plates[1].x));
+                let between: f64 = doc.tiles[&(0, 0)].tile.splines.iter().filter(|s| !s.deleted && (s.heading - 90.0).abs() < 1.0 && s.pos[0] > w && s.pos[0] + s.length < e).map(|s| s.length).sum();
+                assert!(between >= SHORTEST_BETWEEN_JUNCTIONS - 0.5, "dx {dx}: {between:.1} m of road between the two junctions");
             }
             ed.undo();
             settle(&mut ed, &mut assets);

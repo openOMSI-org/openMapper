@@ -708,12 +708,13 @@ fn junction_mesh(arms: &[ArmGeo], centre: DVec3, core_tex: Option<PathBuf>, peri
         // would end in a step at its mouth)
         let blend = !from_arm.is_empty() && from_arm.len() == to_arm.len();
         let joint = arms.len() == 2 && blend;
-        let strips: Vec<(&SideProfile, &Vec<(f64, f64, f64, f64)>, &Vec<(f64, f64, f64, f64)>)> = if blend {
-            from_arm.iter().zip(to_arm.iter()).map(|(f, t)| (if back { t } else { f }, &f.points, &t.points)).collect()
+        let strips: Vec<(&SideProfile, &Vec<(f64, f64, f64, f64)>, Vec<(f64, f64, f64, f64)>)> = if blend {
+            matched_parts(from_arm, to_arm).into_iter().map(|(f, t, pts)| (if back { t } else { f }, &f.points, pts)).collect()
         } else {
-            sides.iter().map(|p| (p, &p.points, &p.points)).collect()
+            sides.iter().map(|p| (p, &p.points, p.points.clone())).collect()
         };
         for (prof, p_from, p_to) in strips {
+            let p_to = &p_to;
             let mat = mesh.material(prof.texture.clone());
             let n = p_from.len().max(p_to.len());
             // (the profile at a place along the kerb, the shorter one's last point repeated)
@@ -775,13 +776,95 @@ fn junction_mesh(arms: &[ArmGeo], centre: DVec3, core_tex: Option<PathBuf>, peri
     let mid = DVec3::new(0.0, 0.0, outline.iter().map(|p| p.z - centre.z).sum::<f64>() / outline.len().max(1) as f64 + road_z);
     let (fwd, side) = (roads::dir(along), roads::right(along));
     let uv = |p: DVec3| [(p.x * side.x + p.y * side.y) / period, -(p.x * fwd.x + p.y * fwd.y) / period];
-    for i in 0..outline.len() {
-        let p0 = rel(outline[i]) + DVec3::Z * road_z;
-        let p1 = rel(outline[(i + 1) % outline.len()]) + DVec3::Z * road_z;
-        mesh.tri([mid, p0, p1], [uv(mid), uv(p0), uv(p1)], DVec3::Z, core);
-        mesh.roadway.push([mid, p0, p1]);
+    let ring: Vec<DVec3> = outline.iter().map(|p| rel(*p) + DVec3::Z * road_z).collect();
+    for [p0, p1, p2] in roadway_tris(&ring, mid) {
+        mesh.tri([p0, p1, p2], [uv(p0), uv(p1), uv(p2)], DVec3::Z, core);
+        mesh.roadway.push([p0, p1, p2]);
     }
     mesh
+}
+
+/// The roadway inside a junction's outline `ring` (counter-clockwise), as triangles: a fan
+/// round its middle `mid` where every point of the outline is seen from there, as most
+/// junctions' are (their files stay as they were); else the outline cut into triangles by ear
+/// clipping. A junction whose streets come in offset from one another (one plate for two
+/// meeting points just apart, #152) has an outline that bends back on itself as seen from its
+/// middle: fanned, its triangles folded over one another and over the footways at its corners.
+fn roadway_tris(ring: &[DVec3], mid: DVec3) -> Vec<[DVec3; 3]> {
+    let n = ring.len();
+    let fan: Vec<[DVec3; 3]> = (0..n).map(|i| [mid, ring[i], ring[(i + 1) % n]]).collect();
+    let turn = |t: &[DVec3; 3]| (t[1] - t[0]).truncate().perp_dot((t[2] - t[0]).truncate());
+    if n < 3 || fan.iter().all(|t| turn(t) > -1e-6) {
+        return fan;
+    }
+    // (points on top of one another left out: ear clipping takes them for a fold)
+    let mut pts: Vec<DVec3> = Vec::with_capacity(n);
+    for p in ring {
+        if pts.last().is_none_or(|q: &DVec3| (q.truncate() - p.truncate()).length() > 1e-3) {
+            pts.push(*p);
+        }
+    }
+    while pts.len() > 3 && (pts[0].truncate() - pts[pts.len() - 1].truncate()).length() <= 1e-3 {
+        pts.pop();
+    }
+    let flat: Vec<glam::Vec3> = pts.iter().map(|p| glam::Vec3::new(p.x as f32, p.y as f32, 0.0)).collect();
+    let tris = openmapper_mesh::triangulate_polygon(&flat, glam::Vec3::Z);
+    if tris.is_empty() {
+        return fan;
+    }
+    tris.into_iter()
+        .map(|[a, b, c]| [pts[a], pts[b], pts[c]])
+        // (counter-clockwise seen from above, as the fan's)
+        .map(|t| if turn(&t) < 0.0 { [t[0], t[2], t[1]] } else { t })
+        .collect()
+}
+
+/// A part of a side's profile, the part it grows into and that one's points in its order.
+type MatchedPart<'a> = (&'a SideProfile, &'a SideProfile, Vec<(f64, f64, f64, f64)>);
+
+/// The parts of one arm's side (a kerb face, a footway, a verge) each with the part of the
+/// next arm's side it grows into along the corner, its points in the same order: (the part,
+/// the other's, the other's points). Paired by where they lie across the road, not by their
+/// place in the lists: a road type that lists its footway before its kerb face on one side and
+/// after it on the other had the one grown into the other, and along the long kerb of a plate
+/// joining two meeting points (#152) its footway narrowed, tilted and folded over.
+fn matched_parts<'a>(from: &'a [SideProfile], to: &'a [SideProfile]) -> Vec<MatchedPart<'a>> {
+    let far = |a: &[(f64, f64, f64, f64)], b: &[(f64, f64, f64, f64)], rev: bool| -> f64 {
+        let n = a.len().max(b.len());
+        (0..n)
+            .map(|i| {
+                let p = a[i.min(a.len() - 1)];
+                let j = if rev { b.len().saturating_sub(1 + i.min(b.len() - 1)) } else { i.min(b.len() - 1) };
+                let q = b[j];
+                (p.0 - q.0).abs() + (p.1 - q.1).abs() * 4.0
+            })
+            .sum()
+    };
+    let mut used = vec![false; to.len()];
+    let mut out = Vec::with_capacity(from.len());
+    for (i, f) in from.iter().enumerate() {
+        if f.points.is_empty() {
+            continue;
+        }
+        // (the part in the same place first, as it was: the others only where it fits worse)
+        let mut best: Option<(f64, usize, bool)> = None;
+        for (j, t) in to.iter().enumerate().filter(|(j, t)| !used[*j] && !t.points.is_empty()) {
+            for rev in [false, true] {
+                let cost = far(&f.points, &t.points, rev) + if j == i && !rev { -1e-6 } else { 0.0 };
+                if best.is_none_or(|b| cost < b.0) {
+                    best = Some((cost, j, rev));
+                }
+            }
+        }
+        let Some((_, j, rev)) = best else { continue };
+        used[j] = true;
+        let mut pts = to[j].points.clone();
+        if rev {
+            pts.reverse();
+        }
+        out.push((f, &to[j], pts));
+    }
+    out
 }
 
 /// The kerb round a corner: from `a` (on a kerb line running out along `out_a`) to `b` (on
@@ -2217,6 +2300,46 @@ mod tests {
         // (made with the paths: none from a branch into the other, nor a lane crossing over)
         let recs = paths(&lanes, DVec3::ZERO, &[None; 3], true);
         assert_eq!(recs.iter().filter(|r| r.kind == 0).map(|r| r.blinker).collect::<std::collections::BTreeSet<_>>(), [2, 3].into());
+    }
+
+    /// The roadway of a plate whose streets come in offset (a Z, seen from its middle bending
+    /// back on itself) is cut into triangles that cover it once: fanned from the middle, they
+    /// folded over one another and over its footways (#152). An outline seen whole from its
+    /// middle is fanned as before.
+    #[test]
+    fn an_offset_junctions_roadway_covers_it_once() {
+        let ring: Vec<DVec3> = [(-30.0, -6.0), (-6.0, -6.0), (-6.0, -20.0), (6.0, -20.0), (6.0, 6.0), (30.0, 6.0), (30.0, 20.0), (-6.0, 20.0)]
+            .map(|(x, y)| DVec3::new(x, y, 0.0)).to_vec();
+        // (shifted so its middle sees part of the outline from behind)
+        let ring: Vec<DVec3> = ring.iter().map(|p| *p + DVec3::new(0.0, -3.0, 0.0)).chain(std::iter::once(DVec3::new(-30.0, -9.0, 0.0))).collect();
+        let area = |t: &[DVec3; 3]| (t[1] - t[0]).truncate().perp_dot((t[2] - t[0]).truncate()) / 2.0;
+        let shoelace = ring.iter().zip(ring.iter().cycle().skip(1)).map(|(a, b)| a.x * b.y - b.x * a.y).sum::<f64>() / 2.0;
+        let tris = roadway_tris(&ring, DVec3::new(5.0, 10.0, 0.0));
+        assert!(tris.iter().all(|t| area(t) > -1e-9), "every one counter-clockwise");
+        assert!((tris.iter().map(area).sum::<f64>() - shoelace).abs() < 1e-6, "once over: {} against {shoelace}", tris.iter().map(area).sum::<f64>());
+        // (a square round its middle: the fan, as it always was)
+        let square: Vec<DVec3> = [(-5.0, -5.0), (5.0, -5.0), (5.0, 5.0), (-5.0, 5.0)].map(|(x, y)| DVec3::new(x, y, 0.0)).to_vec();
+        let fan = roadway_tris(&square, DVec3::ZERO);
+        assert_eq!(fan.len(), 4);
+        assert!(fan.iter().all(|t| t[0] == DVec3::ZERO));
+    }
+
+    /// A road type listing its kerb face and footway in one order on one side and the other
+    /// order on the other (the kerb face's points turned round too): each part grows into its
+    /// own along a corner, not the kerb face into the footway. Parts already in step stay so.
+    #[test]
+    fn a_corner_grows_each_part_of_the_footway_into_its_own() {
+        let part = |pts: &[(f64, f64)]| SideProfile { texture: None, points: pts.iter().map(|(d, z)| (*d, *z, 0.0, 0.0)).collect() };
+        let kerb = part(&[(0.0, 0.1), (0.0, 0.25)]);
+        let walk = part(&[(0.0, 0.25), (4.0, 0.25)]);
+        let from = vec![part(&[(0.0, 0.1), (0.0, 0.25)]), part(&[(0.0, 0.25), (4.0, 0.25)])];
+        let to = vec![part(&[(0.0, 0.25), (4.0, 0.25)]), part(&[(0.0, 0.25), (0.0, 0.1)])];
+        let m = matched_parts(&from, &to);
+        let flat = |v: &[(f64, f64, f64, f64)]| v.iter().map(|p| (p.0, p.1)).collect::<Vec<_>>();
+        assert_eq!(flat(&m[0].2), flat(&kerb.points), "the kerb face into the kerb face, the same way up");
+        assert_eq!(flat(&m[1].2), flat(&walk.points));
+        let same = matched_parts(&from, &from);
+        assert!(same.iter().zip(&from).all(|(x, f)| flat(&x.2) == flat(&f.points)));
     }
 
     #[test]
