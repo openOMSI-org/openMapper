@@ -3248,3 +3248,38 @@ Presets	Vorlagen
 Save the copied rules	Kopierte Regeln speichern
 Copy a path's rules and give them a name first	Zuerst die Regeln eines Pfads kopieren und ihnen einen Namen geben
 Roads changed:	Geänderte Straßen:
+Objects placed:	Objekte gesetzt:
+rows:	Reihen:
+Take turns side to side	Abwechselnd links und rechts
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Die Reihe auf der anderen Seite beginnt einen halben Schritt weiter: abwechselnd ein Objekt auf jeder Seite, wie Straßenlaternen oft stehen
+Objects to place:	Zu setzende Objekte:
+The map is reloaded when its files change on disk	Die Karte wird neu geladen, wenn sich ihre Dateien auf der Festplatte ändern
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Die Karte wird nicht mehr von selbst neu geladen: Datei > Von der Festplatte neu laden liest sie ein
+Objects and textures are reloaded when their files change	Objekte und Texturen werden neu geladen, wenn sich ihre Dateien ändern
+Objects and textures are no longer reloaded by themselves	Objekte und Texturen werden nicht mehr von selbst neu geladen
+Reload the map when its files change	Karte neu laden, wenn sich ihre Dateien ändern
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	An: Was ein anderes Programm (der Editor von OMSI 2, ein Werkzeug) in die Dateien der Karte schreibt, wird alle zwei Sekunden von selbst eingelesen. Aus: Die Karte bleibt, wie sie ist, bis Sie „Von der Festplatte neu laden“ wählen
+Reload objects and textures when their files change	Objekte und Texturen neu laden, wenn sich ihre Dateien ändern
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	An: Objekte, Straßen und Texturen, die im Content-Ordner oder in der Installation hinzukommen oder sich ändern, erscheinen von selbst im Katalog und in der Ansicht. Aus: Sie werden beim nächsten Öffnen der Karte gelesen
+Press on a road's free end	Auf ein freies Straßenende drücken
+The fork's plate needs a content folder to be written into	Die Fläche der Gabelung braucht einen Content-Ordner, in den sie geschrieben wird
+The road type could not be read	Der Straßentyp konnte nicht gelesen werden
+The fork leaves the map: add tiles there first	Die Gabelung verlässt die Karte: dort zuerst Kacheln hinzufügen
+Fork	Gabelung
+The branches could not be laid	Die Äste konnten nicht verlegt werden
+Fork made: draw on from the branches' ends with the Roads tool	Gabelung angelegt: mit dem Straßen-Werkzeug von den Enden der Äste weiterzeichnen
+The fork's plate could not be made	Die Fläche der Gabelung konnte nicht erstellt werden
+Fork Tool	Werkzeug „Gabelung“
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Ankreuzen und auf ein freies Straßenende drücken: Die Straße teilt sich dort in zwei, als Y oder mit einer Ausfahrt, verbunden durch eine Fläche mit eigenem Asphalt, Bordsteinen und KI-Pfaden in beide Äste. Mit dem Straßen-Werkzeug von den Enden der Äste weiterzeichnen
+Y	Y
+Both branches turn away, one each side	Beide Äste biegen ab, je einer zu jeder Seite
+Exit right	Ausfahrt rechts
+The road goes on straight; a slip road leaves it to the right	Die Straße geht geradeaus weiter; eine Ausfahrt zweigt nach rechts ab
+Exit left	Ausfahrt links
+The road goes on straight; a slip road leaves it to the left	Die Straße geht geradeaus weiter; eine Ausfahrt zweigt nach links ab
+Angle between branches	Winkel zwischen den Ästen
+Branch length	Länge der Äste
+Fork length	Länge der Gabelung
+From the road's end to where the branches start; auto: a taper of 1 in 4	Vom Straßenende bis zum Beginn der Äste; auto: ein Übergang von 1 zu 4
+Slip road of the chosen road type	Ausfahrt im gewählten Straßentyp
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Die Ausfahrt hat den im Straßen-Werkzeug gewählten Typ (eine schmalere Einbahn-Rampe); aus: den der Straße

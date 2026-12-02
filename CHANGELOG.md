@@ -4,6 +4,18 @@ Releases are tagged `v<version>`; the downloads are on the
 [Releases](https://github.com/openOMSI-org/openMapper/releases) page, each with the notes of its
 version from this file.
 
+## 0.2.6 - 2026-12-01
+
+### Added
+- **Fork tool: one road splitting in two** (Roads tool > Fork Tool): a click on a road's free end splits it there, as a Y or with a slip road leaving it to the right or left (a motorway exit). Two branch roads are laid side by side, their edges meeting at a narrow gore so that nothing lies over anything else (no flickering roadways drawn on one another), and the gap is filled by a plate of its own with the road's asphalt, kerbs and markings. Its AI paths send each lane into the branch on its side, with the blinker on for the branch that turns off, and bring the branches' lanes back into the road; none leads from one branch into the other. The angle between the branches, their length and the fork's length can be set, and an exit's slip road can be of the road type chosen in the Roads tool. All of it is one undo step, and the plate stays a fork when it is made again. Draw on from the branches' ends with the Roads tool.
+- **Objects along the road take turns side to side**: with "Both sides" on, "Take turns side to side" starts the row on the other side half a step on, one object on each side in turn, as street lamps often stand. The panel says how many objects a click will place, and the message after it counts the objects, not only the rows.
+- **Switch off reloading the map by itself** (File menu): "Reload the map when its files change" stops openMapper reading the map in again every time another program writes its files; "Reload objects and textures when their files change" does the same for the catalogue and the models. Both are on by default and remembered; File > Reload from disk still reads the map in by hand, and switched back on, what changed meanwhile is read in (asked first where the map has changes not saved).
+- **The map check brings back rows the game refused for their road's chain**: where a row along a road is not shown because the road counts its chain from too short a distance, "Fix" gives the road the distance its links say, and the row stands where it was meant to.
+
+### Fixed
+- **No junction cut off between two others** (#152): a street meeting the road a little further past a junction than the 0.2.5 fix reached left a sliver of road a few metres long between two plates. Junctions with less than 10 m of road between them are now made one. Such a plate, its streets coming in offset from one another, had its roadway folded over itself and over the footways at its corners; it is now laid once over, and its footways run along its long kerbs at their full width instead of narrowing and tilting where a road type lists the kerb and the footway in a different order on each side.
+- **Every object placed along a road stands** (#155): on a road that another road was later drawn into the start of, the road kept counting its chain from 0 while its links said it lay further along, and the game (and the view) refused every row put on it, so whole stretches stood empty. Placing objects along the road now gives such roads the distance their links say first, and a road drawn into another's start carries its chain on into it.
+
 ## 0.2.5 - 2026-11-29
 
 ### Added

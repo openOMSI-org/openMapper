@@ -3248,3 +3248,38 @@ Presets	Préréglages
 Save the copied rules	Enregistrer les règles copiées
 Copy a path's rules and give them a name first	Copiez d'abord les règles d'une voie et donnez-leur un nom
 Roads changed:	Routes modifiées :
+Objects placed:	Objets placés :
+rows:	rangées :
+Take turns side to side	Alterner d'un côté à l'autre
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	La rangée de l'autre côté commence un demi-pas plus loin : un objet de chaque côté à tour de rôle, comme sont souvent placés les lampadaires
+Objects to place:	Objets à placer :
+The map is reloaded when its files change on disk	La carte est rechargée quand ses fichiers changent sur le disque
+The map is no longer reloaded by itself: File > Reload from disk reads it in	La carte n'est plus rechargée d'elle-même : Fichier > Recharger depuis le disque la relit
+Objects and textures are reloaded when their files change	Les objets et les textures sont rechargés quand leurs fichiers changent
+Objects and textures are no longer reloaded by themselves	Les objets et les textures ne sont plus rechargés d'eux-mêmes
+Reload the map when its files change	Recharger la carte quand ses fichiers changent
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Activé : ce qu'un autre programme (l'éditeur d'OMSI 2, un outil) écrit dans les fichiers de la carte est relu de lui-même, toutes les deux secondes. Désactivé : la carte reste telle quelle jusqu'à ce que vous choisissiez Recharger depuis le disque
+Reload objects and textures when their files change	Recharger les objets et les textures quand leurs fichiers changent
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Activé : les objets, routes et textures ajoutés ou modifiés dans le dossier de contenu ou dans l'installation apparaissent d'eux-mêmes dans le catalogue et la vue. Désactivé : ils sont lus à la prochaine ouverture de la carte
+Press on a road's free end	Appuyez sur l'extrémité libre d'une route
+The fork's plate needs a content folder to be written into	La plate-forme de la bifurcation a besoin d'un dossier de contenu où être écrite
+The road type could not be read	Le type de route n'a pas pu être lu
+The fork leaves the map: add tiles there first	La bifurcation sort de la carte : ajoutez-y d'abord des tuiles
+Fork	Bifurcation
+The branches could not be laid	Les branches n'ont pas pu être posées
+Fork made: draw on from the branches' ends with the Roads tool	Bifurcation faite : continuez depuis les extrémités des branches avec l'outil Routes
+The fork's plate could not be made	La plate-forme de la bifurcation n'a pas pu être faite
+Fork Tool	Outil Bifurcation
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Cochez-le, puis appuyez sur l'extrémité libre d'une route : la route s'y divise en deux, en Y ou avec une sortie, reliées par une plate-forme avec son propre asphalte, ses bordures et des chemins d'IA vers les deux branches. Continuez depuis les extrémités des branches avec l'outil Routes
+Y	Y
+Both branches turn away, one each side	Les deux branches s'écartent, une de chaque côté
+Exit right	Sortie à droite
+The road goes on straight; a slip road leaves it to the right	La route continue tout droit ; une bretelle la quitte vers la droite
+Exit left	Sortie à gauche
+The road goes on straight; a slip road leaves it to the left	La route continue tout droit ; une bretelle la quitte vers la gauche
+Angle between branches	Angle entre les branches
+Branch length	Longueur des branches
+Fork length	Longueur de la bifurcation
+From the road's end to where the branches start; auto: a taper of 1 in 4	De l'extrémité de la route au début des branches ; auto : une transition de 1 pour 4
+Slip road of the chosen road type	Bretelle du type de route choisi
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	La bretelle est du type choisi dans l'outil Routes (une rampe plus étroite à sens unique) ; désactivé, du type de la route

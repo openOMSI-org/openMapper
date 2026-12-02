@@ -3250,3 +3250,38 @@ Presets	ชุดที่ตั้งไว้
 Save the copied rules	บันทึกกฎที่คัดลอก
 Copy a path's rules and give them a name first	คัดลอกกฎของเส้นทางและตั้งชื่อก่อน
 Roads changed:	ถนนที่เปลี่ยน:
+Objects placed:	วางวัตถุแล้ว:
+rows:	แถว:
+Take turns side to side	สลับซ้ายขวา
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	แถวอีกฝั่งเริ่มถัดไปครึ่งช่วง: วัตถุอยู่สลับกันทีละฝั่ง เหมือนเสาไฟถนนที่มักตั้งอยู่
+Objects to place:	วัตถุที่จะวาง:
+The map is reloaded when its files change on disk	แผนที่จะโหลดใหม่เมื่อไฟล์บนดิสก์เปลี่ยน
+The map is no longer reloaded by itself: File > Reload from disk reads it in	แผนที่ไม่โหลดใหม่เองอีกแล้ว: ไฟล์ > โหลดใหม่จากดิสก์ จะอ่านเข้ามา
+Objects and textures are reloaded when their files change	วัตถุและเท็กซ์เจอร์จะโหลดใหม่เมื่อไฟล์เปลี่ยน
+Objects and textures are no longer reloaded by themselves	วัตถุและเท็กซ์เจอร์ไม่โหลดใหม่เองอีกแล้ว
+Reload the map when its files change	โหลดแผนที่ใหม่เมื่อไฟล์เปลี่ยน
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	เปิด: สิ่งที่โปรแกรมอื่น (ตัวแก้ไขของ OMSI 2 หรือเครื่องมือ) เขียนลงไฟล์ของแผนที่จะถูกอ่านเข้ามาเองทุกสองวินาที ปิด: แผนที่จะคงอยู่อย่างนั้นจนกว่าคุณจะเลือก โหลดใหม่จากดิสก์
+Reload objects and textures when their files change	โหลดวัตถุและเท็กซ์เจอร์ใหม่เมื่อไฟล์เปลี่ยน
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	เปิด: วัตถุ ถนน และเท็กซ์เจอร์ที่เพิ่มหรือเปลี่ยนในโฟลเดอร์เนื้อหาหรือในที่ติดตั้งจะปรากฏในแค็ตตาล็อกและมุมมองเอง ปิด: จะอ่านเมื่อเปิดแผนที่อีกครั้ง
+Press on a road's free end	กดที่ปลายว่างของถนน
+The fork's plate needs a content folder to be written into	แผ่นของทางแยกต้องมีโฟลเดอร์เนื้อหาเพื่อเขียนลงไป
+The road type could not be read	อ่านชนิดถนนไม่ได้
+The fork leaves the map: add tiles there first	ทางแยกออกนอกแผนที่: เพิ่มไทล์ตรงนั้นก่อน
+Fork	ทางแยกสองทาง
+The branches could not be laid	วางกิ่งถนนไม่ได้
+Fork made: draw on from the branches' ends with the Roads tool	สร้างทางแยกแล้ว: วาดต่อจากปลายกิ่งด้วยเครื่องมือถนน
+The fork's plate could not be made	สร้างแผ่นของทางแยกไม่ได้
+Fork Tool	เครื่องมือทางแยกสองทาง
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	ติ๊กแล้วกดที่ปลายว่างของถนน: ถนนจะแยกเป็นสองที่ตรงนั้น เป็นรูปตัว Y หรือมีทางออก เชื่อมด้วยแผ่นที่มีแอสฟัลต์ ขอบทาง และเส้นทาง AI ไปยังทั้งสองกิ่งของตัวเอง วาดต่อจากปลายกิ่งด้วยเครื่องมือถนน
+Y	Y
+Both branches turn away, one each side	ทั้งสองกิ่งเลี้ยวออก ข้างละหนึ่ง
+Exit right	ทางออกขวา
+The road goes on straight; a slip road leaves it to the right	ถนนไปตรง ทางออกแยกไปทางขวา
+Exit left	ทางออกซ้าย
+The road goes on straight; a slip road leaves it to the left	ถนนไปตรง ทางออกแยกไปทางซ้าย
+Angle between branches	มุมระหว่างกิ่ง
+Branch length	ความยาวกิ่ง
+Fork length	ความยาวทางแยก
+From the road's end to where the branches start; auto: a taper of 1 in 4	จากปลายถนนถึงจุดเริ่มกิ่ง; อัตโนมัติ: ช่วงเปลี่ยน 1 ต่อ 4
+Slip road of the chosen road type	ทางออกเป็นชนิดถนนที่เลือก
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	ทางออกจะเป็นชนิดที่เลือกในเครื่องมือถนน (ทางลาดเดินรถทางเดียวที่แคบกว่า) ปิด: ชนิดเดียวกับถนน

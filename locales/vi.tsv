@@ -3250,3 +3250,38 @@ Presets	Mẫu đặt sẵn
 Save the copied rules	Lưu các quy tắc đã sao chép
 Copy a path's rules and give them a name first	Hãy sao chép quy tắc của một làn và đặt tên trước
 Roads changed:	Số đường đã đổi:
+Objects placed:	Đã đặt đối tượng:
+rows:	hàng:
+Take turns side to side	Xen kẽ hai bên
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Hàng ở bên kia bắt đầu xa hơn nửa bước: mỗi bên một đối tượng xen kẽ, như đèn đường thường được đặt
+Objects to place:	Đối tượng sẽ đặt:
+The map is reloaded when its files change on disk	Bản đồ được tải lại khi tệp của nó trên đĩa thay đổi
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Bản đồ không còn tự tải lại: Tệp > Tải lại từ đĩa sẽ đọc nó
+Objects and textures are reloaded when their files change	Đối tượng và kết cấu được tải lại khi tệp của chúng thay đổi
+Objects and textures are no longer reloaded by themselves	Đối tượng và kết cấu không còn tự tải lại
+Reload the map when its files change	Tải lại bản đồ khi tệp của nó thay đổi
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Bật: những gì chương trình khác (trình soạn thảo của OMSI 2, một công cụ) ghi vào tệp bản đồ sẽ tự được đọc vào mỗi hai giây. Tắt: bản đồ giữ nguyên cho đến khi bạn chọn Tải lại từ đĩa
+Reload objects and textures when their files change	Tải lại đối tượng và kết cấu khi tệp của chúng thay đổi
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Bật: đối tượng, đường và kết cấu được thêm hoặc thay đổi trong thư mục nội dung hoặc bản cài đặt tự hiện trong danh mục và khung nhìn. Tắt: chúng được đọc khi bản đồ được mở lại
+Press on a road's free end	Nhấn vào đầu tự do của một con đường
+The fork's plate needs a content folder to be written into	Tấm ngã ba cần một thư mục nội dung để ghi vào
+The road type could not be read	Không đọc được loại đường
+The fork leaves the map: add tiles there first	Ngã ba ra ngoài bản đồ: hãy thêm ô ở đó trước
+Fork	Ngã ba
+The branches could not be laid	Không thể đặt các nhánh
+Fork made: draw on from the branches' ends with the Roads tool	Đã tạo ngã ba: vẽ tiếp từ đầu các nhánh bằng công cụ Đường
+The fork's plate could not be made	Không thể tạo tấm ngã ba
+Fork Tool	Công cụ Ngã ba
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Đánh dấu rồi nhấn vào đầu tự do của một con đường: đường sẽ tách làm hai tại đó, dạng chữ Y hoặc có lối ra, nối bằng một tấm có nhựa đường, bó vỉa và đường đi AI riêng vào cả hai nhánh. Vẽ tiếp từ đầu các nhánh bằng công cụ Đường
+Y	Y
+Both branches turn away, one each side	Cả hai nhánh rẽ ra, mỗi bên một nhánh
+Exit right	Lối ra bên phải
+The road goes on straight; a slip road leaves it to the right	Đường đi thẳng; một lối ra tách sang phải
+Exit left	Lối ra bên trái
+The road goes on straight; a slip road leaves it to the left	Đường đi thẳng; một lối ra tách sang trái
+Angle between branches	Góc giữa các nhánh
+Branch length	Chiều dài nhánh
+Fork length	Chiều dài ngã ba
+From the road's end to where the branches start; auto: a taper of 1 in 4	Từ đầu đường đến chỗ các nhánh bắt đầu; tự động: đoạn chuyển tiếp 1 trên 4
+Slip road of the chosen road type	Lối ra theo loại đường đã chọn
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Lối ra sẽ là loại đã chọn trong công cụ Đường (đường dẫn một chiều hẹp hơn); tắt: cùng loại với đường

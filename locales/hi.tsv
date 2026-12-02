@@ -3250,3 +3250,38 @@ Presets	प्रीसेट
 Save the copied rules	कॉपी किए नियम सहेजें
 Copy a path's rules and give them a name first	पहले किसी पथ के नियम कॉपी करें और उन्हें नाम दें
 Roads changed:	बदली गई सड़कें:
+Objects placed:	रखे गए ऑब्जेक्ट:
+rows:	कतारें:
+Take turns side to side	बारी-बारी से दोनों ओर
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	दूसरी ओर की कतार आधा कदम आगे से शुरू होती है: हर ओर बारी-बारी से एक ऑब्जेक्ट, जैसे अक्सर स्ट्रीट लैंप लगे होते हैं
+Objects to place:	रखे जाने वाले ऑब्जेक्ट:
+The map is reloaded when its files change on disk	डिस्क पर फ़ाइलें बदलने पर मैप फिर लोड होता है
+The map is no longer reloaded by itself: File > Reload from disk reads it in	मैप अब अपने आप फिर लोड नहीं होता: फ़ाइल > डिस्क से फिर लोड करें उसे पढ़ता है
+Objects and textures are reloaded when their files change	फ़ाइलें बदलने पर ऑब्जेक्ट और टेक्सचर फिर लोड होते हैं
+Objects and textures are no longer reloaded by themselves	ऑब्जेक्ट और टेक्सचर अब अपने आप फिर लोड नहीं होते
+Reload the map when its files change	फ़ाइलें बदलने पर मैप फिर लोड करें
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	चालू: कोई दूसरा प्रोग्राम (OMSI 2 का एडिटर, कोई टूल) मैप की फ़ाइलों में जो लिखता है, वह हर दो सेकंड में अपने आप पढ़ा जाता है। बंद: मैप वैसा ही रहता है जब तक आप डिस्क से फिर लोड करें नहीं चुनते
+Reload objects and textures when their files change	फ़ाइलें बदलने पर ऑब्जेक्ट और टेक्सचर फिर लोड करें
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	चालू: कंटेंट फ़ोल्डर या इंस्टॉलेशन में जोड़े या बदले गए ऑब्जेक्ट, सड़कें और टेक्सचर अपने आप कैटलॉग और व्यू में दिखते हैं। बंद: वे मैप फिर खोलने पर पढ़े जाते हैं
+Press on a road's free end	सड़क के खाली सिरे पर दबाएँ
+The fork's plate needs a content folder to be written into	कांटे की प्लेट लिखने के लिए कंटेंट फ़ोल्डर चाहिए
+The road type could not be read	सड़क का प्रकार पढ़ा नहीं जा सका
+The fork leaves the map: add tiles there first	कांटा मैप से बाहर जाता है: पहले वहाँ टाइलें जोड़ें
+Fork	कांटा
+The branches could not be laid	शाखाएँ नहीं बिछाई जा सकीं
+Fork made: draw on from the branches' ends with the Roads tool	कांटा बन गया: सड़कें टूल से शाखाओं के सिरों से आगे बनाएँ
+The fork's plate could not be made	कांटे की प्लेट नहीं बनाई जा सकी
+Fork Tool	कांटा टूल
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	इसे चुनें, फिर सड़क के खाली सिरे पर दबाएँ: सड़क वहाँ दो में बँटती है, Y की तरह या एक निकास के साथ, जिन्हें अपने डामर, किनारों और दोनों शाखाओं में AI रास्तों वाली प्लेट जोड़ती है। सड़कें टूल से शाखाओं के सिरों से आगे बनाएँ
+Y	Y
+Both branches turn away, one each side	दोनों शाखाएँ मुड़ती हैं, हर ओर एक
+Exit right	दाएँ निकास
+The road goes on straight; a slip road leaves it to the right	सड़क सीधी चलती है; एक निकास दाईं ओर निकलता है
+Exit left	बाएँ निकास
+The road goes on straight; a slip road leaves it to the left	सड़क सीधी चलती है; एक निकास बाईं ओर निकलता है
+Angle between branches	शाखाओं के बीच कोण
+Branch length	शाखाओं की लंबाई
+Fork length	कांटे की लंबाई
+From the road's end to where the branches start; auto: a taper of 1 in 4	सड़क के सिरे से शाखाओं की शुरुआत तक; ऑटो: 1 में 4 का ढलान
+Slip road of the chosen road type	चुने गए सड़क प्रकार का निकास
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	निकास सड़कें टूल में चुने गए प्रकार का होगा (संकरा एकतरफ़ा रैंप); बंद: सड़क के अपने प्रकार का

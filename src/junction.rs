@@ -124,11 +124,14 @@ pub struct Options {
     pub side_green: f64,
     /// The arms with a zebra crossing, by their heading out of the junction (degrees).
     pub crossings: Vec<f64>,
+    /// A fork: one road splitting in two (a Y, a slip road leaving): each lane goes on into
+    /// the branch on its side, and a branch that turns off is signalled with the blinker.
+    pub fork: bool,
 }
 
 impl Default for Options {
     fn default() -> Self {
-        Options { lights: false, main_green: 30.0, side_green: 20.0, crossings: Vec::new() }
+        Options { lights: false, main_green: 30.0, side_green: 20.0, crossings: Vec::new(), fork: false }
     }
 }
 
@@ -138,7 +141,9 @@ impl Options {
     fn line(&self) -> String {
         let c: Vec<String> = self.crossings.iter().map(|h| format!("{h:.1}")).collect();
         // (helpers=omsi: its spline helpers are in OMSI's order, x height forward)
-        format!("{OPTIONS_TAG} lights={} main={:.0} side={:.0} crossings={} helpers=omsi", self.lights as i32, self.main_green, self.side_green, c.join(","))
+        // (only a fork says so: the junctions made before keep their files' names)
+        let fork = if self.fork { " fork=1" } else { "" };
+        format!("{OPTIONS_TAG} lights={} main={:.0} side={:.0} crossings={} helpers=omsi{fork}", self.lights as i32, self.main_green, self.side_green, c.join(","))
     }
 
     /// The options written in a junction's `.sco` text (defaults when none are).
@@ -152,6 +157,7 @@ impl Options {
                 "main" => o.main_green = v.parse().unwrap_or(o.main_green),
                 "side" => o.side_green = v.parse().unwrap_or(o.side_green),
                 "crossings" => o.crossings = v.split(',').filter_map(|x| x.parse().ok()).collect(),
+                "fork" => o.fork = v == "1",
                 _ => {}
             }
         }
@@ -204,14 +210,19 @@ fn signed_turn(from: f64, to: f64) -> f64 {
     (to - from + 540.0).rem_euclid(360.0) - 180.0
 }
 
-/// The ways through the junction.
-fn paths(lanes: &[LaneEnd], centre: DVec3, light_of: &[Option<usize>]) -> Vec<PathRec> {
+/// The ways through the junction (`fork`: see [`Options::fork`]).
+fn paths(lanes: &[LaneEnd], centre: DVec3, light_of: &[Option<usize>], fork: bool) -> Vec<PathRec> {
     let mut out = Vec::new();
     let c2 = centre.truncate();
     let arms = lanes.iter().map(|l| l.arm).max().map(|m| m + 1).unwrap_or(0);
+    let ways = if fork { fork_ways(lanes, arms) } else { None };
+    let forked = ways.is_some();
+    for (a, b, blinker, i) in ways.unwrap_or_default() {
+        out.extend(way(a, b, centre, blinker, light_of.get(i).copied().flatten()));
+    }
     // traffic: every lane coming in to the lanes going out of the other arms, matched by
     // their place counted from the right (right turns from the right, left turns from the left)
-    for i in 0..arms {
+    for i in (0..arms).filter(|_| !forked) {
         let mut ins: Vec<&LaneEnd> = lanes.iter().filter(|l| l.arm == i && l.kind == 0 && l.incoming).collect();
         ins.sort_by(|a, b| b.side.total_cmp(&a.side));
         for j in (0..arms).filter(|j| *j != i) {
@@ -234,20 +245,7 @@ fn paths(lanes: &[LaneEnd], centre: DVec3, light_of: &[Option<usize>]) -> Vec<Pa
                 (0..ins.len().max(outs.len())).map(|k| (ins[k.min(ins.len() - 1)], outs[k.min(outs.len() - 1)])).collect()
             };
             for (a, b) in pairs {
-                let pa = a.pos.truncate() - c2;
-                let pb = b.pos.truncate() - c2;
-                let segs = roads::biarc(pa, a.flow, pb, b.flow).or_else(|| roads::straight(pa, pb).map(|s| vec![s]));
-                let Some(segs) = segs else { continue };
-                let total: f64 = segs.iter().map(|s| s.length).sum::<f64>().max(0.01);
-                let mut acc = 0.0;
-                for (n, s) in segs.into_iter().enumerate() {
-                    let z0 = a.pos.z + (b.pos.z - a.pos.z) * acc / total - centre.z;
-                    acc += s.length;
-                    let z1 = a.pos.z + (b.pos.z - a.pos.z) * acc / total - centre.z;
-                    // (traffic waits where it comes in: the light is on the way's first piece)
-                    let light = if n == 0 { light_of.get(i).copied().flatten() } else { None };
-                    out.push(PathRec { seg: s, z0, z1, kind: 0, width: a.width.max(2.5), direction: 0, blinker, light });
-                }
+                out.extend(way(a, b, centre, blinker, light_of.get(i).copied().flatten()));
             }
         }
     }
@@ -286,6 +284,104 @@ fn paths(lanes: &[LaneEnd], centre: DVec3, light_of: &[Option<usize>]) -> Vec<Pa
         }
     }
     out
+}
+
+/// The paths of one way through the junction, from lane end `a` to lane end `b`: a biarc
+/// (straight where none fits), its height evened out between them, the light on its first
+/// piece (where traffic waits).
+fn way(a: &LaneEnd, b: &LaneEnd, centre: DVec3, blinker: i32, light: Option<usize>) -> Vec<PathRec> {
+    let c2 = centre.truncate();
+    let pa = a.pos.truncate() - c2;
+    let pb = b.pos.truncate() - c2;
+    let Some(segs) = roads::biarc(pa, a.flow, pb, b.flow).or_else(|| roads::straight(pa, pb).map(|s| vec![s])) else { return Vec::new() };
+    let total: f64 = segs.iter().map(|s| s.length).sum::<f64>().max(0.01);
+    let mut acc = 0.0;
+    let mut out = Vec::new();
+    for (n, s) in segs.into_iter().enumerate() {
+        let z0 = a.pos.z + (b.pos.z - a.pos.z) * acc / total - centre.z;
+        acc += s.length;
+        let z1 = a.pos.z + (b.pos.z - a.pos.z) * acc / total - centre.z;
+        out.push(PathRec { seg: s, z0, z1, kind: 0, width: a.width.max(2.5), direction: 0, blinker, light: if n == 0 { light } else { None } });
+    }
+    out
+}
+
+/// The heading arm `i` runs out of the junction, read from its roadway lanes.
+fn arm_out(lanes: &[LaneEnd], i: usize) -> Option<f64> {
+    lanes.iter().find(|l| l.arm == i && l.kind == 0).map(|l| if l.incoming { roads::norm_deg(l.flow + 180.0) } else { l.flow })
+}
+
+/// The ways through a fork of three arms (none where it is not one): the trunk is the arm
+/// running out most nearly opposite both others. Its lanes go on into the branch on their
+/// side - the right branch takes them from the right, the left one from the left - and the
+/// branches' lanes back into it the same way; no way leads from one branch into the other.
+/// A branch turning off (more than 5° from the trunk's way, the other branch less) is
+/// signalled with the blinker; in a Y both are. (lane in, lane out, blinker, arm in).
+fn fork_ways(lanes: &[LaneEnd], arms: usize) -> Option<Vec<(&LaneEnd, &LaneEnd, i32, usize)>> {
+    if arms != 3 {
+        return None;
+    }
+    let outs: Vec<f64> = (0..3).map(|i| arm_out(lanes, i)).collect::<Option<_>>()?;
+    let apart = |a: f64, b: f64| (roads::norm_deg(a - b + 180.0) - 180.0).abs();
+    let trunk = (0..3).max_by(|a, b| {
+        let m = |i: usize| (0..3).filter(|j| *j != i).map(|j| apart(outs[i], outs[j])).fold(f64::MAX, f64::min);
+        m(*a).total_cmp(&m(*b))
+    })?;
+    // (the way on, from the trunk into the fork)
+    let ahead = roads::norm_deg(outs[trunk] + 180.0);
+    let branches: Vec<usize> = (0..3).filter(|i| *i != trunk).collect();
+    // (the branches by where they lie across the way on: the right one first)
+    let mid = |i: usize| {
+        let v: Vec<DVec2> = lanes.iter().filter(|l| l.arm == i && l.kind == 0).map(|l| l.pos.truncate()).collect();
+        v.iter().sum::<DVec2>() / v.len().max(1) as f64
+    };
+    let across = |i: usize| mid(i).dot(roads::right(ahead));
+    let (right, left) = if across(branches[0]) >= across(branches[1]) { (branches[0], branches[1]) } else { (branches[1], branches[0]) };
+    let turn = |i: usize| signed_turn(ahead, outs[i]);
+    let blinker = |i: usize, other: usize| {
+        let (t, o) = (turn(i), turn(other));
+        // (the one straight on, of a slip road leaving: none; the other its own side's)
+        if t.abs() < 5.0 || (o.abs() < 5.0 && t.abs() < o.abs()) {
+            0
+        } else if t > 0.0 {
+            3
+        } else {
+            2
+        }
+    };
+    let pick = |arm: usize, incoming: bool| {
+        let mut v: Vec<&LaneEnd> = lanes.iter().filter(|l| l.arm == arm && l.kind == 0 && l.incoming == incoming).collect();
+        // (from the right as traffic on them goes: coming in, its right is the arm's right;
+        // going out, the arm's left)
+        if incoming {
+            v.sort_by(|a, b| b.side.total_cmp(&a.side));
+        } else {
+            v.sort_by(|a, b| a.side.total_cmp(&b.side));
+        }
+        v
+    };
+    let mut ways = Vec::new();
+    let trunk_in = pick(trunk, true);
+    let trunk_out = pick(trunk, false);
+    join_lanes(&trunk_in, &pick(right, false), true, blinker(right, left), trunk, &mut ways);
+    join_lanes(&trunk_in, &pick(left, false), false, blinker(left, right), trunk, &mut ways);
+    join_lanes(&pick(right, true), &trunk_out, true, 0, right, &mut ways);
+    join_lanes(&pick(left, true), &trunk_out, false, 0, left, &mut ways);
+    Some(ways)
+}
+
+/// Every lane of `to` joined from one of `from` (both from the right as their traffic goes),
+/// counted from the right or from the left: a lane more on one side than the other has is
+/// joined from the last there is.
+fn join_lanes<'a>(from: &[&'a LaneEnd], to: &[&'a LaneEnd], from_right: bool, blinker: i32, arm: usize, ways: &mut Vec<(&'a LaneEnd, &'a LaneEnd, i32, usize)>) {
+    if from.is_empty() {
+        return;
+    }
+    for k in 0..to.len() {
+        let f = k.min(from.len() - 1);
+        let (a, b) = if from_right { (from[f], to[k]) } else { (from[from.len() - 1 - f], to[to.len() - 1 - k]) };
+        ways.push((a, b, blinker, arm));
+    }
 }
 
 /// A footpath along `points` (object frame), straight from one to the next, both ways. A
@@ -612,12 +708,13 @@ fn junction_mesh(arms: &[ArmGeo], centre: DVec3, core_tex: Option<PathBuf>, peri
         // would end in a step at its mouth)
         let blend = !from_arm.is_empty() && from_arm.len() == to_arm.len();
         let joint = arms.len() == 2 && blend;
-        let strips: Vec<(&SideProfile, &Vec<(f64, f64, f64, f64)>, &Vec<(f64, f64, f64, f64)>)> = if blend {
-            from_arm.iter().zip(to_arm.iter()).map(|(f, t)| (if back { t } else { f }, &f.points, &t.points)).collect()
+        let strips: Vec<(&SideProfile, &Vec<(f64, f64, f64, f64)>, Vec<(f64, f64, f64, f64)>)> = if blend {
+            matched_parts(from_arm, to_arm).into_iter().map(|(f, t, pts)| (if back { t } else { f }, &f.points, pts)).collect()
         } else {
-            sides.iter().map(|p| (p, &p.points, &p.points)).collect()
+            sides.iter().map(|p| (p, &p.points, p.points.clone())).collect()
         };
         for (prof, p_from, p_to) in strips {
+            let p_to = &p_to;
             let mat = mesh.material(prof.texture.clone());
             let n = p_from.len().max(p_to.len());
             // (the profile at a place along the kerb, the shorter one's last point repeated)
@@ -679,13 +776,95 @@ fn junction_mesh(arms: &[ArmGeo], centre: DVec3, core_tex: Option<PathBuf>, peri
     let mid = DVec3::new(0.0, 0.0, outline.iter().map(|p| p.z - centre.z).sum::<f64>() / outline.len().max(1) as f64 + road_z);
     let (fwd, side) = (roads::dir(along), roads::right(along));
     let uv = |p: DVec3| [(p.x * side.x + p.y * side.y) / period, -(p.x * fwd.x + p.y * fwd.y) / period];
-    for i in 0..outline.len() {
-        let p0 = rel(outline[i]) + DVec3::Z * road_z;
-        let p1 = rel(outline[(i + 1) % outline.len()]) + DVec3::Z * road_z;
-        mesh.tri([mid, p0, p1], [uv(mid), uv(p0), uv(p1)], DVec3::Z, core);
-        mesh.roadway.push([mid, p0, p1]);
+    let ring: Vec<DVec3> = outline.iter().map(|p| rel(*p) + DVec3::Z * road_z).collect();
+    for [p0, p1, p2] in roadway_tris(&ring, mid) {
+        mesh.tri([p0, p1, p2], [uv(p0), uv(p1), uv(p2)], DVec3::Z, core);
+        mesh.roadway.push([p0, p1, p2]);
     }
     mesh
+}
+
+/// The roadway inside a junction's outline `ring` (counter-clockwise), as triangles: a fan
+/// round its middle `mid` where every point of the outline is seen from there, as most
+/// junctions' are (their files stay as they were); else the outline cut into triangles by ear
+/// clipping. A junction whose streets come in offset from one another (one plate for two
+/// meeting points just apart, #152) has an outline that bends back on itself as seen from its
+/// middle: fanned, its triangles folded over one another and over the footways at its corners.
+fn roadway_tris(ring: &[DVec3], mid: DVec3) -> Vec<[DVec3; 3]> {
+    let n = ring.len();
+    let fan: Vec<[DVec3; 3]> = (0..n).map(|i| [mid, ring[i], ring[(i + 1) % n]]).collect();
+    let turn = |t: &[DVec3; 3]| (t[1] - t[0]).truncate().perp_dot((t[2] - t[0]).truncate());
+    if n < 3 || fan.iter().all(|t| turn(t) > -1e-6) {
+        return fan;
+    }
+    // (points on top of one another left out: ear clipping takes them for a fold)
+    let mut pts: Vec<DVec3> = Vec::with_capacity(n);
+    for p in ring {
+        if pts.last().is_none_or(|q: &DVec3| (q.truncate() - p.truncate()).length() > 1e-3) {
+            pts.push(*p);
+        }
+    }
+    while pts.len() > 3 && (pts[0].truncate() - pts[pts.len() - 1].truncate()).length() <= 1e-3 {
+        pts.pop();
+    }
+    let flat: Vec<glam::Vec3> = pts.iter().map(|p| glam::Vec3::new(p.x as f32, p.y as f32, 0.0)).collect();
+    let tris = openmapper_mesh::triangulate_polygon(&flat, glam::Vec3::Z);
+    if tris.is_empty() {
+        return fan;
+    }
+    tris.into_iter()
+        .map(|[a, b, c]| [pts[a], pts[b], pts[c]])
+        // (counter-clockwise seen from above, as the fan's)
+        .map(|t| if turn(&t) < 0.0 { [t[0], t[2], t[1]] } else { t })
+        .collect()
+}
+
+/// A part of a side's profile, the part it grows into and that one's points in its order.
+type MatchedPart<'a> = (&'a SideProfile, &'a SideProfile, Vec<(f64, f64, f64, f64)>);
+
+/// The parts of one arm's side (a kerb face, a footway, a verge) each with the part of the
+/// next arm's side it grows into along the corner, its points in the same order: (the part,
+/// the other's, the other's points). Paired by where they lie across the road, not by their
+/// place in the lists: a road type that lists its footway before its kerb face on one side and
+/// after it on the other had the one grown into the other, and along the long kerb of a plate
+/// joining two meeting points (#152) its footway narrowed, tilted and folded over.
+fn matched_parts<'a>(from: &'a [SideProfile], to: &'a [SideProfile]) -> Vec<MatchedPart<'a>> {
+    let far = |a: &[(f64, f64, f64, f64)], b: &[(f64, f64, f64, f64)], rev: bool| -> f64 {
+        let n = a.len().max(b.len());
+        (0..n)
+            .map(|i| {
+                let p = a[i.min(a.len() - 1)];
+                let j = if rev { b.len().saturating_sub(1 + i.min(b.len() - 1)) } else { i.min(b.len() - 1) };
+                let q = b[j];
+                (p.0 - q.0).abs() + (p.1 - q.1).abs() * 4.0
+            })
+            .sum()
+    };
+    let mut used = vec![false; to.len()];
+    let mut out = Vec::with_capacity(from.len());
+    for (i, f) in from.iter().enumerate() {
+        if f.points.is_empty() {
+            continue;
+        }
+        // (the part in the same place first, as it was: the others only where it fits worse)
+        let mut best: Option<(f64, usize, bool)> = None;
+        for (j, t) in to.iter().enumerate().filter(|(j, t)| !used[*j] && !t.points.is_empty()) {
+            for rev in [false, true] {
+                let cost = far(&f.points, &t.points, rev) + if j == i && !rev { -1e-6 } else { 0.0 };
+                if best.is_none_or(|b| cost < b.0) {
+                    best = Some((cost, j, rev));
+                }
+            }
+        }
+        let Some((_, j, rev)) = best else { continue };
+        used[j] = true;
+        let mut pts = to[j].points.clone();
+        if rev {
+            pts.reverse();
+        }
+        out.push((f, &to[j], pts));
+    }
+    out
 }
 
 /// The kerb round a corner: from `a` (on a kerb line running out along `out_a`) to `b` (on
@@ -1648,7 +1827,7 @@ pub fn make_with(doc: &mut Document, assets: &mut Assets, content: &Path, asphal
     for (n, i) in plate.order.iter().enumerate() {
         light_of[*i] = plate_lights[n];
     }
-    let mut recs = paths(&plate.lanes, DVec3::ZERO, &plate_lights);
+    let mut recs = paths(&plate.lanes, DVec3::ZERO, &plate_lights, opts.fork);
     // zebra crossings: a footway across each arm chosen, a step inside its end
     let mut zebras: Vec<(DVec2, f64, f64, f64)> = Vec::new();
     for (n, g) in plate.arms.iter().enumerate().filter(|(_, g)| opts.crossing_at(g.out)) {
@@ -1879,7 +2058,7 @@ pub fn layout_plate(assets: &mut Assets, arms: &[PlateArm], tex_dir: Option<&Pat
     // (made round the junction's own middle, then moved to the drawing's frame)
     let mid = arms.iter().map(|a| a.pos).sum::<DVec2>() / arms.len() as f64;
     let centre = DVec3::new(mid.x, mid.y, 0.0);
-    let recs = paths(&lanes, centre, &vec![None; arms.len()]);
+    let recs = paths(&lanes, centre, &vec![None; arms.len()], false);
     let widest = geo.iter().filter(|g| g.road_tex.is_some()).max_by(|a, b| (a.left_w + a.right_w).total_cmp(&(b.left_w + b.right_w)));
     let (core_tex, period) = match (widest.and_then(|g| g.road_tex.clone()), tex_dir) {
         (Some((tex, u, range, period, width, lane)), Some(dir)) => {
@@ -2081,19 +2260,92 @@ pub fn asphalt_texture(omsi: &Path) -> Option<PathBuf> {
 mod tests {
     #[test]
     fn options_are_read_back_from_the_line_written() {
-        let o = Options { lights: true, main_green: 42.0, side_green: 17.0, crossings: vec![90.0, 270.5] };
+        let o = Options { lights: true, main_green: 42.0, side_green: 17.0, crossings: vec![90.0, 270.5], fork: true };
         let text = format!("{}\r\n\r\n[friendlyname]\r\nJunction 1\r\n", o.line());
         let back = Options::parse(&text);
         assert_eq!(back.lights, true);
         assert_eq!((back.main_green, back.side_green), (42.0, 17.0));
         assert!(back.crossing_at(91.0) && back.crossing_at(270.0) && !back.crossing_at(0.0));
+        assert!(back.fork);
+        assert!(!Options::default().line().contains("fork"), "a junction says nothing of forks");
         assert_eq!(Options::parse("[friendlyname]\nx"), Options::default());
+    }
+
+    /// A one-way road of two lanes with a slip road leaving it to the right: the slip road
+    /// takes the right lane, blinking right (3, as a right turn here); the road on takes both,
+    /// blinking not. As a Y, each branch blinks its own way (the left one 2).
+    #[test]
+    fn a_fork_sends_each_lane_into_the_branch_on_its_side() {
+        let lane = |arm: usize, x: f64, y: f64, flow: f64, side: f64, incoming: bool| LaneEnd { arm, pos: DVec3::new(x, y, 0.0), flow, kind: 0, width: 3.5, side, incoming };
+        let exit = |slip_out: f64, main_out: f64| {
+            vec![
+                // (the road, coming in from the south)
+                lane(0, 1.75, 0.0, 0.0, 1.75, true),
+                lane(0, -1.75, 0.0, 0.0, -1.75, true),
+                // (going on north, and the slip road beside it to the east)
+                lane(1, 1.75, 30.0, main_out, -1.75, false),
+                lane(1, -1.75, 30.0, main_out, 1.75, false),
+                lane(2, 9.0, 30.0, slip_out, 0.0, false),
+            ]
+        };
+        let lanes = exit(20.0, 0.0);
+        let ways: Vec<(f64, usize, f64, i32)> = fork_ways(&lanes, 3).unwrap().into_iter().map(|(a, b, k, _)| (a.pos.x, b.arm, b.pos.x, k)).collect();
+        assert_eq!(ways.len(), 3, "{ways:?}");
+        assert!(ways.contains(&(1.75, 2, 9.0, 3)), "{ways:?}");
+        assert!(ways.contains(&(1.75, 1, 1.75, 0)) && ways.contains(&(-1.75, 1, -1.75, 0)), "{ways:?}");
+        // (a Y: the left branch turned 15° left)
+        let lanes = exit(15.0, 345.0);
+        let blink: Vec<(usize, i32)> = fork_ways(&lanes, 3).unwrap().into_iter().map(|(_, b, k, _)| (b.arm, k)).collect();
+        assert!(blink.iter().all(|(arm, k)| *k == if *arm == 2 { 3 } else { 2 }), "{blink:?}");
+        // (made with the paths: none from a branch into the other, nor a lane crossing over)
+        let recs = paths(&lanes, DVec3::ZERO, &[None; 3], true);
+        assert_eq!(recs.iter().filter(|r| r.kind == 0).map(|r| r.blinker).collect::<std::collections::BTreeSet<_>>(), [2, 3].into());
+    }
+
+    /// The roadway of a plate whose streets come in offset (a Z, seen from its middle bending
+    /// back on itself) is cut into triangles that cover it once: fanned from the middle, they
+    /// folded over one another and over its footways (#152). An outline seen whole from its
+    /// middle is fanned as before.
+    #[test]
+    fn an_offset_junctions_roadway_covers_it_once() {
+        let ring: Vec<DVec3> = [(-30.0, -6.0), (-6.0, -6.0), (-6.0, -20.0), (6.0, -20.0), (6.0, 6.0), (30.0, 6.0), (30.0, 20.0), (-6.0, 20.0)]
+            .map(|(x, y)| DVec3::new(x, y, 0.0)).to_vec();
+        // (shifted so its middle sees part of the outline from behind)
+        let ring: Vec<DVec3> = ring.iter().map(|p| *p + DVec3::new(0.0, -3.0, 0.0)).chain(std::iter::once(DVec3::new(-30.0, -9.0, 0.0))).collect();
+        let area = |t: &[DVec3; 3]| (t[1] - t[0]).truncate().perp_dot((t[2] - t[0]).truncate()) / 2.0;
+        let shoelace = ring.iter().zip(ring.iter().cycle().skip(1)).map(|(a, b)| a.x * b.y - b.x * a.y).sum::<f64>() / 2.0;
+        let tris = roadway_tris(&ring, DVec3::new(5.0, 10.0, 0.0));
+        assert!(tris.iter().all(|t| area(t) > -1e-9), "every one counter-clockwise");
+        assert!((tris.iter().map(area).sum::<f64>() - shoelace).abs() < 1e-6, "once over: {} against {shoelace}", tris.iter().map(area).sum::<f64>());
+        // (a square round its middle: the fan, as it always was)
+        let square: Vec<DVec3> = [(-5.0, -5.0), (5.0, -5.0), (5.0, 5.0), (-5.0, 5.0)].map(|(x, y)| DVec3::new(x, y, 0.0)).to_vec();
+        let fan = roadway_tris(&square, DVec3::ZERO);
+        assert_eq!(fan.len(), 4);
+        assert!(fan.iter().all(|t| t[0] == DVec3::ZERO));
+    }
+
+    /// A road type listing its kerb face and footway in one order on one side and the other
+    /// order on the other (the kerb face's points turned round too): each part grows into its
+    /// own along a corner, not the kerb face into the footway. Parts already in step stay so.
+    #[test]
+    fn a_corner_grows_each_part_of_the_footway_into_its_own() {
+        let part = |pts: &[(f64, f64)]| SideProfile { texture: None, points: pts.iter().map(|(d, z)| (*d, *z, 0.0, 0.0)).collect() };
+        let kerb = part(&[(0.0, 0.1), (0.0, 0.25)]);
+        let walk = part(&[(0.0, 0.25), (4.0, 0.25)]);
+        let from = vec![part(&[(0.0, 0.1), (0.0, 0.25)]), part(&[(0.0, 0.25), (4.0, 0.25)])];
+        let to = vec![part(&[(0.0, 0.25), (4.0, 0.25)]), part(&[(0.0, 0.25), (0.0, 0.1)])];
+        let m = matched_parts(&from, &to);
+        let flat = |v: &[(f64, f64, f64, f64)]| v.iter().map(|p| (p.0, p.1)).collect::<Vec<_>>();
+        assert_eq!(flat(&m[0].2), flat(&kerb.points), "the kerb face into the kerb face, the same way up");
+        assert_eq!(flat(&m[1].2), flat(&walk.points));
+        let same = matched_parts(&from, &from);
+        assert!(same.iter().zip(&from).all(|(x, f)| flat(&x.2) == flat(&f.points)));
     }
 
     #[test]
     fn the_main_road_is_the_pair_most_in_line_and_its_light_comes_first() {
         assert_eq!(main_road(&[0.5, 90.0, 270.0]), (1, 2));
-        let p = light_program(&Options { lights: true, main_green: 30.0, side_green: 20.0, crossings: vec![] });
+        let p = light_program(&Options { lights: true, main_green: 30.0, side_green: 20.0, crossings: vec![], fork: false });
         // a cycle of both greens, their yellows, red-yellows and all-red times
         assert!(p.starts_with("[traffic_lights_group]\n64\n"), "{p}");
         assert_eq!(p.matches("[traffic_light]").count(), 2);

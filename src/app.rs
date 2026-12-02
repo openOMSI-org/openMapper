@@ -1932,6 +1932,18 @@ impl App {
                 self.stream_set = None;
                 self.ed.toast(format!("{} {}", stream_count(n), tr("tiles round the camera are loaded; more load as you go there", "тайлов вокруг камеры загружено; остальные подгружаются, когда вы туда доходите")));
             }
+            Action::SetMapWatch(on) => {
+                self.prefs.map_watch_off = !on;
+                self.prefs.save();
+                // (switched back on, what changed meanwhile is read in, asked first where the
+                // map has changes not saved: nothing on disk is written over unseen)
+                self.ed.toast(if on { tr("The map is reloaded when its files change on disk", "Карта перезагружается при изменении её файлов на диске") } else { tr("The map is no longer reloaded by itself: File > Reload from disk reads it in", "Карта больше не перезагружается сама: Файл > Загрузить с диска подгрузит её") }.to_string());
+            }
+            Action::SetContentWatch(on) => {
+                self.prefs.content_watch_off = !on;
+                self.prefs.save();
+                self.ed.toast(if on { tr("Objects and textures are reloaded when their files change", "Объекты и текстуры перезагружаются при изменении их файлов") } else { tr("Objects and textures are no longer reloaded by themselves", "Объекты и текстуры больше не перезагружаются сами") }.to_string());
+            }
             Action::SetTileStreaming(on) => {
                 self.prefs.tile_streaming = Some(on);
                 self.prefs.save();
@@ -2843,7 +2855,7 @@ impl App {
         }
         // (what a running openOMSI writes into the content folder is not the catalogue's news)
         let game_runs = self.drive.is_running();
-        if self.hot.as_ref().map(|h| h.poll()).unwrap_or(false) && !game_runs {
+        if !self.prefs.content_watch_off && self.hot.as_ref().map(|h| h.poll()).unwrap_or(false) && !game_runs {
             log::info!("content files changed on disk: reading them again");
             self.reload_content();
             self.ed.toast(tr("Files changed on disk: the catalogue and models are updated", "Файлы на диске изменились: каталог и модели обновлены"));
@@ -3566,7 +3578,9 @@ impl App {
         // what other programs changed in the map's files read in (not in multiplayer as a
         // guest: that map is the host's)
         let busy = editing || self.save_flight.is_some() || self.collab.is_guest() || self.shot.is_some();
-        if let Some(done) = self.sync.tick(self.ed.doc.as_mut(), self.roots.as_ref(), busy) {
+        // (not at all when it is switched off: File > Reload from disk still reads the map in)
+        let done = if self.prefs.map_watch_off { None } else { self.sync.tick(self.ed.doc.as_mut(), self.roots.as_ref(), busy) };
+        if let Some(done) = done {
             self.read_in_again(&done);
         }
         if let Some(yes) = sync_answer {

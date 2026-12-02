@@ -3250,3 +3250,38 @@ Presets	Předvolby
 Save the copied rules	Uložit zkopírovaná pravidla
 Copy a path's rules and give them a name first	Nejdřív zkopírujte pravidla cesty a pojmenujte je
 Roads changed:	Změněno silnic:
+Objects placed:	Umístěno objektů:
+rows:	řad:
+Take turns side to side	Střídavě vlevo a vpravo
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	Řada na druhé straně začíná o půl kroku dál: objekty stojí střídavě na jedné a na druhé straně, jak často stojí pouliční lampy
+Objects to place:	Objektů k umístění:
+The map is reloaded when its files change on disk	Mapa se znovu načte, když se její soubory na disku změní
+The map is no longer reloaded by itself: File > Reload from disk reads it in	Mapa se už sama znovu nenačítá: Soubor > Znovu načíst z disku ji načte
+Objects and textures are reloaded when their files change	Objekty a textury se znovu načtou, když se jejich soubory změní
+Objects and textures are no longer reloaded by themselves	Objekty a textury se už samy znovu nenačítají
+Reload the map when its files change	Znovu načíst mapu při změně jejích souborů
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	Zapnuto: co jiný program (editor OMSI 2, nástroj) zapíše do souborů mapy, se samo načte každé dvě sekundy. Vypnuto: mapa zůstane, jak je, dokud nezvolíte Znovu načíst z disku
+Reload objects and textures when their files change	Znovu načíst objekty a textury při změně jejich souborů
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	Zapnuto: objekty, silnice a textury přidané nebo změněné ve složce obsahu nebo v instalaci se samy objeví v katalogu a v pohledu. Vypnuto: načtou se při dalším otevření mapy
+Press on a road's free end	Klikněte na volný konec silnice
+The fork's plate needs a content folder to be written into	Plocha rozvětvení potřebuje složku obsahu, kam se zapíše
+The road type could not be read	Typ silnice se nepodařilo načíst
+The fork leaves the map: add tiles there first	Rozvětvení vede mimo mapu: nejprve tam přidejte dlaždice
+Fork	Rozvětvení
+The branches could not be laid	Větve se nepodařilo položit
+Fork made: draw on from the branches' ends with the Roads tool	Rozvětvení hotovo: pokračujte od konců větví nástrojem Silnice
+The fork's plate could not be made	Plochu rozvětvení se nepodařilo vytvořit
+Fork Tool	Nástroj Rozvětvení
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	Zaškrtněte a klikněte na volný konec silnice: silnice se tam rozdělí na dvě, do Y nebo s výjezdem, spojené plochou s vlastním asfaltem, obrubníky a cestami AI do obou větví. Pokračujte od konců větví nástrojem Silnice
+Y	Y
+Both branches turn away, one each side	Obě větve se odklání, každá na jednu stranu
+Exit right	Výjezd vpravo
+The road goes on straight; a slip road leaves it to the right	Silnice pokračuje rovně; výjezd z ní odbočuje vpravo
+Exit left	Výjezd vlevo
+The road goes on straight; a slip road leaves it to the left	Silnice pokračuje rovně; výjezd z ní odbočuje vlevo
+Angle between branches	Úhel mezi větvemi
+Branch length	Délka větví
+Fork length	Délka rozvětvení
+From the road's end to where the branches start; auto: a taper of 1 in 4	Od konce silnice po začátek větví; auto: náběh 1 ku 4
+Slip road of the chosen road type	Výjezd zvoleného typu silnice
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Výjezd bude typu zvoleného v nástroji Silnice (užší jednosměrná rampa); vypnuto: stejného typu jako silnice

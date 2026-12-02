@@ -561,6 +561,10 @@ pub struct Editor {
     /// switched off. The road type of the pocket (one made with a pocket lane) and the length
     /// of the bay where it is full width (m).
     pub bus_pocket: bool,
+    /// The Roads tool's fork tool: a click on a road's free end splits it in two there
+    /// (`crate::fork`), until it is switched off; and how.
+    pub fork_tool: bool,
+    pub fork: crate::fork::Params,
     /// The custom junctions saved (read when first needed) and whether automatic junctions
     /// use those that fit.
     pub custom_layouts: Option<Vec<crate::cjunction::Layout>>,
@@ -857,6 +861,8 @@ impl Default for Editor {
             replan: false,
             roundabout: false,
             bus_pocket: false,
+            fork_tool: false,
+            fork: Default::default(),
             custom_layouts: None,
             use_custom: true,
             pocket_type: None,
@@ -2739,6 +2745,7 @@ impl Editor {
                 self.drag = Drag::Brush;
             }
             Tool::Roads if self.bus_pocket && !self.drawing_paths() => self.pocket_click(assets),
+            Tool::Roads if self.fork_tool && !self.drawing_paths() => self.fork_click(assets),
             Tool::Roads if self.roundabout && !self.drawing_paths() => self.ring_click(assets),
             Tool::Roads => self.road_click(assets, lib),
             Tool::Objects if self.tool == Tool::Logic && self.logic == LogicMode::Parking && self.parking_row => self.parking_click(assets, lib),
@@ -4776,7 +4783,7 @@ impl Editor {
 
     /// The splines of a road, cut into pieces (`roads::split`), put into the map, linked to
     /// what its ends meet; inside an open step that keeps every tile.
-    fn lay_road(&mut self, assets: &mut Assets, rel: &str, pieces: &[Seg], z0: f64, z1: f64, start: Anchor, end: Option<Anchor>, half: f64) -> Option<Vec<(TileKey, i64)>> {
+    pub(crate) fn lay_road(&mut self, assets: &mut Assets, rel: &str, pieces: &[Seg], z0: f64, z1: f64, start: Anchor, end: Option<Anchor>, half: f64) -> Option<Vec<(TileKey, i64)>> {
         self.lay_road_with(assets, rel, pieces, z0, z1, start, end, half, None)
     }
 
@@ -4883,6 +4890,14 @@ impl Editor {
                     if let Some(t) = doc.tiles.get_mut(&last.0) {
                         if let Some(s) = t.tile.splines.iter_mut().find(|s| s.id == last.1) {
                             s.next_id = id;
+                        }
+                    }
+                    // (drawn into a road's start: that road's chain goes on from the new one's,
+                    // or the rows put on it are refused by the game, #155)
+                    if let Some((ek, _, false)) = e.spline {
+                        for (k, sid, to) in crate::rows::chain_carried_on(doc, last, ek, id) {
+                            self.history.touch_tile(doc, k);
+                            crate::rows::set_chain_offset(doc, k, sid, to);
                         }
                     }
                 }
@@ -10963,9 +10978,16 @@ impl Editor {
             self.history.touch_tile(doc, *k);
         }
         self.history.touch_global(doc);
+        // (splines whose chain distance the game would refuse the new rows by: given the one
+        // their tile's links say, in the same step, #155)
+        for (k, id, to) in crate::rows::chain_repairs(doc, &chains) {
+            self.history.touch_tile(doc, k);
+            crate::rows::set_chain_offset(doc, k, id, to);
+        }
+        let objects = crate::rows::objects_in(&rows);
         let n = crate::rows::add(doc, rows);
         self.history.commit();
-        self.toast(format!("{} {n}", tr("Rows of objects added:", "Добавлено рядов объектов:")));
+        self.toast(format!("{} {objects} ({} {n})", tr("Objects placed:", "Расставлено объектов:"), tr("rows:", "рядов:")));
     }
 
     /// Change a row (the road's properties): one step while a number is dragged.
@@ -11541,13 +11563,18 @@ fn chain_far_end(doc: &Document, x: (TileKey, i64, bool)) -> Option<(f64, DVec2)
     None
 }
 
+/// The shortest piece of road left between two junctions (m): nearer, they are made one. A
+/// few metres of road between two plates looked like a junction cut off between two others.
+const SHORTEST_BETWEEN_JUNCTIONS: f64 = 10.0;
+
 /// One of openMapper's junctions that the road running on from `x` ends at, when that road
-/// would be cut back to nothing (`back`): a junction made just beside one made before. Left
-/// so, the road between them was taken away, and both were left with two arms and made
-/// into bends (#152).
+/// would be cut back (`back`) to less than [`SHORTEST_BETWEEN_JUNCTIONS`]: a junction made just
+/// beside one made before. Cut back to nothing, the road between them was taken away, and both
+/// were left with two arms and made into bends (#152); to a few metres, a sliver of road stood
+/// between the two plates.
 fn plate_beside(doc: &Document, assets: &mut Assets, content: &Path, x: (TileKey, i64, bool), back: f64) -> Option<(TileKey, i64)> {
     let (len, far) = chain_far_end(doc, x)?;
-    if len >= back + 3.0 {
+    if len >= back + SHORTEST_BETWEEN_JUNCTIONS {
         return None;
     }
     for (k, t) in &doc.tiles {
@@ -16453,6 +16480,42 @@ mod tests {
         assert_eq!(doc.spline(made[0].0, made[0].1).unwrap().map_chain_offset, Some(30.0));
     }
 
+    /// A road drawn into the start of one laid before carries its chain on into it, and a row
+    /// put along both stands whole: the road met kept counting from 0, every row on it lay
+    /// before its spline in the game's eyes and was not drawn (#155).
+    #[test]
+    fn objects_along_a_road_drawn_into_another_all_stand() {
+        let mut ed = editor();
+        ed.follow_ground = false;
+        ed.doc.as_mut().unwrap().tiles.get_mut(&(0, 0)).unwrap().tile.splines[0].map_chain_offset = Some(0.0);
+        let mut assets = Assets::new(std::env::temp_dir().join("openmapper-no-omsi"), std::env::temp_dir().join("openmapper-no-content"));
+        // (north from (50, 10) into spline 3's start at (50, 50))
+        let seg = roads::straight(DVec2::new(50.0, 10.0), DVec2::new(50.0, 50.0)).unwrap();
+        let start = Anchor { pos: DVec3::new(50.0, 10.0, 0.0), heading: 0.0, ..Default::default() };
+        let end = Anchor { pos: DVec3::new(50.0, 50.0, 0.0), heading: 180.0, spline: Some(((0, 0), 3, false)), ..Default::default() };
+        let made = ed.build_road(&mut assets, "Splines\\road.sli", &[seg], 0.0, 0.0, start, Some(end), 4.0).unwrap();
+        ed.history.commit();
+        let doc = ed.doc.as_ref().unwrap();
+        assert_eq!(doc.spline((0, 0), 3).unwrap().prev_id, made.last().unwrap().1);
+        assert_eq!(doc.spline((0, 0), 3).unwrap().map_chain_offset, Some(40.0));
+        let mut sel: Vec<Sel> = made.iter().map(|m| Sel::Spline(m.0, m.1)).collect();
+        sel.push(Sel::Spline((0, 0), 3));
+        ed.set_selection(sel);
+        ed.object_type = Some("Sceneryobjects\\lamp.sco".into());
+        ed.row_params = crate::rows::RowParams { interval: 10.0, offset: 3.0, margin_start: 5.0, margin_end: 5.0, ..Default::default() };
+        ed.place_rows();
+        let doc = ed.doc.as_ref().unwrap();
+        let t = &doc.tiles[&(0, 0)].tile;
+        let ix = crate::place::row_index(doc);
+        let mut ys: Vec<f64> = t.spline_attachments.iter().flat_map(|a| crate::place::row_objects(a, &t.splines, tile_origin((0, 0)), &ix)).map(|o| o.pose.pos.y).collect();
+        ys.sort_by(f64::total_cmp);
+        // (every 10 m from 15 to 75)
+        assert_eq!(ys.len(), 7, "{ys:?}");
+        for (i, y) in ys.iter().enumerate() {
+            assert!((y - (15.0 + 10.0 * i as f64)).abs() < 1e-3, "{ys:?}");
+        }
+    }
+
     /// An end that already continues into another piece is left as it is: the new road
     /// does not become that next piece.
     #[test]
@@ -17720,7 +17783,9 @@ mod tests {
             for _ in 0..500 { assets.poll(); ed.tick(&mut assets, 0.0, false); r = ed.plate_at(&mut assets, centre).map(|p| p.2); if r.is_some() { break; } std::thread::sleep(std::time::Duration::from_millis(10)); }
             r.expect("the plate")
         };
-        for dx in [r + 1.0, r + 4.0, r + 8.0, r + 40.0] {
+        // (r + 17.5 and r + 21: once two junctions with a few metres of road between them, a
+        // junction cut off between two others)
+        for dx in [r + 1.0, r + 4.0, r + 8.0, r + 17.5, r + 21.0, r + 40.0] {
             // (from the south, straight north, onto the road across just past the junction)
             click(&mut ed, &mut assets, centre.x + dx, centre.y - 90.0);
             click(&mut ed, &mut assets, centre.x + dx, centre.y);
@@ -17734,11 +17799,18 @@ mod tests {
             assert!(bent.is_empty(), "dx {dx}: the junctions were made into curves: {bent:?}");
             assert!(!plates.is_empty(), "dx {dx}: no junction left");
             // (one junction of four roads, or, far enough apart, two of three: no road end
-            // left loose round them)
-            let ends = plates.iter().map(|p| crate::selection::tests::free_ends_near(doc, *p, 2.0 * r)).sum::<usize>();
+            // left loose round them; one plate for both meeting points reaches half the way
+            // between them further each side)
+            let reach = 2.0 * r + if plates.len() == 1 { dx * 0.5 } else { 0.0 };
+            let ends = plates.iter().map(|p| crate::selection::tests::free_ends_near(doc, *p, reach)).sum::<usize>();
             assert_eq!(ends, 2 + 2 * plates.len(), "dx {dx}: {} junctions, {ends} road ends", plates.len());
             if plates.len() == 1 {
                 assert!((plates[0].x - (centre.x + dx * 0.5)).abs() < 2.0, "dx {dx}: one junction between the two meeting points: {plates:?}");
+            } else {
+                // (two junctions: a proper piece of road between them)
+                let (w, e) = (plates[0].x.min(plates[1].x), plates[0].x.max(plates[1].x));
+                let between: f64 = doc.tiles[&(0, 0)].tile.splines.iter().filter(|s| !s.deleted && (s.heading - 90.0).abs() < 1.0 && s.pos[0] > w && s.pos[0] + s.length < e).map(|s| s.length).sum();
+                assert!(between >= SHORTEST_BETWEEN_JUNCTIONS - 0.5, "dx {dx}: {between:.1} m of road between the two junctions");
             }
             ed.undo();
             settle(&mut ed, &mut assets);

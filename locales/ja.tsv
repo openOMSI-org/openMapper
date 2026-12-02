@@ -3250,3 +3250,38 @@ Presets	プリセット
 Save the copied rules	コピーしたルールを保存
 Copy a path's rules and give them a name first	まず経路のルールをコピーして名前を付けてください
 Roads changed:	変更した道路：
+Objects placed:	配置したオブジェクト：
+rows:	列：
+Take turns side to side	左右交互に
+The row on the other side starts half a step on: one object on each side in turn, as street lamps often stand	反対側の列を半ステップずらして始めます：街灯によくあるように、左右に交互に1つずつ並びます
+Objects to place:	配置するオブジェクト：
+The map is reloaded when its files change on disk	ディスク上のファイルが変わるとマップを再読み込みします
+The map is no longer reloaded by itself: File > Reload from disk reads it in	マップは自動で再読み込みされなくなりました：ファイル > ディスクから再読み込み で読み込めます
+Objects and textures are reloaded when their files change	ファイルが変わるとオブジェクトとテクスチャを再読み込みします
+Objects and textures are no longer reloaded by themselves	オブジェクトとテクスチャは自動で再読み込みされなくなりました
+Reload the map when its files change	ファイルが変わったらマップを再読み込み
+On: what another program (OMSI 2's editor, a tool) writes into the map's files is read in by itself, every two seconds. Off: the map stays as it is until you choose Reload from disk	オン：他のプログラム（OMSI 2のエディター、ツール）がマップのファイルに書いた内容を2秒ごとに自動で読み込みます。オフ：「ディスクから再読み込み」を選ぶまでマップはそのままです
+Reload objects and textures when their files change	ファイルが変わったらオブジェクトとテクスチャを再読み込み
+On: objects, roads and textures added or changed in the content folder or the installation show in the catalogue and the view by themselves. Off: they are read when the map is opened again	オン：コンテンツフォルダーやインストール先で追加・変更されたオブジェクト、道路、テクスチャが自動でカタログとビューに表示されます。オフ：次にマップを開いたときに読み込まれます
+Press on a road's free end	道路の空いている端を押してください
+The fork's plate needs a content folder to be written into	分岐のプレートを書き込むコンテンツフォルダーが必要です
+The road type could not be read	道路の種類を読み込めませんでした
+The fork leaves the map: add tiles there first	分岐がマップの外に出ます：先にそこへタイルを追加してください
+Fork	分岐
+The branches could not be laid	枝道を敷けませんでした
+Fork made: draw on from the branches' ends with the Roads tool	分岐を作りました：道路ツールで枝道の端から続けて描いてください
+The fork's plate could not be made	分岐のプレートを作れませんでした
+Fork Tool	分岐ツール
+Tick it, then press on a road's free end: the road splits in two there, a Y or a slip road leaving it, joined by a plate with its own asphalt, kerbs and AI paths into both branches. Draw on from the branches' ends with the Roads tool	チェックして道路の空いている端を押すと、そこで道路がY字または出口ランプの形で2本に分かれ、独自のアスファルト・縁石と両方の枝道へのAI経路を持つプレートでつながります。道路ツールで枝道の端から続けて描いてください
+Y	Y
+Both branches turn away, one each side	両方の枝道が左右に分かれます
+Exit right	右へ出口
+The road goes on straight; a slip road leaves it to the right	道路はまっすぐ続き、出口ランプが右へ分かれます
+Exit left	左へ出口
+The road goes on straight; a slip road leaves it to the left	道路はまっすぐ続き、出口ランプが左へ分かれます
+Angle between branches	枝道の間の角度
+Branch length	枝道の長さ
+Fork length	分岐の長さ
+From the road's end to where the branches start; auto: a taper of 1 in 4	道路の端から枝道の始まりまで。自動：1対4のすりつけ
+Slip road of the chosen road type	出口ランプを選んだ道路の種類にする
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	出口ランプは道路ツールで選んだ種類（狭い一方通行のランプなど）になります。オフ：元の道路と同じ種類
