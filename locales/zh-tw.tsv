@@ -3287,6 +3287,6 @@ nothing there has a model to export	這裡沒有可匯出的模型
 still loading, left out	仍在載入，已略過
 Tiles chosen:	已選圖塊：
 Shift+click adds another. Right-click removes a tile from the map.	按住 Shift 再點可再加一個。右鍵點擊可從地圖移除圖塊。
-Export objects and splines as OBJ…	將物件與樣條匯出為 OBJ…
+Export objects and splines as OBJ…	將物件與Spline匯出為 OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	點選一個圖塊，按住 Shift 再點可多選。把這些圖塊上的每個物件、道路與沿路物件列寫進一個 OBJ，供 Blender 使用。
 Chosen:	已選：
