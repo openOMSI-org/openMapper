@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	Les tecles com a Ajuda > Controls
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Controls propis d'openMapper: la càmera tal com s'ha triat a Càmera, les tecles com a Ajuda > Controls
 Saved, but the scripts' loader could not be written:	Desat, però no s'ha pogut escriure el carregador dels scripts:
 The scripts' loader could not be written:	No s'ha pogut escriure el carregador dels scripts:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Feu clic en una cosa per canviar-la a la dreta; Maj+clic n'afegeix més, Maj+arrossegar sobre el terreny selecciona amb un requadre
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Trieu un tipus de carretera, feu clic on comença i on va; clic dret o Esc s'atura
+Pick an object in the catalogue and click on the map to place it	Trieu un objecte al catàleg i feu clic al mapa per col·locar-lo
+Choose on the left what to place, then click on the map	Trieu a l'esquerra què voleu col·locar i feu clic al mapa
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Arrossegueu sobre el terreny per donar-li forma; el pinzell i la mida són al tauler de l'esquerra
+Pick a ground texture on the left and drag on the ground to paint it	Trieu una textura de terreny a l'esquerra i arrossegueu sobre el terreny per pintar
+Click beside the map to add a tile; click a tile for its water and imagery	Feu clic al costat del mapa per afegir una tessel·la; feu clic en una tessel·la per a l'aigua i les imatges
+Snap a vertex of this object to another vertex	Ajusta un vèrtex d'aquest objecte a un altre vèrtex
+Snap an edge of this object to another edge or road	Fixeu una vora d'aquest objecte a una altra vora o carretera

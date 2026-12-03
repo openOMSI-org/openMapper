@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	ปุ่มตาม ช่วยเหลือ
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	การควบคุมของ openMapper เอง: กล้องตามที่เลือกใน กล้อง ปุ่มตาม ช่วยเหลือ > การควบคุม
 Saved, but the scripts' loader could not be written:	บันทึกแล้ว แต่เขียนตัวโหลดสคริปต์ไม่ได้:
 The scripts' loader could not be written:	เขียนตัวโหลดสคริปต์ไม่ได้:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	คลิกสิ่งใดเพื่อแก้ไขทางขวา; Shift+คลิก เพิ่มอีก, Shift+ลากบนพื้น เลือกเป็นกรอบ
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	เลือกชนิดถนน คลิกจุดเริ่มและจุดที่ถนนไป; คลิกขวาหรือ Esc เพื่อหยุด
+Pick an object in the catalogue and click on the map to place it	เลือกวัตถุในแค็ตตาล็อก แล้วคลิกบนแผนที่เพื่อวาง
+Choose on the left what to place, then click on the map	เลือกทางซ้ายว่าจะวางอะไร แล้วคลิกบนแผนที่
+Drag on the ground to shape it; the brush and its size are in the panel on the left	ลากบนพื้นเพื่อปั้นรูป; แปรงและขนาดอยู่ในแผงด้านซ้าย
+Pick a ground texture on the left and drag on the ground to paint it	เลือกพื้นผิวพื้นดินทางซ้าย แล้วลากบนพื้นเพื่อทาสี
+Click beside the map to add a tile; click a tile for its water and imagery	คลิกข้างแผนที่เพื่อเพิ่มไทล์; คลิกไทล์เพื่อตั้งน้ำและภาพถ่าย
+Snap a vertex of this object to another vertex	สแน็ปจุดยอดของวัตถุนี้ไปยังจุดยอดอื่น
+Snap an edge of this object to another edge or road	สแนปขอบของวัตถุนี้ไปยังขอบหรือถนนอื่น

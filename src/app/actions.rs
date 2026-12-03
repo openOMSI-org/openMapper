@@ -1256,6 +1256,13 @@ impl App {
             }
             // (the bottom bar's button and F5: close the session that runs, else ask what to drive)
             Action::Play => self.drive.button(),
+            Action::RunCmd(c) => {
+                let mut more = Vec::new();
+                self.run_cmd(c, false, &mut more);
+                for a in more {
+                    self.do_action(a, el);
+                }
+            }
             Action::DriveStart(req) => {
                 let view = self.view_args().unwrap_or_default();
                 let args = match &self.ed.doc {

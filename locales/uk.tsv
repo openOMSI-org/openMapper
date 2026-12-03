@@ -3388,3 +3388,12 @@ The keys as in Help > Controls	Клавіші як у «Довідка > Кер�
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Власне керування openMapper: камера як вибрано в «Камера», клавіші як у «Довідка > Керування»
 Saved, but the scripts' loader could not be written:	Збережено, але завантажувач скриптів не записано:
 The scripts' loader could not be written:	Завантажувач скриптів не записано:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Клацніть річ, щоб змінити її праворуч; Shift+клацання додає ще, Shift+перетягування по землі виділяє рамкою
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Виберіть тип дороги, клацніть, де дорога починається і куди йде; правий клік або Esc зупиняє
+Pick an object in the catalogue and click on the map to place it	Виберіть об'єкт у каталозі й клацніть на карті, щоб поставити його
+Choose on the left what to place, then click on the map	Виберіть ліворуч, що поставити, потім клацніть на карті
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Тягніть по землі, щоб змінити рельєф; пензель і його розмір на панелі ліворуч
+Pick a ground texture on the left and drag on the ground to paint it	Виберіть текстуру землі ліворуч і тягніть по землі, щоб фарбувати
+Click beside the map to add a tile; click a tile for its water and imagery	Клацніть біля карти, щоб додати тайл; клацніть тайл для його води та знімків
+Snap a vertex of this object to another vertex	Прив’язати вершину цього об’єкта до іншої вершини
+Snap an edge of this object to another edge or road	Прив’язати край цього об’єкта до іншого краю або дороги

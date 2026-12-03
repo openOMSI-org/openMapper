@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	Kekunci seperti dalam Bantuan > Kawalan
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Kawalan openMapper sendiri: kamera seperti dipilih di Kamera, kekunci seperti dalam Bantuan > Kawalan
 Saved, but the scripts' loader could not be written:	Disimpan, tetapi pemuat skrip tidak dapat ditulis:
 The scripts' loader could not be written:	Pemuat skrip tidak dapat ditulis:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Klik sesuatu untuk mengubahnya di kanan; Shift+klik menambah lagi, Shift+seret di tanah memilih dengan kotak
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Pilih jenis jalan, klik tempat jalan bermula dan ke mana ia pergi; klik kanan atau Esc berhenti
+Pick an object in the catalogue and click on the map to place it	Pilih objek dalam katalog dan klik pada peta untuk meletakkannya
+Choose on the left what to place, then click on the map	Pilih di kiri apa yang hendak diletakkan, kemudian klik pada peta
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Seret di atas tanah untuk membentuknya; berus dan saiznya ada di panel kiri
+Pick a ground texture on the left and drag on the ground to paint it	Pilih tekstur tanah di kiri dan seret di atas tanah untuk mengecatnya
+Click beside the map to add a tile; click a tile for its water and imagery	Klik di sebelah peta untuk menambah jubin; klik jubin untuk air dan imejnya
+Snap a vertex of this object to another vertex	Tangkap bucu objek ini ke bucu lain
+Snap an edge of this object to another edge or road	Tangkap tepi objek ini ke tepi atau jalan lain

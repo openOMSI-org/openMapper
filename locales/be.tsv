@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	Клавішы як у «Даведка > Кір�
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Уласнае кіраванне openMapper: камера як выбрана ў «Камера», клавішы як у «Даведка > Кіраванне»
 Saved, but the scripts' loader could not be written:	Захавана, але загрузчык скрыптоў не запісаны:
 The scripts' loader could not be written:	Загрузчык скрыптоў не запісаны:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Пстрыкніце рэч, каб змяніць яе справа; Shift+пстрычка дадае яшчэ, Shift+цяганне па зямлі вылучае рамкай
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Выберыце тып дарогі, пстрыкніце, дзе дарога пачынаецца і куды ідзе; правая пстрычка або Esc спыняе
+Pick an object in the catalogue and click on the map to place it	Выберыце аб'ект у каталогу і пстрыкніце на карце, каб паставіць яго
+Choose on the left what to place, then click on the map	Выберыце злева, што паставіць, потым пстрыкніце на карце
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Цягніце па зямлі, каб змяніць рэльеф; пэндзаль і яго памер на панэлі злева
+Pick a ground texture on the left and drag on the ground to paint it	Выберыце тэкстуру зямлі злева і цягніце па зямлі, каб фарбаваць
+Click beside the map to add a tile; click a tile for its water and imagery	Пстрыкніце побач з картай, каб дадаць тайл; пстрыкніце тайл для яго вады і здымкаў
+Snap a vertex of this object to another vertex	Прывязаць вяршыню гэтага аб'екта да іншай вяршыні
+Snap an edge of this object to another edge or road	Прывязаць край гэтага аб'екта да іншага краю або дарогі

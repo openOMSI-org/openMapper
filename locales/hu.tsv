@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	A billentyűk a Súgó > Vezérlés szerint
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Az openMapper saját vezérlése: a kamera a Kamera alatt választott módon, a billentyűk a Súgó > Vezérlés szerint
 Saved, but the scripts' loader could not be written:	Mentve, de a szkriptek betöltőjét nem sikerült kiírni:
 The scripts' loader could not be written:	A szkriptek betöltőjét nem sikerült kiírni:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Kattintson egy elemre, és jobbra módosíthatja; Shift+kattintás többet ad hozzá, Shift+húzás a talajon kerettel jelöl ki
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Válasszon úttípust, kattintson oda, ahol az út kezdődik, és ahová vezet; jobb kattintás vagy Esc befejezi
+Pick an object in the catalogue and click on the map to place it	Válasszon objektumot a katalógusban, és kattintson a térképre a lerakáshoz
+Choose on the left what to place, then click on the map	Válassza ki bal oldalt, mit rak le, majd kattintson a térképre
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Húzza az egeret a talajon az alakításhoz; az ecset és mérete a bal oldali panelen van
+Pick a ground texture on the left and drag on the ground to paint it	Válasszon bal oldalt talajtextúrát, és a talajon húzva fesse fel
+Click beside the map to add a tile; click a tile for its water and imagery	Kattintson a térkép mellé csempe hozzáadásához; kattintson egy csempére a vizéhez és képeihez
+Snap a vertex of this object to another vertex	Ennek az objektumnak egy csúcsának rögzítése egy másik csúcshoz
+Snap an edge of this object to another edge or road	Illessze az objektum szélét egy másik szélhez vagy úthoz

@@ -20,34 +20,33 @@ pub(super) fn tool_panel(
         return;
     }
     section(ui, ed.tool.icon(), ed.tool.label());
-    Frame::new().inner_margin(Margin::same(8)).show(ui, |ui| match ed.tool {
+    Frame::new().inner_margin(Margin::same(8)).show(ui, |ui| {
+        // (what the mouse does with the tool; Select says it in its own words further down)
+        if ed.tool != Tool::Select {
+            ui.label(RichText::new(ed.tool.hint()).small().color(pal().text_dim));
+            ui.add_space(4.0);
+        }
+        tool_body(ui, st, ed, lib, thumbs, wanted, swatches, wanted_swatches, actions)
+    });
+}
+
+#[allow(clippy::too_many_arguments)]
+fn tool_body(
+    ui: &mut egui::Ui,
+    st: &mut UiState,
+    ed: &mut Editor,
+    lib: &Library,
+    thumbs: &HashMap<String, Option<Thumb>>,
+    wanted: &mut Vec<(String, bool)>,
+    swatches: &HashMap<String, egui::TextureHandle>,
+    wanted_swatches: &mut Vec<String>,
+    actions: &mut Vec<Action>,
+) {
+    match ed.tool {
         Tool::Roads => catalogue(ui, st, ed, lib, thumbs, wanted, Kind::Spline, actions),
         Tool::Objects => {
             if ed.selection().iter().any(|s| matches!(s, Sel::Object(..))) {
-                ui.horizontal_wrapped(|ui| {
-                    let snap_on = ed.vertex_snap.is_some();
-                    if ui.add(egui::Button::new(icons::labelled(Icon::Snap, &format!("{}{}", tr("Snap vertex", "Привязать вершину"), crate::controls::key_hint(crate::controls::Cmd::SnapVertex)))).selected(snap_on))
-                        .on_hover_text(tr("Snap a vertex of this object to another vertex (Shortcut: V)", "Привязать вершину объекта к другой вершине (Горячая клавиша: V)"))
-                        .clicked()
-                    {
-                        if snap_on {
-                            ed.cancel_vertex_snap();
-                        } else {
-                            ed.start_vertex_snap();
-                        }
-                    }
-                    let edge_on = ed.edge_snap.is_some();
-                    if ui.add(egui::Button::new(icons::labelled(Icon::Line, &format!("{}{}", tr("Snap edge", "Привязать ребро"), crate::controls::key_hint(crate::controls::Cmd::SnapEdge)))).selected(edge_on))
-                        .on_hover_text(tr("Snap an edge of this object to another edge or road (Shortcut: L)", "Привязать ребро объекта к другому ребру или дороге (Горячая клавиша: L)"))
-                        .clicked()
-                    {
-                        if edge_on {
-                            ed.cancel_edge_snap();
-                        } else {
-                            ed.start_edge_snap();
-                        }
-                    }
-                });
+                snap_buttons_for(ui, ed);
                 ui.add_space(4.0);
             }
             egui::CollapsingHeader::new(icons::heading(Icon::Shapes, tr("Shapes and lamps", "Фигуры и светильники"))).id_salt("shapes").default_open(false).show(ui, |ui| {
@@ -102,30 +101,7 @@ pub(super) fn tool_panel(
             ui.label(RichText::new(tr("Click an object or a road in the view to see and change it on the right.", "Кликните объект или дорогу в окне вида: свойства появятся справа.")).color(pal().text_dim));
             ui.add_space(8.0);
             if ed.selection().iter().any(|s| matches!(s, Sel::Object(..))) {
-                ui.horizontal_wrapped(|ui| {
-                    let snap_on = ed.vertex_snap.is_some();
-                    if ui.add(egui::Button::new(icons::labelled(Icon::Snap, &format!("{}{}", tr("Snap vertex", "Привязать вершину"), crate::controls::key_hint(crate::controls::Cmd::SnapVertex)))).selected(snap_on))
-                        .on_hover_text(tr("Snap a vertex of this object to another vertex (Shortcut: V)", "Привязать вершину объекта к другой вершине (Горячая клавиша: V)"))
-                        .clicked()
-                    {
-                        if snap_on {
-                            ed.cancel_vertex_snap();
-                        } else {
-                            ed.start_vertex_snap();
-                        }
-                    }
-                    let edge_on = ed.edge_snap.is_some();
-                    if ui.add(egui::Button::new(icons::labelled(Icon::Line, &format!("{}{}", tr("Snap edge", "Привязать ребро"), crate::controls::key_hint(crate::controls::Cmd::SnapEdge)))).selected(edge_on))
-                        .on_hover_text(tr("Snap an edge of this object to another edge or road (Shortcut: L)", "Привязать ребро объекта к другому ребру или дороге (Горячая клавиша: L)"))
-                        .clicked()
-                    {
-                        if edge_on {
-                            ed.cancel_edge_snap();
-                        } else {
-                            ed.start_edge_snap();
-                        }
-                    }
-                });
+                snap_buttons_for(ui, ed);
                 ui.add_space(8.0);
             }
             for t in Tool::ALL.iter().skip(1) {
@@ -134,7 +110,7 @@ pub(super) fn tool_panel(
                 }
             }
         }
-    });
+    }
 }
 
 pub(super) fn catalogue(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Library, thumbs: &HashMap<String, Option<Thumb>>, wanted: &mut Vec<(String, bool)>, kind: Kind, actions: &mut Vec<Action>) {
@@ -798,3 +774,37 @@ pub(super) fn paint_panel(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, 
         ed.paint_layer = ed.paint_layer.min(doc.global.ground_textures.len().saturating_sub(1));
     }
 }
+
+/// The two snapping buttons of a selected object; which of them was clicked.
+pub(super) fn snap_buttons(ui: &mut egui::Ui, vertex_on: bool, edge_on: bool) -> (bool, bool) {
+    ui.horizontal_wrapped(|ui| {
+        let v = ui.add(egui::Button::new(icons::labelled(Icon::Snap, &format!("{}{}", tr("Snap vertex", "Привязать вершину"), crate::controls::key_hint(crate::controls::Cmd::SnapVertex)))).selected(vertex_on))
+            .on_hover_text(tr("Snap a vertex of this object to another vertex", "Привязать вершину объекта к другой вершине"))
+            .clicked();
+        let e = ui.add(egui::Button::new(icons::labelled(Icon::Line, &format!("{}{}", tr("Snap edge", "Привязать ребро"), crate::controls::key_hint(crate::controls::Cmd::SnapEdge)))).selected(edge_on))
+            .on_hover_text(tr("Snap an edge of this object to another edge or road", "Привязать ребро объекта к другому ребру или дороге"))
+            .clicked();
+        (v, e)
+    })
+    .inner
+}
+
+/// The snapping buttons, started or stopped on the editor at once.
+fn snap_buttons_for(ui: &mut egui::Ui, ed: &mut Editor) {
+    let (v, e) = snap_buttons(ui, ed.vertex_snap.is_some(), ed.edge_snap.is_some());
+    if v {
+        if ed.vertex_snap.is_some() {
+            ed.cancel_vertex_snap();
+        } else {
+            ed.start_vertex_snap();
+        }
+    }
+    if e {
+        if ed.edge_snap.is_some() {
+            ed.cancel_edge_snap();
+        } else {
+            ed.start_edge_snap();
+        }
+    }
+}
+

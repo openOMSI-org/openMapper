@@ -3386,3 +3386,12 @@ The keys as in Help > Controls	按鍵依 說明 > 操作方式
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper 自己的操作方式：攝影機依「攝影機」中的選擇，按鍵依 說明 > 操作方式
 Saved, but the scripts' loader could not be written:	已儲存，但無法寫入腳本的載入器：
 The scripts' loader could not be written:	無法寫入腳本的載入器：
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	點擊物件即可在右側修改；Shift+點擊加選，在地面上 Shift+拖動以框選
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	選擇道路類型，點擊道路的起點與去向；按右鍵或 Esc 結束
+Pick an object in the catalogue and click on the map to place it	在目錄中選擇物件，再點擊地圖放置
+Choose on the left what to place, then click on the map	在左側選擇要放置的內容，再點擊地圖
+Drag on the ground to shape it; the brush and its size are in the panel on the left	在地面上拖動以塑形；筆刷與大小在左側面板
+Pick a ground texture on the left and drag on the ground to paint it	在左側選擇地面材質，在地面上拖動以繪製
+Click beside the map to add a tile; click a tile for its water and imagery	點擊地圖旁邊以新增圖塊；點擊圖塊以設定水面與影像
+Snap a vertex of this object to another vertex	將此物件的頂點吸附至另一頂點
+Snap an edge of this object to another edge or road	將此物件的邊緣吸附至另一邊緣或道路

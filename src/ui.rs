@@ -67,6 +67,8 @@ pub enum Action {
     PlayOriginal,
     /// Start a test drive as the Test drive window asked.
     DriveStart(crate::drive::Request),
+    /// A keyboard command, chosen in the command search instead of pressed.
+    RunCmd(crate::controls::Cmd),
     /// Paste at this ground point (the view's menu).
     PasteAt(Option<glam::DVec3>),
     /// The groups kept for other maps.

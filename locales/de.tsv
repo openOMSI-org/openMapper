@@ -3388,3 +3388,12 @@ The keys as in Help > Controls	Die Tasten wie unter Hilfe > Steuerung
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Eigene Steuerung von openMapper: die Kamera wie unter Kamera gewählt, die Tasten wie unter Hilfe > Steuerung
 Saved, but the scripts' loader could not be written:	Gespeichert, aber der Lader der Skripte konnte nicht geschrieben werden:
 The scripts' loader could not be written:	Der Lader der Skripte konnte nicht geschrieben werden:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Etwas anklicken, um es rechts zu ändern; Umschalt+Klick nimmt mehr dazu, Umschalt+Ziehen auf dem Boden wählt per Rahmen
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Straßentyp wählen, anklicken, wo die Straße beginnt und wohin sie führt; Rechtsklick oder Esc beendet
+Pick an object in the catalogue and click on the map to place it	Ein Objekt im Katalog wählen und auf die Karte klicken, um es zu setzen
+Choose on the left what to place, then click on the map	Links wählen, was gesetzt wird, dann auf die Karte klicken
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Auf dem Boden ziehen, um ihn zu formen; Pinsel und Größe stehen links im Bereich
+Pick a ground texture on the left and drag on the ground to paint it	Links eine Bodentextur wählen und auf dem Boden ziehen, um sie zu malen
+Click beside the map to add a tile; click a tile for its water and imagery	Neben die Karte klicken, um eine Kachel anzufügen; eine Kachel anklicken für ihr Wasser und Luftbild
+Snap a vertex of this object to another vertex	Fangen Sie einen Scheitelpunkt dieses Objekts an einem anderen Scheitelpunkt ein
+Snap an edge of this object to another edge or road	Eine Kante dieses Objekts an einer anderen Kante oder Straße einrasten lassen

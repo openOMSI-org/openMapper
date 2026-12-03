@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	कुंजियाँ जैसी मदद >
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper का अपना नियंत्रण: कैमरा जैसा कैमरा में चुना गया, कुंजियाँ जैसी मदद > नियंत्रण में
 Saved, but the scripts' loader could not be written:	सहेजा गया, पर स्क्रिप्टों का लोडर नहीं लिखा जा सका:
 The scripts' loader could not be written:	स्क्रिप्टों का लोडर नहीं लिखा जा सका:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	किसी चीज़ पर क्लिक करें और उसे दाईं ओर बदलें; Shift+क्लिक और जोड़ता है, ज़मीन पर Shift+खींचना एक आयत से चुनता है
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	सड़क का प्रकार चुनें, सड़क जहाँ शुरू होती है और जहाँ जाती है वहाँ क्लिक करें; दायाँ क्लिक या Esc रोकता है
+Pick an object in the catalogue and click on the map to place it	कैटलॉग में कोई वस्तु चुनें और उसे रखने के लिए मानचित्र पर क्लिक करें
+Choose on the left what to place, then click on the map	बाईं ओर चुनें क्या रखना है, फिर मानचित्र पर क्लिक करें
+Drag on the ground to shape it; the brush and its size are in the panel on the left	ज़मीन को आकार देने के लिए उस पर खींचें; ब्रश और उसका आकार बाईं ओर के पैनल में हैं
+Pick a ground texture on the left and drag on the ground to paint it	बाईं ओर ज़मीन की बनावट चुनें और उसे रंगने के लिए ज़मीन पर खींचें
+Click beside the map to add a tile; click a tile for its water and imagery	टाइल जोड़ने के लिए मानचित्र के पास क्लिक करें; उसके पानी और चित्रों के लिए टाइल पर क्लिक करें
+Snap a vertex of this object to another vertex	इस ऑब्जेक्ट के एक शीर्ष को दूसरे शीर्ष पर स्नैप करें
+Snap an edge of this object to another edge or road	इस वस्तु के एक किनारे को दूसरे किनारे या सड़क पर स्नैप करें

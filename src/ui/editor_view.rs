@@ -633,7 +633,9 @@ pub(super) fn status_bar(root: &mut egui::Ui, help_line: Option<String>, st: &mu
                 // (with nothing to say, where more is to be found: chosen below by the room left)
                 (None, None) => (String::new(), pal().text_dim),
             };
+            // (the tool's own hint first: what the mouse does now is what a newcomer asks)
             let idle = [
+                if ed.doc.is_some() { ed.tool.hint() } else { "" },
                 tr("Right-click the view for what can be done there; Search commands finds the rest", "Правый клик по виду: что можно сделать там; «Поиск команд» найдёт остальное"),
                 tr("Right-click the view: its menu", "Правый клик по виду: его меню"),
             ];
@@ -738,7 +740,7 @@ pub(super) fn status_bar(root: &mut egui::Ui, help_line: Option<String>, st: &mu
                 ui.scope_builder(egui::UiBuilder::new().id(egui::Id::new("status help")).layout(Layout::left_to_right(Align::Center)), |ui| {
                     // (an idle hint is said whole or in short, never cut off; help and messages
                     // are cut short and shown whole under the mouse)
-                    let text = if text.is_empty() { idle.iter().find(|t| small_w(ui, t, false) - sep <= ui.available_width()).map(|t| t.to_string()).unwrap_or_default() } else { text };
+                    let text = if text.is_empty() { idle.iter().find(|t| !t.is_empty() && small_w(ui, t, false) - sep <= ui.available_width()).map(|t| t.to_string()).unwrap_or_default() } else { text };
                     if !text.is_empty() {
                         let r = ui.add(egui::Label::new(RichText::new(&text).small().color(color)).truncate());
                         r.on_hover_text(&text);

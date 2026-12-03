@@ -44,6 +44,19 @@ impl Tool {
         }
     }
 
+    /// What the tool does with the mouse, in a line (the status bar, while nothing else is said).
+    pub fn hint(self) -> &'static str {
+        match self {
+            Tool::Select => tr("Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box", "Кликните объект, чтобы изменить его справа; Shift+клик добавляет ещё, Shift+перетаскивание по земле выделяет рамкой"),
+            Tool::Roads => tr("Pick a road type, click where the road starts and where it goes; right-click or Esc stops", "Выберите тип дороги, кликните, где дорога начинается и куда идёт; правый клик или Esc завершает"),
+            Tool::Objects => tr("Pick an object in the catalogue and click on the map to place it", "Выберите объект в каталоге и кликните по карте, чтобы поставить его"),
+            Tool::Logic => tr("Choose on the left what to place, then click on the map", "Выберите слева, что поставить, затем кликните по карте"),
+            Tool::Terrain => tr("Drag on the ground to shape it; the brush and its size are in the panel on the left", "Ведите по земле, чтобы менять рельеф; кисть и её размер на панели слева"),
+            Tool::Paint => tr("Pick a ground texture on the left and drag on the ground to paint it", "Выберите текстуру земли слева и ведите по земле, чтобы красить"),
+            Tool::Tiles => tr("Click beside the map to add a tile; click a tile for its water and imagery", "Кликните рядом с картой, чтобы добавить тайл; клик по тайлу: его вода и снимки"),
+        }
+    }
+
     pub fn icon(self) -> crate::icons::Icon {
         use crate::icons::Icon;
         match self {

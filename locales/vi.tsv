@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	Phím như trong Trợ giúp > Điều khiển
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Điều khiển riêng của openMapper: camera như đã chọn ở Camera, phím như trong Trợ giúp > Điều khiển
 Saved, but the scripts' loader could not be written:	Đã lưu, nhưng không ghi được trình nạp script:
 The scripts' loader could not be written:	Không ghi được trình nạp script:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Nhấp vào một thứ để sửa nó ở bên phải; Shift+nhấp để thêm, Shift+kéo trên mặt đất để chọn bằng khung
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Chọn loại đường, nhấp nơi đường bắt đầu và nơi nó đi tới; nhấp phải hoặc Esc để dừng
+Pick an object in the catalogue and click on the map to place it	Chọn một vật thể trong danh mục và nhấp lên bản đồ để đặt nó
+Choose on the left what to place, then click on the map	Chọn ở bên trái thứ cần đặt, rồi nhấp lên bản đồ
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Kéo trên mặt đất để tạo hình; cọ và kích thước của nó ở bảng bên trái
+Pick a ground texture on the left and drag on the ground to paint it	Chọn kết cấu mặt đất ở bên trái và kéo trên mặt đất để tô
+Click beside the map to add a tile; click a tile for its water and imagery	Nhấp bên cạnh bản đồ để thêm ô; nhấp vào một ô để chỉnh nước và ảnh của nó
+Snap a vertex of this object to another vertex	Đưa một đỉnh của đối tượng này sang một đỉnh khác
+Snap an edge of this object to another edge or road	Đưa một cạnh của đối tượng này sang một cạnh hoặc đường khác

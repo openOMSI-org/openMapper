@@ -271,20 +271,9 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                         arm_attach = Some(!armed);
                     }
                 }
-                ui.horizontal_wrapped(|ui| {
-                    if ui.add(egui::Button::new(icons::labelled(Icon::Snap, &format!("{}{}", tr("Snap vertex", "Привязать вершину"), crate::controls::key_hint(crate::controls::Cmd::SnapVertex)))).selected(v_armed))
-                        .on_hover_text(tr("Snap a vertex of this object to another vertex (Shortcut: V)", "Привязать вершину объекта к другой вершине (Горячая клавиша: V)"))
-                        .clicked()
-                    {
-                        toggle_vertex_snap = true;
-                    }
-                    if ui.add(egui::Button::new(icons::labelled(Icon::Line, &format!("{}{}", tr("Snap edge", "Привязать ребро"), crate::controls::key_hint(crate::controls::Cmd::SnapEdge)))).selected(e_armed))
-                        .on_hover_text(tr("Snap an edge of this object to another edge or road (Shortcut: L)", "Привязать ребро объекта к другому ребру или дороге (Горячая клавиша: L)"))
-                        .clicked()
-                    {
-                        toggle_edge_snap = true;
-                    }
-                });
+                let (v, e) = super::left_panel::snap_buttons(ui, v_armed, e_armed);
+                toggle_vertex_snap |= v;
+                toggle_edge_snap |= e;
                 let is_stop = a.map(|a| a.is_bus_stop).unwrap_or(false);
                 let is_entry = a.map(|a| a.is_entry_point).unwrap_or(false);
                 if is_entry {

@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	Tuşlar Yardım > Kontroller'deki gibi
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper'ın kendi kontrolleri: kamera Kamera'da seçildiği gibi, tuşlar Yardım > Kontroller'deki gibi
 Saved, but the scripts' loader could not be written:	Kaydedildi, ancak betiklerin yükleyicisi yazılamadı:
 The scripts' loader could not be written:	Betiklerin yükleyicisi yazılamadı:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Sağda değiştirmek için bir şeye tıklayın; Shift+tık daha fazlasını ekler, zeminde Shift+sürükleme kutuyla seçer
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Bir yol türü seçin, yolun başladığı ve gittiği yere tıklayın; sağ tık veya Esc durdurur
+Pick an object in the catalogue and click on the map to place it	Katalogdan bir nesne seçin ve yerleştirmek için haritaya tıklayın
+Choose on the left what to place, then click on the map	Solda ne yerleştireceğinizi seçin, sonra haritaya tıklayın
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Şekil vermek için zeminde sürükleyin; fırça ve boyutu soldaki panelde
+Pick a ground texture on the left and drag on the ground to paint it	Solda bir zemin dokusu seçin ve boyamak için zeminde sürükleyin
+Click beside the map to add a tile; click a tile for its water and imagery	Karo eklemek için haritanın yanına tıklayın; suyu ve görüntüsü için bir karoya tıklayın
+Snap a vertex of this object to another vertex	Bu nesnenin bir köşesini başka bir köşeye tuttur
+Snap an edge of this object to another edge or road	Bu nesnenin bir kenarını başka bir kenara veya yola yaslayın

@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	Пернелер «Анықтама > Басқа�
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper-дің өз басқаруы: камера «Камера» бөлімінде таңдалғандай, пернелер «Анықтама > Басқару» бөліміндегідей
 Saved, but the scripts' loader could not be written:	Сақталды, бірақ скрипттер жүктегіші жазылмады:
 The scripts' loader could not be written:	Скрипттер жүктегіші жазылмады:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Нәрсені шертіп, оны оң жақта өзгертіңіз; Shift+шерту тағы қосады, жерде Shift+сүйреу жақтаумен таңдайды
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Жол түрін таңдап, жол басталатын және баратын жерді шертіңіз; оң шерту немесе Esc тоқтатады
+Pick an object in the catalogue and click on the map to place it	Каталогтан нысанды таңдап, оны қою үшін картаны шертіңіз
+Choose on the left what to place, then click on the map	Сол жақтан не қоятыныңызды таңдап, картаны шертіңіз
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Жерді пішіндеу үшін оның үстінен сүйреңіз; қылқалам мен өлшемі сол жақ панельде
+Pick a ground texture on the left and drag on the ground to paint it	Сол жақтан жер текстурасын таңдап, бояу үшін жердің үстінен сүйреңіз
+Click beside the map to add a tile; click a tile for its water and imagery	Тайл қосу үшін картаның жанын шертіңіз; оның суы мен суреттері үшін тайлды шертіңіз
+Snap a vertex of this object to another vertex	Осы нысанның төбесін басқа төбеге бекітіңіз
+Snap an edge of this object to another edge or road	Осы нысанның шетін басқа жиекке немесе жолға сырғытыңыз

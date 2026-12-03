@@ -3391,3 +3391,12 @@ The keys as in Help > Controls	De toetsen zoals in Help > Besturing
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Eigen besturing van openMapper: de camera zoals gekozen onder Camera, de toetsen zoals in Help > Besturing
 Saved, but the scripts' loader could not be written:	Opgeslagen, maar de lader van de scripts kon niet worden geschreven:
 The scripts' loader could not be written:	De lader van de scripts kon niet worden geschreven:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Klik iets aan om het rechts te wijzigen; Shift+klik voegt meer toe, Shift+slepen over de grond selecteert met een kader
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Kies een wegtype, klik waar de weg begint en waar hij heen gaat; rechtsklik of Esc stopt
+Pick an object in the catalogue and click on the map to place it	Kies een object in de catalogus en klik op de kaart om het te plaatsen
+Choose on the left what to place, then click on the map	Kies links wat u plaatst en klik dan op de kaart
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Sleep over de grond om hem te vormen; het penseel en de grootte staan in het paneel links
+Pick a ground texture on the left and drag on the ground to paint it	Kies links een grondtextuur en sleep over de grond om te schilderen
+Click beside the map to add a tile; click a tile for its water and imagery	Klik naast de kaart om een tegel toe te voegen; klik een tegel voor het water en de luchtfoto
+Snap a vertex of this object to another vertex	Plaats een hoekpunt van dit object op een ander hoekpunt
+Snap an edge of this object to another edge or road	Plaats een rand van dit object op een andere rand of weg

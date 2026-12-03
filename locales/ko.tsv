@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	키는 '도움말 > 조작'에 따름
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper 자체 조작: 카메라는 '카메라'에서 고른 대로, 키는 '도움말 > 조작'에 따름
 Saved, but the scripts' loader could not be written:	저장했지만 스크립트 로더를 쓸 수 없습니다:
 The scripts' loader could not be written:	스크립트 로더를 쓸 수 없습니다:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	클릭하면 오른쪽에서 바꿀 수 있습니다. Shift+클릭은 더하고, 땅에서 Shift+드래그는 사각형으로 선택합니다
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	도로 종류를 고르고 시작점과 가는 곳을 클릭하세요. 오른쪽 클릭이나 Esc로 멈춥니다
+Pick an object in the catalogue and click on the map to place it	카탈로그에서 오브젝트를 고르고 지도를 클릭해 놓으세요
+Choose on the left what to place, then click on the map	왼쪽에서 놓을 것을 고른 다음 지도를 클릭하세요
+Drag on the ground to shape it; the brush and its size are in the panel on the left	땅 위를 드래그해 모양을 만드세요. 브러시와 크기는 왼쪽 패널에 있습니다
+Pick a ground texture on the left and drag on the ground to paint it	왼쪽에서 지면 텍스처를 고르고 땅 위를 드래그해 칠하세요
+Click beside the map to add a tile; click a tile for its water and imagery	지도 옆을 클릭해 타일을 더하세요. 타일을 클릭하면 물과 이미지가 나옵니다
+Snap a vertex of this object to another vertex	이 객체의 정점을 다른 정점에 스냅합니다
+Snap an edge of this object to another edge or road	이 개체의 가장자리를 다른 가장자리나 도로에 스냅합니다.

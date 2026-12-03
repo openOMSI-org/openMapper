@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	Tangenterna som i Hjälp > Kontroller
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMappers egna kontroller: kameran som valts under Kamera, tangenterna som i Hjälp > Kontroller
 Saved, but the scripts' loader could not be written:	Sparat, men skriptens laddare kunde inte skrivas:
 The scripts' loader could not be written:	Skriptens laddare kunde inte skrivas:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Klicka på något för att ändra det till höger; Skift+klick lägger till fler, Skift+dra på marken väljer med en ruta
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Välj en vägtyp, klicka där vägen börjar och dit den går; högerklick eller Esc avslutar
+Pick an object in the catalogue and click on the map to place it	Välj ett objekt i katalogen och klicka på kartan för att placera det
+Choose on the left what to place, then click on the map	Välj till vänster vad som ska placeras och klicka sedan på kartan
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Dra på marken för att forma den; penseln och dess storlek finns i panelen till vänster
+Pick a ground texture on the left and drag on the ground to paint it	Välj en marktextur till vänster och dra på marken för att måla
+Click beside the map to add a tile; click a tile for its water and imagery	Klicka bredvid kartan för att lägga till en kartruta; klicka på en kartruta för dess vatten och bilder
+Snap a vertex of this object to another vertex	Fäst en vertex av detta objekt till en annan vertex
+Snap an edge of this object to another edge or road	Fäst en kant av detta objekt till en annan kant eller väg

@@ -3390,3 +3390,12 @@ The keys as in Help > Controls	キーは「ヘルプ > 操作」のとおり
 openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper独自の操作：カメラは「カメラ」で選んだもの、キーは「ヘルプ > 操作」のとおり
 Saved, but the scripts' loader could not be written:	保存しましたが、スクリプトのローダーを書き込めませんでした:
 The scripts' loader could not be written:	スクリプトのローダーを書き込めませんでした:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	クリックすると右側で変更できます。Shift+クリックで追加、地面でShift+ドラッグすると矩形で選択
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	道路の種類を選び、始点と行き先をクリック。右クリックか Esc で終了
+Pick an object in the catalogue and click on the map to place it	カタログでオブジェクトを選び、地図をクリックして置きます
+Choose on the left what to place, then click on the map	左で置くものを選び、地図をクリック
+Drag on the ground to shape it; the brush and its size are in the panel on the left	地面をドラッグして形を整えます。ブラシと大きさは左のパネルにあります
+Pick a ground texture on the left and drag on the ground to paint it	左で地面のテクスチャを選び、地面をドラッグして塗ります
+Click beside the map to add a tile; click a tile for its water and imagery	地図の外側をクリックしてタイルを追加。タイルをクリックすると水と画像
+Snap a vertex of this object to another vertex	このオブジェクトの頂点を別の頂点にスナップします
+Snap an edge of this object to another edge or road	このオブジェクトのエッジを別のエッジまたは道路にスナップします
