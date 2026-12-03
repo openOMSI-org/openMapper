@@ -17,7 +17,7 @@ The complete list. A short overview is in the [README](../README.md).
 | Move, Rotate, Scale | V, C, X | next to Select in the toolbar: handles on the selection as in Blender, the same size on the screen however far the camera is: arrows along X, Y and Z (up) and squares to move in a plane, the circle over the ground; rings to turn about X, Y or Z (snapping to the angle step; a road turns only about Z); arrows ending in cubes to scale along an axis, squares for two, the circle for all three (one object along its own axes). An OMSI 2 map keeps no size for an object, so a scaled one becomes a scaled copy of its type beside the original (`name~s1.5_1.5_2.sco` in the content folder: its meshes, collision mesh, lamps and paths scaled; scaled back to 1 it is the original again) |
 | Location, rotation, scale | - | an object's properties: X, Y and Z (the height above sea level, whatever the object keeps it as; its height above the ground under it shown beneath), rotation about X, Y and Z, and its size along each axis (proportions kept or not), each on a row of its own to drag or type |
 | Auto-Switch, Auto-Junction, Auto-Align | - | status bar: switches where a track branches off, junctions where roads meet, objects lined up with the nearest road (an imported model is never lined up) |
-| Controls | - | File > Controls: every key, each one changeable (click it, press the new key; kept in the settings), the mouse, and which set of keys to start from: openMapper's own, OMSI 2's editor's (with its mouse too) or Blender's |
+| Controls | - | Help > Controls (or File > Settings…, `Ctrl+,`, its Keys tab): every key, each one changeable (click it, press the new key; kept in the settings), the mouse, and which set of keys to start from: openMapper's own, OMSI 2's editor's (with its mouse too) or Blender's |
 | Ruler | U | status bar: click two points for the distance, the height between them and the gradient, written on the line in the view; `Shift` + clicks put the corners of an outline, closed back to the first, its area (m², hectares) and perimeter seen from above written over it and in the status bar |
 | Snapping | - | status bar: `Grid` (0.5–10 m) for placing, moving, road ends and reshaping, the grid drawn on the ground round the cursor while it is on; `Angle` with its step (1° to 90°) for headings, also what `R` turns by |
 | Roads | 2 | click the start, then the end: the arc builds itself. A road continues smoothly from a road end it starts at, joins another end with an S-curve or bend (biarc), is cut into OMSI splines and linked with its neighbours. It can shape the ground under itself. |
@@ -174,7 +174,9 @@ The complete list. A short overview is in the [README](../README.md).
 * **Search for a command** (`Ctrl+K`, Edit menu): every command, tool and window found by
   its name or a word about it in either language ("timetable", "lake", "уклон"); for what
   lives in a panel (a road's height profile, a junction's lights, planting a wood) it opens
-  the tool and says where to look. The arrows choose, `Enter` runs it.
+  the tool and says where to look. Every keyboard command is in it too, by its name (the
+  handles, editing the mesh, grouping, looking straight down), run as if its key were pressed.
+  The arrows choose, `Enter` runs it.
 * **Saved views** (View menu): places of the map to come back to (a busy junction, the
   depot, a stop), named and kept with the map; `Ctrl+1…9` flies to the first nine,
   `Ctrl+Shift+1…9` keeps the view there.
@@ -434,6 +436,10 @@ The complete list. A short overview is in the [README](../README.md).
 
 ## Controls
 
+Each tool's panel starts with a line on what the mouse does with it (also in the status bar
+while nothing else is said and there is room). Lists that are still empty say how to fill
+them.
+
 * **Mouse (as in Unity's scene view):** hold the right button to look round and fly with
   `W A S D` (`Q / E` down / up, `Shift` faster, the wheel sets the speed meanwhile), the wheel
   zooms, the middle button pans, `Alt` + left / right / middle drag orbits / zooms / pans, a
@@ -450,7 +456,7 @@ The complete list. A short overview is in the [README](../README.md).
   (`Shift` + right click: the menu), the wheel zooms. `G` moves the selection (the tile grid
   moves to `Shift+G`), `R` turns it, `N` puts the object chosen in the catalogue at the cursor
   and goes into move mode for it, `Enter` confirms what is being drawn (the road is built on
-  `Ctrl+Enter`), `Del` deletes. View > Controls shows the set and every key is changeable
+  `Ctrl+Enter`), `Del` deletes. Help > Controls shows the set and every key is changeable
   there; one's own keys are kept when the set is changed.
 * **Blender (View > Preset Key Shortcut (from other applications) > "Blender's keys"):** Blender's own keys over the map:
   `G` moves the selection (the tile grid moves to `Shift+G`), `Shift+S` scales it, `R` turns it,
@@ -459,5 +465,5 @@ The complete list. A short overview is in the [README](../README.md).
   `P`, `Alt+Z`…), `F3` searches for a command, `Numpad 7` looks straight down. `W A S D` and
   `Q / E` move the camera here as they do in every other set (the camera is first, as it is
   everywhere in openMapper), so Blender's scale is on `Shift+S` and its select all is left to
-  the menu; the mouse stays openMapper's own. Every key is changeable in View > Controls.
+  the menu; the mouse stays openMapper's own. Every key is changeable in Help > Controls.
 
