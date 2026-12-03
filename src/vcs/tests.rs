@@ -56,6 +56,14 @@ fn a_file_is_kept_once() {
     let a = repo.put(b"same bytes").unwrap();
     assert_eq!(repo.put(b"same bytes").unwrap(), a);
     assert_eq!(repo.get(&a).unwrap(), b"same bytes");
+    // a file a crash left empty is written again; one damaged is found out, not used
+    let kept = repo.root.join("objects").join(&a[..2]).join(&a);
+    std::fs::write(&kept, b"").unwrap();
+    repo.put(b"same bytes").unwrap();
+    assert_eq!(repo.get(&a).unwrap(), b"same bytes");
+    std::fs::write(&kept, b"not what it was").unwrap();
+    assert!(repo.get(&a).is_err());
+    std::fs::remove_file(&kept).unwrap();
     let count = || walk(&repo.root.join("objects"));
     let before = count();
     // (one tile's objects changed: only that file is new)
@@ -71,6 +79,10 @@ fn a_file_is_kept_once() {
 
 fn walk(d: &std::path::Path) -> usize {
     std::fs::read_dir(d).into_iter().flatten().flatten().map(|e| if e.path().is_dir() { walk(&e.path()) } else { 1 }).sum()
+}
+
+fn size(d: &std::path::Path) -> u64 {
+    std::fs::read_dir(d).into_iter().flatten().flatten().map(|e| if e.path().is_dir() { size(&e.path()) } else { e.metadata().map(|m| m.len()).unwrap_or(0) }).sum()
 }
 
 #[test]
@@ -276,4 +288,24 @@ fn a_message_lists_the_steps_since() {
     assert_eq!(message_of_steps(&s(&["Move"]), &s(&["Move", "Move", "Move", "Delete"])), "Move ×2, Delete");
     assert_eq!(message_of_steps(&s(&["a", "b"]), &s(&["b", "c"])), "c");
     assert_eq!(message_of_steps(&[], &s(&["x"])), "x");
+}
+
+/// A measurement, not a check: how long the first version of a big map takes, and what it keeps
+/// (`OPENMAPPER_BIG_MAP=<a map folder, copied first> cargo test --release what_a_big_maps_first_version_costs
+/// -- --ignored --nocapture`).
+#[test]
+#[ignore]
+fn what_a_big_maps_first_version_costs() {
+    let Some(map) = std::env::var_os("OPENMAPPER_BIG_MAP").map(std::path::PathBuf::from) else {
+        eprintln!("OPENMAPPER_BIG_MAP not set: skipped");
+        return;
+    };
+    let repo = Repo::of(&map);
+    let _ = std::fs::remove_dir_all(&repo.root);
+    let t = std::time::Instant::now();
+    let c = repo.snapshot("first", "tester").unwrap().unwrap();
+    let first = t.elapsed();
+    let t = std::time::Instant::now();
+    assert!(repo.snapshot("again", "tester").unwrap().is_none());
+    eprintln!("{} files: first version {:.1} s, the same again {:.2} s, kept {} files, {:.0} MB", c.files.len(), first.as_secs_f64(), t.elapsed().as_secs_f64(), walk(&repo.root), size(&repo.root) as f64 / 1e6);
 }
