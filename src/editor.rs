@@ -1348,7 +1348,7 @@ fn spline_near_ray(curve: &omsi_geometry::SplineCurve, length: f64, o: DVec3, di
 
 /// One drawn ribbon of a spline, station by station, each station the profile points there.
 /// The centre line is always one ribbon. A type with no profile also gets its two edges.
-fn spline_profiles(sp: &MapSpline, origin: DVec2, model: Option<&crate::assets::SplineModel>) -> Vec<Vec<Vec<DVec3>>> {
+pub(crate) fn spline_profiles(sp: &MapSpline, origin: DVec2, model: Option<&crate::assets::SplineModel>) -> Vec<Vec<Vec<DVec3>>> {
     if sp.length <= 1e-3 {
         return Vec::new();
     }

@@ -1878,6 +1878,13 @@ impl App {
                     }
                 }
             }
+            Action::LeanToSurface => {
+                if let Some(assets) = self.assets.as_mut() {
+                    if self.ed.lean_objects_to_surface(assets) == 0 {
+                        self.ed.toast(tr("No object or spline surface underneath", "Под объектом нет поверхности объекта или сплайна"));
+                    }
+                }
+            }
             Action::FlattenTerrain => {
                 let n = self.ed.flatten_terrain();
                 self.ed.toast(format!("{} {n}", tr("Terrain flattened; splines laid on it:", "Рельеф убран; сплайнов уложено:")));

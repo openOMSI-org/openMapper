@@ -471,6 +471,9 @@ pub fn group_properties(ui: &mut egui::Ui, ed: &mut Editor, lib: &Library, paren
                 if ui.button(icons::labelled(Icon::Terrain, tr("Lean with the ground", "Наклонить по земле"))).on_hover_text(lean_help()).clicked() {
                     ed.lean_objects(true);
                 }
+                if ui.button(icons::labelled(Icon::Layers, tr("Lean with the surface", "Наклон по поверхности"))).on_hover_text(lean_surface_help()).clicked() {
+                    actions.push(crate::ui::Action::LeanToSurface);
+                }
                 if ui.button(icons::labelled(Icon::Restart, tr("Stand upright", "Поставить ровно"))).clicked() {
                     ed.lean_objects(false);
                 }
@@ -805,6 +808,10 @@ pub fn array_section(ui: &mut egui::Ui, ed: &mut Editor, lib: &Library) {
 
 pub(crate) fn lean_help() -> &'static str {
     tr("Tilted to the ground under it, the way it slopes forward and to the side (a fence, a bench or a shed on a hillside)", "Наклон по земле под ним, вперёд и вбок (забор, скамейка или сарай на склоне)")
+}
+
+pub(crate) fn lean_surface_help() -> &'static str {
+    tr("Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)", "Наклон по ближайшей поверхности объекта или сплайна под ним (подстраивает повороты X, Y и Z под уклон дороги, моста или площадки)")
 }
 
 pub(crate) fn lay_help() -> &'static str {
