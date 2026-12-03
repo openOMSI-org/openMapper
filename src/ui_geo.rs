@@ -166,12 +166,15 @@ impl Slippy {
             std::thread::spawn(move || loop {
                 let (src, prefs, id) = {
                     let (m, cv) = &*q;
-                    let mut v = m.lock().unwrap();
-                    while v.is_empty() {
-                        v = cv.wait(v).unwrap();
+                    // (a worker that panicked leaves the list as it was: the others go on with it)
+                    let mut v = m.lock().unwrap_or_else(|e| e.into_inner());
+                    loop {
+                        // (the newest wish first: what is on the screen now)
+                        if let Some(w) = v.pop() {
+                            break w;
+                        }
+                        v = cv.wait(v).unwrap_or_else(|e| e.into_inner());
                     }
-                    // (the newest wish first: what is on the screen now)
-                    v.pop().unwrap()
                 };
                 let img = match fetch::tile(&src, &prefs, id.1, id.2, id.3) {
                     Ok(fetch::Tile::Data(b)) => image::load_from_memory(&b).ok().map(|i| {
@@ -278,7 +281,7 @@ impl Slippy {
         }
         if !wants.is_empty() {
             let (m, cv) = &*self.queue;
-            let mut q = m.lock().unwrap();
+            let mut q = m.lock().unwrap_or_else(|e| e.into_inner());
             // (what was wished before and not fetched yet is forgotten: asked again if it
             // is still on the screen)
             for w in q.drain(..) {
@@ -865,7 +868,7 @@ impl GeoUi {
             }
         }
         let Some(e) = end else { return };
-        let j = self.job.take().unwrap();
+        let Some(j) = self.job.take() else { return };
         let n = j.done.load(Ordering::Relaxed);
         if mine && !self.heights.is_empty() {
             if let Some(doc) = ed.doc.as_mut() {
@@ -877,7 +880,7 @@ impl GeoUi {
                         continue;
                     }
                     ed.history.touch_tile(doc, k);
-                    let t = doc.tiles.get_mut(&k).unwrap();
+                    let Some(t) = doc.tiles.get_mut(&k) else { continue };
                     t.terrain.heights = h;
                     t.touch_terrain();
                     self.file.tile_mut(k).terrain = Some(sources::TERRARIUM.into());
@@ -1039,7 +1042,7 @@ impl GeoUi {
             Err(std::sync::mpsc::TryRecvError::Disconnected) => return,
         };
         let Some(got) = got else { return };
-        let job = self.aerial_job.take().expect("asked for above");
+        let Some(job) = self.aerial_job.take() else { return };
         match got {
             Ok(done) => {
                 g::aerial::note(&mut self.file, &done, job.stamp);
@@ -1721,7 +1724,7 @@ impl GeoUi {
                 }
                 let loaded = l.terrain.heights.clone();
                 ed.history.touch_tile(doc, nk);
-                let t = doc.tiles.get_mut(&nk).unwrap();
+                let Some(t) = doc.tiles.get_mut(&nk) else { continue };
                 // (12 samples: 60 m on a 300 m tile)
                 crate::geo::elevation::fit_edge(&mut t.terrain.heights, &loaded, n, (-dx, -dy), 12);
                 t.touch_terrain();
@@ -1885,7 +1888,7 @@ impl GeoUi {
             }
         });
         if remove {
-            let p = self.file.pictures.remove(&id).unwrap();
+            let Some(p) = self.file.pictures.remove(&id) else { return };
             for k in p.tiles() {
                 if self.file.tile(k).own.as_deref() == Some(id.as_str()) {
                     self.file.tile_mut(k).own = None;
@@ -1902,7 +1905,9 @@ impl GeoUi {
             return;
         }
         if fit != before {
-            self.file.pictures.get_mut(&id).unwrap().fit = fit;
+            if let Some(p) = self.file.pictures.get_mut(&id) {
+                p.fit = fit;
+            }
             self.fit_changed = Some(Instant::now());
             self.touch();
         }

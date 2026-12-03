@@ -381,20 +381,18 @@ impl TimetableUi {
             return;
         }
         self.roots = roots.map(|r| vec![r.content.clone(), r.omsi.clone()]);
-        {
-            let doc = ed.doc.as_ref().unwrap();
-            self.ensure_net(doc, roots);
-        }
-        self.reroute(ed.doc.as_mut().unwrap());
+        let Some(doc) = ed.doc.as_mut() else { return };
+        self.ensure_net(doc, roots);
+        self.reroute(doc);
         if let Some(w) = self.want_line.take() {
-            let tt = &ed.doc.as_ref().unwrap().timetable;
+            let tt = &doc.timetable;
             let l = tt.lines.iter().find(|l| l.name.eq_ignore_ascii_case(&w)).or(tt.lines.first()).map(|l| l.name.clone());
             self.select_line(tt, l);
             self.tour = tt.lines.iter().find(|l| Some(&l.name) == self.line.as_ref()).filter(|l| !l.tours.is_empty()).map(|_| 0);
         }
         // (what it was before this frame's edits, for undo)
-        let before = ed.doc.as_ref().unwrap().timetable.clone();
-        let traffic_before = ed.doc.as_ref().unwrap().traffic.clone();
+        let before = doc.timetable.clone();
+        let traffic_before = doc.traffic.clone();
         self.pick_from_view(ed);
         let mut open = self.open;
         egui::Window::new(icons::labelled(Icon::Bus, tr("Lines and timetable", "Линии и расписание")))
@@ -411,7 +409,7 @@ impl TimetableUi {
             self.way_edit = false;
             ed.pick_mode = false;
         }
-        let doc = ed.doc.as_ref().unwrap();
+        let Some(doc) = ed.doc.as_ref() else { return };
         // (a depot added for tours that all name a group changes only the traffic: a step too)
         let timetable = !before.same_content(&doc.timetable);
         let traffic = (traffic_before != doc.traffic).then_some(traffic_before);
@@ -645,7 +643,7 @@ impl TimetableUi {
             }
             let can_back = self.trip.as_ref().and_then(|t| doc.timetable.trip(t)).map(|t| t.stations.len() >= 2).unwrap_or(false);
             if ui.add_enabled(can_back, egui::Button::new(icons::labelled(Icon::Swap, tr("Make the way back", "Сделать обратный")))).on_hover_text(tr("A new trip with the same stops the other way round", "Новый рейс с теми же остановками в обратном порядке")).clicked() {
-                let src = doc.timetable.trip(self.trip.as_ref().unwrap()).unwrap().clone();
+                let Some(src) = self.trip.as_ref().and_then(|t| doc.timetable.trip(t)).cloned() else { return };
                 let mut stops = src.stations.clone();
                 stops.reverse();
                 let terminus = stops.last().map(|id| self.stop_name(&doc.timetable, *id)).unwrap_or_default();
@@ -704,13 +702,17 @@ impl TimetableUi {
             ui.label(tr("Destination sign", "Табличка"));
             let mut term = t.terminus.clone();
             if ui.add(egui::TextEdit::singleline(&mut term).desired_width(160.0)).changed() {
-                tt.trip_mut(&name).unwrap().terminus = term;
+                if let Some(tm) = tt.trip_mut(&name) {
+                    tm.terminus = term;
+                }
                 tt.touch_trip(&name);
             }
             ui.label(tr("Line", "Линия")).on_hover_text(tr("The line number the trip shows; the line of this number lists it among its trips", "Номер линии, который показывает рейс; линия с этим номером показывает его среди своих рейсов"));
             let mut l = t.line.clone();
             if ui.add(egui::TextEdit::singleline(&mut l).desired_width(60.0)).changed() {
-                tt.trip_mut(&name).unwrap().line = l;
+                if let Some(tm) = tt.trip_mut(&name) {
+                    tm.line = l;
+                }
                 tt.touch_trip(&name);
             }
         });
@@ -802,7 +804,7 @@ impl TimetableUi {
         }
         if changed {
             let terminus = stations.last().map(|id| self.stop_name(tt, *id));
-            let tm = tt.trip_mut(&name).unwrap();
+            let Some(tm) = tt.trip_mut(&name) else { return };
             // (the sign follows the last stop while it showed the last stop's name)
             if let Some(term) = terminus {
                 let old_last = t.stations.last().map(|id| self.stop_name_raw(id));

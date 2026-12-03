@@ -1371,7 +1371,8 @@ impl Network {
                     cuts.push((k, t, a + (b - a) * t));
                 }
             }
-            cuts.sort_by(|x, y| (x.0, x.1).partial_cmp(&(y.0, y.1)).unwrap());
+            // (a point of no number - a broken way - sorts last instead of stopping the import)
+            cuts.sort_by(|x, y| x.0.cmp(&y.0).then(x.1.total_cmp(&y.1)));
             let mut cur = vec![p[0]];
             let mut c = 0;
             for k in 0..p.len() - 1 {

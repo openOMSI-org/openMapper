@@ -602,7 +602,7 @@ impl VcsWindow {
             actions.push(Action::LookAt(at));
         }
         if apply {
-            let mv = self.merge.take().unwrap();
+            let Some(mv) = self.merge.take() else { return };
             let Some(repo) = self.repo.clone() else { return };
             if ed.doc.as_ref().is_some_and(|d| d.is_dirty()) {
                 ed.error(tr("The map has unsaved changes: save it before merging.", "На карте есть несохранённые изменения: сохраните её перед слиянием."));

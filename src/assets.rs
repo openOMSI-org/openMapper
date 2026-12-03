@@ -275,7 +275,7 @@ impl Assets {
             let wtx = wtx.clone();
             let (omsi, content) = (omsi.clone(), content.clone());
             std::thread::spawn(move || loop {
-                let req = { wrx.lock().unwrap().recv() };
+                let req = { wrx.lock().unwrap_or_else(|e| e.into_inner()).recv() };
                 let Ok(req) = req else { break };
                 let resp = match req {
                     Req::Object(k, p) => Resp::Object(k, load_object(&p, &omsi, &content).map(Arc::new)),

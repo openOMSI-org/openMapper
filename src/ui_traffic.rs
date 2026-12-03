@@ -108,7 +108,7 @@ impl TrafficUi {
             }
         }
         // (as it was before this frame's edits, for undo)
-        let doc = ed.doc.as_ref().unwrap();
+        let Some(doc) = ed.doc.as_ref() else { return };
         let before = (doc.global.traffic_density_road.clone(), doc.global.traffic_density_passenger.clone(), doc.traffic.clone(), doc.timetable.clone());
         let global_before = (doc.global.clone(), doc.order.clone());
         let mut open = self.open;
@@ -119,9 +119,13 @@ impl TrafficUi {
             .default_size([560.0, 620.0])
             .min_width(460.0)
             .resizable(true)
-            .show(ctx, |ui| self.contents(ui, ed.doc.as_mut().unwrap()));
+            .show(ctx, |ui| {
+                if let Some(doc) = ed.doc.as_mut() {
+                    self.contents(ui, doc);
+                }
+            });
         self.open = open;
-        let doc = ed.doc.as_mut().unwrap();
+        let Some(doc) = ed.doc.as_mut() else { return };
         let density = before.0 != doc.global.traffic_density_road || before.1 != doc.global.traffic_density_passenger;
         if density {
             doc.global_dirty = true;
