@@ -3,7 +3,6 @@
 
 use super::*;
 
-/// The length of a road from one end along its linked pieces (m, at most 200).
 /// Whether `p` lies within 12 m of a place an author's junction was found at (see `aj_keep`).
 pub(super) fn aj_kept(keep: &std::collections::HashSet<(i64, i64)>, p: DVec2) -> bool {
     let c = ((p.x / 16.0).floor() as i64, (p.y / 16.0).floor() as i64);
@@ -29,6 +28,7 @@ pub(super) fn find_near(doc: &Document, near: Option<TileKey>, id: i64, everywhe
     if everywhere { doc.find_spline(id) } else { None }
 }
 
+/// The length of a road from one end along its linked pieces (m, at most 200).
 fn chain_length(doc: &Document, k: TileKey, id: i64, from_end: bool) -> f64 {
     let mut total = 0.0;
     let (mut k, mut id, mut fwd) = (k, id, !from_end);

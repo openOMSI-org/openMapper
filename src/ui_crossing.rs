@@ -1618,9 +1618,7 @@ impl CrossingPaths {
         let paths = format!("{} ({})", tr("Paths", "Пути"), sheet.crossing.paths.len());
         let lights = format!("{} ({})", tr("Traffic lights", "Светофоры"), sheet.crossing.lights.len());
         let in_place = self.save_mode == SaveMode::InPlace;
-        let save_label = if in_place {
-            tr("Save", "Сохранить")
-        } else if copied {
+        let save_label = if in_place || copied {
             tr("Save", "Сохранить")
         } else {
             tr("Save as a copy", "Сохранить копию")

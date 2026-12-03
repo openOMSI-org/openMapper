@@ -105,9 +105,11 @@ pub fn merge(repo: &Repo, base: &Files, mine: &Files, theirs: &Files, choice: &B
             } else {
                 put_tile(repo, merged)?
             })
-        } else if m.is_some() && t.is_some() && is_text(rel, repo, [b, m, t])? {
+        } else if let (Some(mh), Some(th)) = (m, t)
+            && is_text(rel, repo, [b, m, t])?
+        {
             let bb = b.map(|h| repo.get(h)).transpose()?.unwrap_or_default();
-            let (mut mb, mut tb) = (repo.get(m.unwrap())?, repo.get(t.unwrap())?);
+            let (mut mb, mut tb) = (repo.get(mh)?, repo.get(th)?);
             let mut bb = bb;
             if rel == "global.cfg" {
                 // (the next IDCode is set after, above every IDCode the map has)
@@ -166,8 +168,7 @@ fn renumber(t: &mut Tile, map: &BTreeMap<i64, i64>) {
     };
     for o in t.objects.iter_mut().chain(t.attach_objects.iter_mut()) {
         re(&mut o.id);
-        o.parent_id.as_mut().map(re);
-        o.var_parent.as_mut().map(re);
+        o.parent_id.iter_mut().chain(o.var_parent.iter_mut()).for_each(re);
     }
     for s in t.splines.iter_mut() {
         re(&mut s.id);
@@ -176,7 +177,7 @@ fn renumber(t: &mut Tile, map: &BTreeMap<i64, i64>) {
     }
     for a in t.spline_attachments.iter_mut() {
         re(&mut a.id);
-        a.var_parent.as_mut().map(re);
+        a.var_parent.iter_mut().for_each(re);
     }
 }
 

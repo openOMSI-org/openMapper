@@ -222,6 +222,13 @@ impl Repo {
     /// The map's files as they are on disk now, each kept in the store. Only the files whose
     /// size or time changed since they were last looked at are read.
     pub fn files_now(&self) -> anyhow::Result<(Files, BTreeMap<String, String>)> {
+        // (one at a time: a comparison with the map as saved and the version a save keeps both
+        // write what they hashed)
+        let _l = lock();
+        self.scan()
+    }
+
+    fn scan(&self) -> anyhow::Result<(Files, BTreeMap<String, String>)> {
         let stamp = crate::doc::sync::stamp(&self.map_dir);
         let cache_path = self.root.join("cache.json");
         let old: Cache = std::fs::read(&cache_path).ok().and_then(|b| serde_json::from_slice(&b).ok()).unwrap_or_default();
@@ -298,7 +305,7 @@ impl Repo {
 
     fn snapshot_held(&self, message: &str, author: &str) -> anyhow::Result<Option<Commit>> {
         let started = std::time::Instant::now();
-        let (files, case) = self.files_now()?;
+        let (files, case) = self.scan()?;
         crate::render::profile::log_time(&format!("history: {} files looked at", files.len()), started);
         let r = self.refs();
         let head = r.branches.get(&r.head).and_then(|id| self.commit(id));
@@ -356,7 +363,7 @@ impl Repo {
 
     /// Put `files` into the map folder: every map file they do not have goes, the old ones kept
     /// in a backup first as a save keeps them.
-    pub fn write_files(&self, files: &Files, case: &BTreeMap<String, String>) -> anyhow::Result<()> {
+    fn write_files(&self, files: &Files, case: &BTreeMap<String, String>) -> anyhow::Result<()> {
         let now = crate::doc::sync::stamp(&self.map_dir);
         let old: Cache = std::fs::read(self.root.join("cache.json")).ok().and_then(|b| serde_json::from_slice(&b).ok()).unwrap_or_default();
         let mut ops = Vec::new();
@@ -382,7 +389,7 @@ impl Repo {
         safe::backup(&self.map_dir, &ops, &[])?;
         safe::commit(&ops)?;
         // (what was just written is known: hashed again only if it changes)
-        self.files_now()?;
+        self.scan()?;
         Ok(())
     }
 
