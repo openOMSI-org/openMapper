@@ -105,6 +105,7 @@ mod ui;
 mod markdown;
 mod mcp;
 mod updater;
+mod vcs;
 mod ui_assets;
 mod ui_crossing;
 mod ui_cjunction;

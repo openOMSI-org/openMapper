@@ -2889,6 +2889,7 @@ dependencies = [
  "egui-winit",
  "embed-resource",
  "env_logger",
+ "flate2",
  "full_moon",
  "glam",
  "gltf",
