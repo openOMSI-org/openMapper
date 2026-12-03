@@ -106,6 +106,8 @@ mod markdown;
 mod mcp;
 mod updater;
 mod vcs;
+#[cfg(test)]
+mod golden;
 mod ui_assets;
 mod ui_crossing;
 mod ui_cjunction;
