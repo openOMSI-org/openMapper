@@ -31,6 +31,8 @@ use crate::theme::pal;
 #[derive(Default)]
 pub struct Bridge {
     pub overlay: bool,
+    /// How opaque the whole overlay is (each tile's own on top of it).
+    pub opacity: f32,
     /// The map lies on the Earth (imagery can be loaded).
     pub placed: bool,
     pub tile: Option<TileRow>,
@@ -49,6 +51,8 @@ pub struct TileRow {
 pub enum Request {
     Open,
     Overlay(bool),
+    /// The whole overlay's opacity.
+    OverlayOpacity(f32),
     Visible(TileKey, bool),
     Opacity(TileKey, f32),
     LoadImagery(TileKey),
@@ -57,11 +61,17 @@ pub enum Request {
     OwnPicture(TileKey),
 }
 
-/// View menu: the overlay on or off.
+/// View menu: the overlay on or off, and how opaque it is.
 pub fn view_menu(ui: &mut egui::Ui, b: &mut Bridge) {
     let mut on = b.overlay;
     if crate::ui::check(ui, &mut on, icons::labelled(Icon::Satellite, tr("Satellite overlay", "Спутниковая подложка"))).changed() {
         b.requests.push(Request::Overlay(on));
+    }
+    if on {
+        let mut op = b.opacity;
+        if ui.add(egui::Slider::new(&mut op, 0.0..=1.0).text(tr("opacity", "непрозрачность"))).changed() {
+            b.requests.push(Request::OverlayOpacity(op));
+        }
     }
 }
 
@@ -314,7 +324,8 @@ struct Probe {
 
 /// A bake of an own picture's pieces.
 struct Bake {
-    rx: Receiver<(TileKey, Mips)>,
+    /// A tile's piece, and why its file could not be written (the full pieces only).
+    rx: Receiver<(TileKey, Mips, Option<String>)>,
     full: bool,
 }
 
@@ -713,6 +724,7 @@ impl GeoUi {
     pub fn fill_bridge(&mut self, b: &mut Bridge, ed: &Editor) {
         self.follow(ed);
         b.overlay = self.file.overlay;
+        b.opacity = self.file.opacity;
         b.placed = self.georef().is_some();
         b.tile = ed.picked_tile.filter(|k| ed.doc.as_ref().map(|d| d.tiles.contains_key(k)).unwrap_or(false)).map(|k| {
             let t = self.file.tile(k);
@@ -726,6 +738,10 @@ impl GeoUi {
                 Request::Open => self.open = true,
                 Request::Overlay(on) => {
                     self.file.overlay = on;
+                    self.touch();
+                }
+                Request::OverlayOpacity(o) => {
+                    self.file.opacity = o;
                     self.touch();
                 }
                 Request::Visible(k, v) => {
@@ -1135,12 +1151,13 @@ impl GeoUi {
             let n = if full { pic.piece_size(t, img.width()) } else { 384 };
             for k in keys {
                 let piece = own::cut(&pic, &img, k, t, n);
+                let mut failed = None;
                 if full {
                     let p = g::own_path(&dir, k);
-                    let _ = std::fs::create_dir_all(p.parent().unwrap());
-                    let _ = piece.save(&p);
+                    let wrote = p.parent().map_or(Ok(()), std::fs::create_dir_all).map_err(|e| e.to_string()).and_then(|_| piece.save(&p).map_err(|e| e.to_string()));
+                    failed = wrote.err();
                 }
-                if tx.send((k, Mips::of(piece, max))).is_err() {
+                if tx.send((k, Mips::of(piece, max), failed)).is_err() {
                     return;
                 }
             }
@@ -1152,7 +1169,10 @@ impl GeoUi {
         if let Some(b) = &self.bake {
             loop {
                 match b.rx.try_recv() {
-                    Ok((k, m)) => {
+                    Ok((k, m, failed)) => {
+                        if let Some(e) = failed {
+                            self.errors.push(format!("{} {}, {}: {e}", tr("Tile", "Тайл"), k.0, k.1));
+                        }
                         if b.full {
                             // (the file is new: the next look at it reads it again)
                             self.shown.remove(&k);

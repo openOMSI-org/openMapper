@@ -3386,3 +3386,7 @@ Save the map first, and choose a branch other than the one the map is on	Salva p
 Save the map first	Salva prima la mappa
 Type a name in the field first	Scrivi prima un nome nel campo
 Save the map first, and type the new branch's name in the field above	Salva prima la mappa e scrivi il nome del nuovo ramo nel campo qui sopra
+The keys as in Help > Controls	I tasti come in Aiuto > Comandi
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Comandi propri di openMapper: la telecamera come scelta in Telecamera, i tasti come in Aiuto > Comandi
+Saved, but the scripts' loader could not be written:	Salvato, ma il caricatore degli script non è stato scritto:
+The scripts' loader could not be written:	Il caricatore degli script non è stato scritto:

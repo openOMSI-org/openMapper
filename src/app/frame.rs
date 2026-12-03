@@ -680,7 +680,7 @@ impl App {
                 let v = self.view;
                 let crop = [(v.min.x * ppp) as u32, (v.min.y * ppp) as u32, (v.width() * ppp) as u32, (v.height() * ppp) as u32];
                 let name = self.ed.doc.as_ref().map(|d| d.dir.file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_default()).unwrap_or_default();
-                let dir = std::env::var_os("HOME").map(PathBuf::from).unwrap_or_default().join("Pictures").join("openMapper");
+                let dir = crate::install::home().join("Pictures").join("openMapper");
                 let path = dir.join(format!("{name} {}.png", crate::doc::safe::stamp()));
                 let done = read_frame(&g.gpu, &frame.texture).and_then(|img| {
                     let (w, h) = (crop[2].min(img.width().saturating_sub(crop[0])), crop[3].min(img.height().saturating_sub(crop[1])));

@@ -3386,3 +3386,7 @@ Save the map first, and choose a branch other than the one the map is on	Önce h
 Save the map first	Önce haritayı kaydedin
 Type a name in the field first	Önce alana bir ad yazın
 Save the map first, and type the new branch's name in the field above	Önce haritayı kaydedin ve yukarıdaki alana yeni dalın adını yazın
+The keys as in Help > Controls	Tuşlar Yardım > Kontroller'deki gibi
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper'ın kendi kontrolleri: kamera Kamera'da seçildiği gibi, tuşlar Yardım > Kontroller'deki gibi
+Saved, but the scripts' loader could not be written:	Kaydedildi, ancak betiklerin yükleyicisi yazılamadı:
+The scripts' loader could not be written:	Betiklerin yükleyicisi yazılamadı:

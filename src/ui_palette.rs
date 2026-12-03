@@ -151,7 +151,10 @@ fn commands() -> Vec<Command> {
         cmd!(Icon::Import, "Import the map's thumbnail", "Импорт картинки карты", "picture.jpg thumbnail превью", "", |_, _, a| a.push(Action::ImportMapPicture)),
         // Help
         cmd!(Icon::School, "Getting started", "С чего начать", "guide tutorial help учебник помощь", "", |_, _, a| a.push(Action::Guide)),
-        cmd!(Icon::Keyboard, "Controls", "Управление", "keys mouse shortcuts клавиши мышь", "", |st, _, _| st.help_open = true),
+        cmd!(Icon::Keyboard, "Controls", "Управление", "keys mouse shortcuts клавиши мышь", "", |st, _, _| {
+            st.help_open = true;
+            st.settings_tab = 3;
+        }),
         cmd!(Icon::Update, "Updates…", "Обновления…", "new version upgrade новая версия", "", |_, _, a| a.push(Action::Updates)),
         cmd!(Icon::Info, "About openMapper", "О программе", "version licence версия лицензия", "", |st, _, _| st.about_open = true),
         // (a language is named in itself: the list does not change with the one chosen)

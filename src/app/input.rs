@@ -274,6 +274,7 @@ impl App {
             Cmd::SelectAll => actions.push(Action::SelectAll),
             Cmd::Find => self.ui.find.show(),
             Cmd::Commands => self.ui.palette.show(),
+            Cmd::Settings => self.ui.help_open = true,
             Cmd::ToolSelect => self.ed.set_tool(Tool::Select),
             Cmd::ToolRoads => self.ed.set_tool(Tool::Roads),
             Cmd::ToolObjects => self.ed.set_tool(Tool::Objects),

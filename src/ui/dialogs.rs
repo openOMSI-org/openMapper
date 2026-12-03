@@ -86,7 +86,7 @@ pub(super) fn controls(ctx: &egui::Context, st: &mut UiState, prefs: &Prefs, act
                 let h = match p {
                     crate::controls::Preset::Mapper => tr("openMapper's own keys", "Собственные клавиши openMapper"),
                     crate::controls::Preset::Omsi => tr("G moves the selection, R turns it, N makes a new object, Enter confirms, Del deletes, the tile grid is on Shift+G; the mouse as in OMSI 2's editor too", "G двигает выделенное, R поворачивает, N создаёт объект, Enter подтверждает, Del удаляет, сетка тайлов на Shift+G; мышь тоже как в редакторе OMSI 2"),
-                    crate::controls::Preset::Blender => tr("G moves the selection, Shift+S scales it, X deletes, Tab edits the mesh, Shift+A adds an object, Shift+D duplicates, F3 searches, Numpad 7 looks straight down. W A S D and Q E move the camera as they always do; the mouse as openMapper's own", "G двигает выделенное, S масштабирует, X удаляет, A выделяет всё, Tab правит меш, Shift+A добавляет объект, Shift+D дублирует, F3 ищет, Num 7 смотрит сверху. W A S D свободны для них, поэтому камеру двигают стрелки; мышь как у openMapper"),
+                    crate::controls::Preset::Blender => tr("G moves the selection, Shift+S scales it, X deletes, Tab edits the mesh, Shift+A adds an object, Shift+D duplicates, F3 searches, Numpad 7 looks straight down. W A S D and Q E move the camera as they always do; the mouse as openMapper's own", "G двигает выделенное, Shift+S масштабирует, X удаляет, Tab правит меш, Shift+A добавляет объект, Shift+D дублирует, F3 ищет, Num 7 смотрит сверху. W A S D и Q E двигают камеру, как всегда; мышь как у openMapper"),
                 };
                 help(st, &r, h);
                 if r.clicked() && preset != p {
@@ -250,7 +250,7 @@ pub(super) fn settings_graphics(ui: &mut egui::Ui, prefs: &Prefs, actions: &mut 
     }
 }
 
-/// The camera's speeds and sensitivities (View > Controls).
+/// The camera's speeds and sensitivities (Help > Controls).
 pub(super) fn camera_tuning(ui: &mut egui::Ui, prefs: &Prefs, actions: &mut Vec<Action>) {
     ui.label(RichText::new(tr("Camera speed", "Скорость камеры")).strong().color(pal().accent));
     let mut t = prefs.cam_tune;

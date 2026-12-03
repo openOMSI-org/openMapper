@@ -12,7 +12,7 @@ pub fn welcome(root: &mut egui::Ui, st: &mut UiState, prefs: &Prefs, omsi: Optio
                 if menu_item(ui, Icon::Open, tr("Open map…", "Открыть карту…"), "", omsi.is_some()) {
                     actions.push(Action::OpenDialog);
                 }
-                if menu_item(ui, Icon::Settings, tr("Settings…", "Настройки…"), "Ctrl+,", true) {
+                if menu_item(ui, Icon::Settings, tr("Settings…", "Настройки…"), &crate::controls::key_text(crate::controls::Cmd::Settings), true) {
                     st.help_open = true;
                 }
                 if menu_item(ui, Icon::Import, tr("Import assets…", "Импорт ассетов…"), "", omsi.is_some()) {

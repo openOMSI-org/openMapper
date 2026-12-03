@@ -3386,3 +3386,7 @@ Save the map first, and choose a branch other than the one the map is on	먼저 
 Save the map first	먼저 지도를 저장하세요
 Type a name in the field first	먼저 필드에 이름을 입력하세요
 Save the map first, and type the new branch's name in the field above	먼저 지도를 저장하고, 위의 필드에 새 브랜치의 이름을 입력하세요
+The keys as in Help > Controls	키는 '도움말 > 조작'에 따름
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper 자체 조작: 카메라는 '카메라'에서 고른 대로, 키는 '도움말 > 조작'에 따름
+Saved, but the scripts' loader could not be written:	저장했지만 스크립트 로더를 쓸 수 없습니다:
+The scripts' loader could not be written:	스크립트 로더를 쓸 수 없습니다:

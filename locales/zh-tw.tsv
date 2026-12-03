@@ -3382,3 +3382,7 @@ Save the map first, and choose a branch other than the one the map is on	請先�
 Save the map first	請先儲存地圖
 Type a name in the field first	請先在欄位中輸入名稱
 Save the map first, and type the new branch's name in the field above	請先儲存地圖，並在上方欄位輸入新分支的名稱
+The keys as in Help > Controls	按鍵依 說明 > 操作方式
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper 自己的操作方式：攝影機依「攝影機」中的選擇，按鍵依 說明 > 操作方式
+Saved, but the scripts' loader could not be written:	已儲存，但無法寫入腳本的載入器：
+The scripts' loader could not be written:	無法寫入腳本的載入器：

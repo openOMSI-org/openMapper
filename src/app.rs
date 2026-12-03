@@ -313,7 +313,7 @@ impl App {
         // OPENMAPPER_MULTIPLAYER: File > Multiplayer open at the start
         app.ed.apply_snap_settings(app.prefs.snap);
         app.collab.open = std::env::var_os("OPENMAPPER_MULTIPLAYER").is_some();
-        // OPENMAPPER_HELP=1: View > Controls open (checks of the keys without a person at the
+        // OPENMAPPER_HELP=1: Help > Controls open (checks of the keys without a person at the
         // screen); OPENMAPPER_KEYS=mapper|omsi|blender: that set of keys (and OMSI 2's mouse)
         if let Ok(k) = std::env::var("OPENMAPPER_KEYS") {
             app.prefs.omsi_controls = k == "omsi";

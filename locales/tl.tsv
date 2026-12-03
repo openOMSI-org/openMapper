@@ -3386,3 +3386,7 @@ Save the map first, and choose a branch other than the one the map is on	I-save 
 Save the map first	I-save muna ang mapa
 Type a name in the field first	Mag-type muna ng pangalan sa field
 Save the map first, and type the new branch's name in the field above	I-save muna ang mapa, at i-type ang pangalan ng bagong branch sa field sa itaas
+The keys as in Help > Controls	Ang mga key ayon sa Tulong > Mga kontrol
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Sariling kontrol ng openMapper: ang camera ayon sa pinili sa Kamera, ang mga key ayon sa Tulong > Mga kontrol
+Saved, but the scripts' loader could not be written:	Nai-save, pero hindi naisulat ang loader ng mga script:
+The scripts' loader could not be written:	Hindi naisulat ang loader ng mga script:

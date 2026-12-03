@@ -3386,3 +3386,7 @@ Save the map first, and choose a branch other than the one the map is on	Spara k
 Save the map first	Spara kartan först
 Type a name in the field first	Skriv först ett namn i fältet
 Save the map first, and type the new branch's name in the field above	Spara kartan först och skriv den nya grenens namn i fältet ovan
+The keys as in Help > Controls	Tangenterna som i Hjälp > Kontroller
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMappers egna kontroller: kameran som valts under Kamera, tangenterna som i Hjälp > Kontroller
+Saved, but the scripts' loader could not be written:	Sparat, men skriptens laddare kunde inte skrivas:
+The scripts' loader could not be written:	Skriptens laddare kunde inte skrivas:

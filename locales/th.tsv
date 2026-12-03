@@ -3386,3 +3386,7 @@ Save the map first, and choose a branch other than the one the map is on	บั�
 Save the map first	บันทึกแผนที่ก่อน
 Type a name in the field first	พิมพ์ชื่อในช่องก่อน
 Save the map first, and type the new branch's name in the field above	บันทึกแผนที่ก่อน แล้วพิมพ์ชื่อสาขาใหม่ในช่องด้านบน
+The keys as in Help > Controls	ปุ่มตาม ช่วยเหลือ > การควบคุม
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	การควบคุมของ openMapper เอง: กล้องตามที่เลือกใน กล้อง ปุ่มตาม ช่วยเหลือ > การควบคุม
+Saved, but the scripts' loader could not be written:	บันทึกแล้ว แต่เขียนตัวโหลดสคริปต์ไม่ได้:
+The scripts' loader could not be written:	เขียนตัวโหลดสคริปต์ไม่ได้:

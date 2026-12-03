@@ -3386,3 +3386,7 @@ Save the map first, and choose a branch other than the one the map is on	先に�
 Save the map first	先にマップを保存してください
 Type a name in the field first	先にフィールドに名前を入力してください
 Save the map first, and type the new branch's name in the field above	先にマップを保存し、上のフィールドに新しいブランチの名前を入力してください
+The keys as in Help > Controls	キーは「ヘルプ > 操作」のとおり
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper独自の操作：カメラは「カメラ」で選んだもの、キーは「ヘルプ > 操作」のとおり
+Saved, but the scripts' loader could not be written:	保存しましたが、スクリプトのローダーを書き込めませんでした:
+The scripts' loader could not be written:	スクリプトのローダーを書き込めませんでした:

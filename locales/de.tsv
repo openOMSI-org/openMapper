@@ -3384,3 +3384,7 @@ Save the map first, and choose a branch other than the one the map is on	Zuerst 
 Save the map first	Zuerst die Karte speichern
 Type a name in the field first	Zuerst einen Namen in das Feld eingeben
 Save the map first, and type the new branch's name in the field above	Zuerst die Karte speichern und oben im Feld den Namen des neuen Zweigs eingeben
+The keys as in Help > Controls	Die Tasten wie unter Hilfe > Steuerung
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Eigene Steuerung von openMapper: die Kamera wie unter Kamera gewählt, die Tasten wie unter Hilfe > Steuerung
+Saved, but the scripts' loader could not be written:	Gespeichert, aber der Lader der Skripte konnte nicht geschrieben werden:
+The scripts' loader could not be written:	Der Lader der Skripte konnte nicht geschrieben werden:

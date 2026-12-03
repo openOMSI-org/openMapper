@@ -1567,7 +1567,7 @@ impl App {
                 self.ed.toast(if on {
                     tr("OMSI 2's editor: the middle button turns, the right button held and moved zooms, a right click goes there (Shift: menu); G moves the selection, N makes a new object, Enter confirms, the tile grid is on Shift+G", "Редактор OMSI 2: средняя кнопка вращает, правая зажатая с движением приближает, правый клик переходит туда (Shift: меню); G двигает выделенное, N создаёт объект, Enter подтверждает, сетка тайлов на Shift+G").to_string()
                 } else {
-                    tr("openMapper's own controls: the camera as chosen under Camera, the keys as in View > Controls", "Собственное управление openMapper: камера как выбрано в «Камера», клавиши как в «Вид > Управление»").to_string()
+                    tr("openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls", "Собственное управление openMapper: камера как выбрано в «Камера», клавиши как в «Справка > Управление»").to_string()
                 });
             }
             Action::SetKeySet(p) => {
@@ -1578,7 +1578,7 @@ impl App {
                 self.prefs.save();
                 self.ed.toast(match p {
                     Preset::Blender => tr("Blender's keys: G moves the selection, Shift+S scales it, X deletes, Tab edits the mesh, Shift+A adds an object, Shift+D duplicates, F3 searches. W A S D and Q E move the camera as they always do", "Клавиши Blender: G двигает выделенное, Shift+S масштабирует, X удаляет, Tab правит меш, Shift+A добавляет объект, Shift+D дублирует, F3 ищет. W A S D и Q E двигают камеру, как всегда"),
-                    _ => tr("The keys as in View > Controls", "Клавиши как в «Вид > Управление»"),
+                    _ => tr("The keys as in Help > Controls", "Клавиши как в «Справка > Управление»"),
                 }.to_string());
             }
             Action::SetCamTune(t) => {

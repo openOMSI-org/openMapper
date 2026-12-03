@@ -8,7 +8,7 @@
 use glam::{DVec2, DVec3, Mat4, Vec3, Vec4};
 use serde::{Deserialize, Serialize};
 
-/// How fast and how sensitive the camera is (View > Controls > Camera). Every number is a
+/// How fast and how sensitive the camera is (Help > Controls > Camera). Every number is a
 /// multiplier of the built-in behaviour (1 = as it was) except where a unit is said.
 #[derive(Debug, Clone, Copy, PartialEq, Serialize, Deserialize)]
 #[serde(default)]

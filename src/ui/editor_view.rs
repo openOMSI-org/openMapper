@@ -152,6 +152,9 @@ pub(super) fn menu_bar(root: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, c
                     actions.push(Action::Multiplayer);
                 }
                 ui.separator();
+                if menu_item(ui, Icon::Settings, tr("Settings…", "Настройки…"), &key(Cmd::Settings), true) {
+                    st.help_open = true;
+                }
                 if menu_item(ui, Icon::Close, tr("Close map", "Закрыть карту"), "", true) {
                     actions.push(Action::Close);
                 }
@@ -445,6 +448,10 @@ pub(super) fn menu_bar(root: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, c
             ui.menu_button(tr("Help", "Справка"), |ui| {
                 if menu_item(ui, Icon::School, tr("Getting started", "С чего начать"), "", true) {
                     actions.push(Action::Guide);
+                }
+                if menu_item(ui, Icon::Keyboard, tr("Controls", "Управление"), "", true) {
+                    st.help_open = true;
+                    st.settings_tab = 3;
                 }
                 if menu_item(ui, Icon::Update, tr("Updates…", "Обновления…"), "", true) {
                     actions.push(Action::Updates);
