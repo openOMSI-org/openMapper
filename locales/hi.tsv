@@ -3404,3 +3404,12 @@ No lines yet: New line below makes one.	अभी कोई लाइन नह�
 No stops yet: Pick stops on the map, or Add stop… below.	अभी कोई स्टॉप नहीं: «मैप पर चुनें», या नीचे «स्टॉप जोड़ें…»।
 No routes yet: select a signal in the view, then New route for the selected signal.	अभी कोई रूट नहीं: दृश्य में एक सिग्नल चुनें, फिर «चुने सिग्नल के लिए नया रूट»।
 No versions yet: one is kept every time the map is saved.	अभी कोई संस्करण नहीं: हर बार मानचित्र सहेजने पर एक रखा जाता है।
+Click a tile first (Shift+click adds more)	पहले एक टाइल पर क्लिक करें (Shift+क्लिक और जोड़ता है)
+Export tiles as OBJ	टाइलें OBJ के रूप में एक्सपोर्ट करें
+nothing there has a model to export	वहाँ एक्सपोर्ट करने के लिए कोई मॉडल नहीं है
+still loading, left out	अभी लोड हो रहे हैं, छोड़ दिए गए
+Tiles chosen:	चुनी हुई टाइलें:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+क्लिक एक और जोड़ता है। राइट-क्लिक टाइल को नक्शे से हटाता है।
+Export objects and splines as OBJ…	ऑब्जेक्ट और स्पलाइन OBJ के रूप में एक्सपोर्ट करें…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	एक टाइल पर क्लिक करें, Shift+क्लिक से और जुड़ती हैं। उन टाइलों की हर वस्तु, सड़क और वस्तुओं की पंक्ति एक OBJ में लिखी जाती है, Blender के लिए।
+Chosen:	चुनी हुई:

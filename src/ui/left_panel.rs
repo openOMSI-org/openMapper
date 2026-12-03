@@ -80,6 +80,13 @@ fn tool_body(
                 let added = ed.grow_map();
                 ed.toast(format!("{} {added}", tr("Tiles added:", "Тайлов добавлено:")));
             }
+            let marked = ed.tile_marks.len();
+            if ui.button(icons::labelled(Icon::UploadFile, tr("Export objects and splines as OBJ…", "Экспорт объектов и сплайнов в OBJ…"))).on_hover_text(tr("Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.", "Клик по тайлу, Shift+клик добавляет ещё. Все объекты, дороги и ряды объектов этих тайлов пишутся в один OBJ для Blender.")).clicked() {
+                actions.push(Action::ExportTiles);
+            }
+            if marked > 0 {
+                ui.label(RichText::new(format!("{} {marked}", tr("Chosen:", "Выбрано:"))).small().color(pal().text_dim));
+            }
             water_panel(ui, ed);
             crate::ui_geo::tiles_panel(ui, &mut st.geo);
         }

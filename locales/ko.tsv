@@ -3404,3 +3404,12 @@ No lines yet: New line below makes one.	아직 노선이 없습니다. 아래의
 No stops yet: Pick stops on the map, or Add stop… below.	아직 정류장이 없습니다. 맵에서 선택, 또는 아래의 정류장 추가…를 쓰세요.
 No routes yet: select a signal in the view, then New route for the selected signal.	아직 경로가 없습니다. 보기에서 신호를 고른 다음 선택한 신호용 새 경로을(를) 누르세요.
 No versions yet: one is kept every time the map is saved.	아직 버전이 없습니다. 지도를 저장할 때마다 하나씩 보관됩니다.
+Click a tile first (Shift+click adds more)	먼저 타일을 클릭하세요 (Shift+클릭으로 더 추가)
+Export tiles as OBJ	타일을 OBJ로 내보내기
+nothing there has a model to export	내보낼 모델이 없습니다
+still loading, left out	아직 불러오는 중이라 빠짐
+Tiles chosen:	선택한 타일:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+클릭으로 하나 더 추가합니다. 오른쪽 클릭하면 타일이 지도에서 제거됩니다.
+Export objects and splines as OBJ…	오브젝트와 스플라인을 OBJ로 내보내기…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	타일을 클릭하고 Shift+클릭으로 더 추가합니다. 그 타일의 오브젝트, 도로, 늘어선 오브젝트를 Blender용 OBJ 하나로 씁니다.
+Chosen:	선택:

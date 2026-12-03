@@ -5,12 +5,23 @@ use super::*;
 impl Editor {
     // ---------------------------------------------------------------- tiles
 
-    pub(super) fn tile_click(&mut self) {
+    pub(super) fn tile_click(&mut self, shift: bool) {
         let Some(k) = self.hover_tile else { return };
         let Some(doc) = self.doc.as_mut() else { return };
         if doc.tiles.contains_key(&k) {
             self.picked_tile = Some(k);
-            self.toast(tr("Right-click a tile to remove it", "Правый клик по тайлу: удалить его"));
+            if shift {
+                if let Some(i) = self.tile_marks.iter().position(|t| *t == k) {
+                    self.tile_marks.remove(i);
+                } else {
+                    self.tile_marks.push(k);
+                }
+            } else {
+                self.tile_marks.clear();
+                self.tile_marks.push(k);
+            }
+            let n = self.tile_marks.len();
+            self.toast(format!("{} {n}. {}", tr("Tiles chosen:", "Тайлов выбрано:"), tr("Shift+click adds another. Right-click removes a tile from the map.", "Shift+клик добавляет ещё. Правый клик удаляет тайл с карты.")));
             return;
         }
         let near = doc.tiles.is_empty() || [(-1, 0), (1, 0), (0, -1), (0, 1)].iter().any(|(dx, dy)| doc.tiles.contains_key(&(k.0 + dx, k.1 + dy)));
@@ -170,6 +181,10 @@ impl Editor {
         }
         self.history.touch_global(doc);
         doc.remove_tile(k);
+        self.tile_marks.retain(|t| *t != k);
+        if self.picked_tile == Some(k) {
+            self.picked_tile = None;
+        }
         self.history.commit();
         if self.selection().iter().any(|s| matches!(s, Sel::Object(t, _) | Sel::Spline(t, _) | Sel::Attached(t, _) if *t == k)) {
             self.select(None);

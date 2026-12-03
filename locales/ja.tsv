@@ -3404,3 +3404,12 @@ No lines yet: New line below makes one.	系統はまだありません。下の�
 No stops yet: Pick stops on the map, or Add stop… below.	停留所はまだありません。「マップで選択」か、下の「停留所を追加…」を使います。
 No routes yet: select a signal in the view, then New route for the selected signal.	経路はまだありません。ビューで信号を選び、「選択した信号の新しい経路」を押します。
 No versions yet: one is kept every time the map is saved.	バージョンはまだありません。地図を保存するたびに1つ残ります。
+Click a tile first (Shift+click adds more)	先にタイルをクリックしてください（Shift+クリックで追加）
+Export tiles as OBJ	タイルを OBJ としてエクスポート
+nothing there has a model to export	書き出せるモデルがありません
+still loading, left out	まだ読み込み中のため除外
+Tiles chosen:	選んだタイル:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+クリックでもう一つ追加します。右クリックでタイルを地図から削除します。
+Export objects and splines as OBJ…	オブジェクトとスプラインを OBJ としてエクスポート…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	タイルをクリックし、Shift+クリックで追加します。そのタイルのオブジェクト、道路、並んだオブジェクトを Blender 用の一つの OBJ に書き出します。
+Chosen:	選択:

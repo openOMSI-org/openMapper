@@ -5353,6 +5353,43 @@ fn what_a_big_selection_costs() {
 }
 
 #[test]
+fn vertex_and_edge_snap_hit_a_spline_profile() {
+    let mut doc = flat_map(1);
+    add_spline(&mut doc, (0, 0), 7, 100.0, 100.0, 0.0, 40.0, 0, 0);
+    let mut ed = Editor::default();
+    ed.open(doc);
+    let mut assets = Assets::new(std::env::temp_dir().join("openmapper-no-omsi"), std::env::temp_dir().join("openmapper-no-content"));
+    let model = crate::assets::SplineModel {
+        def: omsi_scenery::Spline {
+            profiles: vec![omsi_scenery::SplineProfile {
+                points: vec![
+                    omsi_scenery::SplineProfilePoint { x: -2.0, z: 0.0, ..Default::default() },
+                    omsi_scenery::SplineProfilePoint { x: 2.0, z: 1.0, ..Default::default() },
+                ],
+                ..Default::default()
+            }],
+            ..Default::default()
+        },
+        materials: Vec::new(),
+        half_width: 2.0,
+    };
+    assets.splines.insert("splines/road.sli".into(), crate::assets::Slot::Ready(std::sync::Arc::new(model)));
+    // heading 0 runs north: the right profile point at 20 m is (102, 120, 1)
+    let vertex = DVec3::new(102.0, 120.0, 1.0);
+    let eye = vertex + DVec3::new(0.15, 0.0, 30.0);
+    let dir = (vertex - eye).normalize();
+    let hit = ed.vertex_at_ray(&mut assets, eye, dir, None, Some(DVec3::ZERO)).expect("a spline vertex");
+    assert!((hit - vertex).length() < 0.4, "snaps to the profile vertex, got {hit}");
+    // midway between stations the aim meets the edge, not only a vertex
+    let on_edge = DVec3::new(102.0, 115.0, 1.0);
+    let eye = on_edge + DVec3::new(0.0, 0.0, 25.0);
+    let dir = (on_edge - eye).normalize();
+    let (edge, at) = ed.edge_at_ray(&mut assets, eye, dir, None, true).expect("a spline edge");
+    assert!((at - on_edge).length() < 0.4, "the hit lies on the edge, got {at}");
+    assert!((edge[0].x - 102.0).abs() < 0.05 && (edge[1].x - 102.0).abs() < 0.05, "the edge is the profile's, got {edge:?}");
+}
+
+#[test]
 fn test_vertex_to_vertex_snap() {
     let mut doc = flat_map(1);
     add_object(&mut doc, (0, 0), 1, 100.0, 100.0);

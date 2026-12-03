@@ -114,6 +114,8 @@ pub enum Action {
     PbrForSpline(String),
     /// The selected roads' lanes made into AI paths of their own.
     DetachLanes,
+    /// Objects and splines of the tiles chosen with the Tiles tool, written as one OBJ.
+    ExportTiles,
     /// The Logic tool's AI paths drawn as rail lanes, from the openMapper spline made for it.
     RailPathType,
     /// The relief of the whole map taken away, roads and paths laid on the flat ground.

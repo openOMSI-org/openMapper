@@ -1204,9 +1204,10 @@ impl GeoUi {
 
     // -------------------------------------------------------------- the overlay
 
-    /// The edge of each held tile's texture, worked out again only when the camera has moved
-    /// half a tile's width or another number of tiles is held, so a still view (or one moving
-    /// inside a tile) puts nothing up again.
+/// The edge of each held tile's texture, worked out again only when the camera has moved
+/// half a tile's width or another number of tiles is held, so a still view (or one turning
+/// in place, or one moving inside a tile) puts nothing up again. `at` is where the camera
+/// stands, not the point it looks at.
     fn sides_for(&mut self, held: &[TileKey], at: DVec2) -> HashMap<TileKey, u32> {
         if let Some((sides, from, was)) = &self.sides {
             if *was == held.len() && (*from - at).length() < ts() * 0.5 && held.iter().all(|k| sides.contains_key(k)) {
@@ -1245,8 +1246,10 @@ impl GeoUi {
     }
 
     /// Keep the renderer's pictures and their opacity as the map's settings say. `at` is where
-    /// the camera looks: with `photos_near` set, only the photos of the tiles round it are
-    /// held (a map's own aerial photos are hundreds of megabytes).
+    /// the camera stands: with `photos_near` set, only the photos of the tiles round it are
+    /// held (a map's own aerial photos are hundreds of megabytes). A photo already on the
+    /// graphics card is left there when the camera moves; it is read again only when its file
+    /// changes, or when it has to be larger than the copy already held.
     pub fn feed(&mut self, imagery: &mut Imagery, gpu: &crate::gpu::Gpu, ed: &Editor, at: DVec2) {
         let Some(dir) = self.dir.clone() else { return };
         let Some(doc) = &ed.doc else { return };
@@ -1310,7 +1313,11 @@ impl GeoUi {
             }
             let want = self.picture_cached(&dir, *k);
             if let (Some(m), true) = (self.memory.get(k), t.own.is_none()) {
-                // (held in memory only: put up once)
+                // (held in memory only: put up once, and again only to grow it)
+                let max = match self.shown.get(k) {
+                    Some((old, _, had)) if old.as_os_str().is_empty() => (*had).max(max),
+                    _ => max,
+                };
                 let now = (PathBuf::new(), None, max);
                 if self.shown.get(k) != Some(&now) {
                     self.shown.insert(*k, now);
@@ -1321,6 +1328,13 @@ impl GeoUi {
             } else {
                 match want {
                     Some((p, time)) => {
+                        // (a move changes which tile is drawn large: one already up stays, and
+                        // grows only when the new edge is larger, so panning does not read
+                        // every photo off the disk again)
+                        let max = match self.shown.get(k) {
+                            Some((old_p, old_t, had)) if old_p == &p && *old_t == time => (*had).max(max),
+                            _ => max,
+                        };
                         let now = (p, time, max);
                         if self.shown.get(k) != Some(&now) && !self.loading.contains(k) {
                             let p = now.0.clone();

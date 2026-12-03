@@ -500,6 +500,18 @@ impl Editor {
             }
             Tool::Tiles => {
                 x.highlight_tile = self.hover_tile;
+                let ts = tile_size();
+                for k in &self.tile_marks {
+                    if !doc.tiles.contains_key(k) {
+                        continue;
+                    }
+                    let o = tile_origin(*k);
+                    let h = doc.ground(o + DVec2::splat(ts * 0.5)) + 0.5;
+                    let pts = [DVec3::new(o.x, o.y, h), DVec3::new(o.x + ts, o.y, h), DVec3::new(o.x + ts, o.y + ts, h), DVec3::new(o.x, o.y + ts, h)];
+                    for i in 0..4 {
+                        line(&mut x.overlay, cam, pts[i], pts[(i + 1) % 4], w * 2.5, [0.35, 0.8, 1.0, 1.0]);
+                    }
+                }
                 if let Some(k) = self.hover_tile {
                     if !doc.tiles.contains_key(&k) {
                         let o = tile_origin(k);

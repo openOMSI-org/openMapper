@@ -1302,6 +1302,11 @@ impl App {
                 }
             }
             Action::Mesh(a) => self.mesh_action(a),
+            Action::ExportTiles => {
+                if let Err(e) = self.export_tiles() {
+                    self.ed.error(e.to_string());
+                }
+            },
             Action::Import => {
                 let files = rfd::FileDialog::new().add_filter(tr("Mods, models and pictures", "Моды, модели и картинки"), &["zip", "obj", "gltf", "glb", "fbx", "x", "o3d", "sco", "sli", "png", "jpg", "jpeg", "webp", "bmp", "tga", "tif"]).set_title(tr("Import assets", "Импорт ассетов")).pick_files();
                 if let Some(f) = files {

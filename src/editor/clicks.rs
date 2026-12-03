@@ -257,7 +257,7 @@ impl Editor {
             Tool::Objects => {
                 self.place_object(lib, shift);
             }
-            Tool::Tiles => self.tile_click(),
+            Tool::Tiles => self.tile_click(shift),
             Tool::Logic => {}
         }
     }

@@ -389,7 +389,7 @@ pub(crate) fn attach_hint(n: usize) -> &'static str {
 pub enum VertexSnapStage {
     /// Select a reference vertex on the selected object.
     PickSource,
-    /// Select a target vertex on another object or road end to snap to.
+    /// Select a target vertex on another object, or on a spline's profile, to snap to.
     PickTarget { source: DVec3 },
     /// Select a second reference vertex on the selected object to align rotation.
     PickSource2 { anchor: DVec3 },
@@ -410,7 +410,7 @@ pub struct VertexSnap {
 pub enum EdgeSnapStage {
     /// Select a reference edge on the selected object.
     PickSource,
-    /// Select a target edge or road segment to align to.
+    /// Select a target edge, on an object or along a spline's profile, to align to.
     PickTarget { source: [DVec3; 2] },
 }
 
@@ -751,6 +751,8 @@ pub struct Editor {
     hover_tile: Option<TileKey>,
     /// The tile clicked last with the Tiles tool (its overlay shown in the panel).
     pub picked_tile: Option<TileKey>,
+    /// Tiles chosen for export (click one, Shift+click adds or takes one away).
+    pub tile_marks: Vec<TileKey>,
     drag: Drag,
     /// The selection taken hold of by G (Blender's grab): it follows the pointer until Enter,
     /// a click, or Esc.
@@ -965,6 +967,7 @@ impl Default for Editor {
             junction_search: String::new(),
             hover_tile: None,
             picked_tile: None,
+            tile_marks: Vec::new(),
             drag: Drag::None,
             grab: None,
             rot: None,
@@ -1321,6 +1324,79 @@ fn ray_near_piece(o: DVec3, d: DVec3, a: DVec3, b: DVec3) -> Option<(f64, f64)> 
     let lat = (rel - d * along).length();
     let cross = if d.z.abs() > 0.1 { rel.z / d.z } else { along };
     Some((lat, cross))
+}
+
+/// How well a point sits on a ray: smaller is closer to the aim. None when it is behind the
+/// eye, too far, off to the side, or hidden under the ground the ray already met.
+fn ray_point_score(o: DVec3, dir: DVec3, p: DVec3, max_dist: f64, ground: Option<DVec3>) -> Option<f64> {
+    let to = p - o;
+    let t = to.dot(dir);
+    if t <= 0.1 || t > max_dist {
+        return None;
+    }
+    if let Some(g) = ground {
+        if t > (g - o).length() + 3.0 && p.z < g.z - 0.5 {
+            return None;
+        }
+    }
+    let ang = (to - dir * t).length() / t;
+    if ang >= 0.045 {
+        return None;
+    }
+    Some(ang + (t / 100.0) * 0.015)
+}
+
+/// A spline passes near the ray (a few samples of its line), so its profile is worth walking.
+fn spline_near_ray(curve: &omsi_geometry::SplineCurve, length: f64, o: DVec3, dir: DVec3, max_dist: f64) -> bool {
+    if length <= 1e-3 {
+        return false;
+    }
+    (0..=4).any(|i| {
+        let p = curve.point_at(length * i as f64 / 4.0);
+        let to = p - o;
+        let t = to.dot(dir);
+        t > -30.0 && t < max_dist + 40.0 && (to - dir * t.max(0.0)).length() < 80.0
+    })
+}
+
+/// One drawn ribbon of a spline, station by station, each station the profile points there.
+/// The centre line is always one ribbon. A type with no profile also gets its two edges.
+fn spline_profiles(sp: &MapSpline, origin: DVec2, model: Option<&crate::assets::SplineModel>) -> Vec<Vec<Vec<DVec3>>> {
+    if sp.length <= 1e-3 {
+        return Vec::new();
+    }
+    let mut curve = omsi_geometry::SplineCurve::from_map(sp, origin);
+    let mirror = if sp.mirror { -1.0 } else { 1.0 };
+    let mut ribs: Vec<Vec<(f64, f64)>> = Vec::new();
+    let n = if let Some(m) = model {
+        curve = curve.with_sli(&m.def);
+        for p in m.def.profiles.iter().filter(|p| p.points.len() >= 2) {
+            ribs.push(p.points.iter().map(|q| (q.x as f64 * mirror, q.z as f64)).collect());
+        }
+        omsi_geometry::spline_station_count(&m.def, &curve).clamp(1, 48)
+    } else {
+        (sp.length / 8.0).ceil().clamp(1.0, 48.0) as usize
+    };
+    if ribs.is_empty() {
+        if let Some(m) = model {
+            let (x0, x1, _, _) = m.surface_span();
+            let (x0, x1) = if sp.mirror { (-(x1 as f64), -(x0 as f64)) } else { (x0 as f64, x1 as f64) };
+            if (x1 - x0).abs() > 0.05 {
+                ribs.push(vec![(x0, 0.0), (x1, 0.0)]);
+            }
+        }
+    }
+    ribs.push(vec![(0.0, 0.0)]);
+    ribs.into_iter()
+        .map(|rib| {
+            (0..=n)
+                .map(|i| {
+                    let s = curve.length * i as f64 / n as f64;
+                    rib.iter().map(|(x, z)| omsi_geometry::skewed_point(&curve, s, *x, *z).0).collect()
+                })
+                .collect()
+        })
+        .collect()
 }
 
 fn ray_near_edge(o: DVec3, d: DVec3, a: DVec3, b: DVec3) -> Option<(f64, f64, DVec3)> {

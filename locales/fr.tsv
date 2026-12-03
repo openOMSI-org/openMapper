@@ -3402,3 +3402,12 @@ No lines yet: New line below makes one.	Pas encore de ligne : Nouvelle ligne, ci
 No stops yet: Pick stops on the map, or Add stop… below.	Pas encore d'arrêt : Choisir sur la carte, ou Ajouter un arrêt… ci-dessous.
 No routes yet: select a signal in the view, then New route for the selected signal.	Pas encore d'itinéraire : sélectionnez un signal dans la vue, puis Nouvel itinéraire pour le signal sélectionné.
 No versions yet: one is kept every time the map is saved.	Pas encore de version : une est gardée à chaque enregistrement de la carte.
+Click a tile first (Shift+click adds more)	Cliquez d'abord sur une tuile (Maj+clic en ajoute)
+Export tiles as OBJ	Exporter les tuiles en OBJ
+nothing there has a model to export	rien ici n'a de modèle à exporter
+still loading, left out	encore en cours de chargement, omis
+Tiles chosen:	Tuiles choisies :
+Shift+click adds another. Right-click removes a tile from the map.	Maj+clic en ajoute une autre. Un clic droit retire une tuile de la carte.
+Export objects and splines as OBJ…	Exporter les objets et les splines en OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Cliquez une tuile, Maj+clic pour en ajouter. Écrit chaque objet, route et rangée d'objets de ces tuiles dans un OBJ pour Blender.
+Chosen:	Choisies :

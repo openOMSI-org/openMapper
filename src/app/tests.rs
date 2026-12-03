@@ -1,5 +1,29 @@
 use super::*;
 
+/// Turning the view swings the point looked at and leaves the eye. The tiles stay round
+/// the eye: the ones under the camera must not drop because the aim moved.
+#[test]
+fn turning_the_view_keeps_the_tiles_under_the_camera() {
+    let doc = crate::selection::tests::flat_map(12);
+    let mut cam = Camera::default();
+    // looking steeply down: the eye stands on tile (2, 0), the point looked at is there too
+    cam.jump_to(DVec3::new(750.0, 150.0, 0.0), 80.0);
+    cam.pitch = 75.0;
+    cam.yaw = 15.0;
+    cam.snap();
+    let eye_tile = crate::doc::tile_of(cam.wanted_eye().truncate());
+    assert_eq!(eye_tile, (2, 0), "the camera stands on tile (2, 0)");
+    let mut at = None;
+    let first = stream_window(&doc, true, 4, &mut at, &cam, None).expect("a window");
+    let set = first.0.expect("streaming a large map");
+    assert!(set.contains(&eye_tile), "the tile under the camera is loaded: {eye_tile:?} not in {set:?}");
+    for _ in 0..40 {
+        cam.look_pixels(30.0, -8.0);
+    }
+    assert_eq!(crate::doc::tile_of(cam.wanted_eye().truncate()), eye_tile, "turning leaves the camera where it stands");
+    assert!(stream_window(&doc, true, 4, &mut at, &cam, Some(first.1)).is_none(), "turning does not load another window");
+}
+
 /// A green end gathered on the map is handed to the paths in the object's frame: where it
 /// is and the way it runs both turned back. Taken as it stands (the map's frame), a joint
 /// is millions of metres from the paths, and the join made from it lands out there.

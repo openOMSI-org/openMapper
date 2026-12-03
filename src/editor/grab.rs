@@ -1060,26 +1060,23 @@ impl Editor {
                     }
                 }
 
-                // Spline endpoints and road vertices
+                // Spline profile vertices (and the centre line), not only the two ends.
                 for (k, t) in doc.tiles.iter() {
                     for sp in t.tile.splines.iter().filter(|s| !s.deleted) {
-                        let curve = omsi_geometry::SplineCurve::from_map(sp, tile_origin(*k));
-                        for pt in [curve.point_at(0.0), curve.end_point()] {
-                            let to_v = pt - o;
-                            let t = to_v.dot(dir);
-                            if t <= 0.1 || t > max_dist {
-                                continue;
-                            }
-                            if is_occluded(pt, t) {
-                                continue;
-                            }
-                            let dist = (to_v - dir * t).length();
-                            let ang = dist / t;
-                            if ang < 0.045 {
-                                let score = ang + (t / 100.0) * 0.015;
-                                if score < best_score {
-                                    best_score = score;
-                                    best_pt = Some(pt);
+                        let origin = tile_origin(*k);
+                        let curve = omsi_geometry::SplineCurve::from_map(sp, origin);
+                        if !spline_near_ray(&curve, sp.length, o, dir, max_dist) {
+                            continue;
+                        }
+                        let model = assets.spline(&sp.file);
+                        for profile in spline_profiles(sp, origin, model.as_deref()) {
+                            for station in profile {
+                                for pt in station {
+                                    let Some(score) = ray_point_score(o, dir, pt, max_dist, g) else { continue };
+                                    if score < best_score {
+                                        best_score = score;
+                                        best_pt = Some(pt);
+                                    }
                                 }
                             }
                         }
@@ -1358,85 +1355,43 @@ impl Editor {
                 }
             }
 
-            // 2. Road splines (centerline and curb edges)
-            for (k, t) in doc.tiles.iter() {
-                for sp in t.tile.splines.iter().filter(|s| !s.deleted) {
-                    let curve = omsi_geometry::SplineCurve::from_map(sp, tile_origin(*k));
-                    let step = 8.0f64;
-                    let n = (sp.length / step).ceil().max(1.0) as usize;
-                    let (sx0, sx1) = assets.spline(&sp.file).map(|m| {
-                        let (x0, x1, _, _) = m.surface_span();
-                        if sp.mirror { (-(x1 as f64), -(x0 as f64)) } else { (x0 as f64, x1 as f64) }
-                    }).unwrap_or((0.0, 0.0));
-                    let has_width = (sx1 - sx0).abs() > 0.05;
-
-                    for i in 0..n {
-                        let s0 = sp.length * i as f64 / n as f64;
-                        let s1 = sp.length * (i + 1) as f64 / n as f64;
-                        let p0 = curve.point_at(s0);
-                        let p1 = curve.point_at(s1);
-
-                        // Centerline segment
-                        if let Some((lat, along, p)) = ray_near_edge(o, dir, p0, p1) {
-                            if along > 0.1 && along <= max_dist {
-                                if let Some(gd) = ground_dist {
-                                    if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
-                                        continue;
-                                    }
-                                }
-                                let ang = lat / along;
-                                if ang <= 0.045 {
-                                    let score = ang + (along / 100.0) * 0.015;
-                                    if score < best_score {
-                                        best_score = score;
-                                        best_edge = Some(([p0, p1], p));
-                                    }
-                                }
+            // 2. Spline edges: each profile's outline, along the spline and across it.
+            for (k, tile) in doc.tiles.iter() {
+                for sp in tile.tile.splines.iter().filter(|s| !s.deleted) {
+                    let origin = tile_origin(*k);
+                    let curve = omsi_geometry::SplineCurve::from_map(sp, origin);
+                    if !spline_near_ray(&curve, sp.length, o, dir, max_dist) {
+                        continue;
+                    }
+                    let model = assets.spline(&sp.file);
+                    let consider = |a: DVec3, b: DVec3, best_score: &mut f64, best_edge: &mut Option<([DVec3; 2], DVec3)>| {
+                        let Some((lat, along, p)) = ray_near_edge(o, dir, a, b) else { return };
+                        if along <= 0.1 || along > max_dist {
+                            return;
+                        }
+                        if let Some(gd) = ground_dist {
+                            if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
+                                return;
                             }
                         }
-
-                        if has_width {
-                            let h0 = curve.heading_at(s0).to_radians();
-                            let h1 = curve.heading_at(s1).to_radians();
-                            let r0 = DVec3::new(h0.cos(), -h0.sin(), 0.0);
-                            let r1 = DVec3::new(h1.cos(), -h1.sin(), 0.0);
-                            let left_0 = p0 + r0 * sx0;
-                            let left_1 = p1 + r1 * sx0;
-                            let right_0 = p0 + r0 * sx1;
-                            let right_1 = p1 + r1 * sx1;
-
-                            if let Some((lat, along, p)) = ray_near_edge(o, dir, left_0, left_1) {
-                                if along > 0.1 && along <= max_dist {
-                                    if let Some(gd) = ground_dist {
-                                        if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
-                                            continue;
-                                        }
-                                    }
-                                    let ang = lat / along;
-                                    if ang <= 0.045 {
-                                        let score = ang + (along / 100.0) * 0.015;
-                                        if score < best_score {
-                                            best_score = score;
-                                            best_edge = Some(([left_0, left_1], p));
-                                        }
-                                    }
-                                }
+                        let ang = lat / along;
+                        if ang > 0.045 {
+                            return;
+                        }
+                        let score = ang + (along / 100.0) * 0.015;
+                        if score < *best_score {
+                            *best_score = score;
+                            *best_edge = Some(([a, b], p));
+                        }
+                    };
+                    for profile in spline_profiles(sp, origin, model.as_deref()) {
+                        for (i, station) in profile.iter().enumerate() {
+                            for w in station.windows(2) {
+                                consider(w[0], w[1], &mut best_score, &mut best_edge);
                             }
-                            if let Some((lat, along, p)) = ray_near_edge(o, dir, right_0, right_1) {
-                                if along > 0.1 && along <= max_dist {
-                                    if let Some(gd) = ground_dist {
-                                        if along > gd + 3.0 && p.z < g.unwrap().z - 0.5 {
-                                            continue;
-                                        }
-                                    }
-                                    let ang = lat / along;
-                                    if ang <= 0.045 {
-                                        let score = ang + (along / 100.0) * 0.015;
-                                        if score < best_score {
-                                            best_score = score;
-                                            best_edge = Some(([right_0, right_1], p));
-                                        }
-                                    }
+                            if let Some(next) = profile.get(i + 1) {
+                                for (a, b) in station.iter().zip(next.iter()) {
+                                    consider(*a, *b, &mut best_score, &mut best_edge);
                                 }
                             }
                         }

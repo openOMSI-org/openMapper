@@ -3402,3 +3402,12 @@ No lines yet: New line below makes one.	Ліній поки немає: «Нов
 No stops yet: Pick stops on the map, or Add stop… below.	Зупинок поки немає: «Вибрати на карті» або «Додати…» нижче.
 No routes yet: select a signal in the view, then New route for the selected signal.	Маршрутів поки немає: виділіть сигнал у вікні вигляду, потім «Новий маршрут для вибраного сигналу».
 No versions yet: one is kept every time the map is saved.	Версій поки немає: версія зберігається щоразу, коли карту збережено.
+Click a tile first (Shift+click adds more)	Спершу клацніть тайл (Shift+клац додає ще)
+Export tiles as OBJ	Експорт тайлів в OBJ
+nothing there has a model to export	там немає моделі для експорту
+still loading, left out	ще завантажуються, пропущені
+Tiles chosen:	Тайлів вибрано:
+Shift+click adds another. Right-click removes a tile from the map.	Shift+клац додає ще один. Правий клац прибирає тайл з карти.
+Export objects and splines as OBJ…	Експорт об'єктів і сплайнів в OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Клацніть тайл, Shift+клац додає ще. Усі об'єкти, дороги й ряди об'єктів цих тайлів записуються в один OBJ для Blender.
+Chosen:	Вибрано:

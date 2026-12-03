@@ -3400,3 +3400,12 @@ No lines yet: New line below makes one.	还没有线路：下方的“新建线�
 No stops yet: Pick stops on the map, or Add stop… below.	还没有站点：“在地图上选取站点”，或下方的“添加站点…”。
 No routes yet: select a signal in the view, then New route for the selected signal.	还没有路线：在视图中选中信号，再点“为所选信号新建路线”。
 No versions yet: one is kept every time the map is saved.	还没有版本：每次保存地图都会保留一个版本。
+Click a tile first (Shift+click adds more)	请先点选一个图块（按住 Shift 再点可多选）
+Export tiles as OBJ	将图块导出为 OBJ
+nothing there has a model to export	这里没有可导出的模型
+still loading, left out	仍在加载，已略过
+Tiles chosen:	已选图块：
+Shift+click adds another. Right-click removes a tile from the map.	按住 Shift 再点可再加一个。右键点击可从地图移除图块。
+Export objects and splines as OBJ…	将对象与样条导出为 OBJ…
+Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	点选一个图块，按住 Shift 再点可多选。把这些图块上的每个对象、道路和沿路对象列写入一个 OBJ，供 Blender 使用。
+Chosen:	已选：
