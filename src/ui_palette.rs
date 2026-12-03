@@ -103,7 +103,7 @@ fn listed() -> Vec<Command> {
         cmd!(Icon::Select, "Select", "Выбор", "tool move инструмент", "1", |_, ed, _| ed.set_tool(Tool::Select)),
         cmd!(Icon::Road, "Roads", "Дороги", "tool draw street track rail spline инструмент рисовать улица рельсы сплайн", "2", |_, ed, _| ed.set_tool(Tool::Roads)),
         cmd!(Icon::Objects, "Objects", "Объекты", "tool place building house инструмент поставить здание дом", "3", |_, ed, _| ed.set_tool(Tool::Objects)),
-        cmd!(Icon::Sensors, "Game logic", "Игровая логика", "tool инструмент", "4", |_, ed, _| ed.set_tool(Tool::Logic)),
+        cmd!(Icon::Sensors, "Game logic", "Служебное", "tool инструмент игровая логика", "4", |_, ed, _| ed.set_tool(Tool::Logic)),
         cmd!(Icon::Terrain, "Terrain", "Рельеф", "tool raise lower smooth flatten hill инструмент поднять опустить сгладить холм", "5", |_, ed, _| ed.set_tool(Tool::Terrain)),
         cmd!(Icon::Paint, "Paint", "Покраска", "tool ground texture инструмент текстура земли", "6", |_, ed, _| ed.set_tool(Tool::Paint)),
         cmd!(Icon::Tiles, "Tiles", "Тайлы", "tool add remove grow инструмент добавить удалить", "7", |_, ed, _| ed.set_tool(Tool::Tiles)),
