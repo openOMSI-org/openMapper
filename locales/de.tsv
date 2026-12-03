@@ -3283,3 +3283,96 @@ Fork length	Länge der Gabelung
 From the road's end to where the branches start; auto: a taper of 1 in 4	Vom Straßenende bis zum Beginn der Äste; auto: ein Übergang von 1 zu 4
 Slip road of the chosen road type	Ausfahrt im gewählten Straßentyp
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Die Ausfahrt hat den im Straßen-Werkzeug gewählten Typ (eine schmalere Einbahn-Rampe); aus: den der Straße
+History and branches…	Verlauf und Zweige…
+days ago	Tage her
+(no message)	(keine Beschreibung)
+someone	jemand
+Changes made outside openMapper	Änderungen außerhalb von openMapper
+The map when its history began	Die Karte zu Beginn ihres Verlaufs
+Could not keep the version in the map's history	Die Version konnte nicht im Verlauf der Karte gespeichert werden
+History and branches	Verlauf und Zweige
+The map's history begins once it is saved into its own folder.	Der Verlauf der Karte beginnt, sobald sie in einem eigenen Ordner gespeichert ist.
+What this version is	Was diese Version ist
+Keep a version	Version speichern
+The map as saved, kept in its history with this message	Die Karte wie gespeichert, mit dieser Beschreibung im Verlauf abgelegt
+Version	Version
+Open a proposal…	Vorschlag öffnen…
+Branch:	Zweig:
+Switch to it	Zu ihm wechseln
+The map's files become this branch's; the map is read again	Die Dateien der Karte werden die dieses Zweigs; die Karte wird neu gelesen
+On branch	Auf Zweig
+Could not switch	Wechsel nicht möglich
+Merge into the current one	In den aktuellen einfließen lassen
+The map has unsaved changes: save it before switching or merging.	Die Karte hat ungespeicherte Änderungen: vor dem Wechseln oder Zusammenführen speichern.
+branch name	Zweigname
+New branch	Neuer Zweig
+From the version selected (or the last one); the map stays on its branch	Von der gewählten Version (oder der letzten); die Karte bleibt auf ihrem Zweig
+The branch chosen above gets this name	Der oben gewählte Zweig erhält diesen Namen
+The branch goes; versions other branches lead to stay	Der Zweig wird gelöscht; Versionen, zu denen andere Zweige führen, bleiben
+Send as a proposal…	Als Vorschlag senden…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Was der oben gewählte Zweig geändert hat, als eine Datei zum Senden (seit der gewählten Version oder seit er vom aktuellen Zweig abzweigte)
+No versions yet.	Noch keine Versionen.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Auf eine Version klicken, um ihre Änderungen zu sehen; Strg+Klick auf eine zweite, um beide zu vergleichen.
+Keep the message	Beschreibung behalten
+Edit the message	Beschreibung bearbeiten
+Restore this version	Diese Version wiederherstellen
+The map as it was then, kept as a new version: nothing after it is lost	Die Karte, wie sie damals war, als neue Version abgelegt: nichts danach geht verloren
+The map is back as it was in that version	Die Karte ist wieder so wie in dieser Version
+Could not restore	Wiederherstellen nicht möglich
+Open as a new branch	Als neuen Zweig öffnen
+A new branch from this version (named in the field above), and the map switched to it	Ein neuer Zweig ab dieser Version (Name im Feld oben), und die Karte wechselt darauf
+Could not open it as a branch	Konnte nicht als Zweig geöffnet werden
+Compare with the map as saved	Mit der gespeicherten Karte vergleichen
+Mark the changes on the map	Änderungen auf der Karte markieren
+Nothing changed.	Nichts geändert.
+added	hinzugefügt
+removed	entfernt
+moved	verschoben
+changed	geändert
+tiles with ground changes	Kacheln mit geändertem Boden
+terrain, painting or water	Gelände, Bemalung oder Wasser
+row of objects	Objektreihe
+Who changed it?	Wer hat es geändert?
+not in the history	nicht im Verlauf
+Added:	Hinzugefügt:
+Last changed:	Zuletzt geändert:
+Nothing to merge: the current branch has it all	Nichts zusammenzuführen: der aktuelle Zweig hat bereits alles
+Could not merge	Zusammenführen nicht möglich
+Merge	Zusammenführen
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Angehakt: wird aus dem einfließenden Zweig übernommen. Ein Konflikt (auf beiden Seiten geändert) behält Ihre Änderung, sofern Sie nicht die der anderen wählen.
+Conflicts:	Konflikte:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Neue Objekte und Splines auf beiden Seiten erhielten dieselben IDCodes; die der anderen Seite bekommen neue:
+Take all of theirs	Alles von deren nehmen
+Keep all of mine	Alles von meinem behalten
+mine	meins
+theirs	deren
+The map has unsaved changes: save it before merging.	Die Karte hat ungespeicherte Änderungen: vor dem Zusammenführen speichern.
+Merged	Zusammengeführt
+The branch has no changes to send	Der Zweig hat keine Änderungen zum Senden
+openMapper proposal	openMapper-Vorschlag
+Send a proposal	Vorschlag senden
+Proposal saved:	Vorschlag gespeichert:
+Could not save the proposal	Vorschlag konnte nicht gespeichert werden
+Open a proposal	Vorschlag öffnen
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Diese Karte hatte die Version nie, auf die sich der Vorschlag bezieht: verglichen wird mit den Kopien, die der Vorschlag mitbringt
+Proposal opened as branch	Vorschlag als Zweig geöffnet
+Could not open the proposal	Vorschlag konnte nicht geöffnet werden
+the global settings and the tile list	die globalen Einstellungen und die Kachelliste
+the map's description	die Beschreibung der Karte
+a tile's painting	die Bemalung einer Kachel
+a tile's terrain	das Gelände einer Kachel
+a tile's water	das Wasser einer Kachel
+a tile's objects and splines	die Objekte und Splines einer Kachel
+a depot file	eine Depotdatei
+the traffic and AI	der Verkehr und die KI
+a branch of this name is there already	ein Zweig mit diesem Namen existiert bereits
+The map is on this branch: switch to another first	Die Karte liegt auf diesem Zweig: zuerst zu einem anderen wechseln
+Changes before switching branch	Änderungen vor dem Zweigwechsel
+Changes before restoring a version	Änderungen vor dem Wiederherstellen einer Version
+Restored the version	Version wiederhergestellt
+Changes before merging	Änderungen vor dem Zusammenführen
+No such version	Keine solche Version
+a file of the proposal is damaged	eine Datei des Vorschlags ist beschädigt
+The map has no history yet	Die Karte hat noch keinen Verlauf
+The version the proposal is against (as it had it)	Die Version, auf die sich der Vorschlag bezieht (so wie er sie hatte)
+Proposal	Vorschlag

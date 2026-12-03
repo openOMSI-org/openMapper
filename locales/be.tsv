@@ -3285,3 +3285,96 @@ Fork length	Даўжыня развілкі
 From the road's end to where the branches start; auto: a taper of 1 in 4	Ад канца дарогі да пачатку галін; аўта: пераход 1 да 4
 Slip road of the chosen road type	З'езд выбранага тыпу дарогі
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	З'езд будзе выбранага ў інструменце «Дарогі» тыпу (напрыклад, вузкі аднабаковы); выключана — таго ж тыпу, што дарога
+History and branches…	Гісторыя і галіны…
+days ago	дн. таму
+(no message)	(без апісання)
+someone	хтосьці
+Changes made outside openMapper	Змены, зробленыя па-за openMapper
+The map when its history began	Карта на момант пачатку гісторыі
+Could not keep the version in the map's history	Не атрымалася захаваць версію ў гісторыі карты
+History and branches	Гісторыя і галіны
+The map's history begins once it is saved into its own folder.	Гісторыя карты пачнецца, калі яна будзе захавана ў сваю папку.
+What this version is	Што гэта за версія
+Keep a version	Захаваць версію
+The map as saved, kept in its history with this message	Карта ў захаваным выглядзе трапіць у гісторыю з гэтым апісаннем
+Version	Версія
+Open a proposal…	Адкрыць прапанову…
+Branch:	Галіна:
+Switch to it	Перайсці на яе
+The map's files become this branch's; the map is read again	Файлы карты стануць файламі гэтай галіны; карта будзе прачытана нанова
+On branch	На галіне
+Could not switch	Не атрымалася пераключыцца
+Merge into the current one	Уліць у бягучую
+The map has unsaved changes: save it before switching or merging.	На карце ёсць незахаваныя змены: захавайце яе перад пераключэннем або зліццём.
+branch name	імя галіны
+New branch	Новая галіна
+From the version selected (or the last one); the map stays on its branch	Ад выбранай версіі (або апошняй); карта застаецца на сваёй галіне
+The branch chosen above gets this name	Галіна, выбраная вышэй, атрымае гэтае імя
+The branch goes; versions other branches lead to stay	Галіна выдаляецца; версіі, да якіх вядуць іншыя галіны, застаюцца
+Send as a proposal…	Адправіць як прапанову…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Змены выбранай вышэй галіны адным файлам для адпраўкі (ад выбранай версіі або з моманту адгалінавання ад бягучай)
+No versions yet.	Версій пакуль няма.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Пстрыкніце версію, каб убачыць яе змены; Ctrl+пстрычка па другой — параўнаць дзве.
+Keep the message	Захаваць апісанне
+Edit the message	Змяніць апісанне
+Restore this version	Вярнуць гэтую версію
+The map as it was then, kept as a new version: nothing after it is lost	Карта, якой яна была тады, стане новай версіяй: нічога пасля яе не губляецца
+The map is back as it was in that version	Карта вернута да той версіі
+Could not restore	Не атрымалася вярнуць
+Open as a new branch	Адкрыць як новую галіну
+A new branch from this version (named in the field above), and the map switched to it	Новая галіна ад гэтай версіі (імя — у полі вышэй), і карта пераключаецца на яе
+Could not open it as a branch	Не атрымалася адкрыць як галіну
+Compare with the map as saved	Параўнаць з захаванай картай
+Mark the changes on the map	Паказаць змены на карце
+Nothing changed.	Нічога не змянілася.
+added	дададзены
+removed	выдалены
+moved	зрушаны
+changed	зменены
+tiles with ground changes	тайлаў са змененай зямлёй
+terrain, painting or water	рэльеф, афарбоўка або вада
+row of objects	рад аб'ектаў
+Who changed it?	Хто змяняў?
+not in the history	няма ў гісторыі
+Added:	Дададзены:
+Last changed:	Апошняя змена:
+Nothing to merge: the current branch has it all	Няма чаго зліваць: у бягучай галіне гэта ўжо ёсць
+Could not merge	Не атрымалася зліць
+Merge	Зліць
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Адзначана: бярэцца з галіны, якую ўлiваюць. Канфлікт (зменена з абодвух бакоў) пакідае ваша, калі не абраць іх варыянт.
+Conflicts:	Канфліктаў:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Новыя аб'екты і сплайны з абодвух бакоў атрымалі аднолькавыя IDCode; іх аб'екты атрымаюць новыя:
+Take all of theirs	Узяць усё іх
+Keep all of mine	Пакінуць усё маё
+mine	маё
+theirs	іх
+The map has unsaved changes: save it before merging.	На карце ёсць незахаваныя змены: захавайце яе перад зліццём.
+Merged	Зліццё
+The branch has no changes to send	У галіне няма змен для адпраўкі
+openMapper proposal	Прапанова openMapper
+Send a proposal	Адправіць прапанову
+Proposal saved:	Прапанова захавана:
+Could not save the proposal	Не атрымалася захаваць прапанову
+Open a proposal	Адкрыць прапанову
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	У гэтай карты не было версіі, ад якой зроблена прапанова: параўнанне ідзе з копіямі з самой прапановы
+Proposal opened as branch	Прапанова адкрыта як галіна
+Could not open the proposal	Не атрымалася адкрыць прапанову
+the global settings and the tile list	агульныя налады і спіс тайлаў
+the map's description	апісанне карты
+a tile's painting	афарбоўка тайла
+a tile's terrain	рэльеф тайла
+a tile's water	вада тайла
+a tile's objects and splines	аб'екты і сплайны тайла
+a depot file	файл дэпо
+the traffic and AI	трафік і ШІ
+a branch of this name is there already	галіна з такім імем ужо ёсць
+The map is on this branch: switch to another first	Карта на гэтай галіне: спачатку пераключыцеся на іншую
+Changes before switching branch	Змены перад зменай галіны
+Changes before restoring a version	Змены перад вяртаннем версіі
+Restored the version	Вернута версія
+Changes before merging	Змены перад зліццём
+No such version	Няма такой версіі
+a file of the proposal is damaged	файл прапановы пашкоджаны
+The map has no history yet	У карты пакуль няма гісторыі
+The version the proposal is against (as it had it)	Версія, ад якой зроблена прапанова (як у ёй)
+Proposal	Прапанова

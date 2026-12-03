@@ -3285,3 +3285,96 @@ Fork length	Comprimento da bifurcação
 From the road's end to where the branches start; auto: a taper of 1 in 4	Da ponta da estrada até onde começam os ramos; auto: uma transição de 1 para 4
 Slip road of the chosen road type	Saída do tipo de estrada escolhido
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	A saída é do tipo escolhido na ferramenta Estradas (uma alça mais estreita de mão única); desligado, do tipo da própria estrada
+History and branches…	Histórico e ramos…
+days ago	dias atrás
+(no message)	(sem mensagem)
+someone	alguém
+Changes made outside openMapper	Alterações feitas fora do openMapper
+The map when its history began	O mapa quando o histórico começou
+Could not keep the version in the map's history	Não foi possível manter a versão no histórico do mapa
+History and branches	Histórico e ramos
+The map's history begins once it is saved into its own folder.	O histórico do mapa começa quando ele é salvo na sua própria pasta.
+What this version is	O que é esta versão
+Keep a version	Manter uma versão
+The map as saved, kept in its history with this message	O mapa como salvo, mantido no histórico com esta mensagem
+Version	Versão
+Open a proposal…	Abrir uma proposta…
+Branch:	Ramo:
+Switch to it	Mudar para ele
+The map's files become this branch's; the map is read again	Os arquivos do mapa passam a ser os deste ramo; o mapa é lido de novo
+On branch	No ramo
+Could not switch	Não foi possível mudar
+Merge into the current one	Mesclar no atual
+The map has unsaved changes: save it before switching or merging.	O mapa tem alterações não salvas: salve-o antes de mudar ou mesclar.
+branch name	nome do ramo
+New branch	Novo ramo
+From the version selected (or the last one); the map stays on its branch	A partir da versão selecionada (ou da última); o mapa fica no seu ramo
+The branch chosen above gets this name	O ramo escolhido acima recebe este nome
+The branch goes; versions other branches lead to stay	O ramo é excluído; as versões a que outros ramos levam permanecem
+Send as a proposal…	Enviar como proposta…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	O que o ramo escolhido acima alterou, em um só arquivo para enviar (desde a versão selecionada, ou desde que saiu do ramo atual)
+No versions yet.	Ainda sem versões.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Clique em uma versão para ver o que ela alterou; Ctrl+clique em uma segunda para comparar as duas.
+Keep the message	Manter a mensagem
+Edit the message	Editar a mensagem
+Restore this version	Restaurar esta versão
+The map as it was then, kept as a new version: nothing after it is lost	O mapa como era então, mantido como nova versão: nada do que veio depois se perde
+The map is back as it was in that version	O mapa voltou a ser como era nessa versão
+Could not restore	Não foi possível restaurar
+Open as a new branch	Abrir como novo ramo
+A new branch from this version (named in the field above), and the map switched to it	Um novo ramo a partir desta versão (com o nome do campo acima) e o mapa muda para ele
+Could not open it as a branch	Não foi possível abrir como ramo
+Compare with the map as saved	Comparar com o mapa salvo
+Mark the changes on the map	Marcar as alterações no mapa
+Nothing changed.	Nada mudou.
+added	adicionado
+removed	removido
+moved	movido
+changed	alterado
+tiles with ground changes	blocos com alterações no terreno
+terrain, painting or water	relevo, pintura ou água
+row of objects	fileira de objetos
+Who changed it?	Quem alterou isto?
+not in the history	não está no histórico
+Added:	Adicionado:
+Last changed:	Última alteração:
+Nothing to merge: the current branch has it all	Nada para mesclar: o ramo atual já tem tudo
+Could not merge	Não foi possível mesclar
+Merge	Mesclar
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Marcado: tomado do ramo mesclado. Um conflito (alterado dos dois lados) mantém o seu, a não ser que você escolha o deles.
+Conflicts:	Conflitos:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Os novos objetos e splines de ambos os lados receberam os mesmos IDCode; os deles recebem novos:
+Take all of theirs	Tomar tudo o deles
+Keep all of mine	Manter tudo o meu
+mine	meu
+theirs	deles
+The map has unsaved changes: save it before merging.	O mapa tem alterações não salvas: salve-o antes de mesclar.
+Merged	Mesclado
+The branch has no changes to send	O ramo não tem alterações para enviar
+openMapper proposal	Proposta do openMapper
+Send a proposal	Enviar uma proposta
+Proposal saved:	Proposta salva:
+Could not save the proposal	Não foi possível salvar a proposta
+Open a proposal	Abrir uma proposta
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Este mapa nunca teve a versão em que a proposta se baseia: ele é comparado com as cópias que a proposta traz
+Proposal opened as branch	Proposta aberta como ramo
+Could not open the proposal	Não foi possível abrir a proposta
+the global settings and the tile list	as configurações globais e a lista de blocos
+the map's description	a descrição do mapa
+a tile's painting	a pintura de um bloco
+a tile's terrain	o relevo de um bloco
+a tile's water	a água de um bloco
+a tile's objects and splines	os objetos e splines de um bloco
+a depot file	um arquivo de garagem
+the traffic and AI	o tráfego e a IA
+a branch of this name is there already	já existe um ramo com este nome
+The map is on this branch: switch to another first	O mapa está neste ramo: mude primeiro para outro
+Changes before switching branch	Alterações antes de mudar de ramo
+Changes before restoring a version	Alterações antes de restaurar uma versão
+Restored the version	Versão restaurada
+Changes before merging	Alterações antes de mesclar
+No such version	Essa versão não existe
+a file of the proposal is damaged	um arquivo da proposta está danificado
+The map has no history yet	O mapa ainda não tem histórico
+The version the proposal is against (as it had it)	A versão em que a proposta se baseia (como a tinha)
+Proposal	Proposta

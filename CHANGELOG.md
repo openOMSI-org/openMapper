@@ -4,6 +4,11 @@ Releases are tagged `v<version>`; the downloads are on the
 [Releases](https://github.com/openOMSI-org/openMapper/releases) page, each with the notes of its
 version from this file.
 
+## Unreleased
+
+### Added
+- **History and branches: versions of the map, as git keeps them for code** (File > History and branches…): every save is kept as a version with the edits it brings as its message, and "Keep a version" keeps one by hand; each file is kept once in `<content>/openMapper/history/<map>`, never in the map. A version shows what it changed, as a list and marked on the map: objects and splines added, removed, moved or changed, tiles whose ground changed, the timetable, traffic and settings files; any two versions, or one and the map as saved, can be compared. Branches are made from any version, switched, renamed and deleted; an old version can be restored as a new one or opened as a branch. A branch merges into the current one from the version both came from, object by object and spline by spline (text files line by line), with conflicts and every incoming change decided one by one, and new objects numbered alike on both sides given new IDCodes. A branch's changes go to others as one `.ompatch` file that they open as a branch to look at and merge. "Who changed it?" names the versions that added the selected object or spline and changed it last.
+
 ## 0.2.6 - 2026-12-01
 
 ### Added

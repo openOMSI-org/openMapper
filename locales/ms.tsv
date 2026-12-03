@@ -3285,3 +3285,96 @@ Fork length	Panjang simpang cabang
 From the road's end to where the branches start; auto: a taper of 1 in 4	Dari hujung jalan hingga permulaan cabang; auto: peralihan 1 dalam 4
 Slip road of the chosen road type	Susur keluar jenis jalan yang dipilih
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Susur keluar adalah jenis yang dipilih dalam alat Jalan (tanjakan sehala yang lebih sempit); mati: jenis jalan itu sendiri
+History and branches…	Sejarah dan cabang…
+days ago	hari lalu
+(no message)	(tiada mesej)
+someone	seseorang
+Changes made outside openMapper	Perubahan yang dibuat di luar openMapper
+The map when its history began	Peta ketika sejarahnya bermula
+Could not keep the version in the map's history	Tidak dapat menyimpan versi dalam sejarah peta
+History and branches	Sejarah dan cabang
+The map's history begins once it is saved into its own folder.	Sejarah peta bermula apabila ia disimpan ke dalam folder sendiri.
+What this version is	Apakah versi ini
+Keep a version	Simpan versi
+The map as saved, kept in its history with this message	Peta seperti yang disimpan, disimpan dalam sejarahnya dengan mesej ini
+Version	Versi
+Open a proposal…	Buka cadangan…
+Branch:	Cabang:
+Switch to it	Beralih kepadanya
+The map's files become this branch's; the map is read again	Fail peta menjadi fail cabang ini; peta dibaca semula
+On branch	Pada cabang
+Could not switch	Tidak dapat beralih
+Merge into the current one	Gabung ke cabang semasa
+The map has unsaved changes: save it before switching or merging.	Peta mempunyai perubahan yang belum disimpan: simpan sebelum beralih atau menggabung.
+branch name	nama cabang
+New branch	Cabang baharu
+From the version selected (or the last one); the map stays on its branch	Daripada versi yang dipilih (atau yang terakhir); peta kekal pada cabangnya
+The branch chosen above gets this name	Cabang yang dipilih di atas mendapat nama ini
+The branch goes; versions other branches lead to stay	Cabang dipadam; versi yang dituju oleh cabang lain kekal
+Send as a proposal…	Hantar sebagai cadangan…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Apa yang diubah oleh cabang yang dipilih di atas, sebagai satu fail untuk dihantar (sejak versi yang dipilih, atau sejak ia berpisah daripada cabang semasa)
+No versions yet.	Belum ada versi.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Klik versi untuk melihat apa yang diubahnya; Ctrl+klik yang kedua untuk membandingkan kedua-duanya.
+Keep the message	Simpan mesej
+Edit the message	Edit mesej
+Restore this version	Pulihkan versi ini
+The map as it was then, kept as a new version: nothing after it is lost	Peta seperti pada ketika itu, disimpan sebagai versi baharu: tiada yang selepasnya hilang
+The map is back as it was in that version	Peta kembali seperti dalam versi itu
+Could not restore	Tidak dapat memulihkan
+Open as a new branch	Buka sebagai cabang baharu
+A new branch from this version (named in the field above), and the map switched to it	Cabang baharu daripada versi ini (dinamakan dalam medan di atas), dan peta beralih kepadanya
+Could not open it as a branch	Tidak dapat membukanya sebagai cabang
+Compare with the map as saved	Bandingkan dengan peta yang disimpan
+Mark the changes on the map	Tandakan perubahan pada peta
+Nothing changed.	Tiada yang berubah.
+added	ditambah
+removed	dialih keluar
+moved	dialihkan
+changed	diubah
+tiles with ground changes	jubin dengan perubahan tanah
+terrain, painting or water	rupa bumi, pengecatan atau air
+row of objects	baris objek
+Who changed it?	Siapa yang mengubahnya?
+not in the history	tiada dalam sejarah
+Added:	Ditambah:
+Last changed:	Terakhir diubah:
+Nothing to merge: the current branch has it all	Tiada apa untuk digabung: cabang semasa sudah mempunyai semuanya
+Could not merge	Tidak dapat menggabung
+Merge	Gabung
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Ditanda: diambil daripada cabang yang digabungkan. Konflik (diubah di kedua-dua belah) mengekalkan milik anda melainkan anda memilih milik mereka.
+Conflicts:	Konflik:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Objek dan splin baharu di kedua-dua belah mendapat IDCode yang sama; milik mereka mendapat yang baharu:
+Take all of theirs	Ambil semua milik mereka
+Keep all of mine	Kekalkan semua milik saya
+mine	milik saya
+theirs	milik mereka
+The map has unsaved changes: save it before merging.	Peta mempunyai perubahan yang belum disimpan: simpan sebelum menggabung.
+Merged	Digabungkan
+The branch has no changes to send	Cabang tiada perubahan untuk dihantar
+openMapper proposal	Cadangan openMapper
+Send a proposal	Hantar cadangan
+Proposal saved:	Cadangan disimpan:
+Could not save the proposal	Tidak dapat menyimpan cadangan
+Open a proposal	Buka cadangan
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Peta ini tidak pernah mempunyai versi yang menjadi asas cadangan: ia dibandingkan dengan salinan yang dibawa oleh cadangan
+Proposal opened as branch	Cadangan dibuka sebagai cabang
+Could not open the proposal	Tidak dapat membuka cadangan
+the global settings and the tile list	tetapan global dan senarai jubin
+the map's description	penerangan peta
+a tile's painting	pengecatan jubin
+a tile's terrain	rupa bumi jubin
+a tile's water	air jubin
+a tile's objects and splines	objek dan splin jubin
+a depot file	fail depoh
+the traffic and AI	trafik dan AI
+a branch of this name is there already	cabang dengan nama ini sudah ada
+The map is on this branch: switch to another first	Peta berada pada cabang ini: beralih ke cabang lain dahulu
+Changes before switching branch	Perubahan sebelum beralih cabang
+Changes before restoring a version	Perubahan sebelum memulihkan versi
+Restored the version	Versi dipulihkan
+Changes before merging	Perubahan sebelum menggabung
+No such version	Tiada versi sedemikian
+a file of the proposal is damaged	fail cadangan rosak
+The map has no history yet	Peta belum mempunyai sejarah
+The version the proposal is against (as it had it)	Versi yang menjadi asas cadangan (seperti yang dimilikinya)
+Proposal	Cadangan

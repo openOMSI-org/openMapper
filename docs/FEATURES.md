@@ -307,6 +307,28 @@ The complete list. A short overview is in the [README](../README.md).
   versions… puts the map back as it was before any of them. The changes are autosaved every
   3 minutes to `<content>/openMapper/autosave` (never into the map) and offered back at the next
   start if openMapper ended without saving (the timetable and the traffic too).
+* **History and branches** (File > History and branches…): every save is kept as a version of
+  the map, its message the edits made since (it can be written anew); "Keep a version" keeps one
+  with a message of your own, and the first time a map is opened its history starts with it as
+  it is. Versions are the map's files (tiles, ground, painting, global.cfg, timetable, traffic),
+  each kept once however many versions have it, in `<content>/openMapper/history/<map>`
+  (never in the map). On the timeline, a click on a version lists what it changed: objects and
+  splines added, removed, moved or changed (by their IDCode), tiles whose terrain, painting or
+  water changed, and the other files; a click on a line flies there, and the changes can be
+  marked on the map (green added, red removed, yellow moved or changed, the tiles outlined).
+  Ctrl+click a second version to compare the two, or compare one with the map as saved.
+  Branches start from any version; switching writes the branch's files (what they replace
+  kept as a backup) and reads the map in again. An old version can be restored as a new one,
+  nothing after it lost, or opened as a new branch. Merging a branch into the current one
+  goes object by object and spline by spline from the version both came from, text files line
+  by line: what only one side changed is taken, what both changed differently is a conflict to
+  decide (mine or theirs) in a window that lists every change the other branch brings, each
+  one to keep or leave out. New objects that both sides numbered alike get new IDCodes, and
+  NextIDCode ends above them all. "Send as a proposal" puts what a branch changed into one
+  `.ompatch` file; "Open a proposal" brings it in as a branch `proposal/<name>` to look at and
+  merge, also into a copy of the map that never had the version it was made from. With an object
+  or spline selected, "Who changed it?" names the version (author, date, message) that added it
+  and the one that changed it last.
 * **Map picture** (`picture.jpg`, shown where maps are chosen) taken from the view, and the
   view the map opens with (`[mapcam]`), both in the map's properties. A map opened again
   opens where it was left (kept in openMapper's settings, not in the map).

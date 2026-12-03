@@ -3285,3 +3285,96 @@ Fork length	Haba ng sangandaan
 From the road's end to where the branches start; auto: a taper of 1 in 4	Mula sa dulo ng kalsada hanggang sa simula ng mga sanga; auto: paglipat na 1 sa 4
 Slip road of the chosen road type	Labasang may napiling uri ng kalsada
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Ang labasan ay may uring pinili sa tool na Mga kalsada (mas makitid na one-way na ramp); kapag naka-off, kapareho ng kalsada
+History and branches…	Kasaysayan at mga branch…
+days ago	araw na ang nakalipas
+(no message)	(walang mensahe)
+someone	may nagbago
+Changes made outside openMapper	Mga pagbabagong ginawa sa labas ng openMapper
+The map when its history began	Ang mapa nang magsimula ang kasaysayan nito
+Could not keep the version in the map's history	Hindi nai-save ang bersyon sa kasaysayan ng mapa
+History and branches	Kasaysayan at mga branch
+The map's history begins once it is saved into its own folder.	Magsisimula ang kasaysayan ng mapa kapag na-save ito sa sarili nitong folder.
+What this version is	Ano ang bersyong ito
+Keep a version	Mag-save ng bersyon
+The map as saved, kept in its history with this message	Ang mapa gaya ng na-save, itatago sa kasaysayan kasama ang mensaheng ito
+Version	Bersyon
+Open a proposal…	Magbukas ng panukala…
+Branch:	Branch:
+Switch to it	Lumipat dito
+The map's files become this branch's; the map is read again	Ang mga file ng mapa ay magiging mga file ng branch na ito; babasahin muli ang mapa
+On branch	Nasa branch
+Could not switch	Hindi nakalipat
+Merge into the current one	Isama sa kasalukuyan
+The map has unsaved changes: save it before switching or merging.	May mga hindi pa na-save na pagbabago ang mapa: i-save ito bago lumipat o magsama.
+branch name	pangalan ng branch
+New branch	Bagong branch
+From the version selected (or the last one); the map stays on its branch	Mula sa napiling bersyon (o sa huli); mananatili ang mapa sa branch nito
+The branch chosen above gets this name	Ang branch na napili sa itaas ay magkakaroon ng pangalang ito
+The branch goes; versions other branches lead to stay	Buburahin ang branch; mananatili ang mga bersyong tinuturo ng ibang branch
+Send as a proposal…	Ipadala bilang panukala…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Ang binago ng branch na napili sa itaas, bilang isang file na ipapadala (mula sa napiling bersyon, o mula nang humiwalay ito sa kasalukuyang branch)
+No versions yet.	Wala pang bersyon.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Mag-click ng bersyon para makita ang binago nito; Ctrl+click ng pangalawa para ihambing ang dalawa.
+Keep the message	Itago ang mensahe
+Edit the message	I-edit ang mensahe
+Restore this version	Ibalik ang bersyong ito
+The map as it was then, kept as a new version: nothing after it is lost	Ang mapa gaya noon, itatago bilang bagong bersyon: walang mawawala pagkatapos nito
+The map is back as it was in that version	Naibalik ang mapa gaya ng sa bersyong iyon
+Could not restore	Hindi naibalik
+Open as a new branch	Buksan bilang bagong branch
+A new branch from this version (named in the field above), and the map switched to it	Bagong branch mula sa bersyong ito (ang pangalan ay nasa field sa itaas), at lilipat dito ang mapa
+Could not open it as a branch	Hindi nabuksan bilang branch
+Compare with the map as saved	Ihambing sa na-save na mapa
+Mark the changes on the map	Markahan ang mga pagbabago sa mapa
+Nothing changed.	Walang nagbago.
+added	idinagdag
+removed	inalis
+moved	inilipat
+changed	binago
+tiles with ground changes	mga tile na may binagong lupa
+terrain, painting or water	terrain, pagpipinta o tubig
+row of objects	hanay ng mga object
+Who changed it?	Sino ang nagbago nito?
+not in the history	wala sa kasaysayan
+Added:	Idinagdag:
+Last changed:	Huling binago:
+Nothing to merge: the current branch has it all	Walang isasama: nasa kasalukuyang branch na ang lahat
+Could not merge	Hindi naisama
+Merge	Isama
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Naka-tik: kinukuha mula sa branch na isinasama. Ang conflict (binago sa magkabilang panig) ay nagpapanatili sa iyo maliban kung pipiliin mo ang sa kanila.
+Conflicts:	Mga conflict:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Ang mga bagong object at spline sa magkabilang panig ay nagkaroon ng parehong IDCode; ang sa kanila ay bibigyan ng bago:
+Take all of theirs	Kunin lahat ng sa kanila
+Keep all of mine	Panatilihin lahat ng akin
+mine	akin
+theirs	kanila
+The map has unsaved changes: save it before merging.	May mga hindi pa na-save na pagbabago ang mapa: i-save ito bago magsama.
+Merged	Naisama
+The branch has no changes to send	Walang pagbabagong maipapadala ang branch
+openMapper proposal	Panukala ng openMapper
+Send a proposal	Magpadala ng panukala
+Proposal saved:	Na-save ang panukala:
+Could not save the proposal	Hindi nai-save ang panukala
+Open a proposal	Magbukas ng panukala
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Hindi kailanman nagkaroon ang mapang ito ng bersyong pinagbatayan ng panukala: inihahambing ito sa mga kopyang dala ng panukala
+Proposal opened as branch	Nabuksan ang panukala bilang branch
+Could not open the proposal	Hindi nabuksan ang panukala
+the global settings and the tile list	ang mga pandaigdigang setting at listahan ng tile
+the map's description	ang paglalarawan ng mapa
+a tile's painting	ang pagpipinta ng isang tile
+a tile's terrain	ang terrain ng isang tile
+a tile's water	ang tubig ng isang tile
+a tile's objects and splines	ang mga object at spline ng isang tile
+a depot file	isang depot file
+the traffic and AI	ang trapiko at AI
+a branch of this name is there already	may branch nang may ganitong pangalan
+The map is on this branch: switch to another first	Nasa branch na ito ang mapa: lumipat muna sa iba
+Changes before switching branch	Mga pagbabago bago lumipat ng branch
+Changes before restoring a version	Mga pagbabago bago ibalik ang bersyon
+Restored the version	Naibalik ang bersyon
+Changes before merging	Mga pagbabago bago magsama
+No such version	Walang ganoong bersyon
+a file of the proposal is damaged	sira ang isang file ng panukala
+The map has no history yet	Wala pang kasaysayan ang mapa
+The version the proposal is against (as it had it)	Ang bersyong pinagbatayan ng panukala (gaya ng nasa kanila)
+Proposal	Panukala

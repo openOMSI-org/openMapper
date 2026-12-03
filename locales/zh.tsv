@@ -3281,3 +3281,96 @@ Fork length	分岔长度
 From the road's end to where the branches start; auto: a taper of 1 in 4	从道路端点到分支起点；自动：1 比 4 的渐变段
 Slip road of the chosen road type	出口匝道使用所选道路类型
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	出口匝道会使用道路工具中所选的类型（较窄的单向匝道）；关闭时与原道路相同
+History and branches…	历史与分支…
+days ago	天前
+(no message)	（无说明）
+someone	某人
+Changes made outside openMapper	在 openMapper 之外所做的更改
+The map when its history began	历史开始时的地图
+Could not keep the version in the map's history	无法将此版本保存到地图的历史中
+History and branches	历史与分支
+The map's history begins once it is saved into its own folder.	地图保存到自己的文件夹后，历史才会开始。
+What this version is	这个版本是什么
+Keep a version	保留一个版本
+The map as saved, kept in its history with this message	已保存的地图会连同此说明保留在历史中
+Version	版本
+Open a proposal…	打开提案…
+Branch:	分支：
+Switch to it	切换到该分支
+The map's files become this branch's; the map is read again	地图的文件会变成此分支的文件；地图会重新读取
+On branch	当前分支
+Could not switch	无法切换
+Merge into the current one	合并到当前分支
+The map has unsaved changes: save it before switching or merging.	地图有未保存的更改：切换或合并前请先保存。
+branch name	分支名称
+New branch	新分支
+From the version selected (or the last one); the map stays on its branch	从所选版本（或最新版本）创建；地图仍留在原分支
+The branch chosen above gets this name	上方所选的分支将使用此名称
+The branch goes; versions other branches lead to stay	删除分支；其他分支所指向的版本会保留
+Send as a proposal…	作为提案发送…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	上方所选分支所做的更改，整理成一个可发送的文件（自所选版本起，或自它离开当前分支起）
+No versions yet.	暂无版本。
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	点击版本可查看其更改；按住 Ctrl 点击第二个版本可比较两者。
+Keep the message	保留说明
+Edit the message	编辑说明
+Restore this version	还原此版本
+The map as it was then, kept as a new version: nothing after it is lost	当时的地图会成为新版本保留：之后的内容都不会丢失
+The map is back as it was in that version	地图已回到该版本的样子
+Could not restore	无法还原
+Open as a new branch	打开为新分支
+A new branch from this version (named in the field above), and the map switched to it	从此版本创建新分支（名称在上方字段），并将地图切换过去
+Could not open it as a branch	无法打开为分支
+Compare with the map as saved	与已保存的地图比较
+Mark the changes on the map	在地图上标出更改
+Nothing changed.	没有任何更改。
+added	新增
+removed	移除
+moved	移动
+changed	更改
+tiles with ground changes	地面有更改的图块
+terrain, painting or water	地形、绘制或水体
+row of objects	一排物体
+Who changed it?	谁改过它？
+not in the history	不在历史中
+Added:	新增：
+Last changed:	最近更改：
+Nothing to merge: the current branch has it all	没有可合并的内容：当前分支已包含全部
+Could not merge	无法合并
+Merge	合并
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	已勾选：取自被合并的分支。冲突（两边都有更改）会保留你的版本，除非选择对方的。
+Conflicts:	冲突：
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	两边的新物体与 Spline线 获得了相同的 IDCode；对方的会获得新的：
+Take all of theirs	全部采用对方的
+Keep all of mine	全部保留我的
+mine	我的
+theirs	对方的
+The map has unsaved changes: save it before merging.	地图有未保存的更改：合并前请先保存。
+Merged	已合并
+The branch has no changes to send	此分支没有可发送的更改
+openMapper proposal	openMapper 提案
+Send a proposal	发送提案
+Proposal saved:	提案已保存：
+Could not save the proposal	无法保存提案
+Open a proposal	打开提案
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	此地图从未有过提案所依据的版本：将与提案附带的副本比较
+Proposal opened as branch	提案已打开为分支
+Could not open the proposal	无法打开提案
+the global settings and the tile list	全局设置与图块列表
+the map's description	地图的说明
+a tile's painting	图块的绘制
+a tile's terrain	图块的地形
+a tile's water	图块的水体
+a tile's objects and splines	图块的物体与 Spline线
+a depot file	车场文件
+the traffic and AI	交通与 AI
+a branch of this name is there already	已有同名的分支
+The map is on this branch: switch to another first	地图当前在此分支：请先切换到其他分支
+Changes before switching branch	切换分支前的更改
+Changes before restoring a version	还原版本前的更改
+Restored the version	已还原版本
+Changes before merging	合并前的更改
+No such version	没有这个版本
+a file of the proposal is damaged	提案的某个文件已损坏
+The map has no history yet	地图暂无历史
+The version the proposal is against (as it had it)	提案所依据的版本（以对方所持有的为准）
+Proposal	提案

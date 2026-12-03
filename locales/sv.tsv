@@ -3285,3 +3285,96 @@ Fork length	Förgreningens längd
 From the road's end to where the branches start; auto: a taper of 1 in 4	Från vägens ände till där grenarna börjar; auto: en övergång på 1 till 4
 Slip road of the chosen road type	Avfart av den valda vägtypen
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Avfarten får den typ som valts i verktyget Vägar (en smalare enkelriktad ramp); av: vägens egen
+History and branches…	Historik och grenar…
+days ago	dagar sedan
+(no message)	(inget meddelande)
+someone	någon
+Changes made outside openMapper	Ändringar gjorda utanför openMapper
+The map when its history began	Kartan när historiken började
+Could not keep the version in the map's history	Det gick inte att spara versionen i kartans historik
+History and branches	Historik och grenar
+The map's history begins once it is saved into its own folder.	Kartans historik börjar när den sparas i sin egen mapp.
+What this version is	Vad den här versionen är
+Keep a version	Spara en version
+The map as saved, kept in its history with this message	Kartan som sparad hamnar i historiken med det här meddelandet
+Version	Version
+Open a proposal…	Öppna ett förslag…
+Branch:	Gren:
+Switch to it	Byt till den
+The map's files become this branch's; the map is read again	Kartans filer blir grenens filer; kartan läses in igen
+On branch	På grenen
+Could not switch	Det gick inte att byta
+Merge into the current one	Slå ihop med den nuvarande
+The map has unsaved changes: save it before switching or merging.	Kartan har osparade ändringar: spara den före byte eller sammanslagning.
+branch name	grenens namn
+New branch	Ny gren
+From the version selected (or the last one); the map stays on its branch	Från den valda versionen (eller den senaste); kartan stannar på sin gren
+The branch chosen above gets this name	Grenen som valts ovan får det här namnet
+The branch goes; versions other branches lead to stay	Grenen tas bort; versioner som andra grenar leder till finns kvar
+Send as a proposal…	Skicka som förslag…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Vad grenen som valts ovan ändrade, som en fil att skicka (sedan den valda versionen, eller sedan den lämnade den nuvarande grenen)
+No versions yet.	Inga versioner ännu.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Klicka på en version för att se vad den ändrade; Ctrl+klicka på en andra för att jämföra de två.
+Keep the message	Behåll meddelandet
+Edit the message	Redigera meddelandet
+Restore this version	Återställ den här versionen
+The map as it was then, kept as a new version: nothing after it is lost	Kartan som den var då, sparad som en ny version: inget efter den går förlorat
+The map is back as it was in that version	Kartan är tillbaka som den var i den versionen
+Could not restore	Det gick inte att återställa
+Open as a new branch	Öppna som ny gren
+A new branch from this version (named in the field above), and the map switched to it	En ny gren från den här versionen (namnet står i fältet ovan), och kartan byter till den
+Could not open it as a branch	Det gick inte att öppna den som gren
+Compare with the map as saved	Jämför med den sparade kartan
+Mark the changes on the map	Markera ändringarna på kartan
+Nothing changed.	Inget har ändrats.
+added	tillagd
+removed	borttagen
+moved	flyttad
+changed	ändrad
+tiles with ground changes	kartrutor med ändrad mark
+terrain, painting or water	terräng, målning eller vatten
+row of objects	rad med objekt
+Who changed it?	Vem ändrade den?
+not in the history	finns inte i historiken
+Added:	Tillagd:
+Last changed:	Senast ändrad:
+Nothing to merge: the current branch has it all	Inget att slå ihop: den nuvarande grenen har allt
+Could not merge	Det gick inte att slå ihop
+Merge	Slå ihop
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Markerat: hämtas från grenen som slås in. En konflikt (ändrad på båda sidor) behåller din version om du inte väljer deras.
+Conflicts:	Konflikter:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Nya objekt och splines på båda sidor fick samma IDCode; deras får nya:
+Take all of theirs	Ta allt deras
+Keep all of mine	Behåll allt mitt
+mine	mitt
+theirs	deras
+The map has unsaved changes: save it before merging.	Kartan har osparade ändringar: spara den före sammanslagningen.
+Merged	Sammanslagen
+The branch has no changes to send	Grenen har inga ändringar att skicka
+openMapper proposal	openMapper-förslag
+Send a proposal	Skicka ett förslag
+Proposal saved:	Förslaget sparat:
+Could not save the proposal	Det gick inte att spara förslaget
+Open a proposal	Öppna ett förslag
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Den här kartan hade aldrig den version som förslaget gjordes mot: den jämförs med kopiorna som förslaget innehåller
+Proposal opened as branch	Förslaget öppnat som gren
+Could not open the proposal	Det gick inte att öppna förslaget
+the global settings and the tile list	de globala inställningarna och kartrutelistan
+the map's description	kartans beskrivning
+a tile's painting	en kartrutas målning
+a tile's terrain	en kartrutas terräng
+a tile's water	en kartrutas vatten
+a tile's objects and splines	en kartrutas objekt och splines
+a depot file	en depåfil
+the traffic and AI	trafiken och AI
+a branch of this name is there already	det finns redan en gren med det namnet
+The map is on this branch: switch to another first	Kartan ligger på den här grenen: byt till en annan först
+Changes before switching branch	Ändringar före grenbyte
+Changes before restoring a version	Ändringar före återställning av en version
+Restored the version	Återställde versionen
+Changes before merging	Ändringar före sammanslagning
+No such version	Ingen sådan version
+a file of the proposal is damaged	en fil i förslaget är skadad
+The map has no history yet	Kartan har ingen historik än
+The version the proposal is against (as it had it)	Versionen som förslaget gäller (som den såg ut hos avsändaren)
+Proposal	Förslag

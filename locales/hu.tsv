@@ -3285,3 +3285,96 @@ Fork length	Elágazás hossza
 From the road's end to where the branches start; auto: a taper of 1 in 4	Az út végétől az ágak kezdetéig; auto: 1:4-es átmenet
 Slip road of the chosen road type	Lehajtó a választott úttípusból
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	A lehajtó az Utak eszközben választott típusú lesz (keskenyebb egyirányú rámpa); kikapcsolva az út saját típusa
+History and branches…	Előzmények és ágak…
+days ago	napja
+(no message)	(nincs leírás)
+someone	valaki
+Changes made outside openMapper	Az openMapperen kívül végzett módosítások
+The map when its history began	A térkép az előzményei kezdetén
+Could not keep the version in the map's history	Nem sikerült a verziót megőrizni a térkép előzményeiben
+History and branches	Előzmények és ágak
+The map's history begins once it is saved into its own folder.	A térkép előzményei akkor kezdődnek, ha a térkép a saját mappájába van mentve.
+What this version is	Mi ez a verzió
+Keep a version	Verzió megőrzése
+The map as saved, kept in its history with this message	A mentett térkép, ezzel a leírással megőrizve az előzményekben
+Version	Verzió
+Open a proposal…	Javaslat megnyitása…
+Branch:	Ág:
+Switch to it	Váltás rá
+The map's files become this branch's; the map is read again	A térkép fájljai ennek az ágnak a fájljai lesznek; a térkép újra beolvasásra kerül
+On branch	Az ágon
+Could not switch	Nem sikerült váltani
+Merge into the current one	Beolvasztás a jelenlegibe
+The map has unsaved changes: save it before switching or merging.	A térképen mentetlen módosítások vannak: váltás vagy beolvasztás előtt mentse el.
+branch name	ág neve
+New branch	Új ág
+From the version selected (or the last one); the map stays on its branch	A kijelölt verzióból (vagy az utolsóból); a térkép a saját ágán marad
+The branch chosen above gets this name	A fent kiválasztott ág ezt a nevet kapja
+The branch goes; versions other branches lead to stay	Az ág törlődik; a más ágak által elért verziók megmaradnak
+Send as a proposal…	Küldés javaslatként…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Amit a fent kiválasztott ág megváltoztatott, egyetlen elküldhető fájlként (a kijelölt verzió óta, vagy mióta elágazott a jelenlegi ágból)
+No versions yet.	Még nincsenek verziók.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Kattintson egy verzióra a módosításai megtekintéséhez; Ctrl+kattintás egy másodikra a kettő összehasonlításához.
+Keep the message	Leírás megtartása
+Edit the message	Leírás szerkesztése
+Restore this version	Verzió visszaállítása
+The map as it was then, kept as a new version: nothing after it is lost	A térkép olyan, amilyen akkor volt, új verzióként megőrizve: semmi sem vész el, ami utána jött
+The map is back as it was in that version	A térkép visszaállt arra, amilyen abban a verzióban volt
+Could not restore	Nem sikerült visszaállítani
+Open as a new branch	Megnyitás új ágként
+A new branch from this version (named in the field above), and the map switched to it	Új ág ebből a verzióból (a neve a fenti mezőben), és a térkép átvált rá
+Could not open it as a branch	Nem sikerült ágként megnyitni
+Compare with the map as saved	Összehasonlítás a mentett térképpel
+Mark the changes on the map	Módosítások jelölése a térképen
+Nothing changed.	Semmi sem változott.
+added	hozzáadva
+removed	eltávolítva
+moved	áthelyezve
+changed	módosítva
+tiles with ground changes	csempe megváltozott talajjal
+terrain, painting or water	domborzat, festés vagy víz
+row of objects	objektumsor
+Who changed it?	Ki módosította?
+not in the history	nincs az előzményekben
+Added:	Hozzáadva:
+Last changed:	Utoljára módosítva:
+Nothing to merge: the current branch has it all	Nincs mit beolvasztani: a jelenlegi ág már mindent tartalmaz
+Could not merge	Nem sikerült beolvasztani
+Merge	Beolvasztás
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Bejelölve: a beolvasztott ágból kerül át. Ütközésnél (mindkét oldalon módosítva) az Öné marad, hacsak nem az övékét választja.
+Conflicts:	Ütközések:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	A mindkét oldalon új objektumok és splinek ugyanazt az IDCode-ot kapták; az övék újat kapnak:
+Take all of theirs	Mind az övék
+Keep all of mine	Mind az enyém marad
+mine	enyém
+theirs	övék
+The map has unsaved changes: save it before merging.	A térképen mentetlen módosítások vannak: beolvasztás előtt mentse el.
+Merged	Beolvasztva
+The branch has no changes to send	Az ágon nincs elküldhető módosítás
+openMapper proposal	openMapper-javaslat
+Send a proposal	Javaslat küldése
+Proposal saved:	Javaslat elmentve:
+Could not save the proposal	Nem sikerült elmenteni a javaslatot
+Open a proposal	Javaslat megnyitása
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Ennek a térképnek sosem volt meg az a verziója, amelyre a javaslat készült: az összehasonlítás a javaslattal érkezett másolatokkal történik
+Proposal opened as branch	Javaslat megnyitva ágként
+Could not open the proposal	Nem sikerült megnyitni a javaslatot
+the global settings and the tile list	az általános beállítások és a csempék listája
+the map's description	a térkép leírása
+a tile's painting	egy csempe festése
+a tile's terrain	egy csempe domborzata
+a tile's water	egy csempe vize
+a tile's objects and splines	egy csempe objektumai és splinejai
+a depot file	egy depófájl
+the traffic and AI	a forgalom és az MI
+a branch of this name is there already	már van ilyen nevű ág
+The map is on this branch: switch to another first	A térkép ezen az ágon van: előbb váltson másikra
+Changes before switching branch	Módosítások ágváltás előtt
+Changes before restoring a version	Módosítások verzió visszaállítása előtt
+Restored the version	Verzió visszaállítva
+Changes before merging	Módosítások beolvasztás előtt
+No such version	Nincs ilyen verzió
+a file of the proposal is damaged	a javaslat egyik fájlja sérült
+The map has no history yet	A térképnek még nincsenek előzményei
+The version the proposal is against (as it had it)	Az a verzió, amelyre a javaslat készült (úgy, ahogy neki megvolt)
+Proposal	Javaslat

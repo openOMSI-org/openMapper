@@ -3285,3 +3285,96 @@ Fork length	Çatal uzunluğu
 From the road's end to where the branches start; auto: a taper of 1 in 4	Yolun ucundan kolların başladığı yere; oto: 1'e 4 geçiş
 Slip road of the chosen road type	Seçilen yol türünde çıkış
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Çıkış, Yollar aracında seçilen türde olur (daha dar tek yönlü bir rampa); kapalıyken yolun kendi türünde
+History and branches…	Geçmiş ve dallar…
+days ago	gün önce
+(no message)	(mesaj yok)
+someone	biri
+Changes made outside openMapper	openMapper dışında yapılan değişiklikler
+The map when its history began	Geçmiş başladığında harita
+Could not keep the version in the map's history	Sürüm haritanın geçmişine kaydedilemedi
+History and branches	Geçmiş ve dallar
+The map's history begins once it is saved into its own folder.	Haritanın geçmişi, kendi klasörüne kaydedildiğinde başlar.
+What this version is	Bu sürüm nedir
+Keep a version	Sürüm kaydet
+The map as saved, kept in its history with this message	Kaydedilen haliyle harita, bu mesajla geçmişe eklenir
+Version	Sürüm
+Open a proposal…	Öneri aç…
+Branch:	Dal:
+Switch to it	Ona geç
+The map's files become this branch's; the map is read again	Haritanın dosyaları bu dalın dosyaları olur; harita yeniden okunur
+On branch	Şu daldasınız
+Could not switch	Geçilemedi
+Merge into the current one	Geçerli dalla birleştir
+The map has unsaved changes: save it before switching or merging.	Haritada kaydedilmemiş değişiklikler var: geçmeden veya birleştirmeden önce kaydedin.
+branch name	dal adı
+New branch	Yeni dal
+From the version selected (or the last one); the map stays on its branch	Seçili sürümden (veya sonuncusundan); harita kendi dalında kalır
+The branch chosen above gets this name	Yukarıda seçilen dal bu adı alır
+The branch goes; versions other branches lead to stay	Dal silinir; başka dalların işaret ettiği sürümler kalır
+Send as a proposal…	Öneri olarak gönder…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Yukarıda seçilen dalın değiştirdikleri, gönderilecek tek bir dosya olarak (seçili sürümden veya geçerli daldan ayrıldığı andan itibaren)
+No versions yet.	Henüz sürüm yok.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Neyi değiştirdiğini görmek için bir sürüme tıklayın; ikisini karşılaştırmak için ikinciye Ctrl+tıklayın.
+Keep the message	Mesajı koru
+Edit the message	Mesajı düzenle
+Restore this version	Bu sürümü geri yükle
+The map as it was then, kept as a new version: nothing after it is lost	Haritanın o zamanki hali yeni bir sürüm olarak kaydedilir: ondan sonrası kaybolmaz
+The map is back as it was in that version	Harita o sürümdeki haline döndü
+Could not restore	Geri yüklenemedi
+Open as a new branch	Yeni dal olarak aç
+A new branch from this version (named in the field above), and the map switched to it	Bu sürümden yeni bir dal (adı yukarıdaki alanda) ve harita ona geçer
+Could not open it as a branch	Dal olarak açılamadı
+Compare with the map as saved	Kaydedilmiş haritayla karşılaştır
+Mark the changes on the map	Değişiklikleri haritada işaretle
+Nothing changed.	Hiçbir şey değişmedi.
+added	eklendi
+removed	kaldırıldı
+moved	taşındı
+changed	değişti
+tiles with ground changes	zemini değişen karolar
+terrain, painting or water	arazi, boyama veya su
+row of objects	nesne sırası
+Who changed it?	Kim değiştirdi?
+not in the history	geçmişte yok
+Added:	Eklenme:
+Last changed:	Son değişiklik:
+Nothing to merge: the current branch has it all	Birleştirilecek bir şey yok: geçerli dalda hepsi var
+Could not merge	Birleştirilemedi
+Merge	Birleştir
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	İşaretli: birleştirilen daldan alınır. Çakışma (iki tarafta da değişmiş) sizinkini korur, onlarınkini seçmezseniz.
+Conflicts:	Çakışmalar:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	İki taraftaki yeni nesneler ve splineler aynı IDCode'u almış; onlarınkine yenisi verilir:
+Take all of theirs	Hepsini onlarınkinden al
+Keep all of mine	Hepsini benimkinde bırak
+mine	benimki
+theirs	onlarınki
+The map has unsaved changes: save it before merging.	Haritada kaydedilmemiş değişiklikler var: birleştirmeden önce kaydedin.
+Merged	Birleştirildi
+The branch has no changes to send	Dalda gönderilecek değişiklik yok
+openMapper proposal	openMapper önerisi
+Send a proposal	Öneri gönder
+Proposal saved:	Öneri kaydedildi:
+Could not save the proposal	Öneri kaydedilemedi
+Open a proposal	Öneri aç
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Bu harita, önerinin dayandığı sürüme hiç sahip olmadı: öneriyle gelen kopyalarla karşılaştırılır
+Proposal opened as branch	Öneri dal olarak açıldı
+Could not open the proposal	Öneri açılamadı
+the global settings and the tile list	genel ayarlar ve karo listesi
+the map's description	haritanın açıklaması
+a tile's painting	bir karonun boyaması
+a tile's terrain	bir karonun arazisi
+a tile's water	bir karonun suyu
+a tile's objects and splines	bir karonun nesneleri ve splineleri
+a depot file	bir depo dosyası
+the traffic and AI	trafik ve yapay zekâ
+a branch of this name is there already	bu adda bir dal zaten var
+The map is on this branch: switch to another first	Harita bu dalda: önce başka bir dala geçin
+Changes before switching branch	Dal değiştirmeden önceki değişiklikler
+Changes before restoring a version	Sürüm geri yüklenmeden önceki değişiklikler
+Restored the version	Sürüm geri yüklendi
+Changes before merging	Birleştirmeden önceki değişiklikler
+No such version	Böyle bir sürüm yok
+a file of the proposal is damaged	önerinin bir dosyası bozuk
+The map has no history yet	Haritanın henüz geçmişi yok
+The version the proposal is against (as it had it)	Önerinin dayandığı sürüm (onlarda olduğu haliyle)
+Proposal	Öneri

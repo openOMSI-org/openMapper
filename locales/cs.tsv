@@ -3285,3 +3285,96 @@ Fork length	Délka rozvětvení
 From the road's end to where the branches start; auto: a taper of 1 in 4	Od konce silnice po začátek větví; auto: náběh 1 ku 4
 Slip road of the chosen road type	Výjezd zvoleného typu silnice
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Výjezd bude typu zvoleného v nástroji Silnice (užší jednosměrná rampa); vypnuto: stejného typu jako silnice
+History and branches…	Historie a větve…
+days ago	dny zpět
+(no message)	(bez popisu)
+someone	někdo
+Changes made outside openMapper	Změny provedené mimo openMapper
+The map when its history began	Mapa na začátku své historie
+Could not keep the version in the map's history	Verzi se nepodařilo uložit do historie mapy
+History and branches	Historie a větve
+The map's history begins once it is saved into its own folder.	Historie mapy začne, jakmile je mapa uložena do vlastní složky.
+What this version is	Co je tato verze
+Keep a version	Uložit verzi
+The map as saved, kept in its history with this message	Mapa tak, jak je uložena, se zapíše do historie s tímto popisem
+Version	Verze
+Open a proposal…	Otevřít návrh…
+Branch:	Větev:
+Switch to it	Přepnout na ni
+The map's files become this branch's; the map is read again	Soubory mapy se stanou soubory této větve; mapa se načte znovu
+On branch	Na větvi
+Could not switch	Přepnutí se nezdařilo
+Merge into the current one	Sloučit do aktuální
+The map has unsaved changes: save it before switching or merging.	Mapa má neuložené změny: před přepnutím nebo sloučením ji uložte.
+branch name	název větve
+New branch	Nová větev
+From the version selected (or the last one); the map stays on its branch	Z vybrané verze (nebo z poslední); mapa zůstane na své větvi
+The branch chosen above gets this name	Větev vybraná výše dostane tento název
+The branch goes; versions other branches lead to stay	Větev se smaže; verze, na které vedou jiné větve, zůstanou
+Send as a proposal…	Odeslat jako návrh…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Co změnila větev vybraná výše, jako jeden soubor k odeslání (od vybrané verze, nebo od odbočení z aktuální větve)
+No versions yet.	Zatím žádné verze.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Kliknutím na verzi uvidíte její změny; Ctrl+klik na druhou je porovná.
+Keep the message	Ponechat popis
+Edit the message	Upravit popis
+Restore this version	Obnovit tuto verzi
+The map as it was then, kept as a new version: nothing after it is lost	Mapa tak, jak tehdy byla, se uloží jako nová verze: nic z pozdějšího se neztratí
+The map is back as it was in that version	Mapa je zpět tak, jak byla v té verzi
+Could not restore	Obnovení se nezdařilo
+Open as a new branch	Otevřít jako novou větev
+A new branch from this version (named in the field above), and the map switched to it	Nová větev z této verze (název v poli výše) a mapa se na ni přepne
+Could not open it as a branch	Nepodařilo se otevřít jako větev
+Compare with the map as saved	Porovnat s uloženou mapou
+Mark the changes on the map	Označit změny na mapě
+Nothing changed.	Nic se nezměnilo.
+added	přidáno
+removed	odebráno
+moved	posunuto
+changed	změněno
+tiles with ground changes	dlaždic se změněným terénem
+terrain, painting or water	terén, malba nebo voda
+row of objects	řada objektů
+Who changed it?	Kdo to změnil?
+not in the history	není v historii
+Added:	Přidáno:
+Last changed:	Naposledy změněno:
+Nothing to merge: the current branch has it all	Není co sloučit: aktuální větev už má všechno
+Could not merge	Sloučení se nezdařilo
+Merge	Sloučit
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Zaškrtnuto: převezme se ze slučované větve. Konflikt (změněno na obou stranách) ponechá vaše, pokud nezvolíte jejich.
+Conflicts:	Konflikty:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Nové objekty a spliny na obou stranách dostaly stejné IDCode; jejich dostanou nové:
+Take all of theirs	Převzít vše jejich
+Keep all of mine	Ponechat vše mé
+mine	moje
+theirs	jejich
+The map has unsaved changes: save it before merging.	Mapa má neuložené změny: před sloučením ji uložte.
+Merged	Sloučeno
+The branch has no changes to send	Větev nemá žádné změny k odeslání
+openMapper proposal	Návrh openMapper
+Send a proposal	Odeslat návrh
+Proposal saved:	Návrh uložen:
+Could not save the proposal	Návrh se nepodařilo uložit
+Open a proposal	Otevřít návrh
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Tato mapa nikdy neměla verzi, ke které byl návrh vytvořen: porovnává se s kopiemi, které návrh přináší
+Proposal opened as branch	Návrh otevřen jako větev
+Could not open the proposal	Návrh se nepodařilo otevřít
+the global settings and the tile list	globální nastavení a seznam dlaždic
+the map's description	popis mapy
+a tile's painting	malba dlaždice
+a tile's terrain	terén dlaždice
+a tile's water	voda dlaždice
+a tile's objects and splines	objekty a spliny dlaždice
+a depot file	soubor depa
+the traffic and AI	provoz a AI
+a branch of this name is there already	větev s tímto názvem už existuje
+The map is on this branch: switch to another first	Mapa je na této větvi: nejprve přepněte na jinou
+Changes before switching branch	Změny před přepnutím větve
+Changes before restoring a version	Změny před obnovením verze
+Restored the version	Obnovena verze
+Changes before merging	Změny před sloučením
+No such version	Taková verze neexistuje
+a file of the proposal is damaged	soubor návrhu je poškozen
+The map has no history yet	Mapa zatím nemá historii
+The version the proposal is against (as it had it)	Verze, ke které byl návrh vytvořen (tak, jak ji měl)
+Proposal	Návrh

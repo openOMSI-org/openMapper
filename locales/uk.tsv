@@ -3283,3 +3283,96 @@ Fork length	Довжина розвилки
 From the road's end to where the branches start; auto: a taper of 1 in 4	Від кінця дороги до початку гілок; авто: перехід 1 до 4
 Slip road of the chosen road type	З'їзд вибраного типу дороги
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	З'їзд буде вибраного в інструменті «Дороги» типу (вужчий односторонній); вимкнено — того самого типу, що дорога
+History and branches…	Історія та гілки…
+days ago	дн. тому
+(no message)	(без опису)
+someone	хтось
+Changes made outside openMapper	Зміни, зроблені поза openMapper
+The map when its history began	Мапа на момент початку історії
+Could not keep the version in the map's history	Не вдалося зберегти версію в історії мапи
+History and branches	Історія та гілки
+The map's history begins once it is saved into its own folder.	Історія мапи почнеться, коли її буде збережено у власну теку.
+What this version is	Що це за версія
+Keep a version	Зберегти версію
+The map as saved, kept in its history with this message	Мапа в збереженому вигляді потрапить в історію з цим описом
+Version	Версія
+Open a proposal…	Відкрити пропозицію…
+Branch:	Гілка:
+Switch to it	Перейти на неї
+The map's files become this branch's; the map is read again	Файли мапи стануть файлами цієї гілки; мапу буде прочитано заново
+On branch	На гілці
+Could not switch	Не вдалося перемкнутися
+Merge into the current one	Влити в поточну
+The map has unsaved changes: save it before switching or merging.	На мапі є незбережені зміни: збережіть її перед перемиканням або злиттям.
+branch name	назва гілки
+New branch	Нова гілка
+From the version selected (or the last one); the map stays on its branch	Від вибраної версії (або останньої); мапа залишається на своїй гілці
+The branch chosen above gets this name	Гілка, вибрана вище, отримає цю назву
+The branch goes; versions other branches lead to stay	Гілку буде видалено; версії, до яких ведуть інші гілки, залишаться
+Send as a proposal…	Надіслати як пропозицію…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Зміни вибраної гілки одним файлом для надсилання (від вибраної версії або від моменту відгалуження від поточної)
+No versions yet.	Версій поки немає.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Клацніть версію, щоб побачити її зміни; Ctrl+клац по другій — порівняти дві.
+Keep the message	Зберегти опис
+Edit the message	Змінити опис
+Restore this version	Повернути цю версію
+The map as it was then, kept as a new version: nothing after it is lost	Мапа, якою вона була тоді, стане новою версією: нічого після неї не втрачається
+The map is back as it was in that version	Мапу повернуто до тієї версії
+Could not restore	Не вдалося повернути
+Open as a new branch	Відкрити як нову гілку
+A new branch from this version (named in the field above), and the map switched to it	Нова гілка від цієї версії (назва — у полі вище), і мапа перемикається на неї
+Could not open it as a branch	Не вдалося відкрити як гілку
+Compare with the map as saved	Порівняти зі збереженою мапою
+Mark the changes on the map	Показати зміни на мапі
+Nothing changed.	Нічого не змінилося.
+added	додано
+removed	видалено
+moved	зсунуто
+changed	змінено
+tiles with ground changes	тайлів зі зміненою землею
+terrain, painting or water	рельєф, розфарбування або вода
+row of objects	ряд об'єктів
+Who changed it?	Хто змінював?
+not in the history	немає в історії
+Added:	Додано:
+Last changed:	Остання зміна:
+Nothing to merge: the current branch has it all	Нічого зливати: у поточній гілці це вже є
+Could not merge	Не вдалося злити
+Merge	Злити
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Позначено: береться з гілки, що вливається. Конфлікт (змінено з обох боків) залишає ваше, якщо не вибрати їхній варіант.
+Conflicts:	Конфліктів:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Нові об'єкти та сплайни з обох боків отримали однакові IDCode; їхні отримають нові:
+Take all of theirs	Взяти все їхнє
+Keep all of mine	Залишити все моє
+mine	моє
+theirs	їхнє
+The map has unsaved changes: save it before merging.	На мапі є незбережені зміни: збережіть її перед злиттям.
+Merged	Злиття
+The branch has no changes to send	У гілці немає змін для надсилання
+openMapper proposal	Пропозиція openMapper
+Send a proposal	Надіслати пропозицію
+Proposal saved:	Пропозицію збережено:
+Could not save the proposal	Не вдалося зберегти пропозицію
+Open a proposal	Відкрити пропозицію
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Ця мапа ніколи не мала версії, від якої зроблено пропозицію: порівняння йде з копіями з самої пропозиції
+Proposal opened as branch	Пропозицію відкрито як гілку
+Could not open the proposal	Не вдалося відкрити пропозицію
+the global settings and the tile list	загальні налаштування і список тайлів
+the map's description	опис мапи
+a tile's painting	розфарбування тайла
+a tile's terrain	рельєф тайла
+a tile's water	вода тайла
+a tile's objects and splines	об'єкти та сплайни тайла
+a depot file	файл депо
+the traffic and AI	трафік і ШІ
+a branch of this name is there already	гілка з такою назвою вже є
+The map is on this branch: switch to another first	Мапа на цій гілці: спершу перемкніться на іншу
+Changes before switching branch	Зміни перед зміною гілки
+Changes before restoring a version	Зміни перед поверненням версії
+Restored the version	Повернуто версію
+Changes before merging	Зміни перед злиттям
+No such version	Немає такої версії
+a file of the proposal is damaged	файл пропозиції пошкоджено
+The map has no history yet	У мапи ще немає історії
+The version the proposal is against (as it had it)	Версія, від якої зроблено пропозицію (як вона була в автора)
+Proposal	Пропозиція

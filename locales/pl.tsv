@@ -3285,3 +3285,96 @@ Fork length	Długość rozwidlenia
 From the road's end to where the branches start; auto: a taper of 1 in 4	Od końca drogi do początku odgałęzień; auto: przejście 1 do 4
 Slip road of the chosen road type	Zjazd wybranego typu drogi
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Zjazd będzie typu wybranego w narzędziu Drogi (węższa jednokierunkowa łącznica); wyłączone: tego samego typu co droga
+History and branches…	Historia i gałęzie…
+days ago	dni temu
+(no message)	(brak opisu)
+someone	ktoś
+Changes made outside openMapper	Zmiany wprowadzone poza openMapper
+The map when its history began	Mapa z chwili rozpoczęcia historii
+Could not keep the version in the map's history	Nie udało się zachować wersji w historii mapy
+History and branches	Historia i gałęzie
+The map's history begins once it is saved into its own folder.	Historia mapy zaczyna się, gdy zostanie zapisana w osobnym folderze.
+What this version is	Czym jest ta wersja
+Keep a version	Zachowaj wersję
+The map as saved, kept in its history with this message	Mapa w zapisanej postaci trafi do historii z tym opisem
+Version	Wersja
+Open a proposal…	Otwórz propozycję…
+Branch:	Gałąź:
+Switch to it	Przełącz na nią
+The map's files become this branch's; the map is read again	Pliki mapy staną się plikami tej gałęzi; mapa zostanie wczytana ponownie
+On branch	Na gałęzi
+Could not switch	Nie udało się przełączyć
+Merge into the current one	Włącz do bieżącej
+The map has unsaved changes: save it before switching or merging.	Mapa ma niezapisane zmiany: zapisz ją przed przełączeniem lub scaleniem.
+branch name	nazwa gałęzi
+New branch	Nowa gałąź
+From the version selected (or the last one); the map stays on its branch	Od wybranej wersji (lub ostatniej); mapa zostaje na swojej gałęzi
+The branch chosen above gets this name	Gałąź wybrana powyżej dostanie tę nazwę
+The branch goes; versions other branches lead to stay	Gałąź zostanie usunięta; wersje, do których prowadzą inne gałęzie, zostają
+Send as a proposal…	Wyślij jako propozycję…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Zmiany wybranej powyżej gałęzi jako jeden plik do wysłania (od wybranej wersji lub od odgałęzienia od bieżącej)
+No versions yet.	Brak wersji.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Kliknij wersję, aby zobaczyć jej zmiany; Ctrl+klik drugiej porównuje obie.
+Keep the message	Zachowaj opis
+Edit the message	Edytuj opis
+Restore this version	Przywróć tę wersję
+The map as it was then, kept as a new version: nothing after it is lost	Mapa taka, jaka była wtedy, zostanie nową wersją: nic po niej nie przepadnie
+The map is back as it was in that version	Mapa wróciła do stanu z tej wersji
+Could not restore	Nie udało się przywrócić
+Open as a new branch	Otwórz jako nową gałąź
+A new branch from this version (named in the field above), and the map switched to it	Nowa gałąź od tej wersji (nazwa z pola powyżej), a mapa zostanie na nią przełączona
+Could not open it as a branch	Nie udało się otworzyć jako gałęzi
+Compare with the map as saved	Porównaj z zapisaną mapą
+Mark the changes on the map	Zaznacz zmiany na mapie
+Nothing changed.	Nic się nie zmieniło.
+added	dodano
+removed	usunięto
+moved	przesunięto
+changed	zmieniono
+tiles with ground changes	kafelki ze zmianami gruntu
+terrain, painting or water	teren, malowanie lub woda
+row of objects	rząd obiektów
+Who changed it?	Kto to zmienił?
+not in the history	brak w historii
+Added:	Dodano:
+Last changed:	Ostatnia zmiana:
+Nothing to merge: the current branch has it all	Nie ma czego scalać: bieżąca gałąź ma już wszystko
+Could not merge	Nie udało się scalić
+Merge	Scal
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Zaznaczone: bierze się z włączanej gałęzi. Konflikt (zmiana po obu stronach) zachowuje Twoją wersję, chyba że wybierzesz ich.
+Conflicts:	Konflikty:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Nowe obiekty i spline'y po obu stronach dostały te same IDCode; ich obiekty dostaną nowe:
+Take all of theirs	Weź wszystko ich
+Keep all of mine	Zachowaj wszystko moje
+mine	moje
+theirs	ich
+The map has unsaved changes: save it before merging.	Mapa ma niezapisane zmiany: zapisz ją przed scaleniem.
+Merged	Scalono
+The branch has no changes to send	Gałąź nie ma zmian do wysłania
+openMapper proposal	Propozycja openMapper
+Send a proposal	Wyślij propozycję
+Proposal saved:	Propozycja zapisana:
+Could not save the proposal	Nie udało się zapisać propozycji
+Open a proposal	Otwórz propozycję
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Ta mapa nigdy nie miała wersji, względem której powstała propozycja: porównanie idzie z kopiami z samej propozycji
+Proposal opened as branch	Propozycja otwarta jako gałąź
+Could not open the proposal	Nie udało się otworzyć propozycji
+the global settings and the tile list	ustawienia ogólne i lista kafelków
+the map's description	opis mapy
+a tile's painting	malowanie kafelka
+a tile's terrain	teren kafelka
+a tile's water	woda kafelka
+a tile's objects and splines	obiekty i spline'y kafelka
+a depot file	plik zajezdni
+the traffic and AI	ruch i AI
+a branch of this name is there already	gałąź o tej nazwie już istnieje
+The map is on this branch: switch to another first	Mapa jest na tej gałęzi: najpierw przełącz na inną
+Changes before switching branch	Zmiany przed przełączeniem gałęzi
+Changes before restoring a version	Zmiany przed przywróceniem wersji
+Restored the version	Przywrócono wersję
+Changes before merging	Zmiany przed scaleniem
+No such version	Nie ma takiej wersji
+a file of the proposal is damaged	plik propozycji jest uszkodzony
+The map has no history yet	Mapa nie ma jeszcze historii
+The version the proposal is against (as it had it)	Wersja, względem której powstała propozycja (taka, jaką miała)
+Proposal	Propozycja

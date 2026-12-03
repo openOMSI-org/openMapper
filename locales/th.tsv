@@ -3285,3 +3285,96 @@ Fork length	ความยาวทางแยก
 From the road's end to where the branches start; auto: a taper of 1 in 4	จากปลายถนนถึงจุดเริ่มกิ่ง; อัตโนมัติ: ช่วงเปลี่ยน 1 ต่อ 4
 Slip road of the chosen road type	ทางออกเป็นชนิดถนนที่เลือก
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	ทางออกจะเป็นชนิดที่เลือกในเครื่องมือถนน (ทางลาดเดินรถทางเดียวที่แคบกว่า) ปิด: ชนิดเดียวกับถนน
+History and branches…	ประวัติและสาขา…
+days ago	วันที่แล้ว
+(no message)	(ไม่มีข้อความ)
+someone	ใครบางคน
+Changes made outside openMapper	การเปลี่ยนแปลงที่ทำนอก openMapper
+The map when its history began	แผนที่ตอนเริ่มมีประวัติ
+Could not keep the version in the map's history	เก็บเวอร์ชันไว้ในประวัติของแผนที่ไม่ได้
+History and branches	ประวัติและสาขา
+The map's history begins once it is saved into its own folder.	ประวัติของแผนที่จะเริ่มเมื่อบันทึกลงในโฟลเดอร์ของตัวเอง
+What this version is	เวอร์ชันนี้คืออะไร
+Keep a version	เก็บเวอร์ชัน
+The map as saved, kept in its history with this message	แผนที่ตามที่บันทึกไว้ จะถูกเก็บในประวัติพร้อมข้อความนี้
+Version	เวอร์ชัน
+Open a proposal…	เปิดข้อเสนอ…
+Branch:	สาขา:
+Switch to it	สลับไปสาขานั้น
+The map's files become this branch's; the map is read again	ไฟล์ของแผนที่จะกลายเป็นไฟล์ของสาขานี้ และแผนที่จะถูกอ่านใหม่
+On branch	อยู่ที่สาขา
+Could not switch	สลับไม่ได้
+Merge into the current one	รวมเข้ากับสาขาปัจจุบัน
+The map has unsaved changes: save it before switching or merging.	แผนที่มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก: บันทึกก่อนสลับหรือรวม
+branch name	ชื่อสาขา
+New branch	สาขาใหม่
+From the version selected (or the last one); the map stays on its branch	จากเวอร์ชันที่เลือก (หรือเวอร์ชันล่าสุด); แผนที่ยังอยู่ในสาขาของตัวเอง
+The branch chosen above gets this name	สาขาที่เลือกด้านบนจะใช้ชื่อนี้
+The branch goes; versions other branches lead to stay	สาขาจะถูกลบ; เวอร์ชันที่สาขาอื่นอ้างถึงยังคงอยู่
+Send as a proposal…	ส่งเป็นข้อเสนอ…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	สิ่งที่สาขาที่เลือกด้านบนเปลี่ยน รวมเป็นไฟล์เดียวสำหรับส่ง (นับจากเวอร์ชันที่เลือก หรือจากตอนที่แยกจากสาขาปัจจุบัน)
+No versions yet.	ยังไม่มีเวอร์ชัน
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	คลิกเวอร์ชันเพื่อดูสิ่งที่เปลี่ยน; Ctrl+คลิกเวอร์ชันที่สองเพื่อเปรียบเทียบทั้งสอง
+Keep the message	เก็บข้อความไว้
+Edit the message	แก้ไขข้อความ
+Restore this version	กู้คืนเวอร์ชันนี้
+The map as it was then, kept as a new version: nothing after it is lost	แผนที่ตามที่เป็นในตอนนั้น จะถูกเก็บเป็นเวอร์ชันใหม่: ไม่มีอะไรหลังจากนั้นสูญหาย
+The map is back as it was in that version	แผนที่กลับเป็นเหมือนในเวอร์ชันนั้นแล้ว
+Could not restore	กู้คืนไม่ได้
+Open as a new branch	เปิดเป็นสาขาใหม่
+A new branch from this version (named in the field above), and the map switched to it	สาขาใหม่จากเวอร์ชันนี้ (ตั้งชื่อในช่องด้านบน) และแผนที่จะสลับไปที่สาขานั้น
+Could not open it as a branch	เปิดเป็นสาขาไม่ได้
+Compare with the map as saved	เปรียบเทียบกับแผนที่ที่บันทึกไว้
+Mark the changes on the map	แสดงการเปลี่ยนแปลงบนแผนที่
+Nothing changed.	ไม่มีอะไรเปลี่ยน
+added	เพิ่มแล้ว
+removed	ลบแล้ว
+moved	ย้ายแล้ว
+changed	เปลี่ยนแล้ว
+tiles with ground changes	ไทล์ที่พื้นดินเปลี่ยน
+terrain, painting or water	ภูมิประเทศ การระบายสี หรือน้ำ
+row of objects	แถวของวัตถุ
+Who changed it?	ใครเปลี่ยน?
+not in the history	ไม่อยู่ในประวัติ
+Added:	เพิ่มโดย:
+Last changed:	เปลี่ยนล่าสุด:
+Nothing to merge: the current branch has it all	ไม่มีอะไรให้รวม: สาขาปัจจุบันมีครบแล้ว
+Could not merge	รวมไม่ได้
+Merge	รวม
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	ที่ติ๊กไว้: นำมาจากสาขาที่รวมเข้ามา ความขัดแย้ง (เปลี่ยนทั้งสองฝั่ง) จะคงของคุณไว้ เว้นแต่คุณเลือกของอีกฝั่ง
+Conflicts:	ความขัดแย้ง:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	วัตถุและสไปลน์ใหม่จากทั้งสองฝั่งได้ IDCode เดียวกัน; ของอีกฝั่งจะได้รหัสใหม่:
+Take all of theirs	เอาของอีกฝั่งทั้งหมด
+Keep all of mine	เก็บของฉันทั้งหมด
+mine	ของฉัน
+theirs	ของอีกฝั่ง
+The map has unsaved changes: save it before merging.	แผนที่มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก: บันทึกก่อนรวม
+Merged	รวมแล้ว
+The branch has no changes to send	สาขานี้ไม่มีการเปลี่ยนแปลงที่จะส่ง
+openMapper proposal	ข้อเสนอ openMapper
+Send a proposal	ส่งข้อเสนอ
+Proposal saved:	บันทึกข้อเสนอแล้ว:
+Could not save the proposal	บันทึกข้อเสนอไม่ได้
+Open a proposal	เปิดข้อเสนอ
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	แผนที่นี้ไม่เคยมีเวอร์ชันที่ข้อเสนอทำขึ้นจากมัน: จึงเปรียบเทียบกับสำเนาที่มาพร้อมข้อเสนอ
+Proposal opened as branch	เปิดข้อเสนอเป็นสาขาแล้ว
+Could not open the proposal	เปิดข้อเสนอไม่ได้
+the global settings and the tile list	การตั้งค่าส่วนกลางและรายการไทล์
+the map's description	คำอธิบายของแผนที่
+a tile's painting	การระบายสีของไทล์
+a tile's terrain	ภูมิประเทศของไทล์
+a tile's water	น้ำของไทล์
+a tile's objects and splines	วัตถุและสไปลน์ของไทล์
+a depot file	ไฟล์อู่จอดรถ
+the traffic and AI	การจราจรและ AI
+a branch of this name is there already	มีสาขาชื่อนี้อยู่แล้ว
+The map is on this branch: switch to another first	แผนที่อยู่บนสาขานี้: สลับไปสาขาอื่นก่อน
+Changes before switching branch	การเปลี่ยนแปลงก่อนสลับสาขา
+Changes before restoring a version	การเปลี่ยนแปลงก่อนกู้คืนเวอร์ชัน
+Restored the version	กู้คืนเวอร์ชันแล้ว
+Changes before merging	การเปลี่ยนแปลงก่อนรวม
+No such version	ไม่มีเวอร์ชันนั้น
+a file of the proposal is damaged	ไฟล์ของข้อเสนอเสียหาย
+The map has no history yet	แผนที่ยังไม่มีประวัติ
+The version the proposal is against (as it had it)	เวอร์ชันที่ข้อเสนอทำขึ้นจากมัน (ตามที่ผู้ส่งมี)
+Proposal	ข้อเสนอ

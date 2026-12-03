@@ -3285,3 +3285,96 @@ Fork length	Lunghezza della biforcazione
 From the road's end to where the branches start; auto: a taper of 1 in 4	Dall'estremità della strada all'inizio dei rami; auto: un raccordo di 1 su 4
 Slip road of the chosen road type	Rampa del tipo di strada scelto
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	La rampa è del tipo scelto nello strumento Strade (una rampa più stretta a senso unico); disattivato, dello stesso tipo della strada
+History and branches…	Cronologia e rami…
+days ago	giorni fa
+(no message)	(nessun messaggio)
+someone	qualcuno
+Changes made outside openMapper	Modifiche fatte fuori da openMapper
+The map when its history began	La mappa all'inizio della cronologia
+Could not keep the version in the map's history	Impossibile conservare la versione nella cronologia della mappa
+History and branches	Cronologia e rami
+The map's history begins once it is saved into its own folder.	La cronologia della mappa inizia quando viene salvata nella sua cartella.
+What this version is	Che cos'è questa versione
+Keep a version	Conserva una versione
+The map as saved, kept in its history with this message	La mappa così com'è salvata, conservata nella cronologia con questo messaggio
+Version	Versione
+Open a proposal…	Apri una proposta…
+Branch:	Ramo:
+Switch to it	Passa a questo
+The map's files become this branch's; the map is read again	I file della mappa diventano quelli di questo ramo; la mappa viene riletta
+On branch	Sul ramo
+Could not switch	Impossibile passare
+Merge into the current one	Unisci in quello attuale
+The map has unsaved changes: save it before switching or merging.	La mappa ha modifiche non salvate: salvala prima di cambiare ramo o unire.
+branch name	nome del ramo
+New branch	Nuovo ramo
+From the version selected (or the last one); the map stays on its branch	Dalla versione selezionata (o dall'ultima); la mappa resta sul suo ramo
+The branch chosen above gets this name	Il ramo scelto sopra riceve questo nome
+The branch goes; versions other branches lead to stay	Il ramo viene eliminato; le versioni raggiunte da altri rami restano
+Send as a proposal…	Invia come proposta…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Ciò che il ramo scelto sopra ha modificato, come un unico file da inviare (dalla versione selezionata o da quando si è staccato dal ramo attuale)
+No versions yet.	Ancora nessuna versione.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Clicca una versione per vedere cosa ha modificato; Ctrl+clic su una seconda per confrontarle.
+Keep the message	Conserva il messaggio
+Edit the message	Modifica il messaggio
+Restore this version	Ripristina questa versione
+The map as it was then, kept as a new version: nothing after it is lost	La mappa com'era allora, conservata come nuova versione: nulla di ciò che segue va perso
+The map is back as it was in that version	La mappa è tornata com'era in quella versione
+Could not restore	Impossibile ripristinare
+Open as a new branch	Apri come nuovo ramo
+A new branch from this version (named in the field above), and the map switched to it	Un nuovo ramo da questa versione (col nome del campo qui sopra), e la mappa passa a esso
+Could not open it as a branch	Impossibile aprirla come ramo
+Compare with the map as saved	Confronta con la mappa salvata
+Mark the changes on the map	Segna le modifiche sulla mappa
+Nothing changed.	Nulla è cambiato.
+added	aggiunto
+removed	rimosso
+moved	spostato
+changed	modificato
+tiles with ground changes	tile con modifiche al terreno
+terrain, painting or water	terreno, colorazione o acqua
+row of objects	fila di oggetti
+Who changed it?	Chi l'ha modificato?
+not in the history	non presente nella cronologia
+Added:	Aggiunto:
+Last changed:	Ultima modifica:
+Nothing to merge: the current branch has it all	Niente da unire: il ramo attuale ha già tutto
+Could not merge	Impossibile unire
+Merge	Unisci
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Spuntato: preso dal ramo da unire. Un conflitto (modificato da entrambe le parti) mantiene il tuo, a meno che tu non scelga il loro.
+Conflicts:	Conflitti:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	I nuovi oggetti e spline di entrambe le parti hanno preso gli stessi IDCode; i loro ne ricevono di nuovi:
+Take all of theirs	Prendi tutto il loro
+Keep all of mine	Mantieni tutto il mio
+mine	mio
+theirs	loro
+The map has unsaved changes: save it before merging.	La mappa ha modifiche non salvate: salvala prima di unire.
+Merged	Unito
+The branch has no changes to send	Il ramo non ha modifiche da inviare
+openMapper proposal	Proposta openMapper
+Send a proposal	Invia una proposta
+Proposal saved:	Proposta salvata:
+Could not save the proposal	Impossibile salvare la proposta
+Open a proposal	Apri una proposta
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Questa mappa non ha mai avuto la versione su cui è fatta la proposta: il confronto avviene con le copie contenute nella proposta
+Proposal opened as branch	Proposta aperta come ramo
+Could not open the proposal	Impossibile aprire la proposta
+the global settings and the tile list	le impostazioni globali e l'elenco dei tile
+the map's description	la descrizione della mappa
+a tile's painting	la colorazione di un tile
+a tile's terrain	il terreno di un tile
+a tile's water	l'acqua di un tile
+a tile's objects and splines	gli oggetti e le spline di un tile
+a depot file	un file del deposito
+the traffic and AI	il traffico e l'IA
+a branch of this name is there already	esiste già un ramo con questo nome
+The map is on this branch: switch to another first	La mappa è su questo ramo: passa prima a un altro
+Changes before switching branch	Modifiche prima del cambio di ramo
+Changes before restoring a version	Modifiche prima del ripristino di una versione
+Restored the version	Versione ripristinata
+Changes before merging	Modifiche prima dell'unione
+No such version	Versione inesistente
+a file of the proposal is damaged	un file della proposta è danneggiato
+The map has no history yet	La mappa non ha ancora una cronologia
+The version the proposal is against (as it had it)	La versione su cui è fatta la proposta (come la aveva)
+Proposal	Proposta

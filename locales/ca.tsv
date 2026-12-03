@@ -3285,3 +3285,96 @@ Fork length	Longitud de la bifurcació
 From the road's end to where the branches start; auto: a taper of 1 in 4	De l'extrem de la carretera fins on comencen les branques; auto: una transició d'1 a 4
 Slip road of the chosen road type	Sortida del tipus de carretera triat
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	La sortida és del tipus triat a l'eina Carreteres (un ramal estret d'un sol sentit); desactivat, del mateix tipus que la carretera
+History and branches…	Historial i branques…
+days ago	dies enrere
+(no message)	(sense descripció)
+someone	algú
+Changes made outside openMapper	Canvis fets fora d'openMapper
+The map when its history began	El mapa quan va començar el seu historial
+Could not keep the version in the map's history	No s'ha pogut desar la versió a l'historial del mapa
+History and branches	Historial i branques
+The map's history begins once it is saved into its own folder.	L'historial del mapa comença quan es desa a la seva pròpia carpeta.
+What this version is	Què és aquesta versió
+Keep a version	Desa una versió
+The map as saved, kept in its history with this message	El mapa tal com està desat, guardat a l'historial amb aquesta descripció
+Version	Versió
+Open a proposal…	Obre una proposta…
+Branch:	Branca:
+Switch to it	Canvia-hi
+The map's files become this branch's; the map is read again	Els fitxers del mapa passen a ser els d'aquesta branca; el mapa es torna a llegir
+On branch	A la branca
+Could not switch	No s'ha pogut canviar
+Merge into the current one	Fusiona a l'actual
+The map has unsaved changes: save it before switching or merging.	El mapa té canvis sense desar: desa'l abans de canviar o fusionar.
+branch name	nom de la branca
+New branch	Branca nova
+From the version selected (or the last one); the map stays on its branch	Des de la versió seleccionada (o l'última); el mapa es queda a la seva branca
+The branch chosen above gets this name	La branca triada a dalt rep aquest nom
+The branch goes; versions other branches lead to stay	La branca s'elimina; les versions a les quals porten altres branques es mantenen
+Send as a proposal…	Envia com a proposta…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	El que ha canviat la branca triada a dalt, en un sol fitxer per enviar (des de la versió seleccionada, o des que va sortir de la branca actual)
+No versions yet.	Encara no hi ha versions.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Fes clic en una versió per veure què va canviar; Ctrl+clic en una segona per comparar-les.
+Keep the message	Conserva la descripció
+Edit the message	Edita la descripció
+Restore this version	Restaura aquesta versió
+The map as it was then, kept as a new version: nothing after it is lost	El mapa tal com era aleshores, guardat com a versió nova: no es perd res del que ve després
+The map is back as it was in that version	El mapa torna a ser com a aquella versió
+Could not restore	No s'ha pogut restaurar
+Open as a new branch	Obre com a branca nova
+A new branch from this version (named in the field above), and the map switched to it	Una branca nova des d'aquesta versió (amb el nom del camp de dalt), i el mapa hi canvia
+Could not open it as a branch	No s'ha pogut obrir com a branca
+Compare with the map as saved	Compara amb el mapa desat
+Mark the changes on the map	Marca els canvis al mapa
+Nothing changed.	No ha canviat res.
+added	afegit
+removed	eliminat
+moved	mogut
+changed	canviat
+tiles with ground changes	tessel·les amb canvis al terra
+terrain, painting or water	terreny, pintura o aigua
+row of objects	fila d'objectes
+Who changed it?	Qui ho ha canviat?
+not in the history	no és a l'historial
+Added:	Afegit:
+Last changed:	Últim canvi:
+Nothing to merge: the current branch has it all	Res a fusionar: la branca actual ja ho té tot
+Could not merge	No s'ha pogut fusionar
+Merge	Fusiona
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Marcat: es pren de la branca que s'hi fusiona. Un conflicte (canviat per les dues bandes) manté el teu, tret que triïs el seu.
+Conflicts:	Conflictes:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Els objectes i splines nous de les dues bandes han rebut els mateixos IDCode; els seus en reben de nous:
+Take all of theirs	Pren-ho tot d'ells
+Keep all of mine	Conserva-ho tot meu
+mine	meu
+theirs	seu
+The map has unsaved changes: save it before merging.	El mapa té canvis sense desar: desa'l abans de fusionar.
+Merged	Fusionat
+The branch has no changes to send	La branca no té canvis per enviar
+openMapper proposal	Proposta d'openMapper
+Send a proposal	Envia una proposta
+Proposal saved:	Proposta desada:
+Could not save the proposal	No s'ha pogut desar la proposta
+Open a proposal	Obre una proposta
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Aquest mapa mai no va tenir la versió sobre la qual es va fer la proposta: es compara amb les còpies que porta la proposta
+Proposal opened as branch	Proposta oberta com a branca
+Could not open the proposal	No s'ha pogut obrir la proposta
+the global settings and the tile list	la configuració global i la llista de tessel·les
+the map's description	la descripció del mapa
+a tile's painting	la pintura d'una tessel·la
+a tile's terrain	el terreny d'una tessel·la
+a tile's water	l'aigua d'una tessel·la
+a tile's objects and splines	els objectes i splines d'una tessel·la
+a depot file	un fitxer de cotxera
+the traffic and AI	el trànsit i la IA
+a branch of this name is there already	ja hi ha una branca amb aquest nom
+The map is on this branch: switch to another first	El mapa és en aquesta branca: canvia primer a una altra
+Changes before switching branch	Canvis abans de canviar de branca
+Changes before restoring a version	Canvis abans de restaurar una versió
+Restored the version	Versió restaurada
+Changes before merging	Canvis abans de fusionar
+No such version	No hi ha aquesta versió
+a file of the proposal is damaged	un fitxer de la proposta està malmès
+The map has no history yet	El mapa encara no té historial
+The version the proposal is against (as it had it)	La versió sobre la qual es fa la proposta (tal com la tenia)
+Proposal	Proposta
