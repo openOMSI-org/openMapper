@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Pilih tekst
 Click beside the map to add a tile; click a tile for its water and imagery	Klik di samping peta untuk menambah ubin; klik ubin untuk air dan citranya
 Snap a vertex of this object to another vertex	Jepret sebuah titik dari objek ini ke titik lainnya
 Snap an edge of this object to another edge or road	Jepret salah satu tepi objek ini ke tepi atau jalan lain
+No groups yet: select things in the view, type a name above and keep them.	Belum ada grup: pilih sesuatu di tampilan, ketik nama di atas dan simpan.
+No lines yet: New line below makes one.	Belum ada jalur: Jalur baru di bawah membuatnya.
+No stops yet: Pick stops on the map, or Add stop… below.	Belum ada halte: Pilih di peta, atau Tambah halte… di bawah.
+No routes yet: select a signal in the view, then New route for the selected signal.	Belum ada rute: pilih sinyal di tampilan, lalu Rute baru untuk sinyal terpilih.
+No versions yet: one is kept every time the map is saved.	Belum ada versi: satu disimpan setiap kali peta disimpan.

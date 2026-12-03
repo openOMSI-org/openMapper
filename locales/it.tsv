@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Scegli una 
 Click beside the map to add a tile; click a tile for its water and imagery	Fai clic accanto alla mappa per aggiungere un tile; fai clic su un tile per acqua e immagini
 Snap a vertex of this object to another vertex	Aggancia un vertice di questo oggetto a un altro vertice
 Snap an edge of this object to another edge or road	Aggancia un bordo di questo oggetto a un altro bordo o strada
+No groups yet: select things in the view, type a name above and keep them.	Ancora nessun gruppo: seleziona degli elementi nella vista, scrivi un nome sopra e conservali.
+No lines yet: New line below makes one.	Ancora nessuna linea: Nuova linea, qui sotto, ne crea una.
+No stops yet: Pick stops on the map, or Add stop… below.	Ancora nessuna fermata: Scegli sulla mappa, o Aggiungi fermata… qui sotto.
+No routes yet: select a signal in the view, then New route for the selected signal.	Ancora nessun percorso: seleziona un segnale nella vista, poi Nuovo percorso per il segnale selezionato.
+No versions yet: one is kept every time the map is saved.	Ancora nessuna versione: se ne conserva una a ogni salvataggio della mappa.

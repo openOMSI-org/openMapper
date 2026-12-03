@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Solda bir z
 Click beside the map to add a tile; click a tile for its water and imagery	Karo eklemek için haritanın yanına tıklayın; suyu ve görüntüsü için bir karoya tıklayın
 Snap a vertex of this object to another vertex	Bu nesnenin bir köşesini başka bir köşeye tuttur
 Snap an edge of this object to another edge or road	Bu nesnenin bir kenarını başka bir kenara veya yola yaslayın
+No groups yet: select things in the view, type a name above and keep them.	Henüz grup yok: görünümde bir şeyler seçin, yukarıya bir ad yazın ve saklayın.
+No lines yet: New line below makes one.	Henüz hat yok: aşağıdaki Yeni hat bir tane oluşturur.
+No stops yet: Pick stops on the map, or Add stop… below.	Henüz durak yok: Haritada durak seç, ya da aşağıdaki Durak ekle…
+No routes yet: select a signal in the view, then New route for the selected signal.	Henüz güzergâh yok: görünümde bir sinyal seçin, sonra Seçili sinyal için yeni güzergâh.
+No versions yet: one is kept every time the map is saved.	Henüz sürüm yok: harita her kaydedildiğinde bir sürüm saklanır.

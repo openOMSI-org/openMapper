@@ -3395,3 +3395,8 @@ Pick a ground texture on the left and drag on the ground to paint it	在左侧�
 Click beside the map to add a tile; click a tile for its water and imagery	点击地图旁边以添加图块；点击图块以设置水面和影像
 Snap a vertex of this object to another vertex	将此对象的顶点吸附至另一顶点
 Snap an edge of this object to another edge or road	将此对象的边缘吸附至另一边缘或道路
+No groups yet: select things in the view, type a name above and keep them.	还没有组：在视图中选中对象，在上方输入名称并保存。
+No lines yet: New line below makes one.	还没有线路：下方的“新建线路”可创建。
+No stops yet: Pick stops on the map, or Add stop… below.	还没有站点：“在地图上选取站点”，或下方的“添加站点…”。
+No routes yet: select a signal in the view, then New route for the selected signal.	还没有路线：在视图中选中信号，再点“为所选信号新建路线”。
+No versions yet: one is kept every time the map is saved.	还没有版本：每次保存地图都会保留一个版本。

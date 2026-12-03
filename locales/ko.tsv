@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	왼쪽에�
 Click beside the map to add a tile; click a tile for its water and imagery	지도 옆을 클릭해 타일을 더하세요. 타일을 클릭하면 물과 이미지가 나옵니다
 Snap a vertex of this object to another vertex	이 객체의 정점을 다른 정점에 스냅합니다
 Snap an edge of this object to another edge or road	이 개체의 가장자리를 다른 가장자리나 도로에 스냅합니다.
+No groups yet: select things in the view, type a name above and keep them.	아직 그룹이 없습니다. 보기에서 선택하고 위에 이름을 입력해 보관하세요.
+No lines yet: New line below makes one.	아직 노선이 없습니다. 아래의 새 노선(으)로 만드세요.
+No stops yet: Pick stops on the map, or Add stop… below.	아직 정류장이 없습니다. 맵에서 선택, 또는 아래의 정류장 추가…를 쓰세요.
+No routes yet: select a signal in the view, then New route for the selected signal.	아직 경로가 없습니다. 보기에서 신호를 고른 다음 선택한 신호용 새 경로을(를) 누르세요.
+No versions yet: one is kept every time the map is saved.	아직 버전이 없습니다. 지도를 저장할 때마다 하나씩 보관됩니다.

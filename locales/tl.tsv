@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Pumili ng t
 Click beside the map to add a tile; click a tile for its water and imagery	I-click sa tabi ng mapa para magdagdag ng tile; i-click ang tile para sa tubig at imahe nito
 Snap a vertex of this object to another vertex	Mag-snap ng vertex ng object na ito sa isa pang vertex
 Snap an edge of this object to another edge or road	I-snap ang isang gilid ng bagay na ito sa isa pang gilid o kalsada
+No groups yet: select things in the view, type a name above and keep them.	Wala pang grupo: pumili ng mga bagay sa view, mag-type ng pangalan sa itaas at itago ang mga ito.
+No lines yet: New line below makes one.	Wala pang linya: ang Bagong linya sa ibaba ang gagawa nito.
+No stops yet: Pick stops on the map, or Add stop… below.	Wala pang hintuan: Pumili sa mapa, o Magdagdag ng hintuan… sa ibaba.
+No routes yet: select a signal in the view, then New route for the selected signal.	Wala pang ruta: pumili ng signal sa view, saka ang Bagong ruta para sa napiling signal.
+No versions yet: one is kept every time the map is saved.	Wala pang bersyon: may isang itinatago tuwing ise-save ang mapa.

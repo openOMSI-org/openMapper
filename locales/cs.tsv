@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Vlevo vyber
 Click beside the map to add a tile; click a tile for its water and imagery	Kliknutím vedle mapy přidáte dlaždici; kliknutím na dlaždici její vodu a snímky
 Snap a vertex of this object to another vertex	Přichyťte vrchol tohoto objektu k jinému vrcholu
 Snap an edge of this object to another edge or road	Přichyťte okraj tohoto objektu k jinému okraji nebo silnici
+No groups yet: select things in the view, type a name above and keep them.	Zatím žádné skupiny: vyberte věci v pohledu, nahoře napište název a uložte je.
+No lines yet: New line below makes one.	Zatím žádné linky: Nová linka níže ji vytvoří.
+No stops yet: Pick stops on the map, or Add stop… below.	Zatím žádné zastávky: Vybrat na mapě, nebo Přidat zastávku… níže.
+No routes yet: select a signal in the view, then New route for the selected signal.	Zatím žádné cesty: vyberte návěstidlo v pohledu, pak Nová cesta pro vybrané návěstidlo.
+No versions yet: one is kept every time the map is saved.	Zatím žádné verze: jedna se uchová při každém uložení mapy.

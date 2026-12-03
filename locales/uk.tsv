@@ -3397,3 +3397,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Вибер�
 Click beside the map to add a tile; click a tile for its water and imagery	Клацніть біля карти, щоб додати тайл; клацніть тайл для його води та знімків
 Snap a vertex of this object to another vertex	Прив’язати вершину цього об’єкта до іншої вершини
 Snap an edge of this object to another edge or road	Прив’язати край цього об’єкта до іншого краю або дороги
+No groups yet: select things in the view, type a name above and keep them.	Груп поки немає: виділіть щось у вікні вигляду, введіть назву вище й збережіть.
+No lines yet: New line below makes one.	Ліній поки немає: «Нова лінія» нижче створює її.
+No stops yet: Pick stops on the map, or Add stop… below.	Зупинок поки немає: «Вибрати на карті» або «Додати…» нижче.
+No routes yet: select a signal in the view, then New route for the selected signal.	Маршрутів поки немає: виділіть сигнал у вікні вигляду, потім «Новий маршрут для вибраного сигналу».
+No versions yet: one is kept every time the map is saved.	Версій поки немає: версія зберігається щоразу, коли карту збережено.

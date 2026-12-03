@@ -3400,3 +3400,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Kies links 
 Click beside the map to add a tile; click a tile for its water and imagery	Klik naast de kaart om een tegel toe te voegen; klik een tegel voor het water en de luchtfoto
 Snap a vertex of this object to another vertex	Plaats een hoekpunt van dit object op een ander hoekpunt
 Snap an edge of this object to another edge or road	Plaats een rand van dit object op een andere rand of weg
+No groups yet: select things in the view, type a name above and keep them.	Nog geen groepen: selecteer iets in de weergave, typ hierboven een naam en bewaar het.
+No lines yet: New line below makes one.	Nog geen lijnen: Nieuwe lijn hieronder maakt er een.
+No stops yet: Pick stops on the map, or Add stop… below.	Nog geen haltes: Op de kaart kiezen, of Halte toevoegen… hieronder.
+No routes yet: select a signal in the view, then New route for the selected signal.	Nog geen routes: selecteer een sein in de weergave, dan Nieuwe route voor het geselecteerde sein.
+No versions yet: one is kept every time the map is saved.	Nog geen versies: bij elke keer opslaan van de kaart wordt er een bewaard.

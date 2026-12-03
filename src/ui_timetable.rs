@@ -499,7 +499,7 @@ impl TimetableUi {
                     let mut names: Vec<String> = doc.timetable.lines.iter().map(|l| l.name.clone()).collect();
                     names.sort_by_key(|n| (n.len(), n.to_lowercase()));
                     if names.is_empty() {
-                        ui.label(RichText::new(tr("No lines yet.", "Линий пока нет.")).color(pal().text_dim));
+                        ui.label(RichText::new(tr("No lines yet: New line below makes one.", "Линий пока нет: «Новая линия» ниже создаёт её.")).color(pal().text_dim));
                     }
                     for n in names {
                         let on = self.line.as_deref() == Some(&n);
@@ -777,7 +777,7 @@ impl TimetableUi {
             }
         }
         if n == 0 {
-            ui.label(RichText::new(tr("No stops yet.", "Остановок пока нет.")).color(pal().text_dim));
+            ui.label(RichText::new(tr("No stops yet: Pick stops on the map, or Add stop… below.", "Остановок пока нет: «Выбрать на карте» или «Добавить…» ниже.")).color(pal().text_dim));
         }
         ui.horizontal(|ui| {
             let label = if self.picking { tr("Done picking", "Готово") } else { tr("Pick stops on the map", "Выбрать на карте") };

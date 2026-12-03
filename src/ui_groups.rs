@@ -100,7 +100,7 @@ impl Groups {
             }
             ui.separator();
             if entries.is_empty() {
-                ui.label(RichText::new(tr("No groups yet.", "Групп пока нет.")).color(pal().text_dim));
+                ui.label(RichText::new(tr("No groups yet: select things in the view, type a name above and keep them.", "Групп пока нет: выделите что-нибудь в окне вида, введите имя выше и сохраните.")).color(pal().text_dim));
             }
             egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| {
                 for e in entries.iter() {

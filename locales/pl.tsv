@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Wybierz po 
 Click beside the map to add a tile; click a tile for its water and imagery	Kliknij obok mapy, aby dodać kafelek; kliknij kafelek, by ustawić jego wodę i zdjęcia
 Snap a vertex of this object to another vertex	Przyciągnij wierzchołek tego obiektu do innego wierzchołka
 Snap an edge of this object to another edge or road	Przyciągnij krawędź tego obiektu do innej krawędzi lub drogi
+No groups yet: select things in the view, type a name above and keep them.	Brak grup: zaznacz coś w widoku, wpisz nazwę powyżej i zachowaj.
+No lines yet: New line below makes one.	Brak linii: Nowa linia poniżej ją tworzy.
+No stops yet: Pick stops on the map, or Add stop… below.	Brak przystanków: Wybierz na mapie lub Dodaj przystanek… poniżej.
+No routes yet: select a signal in the view, then New route for the selected signal.	Brak tras: zaznacz sygnał w widoku, potem Nowa trasa dla zaznaczonego sygnału.
+No versions yet: one is kept every time the map is saved.	Brak wersji: jedna jest zachowywana przy każdym zapisie mapy.

@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	左で地�
 Click beside the map to add a tile; click a tile for its water and imagery	地図の外側をクリックしてタイルを追加。タイルをクリックすると水と画像
 Snap a vertex of this object to another vertex	このオブジェクトの頂点を別の頂点にスナップします
 Snap an edge of this object to another edge or road	このオブジェクトのエッジを別のエッジまたは道路にスナップします
+No groups yet: select things in the view, type a name above and keep them.	グループはまだありません。ビューで選択し、上に名前を入力して保存します。
+No lines yet: New line below makes one.	系統はまだありません。下の「新規系統」で作成します。
+No stops yet: Pick stops on the map, or Add stop… below.	停留所はまだありません。「マップで選択」か、下の「停留所を追加…」を使います。
+No routes yet: select a signal in the view, then New route for the selected signal.	経路はまだありません。ビューで信号を選び、「選択した信号の新しい経路」を押します。
+No versions yet: one is kept every time the map is saved.	バージョンはまだありません。地図を保存するたびに1つ残ります。

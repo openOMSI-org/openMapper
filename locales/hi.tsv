@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	बाई�
 Click beside the map to add a tile; click a tile for its water and imagery	टाइल जोड़ने के लिए मानचित्र के पास क्लिक करें; उसके पानी और चित्रों के लिए टाइल पर क्लिक करें
 Snap a vertex of this object to another vertex	इस ऑब्जेक्ट के एक शीर्ष को दूसरे शीर्ष पर स्नैप करें
 Snap an edge of this object to another edge or road	इस वस्तु के एक किनारे को दूसरे किनारे या सड़क पर स्नैप करें
+No groups yet: select things in the view, type a name above and keep them.	अभी कोई समूह नहीं: दृश्य में चीज़ें चुनें, ऊपर नाम लिखें और उन्हें रखें।
+No lines yet: New line below makes one.	अभी कोई लाइन नहीं: नीचे «नई लाइन» एक बनाता है।
+No stops yet: Pick stops on the map, or Add stop… below.	अभी कोई स्टॉप नहीं: «मैप पर चुनें», या नीचे «स्टॉप जोड़ें…»।
+No routes yet: select a signal in the view, then New route for the selected signal.	अभी कोई रूट नहीं: दृश्य में एक सिग्नल चुनें, फिर «चुने सिग्नल के लिए नया रूट»।
+No versions yet: one is kept every time the map is saved.	अभी कोई संस्करण नहीं: हर बार मानचित्र सहेजने पर एक रखा जाता है।

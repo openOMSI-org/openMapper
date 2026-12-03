@@ -3397,3 +3397,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Choisissez 
 Click beside the map to add a tile; click a tile for its water and imagery	Cliquez à côté de la carte pour ajouter une tuile ; cliquez sur une tuile pour son eau et son imagerie
 Snap a vertex of this object to another vertex	Aligner un sommet de cet objet sur un autre sommet
 Snap an edge of this object to another edge or road	Aligner un bord de cet objet sur un autre bord ou une autre route
+No groups yet: select things in the view, type a name above and keep them.	Pas encore de groupe : sélectionnez des éléments dans la vue, tapez un nom ci-dessus et gardez-les.
+No lines yet: New line below makes one.	Pas encore de ligne : Nouvelle ligne, ci-dessous, en crée une.
+No stops yet: Pick stops on the map, or Add stop… below.	Pas encore d'arrêt : Choisir sur la carte, ou Ajouter un arrêt… ci-dessous.
+No routes yet: select a signal in the view, then New route for the selected signal.	Pas encore d'itinéraire : sélectionnez un signal dans la vue, puis Nouvel itinéraire pour le signal sélectionné.
+No versions yet: one is kept every time the map is saved.	Pas encore de version : une est gardée à chaque enregistrement de la carte.

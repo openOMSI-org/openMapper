@@ -3397,3 +3397,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Links eine 
 Click beside the map to add a tile; click a tile for its water and imagery	Neben die Karte klicken, um eine Kachel anzufügen; eine Kachel anklicken für ihr Wasser und Luftbild
 Snap a vertex of this object to another vertex	Fangen Sie einen Scheitelpunkt dieses Objekts an einem anderen Scheitelpunkt ein
 Snap an edge of this object to another edge or road	Eine Kante dieses Objekts an einer anderen Kante oder Straße einrasten lassen
+No groups yet: select things in the view, type a name above and keep them.	Noch keine Gruppen: etwas in der Ansicht auswählen, oben einen Namen eingeben und behalten.
+No lines yet: New line below makes one.	Noch keine Linien: Neue Linie unten legt eine an.
+No stops yet: Pick stops on the map, or Add stop… below.	Noch keine Haltestellen: Auf der Karte wählen, oder Haltestelle hinzufügen… unten.
+No routes yet: select a signal in the view, then New route for the selected signal.	Noch keine Routen: ein Signal in der Ansicht wählen, dann Neue Route für das gewählte Signal.
+No versions yet: one is kept every time the map is saved.	Noch keine Versionen: bei jedem Speichern der Karte wird eine behalten.

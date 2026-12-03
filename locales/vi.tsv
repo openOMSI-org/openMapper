@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Chọn kế
 Click beside the map to add a tile; click a tile for its water and imagery	Nhấp bên cạnh bản đồ để thêm ô; nhấp vào một ô để chỉnh nước và ảnh của nó
 Snap a vertex of this object to another vertex	Đưa một đỉnh của đối tượng này sang một đỉnh khác
 Snap an edge of this object to another edge or road	Đưa một cạnh của đối tượng này sang một cạnh hoặc đường khác
+No groups yet: select things in the view, type a name above and keep them.	Chưa có nhóm: chọn các thứ trong khung nhìn, nhập tên ở trên và giữ lại.
+No lines yet: New line below makes one.	Chưa có tuyến: Tuyến mới ở dưới sẽ tạo một tuyến.
+No stops yet: Pick stops on the map, or Add stop… below.	Chưa có điểm dừng: Chọn điểm dừng trên bản đồ, hoặc Thêm điểm dừng… ở dưới.
+No routes yet: select a signal in the view, then New route for the selected signal.	Chưa có tuyến: chọn một tín hiệu trong khung nhìn, rồi Tuyến mới cho tín hiệu đã chọn.
+No versions yet: one is kept every time the map is saved.	Chưa có phiên bản: mỗi lần lưu bản đồ sẽ giữ lại một phiên bản.

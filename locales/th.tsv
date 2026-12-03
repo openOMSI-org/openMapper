@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	เลื�
 Click beside the map to add a tile; click a tile for its water and imagery	คลิกข้างแผนที่เพื่อเพิ่มไทล์; คลิกไทล์เพื่อตั้งน้ำและภาพถ่าย
 Snap a vertex of this object to another vertex	สแน็ปจุดยอดของวัตถุนี้ไปยังจุดยอดอื่น
 Snap an edge of this object to another edge or road	สแนปขอบของวัตถุนี้ไปยังขอบหรือถนนอื่น
+No groups yet: select things in the view, type a name above and keep them.	ยังไม่มีกลุ่ม: เลือกสิ่งต่าง ๆ ในมุมมอง พิมพ์ชื่อด้านบนแล้วเก็บไว้
+No lines yet: New line below makes one.	ยังไม่มีสาย: สายใหม่ ด้านล่างจะสร้างให้
+No stops yet: Pick stops on the map, or Add stop… below.	ยังไม่มีป้าย: เลือกบนแผนที่ หรือ เพิ่มป้าย… ด้านล่าง
+No routes yet: select a signal in the view, then New route for the selected signal.	ยังไม่มีเส้นทาง: เลือกสัญญาณในมุมมอง แล้วกด เส้นทางใหม่สำหรับสัญญาณที่เลือก
+No versions yet: one is kept every time the map is saved.	ยังไม่มีเวอร์ชัน: ทุกครั้งที่บันทึกแผนที่จะเก็บไว้หนึ่งเวอร์ชัน

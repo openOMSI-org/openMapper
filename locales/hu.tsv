@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Válasszon 
 Click beside the map to add a tile; click a tile for its water and imagery	Kattintson a térkép mellé csempe hozzáadásához; kattintson egy csempére a vizéhez és képeihez
 Snap a vertex of this object to another vertex	Ennek az objektumnak egy csúcsának rögzítése egy másik csúcshoz
 Snap an edge of this object to another edge or road	Illessze az objektum szélét egy másik szélhez vagy úthoz
+No groups yet: select things in the view, type a name above and keep them.	Még nincs csoport: jelöljön ki elemeket a nézetben, írjon fent nevet, és tartsa meg őket.
+No lines yet: New line below makes one.	Még nincs járat: lent az Új járat létrehoz egyet.
+No stops yet: Pick stops on the map, or Add stop… below.	Még nincs megálló: Kiválasztás a térképen, vagy lent Hozzáadás…
+No routes yet: select a signal in the view, then New route for the selected signal.	Még nincs útvonal: jelöljön ki egy jelzőt a nézetben, majd Új útvonal a kijelölt jelzőhöz.
+No versions yet: one is kept every time the map is saved.	Még nincs verzió: a térkép minden mentésekor megmarad egy.

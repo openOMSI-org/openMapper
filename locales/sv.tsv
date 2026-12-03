@@ -3399,3 +3399,8 @@ Pick a ground texture on the left and drag on the ground to paint it	Välj en ma
 Click beside the map to add a tile; click a tile for its water and imagery	Klicka bredvid kartan för att lägga till en kartruta; klicka på en kartruta för dess vatten och bilder
 Snap a vertex of this object to another vertex	Fäst en vertex av detta objekt till en annan vertex
 Snap an edge of this object to another edge or road	Fäst en kant av detta objekt till en annan kant eller väg
+No groups yet: select things in the view, type a name above and keep them.	Inga grupper än: markera något i vyn, skriv ett namn ovan och spara det.
+No lines yet: New line below makes one.	Inga linjer än: Ny linje nedan skapar en.
+No stops yet: Pick stops on the map, or Add stop… below.	Inga hållplatser än: Välj på kartan, eller Lägg till hållplats… nedan.
+No routes yet: select a signal in the view, then New route for the selected signal.	Inga vägar än: markera en signal i vyn, sedan Ny väg för den markerade signalen.
+No versions yet: one is kept every time the map is saved.	Inga versioner än: en sparas varje gång kartan sparas.

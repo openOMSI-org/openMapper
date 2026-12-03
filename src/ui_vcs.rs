@@ -357,7 +357,7 @@ impl VcsWindow {
         let mut clicked = None;
         egui::ScrollArea::vertical().id_salt("vcs timeline").max_height(ui.available_height() * 0.45).auto_shrink([false, true]).show(ui, |ui| {
             if self.timeline.is_empty() {
-                ui.label(RichText::new(tr("No versions yet.", "Версий пока нет.")).color(pal().text_dim));
+                ui.label(RichText::new(tr("No versions yet: one is kept every time the map is saved.", "Версий пока нет: версия сохраняется при каждом сохранении карты.")).color(pal().text_dim));
             }
             for c in &self.timeline {
                 ui.horizontal(|ui| {
