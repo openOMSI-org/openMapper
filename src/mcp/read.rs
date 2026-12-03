@@ -5,7 +5,7 @@ use std::collections::HashMap;
 use glam::DVec2;
 use serde_json::{json, Value};
 
-use super::{number, p2, Args, Out, Reply, Server};
+use super::{number, p2, Args, Reply, Server};
 use crate::doc::{tile_of, tile_origin, Sel, TileKey};
 use crate::library::{Category, Kind};
 
@@ -623,10 +623,10 @@ impl Server {
 }
 
 /// So the tests can see what a tool gave.
-#[allow(dead_code)]
-pub(crate) fn out_json(o: Out) -> Value {
+#[cfg(test)]
+pub(crate) fn out_json(o: super::Out) -> Value {
     match o {
-        Out::Json(v) => v,
-        Out::Image { meta, .. } => meta,
+        super::Out::Json(v) => v,
+        super::Out::Image { meta, .. } => meta,
     }
 }

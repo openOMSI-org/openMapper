@@ -1042,7 +1042,8 @@ fn a_path_too_short_to_cut_is_left_alone() {
 fn openomsi_joins(a_end: DVec3, a_h: f64, b_start: DVec3, b_h: f64) -> bool {
     let d = (b_start.truncate() - a_end.truncate()).length();
     let dh = (((b_h - a_h + 540.0).rem_euclid(360.0)) - 180.0).abs();
-    d <= LINK_TOLERANCE && dh < LINK_ANGLE && (b_start.z - a_end.z).abs() < LINK_RISE
+    use crate::timetable::network::{LINK, LINK_RISE, LINK_TURN};
+    d <= LINK && dh < LINK_TURN && (b_start.z - a_end.z).abs() < LINK_RISE
 }
 
 /// `Connect the roads` makes the crossing's ends meet the road lanes' by openOMSI's own

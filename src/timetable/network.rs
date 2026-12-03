@@ -14,10 +14,12 @@ use omsi_scenery::PathDef;
 use crate::doc::{tile_origin, Document, TileKey};
 use crate::place::Pose;
 
-/// How near a lane's end must lie to the next one's start to be linked (m).
-const LINK: f64 = 1.5;
+/// How near a lane's end must lie to the next one's start to be linked (m). These three are
+/// openOMSI's own rule (`omsi-sim/src/traffic/extend.rs`), which joins lanes by geometry and
+/// never reads `[splinehelper]`: a crossing's paths have to meet the roads by them.
+pub(crate) const LINK: f64 = 1.5;
 /// How far the headings at a link may differ (degrees).
-const LINK_TURN: f64 = 40.0;
+pub(crate) const LINK_TURN: f64 = 40.0;
 /// How far apart in height a lane's end and the next one's start may lie (m), as openOMSI
 /// links them: a road object's lane a little off the road's still runs on into it.
 pub(crate) const LINK_RISE: f64 = 3.0;

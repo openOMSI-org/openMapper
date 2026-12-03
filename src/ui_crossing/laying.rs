@@ -499,20 +499,6 @@ pub(super) fn split_path(crossing: &mut Crossing, i: usize, at: f64) -> Option<u
     Some(i + 1)
 }
 
-/// How near (m) one lane's leaving end and the next lane's entering end must lie to be joined,
-/// how far apart in height they may be, and how far their headings may differ: openOMSI's own
-/// rule (`openOMSI-main/crates/omsi-sim/src/traffic/extend.rs`, `LINK_TOLERANCE`, `dh < 40`
-/// and `(s.z - e.z).abs() < 3.0`). It joins lanes by geometry and **never reads
-/// `[splinehelper]`**, so a crossing's paths have to meet the roads by these numbers before
-/// openOMSI will drive traffic from one into the other. The link check is made against them
-/// (see the tests below, which apply the rule itself).
-#[allow(dead_code)]
-pub(super) const LINK_TOLERANCE: f64 = 1.5;
-#[allow(dead_code)]
-pub(super) const LINK_RISE: f64 = 3.0;
-#[allow(dead_code)]
-pub(super) const LINK_ANGLE: f64 = 40.0;
-
 /// How far (m) a crossing end may be from a road end and be put onto it, and how far it may be
 /// and still be reached with one connecting piece. Beyond that the road end is taken to be a
 /// lane passing the crossing rather than one ending at it.
@@ -670,7 +656,7 @@ pub(super) fn align_end(crossing: &mut Crossing, i: usize, at_start: bool, to: D
 }
 
 /// Line the crossing's path ends up with the road lanes round it, so that openOMSI's own lane
-/// joining finds them (see [`LINK_TOLERANCE`]). Each road end is taken in turn, nearest first:
+/// joining finds them (see `crate::timetable::network::LINK`). Each road end is taken in turn, nearest first:
 /// a crossing end of the same kind within [`LINK_MOVE`] is put onto it; within [`LINK_CONNECT`]
 /// one connecting piece is added; further than that it is left and said so.
 ///

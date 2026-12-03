@@ -178,7 +178,6 @@ impl Renderer {
             })
         };
         let sky_pipeline = sky(format, samples);
-        let thumb_sky = sky(thumb_fmt, 1);
         // (reversed depth: what is nearer has the greater depth)
         let overlay_with = |label: &str, write: bool, compare: wgpu::CompareFunction| {
             device.create_render_pipeline(&wgpu::RenderPipelineDescriptor {
@@ -310,7 +309,6 @@ impl Renderer {
             spline_blend_cull,
             thumb_opaque,
             thumb_blend,
-            thumb_sky,
             sky_pipeline,
             overlay_pipeline,
             overlay_buf: None,

@@ -160,7 +160,6 @@ impl Renderer {
                         }
                     }
                 }
-                let _ = &self.thumb_sky;
             }
             queue.submit([enc.finish()]);
             // OPENMAPPER_THUMBS=<folder>: the pictures saved too (checks without a person at the screen)

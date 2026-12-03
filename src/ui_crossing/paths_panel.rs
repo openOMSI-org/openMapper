@@ -265,7 +265,6 @@ impl CrossingPaths {
         ui.separator();
         ui.label(RichText::new(format!("{} ({})", tr("Paths picked", "Выбрано путей"), sel.len())).strong());
         ui.label(RichText::new(tr("Set what they share. A path's own numbers are edited one at a time", "Задайте общее. Собственные числа пути правятся по одному")).small().color(pal().text_dim));
-        let n = sel.len();
         let set = |paths: &mut Vec<Path>, done: &mut bool, f: &dyn Fn(&mut Path)| {
             for q in &sel {
                 if let Some(p) = paths.get_mut(*q) {
@@ -274,7 +273,6 @@ impl CrossingPaths {
                 }
             }
         };
-        let _ = n;
         // (the values they hold, so a mixed one can say so instead of showing the first)
         let kinds: std::collections::BTreeSet<i32> = sel.iter().filter_map(|q| sheet.crossing.paths.get(*q).map(|p| p.kind())).collect();
         let widths: std::collections::BTreeSet<u32> = sel.iter().filter_map(|q| sheet.crossing.paths.get(*q).map(|p| p.v[9].to_bits())).collect();

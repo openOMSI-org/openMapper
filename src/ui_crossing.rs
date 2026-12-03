@@ -924,8 +924,8 @@ impl CrossingPaths {
     }
 
     /// `Connect the roads`: line the crossing's ends up with the road lanes round it, so
-    /// openOMSI joins them. Its rule is geometric - same kind, within [`LINK_TOLERANCE`]
-    /// horizontally, [`LINK_RISE`] in height and [`LINK_ANGLE`] of heading - and it never reads
+    /// openOMSI joins them. Its rule is geometric (`timetable::network`'s `LINK`,
+    /// `LINK_RISE`, `LINK_TURN`): same kind, near enough across, in height and in heading - and it never reads
     /// `[splinehelper]`, so the helper points alone do not make a road drive through.
     ///
     /// True when at least one road end was linked; what happened to every one of them is kept

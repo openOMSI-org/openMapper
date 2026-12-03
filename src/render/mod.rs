@@ -413,7 +413,6 @@ pub struct Renderer {
     spline_blend_cull: wgpu::RenderPipeline,
     thumb_opaque: wgpu::RenderPipeline,
     thumb_blend: wgpu::RenderPipeline,
-    thumb_sky: wgpu::RenderPipeline,
     sky_pipeline: wgpu::RenderPipeline,
     overlay_pipeline: wgpu::RenderPipeline,
     overlay_buf: Option<(wgpu::Buffer, u32)>,
@@ -1108,12 +1107,6 @@ fn terrain_vertices(doc: &Document, k: TileKey) -> Vec<TerrainVertex> {
     out
 }
 
-#[allow(dead_code)]
-fn v4(v: Vec3, w: f32) -> Vec4 {
-    v.extend(w)
-}
-
-/// Towards the sun: high in the south-west of a summer afternoon.
 /// An RGBA8 texture read back from the GPU.
 fn read_texture(gpu: &Gpu, tex: &wgpu::Texture) -> anyhow::Result<image::RgbaImage> {
     let (w, h) = (tex.width(), tex.height());

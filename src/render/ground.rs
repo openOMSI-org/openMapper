@@ -297,6 +297,5 @@ impl Renderer {
                 wgpu::BindGroupEntry { binding: 3, resource: wgpu::BindingResource::Sampler(&self.linear) },
             ],
         }));
-        let _ = &self.zero_mask;
     }
 }

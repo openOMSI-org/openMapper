@@ -10,8 +10,7 @@ impl Renderer {
         let eye = cam.eye() - cam.origin();
         let day = daylight::light(self.daytime);
         let sun = day.sun;
-        let (n, f) = cam.near_far();
-        let _ = n;
+        let (_, f) = cam.near_far();
         let light = light_view(cam, sun, self.quality.shadow_size().max(1), self.quality.shadow_reach().max(40.0));
         let brush = extras.brush.map(|b| [(b.centre.x - anchor.x) as f32, (b.centre.y - anchor.y) as f32, b.radius, 1.0]).unwrap_or([0.0; 4]);
         let ht = extras.highlight_tile.map(|t| [t.0 as f32, t.1 as f32]).unwrap_or([1e9, 1e9]);
