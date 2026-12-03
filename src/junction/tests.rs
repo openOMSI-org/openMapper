@@ -406,6 +406,32 @@ fn plain_asphalt_leaves_out_a_thin_dashed_line() {
     let _ = std::fs::remove_dir_all(&dir);
 }
 
+/// A plate's asphalt goes with everything its road's texture has beside it (#41): its winter
+/// pictures made the same way, in their own format, and its .cfg and .surf copied, all under
+/// the plate texture's name; a file only starting with the same letters is not taken.
+#[test]
+fn a_plates_asphalt_brings_its_seasons_cfg_and_surf() {
+    let dir = test_dir("companions");
+    let road = dir.join("road");
+    let to = dir.join("made");
+    std::fs::create_dir_all(&road).unwrap();
+    std::fs::create_dir_all(&to).unwrap();
+    let img = lane_texture(false);
+    let save = |name: &str| image::RgbaImage::from_raw(256, 128, img.rgba.clone()).unwrap().save(road.join(name)).unwrap();
+    save("asph.png");
+    save("asph_wintersnow.png");
+    save("asphalt_old.png");
+    std::fs::write(road.join("asph.png.cfg"), "[matl_nightmap]\r\n").unwrap();
+    std::fs::write(road.join("asph.surf"), "[surface]\r\n1\r\n").unwrap();
+    let out = plain_like(&road.join("asph.png"), 0.25, 0.125, 8.0, 3.0 / 0.9, &to).expect("the plate's asphalt");
+    assert_eq!(out, to.join("asph_junction2.png"));
+    assert!(omsi_texture::decode_file(&to.join("asph_junction2_wintersnow.png")).is_ok(), "the winter picture, made the same way");
+    assert_eq!(std::fs::read_to_string(to.join("asph_junction2.png.cfg")).unwrap(), "[matl_nightmap]\r\n");
+    assert_eq!(std::fs::read_to_string(to.join("asph_junction2.surf")).unwrap(), "[surface]\r\n1\r\n");
+    assert!(!std::fs::read_dir(&to).unwrap().flatten().any(|e| e.file_name().to_string_lossy().contains("old")), "another texture taken along");
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
 /// Where the arms come in at different heights the roadway folds along its fan; the paint
 /// lies on it all the same, every piece just over the triangle it is on.
 #[test]
