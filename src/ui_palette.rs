@@ -50,6 +50,7 @@ fn commands() -> Vec<Command> {
         cmd!(Icon::UploadFile, "Export a plan of the map…", "Экспорт плана карты…", "svg picture print network scheme картинка печать схема", "", |_, _, a| a.push(Action::ExportPlan)),
         cmd!(Icon::Import, "Import assets…", "Импорт ассетов…", "model obj fbx gltf blender mod zip модель мод", "", |_, _, a| a.push(Action::Import)),
         cmd!(Icon::Backup, "Earlier versions…", "Прошлые версии…", "backup restore бэкап восстановить", "", |st, _, _| st.versions_open = true),
+        cmd!(Icon::History, "History and branches…", "История и ветки…", "version branch merge diff proposal git версия ветка слияние сравнить предложение", "", |st, _, _| st.vcs.open = true),
         cmd!(Icon::People, "Multiplayer…", "Совместная правка…", "collaborate together network host join вместе сеть", "", |_, _, a| a.push(Action::Multiplayer)),
         cmd!(Icon::Settings, "Settings…", "Настройки…", "preferences options параметры", "Ctrl+,", |st, _, _| st.help_open = true),
         cmd!(Icon::Close, "Close map", "Закрыть карту", "", "", |_, _, a| a.push(Action::Close)),

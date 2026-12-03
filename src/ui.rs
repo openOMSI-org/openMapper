@@ -274,6 +274,8 @@ pub struct UiState {
     pub groups: crate::ui_groups::Groups,
     /// The window of the map's earlier versions (backups of its saves).
     pub versions_open: bool,
+    /// File > History and branches.
+    pub vcs: crate::ui_vcs::VcsWindow,
     /// The window of the edits made (undo and redo by a click).
     pub history_open: bool,
     /// The preferences' starred and recently used assets, for the catalogue.
@@ -352,6 +354,7 @@ impl Default for UiState {
             find: Default::default(),
             groups: Default::default(),
             versions_open: false,
+            vcs: Default::default(),
             history_open: false,
             favourites: Vec::new(),
             rule_presets: Vec::new(),
@@ -913,6 +916,7 @@ pub fn editor(root: &mut egui::Ui, st: &mut UiState, u: EditorUi, actions: &mut 
     history_window(&ctx, st, ed, actions);
     st.merge.window(&ctx, ed, lib);
     crate::ui_palette::window(&ctx, st, ed, actions);
+    st.vcs.window(&ctx, ed, actions);
     if let Some(doc) = &ed.doc {
         crate::doc::safe::versions_window(&ctx, &mut st.versions_open, &doc.dir, actions);
     }
@@ -980,6 +984,9 @@ fn menu_bar(root: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, can_undo: bo
                 }
                 if menu_item(ui, Icon::Backup, tr("Earlier versions…", "Прошлые версии…"), "", true) {
                     st.versions_open = true;
+                }
+                if menu_item(ui, Icon::History, tr("History and branches…", "История и ветки…"), "", true) {
+                    st.vcs.open = true;
                 }
                 if menu_item(ui, Icon::People, tr("Multiplayer…", "Совместная правка…"), "", true) {
                     actions.push(Action::Multiplayer);

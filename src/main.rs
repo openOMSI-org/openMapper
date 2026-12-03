@@ -147,6 +147,7 @@ mod ui_newmap;
 mod trace;
 mod ui_timetable;
 mod ui_trace;
+mod ui_vcs;
 mod ui_traffic;
 
 /// A program without a console of its own (Windows' GUI subsystem) writes its log and the

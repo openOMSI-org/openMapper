@@ -427,6 +427,7 @@ impl App {
         match loaded {
             Ok(doc) => {
                 self.prefs.push_recent(cfg);
+                self.ui.vcs.map_opened(&doc, &self.collab.name);
                 self.after_open(doc);
             }
             Err(e) => self.ed.error(format!("{}: {e}", tr("Could not open the map", "Не удалось открыть карту"))),
@@ -778,6 +779,10 @@ impl App {
         // OPENMAPPER_HISTORY=1: the edit history open
         if std::env::var_os("OPENMAPPER_HISTORY").is_some() {
             self.ui.history_open = true;
+        }
+        // OPENMAPPER_VCS=1: History and branches open
+        if std::env::var_os("OPENMAPPER_VCS").is_some() {
+            self.ui.vcs.open = true;
         }
         // OPENMAPPER_LEVEL=1: the ground levelled under what OPENMAPPER_SELECT selected
         if std::env::var_os("OPENMAPPER_LEVEL").is_some() {
@@ -1279,6 +1284,9 @@ impl App {
         if let Some(r) = &self.roots {
             self.ui.maps = install::list_maps(r);
         }
+        // (kept as a version in the map's history)
+        let steps = self.ed.history.steps().0.into_iter().map(str::to_string).collect();
+        self.ui.vcs.saved(doc, steps, &self.collab.name);
         self.ed.toast(format!("{} {dir}", tr("Saved:", "Сохранено:")));
         let gone = self.ed.clean_junction_files();
         if gone > 0 {
@@ -3144,6 +3152,7 @@ impl App {
             crate::ui_edit::paint_ruler(&ctx, &self.ed, &self.cam, self.view);
             crate::ruler_area::paint(&ctx, &self.ed, &self.cam, self.view);
             crate::ui_edit::paint_cut(&ctx, &self.ed, &self.cam, self.view);
+            crate::ui_vcs::paint(&ctx, &self.ui.vcs, &self.ed, &self.cam, self.view);
             crate::collab::presence::paint(&ctx, &self.collab, &self.ed, &self.cam, self.view);
             crate::ui_menu::show(&ctx, &mut self.ui.view_menu, &mut self.ed, &self.lib, &mut actions);
             crate::ui_edit::road_entry(&ctx, &mut self.ed, self.view, &mut actions);
