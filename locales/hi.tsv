@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	अधिकतम स्नैप दूरी
 Snapped to nearby path	पास के पथ से जोड़ा गया
 No nearby path within reach	दूरी के भीतर कोई पास का पथ नहीं मिला
+Merged spline	मर्ज किया गया स्प्लाइन
+Merge .sli…	.sli मर्ज करें…
+Import another .sli spline and merge its profiles, textures and paths beside this one	अन्य .sli स्प्लाइन आयात करें और उसके प्रोफ़ाइल, टेक्सचर और पथ को इसके साथ मर्ज करें
+Use on map	नक्शे पर उपयोग करें
+Save changes, reload the spline library and pick this spline in the Roads tool	बदलाव सहेजें, स्प्लाइन लाइब्रेरी रीलोड करें और सड़क टूल में इस स्प्लाइन को चुनें
+Snap	स्नैप
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	खींचे गए शीर्षों को पास के बिंदुओं या 0.05 मी ग्रिड से स्नैप करें (अक्षम करने के लिए Ctrl दबाए रखें)
+0 is straight; positive turns right, negative turns left	0 सीधा है; धनात्मक दाईं ओर, ऋणात्मक बाईं ओर मुड़ता है
+Grade	ढाल
+Assign	लागू करें
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	चुने गए पैलेट टेक्सचर को चयनित प्रोफ़ाइल पर लागू करें (या थंबनेल पर डबल-क्लिक करें)
+Auto from profiles	प्रोफ़ाइल से स्वतः बनाएँ
+Generate height profiles automatically from the horizontal spans of graphical profiles	ग्राफ़िकल प्रोफ़ाइल के क्षैतिज खंडों से स्वतः ऊँचाई प्रोफ़ाइल बनाएँ
+Scale texture by length	लंबाई के अनुसार टेक्सचर स्केल करें
+Mirror copy	मिरर कॉपी
+Fit UVs	UV फ़िट करें
+Mirror UVs	UV मिरर करें
+Lock U/V ratio	U/V अनुपात लॉक करें
+Spline properties	स्प्लाइन गुण
+Editor only ([onlyeditor])	केवल संपादक में ([onlyeditor])
+Centre origin	मूल बिंदु केंद्र में करें
+Move the root origin (0, 0) to the horizontal centre of the spline	मूल बिंदु (0, 0) को स्प्लाइन के क्षैतिज केंद्र में ले जाएँ
+Ready to lay on the map	नक्शे पर बिछाने के लिए तैयार
+Save the .sli inside your OMSI Splines folder to place it on the map	नक्शे पर लगाने के लिए .sli को अपने OMSI Splines फ़ोल्डर में सहेजें
+Hide trees	पेड़ छिपाएँ
+Trees hidden: click to show trees in the view again	पेड़ छिपे हुए हैं: दृश्य में पेड़ फिर से दिखाने के लिए क्लिक करें
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	पेड़ छिपाएँ: दृश्य में 2D और 3D पेड़ छिपाएँ ताकि नीचे की सड़कें और चौराहे साफ़ दिखें

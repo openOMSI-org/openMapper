@@ -3359,3 +3359,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	Maximale vastklikafstand
 Snapped to nearby path	Vastgeklikt aan nabij pad
 No nearby path within reach	Geen nabij pad binnen bereik
+Merged spline	Spline samengevoegd
+Merge .sli…	.sli samenvoegen…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Importeer een andere .sli-spline en voeg profielen, texturen en paden naast deze samen
+Use on map	Gebruiken op kaart
+Save changes, reload the spline library and pick this spline in the Roads tool	Wijzigingen opslaan, splinebibliotheek herladen en deze spline kiezen in het Wegen-gereedschap
+Snap	Vastklikken
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Klik gesleepte punten vast aan nabije punten of het 0,05 m-raster (houd Ctrl ingedrukt om uit te schakelen)
+0 is straight; positive turns right, negative turns left	0 is recht; positief buigt naar rechts, negatief naar links
+Grade	Helling
+Assign	Toewijzen
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Wijs de geselecteerde palettextuur toe aan het geselecteerde profiel (of dubbelklik op een miniatuur)
+Auto from profiles	Auto uit profielen
+Generate height profiles automatically from the horizontal spans of graphical profiles	Genereer automatisch hoogteprofielen uit de horizontale delen van grafische profielen
+Scale texture by length	Textuur schalen op lengte
+Mirror copy	Spiegelkopie
+Fit UVs	UV passen
+Mirror UVs	UV spiegelen
+Lock U/V ratio	U/V-verhouding vergrendelen
+Spline properties	Spline-eigenschappen
+Editor only ([onlyeditor])	Alleen in editor ([onlyeditor])
+Centre origin	Oorsprong centreren
+Move the root origin (0, 0) to the horizontal centre of the spline	Verplaats de oorsprong (0, 0) naar het horizontale midden van de spline
+Ready to lay on the map	Klaar om op de kaart te leggen
+Save the .sli inside your OMSI Splines folder to place it on the map	Sla het .sli-bestand op in je OMSI-map Splines om het op de kaart te plaatsen
+Hide trees	Bomen verbergen
+Trees hidden: click to show trees in the view again	Bomen verborgen: klik om bomen weer in de weergave te tonen
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Bomen verbergen: verbergt 2D- en 3D-bomen in de weergave zodat wegen en kruispunten eronder goed zichtbaar zijn

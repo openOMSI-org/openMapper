@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	Distància màxima d'ajust
 Snapped to nearby path	Ajustat al camí proper
 No nearby path within reach	Cap camí proper dins l'abast
+Merged spline	Spline combinat
+Merge .sli…	Combina .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Importa un altre spline .sli i combina els seus perfils, textures i camins al costat d'aquest
+Use on map	Usa al mapa
+Save changes, reload the spline library and pick this spline in the Roads tool	Desa els canvis, recarrega la biblioteca d'splines i tria aquest spline a l'eina de carreteres
+Snap	Ajusta
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Ajusta els vèrtexs arrossegats als punts propers o a la graella de 0,05 m (mantén Ctrl per desactivar)
+0 is straight; positive turns right, negative turns left	0 és recte; positiu gira a la dreta, negatiu a l'esquerra
+Grade	Pendent
+Assign	Assigna
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Assigna la textura seleccionada de la paleta al perfil seleccionat (o fes doble clic a una miniatura)
+Auto from profiles	Auto des dels perfils
+Generate height profiles automatically from the horizontal spans of graphical profiles	Genera automàticament els perfils d'alçada a partir dels trams horitzontals dels perfils gràfics
+Scale texture by length	Escala la textura segons la longitud
+Mirror copy	Còpia mirall
+Fit UVs	Ajusta UV
+Mirror UVs	Emmiralla UV
+Lock U/V ratio	Bloqueja la proporció U/V
+Spline properties	Propietats de l'spline
+Editor only ([onlyeditor])	Només a l'editor ([onlyeditor])
+Centre origin	Centra l'origen
+Move the root origin (0, 0) to the horizontal centre of the spline	Mou l'origen (0, 0) al centre horitzontal de l'spline
+Ready to lay on the map	Llest per col·locar al mapa
+Save the .sli inside your OMSI Splines folder to place it on the map	Desa el .sli dins la carpeta Splines d'OMSI per col·locar-lo al mapa
+Hide trees	Amaga els arbres
+Trees hidden: click to show trees in the view again	Arbres amagats: fes clic per tornar a mostrar els arbres a la vista
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Amaga els arbres: amaga els arbres 2D i 3D a la vista per veure fàcilment les carreteres i cruïlles de sota

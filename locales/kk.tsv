@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	Ең үлкен тарту қашықтығы
 Snapped to nearby path	Жақын жолға тартылды
 No nearby path within reach	Қашықтық ішінде жақын жол жоқ
+Merged spline	Сплайн біріктірілді
+Merge .sli…	.sli біріктіру…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Басқа .sli сплайнын импорттап, оның профильдерін, текстуралары мен жолдарын осының жанына біріктіру
+Use on map	Картада қолдану
+Save changes, reload the spline library and pick this spline in the Roads tool	Өзгерістерді сақтап, сплайн кітапханасын қайта жүктеп, Жолдар құралында осы сплайнды таңдау
+Snap	Байлау
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Сүйрелген төбелерді жақын нүктелерге немесе 0,05 м торына байлау (өшіру үшін Ctrl басып тұрыңыз)
+0 is straight; positive turns right, negative turns left	0 — түзу; оң мән оңға, теріс мән солға бұрылады
+Grade	Еңістік
+Assign	Тағайындау
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Палитрада таңдалған текстураны таңдалған профильге тағайындау (немесе эскизді екі рет басыңыз)
+Auto from profiles	Профильдерден авто
+Generate height profiles automatically from the horizontal spans of graphical profiles	Графикалық профильдердің көлденең бөліктерінен биіктік профильдерін автоматты түрде жасау
+Scale texture by length	Текстураны ұзындық бойынша созу
+Mirror copy	Айналық көшірме
+Fit UVs	UV сәйкестендіру
+Mirror UVs	UV шағылыстыру
+Lock U/V ratio	U/V қатынасын бекіту
+Spline properties	Сплайн қасиеттері
+Editor only ([onlyeditor])	Тек редакторда ([onlyeditor])
+Centre origin	Бастапқы нүктені орталау
+Move the root origin (0, 0) to the horizontal centre of the spline	Бастапқы нүктені (0, 0) сплайнның көлденең ортасына жылжыту
+Ready to lay on the map	Картаға салуға дайын
+Save the .sli inside your OMSI Splines folder to place it on the map	Картаға қою үшін .sli файлын OMSI Splines қалтасына сақтаңыз
+Hide trees	Ағаштарды жасыру
+Trees hidden: click to show trees in the view again	Ағаштар жасырылған: көріністе қайта көрсету үшін басыңыз
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ағаштарды жасыру: астындағы жолдар мен қиылыстар анық көрінуі үшін 2D және 3D ағаштарды жасыру

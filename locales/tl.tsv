@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	Pinakamalaking distansya ng pag-snap
 Snapped to nearby path	Nai-snap sa malapit na path
 No nearby path within reach	Walang malapit na path sa loob ng abot
+Merged spline	Pinagsamang spline
+Merge .sli…	Pagsamahin ang .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Mag-import ng isa pang .sli spline at pagsamahin ang mga profile, texture at path nito sa tabi nito
+Use on map	Gamitin sa mapa
+Save changes, reload the spline library and pick this spline in the Roads tool	I-save ang mga pagbabago, i-reload ang spline library at piliin ang spline na ito sa Roads tool
+Snap	Snap
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	I-snap ang mga hinihilang vertex sa malapit na point o 0.05 m grid (pindutin nang matagal ang Ctrl para i-off)
+0 is straight; positive turns right, negative turns left	0 ay tuwid; positibo ay liko sa kanan, negatibo ay liko sa kaliwa
+Grade	Hilig
+Assign	Ilapat
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Ilapat ang napiling palette texture sa napiling profile (o i-double-click ang thumbnail)
+Auto from profiles	Auto mula sa mga profile
+Generate height profiles automatically from the horizontal spans of graphical profiles	Awtomatikong bumuo ng mga height profile mula sa mga pahalang na bahagi ng mga graphical profile
+Scale texture by length	I-scale ang texture ayon sa haba
+Mirror copy	Mirror copy
+Fit UVs	I-fit ang UV
+Mirror UVs	I-mirror ang UV
+Lock U/V ratio	I-lock ang U/V ratio
+Spline properties	Mga katangian ng spline
+Editor only ([onlyeditor])	Sa editor lamang ([onlyeditor])
+Centre origin	Igitna ang origin
+Move the root origin (0, 0) to the horizontal centre of the spline	Ilipat ang origin (0, 0) sa gitnang pahalang ng spline
+Ready to lay on the map	Handa nang ilatag sa mapa
+Save the .sli inside your OMSI Splines folder to place it on the map	I-save ang .sli sa loob ng iyong OMSI Splines folder upang mailagay ito sa mapa
+Hide trees	Itago ang mga puno
+Trees hidden: click to show trees in the view again	Nakatago ang mga puno: i-click upang ipakita muli ang mga puno sa view
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Itago ang mga puno: itago ang mga 2D at 3D na puno sa view upang madaling makita ang mga kalsada at interseksyon sa ilalim

@@ -1628,10 +1628,13 @@ impl Renderer {
                     }
                     parents.insert(o.id, (pose, model));
                 }
-                // the rows along the splines (lamps, posts, parking bays)
+                // the rows along the splines (lamps, posts, parking bays, roadside trees)
                 let org = tile_origin(*k);
-                for a in t.spline_attachments.iter().filter(|_| !extras.hide[1]) {
+                for a in &t.spline_attachments {
                     let Some(model) = assets.object(&a.file) else { continue };
+                    if model.technical && !extras.show_technical || hidden_layer(&model, extras) {
+                        continue;
+                    }
                     let rel_key = self.model_with_labels(device, &a.file.to_lowercase(), &model, &a.strings, assets);
                     let objs = crate::place::row_objects(a, &t.splines, org, &rows);
                     let first = objs.iter().map(|o| o.index).min();
@@ -3015,7 +3018,7 @@ fn marker_mesh() -> MeshData {
 /// The object is in a layer left out of the view (trees, or the other objects; what the
 /// game does not show goes by its own switch).
 pub fn hidden_layer(model: &ObjectModel, extras: &FrameExtras) -> bool {
-    !model.technical && if model.tree.is_some() { extras.hide[0] } else { extras.hide[1] }
+    !model.technical && if model.tree.is_some() || model.is_tree { extras.hide[0] } else { extras.hide[1] }
 }
 
 /// The spline is left out of the view: `[onlyeditor]` ones - invisible streets, AI paths,

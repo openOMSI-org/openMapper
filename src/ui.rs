@@ -94,6 +94,8 @@ pub enum Action {
     SplineEditor(Option<String>),
     /// A `.sli` spline was saved on disk by the Spline Editor: reload it in the map view.
     SplineSaved(PathBuf),
+    /// Reload the spline library and pick this saved `.sli` immediately in the Roads tool.
+    SplineUseOnMap(PathBuf),
     /// The complex junction editor window.
     ComplexJunctions,
     /// The crossing path editor window on the picked object (or a crossing picked there).
@@ -1388,6 +1390,15 @@ fn toolbar(root: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, can_undo: boo
             help(st, &r, format!("{}{}", tr("Tile grid", "Сетка тайлов"), key_hint(Cmd::TileGrid)));
             if r.clicked() {
                 ed.show_grid = !ed.show_grid;
+            }
+            let r = tool_button(ui, Icon::Tree, ed.hide[0], true);
+            help(st, &r, if ed.hide[0] {
+                tr("Trees hidden: click to show trees in the view again", "Деревья скрыты: щёлкните, чтобы снова показать их на виде")
+            } else {
+                tr("Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see", "Скрыть деревья: спрятать 2D- и 3D-деревья на виде, чтобы было видно дороги и перекрёстки под ними")
+            });
+            if r.clicked() {
+                ed.hide[0] = !ed.hide[0];
             }
             let r = tool_button(ui, Icon::Objects, st.assets.open, true);
             help(st, &r, format!("{}{}", tr("Assets: every object and road type, with pictures", "Ассеты: все объекты и типы дорог с картинками"), key_hint(Cmd::Assets)));

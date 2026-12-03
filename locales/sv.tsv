@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	Maximalt snäppavstånd
 Snapped to nearby path	Snäppt till närliggande bana
 No nearby path within reach	Ingen närliggande bana inom räckhåll
+Merged spline	Sammanfogad spline
+Merge .sli…	Sammanfoga .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Importera en annan .sli-spline och sammanfoga dess profiler, texturer och banor bredvid denna
+Use on map	Använd på kartan
+Save changes, reload the spline library and pick this spline in the Roads tool	Spara ändringar, ladda om splinebiblioteket och välj denna spline i vägverktyget
+Snap	Snäpp
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Snäpp dragna punkter till närliggande punkter eller 0,05 m-rutnät (håll Ctrl för att inaktivera)
+0 is straight; positive turns right, negative turns left	0 är rakt; positivt svänger höger, negativt vänster
+Grade	Lutning
+Assign	Tilldela
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Tilldela den valda palettexturen till den valda profilen (eller dubbelklicka på en miniatyr)
+Auto from profiles	Auto från profiler
+Generate height profiles automatically from the horizontal spans of graphical profiles	Generera höjdprofiler automatiskt från de horisontella delarna av grafiska profiler
+Scale texture by length	Skala textur efter längd
+Mirror copy	Spegelkopia
+Fit UVs	Anpassa UV
+Mirror UVs	Spegla UV
+Lock U/V ratio	Lås U/V-förhållande
+Spline properties	Spline-egenskaper
+Editor only ([onlyeditor])	Endast i editorn ([onlyeditor])
+Centre origin	Centrera origo
+Move the root origin (0, 0) to the horizontal centre of the spline	Flytta origo (0, 0) till splinens horisontella mittpunkt
+Ready to lay on the map	Redo att läggas på kartan
+Save the .sli inside your OMSI Splines folder to place it on the map	Spara .sli-filen i din OMSI Splines-mapp för att placera den på kartan
+Hide trees	Dölj träd
+Trees hidden: click to show trees in the view again	Träd dolda: klicka för att visa träd i vyn igen
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Dölj träd: döljer 2D- och 3D-träd i vyn så att vägar och korsningar under dem syns tydligt

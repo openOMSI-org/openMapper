@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	Maximális illesztési távolság
 Snapped to nearby path	Közeli úthoz illesztve
 No nearby path within reach	Nincs közeli út a távolságon belül
+Merged spline	Egyesített spline
+Merge .sli…	.sli egyesítése…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Másik .sli spline importálása, profiljainak, textúráinak és útjainak egyesítése emellé
+Use on map	Használat a térképen
+Save changes, reload the spline library and pick this spline in the Roads tool	Változások mentése, spline-könyvtár újratöltése és ennek a spline-nak a kiválasztása az Út eszközben
+Snap	Illesztés
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	A húzott csúcspontokat közeli pontokhoz vagy a 0,05 m-es rácshoz illeszti (Ctrl: kikapcsolás)
+0 is straight; positive turns right, negative turns left	0 az egyenes; pozitív jobbra, negatív balra fordul
+Grade	Lejtés
+Assign	Hozzárendelés
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	A palettán kiválasztott textúra hozzárendelése a kijelölt profilhoz (vagy dupla kattintás a bélyegképre)
+Auto from profiles	Automatikus profilokból
+Generate height profiles automatically from the horizontal spans of graphical profiles	Magasságprofilok automatikus létrehozása a grafikus profilok vízszintes szakaszaiból
+Scale texture by length	Textúra nyújtása hossz szerint
+Mirror copy	Tükrözött másolat
+Fit UVs	UV igazítása
+Mirror UVs	UV tükrözése
+Lock U/V ratio	U/V arány zárolása
+Spline properties	Spline tulajdonságai
+Editor only ([onlyeditor])	Csak szerkesztőben ([onlyeditor])
+Centre origin	Origó középre
+Move the root origin (0, 0) to the horizontal centre of the spline	Az origót (0, 0) a spline vízszintes közepére helyezi
+Ready to lay on the map	Kész a térképre helyezésre
+Save the .sli inside your OMSI Splines folder to place it on the map	Mentsd a .sli fájlt az OMSI Splines mappájába, hogy a térképre helyezhesd
+Hide trees	Fák elrejtése
+Trees hidden: click to show trees in the view again	Fák elrejtve: kattints a fák újbóli megjelenítéséhez a nézetben
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Fák elrejtése: elrejti a 2D-s és 3D-s fákat a nézetben, hogy az alattuk lévő utak és kereszteződések jól látszódjanak

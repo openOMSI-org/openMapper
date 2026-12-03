@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	Distanza massima di aggancio
 Snapped to nearby path	Agganciato al percorso vicino
 No nearby path within reach	Nessun percorso vicino entro la distanza
+Merged spline	Spline unito
+Merge .sli…	Unisci .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Importa un altro spline .sli e unisci i suoi profili, texture e percorsi accanto a questo
+Use on map	Usa sulla mappa
+Save changes, reload the spline library and pick this spline in the Roads tool	Salva le modifiche, ricarica la libreria degli spline e seleziona questo spline nello strumento Strade
+Snap	Aggancia
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Aggancia i vertici trascinati ai punti vicini o alla griglia da 0,05 m (tieni premuto Ctrl per disattivare)
+0 is straight; positive turns right, negative turns left	0 è rettilineo; positivo curva a destra, negativo a sinistra
+Grade	Pendenza
+Assign	Assegna
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Assegna la texture selezionata nella tavolozza al profilo selezionato (oppure doppio clic su una miniatura)
+Auto from profiles	Auto dai profili
+Generate height profiles automatically from the horizontal spans of graphical profiles	Genera automaticamente i profili di altezza dai tratti orizzontali dei profili grafici
+Scale texture by length	Scala texture per lunghezza
+Mirror copy	Copia speculare
+Fit UVs	Adatta UV
+Mirror UVs	Specchia UV
+Lock U/V ratio	Blocca proporzione U/V
+Spline properties	Proprietà spline
+Editor only ([onlyeditor])	Solo nell'editor ([onlyeditor])
+Centre origin	Centra origine
+Move the root origin (0, 0) to the horizontal centre of the spline	Sposta l'origine (0, 0) al centro orizzontale dello spline
+Ready to lay on the map	Pronto per la posa sulla mappa
+Save the .sli inside your OMSI Splines folder to place it on the map	Salva il file .sli nella cartella Splines di OMSI per posizionarlo sulla mappa
+Hide trees	Nascondi alberi
+Trees hidden: click to show trees in the view again	Alberi nascosti: clicca per mostrare di nuovo gli alberi nella vista
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Nascondi alberi: nasconde alberi 2D e 3D nella vista per vedere facilmente strade e incroci sottostanti

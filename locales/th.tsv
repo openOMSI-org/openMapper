@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	ระยะดูดติดสูงสุด
 Snapped to nearby path	ดูดติดเส้นทางใกล้เคียงแล้ว
 No nearby path within reach	ไม่พบเส้นทางใกล้เคียงภายในระยะ
+Merged spline	รวมสไปลน์แล้ว
+Merge .sli…	รวม .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	นำเข้าสไปลน์ .sli อื่นแล้วรวมโปรไฟล์ พื้นผิว และเส้นทางไว้ข้างสไปลน์นี้
+Use on map	ใช้บนแผนที่
+Save changes, reload the spline library and pick this spline in the Roads tool	บันทึกการเปลี่ยนแปลง โหลดคลังสไปลน์ใหม่ และเลือกสไปลน์นี้ในเครื่องมือถนน
+Snap	ดูดติด
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	ดูดติดจุดที่ลากเข้ากับจุดใกล้เคียงหรือกริด 0.05 ม. (กด Ctrl ค้างเพื่อปิดชั่วคราว)
+0 is straight; positive turns right, negative turns left	0 คือทางตรง ค่าบวกโค้งขวา ค่าลบโค้งซ้าย
+Grade	ความชัน
+Assign	กำหนดใช้
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	กำหนดพื้นผิวที่เลือกจากแถบด้านล่างให้กับโปรไฟล์ที่เลือก (หรือดับเบิลคลิกที่รูปย่อ)
+Auto from profiles	สร้างอัตโนมัติจากโปรไฟล์
+Generate height profiles automatically from the horizontal spans of graphical profiles	สร้างโปรไฟล์ความสูงอัตโนมัติจากช่วงแนวนอนของโปรไฟล์กราฟิก
+Scale texture by length	ปรับขนาดพื้นผิวตามความยาว
+Mirror copy	คัดลอกแบบสะท้อน
+Fit UVs	ปรับพอดี UV
+Mirror UVs	สะท้อน UV
+Lock U/V ratio	ล็อกอัตราส่วน U/V
+Spline properties	คุณสมบัติสไปลน์
+Editor only ([onlyeditor])	แสดงเฉพาะในตัวแก้ไข ([onlyeditor])
+Centre origin	จัดจุดกำเนิดให้อยู่กึ่งกลาง
+Move the root origin (0, 0) to the horizontal centre of the spline	ย้ายจุดกำเนิด (0, 0) ไปที่กึ่งกลางแนวนอนของสไปลน์
+Ready to lay on the map	พร้อมวางบนแผนที่แล้ว
+Save the .sli inside your OMSI Splines folder to place it on the map	บันทึกไฟล์ .sli ไว้ในโฟลเดอร์ Splines ของ OMSI เพื่อนำไปวางบนแผนที่
+Hide trees	ซ่อนต้นไม้
+Trees hidden: click to show trees in the view again	ซ่อนต้นไม้อยู่: คลิกเพื่อแสดงต้นไม้ในมุมมองอีกครั้ง
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	ซ่อนต้นไม้: ซ่อนต้นไม้ 2D และ 3D ในมุมมองเพื่อให้มองเห็นถนนและทางแยกด้านล่างได้ง่าย

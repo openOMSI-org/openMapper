@@ -3354,3 +3354,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	最大吸附距离
 Snapped to nearby path	已吸附到附近路径
 No nearby path within reach	此距离内没有附近路径
+Merged spline	已合并样条
+Merge .sli…	合并 .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	导入另一个 .sli 样条，将其断面、纹理和路径合并到此样条旁边
+Use on map	在地图中使用
+Save changes, reload the spline library and pick this spline in the Roads tool	保存更改、重新加载样条库，并在道路工具中选中此样条
+Snap	吸附
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	拖动顶点时吸附到附近点或 0.05 m 网格（按住 Ctrl 暂时禁用）
+0 is straight; positive turns right, negative turns left	0 为直线；正值向右弯，负值向左弯
+Grade	坡度
+Assign	指定
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	将下方调色板中选中的纹理指定给选中的断面（或双击缩略图）
+Auto from profiles	从断面自动生成
+Generate height profiles automatically from the horizontal spans of graphical profiles	根据图形断面的水平区段自动生成高度轮廓
+Scale texture by length	按长度缩放纹理
+Mirror copy	镜像复制
+Fit UVs	自动铺满 UV
+Mirror UVs	镜像 UV
+Lock U/V ratio	锁定 U/V 比例
+Spline properties	样条属性
+Editor only ([onlyeditor])	仅在编辑器中显示 ([onlyeditor])
+Centre origin	原点居中
+Move the root origin (0, 0) to the horizontal centre of the spline	将基准原点 (0, 0) 移至此样条的水平中心
+Ready to lay on the map	已就绪，可在地图上铺设
+Save the .sli inside your OMSI Splines folder to place it on the map	请将 .sli 保存到 OMSI 的 Splines 文件夹内，才能在地图上铺设
+Hide trees	隐藏树木
+Trees hidden: click to show trees in the view again	已隐藏树木：点击可在视图中重新显示树木
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	隐藏树木：在视图中隐藏 2D 和 3D 树木，方便查看下方的道路与路口

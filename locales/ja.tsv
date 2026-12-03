@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	最大スナップ距離
 Snapped to nearby path	近くのパスにスナップしました
 No nearby path within reach	範囲内に近くのパスがありません
+Merged spline	スプラインを統合しました
+Merge .sli…	.sliを統合…
+Import another .sli spline and merge its profiles, textures and paths beside this one	別の .sli スプラインを読み込み、プロファイル・テクスチャ・パスを横に統合します
+Use on map	マップで使用
+Save changes, reload the spline library and pick this spline in the Roads tool	変更を保存し、スプラインライブラリを再読み込みして道路ツールでこのスプラインを選択します
+Snap	スナップ
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	ドラッグ中の頂点を近くの点や0.05 mグリッドにスナップします（Ctrlで一時解除）
+0 is straight; positive turns right, negative turns left	0は直線、正の値は右カーブ、負の値は左カーブ
+Grade	勾配
+Assign	割り当て
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	パレットで選んだテクスチャを選択中のプロファイルに割り当てます（サムネイルのダブルクリックも可）
+Auto from profiles	プロファイルから自動生成
+Generate height profiles automatically from the horizontal spans of graphical profiles	グラフィックプロファイルの水平区間から高さプロファイルを自動生成します
+Scale texture by length	長さに合わせてテクスチャを伸縮
+Mirror copy	反転コピー
+Fit UVs	UVフィット
+Mirror UVs	UV反転
+Lock U/V ratio	U/V比をロック
+Spline properties	スプラインのプロパティ
+Editor only ([onlyeditor])	エディタのみ表示 ([onlyeditor])
+Centre origin	原点を中央へ
+Move the root origin (0, 0) to the horizontal centre of the spline	基準原点 (0, 0) をスプラインの左右中央へ移動します
+Ready to lay on the map	マップへ配置できます
+Save the .sli inside your OMSI Splines folder to place it on the map	マップに配置するには .sli を OMSI の Splines フォルダ内に保存してください
+Hide trees	木を非表示
+Trees hidden: click to show trees in the view again	木は非表示です：クリックするとビューに再表示します
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	木を非表示：ビュー内の2D・3Dの木を隠し、下の道路や交差点を見やすくします

@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	Maksymalna odległość przyciągania
 Snapped to nearby path	Przyciągnięto do pobliskiej ścieżki
 No nearby path within reach	Brak pobliskiej ścieżki w zasięgu
+Merged spline	Połączono splajn
+Merge .sli…	Połącz .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Zaimportuj inny splajn .sli i połącz jego profile, tekstury oraz ścieżki obok bieżącego
+Use on map	Użyj na mapie
+Save changes, reload the spline library and pick this spline in the Roads tool	Zapisz zmiany, przeładuj bibliotekę splajnów i wybierz ten splajn w narzędziu Dróg
+Snap	Przyciąganie
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Przyciągaj przeciągane wierzchołki do pobliskich punktów lub siatki 0,05 m (przytrzymaj Ctrl, aby wyłączyć)
+0 is straight; positive turns right, negative turns left	0 to prosta; dodatnie skręca w prawo, ujemne w lewo
+Grade	Nachylenie
+Assign	Przypisz
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Przypisz wybraną teksturę z palety do zaznaczonego profilu (lub kliknij dwukrotnie miniaturę)
+Auto from profiles	Auto z profili
+Generate height profiles automatically from the horizontal spans of graphical profiles	Automatycznie wygeneruj profile wysokości na podstawie poziomych odcinków profili graficznych
+Scale texture by length	Skaluj teksturę do długości
+Mirror copy	Kopia lustrzana
+Fit UVs	Dopasuj UV
+Mirror UVs	Odbij UV
+Lock U/V ratio	Zablokuj proporcję U/V
+Spline properties	Właściwości splajnu
+Editor only ([onlyeditor])	Tylko w edytorze ([onlyeditor])
+Centre origin	Wyśrodkuj początek
+Move the root origin (0, 0) to the horizontal centre of the spline	Przenieś punkt początkowy (0, 0) na poziomy środek splajnu
+Ready to lay on the map	Gotowe do ułożenia na mapie
+Save the .sli inside your OMSI Splines folder to place it on the map	Zapisz plik .sli w folderze Splines w OMSI, aby móc go ułożyć na mapie
+Hide trees	Ukryj drzewa
+Trees hidden: click to show trees in the view again	Drzewa ukryte: kliknij, aby ponownie pokazać drzewa w widoku
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ukryj drzewa: ukrywa drzewa 2D i 3D w widoku, aby łatwo widzieć drogi i skrzyżowania pod nimi

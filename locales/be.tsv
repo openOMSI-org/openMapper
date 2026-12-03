@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	Найбольшая адлегласць прыцягвання
 Snapped to nearby path	Прыцягнута да суседняга шляху
 No nearby path within reach	Побач няма шляху ў межах адлегласці
+Merged spline	Аб'яднаны сплайн
+Merge .sli…	Аб'яднаць .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Імпартаваць іншы сплайн .sli і аб'яднаць яго профілі, тэкстуры і шляхі побач з гэтым
+Use on map	Выкарыстаць на карце
+Save changes, reload the spline library and pick this spline in the Roads tool	Захаваць змены, перазагрузіць бібліятэку сплайнаў і выбраць гэты сплайн у інструменце дарог
+Snap	Прывязка
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Прыцягваць перацягнутыя вяршыні да блізкіх пунктаў або сеткі 0,05 м (Ctrl — адключыць)
+0 is straight; positive turns right, negative turns left	0 — прамая; дадатнае значэнне паварочвае направа, адмоўнае — налева
+Grade	Ухіл
+Assign	Прызначыць
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Прызначыць выбраную тэкстуру палітры выбранаму профілю (або двойчы пстрыкніце мініяцюру)
+Auto from profiles	Аўта з профіляў
+Generate height profiles automatically from the horizontal spans of graphical profiles	Аўтаматычна стварыць профілі вышынь з гарызантальных участкаў графічных профіляў
+Scale texture by length	Расцягваць тэкстуру па даўжыні
+Mirror copy	Люстраная копія
+Fit UVs	Падагнаць UV
+Mirror UVs	Адлюстраваць UV
+Lock U/V ratio	Звязаць маштаб U/V
+Spline properties	Уласцівасці сплайна
+Editor only ([onlyeditor])	Толькі ў рэдактары ([onlyeditor])
+Centre origin	Цэнтраваць пачатак
+Move the root origin (0, 0) to the horizontal centre of the spline	Перамясціць пачатак каардынат (0, 0) у гарызантальны цэнтр сплайна
+Ready to lay on the map	Гатова да ўкладкі на карце
+Save the .sli inside your OMSI Splines folder to place it on the map	Захавайце .sli у папцы Splines OMSI, каб пакласці яго на карце
+Hide trees	Схаваць дрэвы
+Trees hidden: click to show trees in the view again	Дрэвы схаваны: пстрыкніце, каб зноў паказаць іх на выглядзе
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Схаваць дрэвы: схаваць 2D- і 3D-дрэвы на выглядзе, каб добра бачыць дарогі і скрыжаванні пад імі

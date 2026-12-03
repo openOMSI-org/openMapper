@@ -1784,6 +1784,24 @@ impl App {
                 let name = path.file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_default();
                 self.ed.toast(format!("{}: {name}", tr("Spline saved and reloaded", "Сплайн сохранён и перезагружен")));
             }
+            Action::SplineUseOnMap(path) => {
+                self.reload_content();
+                let rel = self.roots.as_ref().and_then(|roots| {
+                    let norm_p = path.canonicalize().unwrap_or_else(|_| path.clone());
+                    roots.all().into_iter().find_map(|r| {
+                        let norm_r = r.canonicalize().unwrap_or_else(|_| r.to_path_buf());
+                        norm_p.strip_prefix(&norm_r).ok().map(|s| s.to_string_lossy().replace('/', "\\"))
+                    })
+                });
+                if let Some(rel) = rel {
+                    self.ed.set_tool(Tool::Roads);
+                    self.ed.road_type = Some(rel.clone());
+                    self.spline_ed.open = false;
+                    self.ed.toast(format!("{}: {rel}", tr("Ready to lay on the map", "Готово к укладке на карте")));
+                } else {
+                    self.ed.toast(tr("Save the .sli inside your OMSI Splines folder to place it on the map", "Сохраните .sli в папку Splines OMSI, чтобы уложить его на карте"));
+                }
+            }
             Action::ComplexJunctions => self.cj.open = !self.cj.open,
             Action::CrossingPaths => {
                 // (its copy of the object would be on this disk only, and the map's others would get a path they lack)

@@ -3358,3 +3358,30 @@ Snap the ends of the selected paths to the nearest nearby path end within this d
 Maximum snap distance	Jarak tempel maksimum
 Snapped to nearby path	Ditempel ke jalur terdekat
 No nearby path within reach	Tidak ada jalur terdekat dalam jangkauan
+Merged spline	Spline digabungkan
+Merge .sli…	Gabung .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Impor spline .sli lain dan gabungkan profil, tekstur, serta jalurnya di samping spline ini
+Use on map	Gunakan di peta
+Save changes, reload the spline library and pick this spline in the Roads tool	Simpan perubahan, muat ulang pustaka spline, dan pilih spline ini di alat Jalan
+Snap	Tempel
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Tempelkan titik yang diseret ke titik terdekat atau kisi 0,05 m (tahan Ctrl untuk menonaktifkan)
+0 is straight; positive turns right, negative turns left	0 lurus; positif berbelok ke kanan, negatif ke kiri
+Grade	Kemiringan
+Assign	Terapkan
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Terapkan tekstur palet yang dipilih ke profil yang dipilih (atau klik ganda thumbnail)
+Auto from profiles	Otomatis dari profil
+Generate height profiles automatically from the horizontal spans of graphical profiles	Buat profil ketinggian secara otomatis dari rentang horizontal profil grafis
+Scale texture by length	Skalakan tekstur menurut panjang
+Mirror copy	Salinan cermin
+Fit UVs	Paskan UV
+Mirror UVs	Cerminkan UV
+Lock U/V ratio	Kunci rasio U/V
+Spline properties	Properti spline
+Editor only ([onlyeditor])	Hanya di editor ([onlyeditor])
+Centre origin	Pusatkan titik asal
+Move the root origin (0, 0) to the horizontal centre of the spline	Pindahkan titik asal (0, 0) ke tengah horizontal spline
+Ready to lay on the map	Siap dipasang di peta
+Save the .sli inside your OMSI Splines folder to place it on the map	Simpan file .sli di dalam folder Splines OMSI agar bisa dipasang di peta
+Hide trees	Sembunyikan pohon
+Trees hidden: click to show trees in the view again	Pohon disembunyikan: klik untuk menampilkan pohon kembali di tampilan
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Sembunyikan pohon: sembunyikan pohon 2D dan 3D di tampilan agar jalan dan persimpangan di bawahnya mudah terlihat
