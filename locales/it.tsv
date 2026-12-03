@@ -3379,3 +3379,10 @@ The map has no history yet	La mappa non ha ancora una cronologia
 The version the proposal is against (as it had it)	La versione su cui è fatta la proposta (come la aveva)
 Proposal	Proposta
 a file kept in the history is damaged	un file conservato nella cronologia è danneggiato
+Every version since the map's history began: File > History and branches	Ogni versione dall'inizio della cronologia della mappa: File > Cronologia e rami
+The files each of the last 10 saves replaced: put the map back as it was before one of them	I file sostituiti da ciascuno degli ultimi 10 salvataggi: riporta la mappa com'era prima di uno di essi
+Every version the map was saved as: what changed, branches, merging, proposals	Ogni versione in cui la mappa è stata salvata: cosa è cambiato, rami, unione, proposte
+Save the map first, and choose a branch other than the one the map is on	Salva prima la mappa e scegli un ramo diverso da quello su cui si trova la mappa
+Save the map first	Salva prima la mappa
+Type a name in the field first	Scrivi prima un nome nel campo
+Save the map first, and type the new branch's name in the field above	Salva prima la mappa e scrivi il nome del nuovo ramo nel campo qui sopra

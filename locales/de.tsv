@@ -3377,3 +3377,10 @@ The map has no history yet	Die Karte hat noch keinen Verlauf
 The version the proposal is against (as it had it)	Die Version, auf die sich der Vorschlag bezieht (so wie er sie hatte)
 Proposal	Vorschlag
 a file kept in the history is damaged	eine im Verlauf gespeicherte Datei ist beschädigt
+Every version since the map's history began: File > History and branches	Jede Version seit Beginn des Kartenverlaufs: Datei > Verlauf und Zweige
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Die Dateien, die jedes der letzten 10 Speichern ersetzt hat: die Karte auf den Stand vor einem davon zurücksetzen
+Every version the map was saved as: what changed, branches, merging, proposals	Jede Version, als die die Karte gespeichert wurde: was sich geändert hat, Zweige, Zusammenführen, Vorschläge
+Save the map first, and choose a branch other than the one the map is on	Zuerst die Karte speichern und einen anderen Zweig wählen als den, auf dem die Karte liegt
+Save the map first	Zuerst die Karte speichern
+Type a name in the field first	Zuerst einen Namen in das Feld eingeben
+Save the map first, and type the new branch's name in the field above	Zuerst die Karte speichern und oben im Feld den Namen des neuen Zweigs eingeben

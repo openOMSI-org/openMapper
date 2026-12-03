@@ -260,7 +260,7 @@ impl VcsWindow {
             ui.separator();
             ui.horizontal(|ui| {
                 ui.add(egui::TextEdit::singleline(&mut self.message).hint_text(tr("What this version is", "Что это за версия")).desired_width(240.0));
-                if ui.add_enabled(!dirty, egui::Button::new(icons::labelled(Icon::Bookmark, tr("Keep a version", "Сохранить версию")))).on_hover_text(tr("The map as saved, kept in its history with this message", "Карта в сохранённом виде попадёт в историю с этим описанием")).clicked() {
+                if ui.add_enabled(!dirty, egui::Button::new(icons::labelled(Icon::Bookmark, tr("Keep a version", "Сохранить версию")))).on_hover_text(tr("The map as saved, kept in its history with this message", "Карта в сохранённом виде попадёт в историю с этим описанием")).on_disabled_hover_text(tr("Save the map first, and choose a branch other than the one the map is on", "Сначала сохраните карту и выберите другую ветку, не ту, на которой карта")).clicked() {
                     let m = std::mem::take(&mut self.message);
                     self.record(if m.trim().is_empty() { tr("Version", "Версия").to_string() } else { m });
                 }
@@ -290,7 +290,7 @@ impl VcsWindow {
                 }
             });
             let other = self.branch != self.refs.head;
-            if ui.add_enabled(other && !dirty, egui::Button::new(icons::labelled(Icon::Swap, tr("Switch to it", "Перейти на неё")))).on_hover_text(tr("The map's files become this branch's; the map is read again", "Файлы карты станут файлами этой ветки; карта будет прочитана заново")).clicked() {
+            if ui.add_enabled(other && !dirty, egui::Button::new(icons::labelled(Icon::Swap, tr("Switch to it", "Перейти на неё")))).on_hover_text(tr("The map's files become this branch's; the map is read again", "Файлы карты станут файлами этой ветки; карта будет прочитана заново")).on_disabled_hover_text(tr("Save the map first, and choose a branch other than the one the map is on", "Сначала сохраните карту и выберите другую ветку, не ту, на которой карта")).clicked() {
                 match repo.switch(&self.branch, &self.author()) {
                     Ok(()) => {
                         ed.toast(format!("{} {}", tr("On branch", "На ветке"), self.branch));
@@ -299,7 +299,7 @@ impl VcsWindow {
                     Err(e) => self.failed(ed, tr("Could not switch", "Не удалось переключиться"), e),
                 }
             }
-            if ui.add_enabled(other && !dirty, egui::Button::new(icons::labelled(Icon::Merge, tr("Merge into the current one", "Влить в текущую")))).clicked() {
+            if ui.add_enabled(other && !dirty, egui::Button::new(icons::labelled(Icon::Merge, tr("Merge into the current one", "Влить в текущую")))).on_disabled_hover_text(tr("Save the map first", "Сначала сохраните карту")).clicked() {
                 if let Some(c) = self.refs.branches.get(&self.branch).and_then(|id| repo.commit(id)) {
                     self.preview_merge(ed, repo, c);
                 }
@@ -317,7 +317,7 @@ impl VcsWindow {
             ui.add(egui::TextEdit::singleline(&mut self.name).hint_text(tr("branch name", "имя ветки")).desired_width(150.0));
             let at = self.selected.first().cloned().or_else(|| self.refs.branches.get(&self.refs.head).cloned());
             let named = !self.name.trim().is_empty();
-            if ui.add_enabled(named && at.is_some(), egui::Button::new(icons::labelled(Icon::Split, tr("New branch", "Новая ветка")))).on_hover_text(tr("From the version selected (or the last one); the map stays on its branch", "От выбранной версии (или последней); карта остаётся на своей ветке")).clicked() {
+            if ui.add_enabled(named && at.is_some(), egui::Button::new(icons::labelled(Icon::Split, tr("New branch", "Новая ветка")))).on_hover_text(tr("From the version selected (or the last one); the map stays on its branch", "От выбранной версии (или последней); карта остаётся на своей ветке")).on_disabled_hover_text(tr("Type a name in the field first", "Сначала введите имя в поле")).clicked() {
                 match repo.create_branch(&self.name, &at.unwrap_or_default()) {
                     Ok(()) => {
                         self.branch = self.name.trim().to_string();
@@ -327,7 +327,7 @@ impl VcsWindow {
                     Err(e) => self.error = Some(e.to_string()),
                 }
             }
-            if ui.add_enabled(named, egui::Button::new(icons::labelled(Icon::Edit, tr("Rename", "Переименовать")))).on_hover_text(tr("The branch chosen above gets this name", "Ветка, выбранная выше, получит это имя")).clicked() {
+            if ui.add_enabled(named, egui::Button::new(icons::labelled(Icon::Edit, tr("Rename", "Переименовать")))).on_hover_text(tr("The branch chosen above gets this name", "Ветка, выбранная выше, получит это имя")).on_disabled_hover_text(tr("Type a name in the field first", "Сначала введите имя в поле")).clicked() {
                 match repo.rename_branch(&self.branch, &self.name) {
                     Ok(()) => {
                         self.branch = self.name.trim().to_string();
@@ -425,7 +425,7 @@ impl VcsWindow {
                 if ui.small_button(icons::labelled(Icon::Edit, tr("Edit the message", "Изменить описание"))).clicked() {
                     self.edit = Some((c.id.clone(), c.message.clone()));
                 }
-                if ui.add_enabled(!dirty, egui::Button::new(icons::labelled(Icon::Undo, tr("Restore this version", "Вернуть эту версию"))).small()).on_hover_text(tr("The map as it was then, kept as a new version: nothing after it is lost", "Карта, какой она была тогда, станет новой версией: ничего после неё не теряется")).clicked() {
+                if ui.add_enabled(!dirty, egui::Button::new(icons::labelled(Icon::Undo, tr("Restore this version", "Вернуть эту версию"))).small()).on_hover_text(tr("The map as it was then, kept as a new version: nothing after it is lost", "Карта, какой она была тогда, станет новой версией: ничего после неё не теряется")).on_disabled_hover_text(tr("Save the map first", "Сначала сохраните карту")).clicked() {
                     match repo.restore(&c.id, &self.author()) {
                         Ok(_) => {
                             ed.toast(tr("The map is back as it was in that version", "Карта возвращена к той версии"));
@@ -435,7 +435,7 @@ impl VcsWindow {
                     }
                 }
                 let named = !self.name.trim().is_empty();
-                if ui.add_enabled(!dirty && named, egui::Button::new(icons::labelled(Icon::Split, tr("Open as a new branch", "Открыть как новую ветку"))).small()).on_hover_text(tr("A new branch from this version (named in the field above), and the map switched to it", "Новая ветка от этой версии (имя — в поле выше), и карта переключается на неё")).clicked() {
+                if ui.add_enabled(!dirty && named, egui::Button::new(icons::labelled(Icon::Split, tr("Open as a new branch", "Открыть как новую ветку"))).small()).on_hover_text(tr("A new branch from this version (named in the field above), and the map switched to it", "Новая ветка от этой версии (имя — в поле выше), и карта переключается на неё")).on_disabled_hover_text(tr("Save the map first, and type the new branch's name in the field above", "Сначала сохраните карту и введите имя новой ветки в поле выше")).clicked() {
                     let name = self.name.trim().to_string();
                     match repo.create_branch(&name, &c.id).and_then(|_| repo.switch(&name, &self.author())) {
                         Ok(()) => {

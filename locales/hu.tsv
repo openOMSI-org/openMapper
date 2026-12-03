@@ -3379,3 +3379,10 @@ The map has no history yet	A térképnek még nincsenek előzményei
 The version the proposal is against (as it had it)	Az a verzió, amelyre a javaslat készült (úgy, ahogy neki megvolt)
 Proposal	Javaslat
 a file kept in the history is damaged	az előzményekben tárolt egyik fájl sérült
+Every version since the map's history began: File > History and branches	A térkép előzményeinek kezdete óta minden verzió: Fájl > Előzmények és ágak
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Az utolsó 10 mentés által lecserélt fájlok: a térképet visszaállítja az egyik mentés előtti állapotra
+Every version the map was saved as: what changed, branches, merging, proposals	Minden verzió, amelyként a térkép mentve lett: mi változott, ágak, egyesítés, javaslatok
+Save the map first, and choose a branch other than the one the map is on	Előbb mentse a térképet, és válasszon másik ágat, mint amelyiken a térkép van
+Save the map first	Előbb mentse a térképet
+Type a name in the field first	Előbb írjon be egy nevet a mezőbe
+Save the map first, and type the new branch's name in the field above	Előbb mentse a térképet, és írja be az új ág nevét a fenti mezőbe

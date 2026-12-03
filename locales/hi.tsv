@@ -3379,3 +3379,10 @@ The map has no history yet	मैप का अभी कोई इतिहा�
 The version the proposal is against (as it had it)	वह संस्करण जिस पर प्रस्ताव बना है (जैसा उसके पास था)
 Proposal	प्रस्ताव
 a file kept in the history is damaged	इतिहास में रखी एक फ़ाइल क्षतिग्रस्त है
+Every version since the map's history began: File > History and branches	मानचित्र के इतिहास की शुरुआत से अब तक के सभी संस्करण: फ़ाइल > इतिहास और ब्रांच
+The files each of the last 10 saves replaced: put the map back as it was before one of them	पिछले 10 सेव में से हर एक ने जिन फ़ाइलों को बदला: मानचित्र को उनमें से किसी एक से पहले की स्थिति में वापस लाएँ
+Every version the map was saved as: what changed, branches, merging, proposals	मानचित्र जिन-जिन संस्करणों के रूप में सेव हुआ: क्या बदला, ब्रांच, मर्ज, प्रस्ताव
+Save the map first, and choose a branch other than the one the map is on	पहले मानचित्र सेव करें, और ऐसी ब्रांच चुनें जो मानचित्र की मौजूदा ब्रांच से अलग हो
+Save the map first	पहले मानचित्र सेव करें
+Type a name in the field first	पहले फ़ील्ड में नाम लिखें
+Save the map first, and type the new branch's name in the field above	पहले मानचित्र सेव करें, और ऊपर के फ़ील्ड में नई ब्रांच का नाम लिखें

@@ -3379,3 +3379,10 @@ The map has no history yet	Kartan har ingen historik än
 The version the proposal is against (as it had it)	Versionen som förslaget gäller (som den såg ut hos avsändaren)
 Proposal	Förslag
 a file kept in the history is damaged	en fil som sparats i historiken är skadad
+Every version since the map's history began: File > History and branches	Varje version sedan kartans historik började: Arkiv > Historik och grenar
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Filerna som var och en av de 10 senaste sparningarna ersatte: sätt tillbaka kartan som den var före en av dem
+Every version the map was saved as: what changed, branches, merging, proposals	Varje version som kartan sparats som: vad som ändrats, grenar, sammanslagning, förslag
+Save the map first, and choose a branch other than the one the map is on	Spara kartan först och välj en annan gren än den som kartan ligger på
+Save the map first	Spara kartan först
+Type a name in the field first	Skriv först ett namn i fältet
+Save the map first, and type the new branch's name in the field above	Spara kartan först och skriv den nya grenens namn i fältet ovan

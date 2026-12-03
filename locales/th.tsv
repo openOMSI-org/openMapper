@@ -3379,3 +3379,10 @@ The map has no history yet	แผนที่ยังไม่มีประ�
 The version the proposal is against (as it had it)	เวอร์ชันที่ข้อเสนอทำขึ้นจากมัน (ตามที่ผู้ส่งมี)
 Proposal	ข้อเสนอ
 a file kept in the history is damaged	ไฟล์ที่เก็บไว้ในประวัติเสียหาย
+Every version since the map's history began: File > History and branches	ทุกเวอร์ชันตั้งแต่เริ่มประวัติของแผนที่: ไฟล์ > ประวัติและสาขา
+The files each of the last 10 saves replaced: put the map back as it was before one of them	ไฟล์ที่การบันทึกแต่ละครั้งใน 10 ครั้งล่าสุดแทนที่: คืนแผนที่กลับเป็นก่อนการบันทึกครั้งใดครั้งหนึ่ง
+Every version the map was saved as: what changed, branches, merging, proposals	ทุกเวอร์ชันที่แผนที่เคยถูกบันทึก: อะไรเปลี่ยนไป สาขา การรวม ข้อเสนอ
+Save the map first, and choose a branch other than the one the map is on	บันทึกแผนที่ก่อน แล้วเลือกสาขาอื่นที่ไม่ใช่สาขาที่แผนที่อยู่
+Save the map first	บันทึกแผนที่ก่อน
+Type a name in the field first	พิมพ์ชื่อในช่องก่อน
+Save the map first, and type the new branch's name in the field above	บันทึกแผนที่ก่อน แล้วพิมพ์ชื่อสาขาใหม่ในช่องด้านบน

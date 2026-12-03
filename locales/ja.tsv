@@ -3379,3 +3379,10 @@ The map has no history yet	マップにはまだ履歴がありません
 The version the proposal is against (as it had it)	提案の基になったバージョン（提案時の状態）
 Proposal	提案
 a file kept in the history is damaged	履歴に保存されたファイルが壊れています
+Every version since the map's history began: File > History and branches	マップの履歴の始まり以降のすべてのバージョン: ファイル > 履歴とブランチ
+The files each of the last 10 saves replaced: put the map back as it was before one of them	直近10回の保存がそれぞれ置き換えたファイル: いずれかの保存より前の状態にマップを戻します
+Every version the map was saved as: what changed, branches, merging, proposals	マップが保存されたすべてのバージョン: 変更点、ブランチ、マージ、提案
+Save the map first, and choose a branch other than the one the map is on	先にマップを保存し、マップが現在あるブランチとは別のブランチを選んでください
+Save the map first	先にマップを保存してください
+Type a name in the field first	先にフィールドに名前を入力してください
+Save the map first, and type the new branch's name in the field above	先にマップを保存し、上のフィールドに新しいブランチの名前を入力してください

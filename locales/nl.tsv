@@ -3380,3 +3380,10 @@ The map has no history yet	De kaart heeft nog geen geschiedenis
 The version the proposal is against (as it had it)	De versie waarop het voorstel is gebaseerd (zoals het die had)
 Proposal	Voorstel
 a file kept in the history is damaged	een in de geschiedenis bewaard bestand is beschadigd
+Every version since the map's history began: File > History and branches	Elke versie sinds het begin van de geschiedenis van de kaart: Bestand > Geschiedenis en vertakkingen
+The files each of the last 10 saves replaced: put the map back as it was before one of them	De bestanden die elk van de laatste 10 keer opslaan heeft vervangen: zet de kaart terug zoals die vóór een ervan was
+Every version the map was saved as: what changed, branches, merging, proposals	Elke versie waarin de kaart is opgeslagen: wat er veranderd is, vertakkingen, samenvoegen, voorstellen
+Save the map first, and choose a branch other than the one the map is on	Sla eerst de kaart op en kies een andere vertakking dan die waarop de kaart staat
+Save the map first	Sla eerst de kaart op
+Type a name in the field first	Typ eerst een naam in het veld
+Save the map first, and type the new branch's name in the field above	Sla eerst de kaart op en typ de naam van de nieuwe vertakking in het veld hierboven

@@ -225,6 +225,9 @@ pub fn versions_window(ctx: &egui::Context, open: &mut bool, map_dir: &Path, act
         }
         ui.add_space(4.0);
         ui.label(egui::RichText::new(backups_of(map_dir).display().to_string()).small().color(pal().text_dim));
+        if ui.link(tr("Every version since the map's history began: File > History and branches", "Все версии с начала истории карты: Файл > История и ветки")).clicked() {
+            actions.push(crate::ui::Action::MapHistory);
+        }
     });
 }
 

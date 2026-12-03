@@ -3379,3 +3379,10 @@ The map has no history yet	Bản đồ chưa có lịch sử
 The version the proposal is against (as it had it)	Phiên bản mà đề xuất dựa trên (như phía họ có)
 Proposal	Đề xuất
 a file kept in the history is damaged	một tệp lưu trong lịch sử bị hỏng
+Every version since the map's history began: File > History and branches	Mọi phiên bản kể từ khi lịch sử bản đồ bắt đầu: Tệp > Lịch sử và nhánh
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Các tệp mà mỗi lần trong 10 lần lưu gần nhất đã thay thế: đưa bản đồ về như trước một trong số đó
+Every version the map was saved as: what changed, branches, merging, proposals	Mọi phiên bản mà bản đồ đã được lưu: những gì đã thay đổi, nhánh, hợp nhất, đề xuất
+Save the map first, and choose a branch other than the one the map is on	Hãy lưu bản đồ trước, rồi chọn một nhánh khác với nhánh mà bản đồ đang ở
+Save the map first	Hãy lưu bản đồ trước
+Type a name in the field first	Hãy nhập tên vào ô trước
+Save the map first, and type the new branch's name in the field above	Hãy lưu bản đồ trước, rồi nhập tên nhánh mới vào ô phía trên

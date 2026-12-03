@@ -141,10 +141,11 @@ pub(super) fn menu_bar(root: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, c
                 if menu_item(ui, Icon::Import, tr("Import assets…", "Импорт ассетов…"), "", true) {
                     actions.push(Action::Import);
                 }
-                if menu_item(ui, Icon::Backup, tr("Earlier versions…", "Прошлые версии…"), "", true) {
+                // (two kinds of going back: the files the last saves replaced, and every version kept)
+                if ui.button(icons::labelled(Icon::Backup, tr("Earlier versions…", "Прошлые версии…"))).on_hover_text(tr("The files each of the last 10 saves replaced: put the map back as it was before one of them", "Файлы, заменённые каждым из 10 последних сохранений: вернуть карту к виду до одного из них")).clicked() {
                     st.versions_open = true;
                 }
-                if menu_item(ui, Icon::History, tr("History and branches…", "История и ветки…"), "", true) {
+                if ui.button(icons::labelled(Icon::History, tr("History and branches…", "История и ветки…"))).on_hover_text(tr("Every version the map was saved as: what changed, branches, merging, proposals", "Все сохранённые версии карты: что изменилось, ветки, слияние, предложения")).clicked() {
                     st.vcs.open = true;
                 }
                 if menu_item(ui, Icon::People, tr("Multiplayer…", "Совместная правка…"), "", true) {

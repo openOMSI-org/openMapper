@@ -3377,3 +3377,10 @@ The map has no history yet	La carte n'a pas encore d'historique
 The version the proposal is against (as it had it)	La version visée par la proposition (telle qu'elle l'avait)
 Proposal	Proposition
 a file kept in the history is damaged	un fichier conservé dans l'historique est endommagé
+Every version since the map's history began: File > History and branches	Toutes les versions depuis le début de l'historique de la carte : Fichier > Historique et branches
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Les fichiers remplacés par chacun des 10 derniers enregistrements : remet la carte comme elle était avant l'un d'eux
+Every version the map was saved as: what changed, branches, merging, proposals	Toutes les versions sous lesquelles la carte a été enregistrée : ce qui a changé, branches, fusion, propositions
+Save the map first, and choose a branch other than the one the map is on	Enregistrez d'abord la carte et choisissez une branche autre que celle où se trouve la carte
+Save the map first	Enregistrez d'abord la carte
+Type a name in the field first	Saisissez d'abord un nom dans le champ
+Save the map first, and type the new branch's name in the field above	Enregistrez d'abord la carte et saisissez le nom de la nouvelle branche dans le champ ci-dessus

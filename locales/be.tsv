@@ -3379,3 +3379,10 @@ The map has no history yet	У карты пакуль няма гісторыі
 The version the proposal is against (as it had it)	Версія, ад якой зроблена прапанова (як у ёй)
 Proposal	Прапанова
 a file kept in the history is damaged	файл у гісторыі пашкоджаны
+Every version since the map's history began: File > History and branches	Усе версіі з пачатку гісторыі карты: Файл > Гісторыя і галіны
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Файлы, заменёныя кожным з 10 апошніх захаванняў: вярнуць карту да выгляду перад адным з іх
+Every version the map was saved as: what changed, branches, merging, proposals	Усе версіі, у якіх карта была захавана: што змянілася, галіны, зліццё, прапановы
+Save the map first, and choose a branch other than the one the map is on	Спачатку захавайце карту і абярыце іншую галіну, не тую, на якой карта
+Save the map first	Спачатку захавайце карту
+Type a name in the field first	Спачатку ўвядзіце імя ў поле
+Save the map first, and type the new branch's name in the field above	Спачатку захавайце карту і ўвядзіце імя новай галіны ў поле вышэй

@@ -3379,3 +3379,10 @@ The map has no history yet	El mapa encara no té historial
 The version the proposal is against (as it had it)	La versió sobre la qual es fa la proposta (tal com la tenia)
 Proposal	Proposta
 a file kept in the history is damaged	un fitxer desat a l'historial està malmès
+Every version since the map's history began: File > History and branches	Totes les versions des de l'inici de l'historial del mapa: Fitxer > Historial i branques
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Els fitxers que ha substituït cadascun dels últims 10 desats: torna el mapa a com era abans d'un d'ells
+Every version the map was saved as: what changed, branches, merging, proposals	Totes les versions en què s'ha desat el mapa: què ha canviat, branques, fusió, propostes
+Save the map first, and choose a branch other than the one the map is on	Desa primer el mapa i tria una branca diferent de la qual està el mapa
+Save the map first	Desa primer el mapa
+Type a name in the field first	Escriu primer un nom al camp
+Save the map first, and type the new branch's name in the field above	Desa primer el mapa i escriu el nom de la nova branca al camp de dalt

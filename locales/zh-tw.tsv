@@ -3375,3 +3375,10 @@ The map has no history yet	地圖尚無歷史
 The version the proposal is against (as it had it)	提案所依據的版本（以對方所持有的為準）
 Proposal	提案
 a file kept in the history is damaged	歷史記錄中保存的檔案已損壞
+Every version since the map's history began: File > History and branches	地圖歷史開始以來的每個版本：檔案 > 歷史與分支
+The files each of the last 10 saves replaced: put the map back as it was before one of them	最近 10 次儲存各自取代的檔案：將地圖還原到其中某一次之前的樣子
+Every version the map was saved as: what changed, branches, merging, proposals	地圖曾儲存成的每個版本：變更內容、分支、合併、提案
+Save the map first, and choose a branch other than the one the map is on	請先儲存地圖，並選擇地圖目前所在分支以外的分支
+Save the map first	請先儲存地圖
+Type a name in the field first	請先在欄位中輸入名稱
+Save the map first, and type the new branch's name in the field above	請先儲存地圖，並在上方欄位輸入新分支的名稱

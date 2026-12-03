@@ -3379,3 +3379,10 @@ The map has no history yet	Mapa zatím nemá historii
 The version the proposal is against (as it had it)	Verze, ke které byl návrh vytvořen (tak, jak ji měl)
 Proposal	Návrh
 a file kept in the history is damaged	soubor uložený v historii je poškozený
+Every version since the map's history began: File > History and branches	Všechny verze od začátku historie mapy: Soubor > Historie a větve
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Soubory, které nahradilo každé z posledních 10 uložení: vrátí mapu do stavu před jedním z nich
+Every version the map was saved as: what changed, branches, merging, proposals	Všechny verze, ve kterých byla mapa uložena: co se změnilo, větve, slučování, návrhy
+Save the map first, and choose a branch other than the one the map is on	Nejprve uložte mapu a vyberte jinou větev, než na které mapa je
+Save the map first	Nejprve uložte mapu
+Type a name in the field first	Nejprve zadejte do pole název
+Save the map first, and type the new branch's name in the field above	Nejprve uložte mapu a do pole výše zadejte název nové větve

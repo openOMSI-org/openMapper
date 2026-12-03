@@ -3379,3 +3379,10 @@ The map has no history yet	Haritanın henüz geçmişi yok
 The version the proposal is against (as it had it)	Önerinin dayandığı sürüm (onlarda olduğu haliyle)
 Proposal	Öneri
 a file kept in the history is damaged	geçmişte saklanan bir dosya bozuk
+Every version since the map's history began: File > History and branches	Harita geçmişinin başından beri tüm sürümler: Dosya > Geçmiş ve dallar
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Son 10 kaydın her birinin değiştirdiği dosyalar: haritayı bunlardan birinden önceki haline döndürür
+Every version the map was saved as: what changed, branches, merging, proposals	Haritanın kaydedildiği tüm sürümler: nelerin değiştiği, dallar, birleştirme, öneriler
+Save the map first, and choose a branch other than the one the map is on	Önce haritayı kaydedin ve haritanın bulunduğu daldan farklı bir dal seçin
+Save the map first	Önce haritayı kaydedin
+Type a name in the field first	Önce alana bir ad yazın
+Save the map first, and type the new branch's name in the field above	Önce haritayı kaydedin ve yukarıdaki alana yeni dalın adını yazın

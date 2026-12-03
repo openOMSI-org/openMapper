@@ -204,6 +204,8 @@ pub enum Action {
     Guide,
     /// Open or close File > Multiplayer.
     Multiplayer,
+    /// Open File > History and branches.
+    MapHistory,
     /// Help > Updates.
     Updates,
     /// Map > Tiles from another map (the maps to choose from are listed first).

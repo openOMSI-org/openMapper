@@ -3379,3 +3379,10 @@ The map has no history yet	Картаның тарихы әлі жоқ
 The version the proposal is against (as it had it)	Ұсыныс жасалған нұсқа (ондағыдай күйінде)
 Proposal	Ұсыныс
 a file kept in the history is damaged	тарихта сақталған файл бүлінген
+Every version since the map's history began: File > History and branches	Картаның тарихы басталғаннан бергі барлық нұсқалар: Файл > Тарих және тармақтар
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Соңғы 10 сақтаудың әрқайсысы ауыстырған файлдар: картаны олардың біріне дейінгі күйіне қайтару
+Every version the map was saved as: what changed, branches, merging, proposals	Карта сақталған барлық нұсқалар: не өзгерді, тармақтар, біріктіру, ұсыныстар
+Save the map first, and choose a branch other than the one the map is on	Алдымен картаны сақтаңыз және карта тұрған тармақтан басқа тармақты таңдаңыз
+Save the map first	Алдымен картаны сақтаңыз
+Type a name in the field first	Алдымен өріске атауын теріңіз
+Save the map first, and type the new branch's name in the field above	Алдымен картаны сақтаңыз және жоғарыдағы өріске жаңа тармақтың атауын теріңіз

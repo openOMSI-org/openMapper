@@ -1669,6 +1669,7 @@ impl App {
             Action::GameCheck => self.game_check(),
             Action::Guide => self.guide.open = !self.guide.open,
             Action::Multiplayer => self.collab.open = !self.collab.open,
+            Action::MapHistory => self.ui.vcs.open = true,
             Action::Updates => self.updater.window = true,
             Action::Export => self.export(),
             Action::ToggleFavourite(rel) => {
