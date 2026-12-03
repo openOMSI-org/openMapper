@@ -9,6 +9,14 @@ version from this file.
 ### Added
 - **History and branches: versions of the map, as git keeps them for code** (File > History and branches…): every save is kept as a version with the edits it brings as its message, and "Keep a version" keeps one by hand; each file is kept once in `<content>/openMapper/history/<map>`, never in the map. A version shows what it changed, as a list and marked on the map: objects and splines added, removed, moved or changed, tiles whose ground changed, the timetable, traffic and settings files; any two versions, or one and the map as saved, can be compared. Branches are made from any version, switched, renamed and deleted; an old version can be restored as a new one or opened as a branch. A branch merges into the current one from the version both came from, object by object and spline by spline (text files line by line), with conflicts and every incoming change decided one by one, and new objects numbered alike on both sides given new IDCodes. A branch's changes go to others as one `.ompatch` file that they open as a branch to look at and merge. "Who changed it?" names the versions that added the selected object or spline and changed it last.
 
+### Changed
+- **A big map's history starts in seconds**: the first version of Chistogorsk (2 114 tiles, 14 000 files) is kept in 2.7 s instead of a minute, Berlin-Spandau's in 0.3 s; the files are read on every core, and one a crash damaged is found out when it is read.
+- **Each way back says what it keeps**: File > Earlier versions (the files the last 10 saves replaced) and File > History and branches (every version) explain themselves on hover, and a greyed-out button of the history says what it waits for.
+- **The code split into smaller files** (`src/editor/`, `src/app/`, `src/ui/`, `src/ui_crossing/`), moved only, with tests that pin what a map, a road, a junction and the timetable are written as byte for byte; see `docs/REFACTOR.md`.
+
+### Fixed
+- **History**: comparing a version with the map as saved while a save kept a version could fail to write the history's cache.
+
 ## 0.2.6 - 2026-12-01
 
 ### Added
