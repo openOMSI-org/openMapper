@@ -2894,6 +2894,7 @@ dependencies = [
  "glam",
  "gltf",
  "image",
+ "libc",
  "log",
  "mlua",
  "omsi-cfg",

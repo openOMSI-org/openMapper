@@ -41,6 +41,8 @@ omsi-net = { git = "https://github.com/openOMSI-org/openOMSI", rev = "a2828c998a
 bytemuck = { version = "1", features = ["derive"] }
 pollster = "1.0"
 anyhow = "1"
+# fsync without a flush of the drive's cache on macOS (a save's staged files, src/doc/transaction.rs)
+libc = "0.2"
 log = "0.4"
 env_logger = "0.11"
 rfd = "0.18"
