@@ -214,8 +214,13 @@ struct GpuTile {
     /// while something is cut (else the shared uncut one).
     cut: Option<wgpu::Texture>,
     cut_key: u64,
+    /// Latest cut hash requested/wanted for this tile: stale background cuts are discarded.
+    want_cut_key: u64,
     bind: wgpu::BindGroup,
     terrain_rev: u64,
+    /// When this tile's terrain was last edited interactively, so heavy background `make_cut`
+    /// waits until brushing pauses while `vb` renders smoothly at 60 FPS.
+    terrain_edited_at: Option<std::time::Instant>,
     mask_rev: u64,
     /// The ground's walls down from the rims of its holes to the roads' edges (vertices,
     /// indices, index count; openOMSI's `terrain_hole_walls`).
@@ -485,6 +490,8 @@ pub struct Renderer {
     /// The map's signal heads, gathered when the scene is made over.
     signal_heads: Vec<Head>,
     scene_key: u64,
+    scene_terrain_key: u64,
+    scene_terrain_at: std::time::Instant,
     splines: HashMap<(TileKey, i64), SplineEntry>,
     /// Each tile's splines' hashes, and the tile revision they were worked out for (hashing a
     /// spline lowercases its file's name, so a map of thousands was an allocation each, each
@@ -1071,6 +1078,8 @@ impl Renderer {
             signal_batches: Vec::new(),
             signal_heads: Vec::new(),
             scene_key: 0,
+            scene_terrain_key: 0,
+            scene_terrain_at: std::time::Instant::now(),
             daytime: None,
             splines: HashMap::new(),
             spline_hashes: HashMap::new(),
@@ -1110,6 +1119,7 @@ impl Renderer {
         self.splines_quiet = None;
         self.cut_quiet = None;
         self.scene_key = 0;
+        self.scene_terrain_key = 0;
         self.tile_groups.clear();
         self.textures.clear();
         self.picture_alpha.clear();
@@ -1134,6 +1144,7 @@ impl Renderer {
         self.ground_key.clear();
         self.ground_bind = None;
         self.scene_key = 0;
+        self.scene_terrain_key = 0;
         self.tile_groups.clear();
         self.signal_heads.clear();
         self.signal_batches.clear();
@@ -1167,6 +1178,7 @@ impl Renderer {
         self.splines_quiet = None;
         self.cut_quiet = None;
         self.scene_key = 0;
+        self.scene_terrain_key = 0;
         self.tile_groups.clear();
     }
 
@@ -1469,6 +1481,7 @@ impl Renderer {
                     self.splines_quiet = None;
                     self.cut_quiet = None;
                     self.scene_key = 0;
+                    self.scene_terrain_key = 0;
                     self.tile_groups.clear();
                 }
             }
@@ -1492,7 +1505,7 @@ impl Renderer {
                 let views = [self.zero_mask.clone(), self.uncut.clone()];
                 let bind = tile_bind(device, &self.tile_layout, &uniform, &views, &self.mask_sampler, &self.imagery, k);
                 let imagery_rev = self.imagery.view(k).1;
-                self.tiles.insert(k, GpuTile { vb, uniform, masks: None, cut: None, cut_key: 0, bind, terrain_rev: 0, mask_rev: 0, walls: None, fitted: None, uniform_now: [f32::NAN; 8], views, imagery_rev, bbox: Aabb::ALL });
+                self.tiles.insert(k, GpuTile { vb, uniform, masks: None, cut: None, cut_key: 0, want_cut_key: 0, bind, terrain_rev: 0, terrain_edited_at: None, mask_rev: 0, walls: None, fitted: None, uniform_now: [f32::NAN; 8], views, imagery_rev, bbox: Aabb::ALL });
             }
             let gt = self.tiles.get_mut(&k).unwrap();
             if gt.imagery_rev != self.imagery.view(k).1 {
@@ -1508,12 +1521,21 @@ impl Renderer {
                 queue.write_buffer(&gt.uniform, 0, bytemuck::bytes_of(&u));
             }
             if gt.terrain_rev != t.terrain_rev {
+                let edited = gt.terrain_rev != 0;
                 gt.terrain_rev = t.terrain_rev;
                 let verts = terrain_vertices(doc, k);
                 let (zl, zh) = verts.iter().fold((f32::MAX, f32::MIN), |(l, h), v| (l.min(v.pos[2]), h.max(v.pos[2])));
                 let ts = tile_size() as f32;
                 gt.bbox = Aabb { lo: Vec3::new(o.x as f32, o.y as f32, zl - 10.0), hi: Vec3::new(o.x as f32 + ts, o.y as f32 + ts, zh + 10.0) };
                 queue.write_buffer(&gt.vb, 0, bytemuck::cast_slice(&verts));
+                if edited {
+                    // Render the live heightfield (`vb`) immediately at 60 FPS while sculpting
+                    // instead of freezing on the stale background-built `fitted` mesh.
+                    gt.fitted = None;
+                    gt.walls = None;
+                    gt.terrain_edited_at = Some(std::time::Instant::now());
+                    self.cut_quiet = None;
+                }
             }
             if gt.mask_rev != t.mask_rev {
                 gt.mask_rev = t.mask_rev;
@@ -1587,7 +1609,7 @@ impl Renderer {
             self.assets_seen_at = std::time::Instant::now();
             self.asset_epoch += 1;
         }
-        let mut key_parts: Vec<u64> = doc.tiles.iter().filter(|(k, _)| is_live(k)).flat_map(|(_, t)| [t.content_rev, t.terrain_rev]).collect();
+        let mut key_parts: Vec<u64> = doc.tiles.iter().filter(|(k, _)| is_live(k)).map(|(_, t)| t.content_rev).collect();
         key_parts.push(self.live_rev);
         key_parts.push(extras.show_technical as u64);
         key_parts.push(extras.lanes_drawn as u64);
@@ -1595,8 +1617,13 @@ impl Renderer {
         self.hide_splines = extras.hide[2];
         key_parts.push(self.asset_epoch);
         let key = hash_of(&key_parts);
-        if key != self.scene_key {
+        let terrain_key = hash_of(&doc.tiles.iter().filter(|(k, _)| is_live(k)).map(|(_, t)| t.terrain_rev).collect::<Vec<u64>>());
+        let terrain_dirty = terrain_key != self.scene_terrain_key;
+        let rebuild_scene = key != self.scene_key || (terrain_dirty && (self.scene_terrain_key == 0 || self.scene_terrain_at.elapsed().as_millis() >= 150));
+        if rebuild_scene {
             self.scene_key = key;
+            self.scene_terrain_key = terrain_key;
+            self.scene_terrain_at = std::time::Instant::now();
             // each tile's instances are kept, and made again only when it changed
             self.tile_groups.retain(|k, _| doc.tiles.contains_key(k) && is_live(k));
             let rows = crate::place::row_index(doc);
@@ -1874,11 +1901,14 @@ impl Renderer {
         t = std::time::Instant::now();
         // (the cut is looked at again only when something it hangs on may have changed, or the
         // last look left one to make)
-        let cut_stamp = hash_of(&(stamp, doc.content_rev(), assets.objects.len(), assets.pending, self.tiles.len()));
+        let cut_stamp = hash_of(&(stamp, doc.content_rev(), terrain_key, assets.objects.len(), assets.pending, self.tiles.len()));
         if !(quiet && self.cut_quiet == Some(cut_stamp)) {
             let done = self.cut_ground(gpu, doc, assets, &disp);
             self.cut_quiet = done.then_some(cut_stamp);
             complete &= done;
+        }
+        if terrain_key != self.scene_terrain_key {
+            complete = false;
         }
         self.scene_complete = complete;
         if complete {
@@ -2134,13 +2164,26 @@ impl Renderer {
             parts.push(ready);
             parts.push(assets.objects.len() as u64 - assets.pending.min(assets.objects.len()) as u64);
             let h = hash_of(&parts);
-            if self.tiles.get(&key).map(|g| g.cut_key == h).unwrap_or(true) {
+            if let Some(g) = self.tiles.get_mut(&key) {
+                g.want_cut_key = h;
+                if g.cut_key == h {
+                    g.terrain_edited_at = None;
+                    continue;
+                }
+                if g.terrain_edited_at.is_some_and(|at| at.elapsed().as_millis() < 250) {
+                    complete = false;
+                    continue;
+                }
+            } else {
                 continue;
             }
             complete = false;
             // (what is asked for is gathered here: a few milliseconds' worth a frame)
             if self.builder.cut_pending(key) || start.elapsed().as_millis() > 4 {
                 continue;
+            }
+            if let Some(g) = self.tiles.get_mut(&key) {
+                g.terrain_edited_at = None;
             }
             // what the cut is made of (on the builder's threads)
             let (x0, y0) = (key.0 as f64 * ts, key.1 as f64 * ts);
@@ -2184,6 +2227,9 @@ impl Renderer {
         // the cuts that are done
         for (key, h, cut) in self.builder.take_cuts() {
             let Some(g) = self.tiles.get_mut(&key) else { continue };
+            if g.want_cut_key != 0 && g.want_cut_key != h {
+                continue;
+            }
             let upload = |m: MeshData, label: &str| {
                 let verts: Vec<TerrainVertex> = m.positions.iter().zip(&m.normals).map(|(p, n)| TerrainVertex { pos: p.to_array(), normal: n.to_array() }).collect();
                 let vb = gpu.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: Some(label), contents: bytemuck::cast_slice(&verts), usage: wgpu::BufferUsages::VERTEX });
