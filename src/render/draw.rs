@@ -92,8 +92,6 @@ impl Renderer {
         calls
     }
 
-    /// Draw the map into the frame.
-    /// `vp`: the 3D view's rectangle in pixels (x, y, width, height).
     /// What is still being put up (the MCP `shot`'s answer, when it is not complete).
     pub fn progress(&self) -> serde_json::Value {
         serde_json::json!({ "splines_built": self.splines.len(), "building": self.builder.busy(), "scene_complete": self.scene_complete, "materials_pending": self.warm_pending, "pictures_missing": self.warm_missing, "materials": self.materials.len(), "textures": self.textures.len() })
@@ -105,6 +103,8 @@ impl Renderer {
         self.scene_complete && !self.warm_pending && !self.warm_missing && assets.pending == 0
     }
 
+    /// Draw the map into the frame.
+    /// `vp`: the 3D view's rectangle in pixels (x, y, width, height).
     pub fn draw(&mut self, gpu: &Gpu, encoder: &mut wgpu::CommandEncoder, target: &wgpu::TextureView, cam: &Camera, extras: &FrameExtras, vp: [f32; 4]) {
         let aspect = vp[2] / vp[3].max(1.0);
         let gl = self.globals_for(cam, aspect, extras, self.anchor);

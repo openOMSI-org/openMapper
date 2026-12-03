@@ -403,9 +403,6 @@ pub(crate) fn set_world_sample(doc: &mut Document, hist: &mut History, gx: i64, 
     }
 }
 
-/// The heights of a planned road at the joints of its pieces, (height, gradient %): the
-/// ground's, smoothed along the road (so it climbs hills instead of cutting through them),
-/// from `z0` at the start to `z1` at the end, no steeper than 10 %.
 /// An even climb from `z0` to `z1` (a road that keeps its height: a bridge, an embankment).
 pub(super) fn even_profile(pieces: &[Seg], z0: f64, z1: f64) -> Vec<(f64, f64)> {
     let total = roads::total_length(pieces).max(0.1);
@@ -483,6 +480,9 @@ pub(super) fn cover_z(doc: &Document, assets: &mut Assets, hide_roads: bool, p: 
     best
 }
 
+/// The heights of a planned road at the joints of its pieces, (height, gradient %): the
+/// ground's, smoothed along the road (so it climbs hills instead of cutting through them),
+/// from `z0` at the start to `z1` at the end, no steeper than 10 %.
 pub(super) fn road_profile(pieces: &[Seg], z0: f64, z1: f64, at: &mut dyn FnMut(DVec2) -> f64, limit_slope: bool) -> Vec<(f64, f64)> {
     let mut nodes = vec![0.0];
     let mut where_at = vec![pieces.first().map(|p| p.start).unwrap_or(DVec2::ZERO)];

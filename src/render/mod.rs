@@ -756,7 +756,6 @@ impl Renderer {
         self.signal_batches.clear();
     }
 
-    /// Forget loaded models (files changed on disk).
     /// Forget one object's model and the pictures in its folder (its files were written
     /// anew): they are made again when it is next drawn.
     pub fn forget_model(&mut self, rel: &str, dir: &std::path::Path) {
@@ -771,6 +770,7 @@ impl Renderer {
         self.tile_groups.clear();
     }
 
+    /// Forget loaded models (files changed on disk).
     pub fn reset_models(&mut self) {
         self.models.clear();
         self.materials.clear();
@@ -789,8 +789,6 @@ impl Renderer {
 
 }
 
-/// Draw a mesh's parts whose material is ready (`blend`: only the blended ones, or only the
-/// others; None: all), once for each range of instances. Returns the draw calls made.
 /// Whether the scene's materials' list, collected for (scene key, spline materials count), is
 /// to be collected again now that they are what the second pair says.
 fn warm_list_stale(collected: (u64, u64), now: (u64, u64)) -> bool {
@@ -802,6 +800,8 @@ fn brings_new_material<V>(have: &HashMap<MatKey, V>, pictures: &HashMap<PathBuf,
     mats.iter().any(|m| !have.contains_key(&mat_key_with(m, effective_alpha(m, pictures))))
 }
 
+/// Draw a mesh's parts whose material is ready (`blend`: only the blended ones, or only the
+/// others; None: all), once for each range of instances. Returns the draw calls made.
 fn draw_mesh(pass: &mut wgpu::RenderPass, materials: &HashMap<MatKey, wgpu::BindGroup>, mesh: &GpuMesh, mats: &[Material], blend: Option<bool>, ranges: &[std::ops::Range<u32>], pictures: &HashMap<PathBuf, Alpha>) -> u32 {
     let mut calls = 0;
     let mut bound = false;
