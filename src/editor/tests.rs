@@ -4958,6 +4958,70 @@ fn a_junction_of_six_roads_has_room_for_its_footways_round_every_corner() {
     let _ = std::fs::remove_dir_all(content);
 }
 
+/// Junctions of three to six roads at the angles people draw them (square, skewed, crowded):
+/// each comes out as one plate with every road an arm of it and room round every corner for
+/// its footway, also when the streets meet the road a few metres apart. The cases reported
+/// one by one (#142, #152) as a sweep, so a fix for one
+/// shape that breaks another shows.
+#[test]
+fn junctions_of_three_to_six_roads_come_out_whole() {
+    let road = "Splines\\Marcel\\str_3spur_12m_Stresowstr2.sli";
+    let Some(omsi) = crate::install::find_omsi_root(&Default::default()) else { return };
+    let lib = Library::default();
+    for (n, outs) in [&[(0.0, 0.0)][..], &[(0.0, 0.0), (180.0, 0.0)], &[(20.0, 0.0), (200.0, 0.0)], &[(330.0, 0.0), (30.0, 0.0)], &[(0.0, 0.0), (135.0, 0.0), (225.0, 0.0)], &[(40.0, 0.0), (140.0, 0.0), (220.0, 0.0), (320.0, 0.0)], &[(0.0, -4.0), (180.0, 4.0)], &[(0.0, 0.0), (180.0, 7.0)]].into_iter().enumerate() {
+        let content = std::env::temp_dir().join(format!("om-sweep-{n}-{}", std::process::id()));
+        std::fs::create_dir_all(&content).unwrap();
+        let mut assets = Assets::new(omsi.clone(), content.clone());
+        for _ in 0..500 { if assets.spline(road).is_some() { break; } assets.poll(); std::thread::sleep(std::time::Duration::from_millis(10)); }
+        if assets.spline(road).is_none() { return }
+        let mut doc = flat_map(1);
+        doc.dir = content.join("maps").join("SWEEP");
+        let mut ed = Editor::default();
+        ed.content_dir = Some(content.clone());
+        ed.open(doc);
+        ed.set_tool(Tool::Roads);
+        ed.road_type = Some(road.into());
+        ed.snap_angle = false;
+        let click = |ed: &mut Editor, a: &mut Assets, p: DVec2| {
+            ed.cursor = Some(p.extend(0.0));
+            ed.plan_road(a);
+            ed.road_click(a, &lib);
+            ed.tick(a, 0.0, false);
+        };
+        let settle = |ed: &mut Editor, a: &mut Assets| {
+            for _ in 0..80 { a.poll(); ed.tick(a, 0.0, false); std::thread::sleep(std::time::Duration::from_millis(10)); }
+        };
+        let c = DVec2::new(150.0, 150.0);
+        // (a road straight through first, west to east; then each street into its middle,
+        // from the heading given (0 is north), or that many metres east or west of it)
+        click(&mut ed, &mut assets, DVec2::new(30.0, 150.0));
+        click(&mut ed, &mut assets, DVec2::new(270.0, 150.0));
+        ed.right_click();
+        settle(&mut ed, &mut assets);
+        for (i, (out, dx)) in outs.iter().enumerate() {
+            if i > 0 {
+                for _ in 0..500 { assets.poll(); ed.tick(&mut assets, 0.0, false); if ed.plate_at(&mut assets, c).is_some() { break; } std::thread::sleep(std::time::Duration::from_millis(10)); }
+            }
+            let at = c + DVec2::new(*dx, 0.0);
+            click(&mut ed, &mut assets, at + crate::roads::dir(*out) * 100.0);
+            click(&mut ed, &mut assets, at);
+            ed.right_click();
+            settle(&mut ed, &mut assets);
+        }
+        let doc = ed.doc.as_ref().unwrap();
+        let plates: Vec<(TileKey, MapObject)> = doc.tiles.iter().flat_map(|(k, t)| t.tile.objects.iter().filter(|o| o.file.contains("junction_")).map(move |o| (*k, o.clone()))).collect();
+        assert_eq!(plates.len(), 1, "{outs:?}: one junction");
+        let (k, o) = &plates[0];
+        let (abs, helpers) = plate_helpers(&content, &mut assets, &o.file).expect("its helpers");
+        let pts = selection::helper_points(doc, *k, o.id, abs, &helpers);
+        let arms: Vec<crate::junction::Arm> = selection::arms_of(doc, &pts).iter().filter_map(|a| selection::free_end_at(doc, a.pos.truncate())).map(|(ak, id, at_end)| crate::junction::Arm { key: ak, id, at_end }).collect();
+        assert_eq!(arms.len(), 2 + outs.len(), "{outs:?}: every road an arm");
+        let more = crate::junction::corner_room(doc, &mut assets, &arms, 30.0);
+        assert!(more.iter().all(|m| *m < 0.1), "{outs:?}: corners too tight for their footways: {more:?}");
+        let _ = std::fs::remove_dir_all(content);
+    }
+}
+
 /// A street drawn onto the road across just beside a junction, a little past its plate (the
 /// street across is offset): the piece of road left between the two was too short to keep,
 /// both junctions were left with two roads each, and both were made into curves (#152).
