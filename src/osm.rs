@@ -342,22 +342,13 @@ const TOLERANCE: f64 = 0.6;
 
 /// A polyline with the points that add nothing left out (Douglas–Peucker).
 pub fn simplify(p: &[DVec2]) -> Vec<DVec2> {
-    fn dist(p: DVec2, a: DVec2, b: DVec2) -> f64 {
-        let d = b - a;
-        let l = d.length_squared();
-        if l < 1e-12 {
-            return (p - a).length();
-        }
-        let t = ((p - a).dot(d) / l).clamp(0.0, 1.0);
-        (p - (a + d * t)).length()
-    }
     fn keep(p: &[DVec2], lo: usize, hi: usize, out: &mut Vec<bool>) {
         if hi <= lo + 1 {
             return;
         }
         let (mut far, mut at) = (0.0, lo);
         for i in lo + 1..hi {
-            let d = dist(p[i], p[lo], p[hi]);
+            let d = crate::roads::dist_to_segment(p[i], p[lo], p[hi]);
             if d > far {
                 far = d;
                 at = i;

@@ -2,6 +2,7 @@
 //! what a build reports.
 
 use super::*;
+use crate::street_model::union_root;
 
 /// Whether `p` lies within 12 m of a place an author's junction was found at (see `aj_keep`).
 pub(super) fn aj_kept(keep: &std::collections::HashSet<(i64, i64)>, p: DVec2) -> bool {
@@ -590,14 +591,6 @@ impl Editor {
         // junction nodes and shorter than both their corners ask for is taken out and the nodes
         // are made one, with all the other arms.
         let mut root: Vec<usize> = (0..net.nodes.len()).collect();
-        fn find(r: &mut Vec<usize>, x: usize) -> usize {
-            let mut x = x;
-            while r[x] != x {
-                r[x] = r[r[x]];
-                x = r[x];
-            }
-            x
-        }
         let mut gone: std::collections::HashSet<(TileKey, i64)> = Default::default();
         for (si, made, len, half) in &laid {
             let s = &net.streets[*si];
@@ -606,7 +599,7 @@ impl Editor {
             // (and only while the junction made of them stays compact: a plate grows with the
             // distance between the nodes it joins)
             if a != b && deg(a) >= 3 && deg(b) >= 3 && *len < (2.0 * (half + 9.0)).min(20.0) {
-                let (ra, rb) = (find(&mut root, a), find(&mut root, b));
+                let (ra, rb) = (union_root(&mut root, a), union_root(&mut root, b));
                 root[ra] = rb;
                 gone.extend(made.iter().copied());
             }
@@ -657,7 +650,7 @@ impl Editor {
             let mut lr: Vec<usize> = (0..net.nodes.len()).collect();
             for si in &in_loop {
                 let st = &net.streets[*si];
-                let (ra, rb) = (find(&mut lr, st.ends[0]), find(&mut lr, st.ends[1]));
+                let (ra, rb) = (union_root(&mut lr, st.ends[0]), union_root(&mut lr, st.ends[1]));
                 if ra != rb {
                     lr[ra] = rb;
                 }
@@ -671,7 +664,7 @@ impl Editor {
                 let st = &net.streets[*si];
                 for e in st.ends {
                     if loop_streets.iter().any(|l| net.streets[*l].ends.contains(&e)) {
-                        *outer.entry(find(&mut lr, e)).or_default() += 1;
+                        *outer.entry(union_root(&mut lr, e)).or_default() += 1;
                     }
                 }
             }
@@ -680,7 +673,7 @@ impl Editor {
             let mut spread: std::collections::HashMap<usize, (DVec2, DVec2)> = Default::default();
             for si in &in_loop {
                 for e in net.streets[*si].ends {
-                    let r = find(&mut lr, e);
+                    let r = union_root(&mut lr, e);
                     let p = net.nodes[e];
                     let b = spread.entry(r).or_insert((p, p));
                     b.0 = b.0.min(p);
@@ -690,13 +683,13 @@ impl Editor {
             for (si, made, _, _) in &laid {
                 if in_loop.contains(si) {
                     let st = &net.streets[*si];
-                    if outer.get(&find(&mut lr, st.ends[0])).copied().unwrap_or(0) < 3 {
+                    if outer.get(&union_root(&mut lr, st.ends[0])).copied().unwrap_or(0) < 3 {
                         continue;
                     }
-                    if spread.get(&find(&mut lr, st.ends[0])).map(|b| (b.1 - b.0).length() > 38.0).unwrap_or(true) {
+                    if spread.get(&union_root(&mut lr, st.ends[0])).map(|b| (b.1 - b.0).length() > 38.0).unwrap_or(true) {
                         continue;
                     }
-                    let (ra, rb) = (find(&mut root, st.ends[0]), find(&mut root, st.ends[1]));
+                    let (ra, rb) = (union_root(&mut root, st.ends[0]), union_root(&mut root, st.ends[1]));
                     if ra != rb {
                         root[ra] = rb;
                     }
@@ -714,7 +707,7 @@ impl Editor {
         }
         let mut merged: std::collections::HashMap<usize, Vec<(TileKey, i64, bool)>> = Default::default();
         for (n, v) in at_node.into_iter() {
-            let r = find(&mut root, n);
+            let r = union_root(&mut root, n);
             merged.entry(r).or_default().extend(v.into_iter().filter(|e| !gone.contains(&(e.0, e.1))));
         }
         // the nodes: plates where three or more meet, joints where two do

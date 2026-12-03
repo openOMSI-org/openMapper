@@ -6,13 +6,14 @@
 use std::collections::HashMap;
 use std::hash::{Hash, Hasher};
 
-use egui::{Color32, RichText, Sense, Vec2};
+use egui::{Color32, RichText, Vec2};
 use glam::DVec3;
 use omsi_timetable::{Line, Tour, TourTrip, Trip};
 
 use crate::doc::{Document, Sel, TileKey};
 use crate::editor::{Editor, Tool};
 use crate::i18n::tr;
+use crate::ui::{small_button, check_line as check};
 use crate::icons::{self, Icon};
 use crate::install::Roots;
 use crate::render::FrameExtras;
@@ -125,22 +126,6 @@ fn line_trips(tt: &Timetable, line: &Line) -> Vec<String> {
         }
     }
     out
-}
-
-fn small_button(ui: &mut egui::Ui, icon: Icon, hint: &str) -> bool {
-    ui.add(egui::Button::new(icon.text(16.0)).frame(false).min_size(Vec2::new(20.0, 20.0))).on_hover_text(hint).clicked()
-}
-
-/// A check box like the rest of the interface's.
-fn check(ui: &mut egui::Ui, on: bool, text: &str) -> bool {
-    let galley = egui::WidgetText::from(text).into_galley(ui, Some(egui::TextWrapMode::Extend), f32::INFINITY, egui::TextStyle::Button);
-    let size = Vec2::new(24.0 + galley.size().x, galley.size().y.max(20.0));
-    let (rect, resp) = ui.allocate_exact_size(size, Sense::click());
-    let vis = ui.style().interact(&resp);
-    let col = if on { pal().accent } else { vis.fg_stroke.color };
-    icons::paint(ui.painter(), if on { Icon::CheckOn } else { Icon::CheckOff }, egui::pos2(rect.left() + 9.0, rect.center().y), 20.0, col);
-    ui.painter().galley(egui::pos2(rect.left() + 24.0, rect.center().y - galley.size().y * 0.5), galley, vis.text_color());
-    resp.clicked()
 }
 
 /// A label with an icon in a colour.

@@ -8,6 +8,21 @@ use std::path::{Path, PathBuf};
 use crate::icons::{self, Icon};
 use crate::theme::pal;
 
+/// A list kept as JSON beside the map (groups, saved views): written whole, the file removed
+/// when the list is empty.
+pub fn write_json_list<T: serde::Serialize>(p: &Path, list: &[T]) -> std::io::Result<()> {
+    if list.is_empty() {
+        return match std::fs::remove_file(p) {
+            Err(e) if e.kind() != std::io::ErrorKind::NotFound => Err(e),
+            _ => Ok(()),
+        };
+    }
+    if let Some(dir) = p.parent() {
+        std::fs::create_dir_all(dir)?;
+    }
+    write_atomic(p, serde_json::to_string_pretty(list).unwrap_or_default().as_bytes())
+}
+
 /// What a save does to one file.
 pub enum Op {
     Write(PathBuf, Vec<u8>),

@@ -700,7 +700,6 @@ impl Editor {
     pub(super) fn build_road(&mut self, assets: &mut Assets, rel: &str, segs: &[Seg], z0: f64, z1: f64, start: Anchor, end: Option<Anchor>, half: f64) -> Option<Vec<(TileKey, i64)>> {
         let doc = self.doc.as_mut()?;
         let pieces = roads::split(segs, 50.0);
-        let total = roads::total_length(&pieces).max(0.1);
         for p in &pieces {
             if !doc.tiles.contains_key(&tile_of(p.start)) {
                 self.error(tr("The road leaves the map: add tiles there first", "Дорога выходит за карту: сначала добавьте тайлы"));
@@ -713,7 +712,6 @@ impl Editor {
             self.history.touch_tile(doc, k);
         }
         self.history.touch_global(doc);
-        let _ = total;
         self.lay_road(assets, rel, &pieces, z0, z1, start, end, half)
     }
 

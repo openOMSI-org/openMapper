@@ -221,8 +221,8 @@ pub fn separate_parts(ed: &mut Editor, roots: &Roots, lib: &Library, sel: Sel) -
         }
         let (rel, dir) = new_for(roots, ed, &p.obj.file, &format!("_{}", editable::safe_name(&part.name)));
         if dir != tmp {
-            copy_dir(&tmp.join("texture"), &dir.join("texture"));
-            copy_dir(&tmp.join("script"), &dir.join("script"));
+            crate::editable::copy_tree_missing(&tmp.join("texture"), &dir.join("texture"));
+            crate::editable::copy_tree_missing(&tmp.join("script"), &dir.join("script"));
         }
         editable::save(roots, &rel, &one)?;
         let world = place.transform_point3(shift.as_dvec3());
@@ -257,18 +257,6 @@ pub fn separate_parts(ed: &mut Editor, roots: &Roots, lib: &Library, sel: Sel) -
     Ok(made)
 }
 
-fn copy_dir(from: &std::path::Path, to: &std::path::Path) {
-    let Ok(rd) = std::fs::read_dir(from) else { return };
-    let _ = std::fs::create_dir_all(to);
-    for e in rd.flatten() {
-        let dst = to.join(e.file_name());
-        if e.path().is_dir() {
-            copy_dir(&e.path(), &dst);
-        } else if !dst.exists() {
-            let _ = std::fs::copy(e.path(), &dst);
-        }
-    }
-}
 
 /// The materials a mesh uses, and where each of the model's went.
 fn used_materials(model: &Model, mesh: &Mesh) -> (Vec<openmapper_mesh::Material>, Vec<u32>) {
@@ -382,7 +370,7 @@ pub fn boolean(ed: &mut Editor, roots: &Roots, lib: &Library, op: Bool, keep: bo
     let mut out = vec![a.sel];
     if let Some(inn) = inside.filter(|m| !m.is_empty()) {
         let (rel2, dir2) = new_for(roots, ed, &a.obj.file, "_inside");
-        copy_dir(&dir.join("texture"), &dir2.join("texture"));
+        crate::editable::copy_tree_missing(&dir.join("texture"), &dir2.join("texture"));
         editable::save(roots, &rel2, &make(inn, &format!("{name} (inside)")))?;
         out.extend(add_object(ed, &rel2, a.world, a.obj.rot, a.abs));
     }

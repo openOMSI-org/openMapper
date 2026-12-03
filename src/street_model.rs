@@ -94,17 +94,18 @@ pub fn min_radius(class: u8) -> f64 {
         _ => 5.0,
     }
 }
+/// The root of `x` in a union-find over `r`, halving the path on the way.
+pub(crate) fn union_root(r: &mut [usize], x: usize) -> usize {
+    let mut x = x;
+    while r[x] != x {
+        r[x] = r[r[x]];
+        x = r[x];
+    }
+    x
+}
+
 // ---------------------------------------------------------------- layer C: alignment
 
-fn dist_to_seg(p: DVec2, a: DVec2, b: DVec2) -> f64 {
-    let d = b - a;
-    let l = d.length_squared();
-    if l < 1e-12 {
-        return (p - a).length();
-    }
-    let t = ((p - a).dot(d) / l).clamp(0.0, 1.0);
-    (p - (a + d * t)).length()
-}
 
 /// Douglas–Peucker with tolerance `tol`, the ends kept.
 pub fn simplify(p: &[DVec2], tol: f64) -> Vec<DVec2> {
@@ -114,7 +115,7 @@ pub fn simplify(p: &[DVec2], tol: f64) -> Vec<DVec2> {
         }
         let (mut far, mut at) = (0.0, lo);
         for i in lo + 1..hi {
-            let d = dist_to_seg(p[i], p[lo], p[hi]);
+            let d = crate::roads::dist_to_segment(p[i], p[lo], p[hi]);
             if d > far {
                 far = d;
                 at = i;
@@ -455,7 +456,7 @@ fn polyline_dist(p: DVec2, line: &[DVec2]) -> (f64, usize, f64) {
     // (distance, segment, signed side: + right of the line's direction)
     let mut best = (f64::MAX, 0, 0.0);
     for (i, w) in line.windows(2).enumerate() {
-        let d = dist_to_seg(p, w[0], w[1]);
+        let d = crate::roads::dist_to_segment(p, w[0], w[1]);
         if d < best.0 {
             let dir = (w[1] - w[0]).normalize_or_zero();
             let side = (p - w[0]).perp_dot(dir);
@@ -1033,14 +1034,6 @@ pub fn network(ways: &[RawWay]) -> Network {
     // both stay one-way roads, and every road meeting them has its end at a real node.
     let mut partner: HashMap<usize, usize> = HashMap::new();
     let mut root: Vec<usize> = (0..net.nodes.len()).collect();
-    fn find(r: &mut Vec<usize>, x: usize) -> usize {
-        let mut x = x;
-        while r[x] != x {
-            r[x] = r[r[x]];
-            x = r[x];
-        }
-        x
-    }
     // (nor is a piece of carriageway between slip roads, in an interchange: where a slip road
     // meets a carriageway is a merge or a diverge of that carriageway alone; and a short piece
     // is no street of its own)
@@ -1100,7 +1093,7 @@ pub fn network(ways: &[RawWay]) -> Network {
             // (the two ends across from each other are one node of the model: where the
             // street's middle line ends)
             for (x, y) in [(chains[i].ends[0], chains[j].ends[1]), (chains[i].ends[1], chains[j].ends[0])] {
-                let (rx, ry) = (find(&mut root, x), find(&mut root, y));
+                let (rx, ry) = (union_root(&mut root, x), union_root(&mut root, y));
                 if rx != ry {
                     root[rx] = ry;
                 }
@@ -1110,7 +1103,7 @@ pub fn network(ways: &[RawWay]) -> Network {
     // the nodes made one: at the middle of those they were made of
     let mut members: HashMap<usize, Vec<usize>> = HashMap::new();
     for n in 0..net.nodes.len() {
-        let r = find(&mut root, n);
+        let r = union_root(&mut root, n);
         members.entry(r).or_default().push(n);
     }
     for (r, m) in &members {
@@ -1125,7 +1118,7 @@ pub fn network(ways: &[RawWay]) -> Network {
         }
         done[i] = true;
         let c = &chains[i];
-        let ends = [find(&mut root, c.ends[0]), find(&mut root, c.ends[1])];
+        let ends = [union_root(&mut root, c.ends[0]), union_root(&mut root, c.ends[1])];
         // (a piece between two carriageways made one node lies inside the junction there:
         // the crossing street's stretch over the median)
         if ends[0] == ends[1] && c.ends[0] != c.ends[1] && poly_len(&c.pts) < 60.0 {

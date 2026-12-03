@@ -6,10 +6,10 @@ use egui::{RichText, Vec2};
 use crate::doc::Document;
 use crate::hof::{self, Hof};
 use crate::i18n::tr;
+use crate::ui::small_button;
 use crate::icons::{self, Icon};
 use crate::traffic::File;
 use crate::theme::pal;
-
 
 #[derive(Clone, Copy, PartialEq, Default)]
 enum Part {
@@ -26,10 +26,6 @@ pub struct HofUi {
     filter: String,
     /// The file name being typed (renamed once it is a good one).
     file_name: Option<String>,
-}
-
-fn small_button(ui: &mut egui::Ui, icon: Icon, hint: &str) -> bool {
-    ui.add(egui::Button::new(icon.text(16.0)).frame(false).min_size(Vec2::new(20.0, 20.0))).on_hover_text(hint).clicked()
 }
 
 fn hint(ui: &mut egui::Ui, text: &str) {
