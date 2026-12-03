@@ -3294,3 +3294,6 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+пст�
 Export objects and splines as OBJ…	Экспарт аб'ектаў і сплайнаў у OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Пстрыкніце тайл, Shift+пстрычка дадае яшчэ. Усе аб'екты, дарогі і рады аб'ектаў гэтых тайлаў пішуцца ў адзін OBJ для Blender.
 Chosen:	Выбрана:
+To the surface	Да паверхні
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Правядзіце пэндзаль: дзе аб'ект або сплайн закрывае зямлю, яна становіцца крыху ніжэй за самы нізкі з іх. Вышэйшая зямля апускаецца і не выступае над імі. Дзе іх няма, і па-за пэндзлем, зямля не мяняецца.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Дадатковае зрушэнне ад базавага ўзроўню (0,12 м ніжэй за паверхню): адмоўнае апускае ніжэй, дадатнае падымае вышэй. Па змаўчанні 0 м.

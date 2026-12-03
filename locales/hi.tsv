@@ -3294,3 +3294,6 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+क्�
 Export objects and splines as OBJ…	ऑब्जेक्ट और स्पलाइन OBJ के रूप में एक्सपोर्ट करें…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	एक टाइल पर क्लिक करें, Shift+क्लिक से और जुड़ती हैं। उन टाइलों की हर वस्तु, सड़क और वस्तुओं की पंक्ति एक OBJ में लिखी जाती है, Blender के लिए।
 Chosen:	चुनी हुई:
+To the surface	सतह तक
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	ब्रश खींचें: जहाँ कोई वस्तु या स्पलाइन ज़मीन को ढकती है, ज़मीन उनमें सबसे नीची सतह के ठीक नीचे आ जाती है। ऊँची ज़मीन नीचे आती है और उनके ऊपर नहीं रहती। जहाँ कुछ नहीं है, और ब्रश के बाहर, ज़मीन वैसी ही रहती है।
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	सतह के आधार स्तर (सतह से 0.12 मी नीचे) में अतिरिक्त ऊँचाई बदलाव: ऋणात्मक मान और नीचे करता है, धनात्मक मान और ऊपर उठाता है। डिफ़ॉल्ट 0 मी है।

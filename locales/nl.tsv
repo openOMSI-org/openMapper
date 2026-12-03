@@ -3295,3 +3295,6 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+klik vo
 Export objects and splines as OBJ…	Objecten en splines exporteren als OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Klik een tegel, Shift+klik voegt er meer toe. Schrijft elk object, elke weg en elke rij objecten van die tegels in één OBJ voor Blender.
 Chosen:	Gekozen:
+To the surface	Naar het oppervlak
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Sleep het penseel: waar een object of spline de grond bedekt, komt de grond net onder de laagste. Hogere grond zakt en komt er niet bovenuit. Waar niets ligt, en buiten het penseel, blijft de grond.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Extra hoogteverschuiving op het basisniveau (0,12 m onder het oppervlak): negatief verlaagt verder, positief verhoogt verder. Standaard is 0 m.

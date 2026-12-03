@@ -3294,3 +3294,6 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+clique 
 Export objects and splines as OBJ…	Exportar objetos e splines como OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Clique num mosaico; Shift+clique adiciona mais. Grava cada objeto, estrada e fila de objetos desses mosaicos num OBJ para o Blender.
 Chosen:	Escolhidos:
+To the surface	À superfície
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Arraste o pincel: onde um objeto ou uma spline cobre o chão, este fica logo abaixo do mais baixo. O chão que estava mais alto desce e nunca fica acima deles. Onde não há nenhum, e fora do pincel, mantém-se.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Altura adicional face à base (0,12 m abaixo da superfície): negativo baixa mais, positivo sobe mais. A predefinição é 0 m.

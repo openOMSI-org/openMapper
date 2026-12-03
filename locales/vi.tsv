@@ -3294,3 +3294,6 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+nhấp 
 Export objects and splines as OBJ…	Xuất đối tượng và spline thành OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Nhấp một ô, Shift+nhấp để thêm. Ghi mọi đối tượng, đường và hàng đối tượng trên các ô đó vào một OBJ cho Blender.
 Chosen:	Đã chọn:
+To the surface	Tới bề mặt
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Kéo cọ: nơi vật thể hoặc spline che mặt đất, mặt đất được đưa xuống ngay dưới bề mặt thấp nhất. Mặt đất cao hơn bị hạ xuống nên không cao hơn chúng. Chỗ không có gì che, và ngoài cọ, giữ nguyên.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Độ lệch chiều cao bổ sung so với mốc chuẩn (thấp hơn bề mặt 0,12 m): số âm hạ thấp thêm, số dương nâng cao thêm. Mặc định là 0 m.

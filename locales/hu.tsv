@@ -3294,3 +3294,6 @@ Shift+click adds another. Right-click removes a tile from the map.	A Shift+katti
 Export objects and splines as OBJ…	Objektumok és spline-ok exportálása OBJ-ként…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Kattints egy csempére, a Shift+kattintás még hozzáad. A csempék minden objektumát, útját és objektumsorát egy OBJ-be írja a Blender számára.
 Chosen:	Kiválasztva:
+To the surface	A felülethez
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Húzza az ecsetet: ahol egy objektum vagy spline fedi a talajt, a talaj a legalacsonyabb alá kerül. A magasabb talaj lesüllyed, és nem emelkedik föléjük. Ahol egyik sincs, és az ecseten kívül, a talaj marad.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	További magassági eltolás az alapszinthez képest (0,12 m-rel a felület alatt): a negatív érték lejjebb süllyeszti, a pozitív feljebb emeli. Az alapértelmezett 0 m.

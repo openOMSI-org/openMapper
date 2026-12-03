@@ -2162,6 +2162,7 @@ fn terrain_panel(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, actions: 
             TerrainMode::Water => tr("Paint a lake or a river: the ground is dug to a bed under the water's level (where you start the stroke, or the tile's water) and the tile gets water at that level. Water in OMSI is one level for a whole tile: another low place on the same tile shows it too", "Рисуйте озеро или реку: земля копается до дна под уровнем воды (там, где начали мазок, или водой тайла), и тайл получает воду на этом уровне. Вода в OMSI одного уровня на весь тайл: другое низкое место на том же тайле тоже её покажет"),
             TerrainMode::Ramp => tr("Click where it starts, then where it ends: the ground between becomes one even slope as wide as the brush (an embankment, a ramp, a level bed)", "Клик в начале, затем в конце: земля между ними станет ровным склоном шириной с кисть (насыпь, пандус, ровное полотно)"),
             TerrainMode::AlongSpline => tr("Click a spline: the ground under it, as wide as the brush either side, is brought to the spline's height, and the pieces joined to it come with it", "Клик по сплайну: земля под ним, шириной с кисть в обе стороны, приводится к его высоте, и соединённые с ним куски тоже"),
+            TerrainMode::ToSurface => tr("Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.", "Проведите кисть: где объект или сплайн закрывает землю, она становится чуть ниже самого низкого из них. Более высокая земля опускается и не выступает над ними. Где их нет, и за пределами кисти, земля не меняется."),
         };
         help(st, &r, h);
     }
@@ -2182,6 +2183,22 @@ fn terrain_panel(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, actions: 
     if matches!(ed.terrain_mode, TerrainMode::Raise | TerrainMode::Smooth | TerrainMode::Flatten | TerrainMode::Roughen) {
         let r = check(ui, &mut ed.keep_ground_under_roads, tr("Keep the ground under roads", "Держать землю под дорогами"));
         help(st, &r, tr("On: the brush does not raise the ground through a road. Off: it shapes the ground under and beside roads as freely as anywhere else", "Включено: кисть не поднимает землю сквозь дорогу. Выключено: земля под дорогами и рядом с ними меняется так же свободно, как и везде"));
+    }
+    if ed.terrain_mode == TerrainMode::ToSurface {
+        ui.horizontal(|ui| {
+            ui.label(tr("Offset", "Смещение"));
+            let r = ui.add(egui::DragValue::new(&mut ed.surface_offset).speed(0.05).range(-50.0..=50.0).fixed_decimals(2).suffix(" m"));
+            help(st, &r, tr("Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.", "Дополнительный сдвиг от базового уровня (0,12 м ниже поверхности): отрицательный опускает ниже, положительный поднимает выше. По умолчанию 0 м."));
+            if ui.small_button("-1").clicked() {
+                ed.surface_offset = (ed.surface_offset - 1.0).clamp(-50.0, 50.0);
+            }
+            if ui.small_button("+1").clicked() {
+                ed.surface_offset = (ed.surface_offset + 1.0).clamp(-50.0, 50.0);
+            }
+            if ed.surface_offset.abs() > 1e-4 && ui.small_button("0").clicked() {
+                ed.surface_offset = 0.0;
+            }
+        });
     }
     if ed.terrain_mode == TerrainMode::Flatten {
         ui.horizontal(|ui| {

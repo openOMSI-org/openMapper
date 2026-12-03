@@ -3294,3 +3294,6 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+คล�
 Export objects and splines as OBJ…	ส่งออกวัตถุและสไปลน์เป็น OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	คลิกไทล์ แล้ว Shift+คลิกเพื่อเพิ่มอีก เขียนวัตถุ ถนน และแถววัตถุบนไทล์เหล่านั้นลงใน OBJ เดียวสำหรับ Blender
 Chosen:	ที่เลือก:
+To the surface	ถึงพื้นผิว
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	ลากแปรง: ที่วัตถุหรือสไปลน์คลุมพื้น ดินจะถูกปรับให้อยู่ใต้พื้นผิวที่ต่ำที่สุดเล็กน้อย พื้นที่สูงกว่าจะถูกลดลง จึงไม่สูงเกินสิ่งเหล่านั้น จุดที่ไม่มีอะไรคลุม และนอกแปรง จะคงเดิม
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	ระยะปรับความสูงเพิ่มเติมจากระดับฐาน (ต่ำกว่าพื้นผิว 0.12 ม.): ค่าลบจะกดต่ำลงอีก ค่าบวกจะยกสูงขึ้น ค่าเริ่มต้นคือ 0 ม.
