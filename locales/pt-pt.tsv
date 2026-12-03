@@ -3294,3 +3294,67 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+clique 
 Export objects and splines as OBJ…	Exportar objetos e splines como OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Clique num mosaico; Shift+clique adiciona mais. Grava cada objeto, estrada e fila de objetos desses mosaicos num OBJ para o Blender.
 Chosen:	Escolhidos:
+Spline saved and reloaded	Spline guardado e recarregado
+Spline editor…	Editor de splines…
+Spline editor	Editor de splines
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Editar o ficheiro .sli deste spline: pré-visualização 2D/3D, perfis de altura, texturas, perfis gráficos com seletor UV, caminhos, deslocamento de pontos e texto bruto
+Could not find file	Ficheiro não encontrado
+Could not read file	Não foi possível ler o ficheiro
+No .sli file found in the chosen folder	Nenhum ficheiro .sli encontrado na pasta escolhida
+New spline	Novo spline
+Could not save	Não foi possível guardar
+Open folder…	Abrir pasta…
+Open a spline folder and auto-load its .sli files and textures	Abrir uma pasta de splines e carregar automaticamente os ficheiros .sli e texturas
+Open spline folder	Abrir pasta de splines
+Open .sli…	Abrir .sli…
+OMSI splines	Splines do OMSI
+From map selection	Da seleção do mapa
+Reload	Recarregar
+2D preview	Pré-visualização 2D
+3D preview	Pré-visualização 3D
+Profiles	Perfis
+Height profiles	Perfis de altura
+Drag to orbit · Scroll to zoom	Arrastar para rodar · Roda para zoom
+Reset view	Repor vista
+Open a .sli file or click New to start	Abra um ficheiro .sli ou clique em Novo para começar
+No profiles to preview in 3D	Sem perfis para pré-visualizar em 3D
+Shifter	Deslocar
+Raw	Texto
+Add height profile	Adicionar perfil de altura
+Browse texture file…	Procurar ficheiro de textura…
+Alpha	Alfa
+1 – Full alpha	1 – Alfa total
+2 – Partial alpha	2 – Alfa parcial
+0 – Opaque	0 – Opaco
+Remove patchwork_chain	Remover patchwork_chain
+Add texture	Adicionar textura
+Profile	Perfil
+Add point	Adicionar ponto
+U range on texture (drag handles)	Intervalo U na textura (arraste as pegas)
+Add profile	Adicionar perfil
+1 – Pedestrian	1 – Peão
+2 – Rail	2 – Carril
+3 – Aircraft	3 – Aeronave
+0 – Road	0 – Estrada
+1 – Reverse	1 – Inverso
+2 – Both	2 – Ambos
+0 – Forward	0 – Frente
+Add path	Adicionar caminho
+Offset / Move	Deslocamento / Mover
+Also shift / flip paths	Também deslocar / espelhar caminhos
+Apply offset	Aplicar deslocamento
+Flip / Mirror profile	Inverter / Espelhar perfil
+Keep face direction (swap U)	Manter direção da face (trocar U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Espelha os pontos do perfil em torno da linha central (X -> -X) e troca pares de pontos para manter a orientação correta da textura.
+Flip / Mirror	Inverter / Espelhar
+Reset to original	Repor original
+Regenerate from editor	Regenerar do editor
+Apply raw text	Aplicar texto bruto
+No file loaded	Nenhum ficheiro carregado
+textures	texturas
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Semeia o objeto escolhido abaixo. Shift+clique nas entradas (ou botão direito: «Adicionar à mistura de plantas») para selecionar vários ao acaso. Limpar retira árvores e os objetos da mistura.
+Snap to nearby path	Ajustar a um caminho próximo
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Ajusta as extremidades dos caminhos selecionados à extremidade de caminho próximo mais próxima dentro desta distância
+Maximum snap distance	Distância máxima de ajuste
+Snapped to nearby path	Ajustado a um caminho próximo
+No nearby path within reach	Nenhum caminho próximo ao alcance

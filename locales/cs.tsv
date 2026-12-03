@@ -3294,3 +3294,67 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+klik p�
 Export objects and splines as OBJ…	Export objektů a splajnů jako OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Klikněte na dlaždici, Shift+klik přidá další. Zapíše každý objekt, silnici a řadu objektů těchto dlaždic do jednoho OBJ pro Blender.
 Chosen:	Vybráno:
+Spline saved and reloaded	Splajn uložen a znovu načten
+Spline editor…	Editor splajnů…
+Spline editor	Editor splajnů
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Upravit soubor .sli tohoto splajnu: 2D/3D náhled, výškové profily, textury, grafické profily s výběrem UV, cesty, posun bodů a zdrojový text
+Could not find file	Soubor nebyl nalezen
+Could not read file	Soubor nelze přečíst
+No .sli file found in the chosen folder	Ve vybrané složce nebyl nalezen žádný soubor .sli
+New spline	Nový splajn
+Could not save	Uložení se nezdařilo
+Open folder…	Otevřít složku…
+Open a spline folder and auto-load its .sli files and textures	Otevřít složku splajnů a automaticky načíst soubory .sli a textury
+Open spline folder	Otevřít složku splajnů
+Open .sli…	Otevřít .sli…
+OMSI splines	Splajny OMSI
+From map selection	Z výběru na mapě
+Reload	Znovu načíst
+2D preview	2D náhled
+3D preview	3D náhled
+Profiles	Profily
+Height profiles	Výškové profily
+Drag to orbit · Scroll to zoom	Tažením otočíte · Kolečkem přiblížíte
+Reset view	Obnovit pohled
+Open a .sli file or click New to start	Otevřete soubor .sli nebo klikněte na Nový
+No profiles to preview in 3D	Žádné profily pro 3D náhled
+Shifter	Posun
+Raw	Text
+Add height profile	Přidat výškový profil
+Browse texture file…	Vybrat soubor textury…
+Alpha	Alfa
+1 – Full alpha	1 – Plná alfa
+2 – Partial alpha	2 – Částečná alfa
+0 – Opaque	0 – Neprůhledné
+Remove patchwork_chain	Odstranit patchwork_chain
+Add texture	Přidat texturu
+Profile	Profil
+Add point	Přidat bod
+U range on texture (drag handles)	Rozsah U na textuře (táhněte okraje)
+Add profile	Přidat profil
+1 – Pedestrian	1 – Chodci
+2 – Rail	2 – Koleje
+3 – Aircraft	3 – Letadlo
+0 – Road	0 – Silnice
+1 – Reverse	1 – Zpět
+2 – Both	2 – Oba směry
+0 – Forward	0 – Vpřed
+Add path	Přidat cestu
+Offset / Move	Posun / Přesun
+Also shift / flip paths	Posunout / zrcadlit také cesty
+Apply offset	Použít posun
+Flip / Mirror profile	Zrcadlit profil
+Keep face direction (swap U)	Zachovat orientaci ploch (prohodit U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Zrcadlí body profilu podle osy (X -> -X) a prohazuje páry bodů pro zachování správné orientace textury.
+Flip / Mirror	Zrcadlit
+Reset to original	Obnovit původní
+Regenerate from editor	Vygenerovat z editoru
+Apply raw text	Použít zdrojový text
+No file loaded	Žádný soubor nenačten
+textures	textur
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Sází objekt vybraný níže. Shift+klik na položky (nebo pravý klik: „Přidat do směsi“) pro náhodný výběr více položek. Mazání odstraňuje stromy a objekty směsi.
+Snap to nearby path	Přichytit k blízké cestě
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Přichytí konce vybraných cest k nejbližšímu konci sousední cesty v rámci této vzdálenosti
+Maximum snap distance	Maximální vzdálenost přichycení
+Snapped to nearby path	Přichyceno k blízké cestě
+No nearby path within reach	V dosahu není žádná blízká cesta

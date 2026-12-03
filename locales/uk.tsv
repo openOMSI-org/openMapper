@@ -3292,3 +3292,67 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+кла�
 Export objects and splines as OBJ…	Експорт об'єктів і сплайнів в OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Клацніть тайл, Shift+клац додає ще. Усі об'єкти, дороги й ряди об'єктів цих тайлів записуються в один OBJ для Blender.
 Chosen:	Вибрано:
+Spline saved and reloaded	Сплайн збережено та перезавантажено
+Spline editor…	Редактор сплайнів…
+Spline editor	Редактор сплайнів
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Редагувати файл .sli цього сплайна: 2D/3D перегляд, профілі висот, текстури, графічні профілі з вибором UV, шляхи, зсув точок і вихідний текст
+Could not find file	Файл не знайдено
+Could not read file	Не вдалося прочитати файл
+No .sli file found in the chosen folder	У вибраній теці не знайдено файлів .sli
+New spline	Новий сплайн
+Could not save	Не вдалося зберегти
+Open folder…	Відкрити теку…
+Open a spline folder and auto-load its .sli files and textures	Відкрити теку сплайнів і автоматично завантажити .sli та текстури
+Open spline folder	Відкрити теку сплайнів
+Open .sli…	Відкрити .sli…
+OMSI splines	Сплайни OMSI
+From map selection	З вибраного на карті
+Reload	Перезавантажити
+2D preview	2D перегляд
+3D preview	3D перегляд
+Profiles	Профілі
+Height profiles	Профілі висот
+Drag to orbit · Scroll to zoom	Перетягуйте для обертання · Колесо для масштабу
+Reset view	Скинути вигляд
+Open a .sli file or click New to start	Відкрийте файл .sli або натисніть «Новий»
+No profiles to preview in 3D	Немає профілів для 3D перегляду
+Shifter	Зсув
+Raw	Текст
+Add height profile	Додати профіль висоти
+Browse texture file…	Вибрати файл текстури…
+Alpha	Альфа
+1 – Full alpha	1 – Повна альфа
+2 – Partial alpha	2 – Часткова альфа
+0 – Opaque	0 – Непрозорий
+Remove patchwork_chain	Видалити patchwork_chain
+Add texture	Додати текстуру
+Profile	Профіль
+Add point	Додати точку
+U range on texture (drag handles)	Діапазон U на текстурі (перетягуйте краї)
+Add profile	Додати профіль
+1 – Pedestrian	1 – Пішохідний
+2 – Rail	2 – Рейковий
+3 – Aircraft	3 – Авіа
+0 – Road	0 – Дорога
+1 – Reverse	1 – Назад
+2 – Both	2 – В обидва боки
+0 – Forward	0 – Вперед
+Add path	Додати шлях
+Offset / Move	Зсув / Переміщення
+Also shift / flip paths	Також зсувати / віддзеркалювати шляхи
+Apply offset	Застосувати зсув
+Flip / Mirror profile	Віддзеркалити профіль
+Keep face direction (swap U)	Зберігати бік грані (міняти U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Віддзеркалює точки профілю відносно осі (X -> -X) і міняє пари точок місцями, щоб зберегти правильну орієнтацію текстури.
+Flip / Mirror	Віддзеркалити
+Reset to original	Скинути до початкового
+Regenerate from editor	Зібрати з редактора
+Apply raw text	Застосувати текст
+No file loaded	Файл не завантажено
+textures	текстур
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Саджає об'єкт, вибраний нижче. Shift+клац по пунктах (або правий клац: «Додати до суміші»), щоб вибрати кілька впереміш. Пензель «Прибирати» прибирає дерева й об'єкти суміші.
+Snap to nearby path	Притягнути до сусіднього шляху
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Притягнути кінці вибраних шляхів до найближчого кінця сусіднього шляху в межах цієї відстані
+Maximum snap distance	Найбільша відстань притягування
+Snapped to nearby path	Притягнуто до сусіднього шляху
+No nearby path within reach	Поруч немає шляху в межах відстані

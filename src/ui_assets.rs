@@ -356,7 +356,8 @@ impl AssetBrowser {
     #[allow(clippy::too_many_arguments)]
     fn cell(&mut self, ui: &mut egui::Ui, a: &Asset, cell: Vec2, ed: &mut Editor, thumbs: &HashMap<String, Option<Thumb>>, wanted: &mut Vec<(String, bool)>, actions: &mut Vec<Action>) {
         let (rect, resp) = ui.allocate_exact_size(cell, Sense::click_and_drag());
-        let on = self.picked.as_deref().map(|p| p.eq_ignore_ascii_case(&a.rel)).unwrap_or(false);
+        let in_mix = ed.tool == Tool::Objects && ed.plant_brush && a.kind == Kind::Object && ed.plant_mix.iter().any(|m| m.eq_ignore_ascii_case(&a.rel));
+        let on = in_mix || self.picked.as_deref().map(|p| p.eq_ignore_ascii_case(&a.rel)).unwrap_or(false);
         let bg = if on { pal().selection } else if resp.hovered() { pal().hover } else { pal().field };
         ui.painter().rect_filled(rect.shrink(2.0), CornerRadius::same(4), bg);
         let img = Rect::from_min_size(rect.min + Vec2::new(4.0, 4.0), Vec2::splat(self.size));
@@ -385,7 +386,17 @@ impl AssetBrowser {
         if resp.clicked() {
             // choosing is using: the tool is ready at once (the button in the details stays for re-arming)
             self.picked = Some(a.rel.clone());
-            use_asset(ed, a);
+            if ed.tool == Tool::Objects && ed.plant_brush && a.kind == Kind::Object {
+                if ui.input(|i| i.modifiers.shift) {
+                    ed.toggle_plant_mix(&a.rel);
+                } else {
+                    ed.plant_mix.clear();
+                    ed.plant_mix.push(a.rel.clone());
+                    ed.object_type = Some(a.rel.clone());
+                }
+            } else {
+                use_asset(ed, a);
+            }
         }
         if resp.drag_started() && a.kind == Kind::Object {
             self.dragging = Some(a.rel.clone());

@@ -3294,3 +3294,67 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+klik me
 Export objects and splines as OBJ…	Ekspor objek dan spline sebagai OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Klik sebuah tile, Shift+klik untuk menambah. Menulis setiap objek, jalan, dan baris objek pada tile itu ke dalam satu OBJ untuk Blender.
 Chosen:	Dipilih:
+Spline saved and reloaded	Spline disimpan dan dimuat ulang
+Spline editor…	Editor spline…
+Spline editor	Editor spline
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Edit file .sli spline ini: pratinjau 2D/3D, profil tinggi, tekstur, profil grafis dengan pemilih UV, jalur, penggeser titik, dan teks mentah
+Could not find file	File tidak ditemukan
+Could not read file	Tidak dapat membaca file
+No .sli file found in the chosen folder	Tidak ada file .sli di folder yang dipilih
+New spline	Spline baru
+Could not save	Gagal menyimpan
+Open folder…	Buka folder…
+Open a spline folder and auto-load its .sli files and textures	Buka folder spline dan muat otomatis file .sli serta teksturnya
+Open spline folder	Buka folder spline
+Open .sli…	Buka .sli…
+OMSI splines	Spline OMSI
+From map selection	Dari pilihan peta
+Reload	Muat ulang
+2D preview	Pratinjau 2D
+3D preview	Pratinjau 3D
+Profiles	Profil
+Height profiles	Profil tinggi
+Drag to orbit · Scroll to zoom	Seret untuk memutar · Gulir untuk zoom
+Reset view	Reset tampilan
+Open a .sli file or click New to start	Buka file .sli atau klik Baru untuk mulai
+No profiles to preview in 3D	Tidak ada profil untuk pratinjau 3D
+Shifter	Penggeser
+Raw	Mentah
+Add height profile	Tambah profil tinggi
+Browse texture file…	Cari file tekstur…
+Alpha	Alfa
+1 – Full alpha	1 – Alfa penuh
+2 – Partial alpha	2 – Alfa sebagian
+0 – Opaque	0 – Buram
+Remove patchwork_chain	Hapus patchwork_chain
+Add texture	Tambah tekstur
+Profile	Profil
+Add point	Tambah titik
+U range on texture (drag handles)	Rentang U pada tekstur (seret pegangan)
+Add profile	Tambah profil
+1 – Pedestrian	1 – Pejalan kaki
+2 – Rail	2 – Rel
+3 – Aircraft	3 – Pesawat
+0 – Road	0 – Jalan
+1 – Reverse	1 – Mundur
+2 – Both	2 – Keduanya
+0 – Forward	0 – Maju
+Add path	Tambah jalur
+Offset / Move	Offset / Geser
+Also shift / flip paths	Geser / balik jalur juga
+Apply offset	Terapkan offset
+Flip / Mirror profile	Balik / Cerminkan profil
+Keep face direction (swap U)	Pertahankan arah muka (tukar U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Mencerminkan titik profil terhadap garis tengah (X -> -X) dan menukar pasangan titik agar orientasi tekstur tetap benar.
+Flip / Mirror	Balik / Cermin
+Reset to original	Kembalikan ke asli
+Regenerate from editor	Buat ulang dari editor
+Apply raw text	Terapkan teks mentah
+No file loaded	Tidak ada file dimuat
+textures	tekstur
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Menabur objek yang dipilih di bawah. Shift+klik entri (atau klik kanan: "Tambah ke campuran tanaman") untuk memilih beberapa secara acak. Penghapusan mengambil pohon dan objek campuran.
+Snap to nearby path	Tempel ke jalur terdekat
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Tempelkan ujung jalur yang dipilih ke ujung jalur terdekat dalam jarak ini
+Maximum snap distance	Jarak tempel maksimum
+Snapped to nearby path	Ditempel ke jalur terdekat
+No nearby path within reach	Tidak ada jalur terdekat dalam jangkauan

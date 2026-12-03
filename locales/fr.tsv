@@ -3292,3 +3292,67 @@ Shift+click adds another. Right-click removes a tile from the map.	Maj+clic en a
 Export objects and splines as OBJ…	Exporter les objets et les splines en OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Cliquez une tuile, Maj+clic pour en ajouter. Écrit chaque objet, route et rangée d'objets de ces tuiles dans un OBJ pour Blender.
 Chosen:	Choisies :
+Spline saved and reloaded	Spline enregistré et rechargé
+Spline editor…	Éditeur de spline…
+Spline editor	Éditeur de spline
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Modifier le fichier .sli de ce spline : aperçu 2D/3D, profils de hauteur, textures, profils graphiques avec sélecteur UV, chemins, décalage de points et source brute
+Could not find file	Fichier introuvable
+Could not read file	Impossible de lire le fichier
+No .sli file found in the chosen folder	Aucun fichier .sli trouvé dans le dossier choisi
+New spline	Nouveau spline
+Could not save	Échec de l’enregistrement
+Open folder…	Ouvrir un dossier…
+Open a spline folder and auto-load its .sli files and textures	Ouvrir un dossier de splines et charger automatiquement ses fichiers .sli et textures
+Open spline folder	Ouvrir le dossier de splines
+Open .sli…	Ouvrir .sli…
+OMSI splines	Splines OMSI
+From map selection	Depuis la sélection sur la carte
+Reload	Recharger
+2D preview	Aperçu 2D
+3D preview	Aperçu 3D
+Profiles	Profils
+Height profiles	Profils de hauteur
+Drag to orbit · Scroll to zoom	Glisser pour pivoter · Molette pour zoomer
+Reset view	Réinitialiser la vue
+Open a .sli file or click New to start	Ouvrez un fichier .sli ou cliquez sur Nouveau
+No profiles to preview in 3D	Aucun profil à afficher en 3D
+Shifter	Décalage
+Raw	Brut
+Add height profile	Ajouter un profil de hauteur
+Browse texture file…	Parcourir un fichier texture…
+Alpha	Alpha
+1 – Full alpha	1 – Alpha complet
+2 – Partial alpha	2 – Alpha partiel
+0 – Opaque	0 – Opaque
+Remove patchwork_chain	Supprimer patchwork_chain
+Add texture	Ajouter une texture
+Profile	Profil
+Add point	Ajouter un point
+U range on texture (drag handles)	Plage U sur la texture (glisser les poignées)
+Add profile	Ajouter un profil
+1 – Pedestrian	1 – Piéton
+2 – Rail	2 – Rail
+3 – Aircraft	3 – Avion
+0 – Road	0 – Route
+1 – Reverse	1 – Inverse
+2 – Both	2 – Deux sens
+0 – Forward	0 – Avant
+Add path	Ajouter un chemin
+Offset / Move	Décalage / Déplacer
+Also shift / flip paths	Décaler / inverser aussi les chemins
+Apply offset	Appliquer le décalage
+Flip / Mirror profile	Inverser / Miroir du profil
+Keep face direction (swap U)	Conserver le sens des faces (inverser U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Met en miroir les points du profil par rapport à l’axe central (X -> -X) et échange les paires de points pour garder l’orientation de la texture.
+Flip / Mirror	Inverser / Miroir
+Reset to original	Réinitialiser à l’original
+Regenerate from editor	Régénérer depuis l’éditeur
+Apply raw text	Appliquer le texte brut
+No file loaded	Aucun fichier chargé
+textures	textures
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Sème l'objet choisi ci-dessous. Maj+clic sur les entrées (ou clic droit : « Ajouter au mélange de plantes ») pour en sélectionner plusieurs au hasard. Effacer retire les arbres et les objets du mélange.
+Snap to nearby path	Aligner sur un chemin proche
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Aligne les extrémités des chemins sélectionnés sur l'extrémité de chemin proche la plus proche dans cette distance
+Maximum snap distance	Distance maximale d'alignement
+Snapped to nearby path	Aligné sur un chemin proche
+No nearby path within reach	Aucun chemin proche à portée

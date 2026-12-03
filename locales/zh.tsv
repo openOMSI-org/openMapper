@@ -3290,3 +3290,67 @@ Shift+click adds another. Right-click removes a tile from the map.	按住 Shift 
 Export objects and splines as OBJ…	将对象与样条导出为 OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	点选一个图块，按住 Shift 再点可多选。把这些图块上的每个对象、道路和沿路对象列写入一个 OBJ，供 Blender 使用。
 Chosen:	已选：
+Spline saved and reloaded	样条已保存并重新加载
+Spline editor…	样条编辑器…
+Spline editor	样条编辑器
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	编辑此样条的 .sli 文件：2D/3D 预览、高度剖面、贴图、带 UV 选择器的图形剖面、路径、点位平移和原始源码
+Could not find file	找不到文件
+Could not read file	无法读取文件
+No .sli file found in the chosen folder	所选文件夹中未找到 .sli 文件
+New spline	新建样条
+Could not save	无法保存
+Open folder…	打开文件夹…
+Open a spline folder and auto-load its .sli files and textures	打开样条文件夹并自动加载其中的 .sli 文件和贴图
+Open spline folder	打开样条文件夹
+Open .sli…	打开 .sli…
+OMSI splines	OMSI 样条
+From map selection	从地图选中加载
+Reload	重新加载
+2D preview	2D 预览
+3D preview	3D 预览
+Profiles	剖面
+Height profiles	高度剖面
+Drag to orbit · Scroll to zoom	拖动旋转 · 滚轮缩放
+Reset view	重置视角
+Open a .sli file or click New to start	打开 .sli 文件或点击“新建”开始
+No profiles to preview in 3D	没有可供 3D 预览的剖面
+Shifter	平移/镜像
+Raw	源码
+Add height profile	添加高度剖面
+Browse texture file…	浏览贴图文件…
+Alpha	透明模式
+1 – Full alpha	1 – 全透明遮罩
+2 – Partial alpha	2 – 半透明
+0 – Opaque	0 – 不透明
+Remove patchwork_chain	移除 patchwork_chain
+Add texture	添加贴图
+Profile	剖面
+Add point	添加点
+U range on texture (drag handles)	贴图 U 范围（拖动边界）
+Add profile	添加剖面
+1 – Pedestrian	1 – 行人
+2 – Rail	2 – 轨道
+3 – Aircraft	3 – 航空
+0 – Road	0 – 道路
+1 – Reverse	1 – 反向
+2 – Both	2 – 双向
+0 – Forward	0 – 正向
+Add path	添加路径
+Offset / Move	偏移 / 移动
+Also shift / flip paths	同时平移 / 翻转路径
+Apply offset	应用偏移
+Flip / Mirror profile	翻转 / 镜像剖面
+Keep face direction (swap U)	保持正面方向（交换 U）
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	沿中心线（X -> -X）镜像剖面点，并成对交换端点以保持正确的贴图朝向。
+Flip / Mirror	翻转 / 镜像
+Reset to original	重置为原始状态
+Regenerate from editor	从编辑器重新生成
+Apply raw text	应用原始文本
+No file loaded	未加载文件
+textures	贴图
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	种植下方选中的物体。按住 Shift 点击条目（或右键点击：“加入植物混合”）可随机选择多种。清除会移除树木和混合中的物体。
+Snap to nearby path	吸附到附近路径
+Snap the ends of the selected paths to the nearest nearby path end within this distance	将所选路径的端点吸附到此距离内最近的附近路径端点
+Maximum snap distance	最大吸附距离
+Snapped to nearby path	已吸附到附近路径
+No nearby path within reach	此距离内没有附近路径

@@ -3294,3 +3294,67 @@ Shift+click adds another. Right-click removes a tile from the map.	A Shift+katti
 Export objects and splines as OBJ…	Objektumok és spline-ok exportálása OBJ-ként…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Kattints egy csempére, a Shift+kattintás még hozzáad. A csempék minden objektumát, útját és objektumsorát egy OBJ-be írja a Blender számára.
 Chosen:	Kiválasztva:
+Spline saved and reloaded	Spline mentve és újratöltve
+Spline editor…	Spline-szerkesztő…
+Spline editor	Spline-szerkesztő
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	A spline .sli fájljának szerkesztése: 2D/3D előnézet, magasságprofilok, textúrák, grafikus profilok UV-választóval, útvonalak, ponteltoló és nyers forrás
+Could not find file	A fájl nem található
+Could not read file	A fájl nem olvasható
+No .sli file found in the chosen folder	Nem található .sli fájl a kiválasztott mappában
+New spline	Új spline
+Could not save	Nem sikerült menteni
+Open folder…	Mappa megnyitása…
+Open a spline folder and auto-load its .sli files and textures	Spline mappa megnyitása, .sli fájlok és textúrák automatikus betöltése
+Open spline folder	Spline mappa megnyitása
+Open .sli…	.sli megnyitása…
+OMSI splines	OMSI spline-ok
+From map selection	Térképkijelölésből
+Reload	Újratöltés
+2D preview	2D előnézet
+3D preview	3D előnézet
+Profiles	Profilok
+Height profiles	Magasságprofilok
+Drag to orbit · Scroll to zoom	Húzás forgatáshoz · Görgetés nagyításhoz
+Reset view	Nézet visszaállítása
+Open a .sli file or click New to start	Nyisson meg egy .sli fájlt vagy kattintson az Új gombra
+No profiles to preview in 3D	Nincs 3D-ben megjeleníthető profil
+Shifter	Eltoló
+Raw	Nyers
+Add height profile	Magasságprofil hozzáadása
+Browse texture file…	Textúrafájl tallózása…
+Alpha	Alfa
+1 – Full alpha	1 – Teljes alfa
+2 – Partial alpha	2 – Részleges alfa
+0 – Opaque	0 – Átlátszatlan
+Remove patchwork_chain	patchwork_chain eltávolítása
+Add texture	Textúra hozzáadása
+Profile	Profil
+Add point	Pont hozzáadása
+U range on texture (drag handles)	U-tartomány a textúrán (húzza a széleket)
+Add profile	Profil hozzáadása
+1 – Pedestrian	1 – Gyalogos
+2 – Rail	2 – Vasút
+3 – Aircraft	3 – Repülőgép
+0 – Road	0 – Út
+1 – Reverse	1 – Vissza
+2 – Both	2 – Mindkettő
+0 – Forward	0 – Előre
+Add path	Útvonal hozzáadása
+Offset / Move	Eltolás / Mozgatás
+Also shift / flip paths	Útvonalak eltolása / tükrözése is
+Apply offset	Eltolás alkalmazása
+Flip / Mirror profile	Profil tükrözése
+Keep face direction (swap U)	Felület irányának megtartása (U csere)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Tükrözi a profilpontokat a középvonalra (X -> -X), és felcseréli a pontpárokat a textúra irányának megőrzéséhez.
+Flip / Mirror	Tükrözés
+Reset to original	Visszaállítás eredetire
+Regenerate from editor	Újragenerálás szerkesztőből
+Apply raw text	Nyers szöveg alkalmazása
+No file loaded	Nincs betöltött fájl
+textures	textúra
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	A lent kiválasztott objektumot ülteti. Shift+kattintás a tételeken (vagy jobb kattintás: „Hozzáadás a növénykeverékhez”), hogy többet válassz véletlenszerűen. A törlés a fákat és a keverék objektumait viszi.
+Snap to nearby path	Illesztés közeli úthoz
+Snap the ends of the selected paths to the nearest nearby path end within this distance	A kiválasztott utak végeit ezen a távolságon belül a legközelebbi közeli útvéghez illeszti
+Maximum snap distance	Maximális illesztési távolság
+Snapped to nearby path	Közeli úthoz illesztve
+No nearby path within reach	Nincs közeli út a távolságon belül

@@ -3294,3 +3294,67 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+คล�
 Export objects and splines as OBJ…	ส่งออกวัตถุและสไปลน์เป็น OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	คลิกไทล์ แล้ว Shift+คลิกเพื่อเพิ่มอีก เขียนวัตถุ ถนน และแถววัตถุบนไทล์เหล่านั้นลงใน OBJ เดียวสำหรับ Blender
 Chosen:	ที่เลือก:
+Spline saved and reloaded	บันทึกและโหลด spline ใหม่แล้ว
+Spline editor…	ตัวแก้ไข Spline…
+Spline editor	ตัวแก้ไข Spline
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	แก้ไขไฟล์ .sli ของ spline นี้: ตัวอย่าง 2D/3D, โปรไฟล์ความสูง, พื้นผิว, โปรไฟล์กราฟิกพร้อมตัวเลือก UV, เส้นทาง, ตัวเลื่อนจุด และข้อความดิบ
+Could not find file	ไม่พบไฟล์
+Could not read file	ไม่สามารถอ่านไฟล์ได้
+No .sli file found in the chosen folder	ไม่พบไฟล์ .sli ในโฟลเดอร์ที่เลือก
+New spline	Spline ใหม่
+Could not save	ไม่สามารถบันทึกได้
+Open folder…	เปิดโฟลเดอร์…
+Open a spline folder and auto-load its .sli files and textures	เปิดโฟลเดอร์ spline และโหลดไฟล์ .sli กับพื้นผิวโดยอัตโนมัติ
+Open spline folder	เปิดโฟลเดอร์ spline
+Open .sli…	เปิด .sli…
+OMSI splines	OMSI spline
+From map selection	จากที่เลือกบนแผนที่
+Reload	โหลดใหม่
+2D preview	ตัวอย่าง 2D
+3D preview	ตัวอย่าง 3D
+Profiles	โปรไฟล์
+Height profiles	โปรไฟล์ความสูง
+Drag to orbit · Scroll to zoom	ลากเพื่อหมุน · เลื่อนล้อเมาส์เพื่อซูม
+Reset view	รีเซ็ตมุมมอง
+Open a .sli file or click New to start	เปิดไฟล์ .sli หรือคลิก ใหม่ เพื่อเริ่มต้น
+No profiles to preview in 3D	ไม่มีโปรไฟล์สำหรับแสดง 3D
+Shifter	เลื่อน/พลิก
+Raw	ข้อความดิบ
+Add height profile	เพิ่มโปรไฟล์ความสูง
+Browse texture file…	เลือกไฟล์พื้นผิว…
+Alpha	อัลฟา
+1 – Full alpha	1 – อัลฟาเต็ม
+2 – Partial alpha	2 – อัลฟาบางส่วน
+0 – Opaque	0 – ทึบแสง
+Remove patchwork_chain	ลบ patchwork_chain
+Add texture	เพิ่มพื้นผิว
+Profile	โปรไฟล์
+Add point	เพิ่มจุด
+U range on texture (drag handles)	ช่วง U บนพื้นผิว (ลากขอบ)
+Add profile	เพิ่มโปรไฟล์
+1 – Pedestrian	1 – คนเดินเท้า
+2 – Rail	2 – ราง
+3 – Aircraft	3 – เครื่องบิน
+0 – Road	0 – ถนน
+1 – Reverse	1 – ย้อนกลับ
+2 – Both	2 – สองทาง
+0 – Forward	0 – ไปข้างหน้า
+Add path	เพิ่มเส้นทาง
+Offset / Move	ระยะเลื่อน / ย้าย
+Also shift / flip paths	เลื่อน / พลิกเส้นทางด้วย
+Apply offset	ใช้ระยะเลื่อน
+Flip / Mirror profile	พลิก / สะท้อนโปรไฟล์
+Keep face direction (swap U)	คงทิศทางด้านหน้า (สลับ U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	สะท้อนจุดโปรไฟล์ข้ามแกนกลาง (X -> -X) และสลับคู่จุดเพื่อคงทิศทางพื้นผิวให้ถูกต้อง
+Flip / Mirror	พลิก / สะท้อน
+Reset to original	รีเซ็ตเป็นต้นฉบับ
+Regenerate from editor	สร้างใหม่จากตัวแก้ไข
+Apply raw text	ใช้ข้อความดิบ
+No file loaded	ยังไม่ได้โหลดไฟล์
+textures	พื้นผิว
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	หว่านวัตถุที่เลือกด้านล่าง กด Shift+คลิกที่รายการ (หรือคลิกขวา: "เพิ่มเข้าส่วนผสมพืช") เพื่อเลือกหลายอย่างแบบสุ่ม การล้างจะเอาต้นไม้และวัตถุในส่วนผสมออก
+Snap to nearby path	ดูดติดเส้นทางใกล้เคียง
+Snap the ends of the selected paths to the nearest nearby path end within this distance	ดูดติดปลายของเส้นทางที่เลือกเข้ากับปลายเส้นทางใกล้เคียงที่ใกล้ที่สุดภายในระยะนี้
+Maximum snap distance	ระยะดูดติดสูงสุด
+Snapped to nearby path	ดูดติดเส้นทางใกล้เคียงแล้ว
+No nearby path within reach	ไม่พบเส้นทางใกล้เคียงภายในระยะ
