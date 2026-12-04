@@ -5882,10 +5882,11 @@ impl Editor {
     fn brush_terrain(&mut self, assets: &mut Assets, c: DVec2, dt: f64) {
         let Some(doc) = self.doc.as_mut() else { return };
         let r = self.brush_radius as f64;
-        // the roads near the brush: the ground is not raised up through them
-        let roads = if self.keep_ground_under_roads { road_points_near(doc, assets, c, r + 15.0) } else { Vec::new() };
-        let strength = self.brush_strength as f64;
         let mode = self.terrain_mode;
+        // the roads near the brush: the ground is not raised up through them
+        let cap_roads = self.keep_ground_under_roads && matches!(mode, TerrainMode::Raise | TerrainMode::Smooth | TerrainMode::Flatten | TerrainMode::Roughen);
+        let roads = if cap_roads { road_points_near(doc, assets, c, r + 15.0) } else { Vec::new() };
+        let strength = self.brush_strength as f64;
         let flat = self.flatten_to.unwrap_or(0.0) as f64;
         let cell = tile_size() / (TERRAIN_SAMPLES - 1) as f64;
         let n = (TERRAIN_SAMPLES - 1) as i64;
@@ -5936,13 +5937,20 @@ impl Editor {
             }
         }
         for (gx, gy, h) in changes {
+            let old = world_sample(doc, gx, gy, n).unwrap_or(h);
             let p = DVec2::new(gx as f64 * cell, gy as f64 * cell);
-            let h = match ground_cap(&roads, p, cell) {
-                // (never above the road; ground that already was stays as it is)
-                Some(cap) => (h as f64).min(cap.max(world_sample(doc, gx, gy, n).unwrap_or(h) as f64)) as f32,
-                None => h,
+            let h = if !cap_roads {
+                h
+            } else {
+                match ground_cap(&roads, p, cell) {
+                    // (never above the road; ground that already was stays as it is)
+                    Some(cap) => (h as f64).min(cap.max(old as f64)) as f32,
+                    None => h,
+                }
             };
-            set_world_sample(doc, &mut self.history, gx, gy, n, h);
+            if (h - old).abs() > 1e-5 {
+                set_world_sample(doc, &mut self.history, gx, gy, n, h);
+            }
         }
         if mode == TerrainMode::Water {
             if let Some(level) = self.water_level {
