@@ -2170,7 +2170,7 @@ impl Editor {
         // the lamps, posts and bays that stand along a spline (`[splineAtt]` rows): each record
         // is a thing of its own (its copies are one object), so a click on one of its copies
         // picks that record and its properties.
-        if !paths_only && !self.hide[1] {
+        if !paths_only && (!self.hide[0] || !self.hide[1]) {
             for (k, t) in doc.tiles.iter() {
                 if t.tile.spline_attachments.is_empty() || !near(k) {
                     continue;
@@ -2178,6 +2178,9 @@ impl Editor {
                 let rows = rows.get_or_insert_with(|| crate::place::row_index(doc));
                 for a in &t.tile.spline_attachments {
                     let Some(model) = assets.object(&a.file) else { continue };
+                    if unseen(&model) {
+                        continue;
+                    }
                     for ro in crate::place::row_objects(a, &t.tile.splines, tile_origin(*k), rows) {
                         let m = ro.pose.matrix_from(o);
                         let c = m.transform_point3(model.centre());
@@ -11397,6 +11400,47 @@ impl Editor {
         self.grid_step = s.grid_step;
         self.snap_angle = s.angle;
         self.angle_step = s.angle_step;
+    }
+
+    /// Toggle `rel` in the plant brush mix (Shift+click multi-select). If the mix was empty and
+    /// a different object was currently picked, keep that object in the mix too.
+    pub fn toggle_plant_mix(&mut self, rel: &str) {
+        if self.plant_mix.is_empty() {
+            if let Some(cur) = self.object_type.clone() {
+                if !cur.eq_ignore_ascii_case(rel) {
+                    self.plant_mix.push(cur);
+                }
+            }
+        }
+        if let Some(i) = self.plant_mix.iter().position(|m| m.eq_ignore_ascii_case(rel)) {
+            self.plant_mix.remove(i);
+        } else {
+            self.plant_mix.push(rel.to_string());
+            self.object_type = Some(rel.to_string());
+        }
+    }
+
+    /// The plant brush's settings and chosen mix, to save in prefs.
+    pub fn plant_settings(&self, prev: &crate::install::PlantSettings) -> crate::install::PlantSettings {
+        crate::install::PlantSettings {
+            mix: self.plant_mix.clone(),
+            spacing: self.plant_spacing,
+            radius: if self.plant_brush { self.brush_radius } else { prev.radius },
+            area: self.plant_area,
+            erase: self.plant_erase,
+        }
+    }
+
+    /// Puts the plant brush's settings and mix back as they were saved.
+    pub fn apply_plant_settings(&mut self, s: &crate::install::PlantSettings) {
+        self.plant_mix = s.mix.clone();
+        self.plant_spacing = s.spacing.clamp(1.0, 40.0);
+        self.plant_area = s.area;
+        self.plant_erase = s.erase;
+        self.brush_radius = s.radius.clamp(3.0, 150.0);
+        if self.object_type.is_none() {
+            self.object_type = s.mix.first().cloned();
+        }
     }
 
     /// The ruler on or off.

@@ -3300,3 +3300,94 @@ No object or spline surface underneath	नीचे कोई ऑब्जेक
 To the surface	सतह तक
 Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	ब्रश खींचें: जहाँ कोई वस्तु या स्पलाइन ज़मीन को ढकती है, ज़मीन उनमें सबसे नीची सतह के ठीक नीचे आ जाती है। ऊँची ज़मीन नीचे आती है और उनके ऊपर नहीं रहती। जहाँ कुछ नहीं है, और ब्रश के बाहर, ज़मीन वैसी ही रहती है।
 Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	सतह के आधार स्तर (सतह से 0.12 मी नीचे) में अतिरिक्त ऊँचाई बदलाव: ऋणात्मक मान और नीचे करता है, धनात्मक मान और ऊपर उठाता है। डिफ़ॉल्ट 0 मी है।
+Spline saved and reloaded	स्प्लाइन सहेजा और पुनः लोड किया गया
+Spline editor…	स्प्लाइन संपादक…
+Spline editor	स्प्लाइन संपादक
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	इस स्प्लाइन की .sli फ़ाइल संपादित करें: 2D/3D पूर्वावलोकन, ऊँचाई प्रोफ़ाइल, टेक्सचर, UV पिकर के साथ ग्राफ़िकल प्रोफ़ाइल, पथ, पॉइंट शिफ्टर और कच्चा पाठ
+Could not find file	फ़ाइल नहीं मिली
+Could not read file	फ़ाइल पढ़ी नहीं जा सकी
+No .sli file found in the chosen folder	चुने गए फ़ोल्डर में कोई .sli फ़ाइल नहीं मिली
+New spline	नया स्प्लाइन
+Could not save	सहेजा नहीं जा सका
+Open folder…	फ़ोल्डर खोलें…
+Open a spline folder and auto-load its .sli files and textures	स्प्लाइन फ़ोल्डर खोलें और उसकी .sli फ़ाइलें व टेक्सचर स्वतः लोड करें
+Open spline folder	स्प्लाइन फ़ोल्डर खोलें
+Open .sli…	.sli खोलें…
+OMSI splines	OMSI स्प्लाइन
+From map selection	मानचित्र चयन से
+Reload	पुनः लोड करें
+2D preview	2D पूर्वावलोकन
+3D preview	3D पूर्वावलोकन
+Profiles	प्रोफ़ाइल
+Height profiles	ऊँचाई प्रोफ़ाइल
+Drag to orbit · Scroll to zoom	घुमाने के लिए खींचें · ज़ूम के लिए स्क्रॉल करें
+Reset view	दृश्य रीसेट करें
+Open a .sli file or click New to start	शुरू करने के लिए .sli फ़ाइल खोलें या नया क्लिक करें
+No profiles to preview in 3D	3D पूर्वावलोकन के लिए कोई प्रोफ़ाइल नहीं
+Shifter	शिफ्टर
+Raw	कच्चा पाठ
+Add height profile	ऊँचाई प्रोफ़ाइल जोड़ें
+Browse texture file…	टेक्सचर फ़ाइल चुनें…
+Alpha	अल्फ़ा
+1 – Full alpha	1 – पूर्ण अल्फ़ा
+2 – Partial alpha	2 – आंशिक अल्फ़ा
+0 – Opaque	0 – अपारदर्शी
+Remove patchwork_chain	patchwork_chain हटाएँ
+Add texture	टेक्सचर जोड़ें
+Profile	प्रोफ़ाइल
+Add point	बिंदु जोड़ें
+U range on texture (drag handles)	टेक्सचर पर U सीमा (हैंडल खींचें)
+Add profile	प्रोफ़ाइल जोड़ें
+1 – Pedestrian	1 – पैदल यात्री
+2 – Rail	2 – रेल
+3 – Aircraft	3 – विमान
+0 – Road	0 – सड़क
+1 – Reverse	1 – विपरीत
+2 – Both	2 – दोनों
+0 – Forward	0 – आगे
+Add path	पथ जोड़ें
+Offset / Move	ऑफ़सेट / स्थानांतरित करें
+Also shift / flip paths	पथ भी खिसकाएँ / पलटें
+Apply offset	ऑफ़सेट लागू करें
+Flip / Mirror profile	प्रोफ़ाइल पलटें / मिरर करें
+Keep face direction (swap U)	चेहरे की दिशा बनाए रखें (U बदलें)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	केंद्र रेखा (X -> -X) के पार प्रोफ़ाइल बिंदुओं को मिरर करता है और टेक्सचर दिशा सही रखने के लिए बिंदु जोड़े बदलता है।
+Flip / Mirror	पलटें / मिरर
+Reset to original	मूल पर रीसेट करें
+Regenerate from editor	संपादक से पुनः बनाएँ
+Apply raw text	कच्चा पाठ लागू करें
+No file loaded	कोई फ़ाइल लोड नहीं
+textures	टेक्सचर
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	नीचे चुना ऑब्जेक्ट बोता है। कई को बेतरतीब चुनने के लिए एंट्री पर Shift+क्लिक करें (या राइट-क्लिक: "प्लांट मिश्रण में जोड़ें")। हटाने पर पेड़ और मिश्रण के ऑब्जेक्ट हटते हैं।
+Snap to nearby path	पास के पथ से स्नैप करें
+Snap the ends of the selected paths to the nearest nearby path end within this distance	चुने गए पथों के सिरों को इस दूरी के भीतर निकटतम पास के पथ के सिरे से जोड़ें
+Maximum snap distance	अधिकतम स्नैप दूरी
+Snapped to nearby path	पास के पथ से जोड़ा गया
+No nearby path within reach	दूरी के भीतर कोई पास का पथ नहीं मिला
+Merged spline	मर्ज किया गया स्प्लाइन
+Merge .sli…	.sli मर्ज करें…
+Import another .sli spline and merge its profiles, textures and paths beside this one	अन्य .sli स्प्लाइन आयात करें और उसके प्रोफ़ाइल, टेक्सचर और पथ को इसके साथ मर्ज करें
+Use on map	नक्शे पर उपयोग करें
+Save changes, reload the spline library and pick this spline in the Roads tool	बदलाव सहेजें, स्प्लाइन लाइब्रेरी रीलोड करें और सड़क टूल में इस स्प्लाइन को चुनें
+Snap	स्नैप
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	खींचे गए शीर्षों को पास के बिंदुओं या 0.05 मी ग्रिड से स्नैप करें (अक्षम करने के लिए Ctrl दबाए रखें)
+0 is straight; positive turns right, negative turns left	0 सीधा है; धनात्मक दाईं ओर, ऋणात्मक बाईं ओर मुड़ता है
+Grade	ढाल
+Assign	लागू करें
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	चुने गए पैलेट टेक्सचर को चयनित प्रोफ़ाइल पर लागू करें (या थंबनेल पर डबल-क्लिक करें)
+Auto from profiles	प्रोफ़ाइल से स्वतः बनाएँ
+Generate height profiles automatically from the horizontal spans of graphical profiles	ग्राफ़िकल प्रोफ़ाइल के क्षैतिज खंडों से स्वतः ऊँचाई प्रोफ़ाइल बनाएँ
+Scale texture by length	लंबाई के अनुसार टेक्सचर स्केल करें
+Mirror copy	मिरर कॉपी
+Fit UVs	UV फ़िट करें
+Mirror UVs	UV मिरर करें
+Lock U/V ratio	U/V अनुपात लॉक करें
+Spline properties	स्प्लाइन गुण
+Editor only ([onlyeditor])	केवल संपादक में ([onlyeditor])
+Centre origin	मूल बिंदु केंद्र में करें
+Move the root origin (0, 0) to the horizontal centre of the spline	मूल बिंदु (0, 0) को स्प्लाइन के क्षैतिज केंद्र में ले जाएँ
+Ready to lay on the map	नक्शे पर बिछाने के लिए तैयार
+Save the .sli inside your OMSI Splines folder to place it on the map	नक्शे पर लगाने के लिए .sli को अपने OMSI Splines फ़ोल्डर में सहेजें
+Hide trees	पेड़ छिपाएँ
+Trees hidden: click to show trees in the view again	पेड़ छिपे हुए हैं: दृश्य में पेड़ फिर से दिखाने के लिए क्लिक करें
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	पेड़ छिपाएँ: दृश्य में 2D और 3D पेड़ छिपाएँ ताकि नीचे की सड़कें और चौराहे साफ़ दिखें

@@ -3300,3 +3300,94 @@ No object or spline surface underneath	Không có bề mặt vật thể hoặc 
 To the surface	Tới bề mặt
 Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Kéo cọ: nơi vật thể hoặc spline che mặt đất, mặt đất được đưa xuống ngay dưới bề mặt thấp nhất. Mặt đất cao hơn bị hạ xuống nên không cao hơn chúng. Chỗ không có gì che, và ngoài cọ, giữ nguyên.
 Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Độ lệch chiều cao bổ sung so với mốc chuẩn (thấp hơn bề mặt 0,12 m): số âm hạ thấp thêm, số dương nâng cao thêm. Mặc định là 0 m.
+Spline saved and reloaded	Đã lưu và tải lại spline
+Spline editor…	Trình chỉnh sửa spline…
+Spline editor	Trình chỉnh sửa spline
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Chỉnh sửa tệp .sli của spline này: xem trước 2D/3D, biên dạng độ cao, vật liệu, biên dạng đồ họa có bộ chọn UV, làn đường, dịch điểm và mã nguồn
+Could not find file	Không tìm thấy tệp
+Could not read file	Không thể đọc tệp
+No .sli file found in the chosen folder	Không tìm thấy tệp .sli trong thư mục đã chọn
+New spline	Spline mới
+Could not save	Không thể lưu
+Open folder…	Mở thư mục…
+Open a spline folder and auto-load its .sli files and textures	Mở thư mục spline và tự động tải các tệp .sli cùng vật liệu
+Open spline folder	Mở thư mục spline
+Open .sli…	Mở .sli…
+OMSI splines	Spline OMSI
+From map selection	Từ đối tượng đang chọn
+Reload	Tải lại
+2D preview	Xem trước 2D
+3D preview	Xem trước 3D
+Profiles	Biên dạng
+Height profiles	Biên dạng độ cao
+Drag to orbit · Scroll to zoom	Kéo để xoay · Cuộn để thu phóng
+Reset view	Đặt lại góc nhìn
+Open a .sli file or click New to start	Mở tệp .sli hoặc nhấn Mới để bắt đầu
+No profiles to preview in 3D	Không có biên dạng để xem trước 3D
+Shifter	Dịch / Lật
+Raw	Mã nguồn
+Add height profile	Thêm biên dạng độ cao
+Browse texture file…	Chọn tệp vật liệu…
+Alpha	Alpha
+1 – Full alpha	1 – Alpha toàn phần
+2 – Partial alpha	2 – Alpha bán phần
+0 – Opaque	0 – Không trong suốt
+Remove patchwork_chain	Xóa patchwork_chain
+Add texture	Thêm vật liệu
+Profile	Biên dạng
+Add point	Thêm điểm
+U range on texture (drag handles)	Vùng U trên vật liệu (kéo hai cạnh)
+Add profile	Thêm biên dạng
+1 – Pedestrian	1 – Người đi bộ
+2 – Rail	2 – Đường ray
+3 – Aircraft	3 – Máy bay
+0 – Road	0 – Đường bộ
+1 – Reverse	1 – Ngược chiều
+2 – Both	2 – Hai chiều
+0 – Forward	0 – Thuận chiều
+Add path	Thêm làn
+Offset / Move	Độ lệch / Di chuyển
+Also shift / flip paths	Cũng dịch / lật các làn
+Apply offset	Áp dụng độ lệch
+Flip / Mirror profile	Lật / Đối xứng biên dạng
+Keep face direction (swap U)	Giữ hướng mặt (đổi U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Đối xứng các điểm biên dạng qua trục giữa (X -> -X) và hoán đổi cặp điểm để giữ đúng hướng vật liệu.
+Flip / Mirror	Lật / Đối xứng
+Reset to original	Khôi phục bản gốc
+Regenerate from editor	Tạo lại từ trình chỉnh sửa
+Apply raw text	Áp dụng mã nguồn
+No file loaded	Chưa tải tệp nào
+textures	vật liệu
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Gieo đối tượng chọn bên dưới. Shift+nhấp vào mục (hoặc nhấp chuột phải: "Thêm vào hỗn hợp cây") để chọn ngẫu nhiên nhiều loại. Xóa sẽ gỡ cây và các đối tượng của hỗn hợp.
+Snap to nearby path	Bắt dính vào đường gần đó
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Bắt dính các đầu của những đường đã chọn vào đầu đường gần nhất trong khoảng cách này
+Maximum snap distance	Khoảng cách bắt dính tối đa
+Snapped to nearby path	Đã bắt dính vào đường gần đó
+No nearby path within reach	Không có đường gần nào trong phạm vi
+Merged spline	Đã gộp spline
+Merge .sli…	Gộp .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Nhập một spline .sli khác và gộp các mặt cắt, kết cấu và đường đi của nó cạnh spline này
+Use on map	Dùng trên bản đồ
+Save changes, reload the spline library and pick this spline in the Roads tool	Lưu thay đổi, tải lại thư viện spline và chọn spline này trong công cụ Đường
+Snap	Bắt dính
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Bắt dính đỉnh đang kéo vào điểm gần đó hoặc lưới 0,05 m (giữ Ctrl để tắt)
+0 is straight; positive turns right, negative turns left	0 là đường thẳng; số dương rẽ phải, số âm rẽ trái
+Grade	Độ dốc
+Assign	Gán
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Gán kết cấu đang chọn trên thanh bảng màu cho mặt cắt đã chọn (hoặc nhấp đúp ảnh thu nhỏ)
+Auto from profiles	Tự động từ mặt cắt
+Generate height profiles automatically from the horizontal spans of graphical profiles	Tự động tạo biên dạng độ cao từ các đoạn nằm ngang của mặt cắt đồ họa
+Scale texture by length	Co giãn kết cấu theo chiều dài
+Mirror copy	Sao chép đối xứng
+Fit UVs	Vừa khít UV
+Mirror UVs	Đảo ngược UV
+Lock U/V ratio	Khóa tỉ lệ U/V
+Spline properties	Thuộc tính spline
+Editor only ([onlyeditor])	Chỉ hiển thị trong trình chỉnh sửa ([onlyeditor])
+Centre origin	Đưa gốc về giữa
+Move the root origin (0, 0) to the horizontal centre of the spline	Di chuyển gốc tọa độ (0, 0) về chính giữa theo chiều ngang của spline
+Ready to lay on the map	Sẵn sàng đặt lên bản đồ
+Save the .sli inside your OMSI Splines folder to place it on the map	Hãy lưu tệp .sli trong thư mục Splines của OMSI để đặt lên bản đồ
+Hide trees	Ẩn cây
+Trees hidden: click to show trees in the view again	Đang ẩn cây: nhấp để hiển thị lại cây trong khung nhìn
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ẩn cây: ẩn cây 2D và 3D trong khung nhìn để dễ thấy đường và giao lộ bên dưới

@@ -3300,3 +3300,94 @@ No object or spline surface underneath	Tiada permukaan objek atau spline di bawa
 To the surface	Ke permukaan
 Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Seret berus: di mana objek atau spline menutup tanah, tanah dibawa tepat di bawah yang terendah. Tanah yang lebih tinggi diturunkan dan tidak berdiri di atasnya. Tempat yang tidak tertutup, dan di luar berus, kekal.
 Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Ketinggian tambahan daripada garis asas permukaan (0.12 m di bawah permukaan): nilai negatif menurunkan lagi, nilai positif menaikkan lagi. Lalai ialah 0 m.
+Spline saved and reloaded	Spline disimpan dan dimuat semula
+Spline editor…	Editor spline…
+Spline editor	Editor spline
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Sunting fail .sli spline ini: pratonton 2D/3D, profil ketinggian, tekstur, profil grafik dengan pemilih UV, laluan, pengalih titik dan sumber mentah
+Could not find file	Fail tidak ditemui
+Could not read file	Tidak dapat membaca fail
+No .sli file found in the chosen folder	Tiada fail .sli ditemui dalam folder yang dipilih
+New spline	Spline baharu
+Could not save	Gagal menyimpan
+Open folder…	Buka folder…
+Open a spline folder and auto-load its .sli files and textures	Buka folder spline dan muat automatik fail .sli serta teksturnya
+Open spline folder	Buka folder spline
+Open .sli…	Buka .sli…
+OMSI splines	Spline OMSI
+From map selection	Daripada pilihan peta
+Reload	Muat semula
+2D preview	Pratonton 2D
+3D preview	Pratonton 3D
+Profiles	Profil
+Height profiles	Profil ketinggian
+Drag to orbit · Scroll to zoom	Seret untuk putar · Tatal untuk zum
+Reset view	Set semula paparan
+Open a .sli file or click New to start	Buka fail .sli atau klik Baharu untuk mula
+No profiles to preview in 3D	Tiada profil untuk pratonton 3D
+Shifter	Pengalih
+Raw	Mentah
+Add height profile	Tambah profil ketinggian
+Browse texture file…	Layari fail tekstur…
+Alpha	Alfa
+1 – Full alpha	1 – Alfa penuh
+2 – Partial alpha	2 – Alfa separa
+0 – Opaque	0 – Legap
+Remove patchwork_chain	Buang patchwork_chain
+Add texture	Tambah tekstur
+Profile	Profil
+Add point	Tambah titik
+U range on texture (drag handles)	Julat U pada tekstur (seret pemegang)
+Add profile	Tambah profil
+1 – Pedestrian	1 – Pejalan kaki
+2 – Rail	2 – Rel
+3 – Aircraft	3 – Pesawat
+0 – Road	0 – Jalan
+1 – Reverse	1 – Songsang
+2 – Both	2 – Kedua-dua arah
+0 – Forward	0 – Hadapan
+Add path	Tambah laluan
+Offset / Move	Ofset / Alih
+Also shift / flip paths	Alih / cerminkan laluan juga
+Apply offset	Guna ofset
+Flip / Mirror profile	Balik / Cermin profil
+Keep face direction (swap U)	Kekalkan arah permukaan (tukar U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Mencerminkan titik profil merentasi garis tengah (X -> -X) dan menukar pasangan titik supaya orientasi tekstur kekal betul.
+Flip / Mirror	Balik / Cermin
+Reset to original	Set semula ke asal
+Regenerate from editor	Jana semula dari editor
+Apply raw text	Guna teks mentah
+No file loaded	Tiada fail dimuatkan
+textures	tekstur
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Menabur objek yang dipilih di bawah. Shift+klik entri (atau klik kanan: "Tambah ke campuran tumbuhan") untuk memilih beberapa secara rawak. Mengosongkan membuang pokok dan objek campuran.
+Snap to nearby path	Lekap ke laluan berdekatan
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Lekapkan hujung laluan yang dipilih ke hujung laluan berdekatan paling hampir dalam jarak ini
+Maximum snap distance	Jarak lekap maksimum
+Snapped to nearby path	Dilekapkan ke laluan berdekatan
+No nearby path within reach	Tiada laluan berdekatan dalam jarak
+Merged spline	Spline digabungkan
+Merge .sli…	Gabung .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Import spline .sli lain dan gabungkan profil, tekstur dan laluannya di sebelah ini
+Use on map	Guna di peta
+Save changes, reload the spline library and pick this spline in the Roads tool	Simpan perubahan, muat semula pustaka spline dan pilih spline ini dalam alat Jalan
+Snap	Lekap
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Lekapkan bucu yang diseret ke titik berdekatan atau grid 0.05 m (tahan Ctrl untuk matikan)
+0 is straight; positive turns right, negative turns left	0 ialah lurus; positif membelok ke kanan, negatif ke kiri
+Grade	Kecerunan
+Assign	Tetapkan
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Tetapkan tekstur palet yang dipilih pada profil yang dipilih (atau dwiklik lakaran kecil)
+Auto from profiles	Auto daripada profil
+Generate height profiles automatically from the horizontal spans of graphical profiles	Jana profil ketinggian secara automatik daripada julat mendatar profil grafik
+Scale texture by length	Skala tekstur mengikut panjang
+Mirror copy	Salinan cermin
+Fit UVs	Padankan UV
+Mirror UVs	Cerminkan UV
+Lock U/V ratio	Kunci nisbah U/V
+Spline properties	Sifat spline
+Editor only ([onlyeditor])	Editor sahaja ([onlyeditor])
+Centre origin	Tengahkan asalan
+Move the root origin (0, 0) to the horizontal centre of the spline	Alihkan asalan (0, 0) ke tengah mendatar spline
+Ready to lay on the map	Sedia untuk diletakkan di peta
+Save the .sli inside your OMSI Splines folder to place it on the map	Simpan fail .sli dalam folder Splines OMSI untuk meletakkannya di peta
+Hide trees	Sembunyikan pokok
+Trees hidden: click to show trees in the view again	Pokok disembunyikan: klik untuk tunjukkan pokok semula dalam paparan
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Sembunyikan pokok: sembunyikan pokok 2D dan 3D dalam paparan supaya jalan dan persimpangan di bawahnya mudah dilihat

@@ -3300,3 +3300,94 @@ No object or spline surface underneath	Nenhuma superfície de objeto ou spline a
 To the surface	À superfície
 Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Arraste o pincel: onde um objeto ou uma spline cobre o chão, ele fica logo abaixo do mais baixo. O chão que estava mais alto desce e nunca fica acima deles. Onde não há nenhum, e fora do pincel, permanece.
 Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Altura adicional em relação à base (0,12 m abaixo da superfície): valores negativos abaixam mais, positivos elevam mais. O padrão é 0 m.
+Spline saved and reloaded	Spline salvo e recarregado
+Spline editor…	Editor de splines…
+Spline editor	Editor de splines
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Editar o arquivo .sli deste spline: prévia 2D/3D, perfis de altura, texturas, perfis gráficos com seletor UV, caminhos, deslocador de pontos e texto bruto
+Could not find file	Arquivo não encontrado
+Could not read file	Não foi possível ler o arquivo
+No .sli file found in the chosen folder	Nenhum arquivo .sli encontrado na pasta escolhida
+New spline	Novo spline
+Could not save	Não foi possível salvar
+Open folder…	Abrir pasta…
+Open a spline folder and auto-load its .sli files and textures	Abrir uma pasta de splines e carregar automaticamente os arquivos .sli e texturas
+Open spline folder	Abrir pasta de splines
+Open .sli…	Abrir .sli…
+OMSI splines	Splines do OMSI
+From map selection	Da seleção do mapa
+Reload	Recarregar
+2D preview	Prévia 2D
+3D preview	Prévia 3D
+Profiles	Perfis
+Height profiles	Perfis de altura
+Drag to orbit · Scroll to zoom	Arraste para girar · Role para ampliar
+Reset view	Redefinir vista
+Open a .sli file or click New to start	Abra um arquivo .sli ou clique em Novo para começar
+No profiles to preview in 3D	Nenhum perfil para prévia em 3D
+Shifter	Deslocar
+Raw	Texto
+Add height profile	Adicionar perfil de altura
+Browse texture file…	Procurar arquivo de textura…
+Alpha	Alfa
+1 – Full alpha	1 – Alfa total
+2 – Partial alpha	2 – Alfa parcial
+0 – Opaque	0 – Opaco
+Remove patchwork_chain	Remover patchwork_chain
+Add texture	Adicionar textura
+Profile	Perfil
+Add point	Adicionar ponto
+U range on texture (drag handles)	Faixa U na textura (arraste as alças)
+Add profile	Adicionar perfil
+1 – Pedestrian	1 – Pedestre
+2 – Rail	2 – Trilho
+3 – Aircraft	3 – Aeronave
+0 – Road	0 – Estrada
+1 – Reverse	1 – Reverso
+2 – Both	2 – Ambos
+0 – Forward	0 – Frente
+Add path	Adicionar caminho
+Offset / Move	Deslocamento / Mover
+Also shift / flip paths	Também deslocar / espelhar caminhos
+Apply offset	Aplicar deslocamento
+Flip / Mirror profile	Inverter / Espelhar perfil
+Keep face direction (swap U)	Manter direção da face (trocar U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Espelha os pontos do perfil em torno da linha central (X -> -X) e troca pares de pontos para manter a orientação correta da textura.
+Flip / Mirror	Inverter / Espelhar
+Reset to original	Restaurar original
+Regenerate from editor	Regenerar do editor
+Apply raw text	Aplicar texto bruto
+No file loaded	Nenhum arquivo carregado
+textures	texturas
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Semeia o objeto escolhido abaixo. Shift+clique nos itens (ou clique com o botão direito: "Adicionar à mistura de plantas") para selecionar vários ao acaso. Limpar remove árvores e os objetos da mistura.
+Snap to nearby path	Ajustar a um caminho próximo
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Ajusta as extremidades dos caminhos selecionados à extremidade de caminho próximo mais próxima dentro desta distância
+Maximum snap distance	Distância máxima de ajuste
+Snapped to nearby path	Ajustado a um caminho próximo
+No nearby path within reach	Nenhum caminho próximo ao alcance
+Merged spline	Spline mesclado
+Merge .sli…	Mesclar .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Importar outro spline .sli e mesclar seus perfis, texturas e caminhos ao lado deste
+Use on map	Usar no mapa
+Save changes, reload the spline library and pick this spline in the Roads tool	Salvar alterações, recarregar a biblioteca de splines e selecionar este spline na ferramenta Estradas
+Snap	Ajustar
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Ajustar vértices arrastados a pontos próximos ou à grade de 0,05 m (segure Ctrl para desativar)
+0 is straight; positive turns right, negative turns left	0 é reto; positivo vira à direita, negativo à esquerda
+Grade	Inclinação
+Assign	Atribuir
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Atribuir a textura selecionada da paleta ao perfil selecionado (ou clique duas vezes em uma miniatura)
+Auto from profiles	Auto a partir de perfis
+Generate height profiles automatically from the horizontal spans of graphical profiles	Gerar automaticamente perfis de altura a partir dos trechos horizontais dos perfis gráficos
+Scale texture by length	Escalar textura pelo comprimento
+Mirror copy	Cópia espelhada
+Fit UVs	Ajustar UV
+Mirror UVs	Espelhar UV
+Lock U/V ratio	Bloquear proporção U/V
+Spline properties	Propriedades do spline
+Editor only ([onlyeditor])	Apenas no editor ([onlyeditor])
+Centre origin	Centralizar origem
+Move the root origin (0, 0) to the horizontal centre of the spline	Mover a origem (0, 0) para o centro horizontal do spline
+Ready to lay on the map	Pronto para colocar no mapa
+Save the .sli inside your OMSI Splines folder to place it on the map	Salve o arquivo .sli na pasta Splines do OMSI para colocá-lo no mapa
+Hide trees	Ocultar árvores
+Trees hidden: click to show trees in the view again	Árvores ocultas: clique para mostrar as árvores novamente na visualização
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ocultar árvores: oculta árvores 2D e 3D na visualização para ver facilmente as estradas e cruzamentos abaixo

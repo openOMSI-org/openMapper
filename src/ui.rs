@@ -90,6 +90,12 @@ pub enum Action {
     BinMap(PathBuf),
     /// The Road types window (road maker, junction styles).
     RoadTypes,
+    /// The native `.sli` Spline Editor window (optionally opening a specific spline rel path).
+    SplineEditor(Option<String>),
+    /// A `.sli` spline was saved on disk by the Spline Editor: reload it in the map view.
+    SplineSaved(PathBuf),
+    /// Reload the spline library and pick this saved `.sli` immediately in the Roads tool.
+    SplineUseOnMap(PathBuf),
     /// The complex junction editor window.
     ComplexJunctions,
     /// The crossing path editor window on the picked object (or a crossing picked there).
@@ -1206,6 +1212,9 @@ fn menu_bar(root: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, can_undo: bo
                 if menu_item(ui, Icon::Road, tr("Road types and junctions…", "Типы дорог и перекрёстки…"), "", true) {
                     actions.push(Action::RoadTypes);
                 }
+                if menu_item(ui, Icon::Profile, tr("Spline editor…", "Редактор сплайнов…"), "", true) {
+                    actions.push(Action::SplineEditor(None));
+                }
                 if menu_item(ui, Icon::Junction, tr("Complex junction editor…", "Редактор сложных перекрёстков…"), "", true) {
                     actions.push(Action::ComplexJunctions);
                 }
@@ -1383,6 +1392,15 @@ fn toolbar(root: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, can_undo: boo
             help(st, &r, format!("{}{}", tr("Tile grid", "Сетка тайлов"), key_hint(Cmd::TileGrid)));
             if r.clicked() {
                 ed.show_grid = !ed.show_grid;
+            }
+            let r = tool_button(ui, Icon::Tree, ed.hide[0], true);
+            help(st, &r, if ed.hide[0] {
+                tr("Trees hidden: click to show trees in the view again", "Деревья скрыты: щёлкните, чтобы снова показать их на виде")
+            } else {
+                tr("Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see", "Скрыть деревья: спрятать 2D- и 3D-деревья на виде, чтобы было видно дороги и перекрёстки под ними")
+            });
+            if r.clicked() {
+                ed.hide[0] = !ed.hide[0];
             }
             let r = tool_button(ui, Icon::Objects, st.assets.open, true);
             help(st, &r, format!("{}{}", tr("Assets: every object and road type, with pictures", "Ассеты: все объекты и типы дорог с картинками"), key_hint(Cmd::Assets)));
@@ -1943,9 +1961,14 @@ fn catalogue_of(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Libr
                 ui.end_row();
             });
             if ed.plant_mix.is_empty() {
-                ui.label(RichText::new(tr("Sows the object chosen below. Right-click entries: \"Add to the plant mix\" to sow several at random. Clearing takes trees and the mix's objects.", "Сажает объект, выбранный ниже. Правый клик по пунктам: «Добавить в смесь», чтобы сажать несколько вперемешку. Кисть «Убирать» убирает деревья и объекты смеси.")).small().color(pal().text_dim));
+                ui.label(RichText::new(tr("Sows the object chosen below. Shift+click entries (or right-click: \"Add to the plant mix\") to select several at random. Clearing takes trees and the mix's objects.", "Сажает объект, выбранный ниже. Shift+клик по пунктам (или правый клик: «Добавить в смесь»), чтобы выбрать несколько вперемешку. Кисть «Убирать» убирает деревья и объекты смеси.")).small().color(pal().text_dim));
             } else {
-                ui.label(RichText::new(tr("Mix (picked at random):", "Смесь (вперемешку):")).small().color(pal().text_dim));
+                ui.horizontal(|ui| {
+                    ui.label(RichText::new(tr("Mix (picked at random):", "Смесь (вперемешку):")).small().color(pal().text_dim));
+                    if ui.small_button(tr("Clear", "Очистить")).clicked() {
+                        ed.plant_mix.clear();
+                    }
+                });
                 let mut drop = None;
                 for (i, rel) in ed.plant_mix.iter().enumerate() {
                     ui.horizontal(|ui| {
@@ -1998,7 +2021,12 @@ fn catalogue_of(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Libr
         }
         let mut row = |ui: &mut egui::Ui, a: &crate::library::Asset, i: usize, st: &mut UiState, ed: &mut Editor| {
             let h = 40.0;
-            let on = selected.as_deref().map(|s| s.eq_ignore_ascii_case(&a.rel)).unwrap_or(false);
+            let in_mix = kind == Kind::Object && logic.is_none() && ed.plant_mix.iter().any(|m| m.eq_ignore_ascii_case(&a.rel));
+            let on = if kind == Kind::Object && logic.is_none() && ed.plant_brush && !ed.plant_mix.is_empty() {
+                in_mix
+            } else {
+                selected.as_deref().map(|s| s.eq_ignore_ascii_case(&a.rel)).unwrap_or(false)
+            };
             let (rect, resp) = ui.allocate_exact_size(Vec2::new(ui.available_width(), h), Sense::click());
             let fill = pal().row_fill(on, resp.hovered(), i % 2 == 1);
             ui.painter().rect_filled(rect, CornerRadius::ZERO, fill);
@@ -2019,6 +2047,10 @@ fn catalogue_of(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Libr
             let starred = st.favourites.iter().any(|f| f.eq_ignore_ascii_case(&a.rel));
             if starred {
                 icons::paint(ui.painter(), Icon::Star, rect.right_center() - Vec2::new(14.0, 0.0), 15.0, pal().accent);
+            }
+            if in_mix && ed.plant_brush {
+                let x_off = if starred { 32.0 } else { 14.0 };
+                icons::paint(ui.painter(), Icon::Tree, rect.right_center() - Vec2::new(x_off, 0.0), 15.0, pal().accent);
             }
             let mut sub = a.category.label().to_string();
             if searching && !a.dir.is_empty() {
@@ -2053,10 +2085,19 @@ fn catalogue_of(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Libr
             });
             if resp.clicked() {
                 actions.push(Action::UsedAsset(a.rel.clone()));
+                let shift = ui.input(|i| i.modifiers.shift);
                 if logic == Some(LogicMode::Paths) {
                     ed.set_path_type(a.rel.clone());
                 } else if kind == Kind::Spline {
                     ed.road_type = Some(a.rel.clone());
+                } else if ed.plant_brush && logic.is_none() {
+                    if shift {
+                        ed.toggle_plant_mix(&a.rel);
+                    } else {
+                        ed.plant_mix.clear();
+                        ed.plant_mix.push(a.rel.clone());
+                        ed.object_type = Some(a.rel.clone());
+                    }
                 } else {
                     ed.object_type = Some(a.rel.clone());
                     ed.place_heading = 0.0;
@@ -2821,6 +2862,11 @@ fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Librar
                 help(st, &r, tr("Normal, roughness, metal and shadow maps made from the road type's textures", "Карты нормалей, шероховатости, металла и теней из текстур типа дороги"));
                 if r.clicked() {
                     actions.push(Action::PbrForSpline(s.file.clone()));
+                }
+                let r = ui.button(icons::labelled(Icon::Profile, tr("Spline editor", "Редактор сплайнов")));
+                help(st, &r, tr("Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source", "Редактировать файл .sli этого сплайна: 2D/3D просмотр, профили высот, текстуры, графические профили с выбором UV, пути, сдвиг точек и исходный текст"));
+                if r.clicked() {
+                    actions.push(Action::SplineEditor(Some(s.file.clone())));
                 }
                 ui.add_space(4.0);
                 egui::Grid::new("spl").num_columns(2).spacing(Vec2::new(8.0, 5.0)).show(ui, |ui| {

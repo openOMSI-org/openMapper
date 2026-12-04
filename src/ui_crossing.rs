@@ -146,6 +146,11 @@ pub struct CrossingPaths {
     /// `Connect the roads` was pressed: the work needs the assets, so it is done after the
     /// window, where they are still at hand.
     link_now: bool,
+    /// `Snap to nearby path` was pressed: snaps the selected path(s)' ends to the nearest nearby
+    /// path end (external road/object lanes or other paths of this crossing) within `snap_reach_m`.
+    snap_now: bool,
+    /// Maximum horizontal distance (m) for `Snap to nearby path`.
+    snap_reach_m: f64,
     /// What the last `Connect the roads` did, a road end at a time: whether it was linked, and
     /// how, so a road that openOMSI will not join is said rather than silently missed.
     link_report: Vec<LinkNote>,
@@ -257,6 +262,8 @@ impl Default for CrossingPaths {
             sink: Vec::new(),
             sink_at: 0.0,
             link_now: false,
+            snap_now: false,
+            snap_reach_m: 2.0,
             link_report: Vec::new(),
             sink_next: 0,
             reveal: false,
@@ -456,6 +463,344 @@ fn join_end(crossing: &mut Crossing, i: usize, j: Joint) {
     p.set_end(DVec3::new(j.pos.x, j.pos.y, p.end().z));
     p.fit_start_tangent(leave);
     p.set_end_height_and_slope(j.pos.z, j.slope);
+}
+
+/// One end (`at_end`) of a crossing path as a [`Joint`].
+fn path_end_joint(p: &Path, at_end: bool) -> Joint {
+    let c = p.curve();
+    let (pos, heading, slope) = if at_end {
+        (p.end(), crate::roads::norm_deg(c.heading_at(c.length.max(0.0)) + 180.0), p.slope_end())
+    } else {
+        (p.start(), crate::roads::norm_deg(c.heading_at(0.0)), p.slope_start())
+    };
+    let geom = if at_end { c.heading_at(c.length.max(0.0)) } else { c.heading_at(0.0) };
+    Joint { pos, heading, slope, flow: outward_flow(p.direction(), at_end), dir: p.direction(), travel: p.travel_at(at_end), geom, kind: p.kind() }
+}
+
+/// Outcome of batch-snapping selected crossing path ends to nearby path ends.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub struct SnapResult {
+    /// How many endpoints moved onto a nearby path's end.
+    pub ends: usize,
+    /// How many paths changed.
+    pub paths: usize,
+}
+
+/// Maximum deflection (degrees) between a path end and a candidate continuation joint when
+/// snapping in bulk, so parallel or opposite-facing lanes are never folded back onto each other.
+const SNAP_MAX_ANGLE: f64 = 75.0;
+
+/// Endpoints closer than this in 3D (m) are already connected and left untouched.
+const SNAP_ALREADY: f64 = 0.005;
+
+/// Whether path `p`'s end (`at_start`) can continue cleanly into/from joint `j`.
+fn joint_compatible(p: &Path, at_start: bool, j: &Joint, require_flow: bool) -> bool {
+    if p.kind() != j.kind {
+        return false;
+    }
+    let c = p.curve();
+    let (h, target_h) = if at_start {
+        (crate::roads::norm_deg(p.heading()), j.outward())
+    } else {
+        (crate::roads::norm_deg(c.heading_at(c.length.max(0.0))), j.heading)
+    };
+    if ang_delta(h, target_h).abs() > SNAP_MAX_ANGLE {
+        return false;
+    }
+    if require_flow && p.direction() != 2 && j.dir != 2 {
+        let p_feeds = (at_start && p.direction() == 1) || (!at_start && p.direction() == 0);
+        let j_receives = j.flow == 1;
+        if p_feeds != j_receives {
+            return false;
+        }
+    }
+    true
+}
+
+/// Oriented rise per metre of joint `j` when viewed along a path tangent `tangent`.
+fn oriented_slope(j: &Joint, tangent: f64) -> f64 {
+    if ang_delta(tangent, j.geom).abs() < 90.0 { j.slope } else { -j.slope }
+}
+
+/// Whether path `i`'s end (`at_start`) is already connected in 3D to a compatible continuation
+/// end of another path in the same crossing.
+fn already_internally_joined(crossing: &Crossing, i: usize, at_start: bool) -> bool {
+    let Some(p) = crossing.paths.get(i) else { return false };
+    let cur = if at_start { p.start() } else { p.end() };
+    for (k, other) in crossing.paths.iter().enumerate() {
+        if k == i {
+            continue;
+        }
+        for at_end in [false, true] {
+            let j = path_end_joint(other, at_end);
+            if (j.pos - cur).length() < SNAP_ALREADY && joint_compatible(p, at_start, &j, true) {
+                return true;
+            }
+        }
+    }
+    false
+}
+
+/// Apply snapped start and/or end joints to path `i`, keeping any unsnapped end fixed and
+/// matching smooth tangents/heights without creating degenerate or looping geometry.
+/// Returns the number of endpoints actually moved (0, 1, or 2).
+fn apply_snap_ends(crossing: &mut Crossing, i: usize, start_j: Option<Joint>, end_j: Option<Joint>) -> usize {
+    let Some(before) = crossing.paths.get(i).cloned() else { return 0 };
+    let start_j = start_j.filter(|j| (j.pos - before.start()).length() >= SNAP_ALREADY);
+    let end_j = end_j.filter(|j| (j.pos - before.end()).length() >= SNAP_ALREADY);
+    match (start_j, end_j) {
+        (None, None) => 0,
+        (Some(js), Some(je)) => {
+            let chord = (je.pos.truncate() - js.pos.truncate()).length();
+            if chord < 0.05 {
+                let ds = (js.pos - before.start()).length();
+                let de = (je.pos - before.end()).length();
+                return if ds <= de {
+                    apply_snap_ends(crossing, i, Some(js), None)
+                } else {
+                    apply_snap_ends(crossing, i, None, Some(je))
+                };
+            }
+            let mut cand = before.clone();
+            cand.v[0] = js.pos.x as f32;
+            cand.v[1] = js.pos.y as f32;
+            cand.v[2] = js.pos.z as f32;
+            cand.set_end(DVec3::new(je.pos.x, je.pos.y, je.pos.z));
+            let mut smooth = cand.clone();
+            smooth.fit_start_tangent(js.outward());
+            if (smooth.end().truncate() - je.pos.truncate()).length() <= 0.05 && smooth.length() <= chord * 1.5 {
+                cand = smooth;
+            }
+            let l = cand.length();
+            if !(l > 1e-3) {
+                return 0;
+            }
+            let h_end = cand.curve().heading_at(l);
+            let s0 = oriented_slope(&js, cand.heading());
+            let s1 = oriented_slope(&je, h_end);
+            let avg = (je.pos.z - js.pos.z) / l;
+            let shift = avg - 0.5 * (s0 + s1);
+            let (a, b) = (s0 + shift, s1 + shift);
+            if a.abs() <= MAX_RISE && b.abs() <= MAX_RISE {
+                cand.v[6] = a as f32;
+                cand.v[7] = b as f32;
+            } else {
+                cand.v[6] = avg as f32;
+                cand.v[7] = avg as f32;
+            }
+            if (cand.start() - js.pos).length() > 0.05 || (cand.end() - je.pos).length() > 0.05 {
+                return 0;
+            }
+            crossing.paths[i] = cand;
+            2
+        }
+        (Some(js), None) => {
+            let keep = before.end();
+            let chord = (keep.truncate() - js.pos.truncate()).length();
+            if chord < 0.05 {
+                return 0;
+            }
+            let mut cand = before.clone();
+            cand.set_start(js.pos);
+            let mut smooth = cand.clone();
+            smooth.fit_start_tangent(js.outward());
+            if (smooth.end().truncate() - keep.truncate()).length() <= 0.05 && smooth.length() <= chord * 1.5 {
+                cand = smooth;
+            }
+            let l = cand.length();
+            if !(l > 1e-3) {
+                return 0;
+            }
+            let s0 = oriented_slope(&js, cand.heading());
+            let s1 = 2.0 * (keep.z - js.pos.z) / l - s0;
+            if s0.abs() <= MAX_RISE && s1.abs() <= MAX_RISE {
+                cand.v[6] = s0 as f32;
+                cand.v[7] = s1 as f32;
+            } else {
+                let avg = (keep.z - js.pos.z) / l;
+                cand.v[6] = avg as f32;
+                cand.v[7] = avg as f32;
+            }
+            if (cand.start() - js.pos).length() > 0.05 || (cand.end() - keep).length() > 0.05 {
+                return 0;
+            }
+            crossing.paths[i] = cand;
+            1
+        }
+        (None, Some(je)) => {
+            let keep = before.start();
+            let chord = (je.pos.truncate() - keep.truncate()).length();
+            if chord < 0.05 {
+                return 0;
+            }
+            let mut cand = before.clone();
+            cand.set_end(DVec3::new(je.pos.x, je.pos.y, cand.end().z));
+            let mut smooth = cand.clone();
+            smooth.fit_end_tangent(je.heading);
+            if (smooth.start().truncate() - keep.truncate()).length() <= 0.05
+                && (smooth.end().truncate() - je.pos.truncate()).length() <= 0.05
+                && smooth.length() <= chord * 1.5
+            {
+                cand = smooth;
+            }
+            let l = cand.length();
+            if !(l > 1e-3) {
+                return 0;
+            }
+            let h_end = cand.curve().heading_at(l);
+            let s1 = oriented_slope(&je, h_end);
+            let s0 = 2.0 * (je.pos.z - keep.z) / l - s1;
+            if s0.abs() <= MAX_RISE && s1.abs() <= MAX_RISE {
+                cand.v[6] = s0 as f32;
+                cand.v[7] = s1 as f32;
+            } else {
+                let avg = (je.pos.z - keep.z) / l;
+                cand.v[6] = avg as f32;
+                cand.v[7] = avg as f32;
+            }
+            if (cand.start() - keep).length() > 0.05 || (cand.end() - je.pos).length() > 0.05 {
+                return 0;
+            }
+            crossing.paths[i] = cand;
+            1
+        }
+    }
+}
+
+/// Snap the free ends of `sel` paths in `crossing` to the nearest compatible nearby path end
+/// within `max_dist` (m): Pass 1 snaps boundary ends to `external` road/object path ends; Pass 2
+/// closes remaining gaps against other paths of `crossing` itself (preferring unselected paths).
+fn snap_paths_to_nearby(crossing: &mut Crossing, sel: &[usize], external: &[Joint], max_dist: f64) -> SnapResult {
+    use std::collections::HashSet;
+    if sel.is_empty() || !(max_dist > 0.0) {
+        return SnapResult::default();
+    }
+    let max_dz = (max_dist * 2.0).max(5.0);
+    let single = sel.len() == 1;
+    let sel_set: HashSet<usize> = sel.iter().copied().collect();
+    let mut ext_snapped: HashSet<(usize, bool)> = HashSet::new();
+    let mut changed_paths: HashSet<usize> = HashSet::new();
+    let mut total_ends = 0usize;
+
+    let pick_best = |p: &Path, at_start: bool, pool: &[(Joint, bool)], require_flow: bool| -> Option<Joint> {
+        let cur = if at_start { p.start() } else { p.end() };
+        let other = if at_start { p.end() } else { p.start() };
+        let mut best: Option<(f64, bool, Joint)> = None;
+        for &(j, fixed) in pool {
+            let d_xy = (j.pos.truncate() - cur.truncate()).length();
+            if d_xy > max_dist || (j.pos.z - cur.z).abs() > max_dz {
+                continue;
+            }
+            if (j.pos.truncate() - other.truncate()).length() <= 0.1 {
+                continue;
+            }
+            if !joint_compatible(p, at_start, &j, require_flow) {
+                continue;
+            }
+            let d3 = (j.pos - cur).length();
+            let better = match best {
+                None => true,
+                Some((bd, bfixed, _)) => {
+                    if (d3 - bd).abs() <= 0.02 && fixed != bfixed {
+                        fixed
+                    } else {
+                        d3 < bd
+                    }
+                }
+            };
+            if better {
+                best = Some((d3, fixed, j));
+            }
+        }
+        best.and_then(|(d3, _, j)| (d3 >= SNAP_ALREADY).then_some(j))
+    };
+
+    // Pass 1: snap free boundary ends to external nearby road/object lanes first.
+    if !external.is_empty() {
+        let ext_pool: Vec<(Joint, bool)> = external.iter().copied().map(|j| (j, true)).collect();
+        for &i in sel {
+            let Some(p) = crossing.paths.get(i).cloned() else { continue };
+            let start_j = if already_internally_joined(crossing, i, true) {
+                None
+            } else {
+                pick_best(&p, true, &ext_pool, true)
+                    .or_else(|| if single { pick_best(&p, true, &ext_pool, false) } else { None })
+            };
+            let end_j = if already_internally_joined(crossing, i, false) {
+                None
+            } else {
+                pick_best(&p, false, &ext_pool, true)
+                    .or_else(|| if single { pick_best(&p, false, &ext_pool, false) } else { None })
+            };
+            let (start_j, end_j) = match (start_j, end_j) {
+                (Some(a), Some(b)) if (a.pos.truncate() - b.pos.truncate()).length() < 0.1 => {
+                    if (a.pos - p.start()).length() <= (b.pos - p.end()).length() {
+                        (Some(a), None)
+                    } else {
+                        (None, Some(b))
+                    }
+                }
+                pair => pair,
+            };
+            let moved = apply_snap_ends(crossing, i, start_j, end_j);
+            if moved > 0 {
+                if start_j.is_some() {
+                    ext_snapped.insert((i, true));
+                }
+                if end_j.is_some() {
+                    ext_snapped.insert((i, false));
+                }
+                total_ends += moved;
+                changed_paths.insert(i);
+            }
+        }
+    }
+
+    // Pass 2: snap remaining unconnected ends to other paths of this crossing.
+    for &i in sel {
+        let Some(p) = crossing.paths.get(i).cloned() else { continue };
+        let mut own_pool: Vec<(Joint, bool)> = Vec::with_capacity(crossing.paths.len().saturating_sub(1) * 2);
+        for (k, other) in crossing.paths.iter().enumerate() {
+            if k == i {
+                continue;
+            }
+            let fixed = !sel_set.contains(&k);
+            own_pool.push((path_end_joint(other, false), fixed));
+            own_pool.push((path_end_joint(other, true), fixed));
+        }
+        if own_pool.is_empty() {
+            continue;
+        }
+        let start_j = if ext_snapped.contains(&(i, true)) || already_internally_joined(crossing, i, true) {
+            None
+        } else {
+            pick_best(&p, true, &own_pool, true)
+                .or_else(|| if single { pick_best(&p, true, &own_pool, false) } else { None })
+        };
+        let end_j = if ext_snapped.contains(&(i, false)) || already_internally_joined(crossing, i, false) {
+            None
+        } else {
+            pick_best(&p, false, &own_pool, true)
+                .or_else(|| if single { pick_best(&p, false, &own_pool, false) } else { None })
+        };
+        let (start_j, end_j) = match (start_j, end_j) {
+            (Some(a), Some(b)) if (a.pos.truncate() - b.pos.truncate()).length() < 0.1 => {
+                if (a.pos - p.start()).length() <= (b.pos - p.end()).length() {
+                    (Some(a), None)
+                } else {
+                    (None, Some(b))
+                }
+            }
+            pair => pair,
+        };
+        let moved = apply_snap_ends(crossing, i, start_j, end_j);
+        if moved > 0 {
+            total_ends += moved;
+            changed_paths.insert(i);
+        }
+    }
+
+    SnapResult { ends: total_ends, paths: changed_paths.len() }
 }
 
 /// The steepest rise a join's piece may take (m per metre). A piece of a few centimetres cannot
@@ -1957,6 +2302,33 @@ impl CrossingPaths {
         self.anchor = Some(i);
     }
 
+    /// Pick every path of the crossing (`Ctrl+A` or the `Select all` button).
+    pub fn select_all(&mut self) -> bool {
+        if self.tab != Tab::Paths {
+            return false;
+        }
+        let n = self.sheet.as_ref().map(|s| s.crossing.paths.len()).unwrap_or(0);
+        if n == 0 {
+            return false;
+        }
+        self.select_all_paths(n);
+        true
+    }
+
+    /// Select all `n` paths while keeping the current active path focused if valid.
+    fn select_all_paths(&mut self, n: usize) {
+        if n == 0 {
+            self.selected = None;
+            self.multi.clear();
+            self.anchor = None;
+            return;
+        }
+        let first = self.selected.filter(|&i| i < n).unwrap_or(0);
+        self.selected = Some(first);
+        self.multi = (0..n).filter(|&i| i != first).collect();
+        self.anchor = Some(first);
+    }
+
     /// Run `f` with the sheet back in `self`. The window draws with the sheet taken out of
     /// `self`, to hand it to the drawing beside `&mut self`, and what reads `self.sheet` from
     /// there - an undo step, the bin, a join to a nearby end - would find nothing.
@@ -2014,14 +2386,7 @@ impl CrossingPaths {
     pub fn joint_at(&self, i: usize, at_end: bool) -> Option<Joint> {
         let sheet = self.sheet.as_ref()?;
         let p = sheet.crossing.paths.get(i)?;
-        let c = p.curve();
-        let (pos, heading, slope) = if at_end {
-            (p.end(), crate::roads::norm_deg(c.heading_at(c.length.max(0.0)) + 180.0), p.slope_end())
-        } else {
-            (p.start(), crate::roads::norm_deg(c.heading_at(0.0)), p.slope_start())
-        };
-        let geom = if at_end { c.heading_at(c.length.max(0.0)) } else { c.heading_at(0.0) };
-        Some(Joint { pos, heading, slope, flow: outward_flow(p.direction(), at_end), dir: p.direction(), travel: p.travel_at(at_end), geom, kind: p.kind() })
+        Some(path_end_joint(p, at_end))
     }
 
     // ---------------------------------------------------------------- undo
@@ -2439,28 +2804,10 @@ impl CrossingPaths {
         }
     }
 
-    /// The nearby ends a new path can be started from, gathered from the lanes round the
-    /// crossing (other objects', and the roads' own).
-    /// The ends of the paths near the crossing - other objects', and the roads' own lanes -
-    /// with the way each runs away from it, all in the object's own frame (which is what the
-    /// drawing and a new path are written in).
-    fn gather_nearby(&self, ed: &mut Editor, assets: Option<&mut Assets>) -> Vec<Joint> {
+    /// External path ends around the crossing (other objects' paths and road splines' lanes)
+    /// converted into this crossing object's own frame.
+    fn gather_external_nearby(&self, ed: &Editor, assets: Option<&mut Assets>) -> Vec<Joint> {
         let mut out = Vec::new();
-        // (the crossing's own ends first, and on their own: they need no assets, and when the
-        // assets were not at hand the whole list came back empty - the green circles vanished)
-        if let Some(sheet) = self.sheet.as_ref() {
-            for (i, _q) in sheet.crossing.paths.iter().enumerate() {
-                if Some(i) == self.selected {
-                    continue;
-                }
-                if let Some(j) = self.joint_at(i, true) {
-                    out.push(j);
-                }
-                if let Some(j) = self.joint_at(i, false) {
-                    out.push(j);
-                }
-            }
-        }
         let (Some(Sel::Object(k, id)), Some(doc), Some(assets)) = (self.target, ed.doc.as_ref(), assets) else { return out };
         let Some(o) = doc.object(k, id) else { return out };
         let (file, rot) = (o.file.clone(), o.rot);
@@ -2496,7 +2843,63 @@ impl CrossingPaths {
             let travel = if t.direction == 1 { crate::roads::norm_deg(geom + 180.0) } else { geom };
             out.push(Joint { pos: local, heading, slope: along.z / len, flow: crate::crossing_edit::outward_flow(t.direction, t.at_end), dir: t.direction, travel, geom, kind: t.kind });
         }
-        log::trace!("crossing nearby: {} ends within {reach} m", out.len());
+        out
+    }
+
+    /// Snap the selected path(s)' free ends to the nearest compatible nearby path end (external
+    /// road/object lanes first, then other paths of this crossing) within `self.snap_reach_m`.
+    pub fn snap_selected_to_nearby(&mut self, ed: &mut Editor, assets: Option<&mut Assets>) -> SnapResult {
+        let sel = self.selection();
+        if sel.is_empty() {
+            return SnapResult::default();
+        }
+        let external = self.gather_external_nearby(ed, assets);
+        let Some(mut next) = self.sheet.as_ref().map(|s| s.crossing.clone()) else {
+            return SnapResult::default();
+        };
+        let res = snap_paths_to_nearby(&mut next, &sel, &external, self.snap_reach_m);
+        if res.ends > 0 {
+            self.push_undo();
+            if let Some(sheet) = self.sheet.as_mut() {
+                sheet.crossing = next;
+            }
+            self.rot_drag = None;
+            self.snap_pool = None;
+            let msg = format!("{}: {} ({})", tr("Snapped to nearby path", "Притянуто к соседнему пути"), res.ends, res.paths);
+            ed.toast(msg.clone());
+            self.message = Some((msg, false));
+        } else {
+            let msg = format!("{} ({:.1} m)", tr("No nearby path within reach", "Рядом нет пути в пределах расстояния"), self.snap_reach_m);
+            ed.toast(msg.clone());
+            self.message = Some((msg, false));
+        }
+        res
+    }
+
+    /// The nearby ends a new path can be started from, gathered from the lanes round the
+    /// crossing (other objects', and the roads' own).
+    /// The ends of the paths near the crossing - other objects', and the roads' own lanes -
+    /// with the way each runs away from it, all in the object's own frame (which is what the
+    /// drawing and a new path are written in).
+    fn gather_nearby(&self, ed: &mut Editor, assets: Option<&mut Assets>) -> Vec<Joint> {
+        let mut out = Vec::new();
+        // (the crossing's own ends first, and on their own: they need no assets, and when the
+        // assets were not at hand the whole list came back empty - the green circles vanished)
+        if let Some(sheet) = self.sheet.as_ref() {
+            for (i, _q) in sheet.crossing.paths.iter().enumerate() {
+                if Some(i) == self.selected {
+                    continue;
+                }
+                if let Some(j) = self.joint_at(i, true) {
+                    out.push(j);
+                }
+                if let Some(j) = self.joint_at(i, false) {
+                    out.push(j);
+                }
+            }
+        }
+        out.extend(self.gather_external_nearby(ed, assets));
+        log::trace!("crossing nearby: {} ends", out.len());
         out
     }
 
@@ -2955,6 +3358,9 @@ impl CrossingPaths {
                                 if ui.button(icons::labelled(Icon::Fit, tr("Frame", "Вписать"))).on_hover_text(tr("Put the crossing in the middle of the map's view", "Поставить перекрёсток в середину вида карты")).clicked() {
                                     self.frame_on_map = true;
                                 }
+                                if ui.selectable_label(ed.hide[0], icons::labelled(Icon::Tree, tr("Hide trees", "Скрыть деревья"))).on_hover_text(tr("Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see", "Скрыть деревья: спрятать 2D- и 3D-деревья на виде, чтобы было видно дороги и перекрёстки под ними")).clicked() {
+                                    ed.hide[0] = !ed.hide[0];
+                                }
                             });
                             ui.label(RichText::new(tr("Click a path on the map to pick it. Drag an end there to move it: it snaps to another path's end - the crossing's own or a nearby object's - and Ctrl keeps it free. A snapped end takes that path's way and rise, so the two meet smoothly", "Щёлкните путь на карте, чтобы выбрать его. Тяните конец — он притягивается к концу другого пути (своего или соседнего объекта), с Ctrl — свободно. Притянутый конец принимает направление и уклон того пути, так что они сходятся плавно")).small().color(pal().text_dim));
                             ui.label(RichText::new(tr("Nearby paths are drawn paler: another object's, and the roads' own lanes. An end can be joined to theirs, but they are not changed from here", "Ближние пути нарисованы бледнее: чужих объектов и полосы самих дорог. К их концу можно присоединиться, но отсюда они не меняются")).small().color(pal().text_dim));
@@ -2978,6 +3384,10 @@ impl CrossingPaths {
         if self.link_now {
             self.link_now = false;
             self.link_roads(ed, assets.as_deref_mut());
+        }
+        if self.snap_now {
+            self.snap_now = false;
+            self.snap_selected_to_nearby(ed, assets.as_deref_mut());
         }
         // (the crossing put in the middle of the map's view: the object itself, in 3D)
         if self.frame_on_map {
@@ -3264,7 +3674,8 @@ impl CrossingPaths {
         let numbers_first = self.view_3d && self.tab == Tab::Paths;
         // ---- the paths
         ui.horizontal(|ui| {
-            ui.label(RichText::new(format!("{} ({})", tr("Paths", "Пути"), sheet.crossing.paths.len())).strong());
+            let total = sheet.crossing.paths.len();
+            ui.label(RichText::new(format!("{} ({total})", tr("Paths", "Пути"))).strong());
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 if icons::small(ui, Icon::Add, tr("Add a path carried on from the picked one (N)", "Добавить путь, продолжающий выбранный (N)")).clicked() {
                     self.with_sheet(sheet, |me| me.push_undo());
@@ -3281,6 +3692,16 @@ impl CrossingPaths {
                         sheet.crossing.paths.push(q);
                         self.pick_only(sheet.crossing.paths.len() - 1);
                         changed = true;
+                    }
+                }
+                let all_picked = total > 0 && self.selection().len() >= total;
+                if ui.add_enabled(total > 0, egui::Button::selectable(all_picked, icons::labelled(Icon::SelectAll, tr("Select all", "Выделить всё"))).small()).on_hover_text(format!("{} (Ctrl+A)", tr("Select all", "Выделить всё"))).clicked() {
+                    if all_picked && total > 1 {
+                        if let Some(cur) = self.selected.filter(|&i| i < total) {
+                            self.pick_only(cur);
+                        }
+                    } else {
+                        self.select_all_paths(total);
                     }
                 }
             });
@@ -3306,6 +3727,13 @@ impl CrossingPaths {
         if ui.button(icons::labelled(Icon::Link, tr("Connect the roads", "Соединить с дорогами"))).on_hover_text(tr("Line the crossing's ends up with the road lanes' own ends. openOMSI joins lanes by their geometry, not by the spline helpers", "Совместить концы перекрёстка с концами полос дорог. openOMSI соединяет полосы по геометрии, а не по точкам привязки")).clicked() {
             self.link_now = true;
         }
+        ui.horizontal(|ui| {
+            let has_sel = !self.selection().is_empty();
+            if ui.add_enabled(has_sel, egui::Button::new(icons::labelled(Icon::Snap, tr("Snap to nearby path", "Притянуть к соседнему пути")))).on_hover_text(tr("Snap the ends of the selected paths to the nearest nearby path end within this distance", "Притянуть концы выбранных путей к ближайшему концу соседнего пути в пределах этого расстояния")).clicked() {
+                self.snap_now = true;
+            }
+            ui.add(egui::DragValue::new(&mut self.snap_reach_m).speed(0.1).range(0.1..=50.0).max_decimals(1).suffix(" m")).on_hover_text(tr("Maximum snap distance", "Наибольшее расстояние притягивания"));
+        });
         if !self.link_report.is_empty() {
             let ok = self.link_report.iter().filter(|n| n.ok).count();
             let total = self.link_report.len();
@@ -6629,5 +7057,158 @@ Main
         let segs = sheet.crossing.segments(0);
         assert_eq!(segs[1].start, 20.0);
         assert_eq!(segs[1].end, 60.0);
+    }
+
+    /// `Select all` picks every path of the crossing while keeping the current active path.
+    #[test]
+    fn select_all_picks_every_path_and_keeps_active() {
+        let mut w = opened(Tab::Paths);
+        w.pick_only(1);
+        assert_eq!(w.selection(), vec![1]);
+        assert!(w.select_all());
+        let sel = w.selection();
+        let total = w.sheet.as_ref().unwrap().crossing.paths.len();
+        assert_eq!(sel.len(), total);
+        assert_eq!(sel[0], 1, "active path stays first");
+        for i in 0..total {
+            assert!(sel.contains(&i));
+        }
+    }
+
+    /// Snapping a single selected path aligns its free ends to nearby external path ends
+    /// (including height and slope) and is idempotent on a second pass.
+    #[test]
+    fn snap_single_path_to_external_nearby_path() {
+        let mut crossing = Crossing::default();
+        let mut p = Path::default();
+        p.v[0] = 0.0;
+        p.v[1] = 0.0;
+        p.v[2] = 0.0;
+        p.v[3] = 0.0; // north (+Y)
+        p.v[5] = 10.0;
+        crossing.paths.push(p);
+
+        // External road end arriving into p.start from the south, and another leaving from p.end.
+        let ext_before = Joint {
+            pos: DVec3::new(0.2, -0.4, 1.0),
+            heading: 180.0, // body extends south
+            slope: 0.02,
+            flow: 0, // traffic leaves ext_before into p
+            dir: 0,
+            travel: 0.0,
+            geom: 0.0,
+            kind: 0,
+        };
+        let ext_after = Joint {
+            pos: DVec3::new(-0.1, 10.5, 1.5),
+            heading: 0.0, // body extends north
+            slope: 0.02,
+            flow: 1, // traffic enters ext_after from p
+            dir: 0,
+            travel: 0.0,
+            geom: 0.0,
+            kind: 0,
+        };
+
+        let res = snap_paths_to_nearby(&mut crossing, &[0], &[ext_before, ext_after], 2.0);
+        assert_eq!(res, SnapResult { ends: 2, paths: 1 });
+        assert!((crossing.paths[0].start() - ext_before.pos).length() < 0.01);
+        assert!((crossing.paths[0].end() - ext_after.pos).length() < 0.01);
+
+        // Running again must do nothing (already snapped).
+        let res2 = snap_paths_to_nearby(&mut crossing, &[0], &[ext_before, ext_after], 2.0);
+        assert_eq!(res2, SnapResult::default());
+    }
+
+    /// Selecting all paths snaps boundary ends to external roads and closes internal gaps, while
+    /// refusing to snap opposite parallel lanes or paths on another elevation level.
+    #[test]
+    fn snap_all_paths_closes_gaps_without_folding_parallel_or_overpass() {
+        let mut crossing = Crossing::default();
+        // Path 0: northbound (0,0) -> (0,10)
+        let mut p0 = Path::default();
+        p0.v[0] = 0.0;
+        p0.v[1] = 0.0;
+        p0.v[3] = 0.0;
+        p0.v[5] = 10.0;
+        // Path 1: northbound continuation with a 0.6 m gap (0.1, 10.6) -> (0.1, 20.6)
+        let mut p1 = Path::default();
+        p1.v[0] = 0.1;
+        p1.v[1] = 10.6;
+        p1.v[3] = 0.0;
+        p1.v[5] = 10.0;
+        // Path 2: opposite southbound parallel lane 1.5 m east (1.5, 10.0) -> (1.5, 0.0)
+        let mut p2 = Path::default();
+        p2.v[0] = 1.5;
+        p2.v[1] = 10.0;
+        p2.v[3] = 180.0;
+        p2.v[5] = 10.0;
+        // Path 3: flyover 8 m above path 0 (0.0, 0.0, z=8.0) -> (0.0, 10.0, z=8.0)
+        let mut p3 = Path::default();
+        p3.v[0] = 0.0;
+        p3.v[1] = 0.0;
+        p3.v[2] = 8.0;
+        p3.v[3] = 0.0;
+        p3.v[5] = 10.0;
+        crossing.paths.extend([p0, p1, p2.clone(), p3.clone()]);
+
+        let ext_south = Joint {
+            pos: DVec3::new(0.0, -0.5, 0.0),
+            heading: 180.0,
+            slope: 0.0,
+            flow: 0,
+            dir: 0,
+            travel: 0.0,
+            geom: 0.0,
+            kind: 0,
+        };
+
+        let all = vec![0, 1, 2, 3];
+        let res = snap_paths_to_nearby(&mut crossing, &all, &[ext_south], 2.0);
+        assert!(res.ends >= 2, "boundary end and internal gap both snapped: {res:?}");
+        // Path 0 start snapped onto external road at (0, -0.5, 0)
+        assert!((crossing.paths[0].start() - ext_south.pos).length() < 0.01);
+        // Internal gap between path 0 end and path 1 start is closed
+        assert!((crossing.paths[0].end() - crossing.paths[1].start()).length() < 0.01);
+        // Parallel opposite lane was NOT folded onto northbound paths
+        assert!((crossing.paths[2].start() - p2.start()).length() < 0.01);
+        assert!((crossing.paths[2].end() - p2.end()).length() < 0.01);
+        // Overpass 8 m above was NOT dragged down to ground level
+        assert!((crossing.paths[3].start().z - 8.0).abs() < 0.01);
+        assert!((crossing.paths[3].end().z - 8.0).abs() < 0.01);
+
+        // Idempotent second pass
+        let res2 = snap_paths_to_nearby(&mut crossing, &all, &[ext_south], 2.0);
+        assert_eq!(res2, SnapResult::default());
+    }
+
+    /// `CrossingPaths::snap_selected_to_nearby` records one undo step so Ctrl+Z reverts it.
+    #[test]
+    fn snap_selected_to_nearby_supports_undo() {
+        let mut w = opened(Tab::Paths);
+        {
+            let sheet = w.sheet.as_mut().unwrap();
+            sheet.crossing.paths.clear();
+            let mut a = Path::default();
+            a.v[0] = 0.0;
+            a.v[1] = 0.0;
+            a.v[3] = 0.0;
+            a.v[5] = 10.0;
+            let mut b = Path::default();
+            b.v[0] = 0.0;
+            b.v[1] = 10.5;
+            b.v[3] = 0.0;
+            b.v[5] = 10.0;
+            sheet.crossing.paths.extend([a, b]);
+        }
+        w.pick_only(0);
+        w.snap_reach_m = 2.0;
+        let before = w.sheet.as_ref().unwrap().crossing.clone();
+        let mut ed = Editor::default();
+        let res = w.snap_selected_to_nearby(&mut ed, None);
+        assert_eq!(res, SnapResult { ends: 1, paths: 1 });
+        assert!((w.sheet.as_ref().unwrap().crossing.paths[0].end() - w.sheet.as_ref().unwrap().crossing.paths[1].start()).length() < 0.01);
+        assert!(w.undo());
+        assert_eq!(w.sheet.as_ref().unwrap().crossing, before);
     }
 }

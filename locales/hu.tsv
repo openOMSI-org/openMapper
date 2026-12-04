@@ -3300,3 +3300,94 @@ No object or spline surface underneath	Nincs objektum- vagy spline-felület alat
 To the surface	A felülethez
 Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Húzza az ecsetet: ahol egy objektum vagy spline fedi a talajt, a talaj a legalacsonyabb alá kerül. A magasabb talaj lesüllyed, és nem emelkedik föléjük. Ahol egyik sincs, és az ecseten kívül, a talaj marad.
 Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	További magassági eltolás az alapszinthez képest (0,12 m-rel a felület alatt): a negatív érték lejjebb süllyeszti, a pozitív feljebb emeli. Az alapértelmezett 0 m.
+Spline saved and reloaded	Spline mentve és újratöltve
+Spline editor…	Spline-szerkesztő…
+Spline editor	Spline-szerkesztő
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	A spline .sli fájljának szerkesztése: 2D/3D előnézet, magasságprofilok, textúrák, grafikus profilok UV-választóval, útvonalak, ponteltoló és nyers forrás
+Could not find file	A fájl nem található
+Could not read file	A fájl nem olvasható
+No .sli file found in the chosen folder	Nem található .sli fájl a kiválasztott mappában
+New spline	Új spline
+Could not save	Nem sikerült menteni
+Open folder…	Mappa megnyitása…
+Open a spline folder and auto-load its .sli files and textures	Spline mappa megnyitása, .sli fájlok és textúrák automatikus betöltése
+Open spline folder	Spline mappa megnyitása
+Open .sli…	.sli megnyitása…
+OMSI splines	OMSI spline-ok
+From map selection	Térképkijelölésből
+Reload	Újratöltés
+2D preview	2D előnézet
+3D preview	3D előnézet
+Profiles	Profilok
+Height profiles	Magasságprofilok
+Drag to orbit · Scroll to zoom	Húzás forgatáshoz · Görgetés nagyításhoz
+Reset view	Nézet visszaállítása
+Open a .sli file or click New to start	Nyisson meg egy .sli fájlt vagy kattintson az Új gombra
+No profiles to preview in 3D	Nincs 3D-ben megjeleníthető profil
+Shifter	Eltoló
+Raw	Nyers
+Add height profile	Magasságprofil hozzáadása
+Browse texture file…	Textúrafájl tallózása…
+Alpha	Alfa
+1 – Full alpha	1 – Teljes alfa
+2 – Partial alpha	2 – Részleges alfa
+0 – Opaque	0 – Átlátszatlan
+Remove patchwork_chain	patchwork_chain eltávolítása
+Add texture	Textúra hozzáadása
+Profile	Profil
+Add point	Pont hozzáadása
+U range on texture (drag handles)	U-tartomány a textúrán (húzza a széleket)
+Add profile	Profil hozzáadása
+1 – Pedestrian	1 – Gyalogos
+2 – Rail	2 – Vasút
+3 – Aircraft	3 – Repülőgép
+0 – Road	0 – Út
+1 – Reverse	1 – Vissza
+2 – Both	2 – Mindkettő
+0 – Forward	0 – Előre
+Add path	Útvonal hozzáadása
+Offset / Move	Eltolás / Mozgatás
+Also shift / flip paths	Útvonalak eltolása / tükrözése is
+Apply offset	Eltolás alkalmazása
+Flip / Mirror profile	Profil tükrözése
+Keep face direction (swap U)	Felület irányának megtartása (U csere)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Tükrözi a profilpontokat a középvonalra (X -> -X), és felcseréli a pontpárokat a textúra irányának megőrzéséhez.
+Flip / Mirror	Tükrözés
+Reset to original	Visszaállítás eredetire
+Regenerate from editor	Újragenerálás szerkesztőből
+Apply raw text	Nyers szöveg alkalmazása
+No file loaded	Nincs betöltött fájl
+textures	textúra
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	A lent kiválasztott objektumot ülteti. Shift+kattintás a tételeken (vagy jobb kattintás: „Hozzáadás a növénykeverékhez”), hogy többet válassz véletlenszerűen. A törlés a fákat és a keverék objektumait viszi.
+Snap to nearby path	Illesztés közeli úthoz
+Snap the ends of the selected paths to the nearest nearby path end within this distance	A kiválasztott utak végeit ezen a távolságon belül a legközelebbi közeli útvéghez illeszti
+Maximum snap distance	Maximális illesztési távolság
+Snapped to nearby path	Közeli úthoz illesztve
+No nearby path within reach	Nincs közeli út a távolságon belül
+Merged spline	Egyesített spline
+Merge .sli…	.sli egyesítése…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Másik .sli spline importálása, profiljainak, textúráinak és útjainak egyesítése emellé
+Use on map	Használat a térképen
+Save changes, reload the spline library and pick this spline in the Roads tool	Változások mentése, spline-könyvtár újratöltése és ennek a spline-nak a kiválasztása az Út eszközben
+Snap	Illesztés
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	A húzott csúcspontokat közeli pontokhoz vagy a 0,05 m-es rácshoz illeszti (Ctrl: kikapcsolás)
+0 is straight; positive turns right, negative turns left	0 az egyenes; pozitív jobbra, negatív balra fordul
+Grade	Lejtés
+Assign	Hozzárendelés
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	A palettán kiválasztott textúra hozzárendelése a kijelölt profilhoz (vagy dupla kattintás a bélyegképre)
+Auto from profiles	Automatikus profilokból
+Generate height profiles automatically from the horizontal spans of graphical profiles	Magasságprofilok automatikus létrehozása a grafikus profilok vízszintes szakaszaiból
+Scale texture by length	Textúra nyújtása hossz szerint
+Mirror copy	Tükrözött másolat
+Fit UVs	UV igazítása
+Mirror UVs	UV tükrözése
+Lock U/V ratio	U/V arány zárolása
+Spline properties	Spline tulajdonságai
+Editor only ([onlyeditor])	Csak szerkesztőben ([onlyeditor])
+Centre origin	Origó középre
+Move the root origin (0, 0) to the horizontal centre of the spline	Az origót (0, 0) a spline vízszintes közepére helyezi
+Ready to lay on the map	Kész a térképre helyezésre
+Save the .sli inside your OMSI Splines folder to place it on the map	Mentsd a .sli fájlt az OMSI Splines mappájába, hogy a térképre helyezhesd
+Hide trees	Fák elrejtése
+Trees hidden: click to show trees in the view again	Fák elrejtve: kattints a fák újbóli megjelenítéséhez a nézetben
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Fák elrejtése: elrejti a 2D-s és 3D-s fákat a nézetben, hogy az alattuk lévő utak és kereszteződések jól látszódjanak

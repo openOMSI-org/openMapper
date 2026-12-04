@@ -118,6 +118,16 @@ pub fn show(ctx: &egui::Context, menu: &mut Option<ViewMenu>, ed: &mut Editor, l
                 actions.push(Action::CrossingPaths);
                 done = true;
             }
+            let one_spline = match (sels.len(), ed.selected) {
+                (1, Some(crate::doc::Sel::Spline(k, id))) => ed.doc.as_ref().and_then(|d| d.spline(k, id)).map(|s| s.file.clone()),
+                _ => None,
+            };
+            if let Some(rel) = one_spline {
+                if item(ui, Icon::Profile, tr("Spline editor…", "Редактор сплайнов…"), "", true) {
+                    actions.push(Action::SplineEditor(Some(rel)));
+                    done = true;
+                }
+            }
             let splines = sels.iter().any(|s| matches!(s, crate::doc::Sel::Spline(..)));
             if item(ui, Icon::Line, tr("From the selected splines", "По выделенным сплайнам"), "P", splines) {
                 actions.push(Action::Mesh(crate::ui_mesh::MeshAction::PolygonFromSplines));

@@ -140,6 +140,7 @@ pub struct App {
     traffic: crate::ui_traffic::TrafficUi,
     pbr: crate::ui_pbr::PbrWindow,
     road_types: crate::ui_roads::RoadTypes,
+    spline_ed: crate::ui_spline::SplineEditor,
     cj: crate::ui_cjunction::ComplexJunctions,
     crossing: crate::ui_crossing::CrossingPaths,
     scripts: crate::ui_script::ScriptsUi,
@@ -265,6 +266,7 @@ impl App {
             traffic: Default::default(),
             pbr: Default::default(),
             road_types: Default::default(),
+            spline_ed: Default::default(),
             cj: Default::default(),
             crossing: Default::default(),
             scripts: Default::default(),
@@ -312,6 +314,7 @@ impl App {
         }
         // OPENMAPPER_MULTIPLAYER: File > Multiplayer open at the start
         app.ed.apply_snap_settings(app.prefs.snap);
+        app.ed.apply_plant_settings(&app.prefs.plant);
         app.collab.open = std::env::var_os("OPENMAPPER_MULTIPLAYER").is_some();
         // OPENMAPPER_HELP=1: View > Controls open (checks of the keys without a person at the
         // screen); OPENMAPPER_KEYS=mapper|omsi|blender: that set of keys (and OMSI 2's mouse)
@@ -1769,6 +1772,36 @@ impl App {
                 }
             }
             Action::RoadTypes => self.road_types.open = !self.road_types.open,
+            Action::SplineEditor(rel) => {
+                if let Some(rel) = rel {
+                    self.spline_ed.open_rel(&rel, self.roots.as_ref());
+                } else {
+                    self.spline_ed.open = !self.spline_ed.open;
+                }
+            }
+            Action::SplineSaved(path) => {
+                self.reload_content();
+                let name = path.file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_default();
+                self.ed.toast(format!("{}: {name}", tr("Spline saved and reloaded", "Сплайн сохранён и перезагружен")));
+            }
+            Action::SplineUseOnMap(path) => {
+                self.reload_content();
+                let rel = self.roots.as_ref().and_then(|roots| {
+                    let norm_p = path.canonicalize().unwrap_or_else(|_| path.clone());
+                    roots.all().into_iter().find_map(|r| {
+                        let norm_r = r.canonicalize().unwrap_or_else(|_| r.to_path_buf());
+                        norm_p.strip_prefix(&norm_r).ok().map(|s| s.to_string_lossy().replace('/', "\\"))
+                    })
+                });
+                if let Some(rel) = rel {
+                    self.ed.set_tool(Tool::Roads);
+                    self.ed.road_type = Some(rel.clone());
+                    self.spline_ed.open = false;
+                    self.ed.toast(format!("{}: {rel}", tr("Ready to lay on the map", "Готово к укладке на карте")));
+                } else {
+                    self.ed.toast(tr("Save the .sli inside your OMSI Splines folder to place it on the map", "Сохраните .sli в папку Splines OMSI, чтобы уложить его на карте"));
+                }
+            }
             Action::ComplexJunctions => self.cj.open = !self.cj.open,
             Action::CrossingPaths => {
                 // (its copy of the object would be on this disk only, and the map's others would get a path they lack)
@@ -2027,7 +2060,13 @@ impl App {
             }
             Action::SavedGroups => self.ui.groups.open = true,
             Action::Duplicate => self.ed.duplicate(&self.lib),
-            Action::SelectAll => self.ed.select_all(),
+            Action::SelectAll => {
+                if self.crossing_holds() {
+                    self.crossing.select_all();
+                } else {
+                    self.ed.select_all();
+                }
+            }
             Action::BuildRoad => {
                 if let Some(assets) = self.assets.as_mut() {
                     self.ed.confirm_road(assets, &self.lib);
@@ -3210,6 +3249,11 @@ impl App {
                 }
                 guide = self.guide.window(&ctx, &self.ed, &self.lib, &self.prefs, self.game.is_some(), self.ui.check.errors_left() == Some(0));
             }
+            let selected_spline_rel = match self.ed.selected {
+                Some(crate::doc::Sel::Spline(k, id)) => self.ed.doc.as_ref().and_then(|d| d.spline(k, id)).map(|s| s.file.clone()),
+                _ => None,
+            };
+            self.spline_ed.window(&ctx, self.roots.as_ref(), selected_spline_rel.as_deref(), &mut actions);
             crate::ui_uv::window(&ctx, &mut self.ui.uv, &mut self.ui.uv_open, &mut self.ed, self.roots.as_ref());
             crate::ui_collab::window(&ctx, &mut self.collab, &mut self.ed);
             crate::ui_newmap::dialog(&ctx, &mut self.ui.new_map, self.roots.as_ref(), &self.texture_files, &self.swatches, &mut wanted_swatches, &mut actions);
@@ -3306,6 +3350,11 @@ impl App {
         let snap = self.ed.snap_settings();
         if snap != self.prefs.snap {
             self.prefs.snap = snap;
+            self.prefs.save();
+        }
+        let plant = self.ed.plant_settings(&self.prefs.plant);
+        if plant != self.prefs.plant {
+            self.prefs.plant = plant;
             self.prefs.save();
         }
         g.renderer.profile.add("ui", crate::render::profile::ms(t_ui));

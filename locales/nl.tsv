@@ -3301,3 +3301,94 @@ No object or spline surface underneath	Geen object- of spline-oppervlak eronder
 To the surface	Naar het oppervlak
 Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Sleep het penseel: waar een object of spline de grond bedekt, komt de grond net onder de laagste. Hogere grond zakt en komt er niet bovenuit. Waar niets ligt, en buiten het penseel, blijft de grond.
 Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Extra hoogteverschuiving op het basisniveau (0,12 m onder het oppervlak): negatief verlaagt verder, positief verhoogt verder. Standaard is 0 m.
+Spline saved and reloaded	Spline opgeslagen en herladen
+Spline editor…	Spline-editor…
+Spline editor	Spline-editor
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Bewerk het .sli-bestand van deze spline: 2D/3D-voorbeeld, hoogteprofielen, texturen, grafische profielen met UV-kiezer, paden, puntverschuiver en ruwe bron
+Could not find file	Bestand niet gevonden
+Could not read file	Kan bestand niet lezen
+No .sli file found in the chosen folder	Geen .sli-bestand gevonden in de gekozen map
+New spline	Nieuwe spline
+Could not save	Opslaan mislukt
+Open folder…	Map openen…
+Open a spline folder and auto-load its .sli files and textures	Open een splinemap en laad automatisch de .sli-bestanden en texturen
+Open spline folder	Splinemap openen
+Open .sli…	.sli openen…
+OMSI splines	OMSI-splines
+From map selection	Uit kaartselectie
+Reload	Herladen
+2D preview	2D-voorbeeld
+3D preview	3D-voorbeeld
+Profiles	Profielen
+Height profiles	Hoogteprofielen
+Drag to orbit · Scroll to zoom	Slepen om te draaien · Scrollen om te zoomen
+Reset view	Weergave resetten
+Open a .sli file or click New to start	Open een .sli-bestand of klik op Nieuw om te beginnen
+No profiles to preview in 3D	Geen profielen voor 3D-voorbeeld
+Shifter	Verschuiven
+Raw	Tekst
+Add height profile	Hoogteprofiel toevoegen
+Browse texture file…	Textuurbestand kiezen…
+Alpha	Alfa
+1 – Full alpha	1 – Volledige alfa
+2 – Partial alpha	2 – Gedeeltelijke alfa
+0 – Opaque	0 – Ondoorzichtig
+Remove patchwork_chain	patchwork_chain verwijderen
+Add texture	Textuur toevoegen
+Profile	Profiel
+Add point	Punt toevoegen
+U range on texture (drag handles)	U-bereik op textuur (handvatten slepen)
+Add profile	Profiel toevoegen
+1 – Pedestrian	1 – Voetganger
+2 – Rail	2 – Spoor
+3 – Aircraft	3 – Vliegtuig
+0 – Road	0 – Weg
+1 – Reverse	1 – Omgekeerd
+2 – Both	2 – Beide
+0 – Forward	0 – Vooruit
+Add path	Pad toevoegen
+Offset / Move	Verschuiving / Verplaatsen
+Also shift / flip paths	Paden ook verschuiven / spiegelen
+Apply offset	Verschuiving toepassen
+Flip / Mirror profile	Profiel spiegelen
+Keep face direction (swap U)	Vlakrichting behouden (U omwisselen)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Spiegelt profielpunten over de middellijn (X -> -X) en wisselt puntparen om zodat de textuurrichting behouden blijft.
+Flip / Mirror	Spiegelen
+Reset to original	Terugzetten naar origineel
+Regenerate from editor	Opnieuw genereren uit editor
+Apply raw text	Ruwe tekst toepassen
+No file loaded	Geen bestand geladen
+textures	texturen
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Zaait het hieronder gekozen object. Shift+klik op items (of rechtsklik: "Aan plantenmix toevoegen") om meerdere willekeurig te selecteren. Wissen haalt bomen en de objecten van de mix weg.
+Snap to nearby path	Vastklikken aan nabij pad
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Klik de uiteinden van de geselecteerde paden vast aan het dichtstbijzijnde nabije paduiteinde binnen deze afstand
+Maximum snap distance	Maximale vastklikafstand
+Snapped to nearby path	Vastgeklikt aan nabij pad
+No nearby path within reach	Geen nabij pad binnen bereik
+Merged spline	Spline samengevoegd
+Merge .sli…	.sli samenvoegen…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Importeer een andere .sli-spline en voeg profielen, texturen en paden naast deze samen
+Use on map	Gebruiken op kaart
+Save changes, reload the spline library and pick this spline in the Roads tool	Wijzigingen opslaan, splinebibliotheek herladen en deze spline kiezen in het Wegen-gereedschap
+Snap	Vastklikken
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Klik gesleepte punten vast aan nabije punten of het 0,05 m-raster (houd Ctrl ingedrukt om uit te schakelen)
+0 is straight; positive turns right, negative turns left	0 is recht; positief buigt naar rechts, negatief naar links
+Grade	Helling
+Assign	Toewijzen
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Wijs de geselecteerde palettextuur toe aan het geselecteerde profiel (of dubbelklik op een miniatuur)
+Auto from profiles	Auto uit profielen
+Generate height profiles automatically from the horizontal spans of graphical profiles	Genereer automatisch hoogteprofielen uit de horizontale delen van grafische profielen
+Scale texture by length	Textuur schalen op lengte
+Mirror copy	Spiegelkopie
+Fit UVs	UV passen
+Mirror UVs	UV spiegelen
+Lock U/V ratio	U/V-verhouding vergrendelen
+Spline properties	Spline-eigenschappen
+Editor only ([onlyeditor])	Alleen in editor ([onlyeditor])
+Centre origin	Oorsprong centreren
+Move the root origin (0, 0) to the horizontal centre of the spline	Verplaats de oorsprong (0, 0) naar het horizontale midden van de spline
+Ready to lay on the map	Klaar om op de kaart te leggen
+Save the .sli inside your OMSI Splines folder to place it on the map	Sla het .sli-bestand op in je OMSI-map Splines om het op de kaart te plaatsen
+Hide trees	Bomen verbergen
+Trees hidden: click to show trees in the view again	Bomen verborgen: klik om bomen weer in de weergave te tonen
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Bomen verbergen: verbergt 2D- en 3D-bomen in de weergave zodat wegen en kruispunten eronder goed zichtbaar zijn
