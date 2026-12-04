@@ -3285,6 +3285,125 @@ Fork length	Longitud de la bifurcación
 From the road's end to where the branches start; auto: a taper of 1 in 4	Desde el extremo de la carretera hasta donde empiezan las ramas; auto: una transición de 1 a 4
 Slip road of the chosen road type	Salida del tipo de carretera elegido
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	La salida es del tipo elegido en la herramienta Carreteras (un ramal estrecho de un sentido); desactivado, del mismo tipo que la carretera
+History and branches…	Historial y ramas…
+days ago	días atrás
+(no message)	(sin descripción)
+someone	alguien
+Changes made outside openMapper	Cambios hechos fuera de openMapper
+The map when its history began	El mapa cuando empezó su historial
+Could not keep the version in the map's history	No se pudo guardar la versión en el historial del mapa
+History and branches	Historial y ramas
+The map's history begins once it is saved into its own folder.	El historial del mapa empieza cuando se guarda en su propia carpeta.
+What this version is	Qué es esta versión
+Keep a version	Guardar una versión
+The map as saved, kept in its history with this message	El mapa tal como está guardado, conservado en su historial con esta descripción
+Version	Versión
+Open a proposal…	Abrir una propuesta…
+Branch:	Rama:
+Switch to it	Cambiar a ella
+The map's files become this branch's; the map is read again	Los archivos del mapa pasan a ser los de esta rama; el mapa se vuelve a leer
+On branch	En la rama
+Could not switch	No se pudo cambiar
+Merge into the current one	Fusionar en la actual
+The map has unsaved changes: save it before switching or merging.	El mapa tiene cambios sin guardar: guárdelo antes de cambiar o fusionar.
+branch name	nombre de la rama
+New branch	Rama nueva
+From the version selected (or the last one); the map stays on its branch	Desde la versión seleccionada (o la última); el mapa se queda en su rama
+The branch chosen above gets this name	La rama elegida arriba recibe este nombre
+The branch goes; versions other branches lead to stay	La rama se elimina; las versiones a las que llevan otras ramas se conservan
+Send as a proposal…	Enviar como propuesta…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Lo que cambió la rama elegida arriba, en un solo archivo para enviar (desde la versión seleccionada, o desde que salió de la rama actual)
+No versions yet.	Aún no hay versiones.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Haga clic en una versión para ver qué cambió; Ctrl+clic en una segunda para comparar las dos.
+Keep the message	Conservar la descripción
+Edit the message	Editar la descripción
+Restore this version	Restaurar esta versión
+The map as it was then, kept as a new version: nothing after it is lost	El mapa tal como era entonces, guardado como versión nueva: no se pierde nada de lo posterior
+The map is back as it was in that version	El mapa vuelve a estar como en esa versión
+Could not restore	No se pudo restaurar
+Open as a new branch	Abrir como rama nueva
+A new branch from this version (named in the field above), and the map switched to it	Una rama nueva desde esta versión (con el nombre del campo de arriba), y el mapa cambia a ella
+Could not open it as a branch	No se pudo abrir como rama
+Compare with the map as saved	Comparar con el mapa guardado
+Mark the changes on the map	Marcar los cambios en el mapa
+Nothing changed.	No cambió nada.
+added	añadido
+removed	quitado
+moved	movido
+changed	cambiado
+tiles with ground changes	tiles con cambios en el suelo
+terrain, painting or water	terreno, pintura o agua
+row of objects	fila de objetos
+Who changed it?	¿Quién lo cambió?
+not in the history	no está en el historial
+Added:	Añadido:
+Last changed:	Último cambio:
+Nothing to merge: the current branch has it all	Nada que fusionar: la rama actual ya lo tiene todo
+Could not merge	No se pudo fusionar
+Merge	Fusionar
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Marcado: se toma de la rama que se fusiona. Un conflicto (cambiado en ambos lados) conserva lo suyo, salvo que elija lo de la otra.
+Conflicts:	Conflictos:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Los objetos y splines nuevos de ambos lados recibieron los mismos IDCode; los de la otra rama reciben nuevos:
+Take all of theirs	Tomar todo lo de ellos
+Keep all of mine	Conservar todo lo mío
+mine	mío
+theirs	suyo
+The map has unsaved changes: save it before merging.	El mapa tiene cambios sin guardar: guárdelo antes de fusionar.
+Merged	Fusionado
+The branch has no changes to send	La rama no tiene cambios que enviar
+openMapper proposal	Propuesta de openMapper
+Send a proposal	Enviar una propuesta
+Proposal saved:	Propuesta guardada:
+Could not save the proposal	No se pudo guardar la propuesta
+Open a proposal	Abrir una propuesta
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Este mapa nunca tuvo la versión sobre la que se hizo la propuesta: se compara con las copias que trae la propuesta
+Proposal opened as branch	Propuesta abierta como rama
+Could not open the proposal	No se pudo abrir la propuesta
+the global settings and the tile list	los ajustes globales y la lista de tiles
+the map's description	la descripción del mapa
+a tile's painting	la pintura de un tile
+a tile's terrain	el terreno de un tile
+a tile's water	el agua de un tile
+a tile's objects and splines	los objetos y splines de un tile
+a depot file	un archivo de cochera
+the traffic and AI	el tráfico y la IA
+a branch of this name is there already	ya hay una rama con ese nombre
+The map is on this branch: switch to another first	El mapa está en esta rama: cambie primero a otra
+Changes before switching branch	Cambios antes de cambiar de rama
+Changes before restoring a version	Cambios antes de restaurar una versión
+Restored the version	Versión restaurada
+Changes before merging	Cambios antes de fusionar
+No such version	No existe esa versión
+a file of the proposal is damaged	un archivo de la propuesta está dañado
+The map has no history yet	El mapa aún no tiene historial
+The version the proposal is against (as it had it)	La versión sobre la que se hizo la propuesta (tal como la tenía)
+Proposal	Propuesta
+a file kept in the history is damaged	un archivo guardado en el historial está dañado
+Every version since the map's history began: File > History and branches	Todas las versiones desde que empezó el historial del mapa: Archivo > Historial y ramas
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Los archivos que sustituyó cada uno de los últimos 10 guardados: devuelve el mapa a como estaba antes de uno de ellos
+Every version the map was saved as: what changed, branches, merging, proposals	Todas las versiones en las que se guardó el mapa: qué cambió, ramas, fusión, propuestas
+Save the map first, and choose a branch other than the one the map is on	Guarda primero el mapa y elige una rama distinta de aquella en la que está el mapa
+Save the map first	Guarda primero el mapa
+Type a name in the field first	Escribe primero un nombre en el campo
+Save the map first, and type the new branch's name in the field above	Guarda primero el mapa y escribe el nombre de la rama nueva en el campo de arriba
+The keys as in Help > Controls	Las teclas como en Ayuda > Controles
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Controles propios de openMapper: la cámara como se eligió en Cámara, las teclas como en Ayuda > Controles
+Saved, but the scripts' loader could not be written:	Guardado, pero no se pudo escribir el cargador de los scripts:
+The scripts' loader could not be written:	No se pudo escribir el cargador de los scripts:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Haz clic en algo para cambiarlo a la derecha; Mayús+clic añade más, Mayús+arrastrar sobre el suelo selecciona con un recuadro
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Elige un tipo de carretera, haz clic donde empieza y adonde va; clic derecho o Esc para terminar
+Pick an object in the catalogue and click on the map to place it	Elige un objeto en el catálogo y haz clic en el mapa para colocarlo
+Choose on the left what to place, then click on the map	Elige a la izquierda qué colocar y haz clic en el mapa
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Arrastra sobre el suelo para darle forma; el pincel y su tamaño están en el panel de la izquierda
+Pick a ground texture on the left and drag on the ground to paint it	Elige una textura de suelo a la izquierda y arrastra sobre el suelo para pintarla
+Click beside the map to add a tile; click a tile for its water and imagery	Haz clic junto al mapa para añadir un tile; haz clic en un tile para su agua e imágenes
+Snap a vertex of this object to another vertex	Ajustar un vértice de este objeto a otro vértice
+Snap an edge of this object to another edge or road	Ajustar un borde de este objeto a otro borde o carretera
+No groups yet: select things in the view, type a name above and keep them.	Aún no hay grupos: selecciona cosas en la vista, escribe un nombre arriba y guárdalas.
+No lines yet: New line below makes one.	Aún no hay líneas: Nueva línea, abajo, crea una.
+No stops yet: Pick stops on the map, or Add stop… below.	Aún no hay paradas: Elegir en el mapa, o Añadir parada… abajo.
+No routes yet: select a signal in the view, then New route for the selected signal.	Aún no hay rutas: selecciona una señal en la vista y luego Nueva ruta para la señal seleccionada.
+No versions yet: one is kept every time the map is saved.	Aún no hay versiones: se guarda una cada vez que se guarda el mapa.
 Click a tile first (Shift+click adds more)	Primero haz clic en un tile (Mayús+clic añade más)
 Export tiles as OBJ	Exportar tiles como OBJ
 nothing there has a model to export	ahí no hay ningún modelo que exportar

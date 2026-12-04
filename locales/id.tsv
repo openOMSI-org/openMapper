@@ -3285,6 +3285,125 @@ Fork length	Panjang percabangan
 From the road's end to where the branches start; auto: a taper of 1 in 4	Dari ujung jalan sampai awal cabang; otomatis: transisi 1 banding 4
 Slip road of the chosen road type	Jalur keluar dengan jenis jalan terpilih
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Jalur keluar memakai jenis yang dipilih di alat Jalan (ramp satu arah yang lebih sempit); mati: jenis jalan itu sendiri
+History and branches…	Riwayat dan cabang…
+days ago	hari lalu
+(no message)	(tanpa keterangan)
+someone	seseorang
+Changes made outside openMapper	Perubahan yang dibuat di luar openMapper
+The map when its history began	Peta saat riwayatnya dimulai
+Could not keep the version in the map's history	Versi tidak bisa disimpan di riwayat peta
+History and branches	Riwayat dan cabang
+The map's history begins once it is saved into its own folder.	Riwayat peta dimulai setelah peta disimpan di folder miliknya sendiri.
+What this version is	Apa versi ini
+Keep a version	Simpan sebuah versi
+The map as saved, kept in its history with this message	Peta seperti yang tersimpan, disimpan di riwayatnya dengan keterangan ini
+Version	Versi
+Open a proposal…	Buka usulan…
+Branch:	Cabang:
+Switch to it	Pindah ke sana
+The map's files become this branch's; the map is read again	File peta menjadi file cabang ini; peta dibaca ulang
+On branch	Di cabang
+Could not switch	Tidak bisa berpindah
+Merge into the current one	Gabungkan ke cabang saat ini
+The map has unsaved changes: save it before switching or merging.	Peta punya perubahan yang belum disimpan: simpan dulu sebelum berpindah atau menggabungkan.
+branch name	nama cabang
+New branch	Cabang baru
+From the version selected (or the last one); the map stays on its branch	Dari versi yang dipilih (atau yang terakhir); peta tetap di cabangnya
+The branch chosen above gets this name	Cabang yang dipilih di atas mendapat nama ini
+The branch goes; versions other branches lead to stay	Cabang dihapus; versi yang dituju cabang lain tetap ada
+Send as a proposal…	Kirim sebagai usulan…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Apa yang diubah cabang yang dipilih di atas, sebagai satu file untuk dikirim (sejak versi yang dipilih, atau sejak keluar dari cabang saat ini)
+No versions yet.	Belum ada versi.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Klik sebuah versi untuk melihat perubahannya; Ctrl+klik versi kedua untuk membandingkan keduanya.
+Keep the message	Simpan keterangan
+Edit the message	Ubah keterangan
+Restore this version	Pulihkan versi ini
+The map as it was then, kept as a new version: nothing after it is lost	Peta seperti dulu, disimpan sebagai versi baru: tidak ada yang setelahnya hilang
+The map is back as it was in that version	Peta kembali seperti pada versi itu
+Could not restore	Tidak bisa memulihkan
+Open as a new branch	Buka sebagai cabang baru
+A new branch from this version (named in the field above), and the map switched to it	Cabang baru dari versi ini (namanya di kolom di atas), dan peta berpindah ke sana
+Could not open it as a branch	Tidak bisa dibuka sebagai cabang
+Compare with the map as saved	Bandingkan dengan peta yang tersimpan
+Mark the changes on the map	Tandai perubahan di peta
+Nothing changed.	Tidak ada yang berubah.
+added	ditambahkan
+removed	dihapus
+moved	dipindahkan
+changed	diubah
+tiles with ground changes	tile dengan perubahan tanah
+terrain, painting or water	medan, pewarnaan, atau air
+row of objects	baris objek
+Who changed it?	Siapa yang mengubahnya?
+not in the history	tidak ada di riwayat
+Added:	Ditambahkan:
+Last changed:	Terakhir diubah:
+Nothing to merge: the current branch has it all	Tidak ada yang digabungkan: cabang saat ini sudah memiliki semuanya
+Could not merge	Tidak bisa menggabungkan
+Merge	Gabungkan
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Dicentang: diambil dari cabang yang digabungkan. Konflik (diubah di kedua sisi) mempertahankan milik Anda, kecuali Anda memilih milik mereka.
+Conflicts:	Konflik:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Objek dan spline baru di kedua sisi mendapat IDCode yang sama; milik mereka mendapat yang baru:
+Take all of theirs	Ambil semua milik mereka
+Keep all of mine	Pertahankan semua milik saya
+mine	milik saya
+theirs	milik mereka
+The map has unsaved changes: save it before merging.	Peta punya perubahan yang belum disimpan: simpan dulu sebelum menggabungkan.
+Merged	Digabungkan
+The branch has no changes to send	Cabang tidak punya perubahan untuk dikirim
+openMapper proposal	Usulan openMapper
+Send a proposal	Kirim usulan
+Proposal saved:	Usulan tersimpan:
+Could not save the proposal	Tidak bisa menyimpan usulan
+Open a proposal	Buka usulan
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Peta ini tidak pernah punya versi yang menjadi dasar usulan: perbandingan dilakukan dengan salinan yang dibawa usulan
+Proposal opened as branch	Usulan dibuka sebagai cabang
+Could not open the proposal	Tidak bisa membuka usulan
+the global settings and the tile list	pengaturan global dan daftar tile
+the map's description	deskripsi peta
+a tile's painting	pewarnaan sebuah tile
+a tile's terrain	medan sebuah tile
+a tile's water	air sebuah tile
+a tile's objects and splines	objek dan spline sebuah tile
+a depot file	sebuah file depo
+the traffic and AI	lalu lintas dan AI
+a branch of this name is there already	cabang dengan nama ini sudah ada
+The map is on this branch: switch to another first	Peta berada di cabang ini: pindah ke cabang lain dulu
+Changes before switching branch	Perubahan sebelum berpindah cabang
+Changes before restoring a version	Perubahan sebelum memulihkan versi
+Restored the version	Versi dipulihkan
+Changes before merging	Perubahan sebelum menggabungkan
+No such version	Versi itu tidak ada
+a file of the proposal is damaged	sebuah file usulan rusak
+The map has no history yet	Peta belum punya riwayat
+The version the proposal is against (as it had it)	Versi yang menjadi dasar usulan (seperti yang dimilikinya)
+Proposal	Usulan
+a file kept in the history is damaged	sebuah berkas yang disimpan di riwayat rusak
+Every version since the map's history began: File > History and branches	Setiap versi sejak riwayat peta dimulai: File > Riwayat dan cabang
+The files each of the last 10 saves replaced: put the map back as it was before one of them	File yang diganti oleh masing-masing dari 10 penyimpanan terakhir: kembalikan peta seperti sebelum salah satunya
+Every version the map was saved as: what changed, branches, merging, proposals	Setiap versi tempat peta disimpan: apa yang berubah, cabang, penggabungan, usulan
+Save the map first, and choose a branch other than the one the map is on	Simpan peta dulu, lalu pilih cabang selain yang sedang dipakai peta
+Save the map first	Simpan peta dulu
+Type a name in the field first	Ketik nama di kolom dulu
+Save the map first, and type the new branch's name in the field above	Simpan peta dulu, lalu ketik nama cabang baru di kolom di atas
+The keys as in Help > Controls	Tombol sesuai Bantuan > Kontrol
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Kontrol bawaan openMapper: kamera sesuai pilihan di Kamera, tombol sesuai Bantuan > Kontrol
+Saved, but the scripts' loader could not be written:	Tersimpan, tetapi pemuat skrip tidak dapat ditulis:
+The scripts' loader could not be written:	Pemuat skrip tidak dapat ditulis:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Klik sesuatu untuk mengubahnya di kanan; Shift+klik menambah, Shift+seret di tanah memilih dengan kotak
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Pilih jenis jalan, klik tempat jalan mulai dan ke mana perginya; klik kanan atau Esc berhenti
+Pick an object in the catalogue and click on the map to place it	Pilih objek di katalog dan klik di peta untuk menaruhnya
+Choose on the left what to place, then click on the map	Pilih di kiri apa yang ditaruh, lalu klik di peta
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Seret di tanah untuk membentuknya; kuas dan ukurannya ada di panel kiri
+Pick a ground texture on the left and drag on the ground to paint it	Pilih tekstur tanah di kiri dan seret di tanah untuk mengecatnya
+Click beside the map to add a tile; click a tile for its water and imagery	Klik di samping peta untuk menambah ubin; klik ubin untuk air dan citranya
+Snap a vertex of this object to another vertex	Jepret sebuah titik dari objek ini ke titik lainnya
+Snap an edge of this object to another edge or road	Jepret salah satu tepi objek ini ke tepi atau jalan lain
+No groups yet: select things in the view, type a name above and keep them.	Belum ada grup: pilih sesuatu di tampilan, ketik nama di atas dan simpan.
+No lines yet: New line below makes one.	Belum ada jalur: Jalur baru di bawah membuatnya.
+No stops yet: Pick stops on the map, or Add stop… below.	Belum ada halte: Pilih di peta, atau Tambah halte… di bawah.
+No routes yet: select a signal in the view, then New route for the selected signal.	Belum ada rute: pilih sinyal di tampilan, lalu Rute baru untuk sinyal terpilih.
+No versions yet: one is kept every time the map is saved.	Belum ada versi: satu disimpan setiap kali peta disimpan.
 Click a tile first (Shift+click adds more)	Klik sebuah tile dulu (Shift+klik menambah lagi)
 Export tiles as OBJ	Ekspor tile sebagai OBJ
 nothing there has a model to export	tidak ada model di sana untuk diekspor

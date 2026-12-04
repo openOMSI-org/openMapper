@@ -3285,6 +3285,125 @@ Fork length	Chiều dài ngã ba
 From the road's end to where the branches start; auto: a taper of 1 in 4	Từ đầu đường đến chỗ các nhánh bắt đầu; tự động: đoạn chuyển tiếp 1 trên 4
 Slip road of the chosen road type	Lối ra theo loại đường đã chọn
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Lối ra sẽ là loại đã chọn trong công cụ Đường (đường dẫn một chiều hẹp hơn); tắt: cùng loại với đường
+History and branches…	Lịch sử và nhánh…
+days ago	ngày trước
+(no message)	(không có mô tả)
+someone	ai đó
+Changes made outside openMapper	Thay đổi thực hiện bên ngoài openMapper
+The map when its history began	Bản đồ khi lịch sử bắt đầu
+Could not keep the version in the map's history	Không thể lưu phiên bản vào lịch sử của bản đồ
+History and branches	Lịch sử và nhánh
+The map's history begins once it is saved into its own folder.	Lịch sử của bản đồ bắt đầu khi bản đồ được lưu vào thư mục riêng.
+What this version is	Phiên bản này là gì
+Keep a version	Giữ một phiên bản
+The map as saved, kept in its history with this message	Bản đồ như đã lưu, được giữ trong lịch sử cùng mô tả này
+Version	Phiên bản
+Open a proposal…	Mở một đề xuất…
+Branch:	Nhánh:
+Switch to it	Chuyển sang nhánh đó
+The map's files become this branch's; the map is read again	Các tệp của bản đồ trở thành tệp của nhánh này; bản đồ được đọc lại
+On branch	Đang ở nhánh
+Could not switch	Không thể chuyển
+Merge into the current one	Gộp vào nhánh hiện tại
+The map has unsaved changes: save it before switching or merging.	Bản đồ có thay đổi chưa lưu: hãy lưu trước khi chuyển hoặc gộp.
+branch name	tên nhánh
+New branch	Nhánh mới
+From the version selected (or the last one); the map stays on its branch	Từ phiên bản đã chọn (hoặc phiên bản cuối); bản đồ vẫn ở nhánh của nó
+The branch chosen above gets this name	Nhánh đã chọn ở trên sẽ có tên này
+The branch goes; versions other branches lead to stay	Nhánh bị xóa; các phiên bản mà nhánh khác dẫn tới vẫn còn
+Send as a proposal…	Gửi dưới dạng đề xuất…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Những gì nhánh đã chọn ở trên đã thay đổi, gói trong một tệp để gửi (từ phiên bản đã chọn, hoặc từ khi tách khỏi nhánh hiện tại)
+No versions yet.	Chưa có phiên bản nào.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Nhấp vào một phiên bản để xem nó đã thay đổi gì; Ctrl+nhấp vào phiên bản thứ hai để so sánh hai phiên bản.
+Keep the message	Giữ mô tả
+Edit the message	Sửa mô tả
+Restore this version	Khôi phục phiên bản này
+The map as it was then, kept as a new version: nothing after it is lost	Bản đồ như lúc đó, được giữ thành phiên bản mới: không mất gì sau nó
+The map is back as it was in that version	Bản đồ đã trở lại như ở phiên bản đó
+Could not restore	Không thể khôi phục
+Open as a new branch	Mở thành nhánh mới
+A new branch from this version (named in the field above), and the map switched to it	Một nhánh mới từ phiên bản này (tên ở ô phía trên), và bản đồ chuyển sang nhánh đó
+Could not open it as a branch	Không thể mở thành nhánh
+Compare with the map as saved	So sánh với bản đồ đã lưu
+Mark the changes on the map	Đánh dấu các thay đổi trên bản đồ
+Nothing changed.	Không có gì thay đổi.
+added	đã thêm
+removed	đã xóa
+moved	đã di chuyển
+changed	đã thay đổi
+tiles with ground changes	ô có thay đổi về mặt đất
+terrain, painting or water	địa hình, tô màu hoặc nước
+row of objects	hàng đối tượng
+Who changed it?	Ai đã thay đổi?
+not in the history	không có trong lịch sử
+Added:	Đã thêm:
+Last changed:	Thay đổi gần nhất:
+Nothing to merge: the current branch has it all	Không có gì để gộp: nhánh hiện tại đã có tất cả
+Could not merge	Không thể gộp
+Merge	Gộp
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Đã đánh dấu: lấy từ nhánh được gộp vào. Xung đột (thay đổi ở cả hai phía) giữ bản của bạn trừ khi bạn chọn bản của họ.
+Conflicts:	Xung đột:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Đối tượng và spline mới ở cả hai phía có cùng IDCode; bên họ sẽ được cấp mã mới:
+Take all of theirs	Lấy tất cả của họ
+Keep all of mine	Giữ tất cả của tôi
+mine	của tôi
+theirs	của họ
+The map has unsaved changes: save it before merging.	Bản đồ có thay đổi chưa lưu: hãy lưu trước khi gộp.
+Merged	Đã gộp
+The branch has no changes to send	Nhánh không có thay đổi nào để gửi
+openMapper proposal	Đề xuất openMapper
+Send a proposal	Gửi đề xuất
+Proposal saved:	Đã lưu đề xuất:
+Could not save the proposal	Không thể lưu đề xuất
+Open a proposal	Mở đề xuất
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Bản đồ này chưa từng có phiên bản mà đề xuất được lập dựa trên: nó được so sánh với các bản sao đi kèm đề xuất
+Proposal opened as branch	Đã mở đề xuất thành nhánh
+Could not open the proposal	Không thể mở đề xuất
+the global settings and the tile list	cài đặt chung và danh sách ô
+the map's description	mô tả của bản đồ
+a tile's painting	màu tô của một ô
+a tile's terrain	địa hình của một ô
+a tile's water	nước của một ô
+a tile's objects and splines	đối tượng và spline của một ô
+a depot file	một tệp depot
+the traffic and AI	giao thông và AI
+a branch of this name is there already	đã có nhánh với tên này
+The map is on this branch: switch to another first	Bản đồ đang ở nhánh này: hãy chuyển sang nhánh khác trước
+Changes before switching branch	Thay đổi trước khi chuyển nhánh
+Changes before restoring a version	Thay đổi trước khi khôi phục phiên bản
+Restored the version	Đã khôi phục phiên bản
+Changes before merging	Thay đổi trước khi gộp
+No such version	Không có phiên bản như vậy
+a file of the proposal is damaged	một tệp của đề xuất bị hỏng
+The map has no history yet	Bản đồ chưa có lịch sử
+The version the proposal is against (as it had it)	Phiên bản mà đề xuất dựa trên (như phía họ có)
+Proposal	Đề xuất
+a file kept in the history is damaged	một tệp lưu trong lịch sử bị hỏng
+Every version since the map's history began: File > History and branches	Mọi phiên bản kể từ khi lịch sử bản đồ bắt đầu: Tệp > Lịch sử và nhánh
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Các tệp mà mỗi lần trong 10 lần lưu gần nhất đã thay thế: đưa bản đồ về như trước một trong số đó
+Every version the map was saved as: what changed, branches, merging, proposals	Mọi phiên bản mà bản đồ đã được lưu: những gì đã thay đổi, nhánh, hợp nhất, đề xuất
+Save the map first, and choose a branch other than the one the map is on	Hãy lưu bản đồ trước, rồi chọn một nhánh khác với nhánh mà bản đồ đang ở
+Save the map first	Hãy lưu bản đồ trước
+Type a name in the field first	Hãy nhập tên vào ô trước
+Save the map first, and type the new branch's name in the field above	Hãy lưu bản đồ trước, rồi nhập tên nhánh mới vào ô phía trên
+The keys as in Help > Controls	Phím như trong Trợ giúp > Điều khiển
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Điều khiển riêng của openMapper: camera như đã chọn ở Camera, phím như trong Trợ giúp > Điều khiển
+Saved, but the scripts' loader could not be written:	Đã lưu, nhưng không ghi được trình nạp script:
+The scripts' loader could not be written:	Không ghi được trình nạp script:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Nhấp vào một thứ để sửa nó ở bên phải; Shift+nhấp để thêm, Shift+kéo trên mặt đất để chọn bằng khung
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Chọn loại đường, nhấp nơi đường bắt đầu và nơi nó đi tới; nhấp phải hoặc Esc để dừng
+Pick an object in the catalogue and click on the map to place it	Chọn một vật thể trong danh mục và nhấp lên bản đồ để đặt nó
+Choose on the left what to place, then click on the map	Chọn ở bên trái thứ cần đặt, rồi nhấp lên bản đồ
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Kéo trên mặt đất để tạo hình; cọ và kích thước của nó ở bảng bên trái
+Pick a ground texture on the left and drag on the ground to paint it	Chọn kết cấu mặt đất ở bên trái và kéo trên mặt đất để tô
+Click beside the map to add a tile; click a tile for its water and imagery	Nhấp bên cạnh bản đồ để thêm ô; nhấp vào một ô để chỉnh nước và ảnh của nó
+Snap a vertex of this object to another vertex	Đưa một đỉnh của đối tượng này sang một đỉnh khác
+Snap an edge of this object to another edge or road	Đưa một cạnh của đối tượng này sang một cạnh hoặc đường khác
+No groups yet: select things in the view, type a name above and keep them.	Chưa có nhóm: chọn các thứ trong khung nhìn, nhập tên ở trên và giữ lại.
+No lines yet: New line below makes one.	Chưa có tuyến: Tuyến mới ở dưới sẽ tạo một tuyến.
+No stops yet: Pick stops on the map, or Add stop… below.	Chưa có điểm dừng: Chọn điểm dừng trên bản đồ, hoặc Thêm điểm dừng… ở dưới.
+No routes yet: select a signal in the view, then New route for the selected signal.	Chưa có tuyến: chọn một tín hiệu trong khung nhìn, rồi Tuyến mới cho tín hiệu đã chọn.
+No versions yet: one is kept every time the map is saved.	Chưa có phiên bản: mỗi lần lưu bản đồ sẽ giữ lại một phiên bản.
 Click a tile first (Shift+click adds more)	Hãy nhấp một ô trước (Shift+nhấp để thêm)
 Export tiles as OBJ	Xuất các ô thành OBJ
 nothing there has a model to export	ở đó không có mô hình nào để xuất

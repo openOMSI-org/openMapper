@@ -3285,6 +3285,125 @@ Fork length	Comprimento da bifurcação
 From the road's end to where the branches start; auto: a taper of 1 in 4	Da extremidade da estrada até onde começam os ramos; auto: uma transição de 1 para 4
 Slip road of the chosen road type	Saída do tipo de estrada escolhido
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	A saída é do tipo escolhido na ferramenta Estradas (um ramal mais estreito de sentido único); desligado, do tipo da própria estrada
+History and branches…	Histórico e ramos…
+days ago	dias atrás
+(no message)	(sem mensagem)
+someone	alguém
+Changes made outside openMapper	Alterações feitas fora do openMapper
+The map when its history began	O mapa quando o histórico começou
+Could not keep the version in the map's history	Não foi possível guardar a versão no histórico do mapa
+History and branches	Histórico e ramos
+The map's history begins once it is saved into its own folder.	O histórico do mapa começa quando este é gravado na sua própria pasta.
+What this version is	O que é esta versão
+Keep a version	Guardar uma versão
+The map as saved, kept in its history with this message	O mapa como gravado, guardado no histórico com esta mensagem
+Version	Versão
+Open a proposal…	Abrir uma proposta…
+Branch:	Ramo:
+Switch to it	Mudar para ele
+The map's files become this branch's; the map is read again	Os ficheiros do mapa passam a ser os deste ramo; o mapa é lido de novo
+On branch	No ramo
+Could not switch	Não foi possível mudar
+Merge into the current one	Integrar no atual
+The map has unsaved changes: save it before switching or merging.	O mapa tem alterações por gravar: grave-o antes de mudar ou integrar.
+branch name	nome do ramo
+New branch	Novo ramo
+From the version selected (or the last one); the map stays on its branch	A partir da versão selecionada (ou da última); o mapa fica no seu ramo
+The branch chosen above gets this name	O ramo escolhido acima recebe este nome
+The branch goes; versions other branches lead to stay	O ramo é eliminado; as versões a que outros ramos conduzem ficam
+Send as a proposal…	Enviar como proposta…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	O que o ramo escolhido acima alterou, num só ficheiro para enviar (desde a versão selecionada, ou desde que saiu do ramo atual)
+No versions yet.	Ainda sem versões.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Clique numa versão para ver o que alterou; Ctrl+clique numa segunda para comparar as duas.
+Keep the message	Guardar a mensagem
+Edit the message	Editar a mensagem
+Restore this version	Repor esta versão
+The map as it was then, kept as a new version: nothing after it is lost	O mapa como era então, guardado como nova versão: nada do que veio depois se perde
+The map is back as it was in that version	O mapa voltou a ser como era nessa versão
+Could not restore	Não foi possível repor
+Open as a new branch	Abrir como novo ramo
+A new branch from this version (named in the field above), and the map switched to it	Um novo ramo a partir desta versão (com o nome do campo acima) e o mapa muda para ele
+Could not open it as a branch	Não foi possível abrir como ramo
+Compare with the map as saved	Comparar com o mapa gravado
+Mark the changes on the map	Marcar as alterações no mapa
+Nothing changed.	Nada mudou.
+added	adicionado
+removed	removido
+moved	movido
+changed	alterado
+tiles with ground changes	mosaicos com alterações no terreno
+terrain, painting or water	relevo, pintura ou água
+row of objects	fila de objetos
+Who changed it?	Quem alterou isto?
+not in the history	não está no histórico
+Added:	Adicionado:
+Last changed:	Última alteração:
+Nothing to merge: the current branch has it all	Nada para integrar: o ramo atual já tem tudo
+Could not merge	Não foi possível integrar
+Merge	Integrar
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Marcado: tirado do ramo integrado. Um conflito (alterado dos dois lados) mantém o seu, a não ser que escolha o deles.
+Conflicts:	Conflitos:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Os novos objetos e splines de ambos os lados receberam os mesmos IDCode; os deles recebem novos:
+Take all of theirs	Tomar tudo o deles
+Keep all of mine	Manter tudo o meu
+mine	meu
+theirs	deles
+The map has unsaved changes: save it before merging.	O mapa tem alterações por gravar: grave-o antes de integrar.
+Merged	Integrado
+The branch has no changes to send	O ramo não tem alterações para enviar
+openMapper proposal	Proposta do openMapper
+Send a proposal	Enviar uma proposta
+Proposal saved:	Proposta gravada:
+Could not save the proposal	Não foi possível gravar a proposta
+Open a proposal	Abrir uma proposta
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Este mapa nunca teve a versão em que a proposta se baseia: é comparado com as cópias que a proposta traz
+Proposal opened as branch	Proposta aberta como ramo
+Could not open the proposal	Não foi possível abrir a proposta
+the global settings and the tile list	as definições globais e a lista de mosaicos
+the map's description	a descrição do mapa
+a tile's painting	a pintura de um mosaico
+a tile's terrain	o relevo de um mosaico
+a tile's water	a água de um mosaico
+a tile's objects and splines	os objetos e splines de um mosaico
+a depot file	um ficheiro de depósito
+the traffic and AI	o tráfego e a IA
+a branch of this name is there already	já existe um ramo com este nome
+The map is on this branch: switch to another first	O mapa está neste ramo: mude primeiro para outro
+Changes before switching branch	Alterações antes de mudar de ramo
+Changes before restoring a version	Alterações antes de repor uma versão
+Restored the version	Versão reposta
+Changes before merging	Alterações antes de integrar
+No such version	Essa versão não existe
+a file of the proposal is damaged	um ficheiro da proposta está danificado
+The map has no history yet	O mapa ainda não tem histórico
+The version the proposal is against (as it had it)	A versão em que a proposta se baseia (como a tinha)
+Proposal	Proposta
+a file kept in the history is damaged	um ficheiro guardado no histórico está danificado
+Every version since the map's history began: File > History and branches	Todas as versões desde o início do histórico do mapa: Ficheiro > Histórico e ramos
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Os ficheiros que cada uma das últimas 10 gravações substituiu: repõe o mapa como estava antes de uma delas
+Every version the map was saved as: what changed, branches, merging, proposals	Todas as versões em que o mapa foi guardado: o que mudou, ramos, fusão, propostas
+Save the map first, and choose a branch other than the one the map is on	Guarde primeiro o mapa e escolha um ramo diferente daquele em que o mapa está
+Save the map first	Guarde primeiro o mapa
+Type a name in the field first	Escreva primeiro um nome no campo
+Save the map first, and type the new branch's name in the field above	Guarde primeiro o mapa e escreva o nome do novo ramo no campo acima
+The keys as in Help > Controls	As teclas como em Ajuda > Controlos
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Controlos próprios do openMapper: a câmara como escolhida em Câmara, as teclas como em Ajuda > Controlos
+Saved, but the scripts' loader could not be written:	Guardado, mas não foi possível escrever o carregador dos scripts:
+The scripts' loader could not be written:	Não foi possível escrever o carregador dos scripts:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Clique numa coisa para a alterar à direita; Shift+clique acrescenta mais, Shift+arrastar no terreno seleciona com um retângulo
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Escolha um tipo de estrada, clique onde começa e para onde vai; clique direito ou Esc termina
+Pick an object in the catalogue and click on the map to place it	Escolha um objeto no catálogo e clique no mapa para o colocar
+Choose on the left what to place, then click on the map	Escolha à esquerda o que colocar e clique no mapa
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Arraste sobre o terreno para lhe dar forma; o pincel e o tamanho estão no painel à esquerda
+Pick a ground texture on the left and drag on the ground to paint it	Escolha uma textura de terreno à esquerda e arraste sobre o terreno para a pintar
+Click beside the map to add a tile; click a tile for its water and imagery	Clique ao lado do mapa para acrescentar um mosaico; clique num mosaico para a água e as imagens
+Snap a vertex of this object to another vertex	Encaixe um vértice deste objeto em outro vértice
+Snap an edge of this object to another edge or road	Encaixe uma aresta deste objeto em outra aresta ou estrada
+No groups yet: select things in the view, type a name above and keep them.	Ainda não há grupos: selecione coisas na vista, escreva um nome acima e guarde-as.
+No lines yet: New line below makes one.	Ainda não há linhas: Nova linha, abaixo, cria uma.
+No stops yet: Pick stops on the map, or Add stop… below.	Ainda não há paragens: Escolher paragens no mapa, ou Adicionar paragem… abaixo.
+No routes yet: select a signal in the view, then New route for the selected signal.	Ainda não há rotas: selecione um sinal na vista e depois Nova rota para o sinal selecionado.
+No versions yet: one is kept every time the map is saved.	Ainda não há versões: guarda-se uma sempre que o mapa é guardado.
 Click a tile first (Shift+click adds more)	Clique primeiro num mosaico (Shift+clique adiciona mais)
 Export tiles as OBJ	Exportar mosaicos como OBJ
 nothing there has a model to export	não há ali nenhum modelo para exportar

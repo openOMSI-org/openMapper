@@ -317,7 +317,7 @@ impl TrolleyWindow {
                             ui.add(egui::DragValue::new(&mut c.feeder_ohm).range(0.0..=5.0).speed(0.005).max_decimals(3).suffix(" Ω")).on_hover_text(tr("The feeder's resistance: the voltage drops with the current", "Сопротивление фидера: напряжение падает с током"));
                             ui.add(egui::DragValue::new(&mut c.regen_kw).range(0.0..=2000.0).speed(1.0).suffix(" kW")).on_hover_text(tr("Power the feeder takes back from a braking bus", "Мощность, которую фидер принимает от тормозящего троллейбуса"));
                             ui.label(RichText::new(format!("{used} {}", tr("spans", "пролётов"))).small().color(pal().text_dim));
-                            if used == 0 && ui.small_button(icons::labelled(Icon::Delete, "")).clicked() {
+                            if used == 0 && icons::small(ui, Icon::Delete, tr("Delete", "Удалить")).clicked() {
                                 drop = Some(i);
                             }
                         });
@@ -440,7 +440,7 @@ impl TrolleyWindow {
                 for (p, text) in problems.iter().take(6) {
                     ui.horizontal(|ui| {
                         ui.label(RichText::new(text).small().color(pal().warn));
-                        if ui.small_button(icons::labelled(Icon::Search, "")).clicked() {
+                        if icons::small(ui, Icon::Search, tr("Show on the map", "Показать на карте")).clicked() {
                             actions.push(Action::LookAt(p.truncate()));
                         }
                     });
@@ -754,7 +754,7 @@ fn switch_editor(ui: &mut egui::Ui, s: &mut trolley::Switch) {
                                         }
                                     }
                                 });
-                                if ui.small_button(icons::labelled(Icon::Delete, "")).clicked() {
+                                if icons::small(ui, Icon::Delete, tr("Take out", "Убрать")).clicked() {
                                     drop = Some(i);
                                 }
                             });

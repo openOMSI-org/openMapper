@@ -73,7 +73,7 @@ impl SignalWindow {
             ui.separator();
             egui::ScrollArea::vertical().id_salt("routes").max_height(200.0).auto_shrink([false, true]).show(ui, |ui| {
                 if routes.is_empty() {
-                    ui.label(RichText::new(tr("No routes yet.", "Маршрутов пока нет.")).color(pal().text_dim));
+                    ui.label(RichText::new(tr("No routes yet: select a signal in the view, then New route for the selected signal.", "Маршрутов пока нет: выделите сигнал в окне вида, затем «Новый маршрут для выбранного сигнала».")).color(pal().text_dim));
                 }
                 for (i, r) in routes.iter().enumerate() {
                     let text = format!("{i}: {} · {} {}{}", name_of(ed, lib, r.signal.0), r.entries.len(), tr("pieces", "участков"), r.speed_limit.map(|v| format!(" · {v:.0} km/h")).unwrap_or_default());

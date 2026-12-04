@@ -7,6 +7,7 @@ use egui::{Color32, Pos2, Rect, RichText, Sense, Stroke, Vec2};
 use crate::doc::Document;
 use crate::editor::Editor;
 use crate::i18n::tr;
+use crate::ui::{small_button, check_line as check};
 use crate::icons::{self, Icon};
 use crate::install::Roots;
 use crate::traffic::catalogue::{Catalogue, Item};
@@ -45,21 +46,6 @@ pub struct TrafficUi {
 const QUIET: &[(f32, f32)] = &[(0.0, 0.1), (5.0, 0.1), (7.0, 0.8), (9.0, 0.6), (16.0, 0.8), (19.0, 0.5), (22.0, 0.2), (24.0, 0.1)];
 const TOWN: &[(f32, f32)] = &[(0.0, 0.1), (4.0, 0.05), (6.0, 1.0), (7.0, 1.5), (8.0, 1.0), (10.0, 0.6), (15.0, 0.7), (16.0, 1.2), (17.0, 1.5), (19.0, 0.6), (22.0, 0.3), (24.0, 0.1)];
 const FLAT: &[(f32, f32)] = &[(0.0, 1.0), (24.0, 1.0)];
-
-fn small_button(ui: &mut egui::Ui, icon: Icon, hint: &str) -> bool {
-    ui.add(egui::Button::new(icon.text(16.0)).frame(false).min_size(Vec2::new(20.0, 20.0))).on_hover_text(hint).clicked()
-}
-
-fn check(ui: &mut egui::Ui, on: bool, text: &str) -> bool {
-    let galley = egui::WidgetText::from(text).into_galley(ui, Some(egui::TextWrapMode::Extend), f32::INFINITY, egui::TextStyle::Button);
-    let size = Vec2::new(24.0 + galley.size().x, galley.size().y.max(20.0));
-    let (rect, resp) = ui.allocate_exact_size(size, Sense::click());
-    let vis = ui.style().interact(&resp);
-    let col = if on { pal().accent } else { vis.fg_stroke.color };
-    icons::paint(ui.painter(), if on { Icon::CheckOn } else { Icon::CheckOff }, egui::pos2(rect.left() + 9.0, rect.center().y), 20.0, col);
-    ui.painter().galley(egui::pos2(rect.left() + 24.0, rect.center().y - galley.size().y * 0.5), galley, vis.text_color());
-    resp.clicked()
-}
 
 fn hint(ui: &mut egui::Ui, text: &str) {
     ui.label(RichText::new(text).small().color(pal().text_dim));
@@ -122,7 +108,7 @@ impl TrafficUi {
             }
         }
         // (as it was before this frame's edits, for undo)
-        let doc = ed.doc.as_ref().unwrap();
+        let Some(doc) = ed.doc.as_ref() else { return };
         let before = (doc.global.traffic_density_road.clone(), doc.global.traffic_density_passenger.clone(), doc.traffic.clone(), doc.timetable.clone());
         let global_before = (doc.global.clone(), doc.order.clone());
         let mut open = self.open;
@@ -133,9 +119,13 @@ impl TrafficUi {
             .default_size([560.0, 620.0])
             .min_width(460.0)
             .resizable(true)
-            .show(ctx, |ui| self.contents(ui, ed.doc.as_mut().unwrap()));
+            .show(ctx, |ui| {
+                if let Some(doc) = ed.doc.as_mut() {
+                    self.contents(ui, doc);
+                }
+            });
         self.open = open;
-        let doc = ed.doc.as_mut().unwrap();
+        let Some(doc) = ed.doc.as_mut() else { return };
         let density = before.0 != doc.global.traffic_density_road || before.1 != doc.global.traffic_density_passenger;
         if density {
             doc.global_dirty = true;

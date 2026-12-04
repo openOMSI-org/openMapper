@@ -115,7 +115,7 @@ impl Gizmo {
                     let Some(tip) = view.screen(self.pivot + self.axis(i) * g * 1.12) else { continue };
                     let start = c + (tip - c) * 0.18;
                     // (an arrow seen end on is a dot: pick round its tip)
-                    let d = if (tip - c).length() < 14.0 { (p - tip).length() } else { segment_distance(p, start, tip) };
+                    let d = if (tip - c).length() < 14.0 { (p - tip).length() } else { crate::roads::dist_to_segment(p, start, tip) };
                     take(d, Part::Axis(i));
                     // the plane squares between the other two axes
                     let (a, b) = ((i + 1) % 3, (i + 2) % 3);
@@ -141,7 +141,7 @@ impl Gizmo {
                     .collect();
                     for w in pts.windows(2) {
                         if let (Some(a), Some(b)) = (w[0], w[1]) {
-                            take(segment_distance(p, a, b), Part::Ring(i));
+                            take(crate::roads::dist_to_segment(p, a, b), Part::Ring(i));
                         }
                     }
                 }
@@ -373,11 +373,6 @@ fn plane_hit(o: DVec3, d: DVec3, p: DVec3, n: DVec3) -> Option<DVec3> {
     (t > 0.0).then(|| o + d * t)
 }
 
-fn segment_distance(p: DVec2, a: DVec2, b: DVec2) -> f64 {
-    let ab = b - a;
-    let t = ((p - a).dot(ab) / ab.length_squared().max(1e-9)).clamp(0.0, 1.0);
-    (p - (a + ab * t)).length()
-}
 
 fn in_quad(p: DVec2, q: &[DVec2]) -> bool {
     let sign = |a: DVec2, b: DVec2| (b - a).perp_dot(p - a);

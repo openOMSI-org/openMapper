@@ -24,6 +24,8 @@ pub struct Groups {
     pub open: bool,
     name: String,
     list: Option<Vec<Entry>>,
+    /// The window was open in the last frame (opened now: the name is typed straight away).
+    shown: bool,
 }
 
 fn dir() -> PathBuf {
@@ -56,8 +58,10 @@ fn read_list() -> Vec<Entry> {
 impl Groups {
     pub fn window(&mut self, ctx: &egui::Context, ed: &mut Editor, lib: &Library) {
         if !self.open {
+            self.shown = false;
             return;
         }
+        let just_opened = !std::mem::replace(&mut self.shown, true);
         let entries = self.list.get_or_insert_with(read_list);
         let abs = |f: &str| lib.find(f).map(|a| a.abs_height).unwrap_or(false);
         let mut open = self.open;
@@ -67,7 +71,11 @@ impl Groups {
             ui.add_space(4.0);
             let n = ed.selection().len();
             ui.horizontal(|ui| {
-                ui.add(egui::TextEdit::singleline(&mut self.name).hint_text(tr("Name", "Название")).desired_width(170.0));
+                let field = ui.add(egui::TextEdit::singleline(&mut self.name).hint_text(tr("Name", "Название")).desired_width(170.0));
+                // (opened from the right-click menu with something selected: what is left is its name)
+                if just_opened && n > 0 {
+                    field.request_focus();
+                }
                 let can = n > 0 && !self.name.trim().is_empty() && ed.doc.is_some();
                 let r = ui.add_enabled(can, egui::Button::new(icons::labelled(Icon::Inventory, tr("Keep the selection", "Сохранить выделение"))));
                 if r.clicked() {
@@ -92,7 +100,7 @@ impl Groups {
             }
             ui.separator();
             if entries.is_empty() {
-                ui.label(RichText::new(tr("No groups yet.", "Групп пока нет.")).color(pal().text_dim));
+                ui.label(RichText::new(tr("No groups yet: select things in the view, type a name above and keep them.", "Групп пока нет: выделите что-нибудь в окне вида, введите имя выше и сохраните.")).color(pal().text_dim));
             }
             egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| {
                 for e in entries.iter() {

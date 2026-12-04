@@ -14,7 +14,8 @@ pub fn openomsi_data_dir() -> PathBuf {
     home().join(".openomsi")
 }
 
-fn home() -> PathBuf {
+/// The user's home folder (HOME, or USERPROFILE on Windows).
+pub(crate) fn home() -> PathBuf {
     std::env::var_os("HOME")
         .or_else(|| std::env::var_os("USERPROFILE"))
         .map(PathBuf::from)
@@ -49,9 +50,6 @@ pub struct Prefs {
     /// Maps opened lately, newest first (global.cfg paths).
     #[serde(default)]
     pub recent: Vec<String>,
-    /// Show the welcome hints.
-    #[serde(default)]
-    pub hints_seen: bool,
     /// The Getting started guide does not open by itself for a new map.
     #[serde(default)]
     pub guide_off: bool,
@@ -95,7 +93,7 @@ pub struct Prefs {
     /// How many tiles one window of streaming holds (0: 100).
     #[serde(default)]
     pub stream_tiles: u32,
-    /// How fast and sensitive the camera is (View > Controls).
+    /// How fast and sensitive the camera is (Help > Controls).
     #[serde(default)]
     pub cam_tune: crate::camera::Tuning,
     /// The graphics API: "" (the best the system has), "dx12", "vulkan", "metal" or "gl"

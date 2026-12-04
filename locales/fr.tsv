@@ -3283,6 +3283,125 @@ Fork length	Longueur de la bifurcation
 From the road's end to where the branches start; auto: a taper of 1 in 4	De l'extrémité de la route au début des branches ; auto : une transition de 1 pour 4
 Slip road of the chosen road type	Bretelle du type de route choisi
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	La bretelle est du type choisi dans l'outil Routes (une rampe plus étroite à sens unique) ; désactivé, du type de la route
+History and branches…	Historique et branches…
+days ago	jours plus tôt
+(no message)	(sans description)
+someone	quelqu'un
+Changes made outside openMapper	Modifications faites hors d'openMapper
+The map when its history began	La carte au début de son historique
+Could not keep the version in the map's history	Impossible de conserver la version dans l'historique de la carte
+History and branches	Historique et branches
+The map's history begins once it is saved into its own folder.	L'historique de la carte commence dès qu'elle est enregistrée dans son propre dossier.
+What this version is	Ce qu'est cette version
+Keep a version	Conserver une version
+The map as saved, kept in its history with this message	La carte telle qu'enregistrée, gardée dans son historique avec cette description
+Version	Version
+Open a proposal…	Ouvrir une proposition…
+Branch:	Branche :
+Switch to it	Y passer
+The map's files become this branch's; the map is read again	Les fichiers de la carte deviennent ceux de cette branche ; la carte est relue
+On branch	Sur la branche
+Could not switch	Changement impossible
+Merge into the current one	Fusionner dans la branche actuelle
+The map has unsaved changes: save it before switching or merging.	La carte a des modifications non enregistrées : enregistrez-la avant de changer de branche ou de fusionner.
+branch name	nom de la branche
+New branch	Nouvelle branche
+From the version selected (or the last one); the map stays on its branch	À partir de la version sélectionnée (ou de la dernière) ; la carte reste sur sa branche
+The branch chosen above gets this name	La branche choisie ci-dessus reçoit ce nom
+The branch goes; versions other branches lead to stay	La branche est supprimée ; les versions vers lesquelles mènent d'autres branches restent
+Send as a proposal…	Envoyer comme proposition…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Ce qu'a modifié la branche choisie ci-dessus, en un seul fichier à envoyer (depuis la version sélectionnée, ou depuis son départ de la branche actuelle)
+No versions yet.	Pas encore de versions.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Cliquez sur une version pour voir ses modifications ; Ctrl+clic sur une seconde pour comparer les deux.
+Keep the message	Conserver la description
+Edit the message	Modifier la description
+Restore this version	Restaurer cette version
+The map as it was then, kept as a new version: nothing after it is lost	La carte telle qu'elle était alors, conservée comme nouvelle version : rien de ce qui suit n'est perdu
+The map is back as it was in that version	La carte est revenue à l'état de cette version
+Could not restore	Restauration impossible
+Open as a new branch	Ouvrir comme nouvelle branche
+A new branch from this version (named in the field above), and the map switched to it	Une nouvelle branche à partir de cette version (nommée dans le champ ci-dessus), et la carte y passe
+Could not open it as a branch	Impossible de l'ouvrir comme branche
+Compare with the map as saved	Comparer avec la carte enregistrée
+Mark the changes on the map	Marquer les modifications sur la carte
+Nothing changed.	Rien n'a changé.
+added	ajouté
+removed	supprimé
+moved	déplacé
+changed	modifié
+tiles with ground changes	tuiles dont le sol a changé
+terrain, painting or water	relief, peinture ou eau
+row of objects	rangée d'objets
+Who changed it?	Qui l'a modifié ?
+not in the history	absent de l'historique
+Added:	Ajouté :
+Last changed:	Dernière modification :
+Nothing to merge: the current branch has it all	Rien à fusionner : la branche actuelle a déjà tout
+Could not merge	Fusion impossible
+Merge	Fusionner
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Coché : repris de la branche fusionnée. Un conflit (modifié des deux côtés) garde le vôtre, sauf si vous choisissez l'autre.
+Conflicts:	Conflits :
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Les nouveaux objets et splines des deux côtés ont reçu les mêmes IDCode ; ceux de l'autre côté en reçoivent de nouveaux :
+Take all of theirs	Tout prendre de l'autre
+Keep all of mine	Tout garder du mien
+mine	le mien
+theirs	l'autre
+The map has unsaved changes: save it before merging.	La carte a des modifications non enregistrées : enregistrez-la avant de fusionner.
+Merged	Fusionné
+The branch has no changes to send	La branche n'a aucune modification à envoyer
+openMapper proposal	Proposition openMapper
+Send a proposal	Envoyer une proposition
+Proposal saved:	Proposition enregistrée :
+Could not save the proposal	Impossible d'enregistrer la proposition
+Open a proposal	Ouvrir une proposition
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Cette carte n'a jamais eu la version visée par la proposition : la comparaison se fait avec les copies fournies par la proposition
+Proposal opened as branch	Proposition ouverte comme branche
+Could not open the proposal	Impossible d'ouvrir la proposition
+the global settings and the tile list	les réglages généraux et la liste des tuiles
+the map's description	la description de la carte
+a tile's painting	la peinture d'une tuile
+a tile's terrain	le relief d'une tuile
+a tile's water	l'eau d'une tuile
+a tile's objects and splines	les objets et splines d'une tuile
+a depot file	un fichier de dépôt
+the traffic and AI	le trafic et l'IA
+a branch of this name is there already	une branche de ce nom existe déjà
+The map is on this branch: switch to another first	La carte est sur cette branche : passez d'abord à une autre
+Changes before switching branch	Modifications avant le changement de branche
+Changes before restoring a version	Modifications avant la restauration d'une version
+Restored the version	Version restaurée
+Changes before merging	Modifications avant la fusion
+No such version	Version inexistante
+a file of the proposal is damaged	un fichier de la proposition est endommagé
+The map has no history yet	La carte n'a pas encore d'historique
+The version the proposal is against (as it had it)	La version visée par la proposition (telle qu'elle l'avait)
+Proposal	Proposition
+a file kept in the history is damaged	un fichier conservé dans l'historique est endommagé
+Every version since the map's history began: File > History and branches	Toutes les versions depuis le début de l'historique de la carte : Fichier > Historique et branches
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Les fichiers remplacés par chacun des 10 derniers enregistrements : remet la carte comme elle était avant l'un d'eux
+Every version the map was saved as: what changed, branches, merging, proposals	Toutes les versions sous lesquelles la carte a été enregistrée : ce qui a changé, branches, fusion, propositions
+Save the map first, and choose a branch other than the one the map is on	Enregistrez d'abord la carte et choisissez une branche autre que celle où se trouve la carte
+Save the map first	Enregistrez d'abord la carte
+Type a name in the field first	Saisissez d'abord un nom dans le champ
+Save the map first, and type the new branch's name in the field above	Enregistrez d'abord la carte et saisissez le nom de la nouvelle branche dans le champ ci-dessus
+The keys as in Help > Controls	Les touches comme dans Aide > Commandes
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Commandes propres à openMapper : la caméra telle que choisie dans Caméra, les touches comme dans Aide > Commandes
+Saved, but the scripts' loader could not be written:	Enregistré, mais le chargeur des scripts n'a pas pu être écrit :
+The scripts' loader could not be written:	Le chargeur des scripts n'a pas pu être écrit :
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Cliquez sur un élément pour le modifier à droite ; Maj+clic en ajoute, Maj+glisser sur le sol sélectionne par un cadre
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Choisissez un type de route, cliquez où elle commence et où elle va ; clic droit ou Échap pour finir
+Pick an object in the catalogue and click on the map to place it	Choisissez un objet dans le catalogue et cliquez sur la carte pour le poser
+Choose on the left what to place, then click on the map	Choisissez à gauche ce qu'il faut poser, puis cliquez sur la carte
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Faites glisser sur le sol pour le modeler ; le pinceau et sa taille sont dans le panneau de gauche
+Pick a ground texture on the left and drag on the ground to paint it	Choisissez une texture de sol à gauche et faites glisser sur le sol pour la peindre
+Click beside the map to add a tile; click a tile for its water and imagery	Cliquez à côté de la carte pour ajouter une tuile ; cliquez sur une tuile pour son eau et son imagerie
+Snap a vertex of this object to another vertex	Aligner un sommet de cet objet sur un autre sommet
+Snap an edge of this object to another edge or road	Aligner un bord de cet objet sur un autre bord ou une autre route
+No groups yet: select things in the view, type a name above and keep them.	Pas encore de groupe : sélectionnez des éléments dans la vue, tapez un nom ci-dessus et gardez-les.
+No lines yet: New line below makes one.	Pas encore de ligne : Nouvelle ligne, ci-dessous, en crée une.
+No stops yet: Pick stops on the map, or Add stop… below.	Pas encore d'arrêt : Choisir sur la carte, ou Ajouter un arrêt… ci-dessous.
+No routes yet: select a signal in the view, then New route for the selected signal.	Pas encore d'itinéraire : sélectionnez un signal dans la vue, puis Nouvel itinéraire pour le signal sélectionné.
+No versions yet: one is kept every time the map is saved.	Pas encore de version : une est gardée à chaque enregistrement de la carte.
 Click a tile first (Shift+click adds more)	Cliquez d'abord sur une tuile (Maj+clic en ajoute)
 Export tiles as OBJ	Exporter les tuiles en OBJ
 nothing there has a model to export	rien ici n'a de modèle à exporter

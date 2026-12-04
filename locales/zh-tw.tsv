@@ -3281,6 +3281,125 @@ Fork length	分岔長度
 From the road's end to where the branches start; auto: a taper of 1 in 4	從道路端點到分支起點；自動：1 比 4 的漸變段
 Slip road of the chosen road type	出口匝道使用所選道路類型
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	出口匝道會使用道路工具中所選的類型（較窄的單向匝道）；關閉時與原道路相同
+History and branches…	歷史與分支…
+days ago	天前
+(no message)	（無說明）
+someone	某人
+Changes made outside openMapper	在 openMapper 之外所做的變更
+The map when its history began	歷史開始時的地圖
+Could not keep the version in the map's history	無法將此版本儲存到地圖的歷史中
+History and branches	歷史與分支
+The map's history begins once it is saved into its own folder.	地圖存入自己的資料夾後，歷史才會開始。
+What this version is	這個版本是什麼
+Keep a version	保留一個版本
+The map as saved, kept in its history with this message	已儲存的地圖會連同此說明保留在歷史中
+Version	版本
+Open a proposal…	開啟提案…
+Branch:	分支：
+Switch to it	切換到該分支
+The map's files become this branch's; the map is read again	地圖的檔案會變成此分支的檔案；地圖會重新讀取
+On branch	目前分支
+Could not switch	無法切換
+Merge into the current one	合併到目前分支
+The map has unsaved changes: save it before switching or merging.	地圖有未儲存的變更：切換或合併前請先儲存。
+branch name	分支名稱
+New branch	新分支
+From the version selected (or the last one); the map stays on its branch	從所選版本（或最新版本）建立；地圖仍留在原分支
+The branch chosen above gets this name	上方所選的分支會使用此名稱
+The branch goes; versions other branches lead to stay	刪除分支；其他分支所指向的版本會保留
+Send as a proposal…	以提案傳送…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	上方所選分支所做的變更，整理成一個可傳送的檔案（自所選版本起，或自它離開目前分支起）
+No versions yet.	尚無版本。
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	點選版本可查看其變更；按住 Ctrl 點選第二個版本可比較兩者。
+Keep the message	保留說明
+Edit the message	編輯說明
+Restore this version	還原此版本
+The map as it was then, kept as a new version: nothing after it is lost	當時的地圖會成為新版本保留：之後的內容都不會遺失
+The map is back as it was in that version	地圖已回到該版本的樣子
+Could not restore	無法還原
+Open as a new branch	開啟為新分支
+A new branch from this version (named in the field above), and the map switched to it	從此版本建立新分支（名稱在上方欄位），並將地圖切換過去
+Could not open it as a branch	無法開啟為分支
+Compare with the map as saved	與已儲存的地圖比較
+Mark the changes on the map	在地圖上標示變更
+Nothing changed.	沒有任何變更。
+added	新增
+removed	移除
+moved	移動
+changed	變更
+tiles with ground changes	地面有變更的圖塊
+terrain, painting or water	地形、繪製或水體
+row of objects	一排物件
+Who changed it?	誰改過它？
+not in the history	不在歷史中
+Added:	新增：
+Last changed:	最近變更：
+Nothing to merge: the current branch has it all	沒有可合併的內容：目前分支已包含全部
+Could not merge	無法合併
+Merge	合併
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	已勾選：取自被合併的分支。衝突（兩邊都有變更）會保留你的版本，除非選擇對方的。
+Conflicts:	衝突：
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	兩邊的新物件與 Spline 取得了相同的 IDCode；對方的會取得新的：
+Take all of theirs	全部採用對方的
+Keep all of mine	全部保留我的
+mine	我的
+theirs	對方的
+The map has unsaved changes: save it before merging.	地圖有未儲存的變更：合併前請先儲存。
+Merged	已合併
+The branch has no changes to send	此分支沒有可傳送的變更
+openMapper proposal	openMapper 提案
+Send a proposal	傳送提案
+Proposal saved:	提案已儲存：
+Could not save the proposal	無法儲存提案
+Open a proposal	開啟提案
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	此地圖從未有過提案所依據的版本：將與提案附帶的副本比較
+Proposal opened as branch	提案已開啟為分支
+Could not open the proposal	無法開啟提案
+the global settings and the tile list	全域設定與圖塊清單
+the map's description	地圖的說明
+a tile's painting	圖塊的繪製
+a tile's terrain	圖塊的地形
+a tile's water	圖塊的水體
+a tile's objects and splines	圖塊的物件與 Spline
+a depot file	車廠檔案
+the traffic and AI	交通與 AI
+a branch of this name is there already	已有同名的分支
+The map is on this branch: switch to another first	地圖目前在此分支：請先切換到其他分支
+Changes before switching branch	切換分支前的變更
+Changes before restoring a version	還原版本前的變更
+Restored the version	已還原版本
+Changes before merging	合併前的變更
+No such version	沒有這個版本
+a file of the proposal is damaged	提案的某個檔案已損毀
+The map has no history yet	地圖尚無歷史
+The version the proposal is against (as it had it)	提案所依據的版本（以對方所持有的為準）
+Proposal	提案
+a file kept in the history is damaged	歷史記錄中保存的檔案已損壞
+Every version since the map's history began: File > History and branches	地圖歷史開始以來的每個版本：檔案 > 歷史與分支
+The files each of the last 10 saves replaced: put the map back as it was before one of them	最近 10 次儲存各自取代的檔案：將地圖還原到其中某一次之前的樣子
+Every version the map was saved as: what changed, branches, merging, proposals	地圖曾儲存成的每個版本：變更內容、分支、合併、提案
+Save the map first, and choose a branch other than the one the map is on	請先儲存地圖，並選擇地圖目前所在分支以外的分支
+Save the map first	請先儲存地圖
+Type a name in the field first	請先在欄位中輸入名稱
+Save the map first, and type the new branch's name in the field above	請先儲存地圖，並在上方欄位輸入新分支的名稱
+The keys as in Help > Controls	按鍵依 說明 > 操作方式
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper 自己的操作方式：攝影機依「攝影機」中的選擇，按鍵依 說明 > 操作方式
+Saved, but the scripts' loader could not be written:	已儲存，但無法寫入腳本的載入器：
+The scripts' loader could not be written:	無法寫入腳本的載入器：
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	點擊物件即可在右側修改；Shift+點擊加選，在地面上 Shift+拖動以框選
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	選擇道路類型，點擊道路的起點與去向；按右鍵或 Esc 結束
+Pick an object in the catalogue and click on the map to place it	在目錄中選擇物件，再點擊地圖放置
+Choose on the left what to place, then click on the map	在左側選擇要放置的內容，再點擊地圖
+Drag on the ground to shape it; the brush and its size are in the panel on the left	在地面上拖動以塑形；筆刷與大小在左側面板
+Pick a ground texture on the left and drag on the ground to paint it	在左側選擇地面材質，在地面上拖動以繪製
+Click beside the map to add a tile; click a tile for its water and imagery	點擊地圖旁邊以新增圖塊；點擊圖塊以設定水面與影像
+Snap a vertex of this object to another vertex	將此物件的頂點吸附至另一頂點
+Snap an edge of this object to another edge or road	將此物件的邊緣吸附至另一邊緣或道路
+No groups yet: select things in the view, type a name above and keep them.	尚未有群組：在視圖中選取物件，在上方輸入名稱並保存。
+No lines yet: New line below makes one.	尚未有路線：下方的「新增路線」可建立。
+No stops yet: Pick stops on the map, or Add stop… below.	尚未有站牌：「在地圖上選取」，或下方的「新增站牌…」。
+No routes yet: select a signal in the view, then New route for the selected signal.	尚未有路徑：在視圖中選取號誌，再按「為選取的號誌建立新路徑」。
+No versions yet: one is kept every time the map is saved.	尚未有版本：每次儲存地圖都會保留一個版本。
 Click a tile first (Shift+click adds more)	請先點選一個圖塊（按住 Shift 再點可多選）
 Export tiles as OBJ	將圖塊匯出為 OBJ
 nothing there has a model to export	這裡沒有可匯出的模型

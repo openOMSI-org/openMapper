@@ -109,6 +109,9 @@ mod ui;
 mod markdown;
 mod mcp;
 mod updater;
+mod vcs;
+#[cfg(test)]
+mod golden;
 mod ui_assets;
 mod ui_crossing;
 mod ui_cjunction;
@@ -151,6 +154,7 @@ mod ui_newmap;
 mod trace;
 mod ui_timetable;
 mod ui_trace;
+mod ui_vcs;
 mod ui_traffic;
 
 /// A program without a console of its own (Windows' GUI subsystem) writes its log and the

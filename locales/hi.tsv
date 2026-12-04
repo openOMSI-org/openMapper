@@ -3285,6 +3285,125 @@ Fork length	कांटे की लंबाई
 From the road's end to where the branches start; auto: a taper of 1 in 4	सड़क के सिरे से शाखाओं की शुरुआत तक; ऑटो: 1 में 4 का ढलान
 Slip road of the chosen road type	चुने गए सड़क प्रकार का निकास
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	निकास सड़कें टूल में चुने गए प्रकार का होगा (संकरा एकतरफ़ा रैंप); बंद: सड़क के अपने प्रकार का
+History and branches…	इतिहास और ब्रांच…
+days ago	दिन पहले
+(no message)	(कोई विवरण नहीं)
+someone	कोई
+Changes made outside openMapper	openMapper के बाहर किए गए बदलाव
+The map when its history began	इतिहास शुरू होने के समय का मैप
+Could not keep the version in the map's history	संस्करण को मैप के इतिहास में नहीं रखा जा सका
+History and branches	इतिहास और ब्रांच
+The map's history begins once it is saved into its own folder.	मैप का इतिहास तब शुरू होता है जब उसे उसके अपने फ़ोल्डर में सेव किया जाता है।
+What this version is	यह संस्करण क्या है
+Keep a version	संस्करण रखें
+The map as saved, kept in its history with this message	सेव किया हुआ मैप, इस विवरण के साथ उसके इतिहास में रखा जाता है
+Version	संस्करण
+Open a proposal…	प्रस्ताव खोलें…
+Branch:	ब्रांच:
+Switch to it	उस पर जाएँ
+The map's files become this branch's; the map is read again	मैप की फ़ाइलें इस ब्रांच की फ़ाइलें बन जाती हैं; मैप दोबारा पढ़ा जाता है
+On branch	ब्रांच पर
+Could not switch	बदल नहीं सके
+Merge into the current one	मौजूदा में मिलाएँ
+The map has unsaved changes: save it before switching or merging.	मैप में बिना सेव किए बदलाव हैं: बदलने या मिलाने से पहले उसे सेव करें।
+branch name	ब्रांच का नाम
+New branch	नई ब्रांच
+From the version selected (or the last one); the map stays on its branch	चुने हुए संस्करण से (या आख़िरी से); मैप अपनी ब्रांच पर ही रहता है
+The branch chosen above gets this name	ऊपर चुनी गई ब्रांच को यह नाम मिलता है
+The branch goes; versions other branches lead to stay	ब्रांच हट जाती है; जिन संस्करणों तक दूसरी ब्रांच पहुँचती हैं, वे रहते हैं
+Send as a proposal…	प्रस्ताव के रूप में भेजें…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	ऊपर चुनी गई ब्रांच ने क्या बदला, भेजने के लिए एक फ़ाइल में (चुने हुए संस्करण से, या मौजूदा ब्रांच से अलग होने के बाद से)
+No versions yet.	अभी कोई संस्करण नहीं।
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	किसी संस्करण पर क्लिक करके देखें कि उसने क्या बदला; दो की तुलना के लिए दूसरे पर Ctrl+क्लिक करें।
+Keep the message	विवरण रखें
+Edit the message	विवरण संपादित करें
+Restore this version	यह संस्करण बहाल करें
+The map as it was then, kept as a new version: nothing after it is lost	मैप जैसा तब था, नए संस्करण के रूप में रखा जाता है: इसके बाद का कुछ नहीं खोता
+The map is back as it was in that version	मैप उस संस्करण जैसा वापस आ गया है
+Could not restore	बहाल नहीं हो सका
+Open as a new branch	नई ब्रांच के रूप में खोलें
+A new branch from this version (named in the field above), and the map switched to it	इस संस्करण से एक नई ब्रांच (नाम ऊपर के खाने में), और मैप उस पर चला जाता है
+Could not open it as a branch	ब्रांच के रूप में नहीं खोल सके
+Compare with the map as saved	सेव किए हुए मैप से तुलना करें
+Mark the changes on the map	मैप पर बदलाव चिह्नित करें
+Nothing changed.	कुछ नहीं बदला।
+added	जोड़ा गया
+removed	हटाया गया
+moved	खिसकाया गया
+changed	बदला गया
+tiles with ground changes	ज़मीन बदली हुई टाइलें
+terrain, painting or water	भूभाग, रंगाई या पानी
+row of objects	वस्तुओं की क़तार
+Who changed it?	इसे किसने बदला?
+not in the history	इतिहास में नहीं है
+Added:	जोड़ा गया:
+Last changed:	आख़िरी बदलाव:
+Nothing to merge: the current branch has it all	मिलाने को कुछ नहीं: मौजूदा ब्रांच में सब कुछ पहले से है
+Could not merge	मिला नहीं सके
+Merge	मिलाएँ
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	चुना हुआ: मिलाई जा रही ब्रांच से लिया जाता है। टकराव (दोनों तरफ़ बदला) में आपका ही रहता है, जब तक आप उनका न चुनें।
+Conflicts:	टकराव:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	दोनों तरफ़ की नई वस्तुओं और स्प्लाइनों को एक ही IDCode मिले; उनकी वस्तुओं को नए मिलेंगे:
+Take all of theirs	सब कुछ उनका लें
+Keep all of mine	सब कुछ मेरा रखें
+mine	मेरा
+theirs	उनका
+The map has unsaved changes: save it before merging.	मैप में बिना सेव किए बदलाव हैं: मिलाने से पहले उसे सेव करें।
+Merged	मिला दिया गया
+The branch has no changes to send	ब्रांच में भेजने लायक कोई बदलाव नहीं
+openMapper proposal	openMapper प्रस्ताव
+Send a proposal	प्रस्ताव भेजें
+Proposal saved:	प्रस्ताव सेव हुआ:
+Could not save the proposal	प्रस्ताव सेव नहीं हो सका
+Open a proposal	प्रस्ताव खोलें
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	इस मैप में वह संस्करण कभी था ही नहीं जिस पर प्रस्ताव बना: तुलना प्रस्ताव के साथ आई प्रतियों से होती है
+Proposal opened as branch	प्रस्ताव ब्रांच के रूप में खुला
+Could not open the proposal	प्रस्ताव खोल नहीं सके
+the global settings and the tile list	सामान्य सेटिंग और टाइल सूची
+the map's description	मैप का विवरण
+a tile's painting	टाइल की रंगाई
+a tile's terrain	टाइल का भूभाग
+a tile's water	टाइल का पानी
+a tile's objects and splines	टाइल की वस्तुएँ और स्प्लाइन
+a depot file	डिपो की फ़ाइल
+the traffic and AI	ट्रैफ़िक और AI
+a branch of this name is there already	इस नाम की ब्रांच पहले से है
+The map is on this branch: switch to another first	मैप इसी ब्रांच पर है: पहले किसी दूसरी पर जाएँ
+Changes before switching branch	ब्रांच बदलने से पहले के बदलाव
+Changes before restoring a version	संस्करण बहाल करने से पहले के बदलाव
+Restored the version	संस्करण बहाल किया
+Changes before merging	मिलाने से पहले के बदलाव
+No such version	ऐसा कोई संस्करण नहीं
+a file of the proposal is damaged	प्रस्ताव की एक फ़ाइल ख़राब है
+The map has no history yet	मैप का अभी कोई इतिहास नहीं
+The version the proposal is against (as it had it)	वह संस्करण जिस पर प्रस्ताव बना है (जैसा उसके पास था)
+Proposal	प्रस्ताव
+a file kept in the history is damaged	इतिहास में रखी एक फ़ाइल क्षतिग्रस्त है
+Every version since the map's history began: File > History and branches	मानचित्र के इतिहास की शुरुआत से अब तक के सभी संस्करण: फ़ाइल > इतिहास और ब्रांच
+The files each of the last 10 saves replaced: put the map back as it was before one of them	पिछले 10 सेव में से हर एक ने जिन फ़ाइलों को बदला: मानचित्र को उनमें से किसी एक से पहले की स्थिति में वापस लाएँ
+Every version the map was saved as: what changed, branches, merging, proposals	मानचित्र जिन-जिन संस्करणों के रूप में सेव हुआ: क्या बदला, ब्रांच, मर्ज, प्रस्ताव
+Save the map first, and choose a branch other than the one the map is on	पहले मानचित्र सेव करें, और ऐसी ब्रांच चुनें जो मानचित्र की मौजूदा ब्रांच से अलग हो
+Save the map first	पहले मानचित्र सेव करें
+Type a name in the field first	पहले फ़ील्ड में नाम लिखें
+Save the map first, and type the new branch's name in the field above	पहले मानचित्र सेव करें, और ऊपर के फ़ील्ड में नई ब्रांच का नाम लिखें
+The keys as in Help > Controls	कुंजियाँ जैसी मदद > नियंत्रण में
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper का अपना नियंत्रण: कैमरा जैसा कैमरा में चुना गया, कुंजियाँ जैसी मदद > नियंत्रण में
+Saved, but the scripts' loader could not be written:	सहेजा गया, पर स्क्रिप्टों का लोडर नहीं लिखा जा सका:
+The scripts' loader could not be written:	स्क्रिप्टों का लोडर नहीं लिखा जा सका:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	किसी चीज़ पर क्लिक करें और उसे दाईं ओर बदलें; Shift+क्लिक और जोड़ता है, ज़मीन पर Shift+खींचना एक आयत से चुनता है
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	सड़क का प्रकार चुनें, सड़क जहाँ शुरू होती है और जहाँ जाती है वहाँ क्लिक करें; दायाँ क्लिक या Esc रोकता है
+Pick an object in the catalogue and click on the map to place it	कैटलॉग में कोई वस्तु चुनें और उसे रखने के लिए मानचित्र पर क्लिक करें
+Choose on the left what to place, then click on the map	बाईं ओर चुनें क्या रखना है, फिर मानचित्र पर क्लिक करें
+Drag on the ground to shape it; the brush and its size are in the panel on the left	ज़मीन को आकार देने के लिए उस पर खींचें; ब्रश और उसका आकार बाईं ओर के पैनल में हैं
+Pick a ground texture on the left and drag on the ground to paint it	बाईं ओर ज़मीन की बनावट चुनें और उसे रंगने के लिए ज़मीन पर खींचें
+Click beside the map to add a tile; click a tile for its water and imagery	टाइल जोड़ने के लिए मानचित्र के पास क्लिक करें; उसके पानी और चित्रों के लिए टाइल पर क्लिक करें
+Snap a vertex of this object to another vertex	इस ऑब्जेक्ट के एक शीर्ष को दूसरे शीर्ष पर स्नैप करें
+Snap an edge of this object to another edge or road	इस वस्तु के एक किनारे को दूसरे किनारे या सड़क पर स्नैप करें
+No groups yet: select things in the view, type a name above and keep them.	अभी कोई समूह नहीं: दृश्य में चीज़ें चुनें, ऊपर नाम लिखें और उन्हें रखें।
+No lines yet: New line below makes one.	अभी कोई लाइन नहीं: नीचे «नई लाइन» एक बनाता है।
+No stops yet: Pick stops on the map, or Add stop… below.	अभी कोई स्टॉप नहीं: «मैप पर चुनें», या नीचे «स्टॉप जोड़ें…»।
+No routes yet: select a signal in the view, then New route for the selected signal.	अभी कोई रूट नहीं: दृश्य में एक सिग्नल चुनें, फिर «चुने सिग्नल के लिए नया रूट»।
+No versions yet: one is kept every time the map is saved.	अभी कोई संस्करण नहीं: हर बार मानचित्र सहेजने पर एक रखा जाता है।
 Click a tile first (Shift+click adds more)	पहले एक टाइल पर क्लिक करें (Shift+क्लिक और जोड़ता है)
 Export tiles as OBJ	टाइलें OBJ के रूप में एक्सपोर्ट करें
 nothing there has a model to export	वहाँ एक्सपोर्ट करने के लिए कोई मॉडल नहीं है

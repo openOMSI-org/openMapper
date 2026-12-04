@@ -174,6 +174,7 @@ pub enum Cmd {
     SelectAll,
     Find,
     Commands,
+    Settings,
     ToolSelect,
     ToolRoads,
     ToolObjects,
@@ -222,7 +223,7 @@ use Cmd::*;
 pub const ALL: &[Cmd] = &[
     Forward, Back, Left, Right, TurnLeft, TurnRight, LookDown, View2d, Focus, TileGrid, Overview, Assets, Lines, Traffic, Imagery, ToolSelect, ToolRoads, ToolObjects, ToolLogic,
     ToolTerrain, ToolPaint, ToolTiles, NewObject, XformMove, XformRotate, XformScale, SnapVertex, SnapEdge, EditMesh, JoinObjects, Rotate, Ruler, Knife, CompleteTo, BuildRoad, Confirm, BrushSmaller, BrushLarger, Delete, Group, Ungroup, Copy, Cut, Paste, Duplicate, SelectAll, Undo,
-    Redo, Save, Find, Commands, TestDrive, Picture, Polygon, PolygonClick, NextPiece, PrevPiece,
+    Redo, Save, Find, Commands, Settings, TestDrive, Picture, Polygon, PolygonClick, NextPiece, PrevPiece,
 ];
 
 impl Cmd {
@@ -245,6 +246,7 @@ impl Cmd {
             SelectAll => "select_all",
             Find => "find",
             Commands => "commands",
+            Settings => "settings",
             ToolSelect => "tool_select",
             ToolRoads => "tool_roads",
             ToolObjects => "tool_objects",
@@ -307,6 +309,7 @@ impl Cmd {
             SelectAll => tr("Select all", "Выбрать всё"),
             Find => tr("Find in the map", "Поиск по карте"),
             Commands => tr("Search for a command", "Поиск команды"),
+            Settings => tr("Settings…", "Настройки…"),
             ToolSelect => tr("Tool: Select", "Инструмент: Выбор"),
             ToolRoads => tr("Tool: Roads", "Инструмент: Дороги"),
             ToolObjects => tr("Tool: Objects", "Инструмент: Объекты"),
@@ -369,6 +372,7 @@ impl Cmd {
             SelectAll => Chord::ctrl(KeyCode::KeyA),
             Find => Chord::ctrl(KeyCode::KeyF),
             Commands => Chord::ctrl(KeyCode::KeyK),
+            Settings => Chord::ctrl(KeyCode::Comma),
             ToolSelect => Chord::key(KeyCode::Digit1),
             ToolRoads => Chord::key(KeyCode::Digit2),
             ToolObjects => Chord::key(KeyCode::Digit3),
@@ -550,6 +554,14 @@ mod tests {
                 assert_eq!(Chord::parse(&k.text()), Some(*k), "{} in {:?}", c.id(), preset);
                 assert_eq!(map.0.iter().filter(|(_, o)| *o == Some(*k)).count(), 1, "{} shares its key in {:?}", c.id(), preset);
             }
+        }
+    }
+
+    #[test]
+    fn settings_open_on_ctrl_comma_in_every_set() {
+        // (the menus showed Ctrl+, and nothing was on it)
+        for preset in Preset::ALL {
+            assert_eq!(Keymap::of(&BTreeMap::new(), preset).find(KeyCode::Comma, true, false), Some(Cmd::Settings), "{preset:?}");
         }
     }
 

@@ -3285,6 +3285,125 @@ Fork length	Даўжыня развілкі
 From the road's end to where the branches start; auto: a taper of 1 in 4	Ад канца дарогі да пачатку галін; аўта: пераход 1 да 4
 Slip road of the chosen road type	З'езд выбранага тыпу дарогі
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	З'езд будзе выбранага ў інструменце «Дарогі» тыпу (напрыклад, вузкі аднабаковы); выключана — таго ж тыпу, што дарога
+History and branches…	Гісторыя і галіны…
+days ago	дн. таму
+(no message)	(без апісання)
+someone	хтосьці
+Changes made outside openMapper	Змены, зробленыя па-за openMapper
+The map when its history began	Карта на момант пачатку гісторыі
+Could not keep the version in the map's history	Не атрымалася захаваць версію ў гісторыі карты
+History and branches	Гісторыя і галіны
+The map's history begins once it is saved into its own folder.	Гісторыя карты пачнецца, калі яна будзе захавана ў сваю папку.
+What this version is	Што гэта за версія
+Keep a version	Захаваць версію
+The map as saved, kept in its history with this message	Карта ў захаваным выглядзе трапіць у гісторыю з гэтым апісаннем
+Version	Версія
+Open a proposal…	Адкрыць прапанову…
+Branch:	Галіна:
+Switch to it	Перайсці на яе
+The map's files become this branch's; the map is read again	Файлы карты стануць файламі гэтай галіны; карта будзе прачытана нанова
+On branch	На галіне
+Could not switch	Не атрымалася пераключыцца
+Merge into the current one	Уліць у бягучую
+The map has unsaved changes: save it before switching or merging.	На карце ёсць незахаваныя змены: захавайце яе перад пераключэннем або зліццём.
+branch name	імя галіны
+New branch	Новая галіна
+From the version selected (or the last one); the map stays on its branch	Ад выбранай версіі (або апошняй); карта застаецца на сваёй галіне
+The branch chosen above gets this name	Галіна, выбраная вышэй, атрымае гэтае імя
+The branch goes; versions other branches lead to stay	Галіна выдаляецца; версіі, да якіх вядуць іншыя галіны, застаюцца
+Send as a proposal…	Адправіць як прапанову…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Змены выбранай вышэй галіны адным файлам для адпраўкі (ад выбранай версіі або з моманту адгалінавання ад бягучай)
+No versions yet.	Версій пакуль няма.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Пстрыкніце версію, каб убачыць яе змены; Ctrl+пстрычка па другой — параўнаць дзве.
+Keep the message	Захаваць апісанне
+Edit the message	Змяніць апісанне
+Restore this version	Вярнуць гэтую версію
+The map as it was then, kept as a new version: nothing after it is lost	Карта, якой яна была тады, стане новай версіяй: нічога пасля яе не губляецца
+The map is back as it was in that version	Карта вернута да той версіі
+Could not restore	Не атрымалася вярнуць
+Open as a new branch	Адкрыць як новую галіну
+A new branch from this version (named in the field above), and the map switched to it	Новая галіна ад гэтай версіі (імя — у полі вышэй), і карта пераключаецца на яе
+Could not open it as a branch	Не атрымалася адкрыць як галіну
+Compare with the map as saved	Параўнаць з захаванай картай
+Mark the changes on the map	Паказаць змены на карце
+Nothing changed.	Нічога не змянілася.
+added	дададзены
+removed	выдалены
+moved	зрушаны
+changed	зменены
+tiles with ground changes	тайлаў са змененай зямлёй
+terrain, painting or water	рэльеф, афарбоўка або вада
+row of objects	рад аб'ектаў
+Who changed it?	Хто змяняў?
+not in the history	няма ў гісторыі
+Added:	Дададзены:
+Last changed:	Апошняя змена:
+Nothing to merge: the current branch has it all	Няма чаго зліваць: у бягучай галіне гэта ўжо ёсць
+Could not merge	Не атрымалася зліць
+Merge	Зліць
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Адзначана: бярэцца з галіны, якую ўлiваюць. Канфлікт (зменена з абодвух бакоў) пакідае ваша, калі не абраць іх варыянт.
+Conflicts:	Канфліктаў:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Новыя аб'екты і сплайны з абодвух бакоў атрымалі аднолькавыя IDCode; іх аб'екты атрымаюць новыя:
+Take all of theirs	Узяць усё іх
+Keep all of mine	Пакінуць усё маё
+mine	маё
+theirs	іх
+The map has unsaved changes: save it before merging.	На карце ёсць незахаваныя змены: захавайце яе перад зліццём.
+Merged	Зліццё
+The branch has no changes to send	У галіне няма змен для адпраўкі
+openMapper proposal	Прапанова openMapper
+Send a proposal	Адправіць прапанову
+Proposal saved:	Прапанова захавана:
+Could not save the proposal	Не атрымалася захаваць прапанову
+Open a proposal	Адкрыць прапанову
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	У гэтай карты не было версіі, ад якой зроблена прапанова: параўнанне ідзе з копіямі з самой прапановы
+Proposal opened as branch	Прапанова адкрыта як галіна
+Could not open the proposal	Не атрымалася адкрыць прапанову
+the global settings and the tile list	агульныя налады і спіс тайлаў
+the map's description	апісанне карты
+a tile's painting	афарбоўка тайла
+a tile's terrain	рэльеф тайла
+a tile's water	вада тайла
+a tile's objects and splines	аб'екты і сплайны тайла
+a depot file	файл дэпо
+the traffic and AI	трафік і ШІ
+a branch of this name is there already	галіна з такім імем ужо ёсць
+The map is on this branch: switch to another first	Карта на гэтай галіне: спачатку пераключыцеся на іншую
+Changes before switching branch	Змены перад зменай галіны
+Changes before restoring a version	Змены перад вяртаннем версіі
+Restored the version	Вернута версія
+Changes before merging	Змены перад зліццём
+No such version	Няма такой версіі
+a file of the proposal is damaged	файл прапановы пашкоджаны
+The map has no history yet	У карты пакуль няма гісторыі
+The version the proposal is against (as it had it)	Версія, ад якой зроблена прапанова (як у ёй)
+Proposal	Прапанова
+a file kept in the history is damaged	файл у гісторыі пашкоджаны
+Every version since the map's history began: File > History and branches	Усе версіі з пачатку гісторыі карты: Файл > Гісторыя і галіны
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Файлы, заменёныя кожным з 10 апошніх захаванняў: вярнуць карту да выгляду перад адным з іх
+Every version the map was saved as: what changed, branches, merging, proposals	Усе версіі, у якіх карта была захавана: што змянілася, галіны, зліццё, прапановы
+Save the map first, and choose a branch other than the one the map is on	Спачатку захавайце карту і абярыце іншую галіну, не тую, на якой карта
+Save the map first	Спачатку захавайце карту
+Type a name in the field first	Спачатку ўвядзіце імя ў поле
+Save the map first, and type the new branch's name in the field above	Спачатку захавайце карту і ўвядзіце імя новай галіны ў поле вышэй
+The keys as in Help > Controls	Клавішы як у «Даведка > Кіраванне»
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Уласнае кіраванне openMapper: камера як выбрана ў «Камера», клавішы як у «Даведка > Кіраванне»
+Saved, but the scripts' loader could not be written:	Захавана, але загрузчык скрыптоў не запісаны:
+The scripts' loader could not be written:	Загрузчык скрыптоў не запісаны:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Пстрыкніце рэч, каб змяніць яе справа; Shift+пстрычка дадае яшчэ, Shift+цяганне па зямлі вылучае рамкай
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Выберыце тып дарогі, пстрыкніце, дзе дарога пачынаецца і куды ідзе; правая пстрычка або Esc спыняе
+Pick an object in the catalogue and click on the map to place it	Выберыце аб'ект у каталогу і пстрыкніце на карце, каб паставіць яго
+Choose on the left what to place, then click on the map	Выберыце злева, што паставіць, потым пстрыкніце на карце
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Цягніце па зямлі, каб змяніць рэльеф; пэндзаль і яго памер на панэлі злева
+Pick a ground texture on the left and drag on the ground to paint it	Выберыце тэкстуру зямлі злева і цягніце па зямлі, каб фарбаваць
+Click beside the map to add a tile; click a tile for its water and imagery	Пстрыкніце побач з картай, каб дадаць тайл; пстрыкніце тайл для яго вады і здымкаў
+Snap a vertex of this object to another vertex	Прывязаць вяршыню гэтага аб'екта да іншай вяршыні
+Snap an edge of this object to another edge or road	Прывязаць край гэтага аб'екта да іншага краю або дарогі
+No groups yet: select things in the view, type a name above and keep them.	Груп пакуль няма: вылучыце што-небудзь у акне выгляду, увядзіце імя вышэй і захавайце.
+No lines yet: New line below makes one.	Ліній пакуль няма: «Новая лінія» ніжэй стварае яе.
+No stops yet: Pick stops on the map, or Add stop… below.	Прыпынкаў пакуль няма: «Абраць на карце» або «Дадаць…» ніжэй.
+No routes yet: select a signal in the view, then New route for the selected signal.	Маршрутаў пакуль няма: вылучыце сігнал у акне выгляду, потым «Новы маршрут для вылучанага сігналу».
+No versions yet: one is kept every time the map is saved.	Версій пакуль няма: версія захоўваецца пры кожным захаванні карты.
 Click a tile first (Shift+click adds more)	Спачатку пстрыкніце тайл (Shift+пстрычка дадае яшчэ)
 Export tiles as OBJ	Экспарт тайлаў у OBJ
 nothing there has a model to export	там няма мадэлі для экспарту

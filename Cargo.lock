@@ -2852,7 +2852,7 @@ dependencies = [
 
 [[package]]
 name = "openmapper"
-version = "0.2.6"
+version = "0.3.0"
 dependencies = [
  "ab_glyph",
  "anyhow",
@@ -2863,10 +2863,12 @@ dependencies = [
  "egui-winit",
  "embed-resource",
  "env_logger",
+ "flate2",
  "full_moon",
  "glam",
  "gltf",
  "image",
+ "libc",
  "log",
  "mlua",
  "omsi-cfg",

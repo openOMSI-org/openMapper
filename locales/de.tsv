@@ -3283,6 +3283,125 @@ Fork length	Länge der Gabelung
 From the road's end to where the branches start; auto: a taper of 1 in 4	Vom Straßenende bis zum Beginn der Äste; auto: ein Übergang von 1 zu 4
 Slip road of the chosen road type	Ausfahrt im gewählten Straßentyp
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Die Ausfahrt hat den im Straßen-Werkzeug gewählten Typ (eine schmalere Einbahn-Rampe); aus: den der Straße
+History and branches…	Verlauf und Zweige…
+days ago	Tage her
+(no message)	(keine Beschreibung)
+someone	jemand
+Changes made outside openMapper	Änderungen außerhalb von openMapper
+The map when its history began	Die Karte zu Beginn ihres Verlaufs
+Could not keep the version in the map's history	Die Version konnte nicht im Verlauf der Karte gespeichert werden
+History and branches	Verlauf und Zweige
+The map's history begins once it is saved into its own folder.	Der Verlauf der Karte beginnt, sobald sie in einem eigenen Ordner gespeichert ist.
+What this version is	Was diese Version ist
+Keep a version	Version speichern
+The map as saved, kept in its history with this message	Die Karte wie gespeichert, mit dieser Beschreibung im Verlauf abgelegt
+Version	Version
+Open a proposal…	Vorschlag öffnen…
+Branch:	Zweig:
+Switch to it	Zu ihm wechseln
+The map's files become this branch's; the map is read again	Die Dateien der Karte werden die dieses Zweigs; die Karte wird neu gelesen
+On branch	Auf Zweig
+Could not switch	Wechsel nicht möglich
+Merge into the current one	In den aktuellen einfließen lassen
+The map has unsaved changes: save it before switching or merging.	Die Karte hat ungespeicherte Änderungen: vor dem Wechseln oder Zusammenführen speichern.
+branch name	Zweigname
+New branch	Neuer Zweig
+From the version selected (or the last one); the map stays on its branch	Von der gewählten Version (oder der letzten); die Karte bleibt auf ihrem Zweig
+The branch chosen above gets this name	Der oben gewählte Zweig erhält diesen Namen
+The branch goes; versions other branches lead to stay	Der Zweig wird gelöscht; Versionen, zu denen andere Zweige führen, bleiben
+Send as a proposal…	Als Vorschlag senden…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Was der oben gewählte Zweig geändert hat, als eine Datei zum Senden (seit der gewählten Version oder seit er vom aktuellen Zweig abzweigte)
+No versions yet.	Noch keine Versionen.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Auf eine Version klicken, um ihre Änderungen zu sehen; Strg+Klick auf eine zweite, um beide zu vergleichen.
+Keep the message	Beschreibung behalten
+Edit the message	Beschreibung bearbeiten
+Restore this version	Diese Version wiederherstellen
+The map as it was then, kept as a new version: nothing after it is lost	Die Karte, wie sie damals war, als neue Version abgelegt: nichts danach geht verloren
+The map is back as it was in that version	Die Karte ist wieder so wie in dieser Version
+Could not restore	Wiederherstellen nicht möglich
+Open as a new branch	Als neuen Zweig öffnen
+A new branch from this version (named in the field above), and the map switched to it	Ein neuer Zweig ab dieser Version (Name im Feld oben), und die Karte wechselt darauf
+Could not open it as a branch	Konnte nicht als Zweig geöffnet werden
+Compare with the map as saved	Mit der gespeicherten Karte vergleichen
+Mark the changes on the map	Änderungen auf der Karte markieren
+Nothing changed.	Nichts geändert.
+added	hinzugefügt
+removed	entfernt
+moved	verschoben
+changed	geändert
+tiles with ground changes	Kacheln mit geändertem Boden
+terrain, painting or water	Gelände, Bemalung oder Wasser
+row of objects	Objektreihe
+Who changed it?	Wer hat es geändert?
+not in the history	nicht im Verlauf
+Added:	Hinzugefügt:
+Last changed:	Zuletzt geändert:
+Nothing to merge: the current branch has it all	Nichts zusammenzuführen: der aktuelle Zweig hat bereits alles
+Could not merge	Zusammenführen nicht möglich
+Merge	Zusammenführen
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Angehakt: wird aus dem einfließenden Zweig übernommen. Ein Konflikt (auf beiden Seiten geändert) behält Ihre Änderung, sofern Sie nicht die der anderen wählen.
+Conflicts:	Konflikte:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Neue Objekte und Splines auf beiden Seiten erhielten dieselben IDCodes; die der anderen Seite bekommen neue:
+Take all of theirs	Alles von deren nehmen
+Keep all of mine	Alles von meinem behalten
+mine	meins
+theirs	deren
+The map has unsaved changes: save it before merging.	Die Karte hat ungespeicherte Änderungen: vor dem Zusammenführen speichern.
+Merged	Zusammengeführt
+The branch has no changes to send	Der Zweig hat keine Änderungen zum Senden
+openMapper proposal	openMapper-Vorschlag
+Send a proposal	Vorschlag senden
+Proposal saved:	Vorschlag gespeichert:
+Could not save the proposal	Vorschlag konnte nicht gespeichert werden
+Open a proposal	Vorschlag öffnen
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Diese Karte hatte die Version nie, auf die sich der Vorschlag bezieht: verglichen wird mit den Kopien, die der Vorschlag mitbringt
+Proposal opened as branch	Vorschlag als Zweig geöffnet
+Could not open the proposal	Vorschlag konnte nicht geöffnet werden
+the global settings and the tile list	die globalen Einstellungen und die Kachelliste
+the map's description	die Beschreibung der Karte
+a tile's painting	die Bemalung einer Kachel
+a tile's terrain	das Gelände einer Kachel
+a tile's water	das Wasser einer Kachel
+a tile's objects and splines	die Objekte und Splines einer Kachel
+a depot file	eine Depotdatei
+the traffic and AI	der Verkehr und die KI
+a branch of this name is there already	ein Zweig mit diesem Namen existiert bereits
+The map is on this branch: switch to another first	Die Karte liegt auf diesem Zweig: zuerst zu einem anderen wechseln
+Changes before switching branch	Änderungen vor dem Zweigwechsel
+Changes before restoring a version	Änderungen vor dem Wiederherstellen einer Version
+Restored the version	Version wiederhergestellt
+Changes before merging	Änderungen vor dem Zusammenführen
+No such version	Keine solche Version
+a file of the proposal is damaged	eine Datei des Vorschlags ist beschädigt
+The map has no history yet	Die Karte hat noch keinen Verlauf
+The version the proposal is against (as it had it)	Die Version, auf die sich der Vorschlag bezieht (so wie er sie hatte)
+Proposal	Vorschlag
+a file kept in the history is damaged	eine im Verlauf gespeicherte Datei ist beschädigt
+Every version since the map's history began: File > History and branches	Jede Version seit Beginn des Kartenverlaufs: Datei > Verlauf und Zweige
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Die Dateien, die jedes der letzten 10 Speichern ersetzt hat: die Karte auf den Stand vor einem davon zurücksetzen
+Every version the map was saved as: what changed, branches, merging, proposals	Jede Version, als die die Karte gespeichert wurde: was sich geändert hat, Zweige, Zusammenführen, Vorschläge
+Save the map first, and choose a branch other than the one the map is on	Zuerst die Karte speichern und einen anderen Zweig wählen als den, auf dem die Karte liegt
+Save the map first	Zuerst die Karte speichern
+Type a name in the field first	Zuerst einen Namen in das Feld eingeben
+Save the map first, and type the new branch's name in the field above	Zuerst die Karte speichern und oben im Feld den Namen des neuen Zweigs eingeben
+The keys as in Help > Controls	Die Tasten wie unter Hilfe > Steuerung
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Eigene Steuerung von openMapper: die Kamera wie unter Kamera gewählt, die Tasten wie unter Hilfe > Steuerung
+Saved, but the scripts' loader could not be written:	Gespeichert, aber der Lader der Skripte konnte nicht geschrieben werden:
+The scripts' loader could not be written:	Der Lader der Skripte konnte nicht geschrieben werden:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Etwas anklicken, um es rechts zu ändern; Umschalt+Klick nimmt mehr dazu, Umschalt+Ziehen auf dem Boden wählt per Rahmen
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Straßentyp wählen, anklicken, wo die Straße beginnt und wohin sie führt; Rechtsklick oder Esc beendet
+Pick an object in the catalogue and click on the map to place it	Ein Objekt im Katalog wählen und auf die Karte klicken, um es zu setzen
+Choose on the left what to place, then click on the map	Links wählen, was gesetzt wird, dann auf die Karte klicken
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Auf dem Boden ziehen, um ihn zu formen; Pinsel und Größe stehen links im Bereich
+Pick a ground texture on the left and drag on the ground to paint it	Links eine Bodentextur wählen und auf dem Boden ziehen, um sie zu malen
+Click beside the map to add a tile; click a tile for its water and imagery	Neben die Karte klicken, um eine Kachel anzufügen; eine Kachel anklicken für ihr Wasser und Luftbild
+Snap a vertex of this object to another vertex	Fangen Sie einen Scheitelpunkt dieses Objekts an einem anderen Scheitelpunkt ein
+Snap an edge of this object to another edge or road	Eine Kante dieses Objekts an einer anderen Kante oder Straße einrasten lassen
+No groups yet: select things in the view, type a name above and keep them.	Noch keine Gruppen: etwas in der Ansicht auswählen, oben einen Namen eingeben und behalten.
+No lines yet: New line below makes one.	Noch keine Linien: Neue Linie unten legt eine an.
+No stops yet: Pick stops on the map, or Add stop… below.	Noch keine Haltestellen: Auf der Karte wählen, oder Haltestelle hinzufügen… unten.
+No routes yet: select a signal in the view, then New route for the selected signal.	Noch keine Routen: ein Signal in der Ansicht wählen, dann Neue Route für das gewählte Signal.
+No versions yet: one is kept every time the map is saved.	Noch keine Versionen: bei jedem Speichern der Karte wird eine behalten.
 Click a tile first (Shift+click adds more)	Zuerst eine Kachel anklicken (Umschalt+Klick fügt weitere hinzu)
 Export tiles as OBJ	Kacheln als OBJ exportieren
 nothing there has a model to export	dort gibt es kein Modell zum Exportieren

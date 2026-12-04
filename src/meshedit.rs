@@ -277,7 +277,7 @@ impl Session {
                 for (a, b) in mesh.edges() {
                     let (pa, pb) = (mesh.positions[a as usize], mesh.positions[b as usize]);
                     let (Some(sa), Some(sb)) = (px(pa), px(pb)) else { continue };
-                    let dd = seg_dist(view.pointer, sa, sb);
+                    let dd = crate::roads::dist_to_segment(view.pointer, sa, sb);
                     if dd < 10.0 && best.map(|x| dd < x.0).unwrap_or(true) && seen((pa + pb) * 0.5) {
                         best = Some((dd, (a, b)));
                     }
@@ -693,11 +693,6 @@ fn view_px(view: &View, p: DVec3) -> Option<DVec2> {
     crate::selection::project(&view.cam, p, view.w, view.h).map(|(x, y)| DVec2::new(x as f64, y as f64))
 }
 
-fn seg_dist(p: DVec2, a: DVec2, b: DVec2) -> f64 {
-    let ab = b - a;
-    let t = ((p - a).dot(ab) / ab.length_squared().max(1e-9)).clamp(0.0, 1.0);
-    (p - (a + ab * t)).length()
-}
 
 /// Where along the line through `p` along `dir` the cursor's ray passes nearest (metres).
 fn line_param(view: &View, p: DVec3, dir: DVec3) -> Option<f64> {

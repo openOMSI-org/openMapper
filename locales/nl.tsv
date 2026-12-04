@@ -3286,6 +3286,125 @@ Fork length	Lengte van de splitsing
 From the road's end to where the branches start; auto: a taper of 1 in 4	Van het einde van de weg tot waar de takken beginnen; auto: een overgang van 1 op 4
 Slip road of the chosen road type	Afrit van het gekozen wegtype
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	De afrit krijgt het type dat in het Wegen-gereedschap is gekozen (een smallere eenrichtingsafrit); uit: dat van de weg zelf
+History and branches…	Geschiedenis en vertakkingen…
+days ago	dagen geleden
+(no message)	(geen bericht)
+someone	iemand
+Changes made outside openMapper	Wijzigingen buiten openMapper
+The map when its history began	De kaart toen de geschiedenis begon
+Could not keep the version in the map's history	Kon de versie niet bewaren in de geschiedenis van de kaart
+History and branches	Geschiedenis en vertakkingen
+The map's history begins once it is saved into its own folder.	De geschiedenis van de kaart begint zodra de kaart in een eigen map is opgeslagen.
+What this version is	Wat deze versie is
+Keep a version	Een versie bewaren
+The map as saved, kept in its history with this message	De kaart zoals opgeslagen, met dit bericht bewaard in de geschiedenis
+Version	Versie
+Open a proposal…	Een voorstel openen…
+Branch:	Vertakking:
+Switch to it	Ernaar overschakelen
+The map's files become this branch's; the map is read again	De bestanden van de kaart worden die van deze vertakking; de kaart wordt opnieuw gelezen
+On branch	Op vertakking
+Could not switch	Kon niet overschakelen
+Merge into the current one	Samenvoegen met de huidige
+The map has unsaved changes: save it before switching or merging.	De kaart heeft niet-opgeslagen wijzigingen: sla op voor het overschakelen of samenvoegen.
+branch name	naam van de vertakking
+New branch	Nieuwe vertakking
+From the version selected (or the last one); the map stays on its branch	Vanaf de gekozen versie (of de laatste); de kaart blijft op zijn vertakking
+The branch chosen above gets this name	De hierboven gekozen vertakking krijgt deze naam
+The branch goes; versions other branches lead to stay	De vertakking verdwijnt; versies waar andere vertakkingen naartoe leiden blijven
+Send as a proposal…	Verzenden als voorstel…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Wat de hierboven gekozen vertakking heeft gewijzigd, als één bestand om te verzenden (sinds de gekozen versie, of sinds ze van de huidige vertakking afsplitste)
+No versions yet.	Nog geen versies.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Klik op een versie om te zien wat die wijzigde; Ctrl+klik op een tweede om de twee te vergelijken.
+Keep the message	Bericht bewaren
+Edit the message	Bericht bewerken
+Restore this version	Deze versie herstellen
+The map as it was then, kept as a new version: nothing after it is lost	De kaart zoals die toen was, bewaard als nieuwe versie: niets daarna gaat verloren
+The map is back as it was in that version	De kaart is terug zoals in die versie
+Could not restore	Kon niet herstellen
+Open as a new branch	Openen als nieuwe vertakking
+A new branch from this version (named in the field above), and the map switched to it	Een nieuwe vertakking vanaf deze versie (naam in het veld hierboven), en de kaart schakelt eroverheen
+Could not open it as a branch	Kon niet als vertakking openen
+Compare with the map as saved	Vergelijken met de opgeslagen kaart
+Mark the changes on the map	De wijzigingen op de kaart markeren
+Nothing changed.	Niets gewijzigd.
+added	toegevoegd
+removed	verwijderd
+moved	verplaatst
+changed	gewijzigd
+tiles with ground changes	tegels met grondwijzigingen
+terrain, painting or water	terrein, beschildering of water
+row of objects	rij objecten
+Who changed it?	Wie heeft dit gewijzigd?
+not in the history	niet in de geschiedenis
+Added:	Toegevoegd:
+Last changed:	Laatst gewijzigd:
+Nothing to merge: the current branch has it all	Niets om samen te voegen: de huidige vertakking heeft alles al
+Could not merge	Kon niet samenvoegen
+Merge	Samenvoegen
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Aangevinkt: overgenomen van de samen te voegen vertakking. Bij een conflict (aan beide kanten gewijzigd) blijft het uwe staan, tenzij u het hunne kiest.
+Conflicts:	Conflicten:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Nieuwe objecten en splines aan beide kanten kregen dezelfde IDCodes; die van hen krijgen nieuwe:
+Take all of theirs	Alles van hen nemen
+Keep all of mine	Alles van mij houden
+mine	mijn
+theirs	hun
+The map has unsaved changes: save it before merging.	De kaart heeft niet-opgeslagen wijzigingen: sla op voor het samenvoegen.
+Merged	Samengevoegd
+The branch has no changes to send	De vertakking heeft geen wijzigingen om te verzenden
+openMapper proposal	openMapper-voorstel
+Send a proposal	Een voorstel verzenden
+Proposal saved:	Voorstel opgeslagen:
+Could not save the proposal	Kon het voorstel niet opslaan
+Open a proposal	Een voorstel openen
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Deze kaart heeft de versie waarop het voorstel is gebaseerd nooit gehad: er wordt vergeleken met de kopieën die het voorstel meebrengt
+Proposal opened as branch	Voorstel geopend als vertakking
+Could not open the proposal	Kon het voorstel niet openen
+the global settings and the tile list	de algemene instellingen en de tegellijst
+the map's description	de beschrijving van de kaart
+a tile's painting	de beschildering van een tegel
+a tile's terrain	het terrein van een tegel
+a tile's water	het water van een tegel
+a tile's objects and splines	de objecten en splines van een tegel
+a depot file	een depotbestand
+the traffic and AI	het verkeer en de AI
+a branch of this name is there already	er bestaat al een vertakking met deze naam
+The map is on this branch: switch to another first	De kaart staat op deze vertakking: schakel eerst over naar een andere
+Changes before switching branch	Wijzigingen vóór het overschakelen van vertakking
+Changes before restoring a version	Wijzigingen vóór het herstellen van een versie
+Restored the version	De versie is hersteld
+Changes before merging	Wijzigingen vóór het samenvoegen
+No such version	Zo'n versie bestaat niet
+a file of the proposal is damaged	een bestand van het voorstel is beschadigd
+The map has no history yet	De kaart heeft nog geen geschiedenis
+The version the proposal is against (as it had it)	De versie waarop het voorstel is gebaseerd (zoals het die had)
+Proposal	Voorstel
+a file kept in the history is damaged	een in de geschiedenis bewaard bestand is beschadigd
+Every version since the map's history began: File > History and branches	Elke versie sinds het begin van de geschiedenis van de kaart: Bestand > Geschiedenis en vertakkingen
+The files each of the last 10 saves replaced: put the map back as it was before one of them	De bestanden die elk van de laatste 10 keer opslaan heeft vervangen: zet de kaart terug zoals die vóór een ervan was
+Every version the map was saved as: what changed, branches, merging, proposals	Elke versie waarin de kaart is opgeslagen: wat er veranderd is, vertakkingen, samenvoegen, voorstellen
+Save the map first, and choose a branch other than the one the map is on	Sla eerst de kaart op en kies een andere vertakking dan die waarop de kaart staat
+Save the map first	Sla eerst de kaart op
+Type a name in the field first	Typ eerst een naam in het veld
+Save the map first, and type the new branch's name in the field above	Sla eerst de kaart op en typ de naam van de nieuwe vertakking in het veld hierboven
+The keys as in Help > Controls	De toetsen zoals in Help > Besturing
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Eigen besturing van openMapper: de camera zoals gekozen onder Camera, de toetsen zoals in Help > Besturing
+Saved, but the scripts' loader could not be written:	Opgeslagen, maar de lader van de scripts kon niet worden geschreven:
+The scripts' loader could not be written:	De lader van de scripts kon niet worden geschreven:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Klik iets aan om het rechts te wijzigen; Shift+klik voegt meer toe, Shift+slepen over de grond selecteert met een kader
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Kies een wegtype, klik waar de weg begint en waar hij heen gaat; rechtsklik of Esc stopt
+Pick an object in the catalogue and click on the map to place it	Kies een object in de catalogus en klik op de kaart om het te plaatsen
+Choose on the left what to place, then click on the map	Kies links wat u plaatst en klik dan op de kaart
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Sleep over de grond om hem te vormen; het penseel en de grootte staan in het paneel links
+Pick a ground texture on the left and drag on the ground to paint it	Kies links een grondtextuur en sleep over de grond om te schilderen
+Click beside the map to add a tile; click a tile for its water and imagery	Klik naast de kaart om een tegel toe te voegen; klik een tegel voor het water en de luchtfoto
+Snap a vertex of this object to another vertex	Plaats een hoekpunt van dit object op een ander hoekpunt
+Snap an edge of this object to another edge or road	Plaats een rand van dit object op een andere rand of weg
+No groups yet: select things in the view, type a name above and keep them.	Nog geen groepen: selecteer iets in de weergave, typ hierboven een naam en bewaar het.
+No lines yet: New line below makes one.	Nog geen lijnen: Nieuwe lijn hieronder maakt er een.
+No stops yet: Pick stops on the map, or Add stop… below.	Nog geen haltes: Op de kaart kiezen, of Halte toevoegen… hieronder.
+No routes yet: select a signal in the view, then New route for the selected signal.	Nog geen routes: selecteer een sein in de weergave, dan Nieuwe route voor het geselecteerde sein.
+No versions yet: one is kept every time the map is saved.	Nog geen versies: bij elke keer opslaan van de kaart wordt er een bewaard.
 Click a tile first (Shift+click adds more)	Klik eerst op een tegel (Shift+klik voegt er meer toe)
 Export tiles as OBJ	Tegels exporteren als OBJ
 nothing there has a model to export	daar is geen model om te exporteren
