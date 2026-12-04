@@ -3288,6 +3288,125 @@ Fork length	Panjang simpang cabang
 From the road's end to where the branches start; auto: a taper of 1 in 4	Dari hujung jalan hingga permulaan cabang; auto: peralihan 1 dalam 4
 Slip road of the chosen road type	Susur keluar jenis jalan yang dipilih
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Susur keluar adalah jenis yang dipilih dalam alat Jalan (tanjakan sehala yang lebih sempit); mati: jenis jalan itu sendiri
+History and branches…	Sejarah dan cabang…
+days ago	hari lalu
+(no message)	(tiada mesej)
+someone	seseorang
+Changes made outside openMapper	Perubahan yang dibuat di luar openMapper
+The map when its history began	Peta ketika sejarahnya bermula
+Could not keep the version in the map's history	Tidak dapat menyimpan versi dalam sejarah peta
+History and branches	Sejarah dan cabang
+The map's history begins once it is saved into its own folder.	Sejarah peta bermula apabila ia disimpan ke dalam folder sendiri.
+What this version is	Apakah versi ini
+Keep a version	Simpan versi
+The map as saved, kept in its history with this message	Peta seperti yang disimpan, disimpan dalam sejarahnya dengan mesej ini
+Version	Versi
+Open a proposal…	Buka cadangan…
+Branch:	Cabang:
+Switch to it	Beralih kepadanya
+The map's files become this branch's; the map is read again	Fail peta menjadi fail cabang ini; peta dibaca semula
+On branch	Pada cabang
+Could not switch	Tidak dapat beralih
+Merge into the current one	Gabung ke cabang semasa
+The map has unsaved changes: save it before switching or merging.	Peta mempunyai perubahan yang belum disimpan: simpan sebelum beralih atau menggabung.
+branch name	nama cabang
+New branch	Cabang baharu
+From the version selected (or the last one); the map stays on its branch	Daripada versi yang dipilih (atau yang terakhir); peta kekal pada cabangnya
+The branch chosen above gets this name	Cabang yang dipilih di atas mendapat nama ini
+The branch goes; versions other branches lead to stay	Cabang dipadam; versi yang dituju oleh cabang lain kekal
+Send as a proposal…	Hantar sebagai cadangan…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Apa yang diubah oleh cabang yang dipilih di atas, sebagai satu fail untuk dihantar (sejak versi yang dipilih, atau sejak ia berpisah daripada cabang semasa)
+No versions yet.	Belum ada versi.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Klik versi untuk melihat apa yang diubahnya; Ctrl+klik yang kedua untuk membandingkan kedua-duanya.
+Keep the message	Simpan mesej
+Edit the message	Edit mesej
+Restore this version	Pulihkan versi ini
+The map as it was then, kept as a new version: nothing after it is lost	Peta seperti pada ketika itu, disimpan sebagai versi baharu: tiada yang selepasnya hilang
+The map is back as it was in that version	Peta kembali seperti dalam versi itu
+Could not restore	Tidak dapat memulihkan
+Open as a new branch	Buka sebagai cabang baharu
+A new branch from this version (named in the field above), and the map switched to it	Cabang baharu daripada versi ini (dinamakan dalam medan di atas), dan peta beralih kepadanya
+Could not open it as a branch	Tidak dapat membukanya sebagai cabang
+Compare with the map as saved	Bandingkan dengan peta yang disimpan
+Mark the changes on the map	Tandakan perubahan pada peta
+Nothing changed.	Tiada yang berubah.
+added	ditambah
+removed	dialih keluar
+moved	dialihkan
+changed	diubah
+tiles with ground changes	jubin dengan perubahan tanah
+terrain, painting or water	rupa bumi, pengecatan atau air
+row of objects	baris objek
+Who changed it?	Siapa yang mengubahnya?
+not in the history	tiada dalam sejarah
+Added:	Ditambah:
+Last changed:	Terakhir diubah:
+Nothing to merge: the current branch has it all	Tiada apa untuk digabung: cabang semasa sudah mempunyai semuanya
+Could not merge	Tidak dapat menggabung
+Merge	Gabung
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Ditanda: diambil daripada cabang yang digabungkan. Konflik (diubah di kedua-dua belah) mengekalkan milik anda melainkan anda memilih milik mereka.
+Conflicts:	Konflik:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Objek dan splin baharu di kedua-dua belah mendapat IDCode yang sama; milik mereka mendapat yang baharu:
+Take all of theirs	Ambil semua milik mereka
+Keep all of mine	Kekalkan semua milik saya
+mine	milik saya
+theirs	milik mereka
+The map has unsaved changes: save it before merging.	Peta mempunyai perubahan yang belum disimpan: simpan sebelum menggabung.
+Merged	Digabungkan
+The branch has no changes to send	Cabang tiada perubahan untuk dihantar
+openMapper proposal	Cadangan openMapper
+Send a proposal	Hantar cadangan
+Proposal saved:	Cadangan disimpan:
+Could not save the proposal	Tidak dapat menyimpan cadangan
+Open a proposal	Buka cadangan
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Peta ini tidak pernah mempunyai versi yang menjadi asas cadangan: ia dibandingkan dengan salinan yang dibawa oleh cadangan
+Proposal opened as branch	Cadangan dibuka sebagai cabang
+Could not open the proposal	Tidak dapat membuka cadangan
+the global settings and the tile list	tetapan global dan senarai jubin
+the map's description	penerangan peta
+a tile's painting	pengecatan jubin
+a tile's terrain	rupa bumi jubin
+a tile's water	air jubin
+a tile's objects and splines	objek dan splin jubin
+a depot file	fail depoh
+the traffic and AI	trafik dan AI
+a branch of this name is there already	cabang dengan nama ini sudah ada
+The map is on this branch: switch to another first	Peta berada pada cabang ini: beralih ke cabang lain dahulu
+Changes before switching branch	Perubahan sebelum beralih cabang
+Changes before restoring a version	Perubahan sebelum memulihkan versi
+Restored the version	Versi dipulihkan
+Changes before merging	Perubahan sebelum menggabung
+No such version	Tiada versi sedemikian
+a file of the proposal is damaged	fail cadangan rosak
+The map has no history yet	Peta belum mempunyai sejarah
+The version the proposal is against (as it had it)	Versi yang menjadi asas cadangan (seperti yang dimilikinya)
+Proposal	Cadangan
+a file kept in the history is damaged	fail yang disimpan dalam sejarah rosak
+Every version since the map's history began: File > History and branches	Setiap versi sejak sejarah peta bermula: Fail > Sejarah dan cabang
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Fail yang diganti oleh setiap satu daripada 10 simpanan terakhir: pulihkan peta seperti sebelum salah satunya
+Every version the map was saved as: what changed, branches, merging, proposals	Setiap versi peta disimpan: apa yang berubah, cabang, penggabungan, cadangan
+Save the map first, and choose a branch other than the one the map is on	Simpan peta dahulu, dan pilih cabang selain yang sedang digunakan peta
+Save the map first	Simpan peta dahulu
+Type a name in the field first	Taip nama dalam medan dahulu
+Save the map first, and type the new branch's name in the field above	Simpan peta dahulu, dan taip nama cabang baharu dalam medan di atas
+The keys as in Help > Controls	Kekunci seperti dalam Bantuan > Kawalan
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Kawalan openMapper sendiri: kamera seperti dipilih di Kamera, kekunci seperti dalam Bantuan > Kawalan
+Saved, but the scripts' loader could not be written:	Disimpan, tetapi pemuat skrip tidak dapat ditulis:
+The scripts' loader could not be written:	Pemuat skrip tidak dapat ditulis:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Klik sesuatu untuk mengubahnya di kanan; Shift+klik menambah lagi, Shift+seret di tanah memilih dengan kotak
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Pilih jenis jalan, klik tempat jalan bermula dan ke mana ia pergi; klik kanan atau Esc berhenti
+Pick an object in the catalogue and click on the map to place it	Pilih objek dalam katalog dan klik pada peta untuk meletakkannya
+Choose on the left what to place, then click on the map	Pilih di kiri apa yang hendak diletakkan, kemudian klik pada peta
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Seret di atas tanah untuk membentuknya; berus dan saiznya ada di panel kiri
+Pick a ground texture on the left and drag on the ground to paint it	Pilih tekstur tanah di kiri dan seret di atas tanah untuk mengecatnya
+Click beside the map to add a tile; click a tile for its water and imagery	Klik di sebelah peta untuk menambah jubin; klik jubin untuk air dan imejnya
+Snap a vertex of this object to another vertex	Tangkap bucu objek ini ke bucu lain
+Snap an edge of this object to another edge or road	Tangkap tepi objek ini ke tepi atau jalan lain
+No groups yet: select things in the view, type a name above and keep them.	Belum ada kumpulan: pilih sesuatu dalam paparan, taip nama di atas dan simpan.
+No lines yet: New line below makes one.	Belum ada laluan: Laluan baharu di bawah membuatnya.
+No stops yet: Pick stops on the map, or Add stop… below.	Belum ada perhentian: Pilih pada peta, atau Tambah perhentian… di bawah.
+No routes yet: select a signal in the view, then New route for the selected signal.	Belum ada laluan: pilih isyarat dalam paparan, kemudian Laluan baharu untuk isyarat terpilih.
+No versions yet: one is kept every time the map is saved.	Belum ada versi: satu disimpan setiap kali peta disimpan.
 Click a tile first (Shift+click adds more)	Klik jubin dahulu (Shift+klik menambah lagi)
 Export tiles as OBJ	Eksport jubin sebagai OBJ
 nothing there has a model to export	tiada model di situ untuk dieksport
@@ -3297,3 +3416,100 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+klik me
 Export objects and splines as OBJ…	Eksport objek dan spline sebagai OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Klik satu jubin, Shift+klik untuk menambah. Menulis setiap objek, jalan dan barisan objek pada jubin itu ke dalam satu OBJ untuk Blender.
 Chosen:	Dipilih:
+Lean with the surface	Condong ikut permukaan
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Condong mengikut permukaan objek atau spline terdekat di bawahnya (melaraskan putaran X, Y dan Z agar sejajar dengan jalan, jambatan atau dek cerun)
+No object or spline surface underneath	Tiada permukaan objek atau spline di bawah
+To the surface	Ke permukaan
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Seret berus: di mana objek atau spline menutup tanah, tanah dibawa tepat di bawah yang terendah. Tanah yang lebih tinggi diturunkan dan tidak berdiri di atasnya. Tempat yang tidak tertutup, dan di luar berus, kekal.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Ketinggian tambahan daripada garis asas permukaan (0.12 m di bawah permukaan): nilai negatif menurunkan lagi, nilai positif menaikkan lagi. Lalai ialah 0 m.
+Spline saved and reloaded	Spline disimpan dan dimuat semula
+Spline editor…	Editor spline…
+Spline editor	Editor spline
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Sunting fail .sli spline ini: pratonton 2D/3D, profil ketinggian, tekstur, profil grafik dengan pemilih UV, laluan, pengalih titik dan sumber mentah
+Could not find file	Fail tidak ditemui
+Could not read file	Tidak dapat membaca fail
+No .sli file found in the chosen folder	Tiada fail .sli ditemui dalam folder yang dipilih
+New spline	Spline baharu
+Could not save	Gagal menyimpan
+Open folder…	Buka folder…
+Open a spline folder and auto-load its .sli files and textures	Buka folder spline dan muat automatik fail .sli serta teksturnya
+Open spline folder	Buka folder spline
+Open .sli…	Buka .sli…
+OMSI splines	Spline OMSI
+From map selection	Daripada pilihan peta
+Reload	Muat semula
+2D preview	Pratonton 2D
+3D preview	Pratonton 3D
+Profiles	Profil
+Height profiles	Profil ketinggian
+Drag to orbit · Scroll to zoom	Seret untuk putar · Tatal untuk zum
+Reset view	Set semula paparan
+Open a .sli file or click New to start	Buka fail .sli atau klik Baharu untuk mula
+No profiles to preview in 3D	Tiada profil untuk pratonton 3D
+Shifter	Pengalih
+Raw	Mentah
+Add height profile	Tambah profil ketinggian
+Browse texture file…	Layari fail tekstur…
+Alpha	Alfa
+1 – Full alpha	1 – Alfa penuh
+2 – Partial alpha	2 – Alfa separa
+0 – Opaque	0 – Legap
+Remove patchwork_chain	Buang patchwork_chain
+Add texture	Tambah tekstur
+Profile	Profil
+Add point	Tambah titik
+U range on texture (drag handles)	Julat U pada tekstur (seret pemegang)
+Add profile	Tambah profil
+1 – Pedestrian	1 – Pejalan kaki
+2 – Rail	2 – Rel
+3 – Aircraft	3 – Pesawat
+0 – Road	0 – Jalan
+1 – Reverse	1 – Songsang
+2 – Both	2 – Kedua-dua arah
+0 – Forward	0 – Hadapan
+Add path	Tambah laluan
+Offset / Move	Ofset / Alih
+Also shift / flip paths	Alih / cerminkan laluan juga
+Apply offset	Guna ofset
+Flip / Mirror profile	Balik / Cermin profil
+Keep face direction (swap U)	Kekalkan arah permukaan (tukar U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Mencerminkan titik profil merentasi garis tengah (X -> -X) dan menukar pasangan titik supaya orientasi tekstur kekal betul.
+Flip / Mirror	Balik / Cermin
+Reset to original	Set semula ke asal
+Regenerate from editor	Jana semula dari editor
+Apply raw text	Guna teks mentah
+No file loaded	Tiada fail dimuatkan
+textures	tekstur
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Menabur objek yang dipilih di bawah. Shift+klik entri (atau klik kanan: "Tambah ke campuran tumbuhan") untuk memilih beberapa secara rawak. Mengosongkan membuang pokok dan objek campuran.
+Snap to nearby path	Lekap ke laluan berdekatan
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Lekapkan hujung laluan yang dipilih ke hujung laluan berdekatan paling hampir dalam jarak ini
+Maximum snap distance	Jarak lekap maksimum
+Snapped to nearby path	Dilekapkan ke laluan berdekatan
+No nearby path within reach	Tiada laluan berdekatan dalam jarak
+Merged spline	Spline digabungkan
+Merge .sli…	Gabung .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Import spline .sli lain dan gabungkan profil, tekstur dan laluannya di sebelah ini
+Use on map	Guna di peta
+Save changes, reload the spline library and pick this spline in the Roads tool	Simpan perubahan, muat semula pustaka spline dan pilih spline ini dalam alat Jalan
+Snap	Lekap
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Lekapkan bucu yang diseret ke titik berdekatan atau grid 0.05 m (tahan Ctrl untuk matikan)
+0 is straight; positive turns right, negative turns left	0 ialah lurus; positif membelok ke kanan, negatif ke kiri
+Grade	Kecerunan
+Assign	Tetapkan
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Tetapkan tekstur palet yang dipilih pada profil yang dipilih (atau dwiklik lakaran kecil)
+Auto from profiles	Auto daripada profil
+Generate height profiles automatically from the horizontal spans of graphical profiles	Jana profil ketinggian secara automatik daripada julat mendatar profil grafik
+Scale texture by length	Skala tekstur mengikut panjang
+Mirror copy	Salinan cermin
+Fit UVs	Padankan UV
+Mirror UVs	Cerminkan UV
+Lock U/V ratio	Kunci nisbah U/V
+Spline properties	Sifat spline
+Editor only ([onlyeditor])	Editor sahaja ([onlyeditor])
+Centre origin	Tengahkan asalan
+Move the root origin (0, 0) to the horizontal centre of the spline	Alihkan asalan (0, 0) ke tengah mendatar spline
+Ready to lay on the map	Sedia untuk diletakkan di peta
+Save the .sli inside your OMSI Splines folder to place it on the map	Simpan fail .sli dalam folder Splines OMSI untuk meletakkannya di peta
+Hide trees	Sembunyikan pokok
+Trees hidden: click to show trees in the view again	Pokok disembunyikan: klik untuk tunjukkan pokok semula dalam paparan
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Sembunyikan pokok: sembunyikan pokok 2D dan 3D dalam paparan supaya jalan dan persimpangan di bawahnya mudah dilihat

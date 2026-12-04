@@ -3288,6 +3288,125 @@ Fork length	Długość rozwidlenia
 From the road's end to where the branches start; auto: a taper of 1 in 4	Od końca drogi do początku odgałęzień; auto: przejście 1 do 4
 Slip road of the chosen road type	Zjazd wybranego typu drogi
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Zjazd będzie typu wybranego w narzędziu Drogi (węższa jednokierunkowa łącznica); wyłączone: tego samego typu co droga
+History and branches…	Historia i gałęzie…
+days ago	dni temu
+(no message)	(brak opisu)
+someone	ktoś
+Changes made outside openMapper	Zmiany wprowadzone poza openMapper
+The map when its history began	Mapa z chwili rozpoczęcia historii
+Could not keep the version in the map's history	Nie udało się zachować wersji w historii mapy
+History and branches	Historia i gałęzie
+The map's history begins once it is saved into its own folder.	Historia mapy zaczyna się, gdy zostanie zapisana w osobnym folderze.
+What this version is	Czym jest ta wersja
+Keep a version	Zachowaj wersję
+The map as saved, kept in its history with this message	Mapa w zapisanej postaci trafi do historii z tym opisem
+Version	Wersja
+Open a proposal…	Otwórz propozycję…
+Branch:	Gałąź:
+Switch to it	Przełącz na nią
+The map's files become this branch's; the map is read again	Pliki mapy staną się plikami tej gałęzi; mapa zostanie wczytana ponownie
+On branch	Na gałęzi
+Could not switch	Nie udało się przełączyć
+Merge into the current one	Włącz do bieżącej
+The map has unsaved changes: save it before switching or merging.	Mapa ma niezapisane zmiany: zapisz ją przed przełączeniem lub scaleniem.
+branch name	nazwa gałęzi
+New branch	Nowa gałąź
+From the version selected (or the last one); the map stays on its branch	Od wybranej wersji (lub ostatniej); mapa zostaje na swojej gałęzi
+The branch chosen above gets this name	Gałąź wybrana powyżej dostanie tę nazwę
+The branch goes; versions other branches lead to stay	Gałąź zostanie usunięta; wersje, do których prowadzą inne gałęzie, zostają
+Send as a proposal…	Wyślij jako propozycję…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Zmiany wybranej powyżej gałęzi jako jeden plik do wysłania (od wybranej wersji lub od odgałęzienia od bieżącej)
+No versions yet.	Brak wersji.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Kliknij wersję, aby zobaczyć jej zmiany; Ctrl+klik drugiej porównuje obie.
+Keep the message	Zachowaj opis
+Edit the message	Edytuj opis
+Restore this version	Przywróć tę wersję
+The map as it was then, kept as a new version: nothing after it is lost	Mapa taka, jaka była wtedy, zostanie nową wersją: nic po niej nie przepadnie
+The map is back as it was in that version	Mapa wróciła do stanu z tej wersji
+Could not restore	Nie udało się przywrócić
+Open as a new branch	Otwórz jako nową gałąź
+A new branch from this version (named in the field above), and the map switched to it	Nowa gałąź od tej wersji (nazwa z pola powyżej), a mapa zostanie na nią przełączona
+Could not open it as a branch	Nie udało się otworzyć jako gałęzi
+Compare with the map as saved	Porównaj z zapisaną mapą
+Mark the changes on the map	Zaznacz zmiany na mapie
+Nothing changed.	Nic się nie zmieniło.
+added	dodano
+removed	usunięto
+moved	przesunięto
+changed	zmieniono
+tiles with ground changes	kafelki ze zmianami gruntu
+terrain, painting or water	teren, malowanie lub woda
+row of objects	rząd obiektów
+Who changed it?	Kto to zmienił?
+not in the history	brak w historii
+Added:	Dodano:
+Last changed:	Ostatnia zmiana:
+Nothing to merge: the current branch has it all	Nie ma czego scalać: bieżąca gałąź ma już wszystko
+Could not merge	Nie udało się scalić
+Merge	Scal
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Zaznaczone: bierze się z włączanej gałęzi. Konflikt (zmiana po obu stronach) zachowuje Twoją wersję, chyba że wybierzesz ich.
+Conflicts:	Konflikty:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Nowe obiekty i spline'y po obu stronach dostały te same IDCode; ich obiekty dostaną nowe:
+Take all of theirs	Weź wszystko ich
+Keep all of mine	Zachowaj wszystko moje
+mine	moje
+theirs	ich
+The map has unsaved changes: save it before merging.	Mapa ma niezapisane zmiany: zapisz ją przed scaleniem.
+Merged	Scalono
+The branch has no changes to send	Gałąź nie ma zmian do wysłania
+openMapper proposal	Propozycja openMapper
+Send a proposal	Wyślij propozycję
+Proposal saved:	Propozycja zapisana:
+Could not save the proposal	Nie udało się zapisać propozycji
+Open a proposal	Otwórz propozycję
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Ta mapa nigdy nie miała wersji, względem której powstała propozycja: porównanie idzie z kopiami z samej propozycji
+Proposal opened as branch	Propozycja otwarta jako gałąź
+Could not open the proposal	Nie udało się otworzyć propozycji
+the global settings and the tile list	ustawienia ogólne i lista kafelków
+the map's description	opis mapy
+a tile's painting	malowanie kafelka
+a tile's terrain	teren kafelka
+a tile's water	woda kafelka
+a tile's objects and splines	obiekty i spline'y kafelka
+a depot file	plik zajezdni
+the traffic and AI	ruch i AI
+a branch of this name is there already	gałąź o tej nazwie już istnieje
+The map is on this branch: switch to another first	Mapa jest na tej gałęzi: najpierw przełącz na inną
+Changes before switching branch	Zmiany przed przełączeniem gałęzi
+Changes before restoring a version	Zmiany przed przywróceniem wersji
+Restored the version	Przywrócono wersję
+Changes before merging	Zmiany przed scaleniem
+No such version	Nie ma takiej wersji
+a file of the proposal is damaged	plik propozycji jest uszkodzony
+The map has no history yet	Mapa nie ma jeszcze historii
+The version the proposal is against (as it had it)	Wersja, względem której powstała propozycja (taka, jaką miała)
+Proposal	Propozycja
+a file kept in the history is damaged	plik zapisany w historii jest uszkodzony
+Every version since the map's history began: File > History and branches	Każda wersja od początku historii mapy: Plik > Historia i gałęzie
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Pliki zastąpione przez każdy z ostatnich 10 zapisów: przywróć mapę do stanu sprzed jednego z nich
+Every version the map was saved as: what changed, branches, merging, proposals	Każda wersja, w której zapisano mapę: co się zmieniło, gałęzie, scalanie, propozycje
+Save the map first, and choose a branch other than the one the map is on	Najpierw zapisz mapę i wybierz inną gałąź niż ta, na której jest mapa
+Save the map first	Najpierw zapisz mapę
+Type a name in the field first	Najpierw wpisz nazwę w polu
+Save the map first, and type the new branch's name in the field above	Najpierw zapisz mapę i wpisz nazwę nowej gałęzi w polu powyżej
+The keys as in Help > Controls	Klawisze jak w Pomoc > Sterowanie
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Własne sterowanie openMapper: kamera jak wybrano w „Kamera”, klawisze jak w Pomoc > Sterowanie
+Saved, but the scripts' loader could not be written:	Zapisano, ale nie udało się zapisać programu ładującego skrypty:
+The scripts' loader could not be written:	Nie udało się zapisać programu ładującego skrypty:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Kliknij coś, aby zmienić to po prawej; Shift+klik dodaje kolejne, Shift+przeciągnięcie po ziemi zaznacza prostokątem
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Wybierz typ drogi, kliknij, gdzie się zaczyna i dokąd prowadzi; prawy klik lub Esc kończy
+Pick an object in the catalogue and click on the map to place it	Wybierz obiekt w katalogu i kliknij na mapie, aby go postawić
+Choose on the left what to place, then click on the map	Wybierz po lewej, co postawić, potem kliknij na mapie
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Przeciągaj po ziemi, aby ją kształtować; pędzel i jego rozmiar są w panelu po lewej
+Pick a ground texture on the left and drag on the ground to paint it	Wybierz po lewej teksturę ziemi i przeciągaj po ziemi, aby malować
+Click beside the map to add a tile; click a tile for its water and imagery	Kliknij obok mapy, aby dodać kafelek; kliknij kafelek, by ustawić jego wodę i zdjęcia
+Snap a vertex of this object to another vertex	Przyciągnij wierzchołek tego obiektu do innego wierzchołka
+Snap an edge of this object to another edge or road	Przyciągnij krawędź tego obiektu do innej krawędzi lub drogi
+No groups yet: select things in the view, type a name above and keep them.	Brak grup: zaznacz coś w widoku, wpisz nazwę powyżej i zachowaj.
+No lines yet: New line below makes one.	Brak linii: Nowa linia poniżej ją tworzy.
+No stops yet: Pick stops on the map, or Add stop… below.	Brak przystanków: Wybierz na mapie lub Dodaj przystanek… poniżej.
+No routes yet: select a signal in the view, then New route for the selected signal.	Brak tras: zaznacz sygnał w widoku, potem Nowa trasa dla zaznaczonego sygnału.
+No versions yet: one is kept every time the map is saved.	Brak wersji: jedna jest zachowywana przy każdym zapisie mapy.
 Click a tile first (Shift+click adds more)	Najpierw kliknij kafelek (Shift+klik dodaje kolejne)
 Export tiles as OBJ	Eksport kafelków do OBJ
 nothing there has a model to export	nie ma tam modelu do eksportu
@@ -3297,3 +3416,100 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+klik do
 Export objects and splines as OBJ…	Eksport obiektów i splajnów do OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Kliknij kafelek, Shift+klik dodaje kolejne. Zapisuje każdy obiekt, drogę i rząd obiektów tych kafelków do jednego OBJ dla Blendera.
 Chosen:	Wybrane:
+Lean with the surface	Pochyl według powierzchni
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Pochylenie do najbliższej powierzchni obiektu lub splajnu pod spodem (dostosowuje obrót X, Y i Z do nachylonej drogi, mostu lub płyty)
+No object or spline surface underneath	Pod spodem nie ma powierzchni obiektu ani splajnu
+To the surface	Do powierzchni
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Przeciągnij pędzel: tam, gdzie obiekt lub splajn przykrywa grunt, grunt schodzi tuż pod niższy z nich. Wyższy grunt jest obniżany i nie wystaje ponad nie. Miejsce bez nich i wszystko poza pędzlem zostaje.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Dodatkowe przesunięcie wysokości względem poziomu bazowego (0,12 m pod powierzchnią): ujemne obniża bardziej, dodatnie podnosi wyżej. Domyślnie 0 m.
+Spline saved and reloaded	Splajn zapisany i przeładowany
+Spline editor…	Edytor splajnów…
+Spline editor	Edytor splajnów
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Edytuj plik .sli tego splajnu: podgląd 2D/3D, profile wysokości, tekstury, profile graficzne z wyborem UV, ścieżki, przesuwanie punktów i kod źródłowy
+Could not find file	Nie znaleziono pliku
+Could not read file	Nie można odczytać pliku
+No .sli file found in the chosen folder	Nie znaleziono pliku .sli w wybranym folderze
+New spline	Nowy splajn
+Could not save	Nie udało się zapisać
+Open folder…	Otwórz folder…
+Open a spline folder and auto-load its .sli files and textures	Otwórz folder splajnów i automatycznie wczytaj pliki .sli oraz tekstury
+Open spline folder	Otwórz folder splajnów
+Open .sli…	Otwórz .sli…
+OMSI splines	Splajny OMSI
+From map selection	Z zaznaczenia na mapie
+Reload	Przeładuj
+2D preview	Podgląd 2D
+3D preview	Podgląd 3D
+Profiles	Profile
+Height profiles	Profile wysokości
+Drag to orbit · Scroll to zoom	Przeciągnij, aby obrócić · Przewiń, aby powiększyć
+Reset view	Resetuj widok
+Open a .sli file or click New to start	Otwórz plik .sli lub kliknij Nowy, aby rozpocząć
+No profiles to preview in 3D	Brak profili do podglądu 3D
+Shifter	Przesuń
+Raw	Źródło
+Add height profile	Dodaj profil wysokości
+Browse texture file…	Wybierz plik tekstury…
+Alpha	Alfa
+1 – Full alpha	1 – Pełna alfa
+2 – Partial alpha	2 – Częściowa alfa
+0 – Opaque	0 – Nieprzezroczysty
+Remove patchwork_chain	Usuń patchwork_chain
+Add texture	Dodaj teksturę
+Profile	Profil
+Add point	Dodaj punkt
+U range on texture (drag handles)	Zakres U na teksturze (przeciągnij uchwyty)
+Add profile	Dodaj profil
+1 – Pedestrian	1 – Pieszy
+2 – Rail	2 – Szyna
+3 – Aircraft	3 – Samolot
+0 – Road	0 – Droga
+1 – Reverse	1 – Wstecz
+2 – Both	2 – Obie strony
+0 – Forward	0 – Naprzód
+Add path	Dodaj ścieżkę
+Offset / Move	Przesunięcie / Ruch
+Also shift / flip paths	Przesuń / odbij także ścieżki
+Apply offset	Zastosuj przesunięcie
+Flip / Mirror profile	Odbij profil
+Keep face direction (swap U)	Zachowaj kierunek ścian (zamień U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Odbija punkty profilu względem osi (X -> -X) i zamienia pary punktów, aby zachować orientację tekstury.
+Flip / Mirror	Odbij
+Reset to original	Przywróć oryginał
+Regenerate from editor	Wygeneruj z edytora
+Apply raw text	Zastosuj kod źródłowy
+No file loaded	Nie wczytano pliku
+textures	tekstur
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Sadzi obiekt wybrany poniżej. Shift+klik na pozycjach (lub prawy klik: „Dodaj do mieszanki roślin"), aby wybrać kilka losowo. Usuwanie zabiera drzewa i obiekty mieszanki.
+Snap to nearby path	Przyciągnij do pobliskiej ścieżki
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Przyciągnij końce zaznaczonych ścieżek do najbliższego końca pobliskiej ścieżki w tej odległości
+Maximum snap distance	Maksymalna odległość przyciągania
+Snapped to nearby path	Przyciągnięto do pobliskiej ścieżki
+No nearby path within reach	Brak pobliskiej ścieżki w zasięgu
+Merged spline	Połączono splajn
+Merge .sli…	Połącz .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Zaimportuj inny splajn .sli i połącz jego profile, tekstury oraz ścieżki obok bieżącego
+Use on map	Użyj na mapie
+Save changes, reload the spline library and pick this spline in the Roads tool	Zapisz zmiany, przeładuj bibliotekę splajnów i wybierz ten splajn w narzędziu Dróg
+Snap	Przyciąganie
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Przyciągaj przeciągane wierzchołki do pobliskich punktów lub siatki 0,05 m (przytrzymaj Ctrl, aby wyłączyć)
+0 is straight; positive turns right, negative turns left	0 to prosta; dodatnie skręca w prawo, ujemne w lewo
+Grade	Nachylenie
+Assign	Przypisz
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Przypisz wybraną teksturę z palety do zaznaczonego profilu (lub kliknij dwukrotnie miniaturę)
+Auto from profiles	Auto z profili
+Generate height profiles automatically from the horizontal spans of graphical profiles	Automatycznie wygeneruj profile wysokości na podstawie poziomych odcinków profili graficznych
+Scale texture by length	Skaluj teksturę do długości
+Mirror copy	Kopia lustrzana
+Fit UVs	Dopasuj UV
+Mirror UVs	Odbij UV
+Lock U/V ratio	Zablokuj proporcję U/V
+Spline properties	Właściwości splajnu
+Editor only ([onlyeditor])	Tylko w edytorze ([onlyeditor])
+Centre origin	Wyśrodkuj początek
+Move the root origin (0, 0) to the horizontal centre of the spline	Przenieś punkt początkowy (0, 0) na poziomy środek splajnu
+Ready to lay on the map	Gotowe do ułożenia na mapie
+Save the .sli inside your OMSI Splines folder to place it on the map	Zapisz plik .sli w folderze Splines w OMSI, aby móc go ułożyć na mapie
+Hide trees	Ukryj drzewa
+Trees hidden: click to show trees in the view again	Drzewa ukryte: kliknij, aby ponownie pokazać drzewa w widoku
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ukryj drzewa: ukrywa drzewa 2D i 3D w widoku, aby łatwo widzieć drogi i skrzyżowania pod nimi

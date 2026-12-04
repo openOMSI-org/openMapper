@@ -31,6 +31,8 @@ use crate::theme::pal;
 #[derive(Default)]
 pub struct Bridge {
     pub overlay: bool,
+    /// How opaque the whole overlay is (each tile's own on top of it).
+    pub opacity: f32,
     /// The map lies on the Earth (imagery can be loaded).
     pub placed: bool,
     pub tile: Option<TileRow>,
@@ -49,6 +51,8 @@ pub struct TileRow {
 pub enum Request {
     Open,
     Overlay(bool),
+    /// The whole overlay's opacity.
+    OverlayOpacity(f32),
     Visible(TileKey, bool),
     Opacity(TileKey, f32),
     LoadImagery(TileKey),
@@ -57,11 +61,17 @@ pub enum Request {
     OwnPicture(TileKey),
 }
 
-/// View menu: the overlay on or off.
+/// View menu: the overlay on or off, and how opaque it is.
 pub fn view_menu(ui: &mut egui::Ui, b: &mut Bridge) {
     let mut on = b.overlay;
     if crate::ui::check(ui, &mut on, icons::labelled(Icon::Satellite, tr("Satellite overlay", "Спутниковая подложка"))).changed() {
         b.requests.push(Request::Overlay(on));
+    }
+    if on {
+        let mut op = b.opacity;
+        if ui.add(egui::Slider::new(&mut op, 0.0..=1.0).text(tr("opacity", "непрозрачность"))).changed() {
+            b.requests.push(Request::OverlayOpacity(op));
+        }
     }
 }
 
@@ -166,12 +176,15 @@ impl Slippy {
             std::thread::spawn(move || loop {
                 let (src, prefs, id) = {
                     let (m, cv) = &*q;
-                    let mut v = m.lock().unwrap();
-                    while v.is_empty() {
-                        v = cv.wait(v).unwrap();
+                    // (a worker that panicked leaves the list as it was: the others go on with it)
+                    let mut v = m.lock().unwrap_or_else(|e| e.into_inner());
+                    loop {
+                        // (the newest wish first: what is on the screen now)
+                        if let Some(w) = v.pop() {
+                            break w;
+                        }
+                        v = cv.wait(v).unwrap_or_else(|e| e.into_inner());
                     }
-                    // (the newest wish first: what is on the screen now)
-                    v.pop().unwrap()
                 };
                 let img = match fetch::tile(&src, &prefs, id.1, id.2, id.3) {
                     Ok(fetch::Tile::Data(b)) => image::load_from_memory(&b).ok().map(|i| {
@@ -278,7 +291,7 @@ impl Slippy {
         }
         if !wants.is_empty() {
             let (m, cv) = &*self.queue;
-            let mut q = m.lock().unwrap();
+            let mut q = m.lock().unwrap_or_else(|e| e.into_inner());
             // (what was wished before and not fetched yet is forgotten: asked again if it
             // is still on the screen)
             for w in q.drain(..) {
@@ -311,7 +324,8 @@ struct Probe {
 
 /// A bake of an own picture's pieces.
 struct Bake {
-    rx: Receiver<(TileKey, Mips)>,
+    /// A tile's piece, and why its file could not be written (the full pieces only).
+    rx: Receiver<(TileKey, Mips, Option<String>)>,
     full: bool,
 }
 
@@ -710,6 +724,7 @@ impl GeoUi {
     pub fn fill_bridge(&mut self, b: &mut Bridge, ed: &Editor) {
         self.follow(ed);
         b.overlay = self.file.overlay;
+        b.opacity = self.file.opacity;
         b.placed = self.georef().is_some();
         b.tile = ed.picked_tile.filter(|k| ed.doc.as_ref().map(|d| d.tiles.contains_key(k)).unwrap_or(false)).map(|k| {
             let t = self.file.tile(k);
@@ -723,6 +738,10 @@ impl GeoUi {
                 Request::Open => self.open = true,
                 Request::Overlay(on) => {
                     self.file.overlay = on;
+                    self.touch();
+                }
+                Request::OverlayOpacity(o) => {
+                    self.file.opacity = o;
                     self.touch();
                 }
                 Request::Visible(k, v) => {
@@ -865,7 +884,7 @@ impl GeoUi {
             }
         }
         let Some(e) = end else { return };
-        let j = self.job.take().unwrap();
+        let Some(j) = self.job.take() else { return };
         let n = j.done.load(Ordering::Relaxed);
         if mine && !self.heights.is_empty() {
             if let Some(doc) = ed.doc.as_mut() {
@@ -877,7 +896,7 @@ impl GeoUi {
                         continue;
                     }
                     ed.history.touch_tile(doc, k);
-                    let t = doc.tiles.get_mut(&k).unwrap();
+                    let Some(t) = doc.tiles.get_mut(&k) else { continue };
                     t.terrain.heights = h;
                     t.touch_terrain();
                     self.file.tile_mut(k).terrain = Some(sources::TERRARIUM.into());
@@ -1039,7 +1058,7 @@ impl GeoUi {
             Err(std::sync::mpsc::TryRecvError::Disconnected) => return,
         };
         let Some(got) = got else { return };
-        let job = self.aerial_job.take().expect("asked for above");
+        let Some(job) = self.aerial_job.take() else { return };
         match got {
             Ok(done) => {
                 g::aerial::note(&mut self.file, &done, job.stamp);
@@ -1132,12 +1151,13 @@ impl GeoUi {
             let n = if full { pic.piece_size(t, img.width()) } else { 384 };
             for k in keys {
                 let piece = own::cut(&pic, &img, k, t, n);
+                let mut failed = None;
                 if full {
                     let p = g::own_path(&dir, k);
-                    let _ = std::fs::create_dir_all(p.parent().unwrap());
-                    let _ = piece.save(&p);
+                    let wrote = p.parent().map_or(Ok(()), std::fs::create_dir_all).map_err(|e| e.to_string()).and_then(|_| piece.save(&p).map_err(|e| e.to_string()));
+                    failed = wrote.err();
                 }
-                if tx.send((k, Mips::of(piece, max))).is_err() {
+                if tx.send((k, Mips::of(piece, max), failed)).is_err() {
                     return;
                 }
             }
@@ -1149,7 +1169,10 @@ impl GeoUi {
         if let Some(b) = &self.bake {
             loop {
                 match b.rx.try_recv() {
-                    Ok((k, m)) => {
+                    Ok((k, m, failed)) => {
+                        if let Some(e) = failed {
+                            self.errors.push(format!("{} {}, {}: {e}", tr("Tile", "Тайл"), k.0, k.1));
+                        }
                         if b.full {
                             // (the file is new: the next look at it reads it again)
                             self.shown.remove(&k);
@@ -1735,7 +1758,7 @@ impl GeoUi {
                 }
                 let loaded = l.terrain.heights.clone();
                 ed.history.touch_tile(doc, nk);
-                let t = doc.tiles.get_mut(&nk).unwrap();
+                let Some(t) = doc.tiles.get_mut(&nk) else { continue };
                 // (12 samples: 60 m on a 300 m tile)
                 crate::geo::elevation::fit_edge(&mut t.terrain.heights, &loaded, n, (-dx, -dy), 12);
                 t.touch_terrain();
@@ -1899,7 +1922,7 @@ impl GeoUi {
             }
         });
         if remove {
-            let p = self.file.pictures.remove(&id).unwrap();
+            let Some(p) = self.file.pictures.remove(&id) else { return };
             for k in p.tiles() {
                 if self.file.tile(k).own.as_deref() == Some(id.as_str()) {
                     self.file.tile_mut(k).own = None;
@@ -1916,7 +1939,9 @@ impl GeoUi {
             return;
         }
         if fit != before {
-            self.file.pictures.get_mut(&id).unwrap().fit = fit;
+            if let Some(p) = self.file.pictures.get_mut(&id) {
+                p.fit = fit;
+            }
             self.fit_changed = Some(Instant::now());
             self.touch();
         }

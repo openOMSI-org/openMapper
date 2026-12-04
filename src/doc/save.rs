@@ -768,6 +768,32 @@ pub(crate) fn attachment_at(s: &mut String, a: &SplineAttachment, spline_index: 
 mod tests {
     use super::*;
 
+    /// A measurement, not a check: how long a whole big map's save takes, the part on the
+    /// window's thread (the copy) and the writing (`OPENMAPPER_BIG_MAP=<a map folder, copied
+    /// first> cargo test --release what_a_big_maps_save_costs -- --ignored --nocapture`).
+    #[test]
+    #[ignore]
+    fn what_a_big_maps_save_costs() {
+        let Some(map) = std::env::var_os("OPENMAPPER_BIG_MAP").map(std::path::PathBuf::from) else {
+            eprintln!("OPENMAPPER_BIG_MAP not set: skipped");
+            return;
+        };
+        let roots = crate::install::Roots { omsi: map.join("no-omsi"), content: map.parent().and_then(|p| p.parent()).map(|p| p.to_path_buf()).unwrap_or_default() };
+        let t = std::time::Instant::now();
+        let mut doc = Document::load(&roots, &map.join("global.cfg"), |_| {}).unwrap();
+        let read = t.elapsed();
+        for t in doc.tiles.values_mut() {
+            t.dirty = true;
+        }
+        doc.global_dirty = true;
+        let t = std::time::Instant::now();
+        let job = prepare_save(&doc);
+        let copy = t.elapsed();
+        let t = std::time::Instant::now();
+        job.run().unwrap();
+        eprintln!("{} tiles: read {:.2} s, copied for the save {:.0} ms, written {:.2} s", doc.tiles.len(), read.as_secs_f64(), copy.as_secs_f64() * 1000.0, t.elapsed().as_secs_f64());
+    }
+
     /// What is written reads back through openOMSI's own reader unchanged.
     #[test]
     fn a_tile_reads_back() {

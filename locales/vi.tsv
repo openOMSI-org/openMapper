@@ -3288,6 +3288,125 @@ Fork length	Chiều dài ngã ba
 From the road's end to where the branches start; auto: a taper of 1 in 4	Từ đầu đường đến chỗ các nhánh bắt đầu; tự động: đoạn chuyển tiếp 1 trên 4
 Slip road of the chosen road type	Lối ra theo loại đường đã chọn
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Lối ra sẽ là loại đã chọn trong công cụ Đường (đường dẫn một chiều hẹp hơn); tắt: cùng loại với đường
+History and branches…	Lịch sử và nhánh…
+days ago	ngày trước
+(no message)	(không có mô tả)
+someone	ai đó
+Changes made outside openMapper	Thay đổi thực hiện bên ngoài openMapper
+The map when its history began	Bản đồ khi lịch sử bắt đầu
+Could not keep the version in the map's history	Không thể lưu phiên bản vào lịch sử của bản đồ
+History and branches	Lịch sử và nhánh
+The map's history begins once it is saved into its own folder.	Lịch sử của bản đồ bắt đầu khi bản đồ được lưu vào thư mục riêng.
+What this version is	Phiên bản này là gì
+Keep a version	Giữ một phiên bản
+The map as saved, kept in its history with this message	Bản đồ như đã lưu, được giữ trong lịch sử cùng mô tả này
+Version	Phiên bản
+Open a proposal…	Mở một đề xuất…
+Branch:	Nhánh:
+Switch to it	Chuyển sang nhánh đó
+The map's files become this branch's; the map is read again	Các tệp của bản đồ trở thành tệp của nhánh này; bản đồ được đọc lại
+On branch	Đang ở nhánh
+Could not switch	Không thể chuyển
+Merge into the current one	Gộp vào nhánh hiện tại
+The map has unsaved changes: save it before switching or merging.	Bản đồ có thay đổi chưa lưu: hãy lưu trước khi chuyển hoặc gộp.
+branch name	tên nhánh
+New branch	Nhánh mới
+From the version selected (or the last one); the map stays on its branch	Từ phiên bản đã chọn (hoặc phiên bản cuối); bản đồ vẫn ở nhánh của nó
+The branch chosen above gets this name	Nhánh đã chọn ở trên sẽ có tên này
+The branch goes; versions other branches lead to stay	Nhánh bị xóa; các phiên bản mà nhánh khác dẫn tới vẫn còn
+Send as a proposal…	Gửi dưới dạng đề xuất…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Những gì nhánh đã chọn ở trên đã thay đổi, gói trong một tệp để gửi (từ phiên bản đã chọn, hoặc từ khi tách khỏi nhánh hiện tại)
+No versions yet.	Chưa có phiên bản nào.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Nhấp vào một phiên bản để xem nó đã thay đổi gì; Ctrl+nhấp vào phiên bản thứ hai để so sánh hai phiên bản.
+Keep the message	Giữ mô tả
+Edit the message	Sửa mô tả
+Restore this version	Khôi phục phiên bản này
+The map as it was then, kept as a new version: nothing after it is lost	Bản đồ như lúc đó, được giữ thành phiên bản mới: không mất gì sau nó
+The map is back as it was in that version	Bản đồ đã trở lại như ở phiên bản đó
+Could not restore	Không thể khôi phục
+Open as a new branch	Mở thành nhánh mới
+A new branch from this version (named in the field above), and the map switched to it	Một nhánh mới từ phiên bản này (tên ở ô phía trên), và bản đồ chuyển sang nhánh đó
+Could not open it as a branch	Không thể mở thành nhánh
+Compare with the map as saved	So sánh với bản đồ đã lưu
+Mark the changes on the map	Đánh dấu các thay đổi trên bản đồ
+Nothing changed.	Không có gì thay đổi.
+added	đã thêm
+removed	đã xóa
+moved	đã di chuyển
+changed	đã thay đổi
+tiles with ground changes	ô có thay đổi về mặt đất
+terrain, painting or water	địa hình, tô màu hoặc nước
+row of objects	hàng đối tượng
+Who changed it?	Ai đã thay đổi?
+not in the history	không có trong lịch sử
+Added:	Đã thêm:
+Last changed:	Thay đổi gần nhất:
+Nothing to merge: the current branch has it all	Không có gì để gộp: nhánh hiện tại đã có tất cả
+Could not merge	Không thể gộp
+Merge	Gộp
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Đã đánh dấu: lấy từ nhánh được gộp vào. Xung đột (thay đổi ở cả hai phía) giữ bản của bạn trừ khi bạn chọn bản của họ.
+Conflicts:	Xung đột:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Đối tượng và spline mới ở cả hai phía có cùng IDCode; bên họ sẽ được cấp mã mới:
+Take all of theirs	Lấy tất cả của họ
+Keep all of mine	Giữ tất cả của tôi
+mine	của tôi
+theirs	của họ
+The map has unsaved changes: save it before merging.	Bản đồ có thay đổi chưa lưu: hãy lưu trước khi gộp.
+Merged	Đã gộp
+The branch has no changes to send	Nhánh không có thay đổi nào để gửi
+openMapper proposal	Đề xuất openMapper
+Send a proposal	Gửi đề xuất
+Proposal saved:	Đã lưu đề xuất:
+Could not save the proposal	Không thể lưu đề xuất
+Open a proposal	Mở đề xuất
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Bản đồ này chưa từng có phiên bản mà đề xuất được lập dựa trên: nó được so sánh với các bản sao đi kèm đề xuất
+Proposal opened as branch	Đã mở đề xuất thành nhánh
+Could not open the proposal	Không thể mở đề xuất
+the global settings and the tile list	cài đặt chung và danh sách ô
+the map's description	mô tả của bản đồ
+a tile's painting	màu tô của một ô
+a tile's terrain	địa hình của một ô
+a tile's water	nước của một ô
+a tile's objects and splines	đối tượng và spline của một ô
+a depot file	một tệp depot
+the traffic and AI	giao thông và AI
+a branch of this name is there already	đã có nhánh với tên này
+The map is on this branch: switch to another first	Bản đồ đang ở nhánh này: hãy chuyển sang nhánh khác trước
+Changes before switching branch	Thay đổi trước khi chuyển nhánh
+Changes before restoring a version	Thay đổi trước khi khôi phục phiên bản
+Restored the version	Đã khôi phục phiên bản
+Changes before merging	Thay đổi trước khi gộp
+No such version	Không có phiên bản như vậy
+a file of the proposal is damaged	một tệp của đề xuất bị hỏng
+The map has no history yet	Bản đồ chưa có lịch sử
+The version the proposal is against (as it had it)	Phiên bản mà đề xuất dựa trên (như phía họ có)
+Proposal	Đề xuất
+a file kept in the history is damaged	một tệp lưu trong lịch sử bị hỏng
+Every version since the map's history began: File > History and branches	Mọi phiên bản kể từ khi lịch sử bản đồ bắt đầu: Tệp > Lịch sử và nhánh
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Các tệp mà mỗi lần trong 10 lần lưu gần nhất đã thay thế: đưa bản đồ về như trước một trong số đó
+Every version the map was saved as: what changed, branches, merging, proposals	Mọi phiên bản mà bản đồ đã được lưu: những gì đã thay đổi, nhánh, hợp nhất, đề xuất
+Save the map first, and choose a branch other than the one the map is on	Hãy lưu bản đồ trước, rồi chọn một nhánh khác với nhánh mà bản đồ đang ở
+Save the map first	Hãy lưu bản đồ trước
+Type a name in the field first	Hãy nhập tên vào ô trước
+Save the map first, and type the new branch's name in the field above	Hãy lưu bản đồ trước, rồi nhập tên nhánh mới vào ô phía trên
+The keys as in Help > Controls	Phím như trong Trợ giúp > Điều khiển
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Điều khiển riêng của openMapper: camera như đã chọn ở Camera, phím như trong Trợ giúp > Điều khiển
+Saved, but the scripts' loader could not be written:	Đã lưu, nhưng không ghi được trình nạp script:
+The scripts' loader could not be written:	Không ghi được trình nạp script:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Nhấp vào một thứ để sửa nó ở bên phải; Shift+nhấp để thêm, Shift+kéo trên mặt đất để chọn bằng khung
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Chọn loại đường, nhấp nơi đường bắt đầu và nơi nó đi tới; nhấp phải hoặc Esc để dừng
+Pick an object in the catalogue and click on the map to place it	Chọn một vật thể trong danh mục và nhấp lên bản đồ để đặt nó
+Choose on the left what to place, then click on the map	Chọn ở bên trái thứ cần đặt, rồi nhấp lên bản đồ
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Kéo trên mặt đất để tạo hình; cọ và kích thước của nó ở bảng bên trái
+Pick a ground texture on the left and drag on the ground to paint it	Chọn kết cấu mặt đất ở bên trái và kéo trên mặt đất để tô
+Click beside the map to add a tile; click a tile for its water and imagery	Nhấp bên cạnh bản đồ để thêm ô; nhấp vào một ô để chỉnh nước và ảnh của nó
+Snap a vertex of this object to another vertex	Đưa một đỉnh của đối tượng này sang một đỉnh khác
+Snap an edge of this object to another edge or road	Đưa một cạnh của đối tượng này sang một cạnh hoặc đường khác
+No groups yet: select things in the view, type a name above and keep them.	Chưa có nhóm: chọn các thứ trong khung nhìn, nhập tên ở trên và giữ lại.
+No lines yet: New line below makes one.	Chưa có tuyến: Tuyến mới ở dưới sẽ tạo một tuyến.
+No stops yet: Pick stops on the map, or Add stop… below.	Chưa có điểm dừng: Chọn điểm dừng trên bản đồ, hoặc Thêm điểm dừng… ở dưới.
+No routes yet: select a signal in the view, then New route for the selected signal.	Chưa có tuyến: chọn một tín hiệu trong khung nhìn, rồi Tuyến mới cho tín hiệu đã chọn.
+No versions yet: one is kept every time the map is saved.	Chưa có phiên bản: mỗi lần lưu bản đồ sẽ giữ lại một phiên bản.
 Click a tile first (Shift+click adds more)	Hãy nhấp một ô trước (Shift+nhấp để thêm)
 Export tiles as OBJ	Xuất các ô thành OBJ
 nothing there has a model to export	ở đó không có mô hình nào để xuất
@@ -3297,3 +3416,100 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+nhấp 
 Export objects and splines as OBJ…	Xuất đối tượng và spline thành OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Nhấp một ô, Shift+nhấp để thêm. Ghi mọi đối tượng, đường và hàng đối tượng trên các ô đó vào một OBJ cho Blender.
 Chosen:	Đã chọn:
+Lean with the surface	Nghiêng theo bề mặt
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Nghiêng theo bề mặt vật thể hoặc spline gần nhất bên dưới (điều chỉnh góc xoay X, Y và Z khớp với đường dốc, cầu hoặc sàn)
+No object or spline surface underneath	Không có bề mặt vật thể hoặc spline bên dưới
+To the surface	Tới bề mặt
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Kéo cọ: nơi vật thể hoặc spline che mặt đất, mặt đất được đưa xuống ngay dưới bề mặt thấp nhất. Mặt đất cao hơn bị hạ xuống nên không cao hơn chúng. Chỗ không có gì che, và ngoài cọ, giữ nguyên.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Độ lệch chiều cao bổ sung so với mốc chuẩn (thấp hơn bề mặt 0,12 m): số âm hạ thấp thêm, số dương nâng cao thêm. Mặc định là 0 m.
+Spline saved and reloaded	Đã lưu và tải lại spline
+Spline editor…	Trình chỉnh sửa spline…
+Spline editor	Trình chỉnh sửa spline
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Chỉnh sửa tệp .sli của spline này: xem trước 2D/3D, biên dạng độ cao, vật liệu, biên dạng đồ họa có bộ chọn UV, làn đường, dịch điểm và mã nguồn
+Could not find file	Không tìm thấy tệp
+Could not read file	Không thể đọc tệp
+No .sli file found in the chosen folder	Không tìm thấy tệp .sli trong thư mục đã chọn
+New spline	Spline mới
+Could not save	Không thể lưu
+Open folder…	Mở thư mục…
+Open a spline folder and auto-load its .sli files and textures	Mở thư mục spline và tự động tải các tệp .sli cùng vật liệu
+Open spline folder	Mở thư mục spline
+Open .sli…	Mở .sli…
+OMSI splines	Spline OMSI
+From map selection	Từ đối tượng đang chọn
+Reload	Tải lại
+2D preview	Xem trước 2D
+3D preview	Xem trước 3D
+Profiles	Biên dạng
+Height profiles	Biên dạng độ cao
+Drag to orbit · Scroll to zoom	Kéo để xoay · Cuộn để thu phóng
+Reset view	Đặt lại góc nhìn
+Open a .sli file or click New to start	Mở tệp .sli hoặc nhấn Mới để bắt đầu
+No profiles to preview in 3D	Không có biên dạng để xem trước 3D
+Shifter	Dịch / Lật
+Raw	Mã nguồn
+Add height profile	Thêm biên dạng độ cao
+Browse texture file…	Chọn tệp vật liệu…
+Alpha	Alpha
+1 – Full alpha	1 – Alpha toàn phần
+2 – Partial alpha	2 – Alpha bán phần
+0 – Opaque	0 – Không trong suốt
+Remove patchwork_chain	Xóa patchwork_chain
+Add texture	Thêm vật liệu
+Profile	Biên dạng
+Add point	Thêm điểm
+U range on texture (drag handles)	Vùng U trên vật liệu (kéo hai cạnh)
+Add profile	Thêm biên dạng
+1 – Pedestrian	1 – Người đi bộ
+2 – Rail	2 – Đường ray
+3 – Aircraft	3 – Máy bay
+0 – Road	0 – Đường bộ
+1 – Reverse	1 – Ngược chiều
+2 – Both	2 – Hai chiều
+0 – Forward	0 – Thuận chiều
+Add path	Thêm làn
+Offset / Move	Độ lệch / Di chuyển
+Also shift / flip paths	Cũng dịch / lật các làn
+Apply offset	Áp dụng độ lệch
+Flip / Mirror profile	Lật / Đối xứng biên dạng
+Keep face direction (swap U)	Giữ hướng mặt (đổi U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Đối xứng các điểm biên dạng qua trục giữa (X -> -X) và hoán đổi cặp điểm để giữ đúng hướng vật liệu.
+Flip / Mirror	Lật / Đối xứng
+Reset to original	Khôi phục bản gốc
+Regenerate from editor	Tạo lại từ trình chỉnh sửa
+Apply raw text	Áp dụng mã nguồn
+No file loaded	Chưa tải tệp nào
+textures	vật liệu
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Gieo đối tượng chọn bên dưới. Shift+nhấp vào mục (hoặc nhấp chuột phải: "Thêm vào hỗn hợp cây") để chọn ngẫu nhiên nhiều loại. Xóa sẽ gỡ cây và các đối tượng của hỗn hợp.
+Snap to nearby path	Bắt dính vào đường gần đó
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Bắt dính các đầu của những đường đã chọn vào đầu đường gần nhất trong khoảng cách này
+Maximum snap distance	Khoảng cách bắt dính tối đa
+Snapped to nearby path	Đã bắt dính vào đường gần đó
+No nearby path within reach	Không có đường gần nào trong phạm vi
+Merged spline	Đã gộp spline
+Merge .sli…	Gộp .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Nhập một spline .sli khác và gộp các mặt cắt, kết cấu và đường đi của nó cạnh spline này
+Use on map	Dùng trên bản đồ
+Save changes, reload the spline library and pick this spline in the Roads tool	Lưu thay đổi, tải lại thư viện spline và chọn spline này trong công cụ Đường
+Snap	Bắt dính
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Bắt dính đỉnh đang kéo vào điểm gần đó hoặc lưới 0,05 m (giữ Ctrl để tắt)
+0 is straight; positive turns right, negative turns left	0 là đường thẳng; số dương rẽ phải, số âm rẽ trái
+Grade	Độ dốc
+Assign	Gán
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Gán kết cấu đang chọn trên thanh bảng màu cho mặt cắt đã chọn (hoặc nhấp đúp ảnh thu nhỏ)
+Auto from profiles	Tự động từ mặt cắt
+Generate height profiles automatically from the horizontal spans of graphical profiles	Tự động tạo biên dạng độ cao từ các đoạn nằm ngang của mặt cắt đồ họa
+Scale texture by length	Co giãn kết cấu theo chiều dài
+Mirror copy	Sao chép đối xứng
+Fit UVs	Vừa khít UV
+Mirror UVs	Đảo ngược UV
+Lock U/V ratio	Khóa tỉ lệ U/V
+Spline properties	Thuộc tính spline
+Editor only ([onlyeditor])	Chỉ hiển thị trong trình chỉnh sửa ([onlyeditor])
+Centre origin	Đưa gốc về giữa
+Move the root origin (0, 0) to the horizontal centre of the spline	Di chuyển gốc tọa độ (0, 0) về chính giữa theo chiều ngang của spline
+Ready to lay on the map	Sẵn sàng đặt lên bản đồ
+Save the .sli inside your OMSI Splines folder to place it on the map	Hãy lưu tệp .sli trong thư mục Splines của OMSI để đặt lên bản đồ
+Hide trees	Ẩn cây
+Trees hidden: click to show trees in the view again	Đang ẩn cây: nhấp để hiển thị lại cây trong khung nhìn
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ẩn cây: ẩn cây 2D và 3D trong khung nhìn để dễ thấy đường và giao lộ bên dưới

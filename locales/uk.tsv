@@ -3286,6 +3286,125 @@ Fork length	Довжина розвилки
 From the road's end to where the branches start; auto: a taper of 1 in 4	Від кінця дороги до початку гілок; авто: перехід 1 до 4
 Slip road of the chosen road type	З'їзд вибраного типу дороги
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	З'їзд буде вибраного в інструменті «Дороги» типу (вужчий односторонній); вимкнено — того самого типу, що дорога
+History and branches…	Історія та гілки…
+days ago	дн. тому
+(no message)	(без опису)
+someone	хтось
+Changes made outside openMapper	Зміни, зроблені поза openMapper
+The map when its history began	Мапа на момент початку історії
+Could not keep the version in the map's history	Не вдалося зберегти версію в історії мапи
+History and branches	Історія та гілки
+The map's history begins once it is saved into its own folder.	Історія мапи почнеться, коли її буде збережено у власну теку.
+What this version is	Що це за версія
+Keep a version	Зберегти версію
+The map as saved, kept in its history with this message	Мапа в збереженому вигляді потрапить в історію з цим описом
+Version	Версія
+Open a proposal…	Відкрити пропозицію…
+Branch:	Гілка:
+Switch to it	Перейти на неї
+The map's files become this branch's; the map is read again	Файли мапи стануть файлами цієї гілки; мапу буде прочитано заново
+On branch	На гілці
+Could not switch	Не вдалося перемкнутися
+Merge into the current one	Влити в поточну
+The map has unsaved changes: save it before switching or merging.	На мапі є незбережені зміни: збережіть її перед перемиканням або злиттям.
+branch name	назва гілки
+New branch	Нова гілка
+From the version selected (or the last one); the map stays on its branch	Від вибраної версії (або останньої); мапа залишається на своїй гілці
+The branch chosen above gets this name	Гілка, вибрана вище, отримає цю назву
+The branch goes; versions other branches lead to stay	Гілку буде видалено; версії, до яких ведуть інші гілки, залишаться
+Send as a proposal…	Надіслати як пропозицію…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Зміни вибраної гілки одним файлом для надсилання (від вибраної версії або від моменту відгалуження від поточної)
+No versions yet.	Версій поки немає.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Клацніть версію, щоб побачити її зміни; Ctrl+клац по другій — порівняти дві.
+Keep the message	Зберегти опис
+Edit the message	Змінити опис
+Restore this version	Повернути цю версію
+The map as it was then, kept as a new version: nothing after it is lost	Мапа, якою вона була тоді, стане новою версією: нічого після неї не втрачається
+The map is back as it was in that version	Мапу повернуто до тієї версії
+Could not restore	Не вдалося повернути
+Open as a new branch	Відкрити як нову гілку
+A new branch from this version (named in the field above), and the map switched to it	Нова гілка від цієї версії (назва — у полі вище), і мапа перемикається на неї
+Could not open it as a branch	Не вдалося відкрити як гілку
+Compare with the map as saved	Порівняти зі збереженою мапою
+Mark the changes on the map	Показати зміни на мапі
+Nothing changed.	Нічого не змінилося.
+added	додано
+removed	видалено
+moved	зсунуто
+changed	змінено
+tiles with ground changes	тайлів зі зміненою землею
+terrain, painting or water	рельєф, розфарбування або вода
+row of objects	ряд об'єктів
+Who changed it?	Хто змінював?
+not in the history	немає в історії
+Added:	Додано:
+Last changed:	Остання зміна:
+Nothing to merge: the current branch has it all	Нічого зливати: у поточній гілці це вже є
+Could not merge	Не вдалося злити
+Merge	Злити
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Позначено: береться з гілки, що вливається. Конфлікт (змінено з обох боків) залишає ваше, якщо не вибрати їхній варіант.
+Conflicts:	Конфліктів:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Нові об'єкти та сплайни з обох боків отримали однакові IDCode; їхні отримають нові:
+Take all of theirs	Взяти все їхнє
+Keep all of mine	Залишити все моє
+mine	моє
+theirs	їхнє
+The map has unsaved changes: save it before merging.	На мапі є незбережені зміни: збережіть її перед злиттям.
+Merged	Злиття
+The branch has no changes to send	У гілці немає змін для надсилання
+openMapper proposal	Пропозиція openMapper
+Send a proposal	Надіслати пропозицію
+Proposal saved:	Пропозицію збережено:
+Could not save the proposal	Не вдалося зберегти пропозицію
+Open a proposal	Відкрити пропозицію
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Ця мапа ніколи не мала версії, від якої зроблено пропозицію: порівняння йде з копіями з самої пропозиції
+Proposal opened as branch	Пропозицію відкрито як гілку
+Could not open the proposal	Не вдалося відкрити пропозицію
+the global settings and the tile list	загальні налаштування і список тайлів
+the map's description	опис мапи
+a tile's painting	розфарбування тайла
+a tile's terrain	рельєф тайла
+a tile's water	вода тайла
+a tile's objects and splines	об'єкти та сплайни тайла
+a depot file	файл депо
+the traffic and AI	трафік і ШІ
+a branch of this name is there already	гілка з такою назвою вже є
+The map is on this branch: switch to another first	Мапа на цій гілці: спершу перемкніться на іншу
+Changes before switching branch	Зміни перед зміною гілки
+Changes before restoring a version	Зміни перед поверненням версії
+Restored the version	Повернуто версію
+Changes before merging	Зміни перед злиттям
+No such version	Немає такої версії
+a file of the proposal is damaged	файл пропозиції пошкоджено
+The map has no history yet	У мапи ще немає історії
+The version the proposal is against (as it had it)	Версія, від якої зроблено пропозицію (як вона була в автора)
+Proposal	Пропозиція
+a file kept in the history is damaged	файл в історії пошкоджено
+Every version since the map's history began: File > History and branches	Усі версії від початку історії карти: Файл > Історія та гілки
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Файли, які замінило кожне з 10 останніх збережень: повернути карту до стану перед одним із них
+Every version the map was saved as: what changed, branches, merging, proposals	Усі версії, у яких карту було збережено: що змінилося, гілки, злиття, пропозиції
+Save the map first, and choose a branch other than the one the map is on	Спочатку збережіть карту й виберіть іншу гілку, не ту, на якій карта
+Save the map first	Спочатку збережіть карту
+Type a name in the field first	Спочатку введіть назву в поле
+Save the map first, and type the new branch's name in the field above	Спочатку збережіть карту й введіть назву нової гілки в поле вище
+The keys as in Help > Controls	Клавіші як у «Довідка > Керування»
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Власне керування openMapper: камера як вибрано в «Камера», клавіші як у «Довідка > Керування»
+Saved, but the scripts' loader could not be written:	Збережено, але завантажувач скриптів не записано:
+The scripts' loader could not be written:	Завантажувач скриптів не записано:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Клацніть річ, щоб змінити її праворуч; Shift+клацання додає ще, Shift+перетягування по землі виділяє рамкою
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Виберіть тип дороги, клацніть, де дорога починається і куди йде; правий клік або Esc зупиняє
+Pick an object in the catalogue and click on the map to place it	Виберіть об'єкт у каталозі й клацніть на карті, щоб поставити його
+Choose on the left what to place, then click on the map	Виберіть ліворуч, що поставити, потім клацніть на карті
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Тягніть по землі, щоб змінити рельєф; пензель і його розмір на панелі ліворуч
+Pick a ground texture on the left and drag on the ground to paint it	Виберіть текстуру землі ліворуч і тягніть по землі, щоб фарбувати
+Click beside the map to add a tile; click a tile for its water and imagery	Клацніть біля карти, щоб додати тайл; клацніть тайл для його води та знімків
+Snap a vertex of this object to another vertex	Прив’язати вершину цього об’єкта до іншої вершини
+Snap an edge of this object to another edge or road	Прив’язати край цього об’єкта до іншого краю або дороги
+No groups yet: select things in the view, type a name above and keep them.	Груп поки немає: виділіть щось у вікні вигляду, введіть назву вище й збережіть.
+No lines yet: New line below makes one.	Ліній поки немає: «Нова лінія» нижче створює її.
+No stops yet: Pick stops on the map, or Add stop… below.	Зупинок поки немає: «Вибрати на карті» або «Додати…» нижче.
+No routes yet: select a signal in the view, then New route for the selected signal.	Маршрутів поки немає: виділіть сигнал у вікні вигляду, потім «Новий маршрут для вибраного сигналу».
+No versions yet: one is kept every time the map is saved.	Версій поки немає: версія зберігається щоразу, коли карту збережено.
 Click a tile first (Shift+click adds more)	Спершу клацніть тайл (Shift+клац додає ще)
 Export tiles as OBJ	Експорт тайлів в OBJ
 nothing there has a model to export	там немає моделі для експорту
@@ -3295,3 +3414,100 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+кла�
 Export objects and splines as OBJ…	Експорт об'єктів і сплайнів в OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Клацніть тайл, Shift+клац додає ще. Усі об'єкти, дороги й ряди об'єктів цих тайлів записуються в один OBJ для Blender.
 Chosen:	Вибрано:
+Lean with the surface	Нахил по поверхні
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Нахил за найближчою поверхнею об’єкта чи сплайна знизу (підлаштовує обертання X, Y і Z під ухил дороги, мосту чи майданчика)
+No object or spline surface underneath	Під об’єктом немає поверхні об’єкта чи сплайна
+To the surface	До поверхні
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Проведіть пензель: де об'єкт або сплайн накриває землю, вона стає трохи нижче найнижчого з них. Вища земля опускається і не виступає над ними. Де їх немає, і поза пензлем, земля не змінюється.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Додатковий зсув від базового рівня (0,12 м нижче поверхні): від’ємне значення опускає нижче, додатне піднімає вище. Типово 0 м.
+Spline saved and reloaded	Сплайн збережено та перезавантажено
+Spline editor…	Редактор сплайнів…
+Spline editor	Редактор сплайнів
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Редагувати файл .sli цього сплайна: 2D/3D перегляд, профілі висот, текстури, графічні профілі з вибором UV, шляхи, зсув точок і вихідний текст
+Could not find file	Файл не знайдено
+Could not read file	Не вдалося прочитати файл
+No .sli file found in the chosen folder	У вибраній теці не знайдено файлів .sli
+New spline	Новий сплайн
+Could not save	Не вдалося зберегти
+Open folder…	Відкрити теку…
+Open a spline folder and auto-load its .sli files and textures	Відкрити теку сплайнів і автоматично завантажити .sli та текстури
+Open spline folder	Відкрити теку сплайнів
+Open .sli…	Відкрити .sli…
+OMSI splines	Сплайни OMSI
+From map selection	З вибраного на карті
+Reload	Перезавантажити
+2D preview	2D перегляд
+3D preview	3D перегляд
+Profiles	Профілі
+Height profiles	Профілі висот
+Drag to orbit · Scroll to zoom	Перетягуйте для обертання · Колесо для масштабу
+Reset view	Скинути вигляд
+Open a .sli file or click New to start	Відкрийте файл .sli або натисніть «Новий»
+No profiles to preview in 3D	Немає профілів для 3D перегляду
+Shifter	Зсув
+Raw	Текст
+Add height profile	Додати профіль висоти
+Browse texture file…	Вибрати файл текстури…
+Alpha	Альфа
+1 – Full alpha	1 – Повна альфа
+2 – Partial alpha	2 – Часткова альфа
+0 – Opaque	0 – Непрозорий
+Remove patchwork_chain	Видалити patchwork_chain
+Add texture	Додати текстуру
+Profile	Профіль
+Add point	Додати точку
+U range on texture (drag handles)	Діапазон U на текстурі (перетягуйте краї)
+Add profile	Додати профіль
+1 – Pedestrian	1 – Пішохідний
+2 – Rail	2 – Рейковий
+3 – Aircraft	3 – Авіа
+0 – Road	0 – Дорога
+1 – Reverse	1 – Назад
+2 – Both	2 – В обидва боки
+0 – Forward	0 – Вперед
+Add path	Додати шлях
+Offset / Move	Зсув / Переміщення
+Also shift / flip paths	Також зсувати / віддзеркалювати шляхи
+Apply offset	Застосувати зсув
+Flip / Mirror profile	Віддзеркалити профіль
+Keep face direction (swap U)	Зберігати бік грані (міняти U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Віддзеркалює точки профілю відносно осі (X -> -X) і міняє пари точок місцями, щоб зберегти правильну орієнтацію текстури.
+Flip / Mirror	Віддзеркалити
+Reset to original	Скинути до початкового
+Regenerate from editor	Зібрати з редактора
+Apply raw text	Застосувати текст
+No file loaded	Файл не завантажено
+textures	текстур
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Саджає об'єкт, вибраний нижче. Shift+клац по пунктах (або правий клац: «Додати до суміші»), щоб вибрати кілька впереміш. Пензель «Прибирати» прибирає дерева й об'єкти суміші.
+Snap to nearby path	Притягнути до сусіднього шляху
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Притягнути кінці вибраних шляхів до найближчого кінця сусіднього шляху в межах цієї відстані
+Maximum snap distance	Найбільша відстань притягування
+Snapped to nearby path	Притягнуто до сусіднього шляху
+No nearby path within reach	Поруч немає шляху в межах відстані
+Merged spline	Сплайн об'єднано
+Merge .sli…	Об'єднати .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Імпортувати інший сплайн .sli та об'єднати його профілі, текстури й шляхи поруч із цим
+Use on map	Використати на карті
+Save changes, reload the spline library and pick this spline in the Roads tool	Зберегти зміни, перезавантажити бібліотеку сплайнів і вибрати цей сплайн в інструменті доріг
+Snap	Прив'язка
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Притягувати перетягнуті вершини до сусідніх точок або сітки 0,05 м (утримуйте Ctrl для вимкнення)
+0 is straight; positive turns right, negative turns left	0 — пряма; додатне повертає праворуч, від'ємне — ліворуч
+Grade	Ухил
+Assign	Призначити
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Призначити вибрану текстуру палітри вибраному профілю (або двічі клацніть мініатюру)
+Auto from profiles	Авто з профілів
+Generate height profiles automatically from the horizontal spans of graphical profiles	Автоматично створити профілі висот із горизонтальних ділянок графічних профілів
+Scale texture by length	Розтягувати текстуру за довжиною
+Mirror copy	Дзеркальна копія
+Fit UVs	Підігнати UV
+Mirror UVs	Віддзеркалити UV
+Lock U/V ratio	Зв'язати масштаб U/V
+Spline properties	Властивості сплайна
+Editor only ([onlyeditor])	Лише в редакторі ([onlyeditor])
+Centre origin	Центрувати початок
+Move the root origin (0, 0) to the horizontal centre of the spline	Перемістити початок координат (0, 0) у горизонтальний центр сплайна
+Ready to lay on the map	Готово до укладання на карті
+Save the .sli inside your OMSI Splines folder to place it on the map	Збережіть .sli у папці Splines OMSI, щоб укласти його на карті
+Hide trees	Сховати дерева
+Trees hidden: click to show trees in the view again	Дерева сховано: клацніть, щоб знову показати їх на виді
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Сховати дерева: сховати 2D- і 3D-дерева на виді, щоб було легко бачити дороги й перехрестя під ними

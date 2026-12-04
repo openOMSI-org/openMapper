@@ -3288,6 +3288,125 @@ Fork length	ความยาวทางแยก
 From the road's end to where the branches start; auto: a taper of 1 in 4	จากปลายถนนถึงจุดเริ่มกิ่ง; อัตโนมัติ: ช่วงเปลี่ยน 1 ต่อ 4
 Slip road of the chosen road type	ทางออกเป็นชนิดถนนที่เลือก
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	ทางออกจะเป็นชนิดที่เลือกในเครื่องมือถนน (ทางลาดเดินรถทางเดียวที่แคบกว่า) ปิด: ชนิดเดียวกับถนน
+History and branches…	ประวัติและสาขา…
+days ago	วันที่แล้ว
+(no message)	(ไม่มีข้อความ)
+someone	ใครบางคน
+Changes made outside openMapper	การเปลี่ยนแปลงที่ทำนอก openMapper
+The map when its history began	แผนที่ตอนเริ่มมีประวัติ
+Could not keep the version in the map's history	เก็บเวอร์ชันไว้ในประวัติของแผนที่ไม่ได้
+History and branches	ประวัติและสาขา
+The map's history begins once it is saved into its own folder.	ประวัติของแผนที่จะเริ่มเมื่อบันทึกลงในโฟลเดอร์ของตัวเอง
+What this version is	เวอร์ชันนี้คืออะไร
+Keep a version	เก็บเวอร์ชัน
+The map as saved, kept in its history with this message	แผนที่ตามที่บันทึกไว้ จะถูกเก็บในประวัติพร้อมข้อความนี้
+Version	เวอร์ชัน
+Open a proposal…	เปิดข้อเสนอ…
+Branch:	สาขา:
+Switch to it	สลับไปสาขานั้น
+The map's files become this branch's; the map is read again	ไฟล์ของแผนที่จะกลายเป็นไฟล์ของสาขานี้ และแผนที่จะถูกอ่านใหม่
+On branch	อยู่ที่สาขา
+Could not switch	สลับไม่ได้
+Merge into the current one	รวมเข้ากับสาขาปัจจุบัน
+The map has unsaved changes: save it before switching or merging.	แผนที่มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก: บันทึกก่อนสลับหรือรวม
+branch name	ชื่อสาขา
+New branch	สาขาใหม่
+From the version selected (or the last one); the map stays on its branch	จากเวอร์ชันที่เลือก (หรือเวอร์ชันล่าสุด); แผนที่ยังอยู่ในสาขาของตัวเอง
+The branch chosen above gets this name	สาขาที่เลือกด้านบนจะใช้ชื่อนี้
+The branch goes; versions other branches lead to stay	สาขาจะถูกลบ; เวอร์ชันที่สาขาอื่นอ้างถึงยังคงอยู่
+Send as a proposal…	ส่งเป็นข้อเสนอ…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	สิ่งที่สาขาที่เลือกด้านบนเปลี่ยน รวมเป็นไฟล์เดียวสำหรับส่ง (นับจากเวอร์ชันที่เลือก หรือจากตอนที่แยกจากสาขาปัจจุบัน)
+No versions yet.	ยังไม่มีเวอร์ชัน
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	คลิกเวอร์ชันเพื่อดูสิ่งที่เปลี่ยน; Ctrl+คลิกเวอร์ชันที่สองเพื่อเปรียบเทียบทั้งสอง
+Keep the message	เก็บข้อความไว้
+Edit the message	แก้ไขข้อความ
+Restore this version	กู้คืนเวอร์ชันนี้
+The map as it was then, kept as a new version: nothing after it is lost	แผนที่ตามที่เป็นในตอนนั้น จะถูกเก็บเป็นเวอร์ชันใหม่: ไม่มีอะไรหลังจากนั้นสูญหาย
+The map is back as it was in that version	แผนที่กลับเป็นเหมือนในเวอร์ชันนั้นแล้ว
+Could not restore	กู้คืนไม่ได้
+Open as a new branch	เปิดเป็นสาขาใหม่
+A new branch from this version (named in the field above), and the map switched to it	สาขาใหม่จากเวอร์ชันนี้ (ตั้งชื่อในช่องด้านบน) และแผนที่จะสลับไปที่สาขานั้น
+Could not open it as a branch	เปิดเป็นสาขาไม่ได้
+Compare with the map as saved	เปรียบเทียบกับแผนที่ที่บันทึกไว้
+Mark the changes on the map	แสดงการเปลี่ยนแปลงบนแผนที่
+Nothing changed.	ไม่มีอะไรเปลี่ยน
+added	เพิ่มแล้ว
+removed	ลบแล้ว
+moved	ย้ายแล้ว
+changed	เปลี่ยนแล้ว
+tiles with ground changes	ไทล์ที่พื้นดินเปลี่ยน
+terrain, painting or water	ภูมิประเทศ การระบายสี หรือน้ำ
+row of objects	แถวของวัตถุ
+Who changed it?	ใครเปลี่ยน?
+not in the history	ไม่อยู่ในประวัติ
+Added:	เพิ่มโดย:
+Last changed:	เปลี่ยนล่าสุด:
+Nothing to merge: the current branch has it all	ไม่มีอะไรให้รวม: สาขาปัจจุบันมีครบแล้ว
+Could not merge	รวมไม่ได้
+Merge	รวม
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	ที่ติ๊กไว้: นำมาจากสาขาที่รวมเข้ามา ความขัดแย้ง (เปลี่ยนทั้งสองฝั่ง) จะคงของคุณไว้ เว้นแต่คุณเลือกของอีกฝั่ง
+Conflicts:	ความขัดแย้ง:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	วัตถุและสไปลน์ใหม่จากทั้งสองฝั่งได้ IDCode เดียวกัน; ของอีกฝั่งจะได้รหัสใหม่:
+Take all of theirs	เอาของอีกฝั่งทั้งหมด
+Keep all of mine	เก็บของฉันทั้งหมด
+mine	ของฉัน
+theirs	ของอีกฝั่ง
+The map has unsaved changes: save it before merging.	แผนที่มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก: บันทึกก่อนรวม
+Merged	รวมแล้ว
+The branch has no changes to send	สาขานี้ไม่มีการเปลี่ยนแปลงที่จะส่ง
+openMapper proposal	ข้อเสนอ openMapper
+Send a proposal	ส่งข้อเสนอ
+Proposal saved:	บันทึกข้อเสนอแล้ว:
+Could not save the proposal	บันทึกข้อเสนอไม่ได้
+Open a proposal	เปิดข้อเสนอ
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	แผนที่นี้ไม่เคยมีเวอร์ชันที่ข้อเสนอทำขึ้นจากมัน: จึงเปรียบเทียบกับสำเนาที่มาพร้อมข้อเสนอ
+Proposal opened as branch	เปิดข้อเสนอเป็นสาขาแล้ว
+Could not open the proposal	เปิดข้อเสนอไม่ได้
+the global settings and the tile list	การตั้งค่าส่วนกลางและรายการไทล์
+the map's description	คำอธิบายของแผนที่
+a tile's painting	การระบายสีของไทล์
+a tile's terrain	ภูมิประเทศของไทล์
+a tile's water	น้ำของไทล์
+a tile's objects and splines	วัตถุและสไปลน์ของไทล์
+a depot file	ไฟล์อู่จอดรถ
+the traffic and AI	การจราจรและ AI
+a branch of this name is there already	มีสาขาชื่อนี้อยู่แล้ว
+The map is on this branch: switch to another first	แผนที่อยู่บนสาขานี้: สลับไปสาขาอื่นก่อน
+Changes before switching branch	การเปลี่ยนแปลงก่อนสลับสาขา
+Changes before restoring a version	การเปลี่ยนแปลงก่อนกู้คืนเวอร์ชัน
+Restored the version	กู้คืนเวอร์ชันแล้ว
+Changes before merging	การเปลี่ยนแปลงก่อนรวม
+No such version	ไม่มีเวอร์ชันนั้น
+a file of the proposal is damaged	ไฟล์ของข้อเสนอเสียหาย
+The map has no history yet	แผนที่ยังไม่มีประวัติ
+The version the proposal is against (as it had it)	เวอร์ชันที่ข้อเสนอทำขึ้นจากมัน (ตามที่ผู้ส่งมี)
+Proposal	ข้อเสนอ
+a file kept in the history is damaged	ไฟล์ที่เก็บไว้ในประวัติเสียหาย
+Every version since the map's history began: File > History and branches	ทุกเวอร์ชันตั้งแต่เริ่มประวัติของแผนที่: ไฟล์ > ประวัติและสาขา
+The files each of the last 10 saves replaced: put the map back as it was before one of them	ไฟล์ที่การบันทึกแต่ละครั้งใน 10 ครั้งล่าสุดแทนที่: คืนแผนที่กลับเป็นก่อนการบันทึกครั้งใดครั้งหนึ่ง
+Every version the map was saved as: what changed, branches, merging, proposals	ทุกเวอร์ชันที่แผนที่เคยถูกบันทึก: อะไรเปลี่ยนไป สาขา การรวม ข้อเสนอ
+Save the map first, and choose a branch other than the one the map is on	บันทึกแผนที่ก่อน แล้วเลือกสาขาอื่นที่ไม่ใช่สาขาที่แผนที่อยู่
+Save the map first	บันทึกแผนที่ก่อน
+Type a name in the field first	พิมพ์ชื่อในช่องก่อน
+Save the map first, and type the new branch's name in the field above	บันทึกแผนที่ก่อน แล้วพิมพ์ชื่อสาขาใหม่ในช่องด้านบน
+The keys as in Help > Controls	ปุ่มตาม ช่วยเหลือ > การควบคุม
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	การควบคุมของ openMapper เอง: กล้องตามที่เลือกใน กล้อง ปุ่มตาม ช่วยเหลือ > การควบคุม
+Saved, but the scripts' loader could not be written:	บันทึกแล้ว แต่เขียนตัวโหลดสคริปต์ไม่ได้:
+The scripts' loader could not be written:	เขียนตัวโหลดสคริปต์ไม่ได้:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	คลิกสิ่งใดเพื่อแก้ไขทางขวา; Shift+คลิก เพิ่มอีก, Shift+ลากบนพื้น เลือกเป็นกรอบ
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	เลือกชนิดถนน คลิกจุดเริ่มและจุดที่ถนนไป; คลิกขวาหรือ Esc เพื่อหยุด
+Pick an object in the catalogue and click on the map to place it	เลือกวัตถุในแค็ตตาล็อก แล้วคลิกบนแผนที่เพื่อวาง
+Choose on the left what to place, then click on the map	เลือกทางซ้ายว่าจะวางอะไร แล้วคลิกบนแผนที่
+Drag on the ground to shape it; the brush and its size are in the panel on the left	ลากบนพื้นเพื่อปั้นรูป; แปรงและขนาดอยู่ในแผงด้านซ้าย
+Pick a ground texture on the left and drag on the ground to paint it	เลือกพื้นผิวพื้นดินทางซ้าย แล้วลากบนพื้นเพื่อทาสี
+Click beside the map to add a tile; click a tile for its water and imagery	คลิกข้างแผนที่เพื่อเพิ่มไทล์; คลิกไทล์เพื่อตั้งน้ำและภาพถ่าย
+Snap a vertex of this object to another vertex	สแน็ปจุดยอดของวัตถุนี้ไปยังจุดยอดอื่น
+Snap an edge of this object to another edge or road	สแนปขอบของวัตถุนี้ไปยังขอบหรือถนนอื่น
+No groups yet: select things in the view, type a name above and keep them.	ยังไม่มีกลุ่ม: เลือกสิ่งต่าง ๆ ในมุมมอง พิมพ์ชื่อด้านบนแล้วเก็บไว้
+No lines yet: New line below makes one.	ยังไม่มีสาย: สายใหม่ ด้านล่างจะสร้างให้
+No stops yet: Pick stops on the map, or Add stop… below.	ยังไม่มีป้าย: เลือกบนแผนที่ หรือ เพิ่มป้าย… ด้านล่าง
+No routes yet: select a signal in the view, then New route for the selected signal.	ยังไม่มีเส้นทาง: เลือกสัญญาณในมุมมอง แล้วกด เส้นทางใหม่สำหรับสัญญาณที่เลือก
+No versions yet: one is kept every time the map is saved.	ยังไม่มีเวอร์ชัน: ทุกครั้งที่บันทึกแผนที่จะเก็บไว้หนึ่งเวอร์ชัน
 Click a tile first (Shift+click adds more)	คลิกไทล์ก่อน (Shift+คลิกเพื่อเพิ่มอีก)
 Export tiles as OBJ	ส่งออกไทล์เป็น OBJ
 nothing there has a model to export	ไม่มีโมเดลให้ส่งออก
@@ -3297,3 +3416,100 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+คล�
 Export objects and splines as OBJ…	ส่งออกวัตถุและสไปลน์เป็น OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	คลิกไทล์ แล้ว Shift+คลิกเพื่อเพิ่มอีก เขียนวัตถุ ถนน และแถววัตถุบนไทล์เหล่านั้นลงใน OBJ เดียวสำหรับ Blender
 Chosen:	ที่เลือก:
+Lean with the surface	เอียงตามพื้นผิวด้านล่าง
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	เอียงตามพื้นผิวของวัตถุหรือสไปลน์ที่ใกล้ที่สุดด้านล่าง (ปรับการหมุน X, Y และ Z ให้แนบกับถนน สะพาน หรือพื้นลาดเอียง)
+No object or spline surface underneath	ไม่มีพื้นผิววัตถุหรือสไปลน์อยู่ด้านล่าง
+To the surface	ถึงพื้นผิว
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	ลากแปรง: ที่วัตถุหรือสไปลน์คลุมพื้น ดินจะถูกปรับให้อยู่ใต้พื้นผิวที่ต่ำที่สุดเล็กน้อย พื้นที่สูงกว่าจะถูกลดลง จึงไม่สูงเกินสิ่งเหล่านั้น จุดที่ไม่มีอะไรคลุม และนอกแปรง จะคงเดิม
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	ระยะปรับความสูงเพิ่มเติมจากระดับฐาน (ต่ำกว่าพื้นผิว 0.12 ม.): ค่าลบจะกดต่ำลงอีก ค่าบวกจะยกสูงขึ้น ค่าเริ่มต้นคือ 0 ม.
+Spline saved and reloaded	บันทึกและโหลด spline ใหม่แล้ว
+Spline editor…	ตัวแก้ไข Spline…
+Spline editor	ตัวแก้ไข Spline
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	แก้ไขไฟล์ .sli ของ spline นี้: ตัวอย่าง 2D/3D, โปรไฟล์ความสูง, พื้นผิว, โปรไฟล์กราฟิกพร้อมตัวเลือก UV, เส้นทาง, ตัวเลื่อนจุด และข้อความดิบ
+Could not find file	ไม่พบไฟล์
+Could not read file	ไม่สามารถอ่านไฟล์ได้
+No .sli file found in the chosen folder	ไม่พบไฟล์ .sli ในโฟลเดอร์ที่เลือก
+New spline	Spline ใหม่
+Could not save	ไม่สามารถบันทึกได้
+Open folder…	เปิดโฟลเดอร์…
+Open a spline folder and auto-load its .sli files and textures	เปิดโฟลเดอร์ spline และโหลดไฟล์ .sli กับพื้นผิวโดยอัตโนมัติ
+Open spline folder	เปิดโฟลเดอร์ spline
+Open .sli…	เปิด .sli…
+OMSI splines	OMSI spline
+From map selection	จากที่เลือกบนแผนที่
+Reload	โหลดใหม่
+2D preview	ตัวอย่าง 2D
+3D preview	ตัวอย่าง 3D
+Profiles	โปรไฟล์
+Height profiles	โปรไฟล์ความสูง
+Drag to orbit · Scroll to zoom	ลากเพื่อหมุน · เลื่อนล้อเมาส์เพื่อซูม
+Reset view	รีเซ็ตมุมมอง
+Open a .sli file or click New to start	เปิดไฟล์ .sli หรือคลิก ใหม่ เพื่อเริ่มต้น
+No profiles to preview in 3D	ไม่มีโปรไฟล์สำหรับแสดง 3D
+Shifter	เลื่อน/พลิก
+Raw	ข้อความดิบ
+Add height profile	เพิ่มโปรไฟล์ความสูง
+Browse texture file…	เลือกไฟล์พื้นผิว…
+Alpha	อัลฟา
+1 – Full alpha	1 – อัลฟาเต็ม
+2 – Partial alpha	2 – อัลฟาบางส่วน
+0 – Opaque	0 – ทึบแสง
+Remove patchwork_chain	ลบ patchwork_chain
+Add texture	เพิ่มพื้นผิว
+Profile	โปรไฟล์
+Add point	เพิ่มจุด
+U range on texture (drag handles)	ช่วง U บนพื้นผิว (ลากขอบ)
+Add profile	เพิ่มโปรไฟล์
+1 – Pedestrian	1 – คนเดินเท้า
+2 – Rail	2 – ราง
+3 – Aircraft	3 – เครื่องบิน
+0 – Road	0 – ถนน
+1 – Reverse	1 – ย้อนกลับ
+2 – Both	2 – สองทาง
+0 – Forward	0 – ไปข้างหน้า
+Add path	เพิ่มเส้นทาง
+Offset / Move	ระยะเลื่อน / ย้าย
+Also shift / flip paths	เลื่อน / พลิกเส้นทางด้วย
+Apply offset	ใช้ระยะเลื่อน
+Flip / Mirror profile	พลิก / สะท้อนโปรไฟล์
+Keep face direction (swap U)	คงทิศทางด้านหน้า (สลับ U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	สะท้อนจุดโปรไฟล์ข้ามแกนกลาง (X -> -X) และสลับคู่จุดเพื่อคงทิศทางพื้นผิวให้ถูกต้อง
+Flip / Mirror	พลิก / สะท้อน
+Reset to original	รีเซ็ตเป็นต้นฉบับ
+Regenerate from editor	สร้างใหม่จากตัวแก้ไข
+Apply raw text	ใช้ข้อความดิบ
+No file loaded	ยังไม่ได้โหลดไฟล์
+textures	พื้นผิว
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	หว่านวัตถุที่เลือกด้านล่าง กด Shift+คลิกที่รายการ (หรือคลิกขวา: "เพิ่มเข้าส่วนผสมพืช") เพื่อเลือกหลายอย่างแบบสุ่ม การล้างจะเอาต้นไม้และวัตถุในส่วนผสมออก
+Snap to nearby path	ดูดติดเส้นทางใกล้เคียง
+Snap the ends of the selected paths to the nearest nearby path end within this distance	ดูดติดปลายของเส้นทางที่เลือกเข้ากับปลายเส้นทางใกล้เคียงที่ใกล้ที่สุดภายในระยะนี้
+Maximum snap distance	ระยะดูดติดสูงสุด
+Snapped to nearby path	ดูดติดเส้นทางใกล้เคียงแล้ว
+No nearby path within reach	ไม่พบเส้นทางใกล้เคียงภายในระยะ
+Merged spline	รวมสไปลน์แล้ว
+Merge .sli…	รวม .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	นำเข้าสไปลน์ .sli อื่นแล้วรวมโปรไฟล์ พื้นผิว และเส้นทางไว้ข้างสไปลน์นี้
+Use on map	ใช้บนแผนที่
+Save changes, reload the spline library and pick this spline in the Roads tool	บันทึกการเปลี่ยนแปลง โหลดคลังสไปลน์ใหม่ และเลือกสไปลน์นี้ในเครื่องมือถนน
+Snap	ดูดติด
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	ดูดติดจุดที่ลากเข้ากับจุดใกล้เคียงหรือกริด 0.05 ม. (กด Ctrl ค้างเพื่อปิดชั่วคราว)
+0 is straight; positive turns right, negative turns left	0 คือทางตรง ค่าบวกโค้งขวา ค่าลบโค้งซ้าย
+Grade	ความชัน
+Assign	กำหนดใช้
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	กำหนดพื้นผิวที่เลือกจากแถบด้านล่างให้กับโปรไฟล์ที่เลือก (หรือดับเบิลคลิกที่รูปย่อ)
+Auto from profiles	สร้างอัตโนมัติจากโปรไฟล์
+Generate height profiles automatically from the horizontal spans of graphical profiles	สร้างโปรไฟล์ความสูงอัตโนมัติจากช่วงแนวนอนของโปรไฟล์กราฟิก
+Scale texture by length	ปรับขนาดพื้นผิวตามความยาว
+Mirror copy	คัดลอกแบบสะท้อน
+Fit UVs	ปรับพอดี UV
+Mirror UVs	สะท้อน UV
+Lock U/V ratio	ล็อกอัตราส่วน U/V
+Spline properties	คุณสมบัติสไปลน์
+Editor only ([onlyeditor])	แสดงเฉพาะในตัวแก้ไข ([onlyeditor])
+Centre origin	จัดจุดกำเนิดให้อยู่กึ่งกลาง
+Move the root origin (0, 0) to the horizontal centre of the spline	ย้ายจุดกำเนิด (0, 0) ไปที่กึ่งกลางแนวนอนของสไปลน์
+Ready to lay on the map	พร้อมวางบนแผนที่แล้ว
+Save the .sli inside your OMSI Splines folder to place it on the map	บันทึกไฟล์ .sli ไว้ในโฟลเดอร์ Splines ของ OMSI เพื่อนำไปวางบนแผนที่
+Hide trees	ซ่อนต้นไม้
+Trees hidden: click to show trees in the view again	ซ่อนต้นไม้อยู่: คลิกเพื่อแสดงต้นไม้ในมุมมองอีกครั้ง
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	ซ่อนต้นไม้: ซ่อนต้นไม้ 2D และ 3D ในมุมมองเพื่อให้มองเห็นถนนและทางแยกด้านล่างได้ง่าย

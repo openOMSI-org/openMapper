@@ -8,6 +8,21 @@ use std::path::{Path, PathBuf};
 use crate::icons::{self, Icon};
 use crate::theme::pal;
 
+/// A list kept as JSON beside the map (groups, saved views): written whole, the file removed
+/// when the list is empty.
+pub fn write_json_list<T: serde::Serialize>(p: &Path, list: &[T]) -> std::io::Result<()> {
+    if list.is_empty() {
+        return match std::fs::remove_file(p) {
+            Err(e) if e.kind() != std::io::ErrorKind::NotFound => Err(e),
+            _ => Ok(()),
+        };
+    }
+    if let Some(dir) = p.parent() {
+        std::fs::create_dir_all(dir)?;
+    }
+    write_atomic(p, serde_json::to_string_pretty(list).unwrap_or_default().as_bytes())
+}
+
 /// What a save does to one file.
 pub enum Op {
     Write(PathBuf, Vec<u8>),
@@ -225,6 +240,9 @@ pub fn versions_window(ctx: &egui::Context, open: &mut bool, map_dir: &Path, act
         }
         ui.add_space(4.0);
         ui.label(egui::RichText::new(backups_of(map_dir).display().to_string()).small().color(pal().text_dim));
+        if ui.link(tr("Every version since the map's history began: File > History and branches", "Все версии с начала истории карты: Файл > История и ветки")).clicked() {
+            actions.push(crate::ui::Action::MapHistory);
+        }
     });
 }
 

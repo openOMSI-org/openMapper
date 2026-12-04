@@ -128,7 +128,7 @@ impl TimetableUi {
             p.name = before.name.clone();
         }
         if p != before {
-            let tm = tt.trip_mut(name).unwrap();
+            let Some(tm) = tt.trip_mut(name) else { return };
             if tm.profiles.is_empty() {
                 tm.profiles.push(standard(10.0));
             }
@@ -174,7 +174,7 @@ impl TimetableUi {
             });
         });
         if let Some((i, v)) = serve {
-            let tm = tt.trip_mut(name).unwrap();
+            let Some(tm) = tt.trip_mut(name) else { return };
             if tm.profiles.is_empty() {
                 tm.profiles.push(standard(10.0));
             }

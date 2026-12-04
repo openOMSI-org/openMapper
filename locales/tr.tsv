@@ -3288,6 +3288,125 @@ Fork length	Çatal uzunluğu
 From the road's end to where the branches start; auto: a taper of 1 in 4	Yolun ucundan kolların başladığı yere; oto: 1'e 4 geçiş
 Slip road of the chosen road type	Seçilen yol türünde çıkış
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Çıkış, Yollar aracında seçilen türde olur (daha dar tek yönlü bir rampa); kapalıyken yolun kendi türünde
+History and branches…	Geçmiş ve dallar…
+days ago	gün önce
+(no message)	(mesaj yok)
+someone	biri
+Changes made outside openMapper	openMapper dışında yapılan değişiklikler
+The map when its history began	Geçmiş başladığında harita
+Could not keep the version in the map's history	Sürüm haritanın geçmişine kaydedilemedi
+History and branches	Geçmiş ve dallar
+The map's history begins once it is saved into its own folder.	Haritanın geçmişi, kendi klasörüne kaydedildiğinde başlar.
+What this version is	Bu sürüm nedir
+Keep a version	Sürüm kaydet
+The map as saved, kept in its history with this message	Kaydedilen haliyle harita, bu mesajla geçmişe eklenir
+Version	Sürüm
+Open a proposal…	Öneri aç…
+Branch:	Dal:
+Switch to it	Ona geç
+The map's files become this branch's; the map is read again	Haritanın dosyaları bu dalın dosyaları olur; harita yeniden okunur
+On branch	Şu daldasınız
+Could not switch	Geçilemedi
+Merge into the current one	Geçerli dalla birleştir
+The map has unsaved changes: save it before switching or merging.	Haritada kaydedilmemiş değişiklikler var: geçmeden veya birleştirmeden önce kaydedin.
+branch name	dal adı
+New branch	Yeni dal
+From the version selected (or the last one); the map stays on its branch	Seçili sürümden (veya sonuncusundan); harita kendi dalında kalır
+The branch chosen above gets this name	Yukarıda seçilen dal bu adı alır
+The branch goes; versions other branches lead to stay	Dal silinir; başka dalların işaret ettiği sürümler kalır
+Send as a proposal…	Öneri olarak gönder…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Yukarıda seçilen dalın değiştirdikleri, gönderilecek tek bir dosya olarak (seçili sürümden veya geçerli daldan ayrıldığı andan itibaren)
+No versions yet.	Henüz sürüm yok.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Neyi değiştirdiğini görmek için bir sürüme tıklayın; ikisini karşılaştırmak için ikinciye Ctrl+tıklayın.
+Keep the message	Mesajı koru
+Edit the message	Mesajı düzenle
+Restore this version	Bu sürümü geri yükle
+The map as it was then, kept as a new version: nothing after it is lost	Haritanın o zamanki hali yeni bir sürüm olarak kaydedilir: ondan sonrası kaybolmaz
+The map is back as it was in that version	Harita o sürümdeki haline döndü
+Could not restore	Geri yüklenemedi
+Open as a new branch	Yeni dal olarak aç
+A new branch from this version (named in the field above), and the map switched to it	Bu sürümden yeni bir dal (adı yukarıdaki alanda) ve harita ona geçer
+Could not open it as a branch	Dal olarak açılamadı
+Compare with the map as saved	Kaydedilmiş haritayla karşılaştır
+Mark the changes on the map	Değişiklikleri haritada işaretle
+Nothing changed.	Hiçbir şey değişmedi.
+added	eklendi
+removed	kaldırıldı
+moved	taşındı
+changed	değişti
+tiles with ground changes	zemini değişen karolar
+terrain, painting or water	arazi, boyama veya su
+row of objects	nesne sırası
+Who changed it?	Kim değiştirdi?
+not in the history	geçmişte yok
+Added:	Eklenme:
+Last changed:	Son değişiklik:
+Nothing to merge: the current branch has it all	Birleştirilecek bir şey yok: geçerli dalda hepsi var
+Could not merge	Birleştirilemedi
+Merge	Birleştir
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	İşaretli: birleştirilen daldan alınır. Çakışma (iki tarafta da değişmiş) sizinkini korur, onlarınkini seçmezseniz.
+Conflicts:	Çakışmalar:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	İki taraftaki yeni nesneler ve splineler aynı IDCode'u almış; onlarınkine yenisi verilir:
+Take all of theirs	Hepsini onlarınkinden al
+Keep all of mine	Hepsini benimkinde bırak
+mine	benimki
+theirs	onlarınki
+The map has unsaved changes: save it before merging.	Haritada kaydedilmemiş değişiklikler var: birleştirmeden önce kaydedin.
+Merged	Birleştirildi
+The branch has no changes to send	Dalda gönderilecek değişiklik yok
+openMapper proposal	openMapper önerisi
+Send a proposal	Öneri gönder
+Proposal saved:	Öneri kaydedildi:
+Could not save the proposal	Öneri kaydedilemedi
+Open a proposal	Öneri aç
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Bu harita, önerinin dayandığı sürüme hiç sahip olmadı: öneriyle gelen kopyalarla karşılaştırılır
+Proposal opened as branch	Öneri dal olarak açıldı
+Could not open the proposal	Öneri açılamadı
+the global settings and the tile list	genel ayarlar ve karo listesi
+the map's description	haritanın açıklaması
+a tile's painting	bir karonun boyaması
+a tile's terrain	bir karonun arazisi
+a tile's water	bir karonun suyu
+a tile's objects and splines	bir karonun nesneleri ve splineleri
+a depot file	bir depo dosyası
+the traffic and AI	trafik ve yapay zekâ
+a branch of this name is there already	bu adda bir dal zaten var
+The map is on this branch: switch to another first	Harita bu dalda: önce başka bir dala geçin
+Changes before switching branch	Dal değiştirmeden önceki değişiklikler
+Changes before restoring a version	Sürüm geri yüklenmeden önceki değişiklikler
+Restored the version	Sürüm geri yüklendi
+Changes before merging	Birleştirmeden önceki değişiklikler
+No such version	Böyle bir sürüm yok
+a file of the proposal is damaged	önerinin bir dosyası bozuk
+The map has no history yet	Haritanın henüz geçmişi yok
+The version the proposal is against (as it had it)	Önerinin dayandığı sürüm (onlarda olduğu haliyle)
+Proposal	Öneri
+a file kept in the history is damaged	geçmişte saklanan bir dosya bozuk
+Every version since the map's history began: File > History and branches	Harita geçmişinin başından beri tüm sürümler: Dosya > Geçmiş ve dallar
+The files each of the last 10 saves replaced: put the map back as it was before one of them	Son 10 kaydın her birinin değiştirdiği dosyalar: haritayı bunlardan birinden önceki haline döndürür
+Every version the map was saved as: what changed, branches, merging, proposals	Haritanın kaydedildiği tüm sürümler: nelerin değiştiği, dallar, birleştirme, öneriler
+Save the map first, and choose a branch other than the one the map is on	Önce haritayı kaydedin ve haritanın bulunduğu daldan farklı bir dal seçin
+Save the map first	Önce haritayı kaydedin
+Type a name in the field first	Önce alana bir ad yazın
+Save the map first, and type the new branch's name in the field above	Önce haritayı kaydedin ve yukarıdaki alana yeni dalın adını yazın
+The keys as in Help > Controls	Tuşlar Yardım > Kontroller'deki gibi
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	openMapper'ın kendi kontrolleri: kamera Kamera'da seçildiği gibi, tuşlar Yardım > Kontroller'deki gibi
+Saved, but the scripts' loader could not be written:	Kaydedildi, ancak betiklerin yükleyicisi yazılamadı:
+The scripts' loader could not be written:	Betiklerin yükleyicisi yazılamadı:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Sağda değiştirmek için bir şeye tıklayın; Shift+tık daha fazlasını ekler, zeminde Shift+sürükleme kutuyla seçer
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Bir yol türü seçin, yolun başladığı ve gittiği yere tıklayın; sağ tık veya Esc durdurur
+Pick an object in the catalogue and click on the map to place it	Katalogdan bir nesne seçin ve yerleştirmek için haritaya tıklayın
+Choose on the left what to place, then click on the map	Solda ne yerleştireceğinizi seçin, sonra haritaya tıklayın
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Şekil vermek için zeminde sürükleyin; fırça ve boyutu soldaki panelde
+Pick a ground texture on the left and drag on the ground to paint it	Solda bir zemin dokusu seçin ve boyamak için zeminde sürükleyin
+Click beside the map to add a tile; click a tile for its water and imagery	Karo eklemek için haritanın yanına tıklayın; suyu ve görüntüsü için bir karoya tıklayın
+Snap a vertex of this object to another vertex	Bu nesnenin bir köşesini başka bir köşeye tuttur
+Snap an edge of this object to another edge or road	Bu nesnenin bir kenarını başka bir kenara veya yola yaslayın
+No groups yet: select things in the view, type a name above and keep them.	Henüz grup yok: görünümde bir şeyler seçin, yukarıya bir ad yazın ve saklayın.
+No lines yet: New line below makes one.	Henüz hat yok: aşağıdaki Yeni hat bir tane oluşturur.
+No stops yet: Pick stops on the map, or Add stop… below.	Henüz durak yok: Haritada durak seç, ya da aşağıdaki Durak ekle…
+No routes yet: select a signal in the view, then New route for the selected signal.	Henüz güzergâh yok: görünümde bir sinyal seçin, sonra Seçili sinyal için yeni güzergâh.
+No versions yet: one is kept every time the map is saved.	Henüz sürüm yok: harita her kaydedildiğinde bir sürüm saklanır.
 Click a tile first (Shift+click adds more)	Önce bir karoya tıklayın (Shift+tıklama daha ekler)
 Export tiles as OBJ	Karoları OBJ olarak dışa aktar
 nothing there has a model to export	orada dışa aktarılacak model yok
@@ -3297,3 +3416,100 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+tıklam
 Export objects and splines as OBJ…	Nesneleri ve spline'ları OBJ olarak dışa aktar…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Bir karoya tıklayın, Shift+tıklama daha ekler. O karolardaki her nesneyi, yolu ve nesne sırasını Blender için tek bir OBJ'ye yazar.
 Chosen:	Seçilen:
+Lean with the surface	Yüzeye göre eğ
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Altındaki en yakın nesne veya spline yüzeyine göre eğer (eğimli yol, köprü veya platforma uyması için X, Y ve Z dönüşünü ayarlar)
+No object or spline surface underneath	Altında nesne veya spline yüzeyi yok
+To the surface	Yüzeye
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Fırçayı sürükleyin: bir nesne veya spline zemini kapladığı yerde zemin bunların en alçağının hemen altına gelir. Daha yüksek zemin alçalır ve onların üstünde kalmaz. Hiçbirinin olmadığı yer ve fırçanın dışı olduğu gibi kalır.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Yüzey taban seviyesine (yüzeyin 0,12 m altı) ek yükseklik kaydırması: eksi daha fazla alçaltır, artı daha fazla yükseltir. Varsayılan 0 m.
+Spline saved and reloaded	Spline kaydedildi ve yeniden yüklendi
+Spline editor…	Spline düzenleyici…
+Spline editor	Spline düzenleyici
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Bu spline’ın .sli dosyasını düzenleyin: 2D/3D önizleme, yükseklik profilleri, dokular, UV seçicili grafik profiller, yollar, nokta kaydırıcı ve ham kaynak
+Could not find file	Dosya bulunamadı
+Could not read file	Dosya okunamadı
+No .sli file found in the chosen folder	Seçilen klasörde .sli dosyası bulunamadı
+New spline	Yeni spline
+Could not save	Kaydedilemedi
+Open folder…	Klasör aç…
+Open a spline folder and auto-load its .sli files and textures	Bir spline klasörü açın ve .sli dosyaları ile dokuları otomatik yükleyin
+Open spline folder	Spline klasörü aç
+Open .sli…	.sli aç…
+OMSI splines	OMSI spline’ları
+From map selection	Harita seçiminden
+Reload	Yeniden yükle
+2D preview	2D önizleme
+3D preview	3D önizleme
+Profiles	Profiller
+Height profiles	Yükseklik profilleri
+Drag to orbit · Scroll to zoom	Döndürmek için sürükleyin · Yakınlaştırmak için kaydırın
+Reset view	Görünümü sıfırla
+Open a .sli file or click New to start	Başlamak için bir .sli dosyası açın veya Yeni’ye tıklayın
+No profiles to preview in 3D	3D önizlenecek profil yok
+Shifter	Kaydırıcı
+Raw	Ham metin
+Add height profile	Yükseklik profili ekle
+Browse texture file…	Doku dosyası seç…
+Alpha	Alfa
+1 – Full alpha	1 – Tam alfa
+2 – Partial alpha	2 – Kısmi alfa
+0 – Opaque	0 – Opak
+Remove patchwork_chain	patchwork_chain kaldır
+Add texture	Doku ekle
+Profile	Profil
+Add point	Nokta ekle
+U range on texture (drag handles)	Dokuda U aralığı (tutamakları sürükleyin)
+Add profile	Profil ekle
+1 – Pedestrian	1 – Yaya
+2 – Rail	2 – Ray
+3 – Aircraft	3 – Uçak
+0 – Road	0 – Yol
+1 – Reverse	1 – Ters
+2 – Both	2 – Her ikisi
+0 – Forward	0 – İleri
+Add path	Yol ekle
+Offset / Move	Kaydırma / Taşı
+Also shift / flip paths	Yolları da kaydır / aynala
+Apply offset	Kaydırmayı uygula
+Flip / Mirror profile	Profili aynala
+Keep face direction (swap U)	Yüzey yönünü koru (U değiştir)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Profil noktalarını merkez eksene göre aynalar (X -> -X) ve doku yönünün korunması için nokta çiftlerini değiştirir.
+Flip / Mirror	Aynala
+Reset to original	Orijinale sıfırla
+Regenerate from editor	Düzenleyiciden yeniden oluştur
+Apply raw text	Ham metni uygula
+No file loaded	Dosya yüklenmedi
+textures	doku
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Aşağıda seçilen nesneyi eker. Birkaçını rastgele seçmek için öğelere Shift+tıklayın (veya sağ tıklayın: "Bitki karışımına ekle"). Temizleme ağaçları ve karışımın nesnelerini alır.
+Snap to nearby path	Yakındaki yola yapıştır
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Seçili yolların uçlarını bu mesafe içindeki en yakın komşu yol ucuna yapıştır
+Maximum snap distance	Azami yapıştırma mesafesi
+Snapped to nearby path	Yakındaki yola yapıştırıldı
+No nearby path within reach	Mesafe içinde yakında yol yok
+Merged spline	Spline birleştirildi
+Merge .sli…	.sli birleştir…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Başka bir .sli spline içe aktar ve profillerini, dokularını ve yollarını bunun yanına birleştir
+Use on map	Haritada kullan
+Save changes, reload the spline library and pick this spline in the Roads tool	Değişiklikleri kaydet, spline kütüphanesini yeniden yükle ve Yollar aracında bu spline'ı seç
+Snap	Yapıştır
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Sürüklenen köşeleri yakındaki noktalara veya 0,05 m ızgarasına yapıştır (devre dışı bırakmak için Ctrl basılı tutun)
+0 is straight; positive turns right, negative turns left	0 düzdür; pozitif sağa, negatif sola döner
+Grade	Eğim
+Assign	Ata
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Seçili palet dokusunu seçili profile ata (veya bir küçük resme çift tıklayın)
+Auto from profiles	Profillerden otomatik
+Generate height profiles automatically from the horizontal spans of graphical profiles	Grafik profillerin yatay bölümlerinden otomatik olarak yükseklik profilleri oluştur
+Scale texture by length	Dokuyu uzunluğa göre ölçekle
+Mirror copy	Ayna kopya
+Fit UVs	UV sığdır
+Mirror UVs	UV yansıt
+Lock U/V ratio	U/V oranını kilitle
+Spline properties	Spline özellikleri
+Editor only ([onlyeditor])	Yalnızca editörde ([onlyeditor])
+Centre origin	Kökeni ortala
+Move the root origin (0, 0) to the horizontal centre of the spline	Kök noktayı (0, 0) spline'ın yatay ortasına taşı
+Ready to lay on the map	Haritaya döşenmeye hazır
+Save the .sli inside your OMSI Splines folder to place it on the map	Haritaya yerleştirmek için .sli dosyasını OMSI Splines klasörüne kaydedin
+Hide trees	Ağaçları gizle
+Trees hidden: click to show trees in the view again	Ağaçlar gizli: görünümde ağaçları yeniden göstermek için tıklayın
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ağaçları gizle: alttaki yolların ve kavşakların kolayca görülmesi için görünümdeki 2D ve 3D ağaçları gizler

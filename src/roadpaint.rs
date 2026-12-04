@@ -25,12 +25,6 @@ impl Default for Along {
     }
 }
 
-/// From a point to the segment a–b.
-fn to_segment(p: DVec2, a: DVec2, b: DVec2) -> f64 {
-    let d = b - a;
-    let t = if d.length_squared() > 1e-12 { ((p - a).dot(d) / d.length_squared()).clamp(0.0, 1.0) } else { 0.0 };
-    (p - (a + d * t)).length()
-}
 
 /// `a.layer` painted along `splines` (each `half` its half width), one undo step. How many
 /// texels it covered.
@@ -68,7 +62,7 @@ pub fn paint_along(doc: &mut Document, hist: &mut History, splines: &[(TileKey, 
     let soft = a.soft;
     crate::autopaint::paint_where(doc, hist, a.layer, tr("Paint along the roads", "Покраска вдоль дорог"), &keys, |k, _, p| {
         let w = tile_origin(k) + p;
-        let out = near[&k].iter().map(|s| to_segment(w, s.0, s.1) - s.2).fold(f64::MAX, f64::min);
+        let out = near[&k].iter().map(|s| crate::roads::dist_to_segment(w, s.0, s.1) - s.2).fold(f64::MAX, f64::min);
         if out > (a.width + soft) as f64 {
             return 0.0;
         }

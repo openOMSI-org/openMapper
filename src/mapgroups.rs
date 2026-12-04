@@ -24,15 +24,7 @@ pub fn load(map_dir: &Path) -> Vec<MapGroup> {
 }
 
 pub fn save(map_dir: &Path, list: &[MapGroup]) -> std::io::Result<()> {
-    let p = file(map_dir);
-    if list.is_empty() {
-        return match std::fs::remove_file(&p) {
-            Err(e) if e.kind() != std::io::ErrorKind::NotFound => Err(e),
-            _ => Ok(()),
-        };
-    }
-    std::fs::create_dir_all(p.parent().unwrap())?;
-    crate::doc::safe::write_atomic(&p, serde_json::to_string_pretty(list).unwrap_or_default().as_bytes())
+    crate::doc::safe::write_json_list(&file(map_dir), list)
 }
 
 pub fn id_of(s: Sel) -> i64 {

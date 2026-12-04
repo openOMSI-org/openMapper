@@ -1,6 +1,6 @@
 [package]
 name = "openmapper"
-version = "0.2.6"
+version = "0.3.0"
 edition = "2024"
 rust-version = "1.93"
 license = "AGPL-3.0-only"
@@ -43,12 +43,16 @@ omsi-net = { git = "https://github.com/openOMSI-org/openOMSI", rev = "5d876e3307
 bytemuck = { version = "1", features = ["derive"] }
 pollster = "1.0"
 anyhow = "1"
+# fsync without a flush of the drive's cache on macOS (a save's staged files, src/doc/transaction.rs)
+libc = "0.2"
 log = "0.4"
 env_logger = "0.11"
 rfd = "0.18"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.11"
+# the map's history (src/vcs): each kept file compressed
+flate2 = "1"
 zip = { version = "9.0", default-features = false, features = ["deflate"] }
 image = { version = "0.25", default-features = false, features = ["png", "jpeg", "tiff", "bmp", "webp"] }
 # model import: glTF / GLB, FBX (ufbx: a small C library, built with the crate)

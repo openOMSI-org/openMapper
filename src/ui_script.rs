@@ -268,10 +268,12 @@ impl ScriptsUi {
             Ok(()) => {
                 t.saved = t.text.clone();
                 crate::hot::own_change();
-                if matches!(t.kind, TabKind::Project(_)) {
-                    let _ = project.write_made(friendly);
-                }
-                self.message = Some((format!("{} {}", tr("Saved", "Сохранено"), t.title), false));
+                // (the loader names the scripts in their order: without it the game runs the old ones)
+                let made = if matches!(t.kind, TabKind::Project(_)) { project.write_made(friendly) } else { Ok(()) };
+                self.message = Some(match made {
+                    Ok(()) => (format!("{} {}", tr("Saved", "Сохранено"), t.title), false),
+                    Err(e) => (format!("{} {e}", tr("Saved, but the scripts' loader could not be written:", "Сохранено, но загрузчик скриптов не записан:")), true),
+                });
             }
             Err(e) => self.message = Some((e.to_string(), true)),
         }
@@ -340,7 +342,10 @@ impl ScriptsUi {
 
     fn start_run(&mut self, ctx: &egui::Context, ed: &Editor, project: &Project, friendly: &str, step_in: bool) {
         let Some(doc) = ed.doc.as_ref() else { return };
-        let _ = project.write_made(friendly);
+        if let Err(e) = project.write_made(friendly) {
+            self.message = Some((format!("{} {e}", tr("The scripts' loader could not be written:", "Загрузчик скриптов не записан:")), true));
+            return;
+        }
         // the files as they stand in the tabs (unsaved changes included)
         let open: HashMap<PathBuf, String> = self.tabs.iter().map(|t| (t.path.clone(), t.text.clone())).collect();
         let lua_files = |root: &Path| -> Vec<(String, String)> {

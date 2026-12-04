@@ -22,6 +22,13 @@ pub fn heading_of(v: DVec2) -> f64 {
     norm_deg(v.x.atan2(v.y).to_degrees())
 }
 
+/// From `p` to the segment a–b (to `a` when the segment has no length).
+pub fn dist_to_segment(p: DVec2, a: DVec2, b: DVec2) -> f64 {
+    let d = b - a;
+    let t = ((p - a).dot(d) / d.length_squared().max(1e-12)).clamp(0.0, 1.0);
+    (p - (a + d * t)).length()
+}
+
 pub fn norm_deg(h: f64) -> f64 {
     h.rem_euclid(360.0)
 }

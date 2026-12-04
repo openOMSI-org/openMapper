@@ -52,6 +52,67 @@ fn remove_file(path: &Path) -> io::Result<()> {
     }
 }
 
+/// One file's replacement and its rollback copy, beside it.
+fn stage(op: &Op) -> io::Result<Staged> {
+    let path = op.path();
+    let original = match std::fs::symlink_metadata(path) {
+        Ok(m) if m.is_file() => true,
+        Ok(_) => return Err(io::Error::other(format!("not a regular file: {}", path.display()))),
+        Err(e) if e.kind() == io::ErrorKind::NotFound => false,
+        Err(e) => return Err(e),
+    };
+    let parent = path.parent().filter(|p| !p.as_os_str().is_empty()).unwrap_or(Path::new("."));
+    std::fs::create_dir_all(parent)?;
+    let dir = directory(parent)?;
+    let staged = Staged { dir: dir.clone(), original };
+    let ready = (|| {
+        if original {
+            let old = dir.join("old");
+            std::fs::copy(path, &old)?;
+            to_drive(&std::fs::File::open(&old)?)?;
+        }
+        if let Op::Write(_, bytes) = op {
+            let mut file = std::fs::File::create(dir.join("new"))?;
+            file.write_all(bytes)?;
+            to_drive(&file)?;
+        }
+        Ok(())
+    })();
+    match ready {
+        Ok(()) => Ok(staged),
+        Err(e) => {
+            let _ = std::fs::remove_dir_all(&dir);
+            Err(e)
+        }
+    }
+}
+
+/// A file's data handed to the drive. On macOS `sync_all` also flushes the drive's cache
+/// (F_FULLFSYNC, 10 to 20 ms each): a whole map's save took two minutes. There a plain fsync
+/// is made per file and the cache is flushed once for all of them (`flush_drive`).
+fn to_drive(f: &std::fs::File) -> io::Result<()> {
+    #[cfg(target_os = "macos")]
+    {
+        use std::os::fd::AsRawFd;
+        // SAFETY: the descriptor is the open file's own for the length of the call
+        if unsafe { libc::fsync(f.as_raw_fd()) } == 0 { Ok(()) } else { Err(io::Error::last_os_error()) }
+    }
+    #[cfg(not(target_os = "macos"))]
+    f.sync_all()
+}
+
+/// The drive's cache written out, through any one staged file (macOS; elsewhere each file's
+/// fsync already did).
+fn flush_drive(entries: &[Staged]) -> io::Result<()> {
+    #[cfg(target_os = "macos")]
+    if let Some(f) = entries.iter().flat_map(|e| [e.dir.join("new"), e.dir.join("old")]).find(|p| p.exists()) {
+        std::fs::File::open(f)?.sync_all()?;
+    }
+    #[cfg(not(target_os = "macos"))]
+    let _ = entries;
+    Ok(())
+}
+
 pub fn commit(ops: &[Op]) -> anyhow::Result<()> {
     install(ops, |_, op, dir| match op {
         Op::Write(path, _) => std::fs::rename(dir.join("new"), path),
@@ -62,35 +123,30 @@ pub fn commit(ops: &[Op]) -> anyhow::Result<()> {
 fn install(ops: &[Op], mut apply: impl FnMut(usize, &Op, &Path) -> io::Result<()>) -> anyhow::Result<()> {
     let mut staging = Staging::default();
     let mut paths = std::collections::HashSet::new();
-    // No destination changes until both its replacement and its rollback copy are ready.
     for op in ops {
-        let path = op.path();
-        anyhow::ensure!(paths.insert(path), "duplicate save destination: {}", path.display());
-        let original = match std::fs::symlink_metadata(path) {
-            Ok(m) => {
-                anyhow::ensure!(m.is_file(), "not a regular file: {}", path.display());
-                true
-            }
-            Err(e) if e.kind() == io::ErrorKind::NotFound => false,
-            Err(e) => return Err(e.into()),
-        };
-        let parent = path.parent().filter(|p| !p.as_os_str().is_empty()).unwrap_or(Path::new("."));
-        std::fs::create_dir_all(parent)?;
-        let dir = directory(parent)?;
-        staging.entries.push(Staged { dir: dir.clone(), original });
-        if original {
-            let old = dir.join("old");
-            let mut source = std::fs::File::open(path)?;
-            let mut copy = std::fs::File::create(&old)?;
-            io::copy(&mut source, &mut copy)?;
-            copy.sync_all()?;
-        }
-        if let Op::Write(_, bytes) = op {
-            let mut file = std::fs::File::create(dir.join("new"))?;
-            file.write_all(bytes)?;
-            file.sync_all()?;
+        anyhow::ensure!(paths.insert(op.path()), "duplicate save destination: {}", op.path().display());
+    }
+    // No destination changes until both its replacement and its rollback copy are ready. A
+    // whole map is thousands of files: they are staged on several threads.
+    let threads = std::thread::available_parallelism().map(|n| n.get()).unwrap_or(4).clamp(1, 8);
+    let chunk = ops.len().div_ceil(threads).max(1);
+    let staged: Vec<Vec<io::Result<Staged>>> = std::thread::scope(|s| {
+        let workers: Vec<_> = ops.chunks(chunk).map(|part| s.spawn(move || part.iter().map(stage).collect::<Vec<_>>())).collect();
+        workers.into_iter().map(|w| w.join().unwrap_or_else(|_| vec![Err(io::Error::other("a thread staging the save stopped"))])).collect()
+    });
+    let mut failed = None;
+    for r in staged.into_iter().flatten() {
+        match r {
+            Ok(entry) => staging.entries.push(entry),
+            Err(e) => failed = failed.or(Some(e)),
         }
     }
+    if let Some(e) = failed {
+        return Err(e.into());
+    }
+    // (every staged file is on the drive; one flush of its cache makes them all stay there
+    // before any of them takes an old file's place)
+    flush_drive(&staging.entries)?;
     for (i, (op, entry)) in ops.iter().zip(&staging.entries).enumerate() {
         if let Err(error) = apply(i, op, &entry.dir) {
             let mut failed = Vec::new();
@@ -117,6 +173,26 @@ fn install(ops: &[Op], mut apply: impl FnMut(usize, &Op, &Path) -> io::Result<()
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// Many files staged on several threads land each in its own place, the old ones replaced,
+    /// and no staging folder is left behind.
+    #[test]
+    fn many_files_staged_at_once_each_land_in_place() {
+        let root = std::env::temp_dir().join(format!("openmapper-many-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("sub")).unwrap();
+        for i in (0..200).step_by(3) {
+            std::fs::write(root.join(format!("f{i}")), b"old").unwrap();
+        }
+        let ops: Vec<Op> = (0..200).map(|i| Op::Write(root.join(if i % 2 == 0 { format!("f{i}") } else { format!("sub/f{i}") }), format!("new {i}").into_bytes())).collect();
+        commit(&ops).unwrap();
+        for (i, op) in ops.iter().enumerate() {
+            assert_eq!(std::fs::read_to_string(op.path()).unwrap(), format!("new {i}"));
+        }
+        let left = |d: &Path| std::fs::read_dir(d).unwrap().flatten().filter(|e| e.file_name().to_string_lossy().starts_with(".openmapper-save")).count();
+        assert_eq!(left(&root) + left(&root.join("sub")), 0);
+        let _ = std::fs::remove_dir_all(&root);
+    }
 
     #[test]
     fn a_late_failure_restores_replaced_removed_and_new_files() {

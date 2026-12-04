@@ -3289,6 +3289,125 @@ Fork length	Lengte van de splitsing
 From the road's end to where the branches start; auto: a taper of 1 in 4	Van het einde van de weg tot waar de takken beginnen; auto: een overgang van 1 op 4
 Slip road of the chosen road type	Afrit van het gekozen wegtype
 The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	De afrit krijgt het type dat in het Wegen-gereedschap is gekozen (een smallere eenrichtingsafrit); uit: dat van de weg zelf
+History and branches…	Geschiedenis en vertakkingen…
+days ago	dagen geleden
+(no message)	(geen bericht)
+someone	iemand
+Changes made outside openMapper	Wijzigingen buiten openMapper
+The map when its history began	De kaart toen de geschiedenis begon
+Could not keep the version in the map's history	Kon de versie niet bewaren in de geschiedenis van de kaart
+History and branches	Geschiedenis en vertakkingen
+The map's history begins once it is saved into its own folder.	De geschiedenis van de kaart begint zodra de kaart in een eigen map is opgeslagen.
+What this version is	Wat deze versie is
+Keep a version	Een versie bewaren
+The map as saved, kept in its history with this message	De kaart zoals opgeslagen, met dit bericht bewaard in de geschiedenis
+Version	Versie
+Open a proposal…	Een voorstel openen…
+Branch:	Vertakking:
+Switch to it	Ernaar overschakelen
+The map's files become this branch's; the map is read again	De bestanden van de kaart worden die van deze vertakking; de kaart wordt opnieuw gelezen
+On branch	Op vertakking
+Could not switch	Kon niet overschakelen
+Merge into the current one	Samenvoegen met de huidige
+The map has unsaved changes: save it before switching or merging.	De kaart heeft niet-opgeslagen wijzigingen: sla op voor het overschakelen of samenvoegen.
+branch name	naam van de vertakking
+New branch	Nieuwe vertakking
+From the version selected (or the last one); the map stays on its branch	Vanaf de gekozen versie (of de laatste); de kaart blijft op zijn vertakking
+The branch chosen above gets this name	De hierboven gekozen vertakking krijgt deze naam
+The branch goes; versions other branches lead to stay	De vertakking verdwijnt; versies waar andere vertakkingen naartoe leiden blijven
+Send as a proposal…	Verzenden als voorstel…
+What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Wat de hierboven gekozen vertakking heeft gewijzigd, als één bestand om te verzenden (sinds de gekozen versie, of sinds ze van de huidige vertakking afsplitste)
+No versions yet.	Nog geen versies.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Klik op een versie om te zien wat die wijzigde; Ctrl+klik op een tweede om de twee te vergelijken.
+Keep the message	Bericht bewaren
+Edit the message	Bericht bewerken
+Restore this version	Deze versie herstellen
+The map as it was then, kept as a new version: nothing after it is lost	De kaart zoals die toen was, bewaard als nieuwe versie: niets daarna gaat verloren
+The map is back as it was in that version	De kaart is terug zoals in die versie
+Could not restore	Kon niet herstellen
+Open as a new branch	Openen als nieuwe vertakking
+A new branch from this version (named in the field above), and the map switched to it	Een nieuwe vertakking vanaf deze versie (naam in het veld hierboven), en de kaart schakelt eroverheen
+Could not open it as a branch	Kon niet als vertakking openen
+Compare with the map as saved	Vergelijken met de opgeslagen kaart
+Mark the changes on the map	De wijzigingen op de kaart markeren
+Nothing changed.	Niets gewijzigd.
+added	toegevoegd
+removed	verwijderd
+moved	verplaatst
+changed	gewijzigd
+tiles with ground changes	tegels met grondwijzigingen
+terrain, painting or water	terrein, beschildering of water
+row of objects	rij objecten
+Who changed it?	Wie heeft dit gewijzigd?
+not in the history	niet in de geschiedenis
+Added:	Toegevoegd:
+Last changed:	Laatst gewijzigd:
+Nothing to merge: the current branch has it all	Niets om samen te voegen: de huidige vertakking heeft alles al
+Could not merge	Kon niet samenvoegen
+Merge	Samenvoegen
+Ticked: taken from the branch merged in. A conflict (changed on both sides) keeps yours unless you choose theirs.	Aangevinkt: overgenomen van de samen te voegen vertakking. Bij een conflict (aan beide kanten gewijzigd) blijft het uwe staan, tenzij u het hunne kiest.
+Conflicts:	Conflicten:
+New objects and splines on both sides took the same IDCodes; theirs get new ones:	Nieuwe objecten en splines aan beide kanten kregen dezelfde IDCodes; die van hen krijgen nieuwe:
+Take all of theirs	Alles van hen nemen
+Keep all of mine	Alles van mij houden
+mine	mijn
+theirs	hun
+The map has unsaved changes: save it before merging.	De kaart heeft niet-opgeslagen wijzigingen: sla op voor het samenvoegen.
+Merged	Samengevoegd
+The branch has no changes to send	De vertakking heeft geen wijzigingen om te verzenden
+openMapper proposal	openMapper-voorstel
+Send a proposal	Een voorstel verzenden
+Proposal saved:	Voorstel opgeslagen:
+Could not save the proposal	Kon het voorstel niet opslaan
+Open a proposal	Een voorstel openen
+This map never had the version the proposal was made against: it is compared with the copies the proposal brings	Deze kaart heeft de versie waarop het voorstel is gebaseerd nooit gehad: er wordt vergeleken met de kopieën die het voorstel meebrengt
+Proposal opened as branch	Voorstel geopend als vertakking
+Could not open the proposal	Kon het voorstel niet openen
+the global settings and the tile list	de algemene instellingen en de tegellijst
+the map's description	de beschrijving van de kaart
+a tile's painting	de beschildering van een tegel
+a tile's terrain	het terrein van een tegel
+a tile's water	het water van een tegel
+a tile's objects and splines	de objecten en splines van een tegel
+a depot file	een depotbestand
+the traffic and AI	het verkeer en de AI
+a branch of this name is there already	er bestaat al een vertakking met deze naam
+The map is on this branch: switch to another first	De kaart staat op deze vertakking: schakel eerst over naar een andere
+Changes before switching branch	Wijzigingen vóór het overschakelen van vertakking
+Changes before restoring a version	Wijzigingen vóór het herstellen van een versie
+Restored the version	De versie is hersteld
+Changes before merging	Wijzigingen vóór het samenvoegen
+No such version	Zo'n versie bestaat niet
+a file of the proposal is damaged	een bestand van het voorstel is beschadigd
+The map has no history yet	De kaart heeft nog geen geschiedenis
+The version the proposal is against (as it had it)	De versie waarop het voorstel is gebaseerd (zoals het die had)
+Proposal	Voorstel
+a file kept in the history is damaged	een in de geschiedenis bewaard bestand is beschadigd
+Every version since the map's history began: File > History and branches	Elke versie sinds het begin van de geschiedenis van de kaart: Bestand > Geschiedenis en vertakkingen
+The files each of the last 10 saves replaced: put the map back as it was before one of them	De bestanden die elk van de laatste 10 keer opslaan heeft vervangen: zet de kaart terug zoals die vóór een ervan was
+Every version the map was saved as: what changed, branches, merging, proposals	Elke versie waarin de kaart is opgeslagen: wat er veranderd is, vertakkingen, samenvoegen, voorstellen
+Save the map first, and choose a branch other than the one the map is on	Sla eerst de kaart op en kies een andere vertakking dan die waarop de kaart staat
+Save the map first	Sla eerst de kaart op
+Type a name in the field first	Typ eerst een naam in het veld
+Save the map first, and type the new branch's name in the field above	Sla eerst de kaart op en typ de naam van de nieuwe vertakking in het veld hierboven
+The keys as in Help > Controls	De toetsen zoals in Help > Besturing
+openMapper's own controls: the camera as chosen under Camera, the keys as in Help > Controls	Eigen besturing van openMapper: de camera zoals gekozen onder Camera, de toetsen zoals in Help > Besturing
+Saved, but the scripts' loader could not be written:	Opgeslagen, maar de lader van de scripts kon niet worden geschreven:
+The scripts' loader could not be written:	De lader van de scripts kon niet worden geschreven:
+Click a thing to change it on the right; Shift+click adds more, Shift+drag on the ground a box	Klik iets aan om het rechts te wijzigen; Shift+klik voegt meer toe, Shift+slepen over de grond selecteert met een kader
+Pick a road type, click where the road starts and where it goes; right-click or Esc stops	Kies een wegtype, klik waar de weg begint en waar hij heen gaat; rechtsklik of Esc stopt
+Pick an object in the catalogue and click on the map to place it	Kies een object in de catalogus en klik op de kaart om het te plaatsen
+Choose on the left what to place, then click on the map	Kies links wat u plaatst en klik dan op de kaart
+Drag on the ground to shape it; the brush and its size are in the panel on the left	Sleep over de grond om hem te vormen; het penseel en de grootte staan in het paneel links
+Pick a ground texture on the left and drag on the ground to paint it	Kies links een grondtextuur en sleep over de grond om te schilderen
+Click beside the map to add a tile; click a tile for its water and imagery	Klik naast de kaart om een tegel toe te voegen; klik een tegel voor het water en de luchtfoto
+Snap a vertex of this object to another vertex	Plaats een hoekpunt van dit object op een ander hoekpunt
+Snap an edge of this object to another edge or road	Plaats een rand van dit object op een andere rand of weg
+No groups yet: select things in the view, type a name above and keep them.	Nog geen groepen: selecteer iets in de weergave, typ hierboven een naam en bewaar het.
+No lines yet: New line below makes one.	Nog geen lijnen: Nieuwe lijn hieronder maakt er een.
+No stops yet: Pick stops on the map, or Add stop… below.	Nog geen haltes: Op de kaart kiezen, of Halte toevoegen… hieronder.
+No routes yet: select a signal in the view, then New route for the selected signal.	Nog geen routes: selecteer een sein in de weergave, dan Nieuwe route voor het geselecteerde sein.
+No versions yet: one is kept every time the map is saved.	Nog geen versies: bij elke keer opslaan van de kaart wordt er een bewaard.
 Click a tile first (Shift+click adds more)	Klik eerst op een tegel (Shift+klik voegt er meer toe)
 Export tiles as OBJ	Tegels exporteren als OBJ
 nothing there has a model to export	daar is geen model om te exporteren
@@ -3298,3 +3417,100 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+klik vo
 Export objects and splines as OBJ…	Objecten en splines exporteren als OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Klik een tegel, Shift+klik voegt er meer toe. Schrijft elk object, elke weg en elke rij objecten van die tegels in één OBJ voor Blender.
 Chosen:	Gekozen:
+Lean with the surface	Meekantelen met oppervlak
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Gekanteld naar het dichtstbijzijnde object- of spline-oppervlak eronder (past X-, Y- en Z-rotatie aan op een hellende weg, brug of dek)
+No object or spline surface underneath	Geen object- of spline-oppervlak eronder
+To the surface	Naar het oppervlak
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Sleep het penseel: waar een object of spline de grond bedekt, komt de grond net onder de laagste. Hogere grond zakt en komt er niet bovenuit. Waar niets ligt, en buiten het penseel, blijft de grond.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Extra hoogteverschuiving op het basisniveau (0,12 m onder het oppervlak): negatief verlaagt verder, positief verhoogt verder. Standaard is 0 m.
+Spline saved and reloaded	Spline opgeslagen en herladen
+Spline editor…	Spline-editor…
+Spline editor	Spline-editor
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Bewerk het .sli-bestand van deze spline: 2D/3D-voorbeeld, hoogteprofielen, texturen, grafische profielen met UV-kiezer, paden, puntverschuiver en ruwe bron
+Could not find file	Bestand niet gevonden
+Could not read file	Kan bestand niet lezen
+No .sli file found in the chosen folder	Geen .sli-bestand gevonden in de gekozen map
+New spline	Nieuwe spline
+Could not save	Opslaan mislukt
+Open folder…	Map openen…
+Open a spline folder and auto-load its .sli files and textures	Open een splinemap en laad automatisch de .sli-bestanden en texturen
+Open spline folder	Splinemap openen
+Open .sli…	.sli openen…
+OMSI splines	OMSI-splines
+From map selection	Uit kaartselectie
+Reload	Herladen
+2D preview	2D-voorbeeld
+3D preview	3D-voorbeeld
+Profiles	Profielen
+Height profiles	Hoogteprofielen
+Drag to orbit · Scroll to zoom	Slepen om te draaien · Scrollen om te zoomen
+Reset view	Weergave resetten
+Open a .sli file or click New to start	Open een .sli-bestand of klik op Nieuw om te beginnen
+No profiles to preview in 3D	Geen profielen voor 3D-voorbeeld
+Shifter	Verschuiven
+Raw	Tekst
+Add height profile	Hoogteprofiel toevoegen
+Browse texture file…	Textuurbestand kiezen…
+Alpha	Alfa
+1 – Full alpha	1 – Volledige alfa
+2 – Partial alpha	2 – Gedeeltelijke alfa
+0 – Opaque	0 – Ondoorzichtig
+Remove patchwork_chain	patchwork_chain verwijderen
+Add texture	Textuur toevoegen
+Profile	Profiel
+Add point	Punt toevoegen
+U range on texture (drag handles)	U-bereik op textuur (handvatten slepen)
+Add profile	Profiel toevoegen
+1 – Pedestrian	1 – Voetganger
+2 – Rail	2 – Spoor
+3 – Aircraft	3 – Vliegtuig
+0 – Road	0 – Weg
+1 – Reverse	1 – Omgekeerd
+2 – Both	2 – Beide
+0 – Forward	0 – Vooruit
+Add path	Pad toevoegen
+Offset / Move	Verschuiving / Verplaatsen
+Also shift / flip paths	Paden ook verschuiven / spiegelen
+Apply offset	Verschuiving toepassen
+Flip / Mirror profile	Profiel spiegelen
+Keep face direction (swap U)	Vlakrichting behouden (U omwisselen)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Spiegelt profielpunten over de middellijn (X -> -X) en wisselt puntparen om zodat de textuurrichting behouden blijft.
+Flip / Mirror	Spiegelen
+Reset to original	Terugzetten naar origineel
+Regenerate from editor	Opnieuw genereren uit editor
+Apply raw text	Ruwe tekst toepassen
+No file loaded	Geen bestand geladen
+textures	texturen
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Zaait het hieronder gekozen object. Shift+klik op items (of rechtsklik: "Aan plantenmix toevoegen") om meerdere willekeurig te selecteren. Wissen haalt bomen en de objecten van de mix weg.
+Snap to nearby path	Vastklikken aan nabij pad
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Klik de uiteinden van de geselecteerde paden vast aan het dichtstbijzijnde nabije paduiteinde binnen deze afstand
+Maximum snap distance	Maximale vastklikafstand
+Snapped to nearby path	Vastgeklikt aan nabij pad
+No nearby path within reach	Geen nabij pad binnen bereik
+Merged spline	Spline samengevoegd
+Merge .sli…	.sli samenvoegen…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Importeer een andere .sli-spline en voeg profielen, texturen en paden naast deze samen
+Use on map	Gebruiken op kaart
+Save changes, reload the spline library and pick this spline in the Roads tool	Wijzigingen opslaan, splinebibliotheek herladen en deze spline kiezen in het Wegen-gereedschap
+Snap	Vastklikken
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Klik gesleepte punten vast aan nabije punten of het 0,05 m-raster (houd Ctrl ingedrukt om uit te schakelen)
+0 is straight; positive turns right, negative turns left	0 is recht; positief buigt naar rechts, negatief naar links
+Grade	Helling
+Assign	Toewijzen
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Wijs de geselecteerde palettextuur toe aan het geselecteerde profiel (of dubbelklik op een miniatuur)
+Auto from profiles	Auto uit profielen
+Generate height profiles automatically from the horizontal spans of graphical profiles	Genereer automatisch hoogteprofielen uit de horizontale delen van grafische profielen
+Scale texture by length	Textuur schalen op lengte
+Mirror copy	Spiegelkopie
+Fit UVs	UV passen
+Mirror UVs	UV spiegelen
+Lock U/V ratio	U/V-verhouding vergrendelen
+Spline properties	Spline-eigenschappen
+Editor only ([onlyeditor])	Alleen in editor ([onlyeditor])
+Centre origin	Oorsprong centreren
+Move the root origin (0, 0) to the horizontal centre of the spline	Verplaats de oorsprong (0, 0) naar het horizontale midden van de spline
+Ready to lay on the map	Klaar om op de kaart te leggen
+Save the .sli inside your OMSI Splines folder to place it on the map	Sla het .sli-bestand op in je OMSI-map Splines om het op de kaart te plaatsen
+Hide trees	Bomen verbergen
+Trees hidden: click to show trees in the view again	Bomen verborgen: klik om bomen weer in de weergave te tonen
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Bomen verbergen: verbergt 2D- en 3D-bomen in de weergave zodat wegen en kruispunten eronder goed zichtbaar zijn
