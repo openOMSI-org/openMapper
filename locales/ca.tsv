@@ -3297,3 +3297,6 @@ Chosen:	Triades:
 Lean with the surface	Inclinar segons la superfície
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Inclinat segons la superfície d’objecte o spline més propera a sota (ajusta la rotació X, Y i Z a una carretera, pont o plataforma inclinada)
 No object or spline surface underneath	No hi ha cap superfície d’objecte ni spline a sota
+To the surface	A la superfície
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Arrossega el pinzell: on un objecte o una spline cobreix el terra, aquest queda just a sota del més baix. El terra que era més alt baixa i no queda mai per sobre. On no n'hi ha cap, i fora del pinzell, es queda igual.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Alçada addicional sobre la línia base (0,12 m sota la superfície): un valor negatiu abaixa més i un de positiu eleva més. Per defecte és 0 m.

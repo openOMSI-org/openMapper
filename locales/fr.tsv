@@ -3295,3 +3295,6 @@ Chosen:	Choisies :
 Lean with the surface	Incliner selon la surface
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Incliné selon la surface d’objet ou de spline la plus proche en dessous (ajuste les rotations X, Y et Z sur une route, un pont ou une dalle en pente)
 No object or spline surface underneath	Aucune surface d’objet ou de spline en dessous
+To the surface	Vers la surface
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Faites glisser le pinceau : là où un objet ou une spline couvre le sol, le sol vient juste sous le plus bas. Un sol plus haut est abaissé et ne dépasse jamais. Là où il n'y a rien, et hors du pinceau, le sol reste.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Décalage vertical supplémentaire par rapport à la base (0,12 m sous la surface) : négatif abaisse davantage, positif relève davantage. Par défaut : 0 m.

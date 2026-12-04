@@ -3297,3 +3297,6 @@ Chosen:	선택:
 Lean with the surface	아래 표면에 맞춰 기울이기
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	아래에서 가장 가까운 오브젝트 또는 스플라인 표면에 맞춰 기울입니다 (경사진 도로·교량·바닥에 맞게 X, Y, Z 회전 조정)
 No object or spline surface underneath	아래에 오브젝트나 스플라인 표면이 없습니다
+To the surface	표면에 맞추기
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	브러시를 드래그합니다. 오브젝트나 스플라인이 지면을 덮는 곳은 그중 가장 낮은 표면 바로 아래로 맞춰집니다. 더 높던 지면은 내려가 그 위로 남지 않습니다. 아무것도 없는 곳과 브러시 밖은 그대로입니다.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	기준 높이(표면 아래 0.12 m)에 더하는 추가 오프셋: 음수는 더 낮추고, 양수는 더 높입니다. 기본값은 0 m입니다.

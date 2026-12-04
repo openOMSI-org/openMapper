@@ -90,6 +90,8 @@ mod road_ends;
 mod street_check;
 mod ed_author;
 mod ed_ground;
+mod ed_snap;
+mod ed_surface;
 mod ed_walk;
 mod ed_align;
 mod ruler_area;

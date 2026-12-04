@@ -3297,3 +3297,6 @@ Chosen:	Đã chọn:
 Lean with the surface	Nghiêng theo bề mặt
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Nghiêng theo bề mặt vật thể hoặc spline gần nhất bên dưới (điều chỉnh góc xoay X, Y và Z khớp với đường dốc, cầu hoặc sàn)
 No object or spline surface underneath	Không có bề mặt vật thể hoặc spline bên dưới
+To the surface	Tới bề mặt
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Kéo cọ: nơi vật thể hoặc spline che mặt đất, mặt đất được đưa xuống ngay dưới bề mặt thấp nhất. Mặt đất cao hơn bị hạ xuống nên không cao hơn chúng. Chỗ không có gì che, và ngoài cọ, giữ nguyên.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Độ lệch chiều cao bổ sung so với mốc chuẩn (thấp hơn bề mặt 0,12 m): số âm hạ thấp thêm, số dương nâng cao thêm. Mặc định là 0 m.

@@ -3297,3 +3297,6 @@ Chosen:	Wybrane:
 Lean with the surface	Pochyl według powierzchni
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Pochylenie do najbliższej powierzchni obiektu lub splajnu pod spodem (dostosowuje obrót X, Y i Z do nachylonej drogi, mostu lub płyty)
 No object or spline surface underneath	Pod spodem nie ma powierzchni obiektu ani splajnu
+To the surface	Do powierzchni
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Przeciągnij pędzel: tam, gdzie obiekt lub splajn przykrywa grunt, grunt schodzi tuż pod niższy z nich. Wyższy grunt jest obniżany i nie wystaje ponad nie. Miejsce bez nich i wszystko poza pędzlem zostaje.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Dodatkowe przesunięcie wysokości względem poziomu bazowego (0,12 m pod powierzchnią): ujemne obniża bardziej, dodatnie podnosi wyżej. Domyślnie 0 m.

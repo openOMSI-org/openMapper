@@ -3297,3 +3297,6 @@ Chosen:	Dipilih:
 Lean with the surface	Miring mengikuti permukaan
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Miring mengikuti permukaan objek atau spline terdekat di bawahnya (menyesuaikan rotasi X, Y, dan Z agar rata dengan jalan, jembatan, atau dek miring)
 No object or spline surface underneath	Tidak ada permukaan objek atau spline di bawahnya
+To the surface	Ke permukaan
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Seret kuas: di mana objek atau spline menutupi tanah, tanah dibawa tepat di bawah yang terendah. Tanah yang lebih tinggi diturunkan sehingga tidak berdiri di atasnya. Tempat yang tidak tertutup, dan di luar kuas, tetap.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Tinggi tambahan dari garis dasar permukaan (0,12 m di bawah permukaan): nilai negatif menurunkan lebih dalam, nilai positif menaikkan lebih tinggi. Bawaan 0 m.

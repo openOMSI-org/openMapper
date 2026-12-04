@@ -3297,3 +3297,6 @@ Chosen:	Vybráno:
 Lean with the surface	Naklonit podle povrchu
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Naklonění podle nejbližšího povrchu objektu nebo spline pod ním (upraví rotaci X, Y a Z podle sklonu silnice, mostu nebo plošiny)
 No object or spline surface underneath	Pod objektem není žádný povrch objektu ani spline
+To the surface	K povrchu
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Táhněte štětec: kde objekt nebo spline zakrývá terén, terén se dostane těsně pod ten nižší. Vyšší terén se sníží a nikdy nad ně nevyčnívá. Místo bez nich a vše mimo štětec zůstane.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Dodatečný posun od základní úrovně (0,12 m pod povrchem): záporná hodnota snižuje níž, kladná zvedá výš. Výchozí je 0 m.

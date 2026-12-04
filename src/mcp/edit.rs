@@ -36,7 +36,8 @@ fn terrain_mode_of(s: &str) -> Result<TerrainMode, String> {
         "ramp" => TerrainMode::Ramp,
         "water" | "lake" | "river" => TerrainMode::Water,
         "along_spline" | "alongspline" => TerrainMode::AlongSpline,
-        _ => return Err(format!("no terrain mode {s}: raise, lower, smooth, flatten, roughen, ramp, water, along_spline")),
+        "to_surface" | "surface" => TerrainMode::ToSurface,
+        _ => return Err(format!("no terrain mode {s}: raise, lower, smooth, flatten, roughen, ramp, water, along_spline, to_surface")),
     })
 }
 
@@ -214,6 +215,7 @@ impl Server {
             "brush_radius" => e.brush_radius = num()?.clamp(0.5, 2000.0) as f32,
             "brush_strength" => e.brush_strength = num()?.max(0.0) as f32,
             "flatten_height" => e.flatten_fixed = v.as_f64().map(|h| h as f32),
+            "surface_offset" => e.surface_offset = num()?.clamp(-50.0, 50.0) as f32,
             "paint_layer" => e.paint_layer = num()?.max(0.0) as usize,
             "paint_erase" => e.paint_erase = flag()?,
             "water_depth" => e.water_depth = num()?.max(0.1) as f32,

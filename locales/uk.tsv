@@ -3295,3 +3295,6 @@ Chosen:	Вибрано:
 Lean with the surface	Нахил по поверхні
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Нахил за найближчою поверхнею об’єкта чи сплайна знизу (підлаштовує обертання X, Y і Z під ухил дороги, мосту чи майданчика)
 No object or spline surface underneath	Під об’єктом немає поверхні об’єкта чи сплайна
+To the surface	До поверхні
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Проведіть пензель: де об'єкт або сплайн накриває землю, вона стає трохи нижче найнижчого з них. Вища земля опускається і не виступає над ними. Де їх немає, і поза пензлем, земля не змінюється.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Додатковий зсув від базового рівня (0,12 м нижче поверхні): від’ємне значення опускає нижче, додатне піднімає вище. Типово 0 м.

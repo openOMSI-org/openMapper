@@ -3298,3 +3298,6 @@ Chosen:	Gekozen:
 Lean with the surface	Meekantelen met oppervlak
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Gekanteld naar het dichtstbijzijnde object- of spline-oppervlak eronder (past X-, Y- en Z-rotatie aan op een hellende weg, brug of dek)
 No object or spline surface underneath	Geen object- of spline-oppervlak eronder
+To the surface	Naar het oppervlak
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Sleep het penseel: waar een object of spline de grond bedekt, komt de grond net onder de laagste. Hogere grond zakt en komt er niet bovenuit. Waar niets ligt, en buiten het penseel, blijft de grond.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Extra hoogteverschuiving op het basisniveau (0,12 m onder het oppervlak): negatief verlaagt verder, positief verhoogt verder. Standaard is 0 m.

@@ -3297,3 +3297,6 @@ Chosen:	Escolhidos:
 Lean with the surface	Inclinar com a superfície
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Inclinado conforme a superfície de objeto ou spline mais próxima abaixo (ajusta a rotação X, Y e Z para acompanhar estrada, ponte ou piso inclinado)
 No object or spline surface underneath	Nenhuma superfície de objeto ou spline abaixo
+To the surface	À superfície
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Arraste o pincel: onde um objeto ou uma spline cobre o chão, ele fica logo abaixo do mais baixo. O chão que estava mais alto desce e nunca fica acima deles. Onde não há nenhum, e fora do pincel, permanece.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Altura adicional em relação à base (0,12 m abaixo da superfície): valores negativos abaixam mais, positivos elevam mais. O padrão é 0 m.

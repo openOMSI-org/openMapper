@@ -3293,3 +3293,6 @@ Chosen:	已选：
 Lean with the surface	贴合对象/道路表面倾斜
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	按下方最近的对象或样条表面坡度倾斜（调整 X、Y、Z 旋转以贴合斜坡道路、桥面或平台）
 No object or spline surface underneath	下方没有对象或样条表面
+To the surface	贴齐表面
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	拖动笔刷：物体或样条盖住地面的地方，地面会贴到其中最低的表面下面一点。原来较高的会被降下来，因此不会高过它们。没有盖到的地方，以及笔刷外面，保持原样。
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	在基准高度（表面下方 0.12 米）外再叠加的偏移：负值压得更低，正值抬得更高，默认为 0 米。

@@ -3297,3 +3297,6 @@ Chosen:	चुनी हुई:
 Lean with the surface	सतह के अनुसार झुकाएँ
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	नीचे निकटतम ऑब्जेक्ट या स्प्लाइन सतह के अनुसार झुकाएँ (ढलान वाली सड़क, पुल या डेक से मेल खाने के लिए X, Y और Z रोटेशन समायोजित करता है)
 No object or spline surface underneath	नीचे कोई ऑब्जेक्ट या स्प्लाइन सतह नहीं है
+To the surface	सतह तक
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	ब्रश खींचें: जहाँ कोई वस्तु या स्पलाइन ज़मीन को ढकती है, ज़मीन उनमें सबसे नीची सतह के ठीक नीचे आ जाती है। ऊँची ज़मीन नीचे आती है और उनके ऊपर नहीं रहती। जहाँ कुछ नहीं है, और ब्रश के बाहर, ज़मीन वैसी ही रहती है।
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	सतह के आधार स्तर (सतह से 0.12 मी नीचे) में अतिरिक्त ऊँचाई बदलाव: ऋणात्मक मान और नीचे करता है, धनात्मक मान और ऊपर उठाता है। डिफ़ॉल्ट 0 मी है।

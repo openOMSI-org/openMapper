@@ -74,6 +74,9 @@ pub enum TerrainMode {
     Water,
     /// The ground under a spline, as wide as the brush either side, brought to the spline's height.
     AlongSpline,
+    /// The ground under the brush, brought to just under the lowest object or spline that covers
+    /// each spot. A spot nothing covers is left as it is, and the ground is never left above them.
+    ToSurface,
 }
 
 /// How a lake or a river is drawn (the Lake / river mode).
@@ -88,7 +91,7 @@ pub enum WaterShape {
 }
 
 impl TerrainMode {
-    pub const ALL: [TerrainMode; 8] = [TerrainMode::Raise, TerrainMode::Lower, TerrainMode::Smooth, TerrainMode::Flatten, TerrainMode::Roughen, TerrainMode::Ramp, TerrainMode::Water, TerrainMode::AlongSpline];
+    pub const ALL: [TerrainMode; 9] = [TerrainMode::Raise, TerrainMode::Lower, TerrainMode::Smooth, TerrainMode::Flatten, TerrainMode::Roughen, TerrainMode::Ramp, TerrainMode::Water, TerrainMode::AlongSpline, TerrainMode::ToSurface];
     pub fn label(self) -> &'static str {
         match self {
             TerrainMode::Raise => tr("Raise", "Поднять"),
@@ -99,6 +102,7 @@ impl TerrainMode {
             TerrainMode::Ramp => tr("Ramp", "Пандус"),
             TerrainMode::Water => tr("Lake / river", "Озеро / река"),
             TerrainMode::AlongSpline => tr("Along a spline", "По сплайну"),
+            TerrainMode::ToSurface => tr("To the surface", "К поверхности"),
         }
     }
     pub fn icon(self) -> crate::icons::Icon {
@@ -112,6 +116,7 @@ impl TerrainMode {
             TerrainMode::Ramp => Icon::Slope,
             TerrainMode::Water => Icon::Water,
             TerrainMode::AlongSpline => Icon::Road,
+            TerrainMode::ToSurface => Icon::Cube,
         }
     }
 }
@@ -640,6 +645,9 @@ pub struct Editor {
     pub water_pts: Vec<DVec3>,
     /// Flatten to this height rather than to where the drag starts.
     pub flatten_fixed: Option<f32>,
+    /// Extra vertical offset (m) added to the `ToSurface` baseline (0.12 m below the surface);
+    /// default is 0.0.
+    pub surface_offset: f32,
     // paint
     pub paint_layer: usize,
     pub paint_erase: bool,
@@ -904,6 +912,7 @@ impl Default for Editor {
             water_bank: 8.0,
             water_pts: Vec::new(),
             flatten_fixed: None,
+            surface_offset: 0.0,
             paint_layer: 1,
             paint_erase: false,
             road_type: None,
@@ -1156,7 +1165,7 @@ fn ray_tree(ov: glam::Vec3, dv: glam::Vec3, m: &glam::Mat4, h: f32, r: f32, mask
     best.map(|t| t as f64)
 }
 
-fn ray_model(ov: glam::Vec3, dv: glam::Vec3, m: &glam::Mat4, model: &crate::assets::ObjectModel) -> Option<f64> {
+pub(crate) fn ray_model(ov: glam::Vec3, dv: glam::Vec3, m: &glam::Mat4, model: &crate::assets::ObjectModel) -> Option<f64> {
     ray_model_masked(ov, dv, m, model, None)
 }
 
@@ -1330,7 +1339,13 @@ fn ray_point_score(o: DVec3, dir: DVec3, p: DVec3, max_dist: f64, ground: Option
     if ang >= 0.045 {
         return None;
     }
-    Some(ang + (t / 100.0) * 0.015)
+    Some(ray_aim_score(ang, t))
+}
+
+/// What the aim prefers: the point closest to the ray wins. Distance only breaks a tie, so a
+/// road that merely crosses the view in front of an object does not take the snap from it.
+fn ray_aim_score(ang: f64, along: f64) -> f64 {
+    ang + along * 1.0e-5
 }
 
 /// A spline passes near the ray (a few samples of its line), so its profile is worth walking.
@@ -1386,7 +1401,7 @@ pub(crate) fn spline_profiles(sp: &MapSpline, origin: DVec2, model: Option<&crat
         .collect()
 }
 
-fn ray_near_edge(o: DVec3, d: DVec3, a: DVec3, b: DVec3) -> Option<(f64, f64, DVec3)> {
+pub(crate) fn ray_near_edge(o: DVec3, d: DVec3, a: DVec3, b: DVec3) -> Option<(f64, f64, DVec3)> {
     let u = b - a;
     let au = u.length_squared();
     let w = a - o;
@@ -2030,7 +2045,7 @@ impl Editor {
     }
 
     /// The object or spline under a ray. `stack` receives everything the ray meets, nearest first.
-    fn pick_into(&self, assets: &mut Assets, o: DVec3, d: DVec3, ground: Option<DVec3>, stack: &mut Vec<Sel>) -> Option<Sel> {
+    pub(crate) fn pick_into(&self, assets: &mut Assets, o: DVec3, d: DVec3, ground: Option<DVec3>, stack: &mut Vec<Sel>) -> Option<Sel> {
         let doc = self.doc.as_ref()?;
         let mut best: Option<(f64, Sel)> = None;
         // (every thing the ray meets, nearest first: a click takes the first, the next click the
@@ -5879,15 +5894,18 @@ impl Editor {
         curves.len()
     }
 
-    fn brush_terrain(&mut self, assets: &mut Assets, c: DVec2, dt: f64) {
-        let Some(doc) = self.doc.as_mut() else { return };
+    pub(crate) fn brush_terrain(&mut self, assets: &mut Assets, c: DVec2, dt: f64) {
         let r = self.brush_radius as f64;
         let mode = self.terrain_mode;
-        // the roads near the brush: the ground is not raised up through them
+        let cover = if mode == TerrainMode::ToSurface { self.surface_cover(assets, c, r) } else { crate::ed_surface::SurfaceCover::default() };
+        let Some(doc) = self.doc.as_mut() else { return };
+        // the roads near the brush: the ground is not raised up through them (the surface
+        // brush fits the ground under them on purpose)
         let cap_roads = self.keep_ground_under_roads && matches!(mode, TerrainMode::Raise | TerrainMode::Smooth | TerrainMode::Flatten | TerrainMode::Roughen);
         let roads = if cap_roads { road_points_near(doc, assets, c, r + 15.0) } else { Vec::new() };
         let strength = self.brush_strength as f64;
         let flat = self.flatten_to.unwrap_or(0.0) as f64;
+        let surface_offset = self.surface_offset as f64;
         let cell = tile_size() / (TERRAIN_SAMPLES - 1) as f64;
         let n = (TERRAIN_SAMPLES - 1) as i64;
         let (gx0, gx1) = (((c.x - r) / cell).floor() as i64, ((c.x + r) / cell).ceil() as i64);
@@ -5927,6 +5945,7 @@ impl Editor {
                     TerrainMode::Roughen => h + rolls(p) * strength * 3.0 * dt * w,
                     // (clicked from end to end, not brushed)
                     TerrainMode::Ramp | TerrainMode::AlongSpline => h,
+                    TerrainMode::ToSurface => crate::ed_surface::lowest_surface(&cover, p, h, surface_offset).map(|z| z - 0.12 + surface_offset).unwrap_or(h),
                     // (dug towards the bed, never filled; the banks ease out with the brush's rim)
                     TerrainMode::Water => {
                         let bed = self.water_level.unwrap_or(0.0) as f64 - self.water_depth as f64;
@@ -6973,14 +6992,14 @@ impl Editor {
         }
         crate::ruler_area::draw(&mut x, cam, self, w);
         if let Some(snap) = &self.vertex_snap {
-            let ball_r = (cam.distance * 0.007).clamp(0.06, 1.2);
+            let ball_r = (cam.distance * 0.0025).clamp(0.03, 0.35);
             let disc_r = (ball_r * 1.6) as f32;
             let line_w = (cam.distance * 0.0012).clamp(0.02, 0.2) as f32;
             match snap.stage {
                 VertexSnapStage::PickSource => {
                     for &(k, id) in &snap.objects {
                         let verts = Self::object_vertices_for_snap(doc, assets, k, id);
-                        let dot_r = (cam.distance * 0.003).clamp(0.03, 0.35);
+                        let dot_r = (cam.distance * 0.001).clamp(0.012, 0.08);
                         for p in verts {
                             ball(&mut x.overlay, p, dot_r, [1.0, 0.45, 0.45, 0.7]);
                         }
@@ -7005,7 +7024,7 @@ impl Editor {
 
                     for &(k, id) in &snap.objects {
                         let verts = Self::object_vertices_for_snap(doc, assets, k, id);
-                        let dot_r = (cam.distance * 0.003).clamp(0.03, 0.35);
+                        let dot_r = (cam.distance * 0.001).clamp(0.012, 0.08);
                         for p in verts {
                             if (p - anchor).length() > 0.02 {
                                 ball(&mut x.overlay, p, dot_r, [1.0, 0.6, 0.2, 0.7]);
@@ -7034,7 +7053,7 @@ impl Editor {
         }
         if let Some(snap) = &self.edge_snap {
             let line_w = (cam.distance * 0.002).clamp(0.04, 0.4) as f32;
-            let dot_r = (cam.distance * 0.005).clamp(0.05, 0.8);
+            let dot_r = (cam.distance * 0.0016).clamp(0.02, 0.16);
             match snap.stage {
                 EdgeSnapStage::PickSource => {
                     for &(k, id) in &snap.objects {
@@ -9433,7 +9452,7 @@ impl Editor {
                     let dist = (to_v - dir * t).length();
                     let ang = dist / t;
                     if ang < 0.045 {
-                        let score = ang + (t / 100.0) * 0.015;
+                        let score = ray_aim_score(ang, t);
                         if score < best_score {
                             best_score = score;
                             best_pt = Some(v);
@@ -9464,7 +9483,7 @@ impl Editor {
                         let dist = (to_v - dir * t).length();
                         let ang = dist / t;
                         if ang < 0.045 {
-                            let score = ang + (t / 100.0) * 0.015;
+                            let score = ray_aim_score(ang, t);
                             if score < best_score {
                                 best_score = score;
                                 best_pt = Some(v);
@@ -9473,7 +9492,12 @@ impl Editor {
                     }
                 }
             } else {
-                // PickTarget / PickTarget2: evaluate candidate object vertices across all tiles
+                // The surface under the cursor owns the snap. A spline the ray only passes
+                // near, further along, does not take it from an object the ray already met.
+                if let Some(p) = self.vertex_on_aimed(assets, o, dir, g, snap_objects) {
+                    return Some(p);
+                }
+                // Nothing was hit: the nearest point in the aim's cone, object or spline.
                 let extras = FrameExtras { show_technical: self.show_technical || self.tool == Tool::Logic, hide: self.hide, ..Default::default() };
                 let unseen = |m: &crate::assets::ObjectModel| m.technical && !extras.show_technical || crate::render::hidden_layer(m, &extras);
 
@@ -9504,7 +9528,7 @@ impl Editor {
                             let dist = (to_v - dir * t).length();
                             let ang = dist / t;
                             if ang < 0.045 {
-                                let score = ang + (t / 100.0) * 0.015;
+                                let score = ray_aim_score(ang, t);
                                 if score < best_score {
                                     best_score = score;
                                     best_pt = Some(v);
@@ -9756,7 +9780,7 @@ impl Editor {
                         if ang > 0.045 {
                             continue;
                         }
-                        let score = ang + (along / 100.0) * 0.015;
+                        let score = ray_aim_score(ang, along);
                         if score < best_score {
                             best_score = score;
                             best_edge = Some((e, p));
@@ -9765,6 +9789,9 @@ impl Editor {
                 }
             }
         } else {
+            if let Some(e) = self.edge_on_aimed(assets, o, dir, g, snap_objects) {
+                return Some(e);
+            }
             // PickTarget: evaluate other visible objects and road splines
             let extras = FrameExtras { show_technical: self.show_technical || self.tool == Tool::Logic, hide: self.hide, ..Default::default() };
             let unseen = |m: &crate::assets::ObjectModel| m.technical && !extras.show_technical || crate::render::hidden_layer(m, &extras);
@@ -9799,7 +9826,7 @@ impl Editor {
                             if ang > 0.045 {
                                 continue;
                             }
-                            let score = ang + (along / 100.0) * 0.015;
+                            let score = ray_aim_score(ang, along);
                             if score < best_score {
                                 best_score = score;
                                 best_edge = Some((e, p));
@@ -9832,7 +9859,7 @@ impl Editor {
                         if ang > 0.045 {
                             return;
                         }
-                        let score = ang + (along / 100.0) * 0.015;
+                        let score = ray_aim_score(ang, along);
                         if score < *best_score {
                             *best_score = score;
                             *best_edge = Some(([a, b], p));

@@ -3297,3 +3297,6 @@ Chosen:	選択:
 Lean with the surface	下の表面に合わせて傾ける
 Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	真下の最も近いオブジェクトまたはスプライン表面に合わせて傾けます（坂道・橋・床面に合わせて X・Y・Z 回転を調整）
 No object or spline surface underneath	下にオブジェクトまたはスプラインの表面がありません
+To the surface	表面に合わせる
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	ブラシをドラッグします。オブジェクトまたはスプラインが地面を覆う場所では、地面はそれらのうち最も低い面のすぐ下になります。高かった地面は下げられ、それらより高くはなりません。何もない場所とブラシの外はそのままです。
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	基準高さ（表面から 0.12 m 下）に加えるオフセット：マイナスでさらに下げ、プラスでさらに上げます。既定は 0 m です。
