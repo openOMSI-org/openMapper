@@ -140,6 +140,7 @@ pub struct App {
     traffic: crate::ui_traffic::TrafficUi,
     pbr: crate::ui_pbr::PbrWindow,
     road_types: crate::ui_roads::RoadTypes,
+    spline_ed: crate::ui_spline::SplineEditor,
     cj: crate::ui_cjunction::ComplexJunctions,
     crossing: crate::ui_crossing::CrossingPaths,
     scripts: crate::ui_script::ScriptsUi,
@@ -265,6 +266,7 @@ impl App {
             traffic: Default::default(),
             pbr: Default::default(),
             road_types: Default::default(),
+            spline_ed: Default::default(),
             cj: Default::default(),
             crossing: Default::default(),
             scripts: Default::default(),
@@ -312,6 +314,7 @@ impl App {
         }
         // OPENMAPPER_MULTIPLAYER: File > Multiplayer open at the start
         app.ed.apply_snap_settings(app.prefs.snap);
+        app.ed.apply_plant_settings(&app.prefs.plant);
         app.collab.open = std::env::var_os("OPENMAPPER_MULTIPLAYER").is_some();
         // OPENMAPPER_HELP=1: Help > Controls open (checks of the keys without a person at the
         // screen); OPENMAPPER_KEYS=mapper|omsi|blender: that set of keys (and OMSI 2's mouse)

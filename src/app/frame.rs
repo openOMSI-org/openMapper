@@ -381,6 +381,11 @@ impl App {
                 }
                 guide = self.guide.window(&ctx, &self.ed, &self.lib, &self.prefs, self.game.is_some(), self.ui.check.errors_left() == Some(0));
             }
+            let selected_spline_rel = match self.ed.selected {
+                Some(crate::doc::Sel::Spline(k, id)) => self.ed.doc.as_ref().and_then(|d| d.spline(k, id)).map(|s| s.file.clone()),
+                _ => None,
+            };
+            self.spline_ed.window(&ctx, self.roots.as_ref(), selected_spline_rel.as_deref(), &mut actions);
             crate::ui_uv::window(&ctx, &mut self.ui.uv, &mut self.ui.uv_open, &mut self.ed, self.roots.as_ref());
             crate::ui_collab::window(&ctx, &mut self.collab, &mut self.ed);
             crate::ui_newmap::dialog(&ctx, &mut self.ui.new_map, self.roots.as_ref(), &self.texture_files, &self.swatches, &mut wanted_swatches, &mut actions);
@@ -477,6 +482,11 @@ impl App {
         let snap = self.ed.snap_settings();
         if snap != self.prefs.snap {
             self.prefs.snap = snap;
+            self.prefs.save();
+        }
+        let plant = self.ed.plant_settings(&self.prefs.plant);
+        if plant != self.prefs.plant {
+            self.prefs.plant = plant;
             self.prefs.save();
         }
         g.renderer.profile.add("ui", crate::render::profile::ms(t_ui));

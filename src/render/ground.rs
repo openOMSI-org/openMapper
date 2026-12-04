@@ -32,13 +32,26 @@ impl Renderer {
             parts.push(ready);
             parts.push(assets.objects.len() as u64 - assets.pending.min(assets.objects.len()) as u64);
             let h = hash_of(&parts);
-            if self.tiles.get(&key).map(|g| g.cut_key == h).unwrap_or(true) {
+            if let Some(g) = self.tiles.get_mut(&key) {
+                g.want_cut_key = h;
+                if g.cut_key == h {
+                    g.terrain_edited_at = None;
+                    continue;
+                }
+                if g.terrain_edited_at.is_some_and(|at| at.elapsed().as_millis() < 250) {
+                    complete = false;
+                    continue;
+                }
+            } else {
                 continue;
             }
             complete = false;
             // (what is asked for is gathered here: a few milliseconds' worth a frame)
             if self.builder.cut_pending(key) || start.elapsed().as_millis() > 4 {
                 continue;
+            }
+            if let Some(g) = self.tiles.get_mut(&key) {
+                g.terrain_edited_at = None;
             }
             // what the cut is made of (on the builder's threads)
             let (x0, y0) = (key.0 as f64 * ts, key.1 as f64 * ts);
@@ -82,6 +95,9 @@ impl Renderer {
         // the cuts that are done
         for (key, h, cut) in self.builder.take_cuts() {
             let Some(g) = self.tiles.get_mut(&key) else { continue };
+            if g.want_cut_key != 0 && g.want_cut_key != h {
+                continue;
+            }
             let upload = |m: MeshData, label: &str| {
                 let verts: Vec<TerrainVertex> = m.positions.iter().zip(&m.normals).map(|(p, n)| TerrainVertex { pos: p.to_array(), normal: n.to_array() }).collect();
                 let vb = gpu.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: Some(label), contents: bytemuck::cast_slice(&verts), usage: wgpu::BufferUsages::VERTEX });

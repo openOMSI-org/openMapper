@@ -364,6 +364,8 @@ impl Renderer {
             signal_batches: Vec::new(),
             signal_heads: Vec::new(),
             scene_key: 0,
+            scene_terrain_key: 0,
+            scene_terrain_at: std::time::Instant::now(),
             daytime: None,
             splines: HashMap::new(),
             spline_hashes: HashMap::new(),

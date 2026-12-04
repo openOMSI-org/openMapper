@@ -979,7 +979,7 @@ impl Editor {
                     let dist = (to_v - dir * t).length();
                     let ang = dist / t;
                     if ang < 0.045 {
-                        let score = ang + (t / 100.0) * 0.015;
+                        let score = ray_aim_score(ang, t);
                         if score < best_score {
                             best_score = score;
                             best_pt = Some(v);
@@ -1010,7 +1010,7 @@ impl Editor {
                         let dist = (to_v - dir * t).length();
                         let ang = dist / t;
                         if ang < 0.045 {
-                            let score = ang + (t / 100.0) * 0.015;
+                            let score = ray_aim_score(ang, t);
                             if score < best_score {
                                 best_score = score;
                                 best_pt = Some(v);
@@ -1019,7 +1019,12 @@ impl Editor {
                     }
                 }
             } else {
-                // PickTarget / PickTarget2: evaluate candidate object vertices across all tiles
+                // The surface under the cursor owns the snap. A spline the ray only passes
+                // near, further along, does not take it from an object the ray already met.
+                if let Some(p) = self.vertex_on_aimed(assets, o, dir, g, snap_objects) {
+                    return Some(p);
+                }
+                // Nothing was hit: the nearest point in the aim's cone, object or spline.
                 let extras = FrameExtras { show_technical: self.show_technical || self.tool == Tool::Logic, hide: self.hide, ..Default::default() };
                 let unseen = |m: &crate::assets::ObjectModel| m.technical && !extras.show_technical || crate::render::hidden_layer(m, &extras);
 
@@ -1050,7 +1055,7 @@ impl Editor {
                             let dist = (to_v - dir * t).length();
                             let ang = dist / t;
                             if ang < 0.045 {
-                                let score = ang + (t / 100.0) * 0.015;
+                                let score = ray_aim_score(ang, t);
                                 if score < best_score {
                                     best_score = score;
                                     best_pt = Some(v);
@@ -1302,7 +1307,7 @@ impl Editor {
                         if ang > 0.045 {
                             continue;
                         }
-                        let score = ang + (along / 100.0) * 0.015;
+                        let score = ray_aim_score(ang, along);
                         if score < best_score {
                             best_score = score;
                             best_edge = Some((e, p));
@@ -1311,6 +1316,9 @@ impl Editor {
                 }
             }
         } else {
+            if let Some(e) = self.edge_on_aimed(assets, o, dir, g, snap_objects) {
+                return Some(e);
+            }
             // PickTarget: evaluate other visible objects and road splines
             let extras = FrameExtras { show_technical: self.show_technical || self.tool == Tool::Logic, hide: self.hide, ..Default::default() };
             let unseen = |m: &crate::assets::ObjectModel| m.technical && !extras.show_technical || crate::render::hidden_layer(m, &extras);
@@ -1345,7 +1353,7 @@ impl Editor {
                             if ang > 0.045 {
                                 continue;
                             }
-                            let score = ang + (along / 100.0) * 0.015;
+                            let score = ray_aim_score(ang, along);
                             if score < best_score {
                                 best_score = score;
                                 best_edge = Some((e, p));
@@ -1378,7 +1386,7 @@ impl Editor {
                         if ang > 0.045 {
                             return;
                         }
-                        let score = ang + (along / 100.0) * 0.015;
+                        let score = ray_aim_score(ang, along);
                         if score < *best_score {
                             *best_score = score;
                             *best_edge = Some(([a, b], p));

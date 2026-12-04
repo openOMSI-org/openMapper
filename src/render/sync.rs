@@ -36,6 +36,7 @@ impl Renderer {
                     self.splines_quiet = None;
                     self.cut_quiet = None;
                     self.scene_key = 0;
+                    self.scene_terrain_key = 0;
                     self.tile_groups.clear();
                 }
             }
@@ -59,7 +60,7 @@ impl Renderer {
                 let views = [self.zero_mask.clone(), self.uncut.clone()];
                 let bind = tile_bind(device, &self.tile_layout, &uniform, &views, &self.mask_sampler, &self.imagery, k);
                 let imagery_rev = self.imagery.view(k).1;
-                self.tiles.insert(k, GpuTile { vb, uniform, masks: None, cut: None, cut_key: 0, bind, terrain_rev: 0, mask_rev: 0, walls: None, fitted: None, uniform_now: [f32::NAN; 8], views, imagery_rev, bbox: Aabb::ALL });
+                self.tiles.insert(k, GpuTile { vb, uniform, masks: None, cut: None, cut_key: 0, want_cut_key: 0, bind, terrain_rev: 0, terrain_edited_at: None, mask_rev: 0, walls: None, fitted: None, uniform_now: [f32::NAN; 8], views, imagery_rev, bbox: Aabb::ALL });
             }
             let gt = self.tiles.get_mut(&k).unwrap();
             if gt.imagery_rev != self.imagery.view(k).1 {
@@ -75,12 +76,21 @@ impl Renderer {
                 queue.write_buffer(&gt.uniform, 0, bytemuck::bytes_of(&u));
             }
             if gt.terrain_rev != t.terrain_rev {
+                let edited = gt.terrain_rev != 0;
                 gt.terrain_rev = t.terrain_rev;
                 let verts = terrain_vertices(doc, k);
                 let (zl, zh) = verts.iter().fold((f32::MAX, f32::MIN), |(l, h), v| (l.min(v.pos[2]), h.max(v.pos[2])));
                 let ts = tile_size() as f32;
                 gt.bbox = Aabb { lo: Vec3::new(o.x as f32, o.y as f32, zl - 10.0), hi: Vec3::new(o.x as f32 + ts, o.y as f32 + ts, zh + 10.0) };
                 queue.write_buffer(&gt.vb, 0, bytemuck::cast_slice(&verts));
+                if edited {
+                    // Render the live heightfield (`vb`) immediately at 60 FPS while sculpting
+                    // instead of freezing on the stale background-built `fitted` mesh.
+                    gt.fitted = None;
+                    gt.walls = None;
+                    gt.terrain_edited_at = Some(std::time::Instant::now());
+                    self.cut_quiet = None;
+                }
             }
             if gt.mask_rev != t.mask_rev {
                 gt.mask_rev = t.mask_rev;
@@ -154,7 +164,7 @@ impl Renderer {
             self.assets_seen_at = std::time::Instant::now();
             self.asset_epoch += 1;
         }
-        let mut key_parts: Vec<u64> = doc.tiles.iter().filter(|(k, _)| is_live(k)).flat_map(|(_, t)| [t.content_rev, t.terrain_rev]).collect();
+        let mut key_parts: Vec<u64> = doc.tiles.iter().filter(|(k, _)| is_live(k)).map(|(_, t)| t.content_rev).collect();
         key_parts.push(self.live_rev);
         key_parts.push(extras.show_technical as u64);
         key_parts.push(extras.lanes_drawn as u64);
@@ -162,8 +172,13 @@ impl Renderer {
         self.hide_splines = extras.hide[2];
         key_parts.push(self.asset_epoch);
         let key = hash_of(&key_parts);
-        if key != self.scene_key {
+        let terrain_key = hash_of(&doc.tiles.iter().filter(|(k, _)| is_live(k)).map(|(_, t)| t.terrain_rev).collect::<Vec<u64>>());
+        let terrain_dirty = terrain_key != self.scene_terrain_key;
+        let rebuild_scene = key != self.scene_key || (terrain_dirty && (self.scene_terrain_key == 0 || self.scene_terrain_at.elapsed().as_millis() >= 150));
+        if rebuild_scene {
             self.scene_key = key;
+            self.scene_terrain_key = terrain_key;
+            self.scene_terrain_at = std::time::Instant::now();
             // each tile's instances are kept, and made again only when it changed
             self.tile_groups.retain(|k, _| doc.tiles.contains_key(k) && is_live(k));
             let rows = crate::place::row_index(doc);
@@ -195,10 +210,13 @@ impl Renderer {
                     }
                     parents.insert(o.id, (pose, model));
                 }
-                // the rows along the splines (lamps, posts, parking bays)
+                // the rows along the splines (lamps, posts, parking bays, roadside trees)
                 let org = tile_origin(*k);
-                for a in t.spline_attachments.iter().filter(|_| !extras.hide[1]) {
+                for a in &t.spline_attachments {
                     let Some(model) = assets.object(&a.file) else { continue };
+                    if model.technical && !extras.show_technical || hidden_layer(&model, extras) {
+                        continue;
+                    }
                     let rel_key = self.model_with_labels(device, &a.file.to_lowercase(), &model, &a.strings, assets);
                     let objs = crate::place::row_objects(a, &t.splines, org, &rows);
                     let first = objs.iter().map(|o| o.index).min();
@@ -441,11 +459,14 @@ impl Renderer {
         t = std::time::Instant::now();
         // (the cut is looked at again only when something it hangs on may have changed, or the
         // last look left one to make)
-        let cut_stamp = hash_of(&(stamp, doc.content_rev(), assets.objects.len(), assets.pending, self.tiles.len()));
+        let cut_stamp = hash_of(&(stamp, doc.content_rev(), terrain_key, assets.objects.len(), assets.pending, self.tiles.len()));
         if !(quiet && self.cut_quiet == Some(cut_stamp)) {
             let done = self.cut_ground(gpu, doc, assets, &disp);
             self.cut_quiet = done.then_some(cut_stamp);
             complete &= done;
+        }
+        if terrain_key != self.scene_terrain_key {
+            complete = false;
         }
         self.scene_complete = complete;
         if complete {

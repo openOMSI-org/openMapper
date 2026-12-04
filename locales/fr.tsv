@@ -3411,3 +3411,100 @@ Shift+click adds another. Right-click removes a tile from the map.	Maj+clic en a
 Export objects and splines as OBJ…	Exporter les objets et les splines en OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Cliquez une tuile, Maj+clic pour en ajouter. Écrit chaque objet, route et rangée d'objets de ces tuiles dans un OBJ pour Blender.
 Chosen:	Choisies :
+Lean with the surface	Incliner selon la surface
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Incliné selon la surface d’objet ou de spline la plus proche en dessous (ajuste les rotations X, Y et Z sur une route, un pont ou une dalle en pente)
+No object or spline surface underneath	Aucune surface d’objet ou de spline en dessous
+To the surface	Vers la surface
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Faites glisser le pinceau : là où un objet ou une spline couvre le sol, le sol vient juste sous le plus bas. Un sol plus haut est abaissé et ne dépasse jamais. Là où il n'y a rien, et hors du pinceau, le sol reste.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Décalage vertical supplémentaire par rapport à la base (0,12 m sous la surface) : négatif abaisse davantage, positif relève davantage. Par défaut : 0 m.
+Spline saved and reloaded	Spline enregistré et rechargé
+Spline editor…	Éditeur de spline…
+Spline editor	Éditeur de spline
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Modifier le fichier .sli de ce spline : aperçu 2D/3D, profils de hauteur, textures, profils graphiques avec sélecteur UV, chemins, décalage de points et source brute
+Could not find file	Fichier introuvable
+Could not read file	Impossible de lire le fichier
+No .sli file found in the chosen folder	Aucun fichier .sli trouvé dans le dossier choisi
+New spline	Nouveau spline
+Could not save	Échec de l’enregistrement
+Open folder…	Ouvrir un dossier…
+Open a spline folder and auto-load its .sli files and textures	Ouvrir un dossier de splines et charger automatiquement ses fichiers .sli et textures
+Open spline folder	Ouvrir le dossier de splines
+Open .sli…	Ouvrir .sli…
+OMSI splines	Splines OMSI
+From map selection	Depuis la sélection sur la carte
+Reload	Recharger
+2D preview	Aperçu 2D
+3D preview	Aperçu 3D
+Profiles	Profils
+Height profiles	Profils de hauteur
+Drag to orbit · Scroll to zoom	Glisser pour pivoter · Molette pour zoomer
+Reset view	Réinitialiser la vue
+Open a .sli file or click New to start	Ouvrez un fichier .sli ou cliquez sur Nouveau
+No profiles to preview in 3D	Aucun profil à afficher en 3D
+Shifter	Décalage
+Raw	Brut
+Add height profile	Ajouter un profil de hauteur
+Browse texture file…	Parcourir un fichier texture…
+Alpha	Alpha
+1 – Full alpha	1 – Alpha complet
+2 – Partial alpha	2 – Alpha partiel
+0 – Opaque	0 – Opaque
+Remove patchwork_chain	Supprimer patchwork_chain
+Add texture	Ajouter une texture
+Profile	Profil
+Add point	Ajouter un point
+U range on texture (drag handles)	Plage U sur la texture (glisser les poignées)
+Add profile	Ajouter un profil
+1 – Pedestrian	1 – Piéton
+2 – Rail	2 – Rail
+3 – Aircraft	3 – Avion
+0 – Road	0 – Route
+1 – Reverse	1 – Inverse
+2 – Both	2 – Deux sens
+0 – Forward	0 – Avant
+Add path	Ajouter un chemin
+Offset / Move	Décalage / Déplacer
+Also shift / flip paths	Décaler / inverser aussi les chemins
+Apply offset	Appliquer le décalage
+Flip / Mirror profile	Inverser / Miroir du profil
+Keep face direction (swap U)	Conserver le sens des faces (inverser U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Met en miroir les points du profil par rapport à l’axe central (X -> -X) et échange les paires de points pour garder l’orientation de la texture.
+Flip / Mirror	Inverser / Miroir
+Reset to original	Réinitialiser à l’original
+Regenerate from editor	Régénérer depuis l’éditeur
+Apply raw text	Appliquer le texte brut
+No file loaded	Aucun fichier chargé
+textures	textures
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Sème l'objet choisi ci-dessous. Maj+clic sur les entrées (ou clic droit : « Ajouter au mélange de plantes ») pour en sélectionner plusieurs au hasard. Effacer retire les arbres et les objets du mélange.
+Snap to nearby path	Aligner sur un chemin proche
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Aligne les extrémités des chemins sélectionnés sur l'extrémité de chemin proche la plus proche dans cette distance
+Maximum snap distance	Distance maximale d'alignement
+Snapped to nearby path	Aligné sur un chemin proche
+No nearby path within reach	Aucun chemin proche à portée
+Merged spline	Spline fusionnée
+Merge .sli…	Fusionner .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Importer une autre spline .sli et fusionner ses profils, textures et chemins à côté de celle-ci
+Use on map	Utiliser sur la carte
+Save changes, reload the spline library and pick this spline in the Roads tool	Enregistrer les modifications, recharger la bibliothèque de splines et sélectionner cette spline dans l'outil Routes
+Snap	Magnétisme
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Aimante les sommets déplacés aux points proches ou à la grille 0,05 m (maintenez Ctrl pour désactiver)
+0 is straight; positive turns right, negative turns left	0 est droit ; positif tourne à droite, négatif tourne à gauche
+Grade	Pente
+Assign	Assigner
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Assigner la texture sélectionnée de la palette au profil sélectionné (ou double-cliquer sur une miniature)
+Auto from profiles	Auto depuis profils
+Generate height profiles automatically from the horizontal spans of graphical profiles	Générer automatiquement les profils de hauteur à partir des segments horizontaux des profils graphiques
+Scale texture by length	Étirer la texture sur la longueur
+Mirror copy	Copie miroir
+Fit UVs	Ajuster UV
+Mirror UVs	Inverser UV
+Lock U/V ratio	Verrouiller le ratio U/V
+Spline properties	Propriétés de la spline
+Editor only ([onlyeditor])	Éditeur uniquement ([onlyeditor])
+Centre origin	Centrer l'origine
+Move the root origin (0, 0) to the horizontal centre of the spline	Déplacer l'origine (0, 0) au centre horizontal de la spline
+Ready to lay on the map	Prêt à être posé sur la carte
+Save the .sli inside your OMSI Splines folder to place it on the map	Enregistrez le fichier .sli dans le dossier Splines d'OMSI pour le placer sur la carte
+Hide trees	Masquer les arbres
+Trees hidden: click to show trees in the view again	Arbres masqués : cliquez pour afficher à nouveau les arbres dans la vue
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Masquer les arbres : masque les arbres 2D et 3D dans la vue afin de bien voir les routes et carrefours dessous

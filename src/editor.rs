@@ -87,6 +87,9 @@ pub enum TerrainMode {
     Water,
     /// The ground under a spline, as wide as the brush either side, brought to the spline's height.
     AlongSpline,
+    /// The ground under the brush, brought to just under the lowest object or spline that covers
+    /// each spot. A spot nothing covers is left as it is, and the ground is never left above them.
+    ToSurface,
 }
 
 /// How a lake or a river is drawn (the Lake / river mode).
@@ -101,7 +104,7 @@ pub enum WaterShape {
 }
 
 impl TerrainMode {
-    pub const ALL: [TerrainMode; 8] = [TerrainMode::Raise, TerrainMode::Lower, TerrainMode::Smooth, TerrainMode::Flatten, TerrainMode::Roughen, TerrainMode::Ramp, TerrainMode::Water, TerrainMode::AlongSpline];
+    pub const ALL: [TerrainMode; 9] = [TerrainMode::Raise, TerrainMode::Lower, TerrainMode::Smooth, TerrainMode::Flatten, TerrainMode::Roughen, TerrainMode::Ramp, TerrainMode::Water, TerrainMode::AlongSpline, TerrainMode::ToSurface];
     pub fn label(self) -> &'static str {
         match self {
             TerrainMode::Raise => tr("Raise", "Поднять"),
@@ -112,6 +115,7 @@ impl TerrainMode {
             TerrainMode::Ramp => tr("Ramp", "Пандус"),
             TerrainMode::Water => tr("Lake / river", "Озеро / река"),
             TerrainMode::AlongSpline => tr("Along a spline", "По сплайну"),
+            TerrainMode::ToSurface => tr("To the surface", "К поверхности"),
         }
     }
     pub fn icon(self) -> crate::icons::Icon {
@@ -125,6 +129,7 @@ impl TerrainMode {
             TerrainMode::Ramp => Icon::Slope,
             TerrainMode::Water => Icon::Water,
             TerrainMode::AlongSpline => Icon::Road,
+            TerrainMode::ToSurface => Icon::Cube,
         }
     }
 }
@@ -653,6 +658,9 @@ pub struct Editor {
     pub water_pts: Vec<DVec3>,
     /// Flatten to this height rather than to where the drag starts.
     pub flatten_fixed: Option<f32>,
+    /// Extra vertical offset (m) added to the `ToSurface` baseline (0.12 m below the surface);
+    /// default is 0.0.
+    pub surface_offset: f32,
     // paint
     pub paint_layer: usize,
     pub paint_erase: bool,
@@ -917,6 +925,7 @@ impl Default for Editor {
             water_bank: 8.0,
             water_pts: Vec::new(),
             flatten_fixed: None,
+            surface_offset: 0.0,
             paint_layer: 1,
             paint_erase: false,
             road_type: None,
@@ -1169,7 +1178,7 @@ fn ray_tree(ov: glam::Vec3, dv: glam::Vec3, m: &glam::Mat4, h: f32, r: f32, mask
     best.map(|t| t as f64)
 }
 
-fn ray_model(ov: glam::Vec3, dv: glam::Vec3, m: &glam::Mat4, model: &crate::assets::ObjectModel) -> Option<f64> {
+pub(crate) fn ray_model(ov: glam::Vec3, dv: glam::Vec3, m: &glam::Mat4, model: &crate::assets::ObjectModel) -> Option<f64> {
     ray_model_masked(ov, dv, m, model, None)
 }
 
@@ -1343,7 +1352,13 @@ fn ray_point_score(o: DVec3, dir: DVec3, p: DVec3, max_dist: f64, ground: Option
     if ang >= 0.045 {
         return None;
     }
-    Some(ang + (t / 100.0) * 0.015)
+    Some(ray_aim_score(ang, t))
+}
+
+/// What the aim prefers: the point closest to the ray wins. Distance only breaks a tie, so a
+/// road that merely crosses the view in front of an object does not take the snap from it.
+fn ray_aim_score(ang: f64, along: f64) -> f64 {
+    ang + along * 1.0e-5
 }
 
 /// A spline passes near the ray (a few samples of its line), so its profile is worth walking.
@@ -1361,7 +1376,7 @@ fn spline_near_ray(curve: &omsi_geometry::SplineCurve, length: f64, o: DVec3, di
 
 /// One drawn ribbon of a spline, station by station, each station the profile points there.
 /// The centre line is always one ribbon. A type with no profile also gets its two edges.
-fn spline_profiles(sp: &MapSpline, origin: DVec2, model: Option<&crate::assets::SplineModel>) -> Vec<Vec<Vec<DVec3>>> {
+pub(crate) fn spline_profiles(sp: &MapSpline, origin: DVec2, model: Option<&crate::assets::SplineModel>) -> Vec<Vec<Vec<DVec3>>> {
     if sp.length <= 1e-3 {
         return Vec::new();
     }
@@ -1399,7 +1414,7 @@ fn spline_profiles(sp: &MapSpline, origin: DVec2, model: Option<&crate::assets::
         .collect()
 }
 
-fn ray_near_edge(o: DVec3, d: DVec3, a: DVec3, b: DVec3) -> Option<(f64, f64, DVec3)> {
+pub(crate) fn ray_near_edge(o: DVec3, d: DVec3, a: DVec3, b: DVec3) -> Option<(f64, f64, DVec3)> {
     let u = b - a;
     let au = u.length_squared();
     let w = a - o;

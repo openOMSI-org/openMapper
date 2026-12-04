@@ -352,6 +352,47 @@ impl Editor {
         self.angle_step = s.angle_step;
     }
 
+    /// Toggle `rel` in the plant brush mix (Shift+click multi-select). If the mix was empty and
+    /// a different object was currently picked, keep that object in the mix too.
+    pub fn toggle_plant_mix(&mut self, rel: &str) {
+        if self.plant_mix.is_empty() {
+            if let Some(cur) = self.object_type.clone() {
+                if !cur.eq_ignore_ascii_case(rel) {
+                    self.plant_mix.push(cur);
+                }
+            }
+        }
+        if let Some(i) = self.plant_mix.iter().position(|m| m.eq_ignore_ascii_case(rel)) {
+            self.plant_mix.remove(i);
+        } else {
+            self.plant_mix.push(rel.to_string());
+            self.object_type = Some(rel.to_string());
+        }
+    }
+
+    /// The plant brush's settings and chosen mix, to save in prefs.
+    pub fn plant_settings(&self, prev: &crate::install::PlantSettings) -> crate::install::PlantSettings {
+        crate::install::PlantSettings {
+            mix: self.plant_mix.clone(),
+            spacing: self.plant_spacing,
+            radius: if self.plant_brush { self.brush_radius } else { prev.radius },
+            area: self.plant_area,
+            erase: self.plant_erase,
+        }
+    }
+
+    /// Puts the plant brush's settings and mix back as they were saved.
+    pub fn apply_plant_settings(&mut self, s: &crate::install::PlantSettings) {
+        self.plant_mix = s.mix.clone();
+        self.plant_spacing = s.spacing.clamp(1.0, 40.0);
+        self.plant_area = s.area;
+        self.plant_erase = s.erase;
+        self.brush_radius = s.radius.clamp(3.0, 150.0);
+        if self.object_type.is_none() {
+            self.object_type = s.mix.first().cloned();
+        }
+    }
+
     /// The ruler on or off.
     pub fn toggle_ruler(&mut self) {
         self.ruler = if self.ruler.is_some() { None } else { Some((None, None)) };

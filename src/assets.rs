@@ -64,6 +64,9 @@ pub struct ObjectModel {
     pub abs_height: bool,
     /// A tree: drawn as two crossed cards of this texture folder, (texture, height, ratio).
     pub tree: Option<(Vec<PathBuf>, String, f32, f32)>,
+    /// True for any tree/foliage object — both `[tree]` crossed-card billboards and 3D mesh
+    /// trees/bushes/hedges — so the `Hide trees` view toggle hides all of them.
+    pub is_tree: bool,
     /// Where splines meet the object: (x, y, z, heading) in its frame, both ends of each.
     /// (and the spline type each one is for)
     pub helpers: Vec<([f32; 4], String)>,
@@ -734,7 +737,64 @@ pub(crate) fn load_object(path: &Path, omsi: &Path, content: &Path) -> Option<Ob
     }
     // (a tree with an editor-only helper box is seen in the game: only the box is not)
     let technical = (sco.only_editor && tree.is_none()) || sco.is_entry_point || sco.is_car_park || sco.is_help_arrow || (parts.is_empty() && tree.is_none());
-    Some(ObjectModel { parts, lo, hi, abs_height: sco.absolute_height(), tree, helpers, attachments, surface, holes, technical, editor_parts: sco.only_editor, paths: sco.paths.clone(), deform: deform.map(Arc::new), texts: model.text_textures.clone(), labels: label_names, lights: sco.traffic_lights.clone(), cycle: sco.traffic_lights_group, light_head: sco.is_traffic_light && sco.traffic_lights.is_empty() })
+    let is_tree = tree.is_some()
+        || (!technical
+            && !surface
+            && !sco.is_bus_stop
+            && !sco.is_entry_point
+            && sco.paths.is_empty()
+            && sco.spline_helpers.is_empty()
+            && !sco.is_traffic_light
+            && is_tree_object(path, &sco.friendly_name, &sco.groups));
+    Some(ObjectModel { parts, lo, hi, abs_height: sco.absolute_height(), tree, is_tree, helpers, attachments, surface, holes, technical, editor_parts: sco.only_editor, paths: sco.paths.clone(), deform: deform.map(Arc::new), texts: model.text_textures.clone(), labels: label_names, lights: sco.traffic_lights.clone(), cycle: sco.traffic_lights_group, light_head: sco.is_traffic_light && sco.traffic_lights.is_empty() })
+}
+
+/// Heuristic for 3D mesh trees, bushes, hedges, and foliage `.sco` objects that do not use OMSI's
+/// `[tree]` billboard keyword (avoiding false positives like `street` or `powerplant`).
+pub fn is_tree_object(path: &Path, friendly_name: &str, groups: &[String]) -> bool {
+    let mut combined = path.to_string_lossy().to_lowercase();
+    combined.push(' ');
+    combined.push_str(&friendly_name.to_lowercase());
+    for g in groups {
+        combined.push(' ');
+        combined.push_str(&g.to_lowercase());
+    }
+    // Strip words that happen to contain "tree" or "plant" (e.g. "street", "power plant").
+    let cleaned = combined
+        .replace("street", " ")
+        .replace("powerplant", " ")
+        .replace("power_plant", " ")
+        .replace("power plant", " ");
+    let direct = [
+        "tree", "baum", "baeume", "bäume", "busch", "bush", "hedge", "hecke", "shrub",
+        "foliage", "vegetation", "greenery", "derev", "kust", "\\les\\", "/les/",
+        "wald", "forest", "pflanz", "樹", "树", "灌木", "植物",
+    ];
+    if direct.iter().any(|w| cleaned.contains(w)) {
+        return true;
+    }
+    let tokens: Vec<&str> = cleaned.split(|c: char| !c.is_alphanumeric()).filter(|s| !s.is_empty()).collect();
+    let industrial = tokens.iter().any(|t| matches!(*t, "power" | "factory" | "industry" | "industrial" | "sewage" | "treatment"));
+    if tokens.iter().any(|t| matches!(*t, "nature" | "natur" | "les")) || (!industrial && tokens.iter().any(|t| matches!(*t, "plant" | "plants"))) {
+        return true;
+    }
+    let non_tree_hint = tokens.iter().any(|t| {
+        matches!(
+            *t,
+            "building" | "house" | "haus" | "shop" | "station" | "stop" | "sign" | "lamp"
+                | "pole" | "bench" | "fence" | "wall" | "bridge" | "road" | "crossing" | "junction"
+        )
+    });
+    if !non_tree_hint {
+        let species = [
+            "palm", "pine", "birch", "banyan", "cypress", "oak", "maple", "willow",
+            "poplar", "spruce", "buche", "eiche", "birke", "tanne", "fichte", "linde", "ahorn",
+        ];
+        if tokens.iter().any(|t| species.contains(t)) {
+            return true;
+        }
+    }
+    false
 }
 
 fn load_spline(path: &Path, omsi: &Path, content: &Path) -> Option<SplineModel> {
@@ -1063,5 +1123,28 @@ mod tests {
         assert!(!up, "a kerb lies on the ground");
         assert!(a > 1.0 && b < 2.5 && a < 2.0 && b > 2.0, "its surface is beside the line, not on it: {a}..{b}");
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// Both 2D `[tree]` billboards and 3D mesh trees/bushes are recognized by `is_tree_object`
+    /// and hidden by `extras.hide[0]`, without false-matching `street` or `powerplant`.
+    #[test]
+    fn hide_trees_matches_3d_mesh_trees_without_false_positives() {
+        assert!(is_tree_object(Path::new(r"Sceneryobjects\Trees_MC\tree_large_01.sco"), "", &[]));
+        assert!(is_tree_object(Path::new(r"Sceneryobjects\HK_Nature\HKTree_Banyan_01.sco"), "", &[]));
+        assert!(is_tree_object(Path::new(r"Sceneryobjects\Ruede\Busch_02.sco"), "", &[]));
+        assert!(is_tree_object(Path::new(r"Sceneryobjects\Misc\foo.sco"), "Palm", &["Vegetation".into()]));
+        assert!(is_tree_object(Path::new(r"Sceneryobjects\HK\榕樹.sco"), "", &[]));
+
+        assert!(!is_tree_object(Path::new(r"Sceneryobjects\Streetobjects_RUE\streetlamp.sco"), "Street Lamp", &["Streets".into()]));
+        assert!(!is_tree_object(Path::new(r"Sceneryobjects\Buildings_HK\ShekWaiKok_Block1.sco"), "Block 1", &["Buildings".into()]));
+        assert!(!is_tree_object(Path::new(r"Sceneryobjects\Generic\PowerPlant.sco"), "Power Plant", &["Industry".into()]));
+        assert!(!is_tree_object(Path::new(r"Sceneryobjects\Buildings\OakStreet_House.sco"), "Oak House", &["Houses".into()]));
+
+        let mesh_tree = ObjectModel { is_tree: true, ..Default::default() };
+        let building = ObjectModel { is_tree: false, ..Default::default() };
+        let mut extras = crate::render::FrameExtras::default();
+        extras.hide[0] = true;
+        assert!(crate::render::hidden_layer(&mesh_tree, &extras));
+        assert!(!crate::render::hidden_layer(&building, &extras));
     }
 }

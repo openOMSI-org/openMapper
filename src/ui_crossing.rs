@@ -146,6 +146,11 @@ pub struct CrossingPaths {
     /// `Connect the roads` was pressed: the work needs the assets, so it is done after the
     /// window, where they are still at hand.
     link_now: bool,
+    /// `Snap to nearby path` was pressed: snaps the selected path(s)' ends to the nearest nearby
+    /// path end (external road/object lanes or other paths of this crossing) within `snap_reach_m`.
+    snap_now: bool,
+    /// Maximum horizontal distance (m) for `Snap to nearby path`.
+    snap_reach_m: f64,
     /// What the last `Connect the roads` did, a road end at a time: whether it was linked, and
     /// how, so a road that openOMSI will not join is said rather than silently missed.
     link_report: Vec<LinkNote>,
@@ -257,6 +262,8 @@ impl Default for CrossingPaths {
             sink: Vec::new(),
             sink_at: 0.0,
             link_now: false,
+            snap_now: false,
+            snap_reach_m: 2.0,
             link_report: Vec::new(),
             sink_next: 0,
             reveal: false,
@@ -509,6 +516,33 @@ impl CrossingPaths {
         self.anchor = Some(i);
     }
 
+    /// Pick every path of the crossing (`Ctrl+A` or the `Select all` button).
+    pub fn select_all(&mut self) -> bool {
+        if self.tab != Tab::Paths {
+            return false;
+        }
+        let n = self.sheet.as_ref().map(|s| s.crossing.paths.len()).unwrap_or(0);
+        if n == 0 {
+            return false;
+        }
+        self.select_all_paths(n);
+        true
+    }
+
+    /// Select all `n` paths while keeping the current active path focused if valid.
+    fn select_all_paths(&mut self, n: usize) {
+        if n == 0 {
+            self.selected = None;
+            self.multi.clear();
+            self.anchor = None;
+            return;
+        }
+        let first = self.selected.filter(|&i| i < n).unwrap_or(0);
+        self.selected = Some(first);
+        self.multi = (0..n).filter(|&i| i != first).collect();
+        self.anchor = Some(first);
+    }
+
     /// Run `f` with the sheet back in `self`. The window draws with the sheet taken out of
     /// `self`, to hand it to the drawing beside `&mut self`, and what reads `self.sheet` from
     /// there - an undo step, the bin, a join to a nearby end - would find nothing.
@@ -566,14 +600,7 @@ impl CrossingPaths {
     pub fn joint_at(&self, i: usize, at_end: bool) -> Option<Joint> {
         let sheet = self.sheet.as_ref()?;
         let p = sheet.crossing.paths.get(i)?;
-        let c = p.curve();
-        let (pos, heading, slope) = if at_end {
-            (p.end(), crate::roads::norm_deg(c.heading_at(c.length.max(0.0)) + 180.0), p.slope_end())
-        } else {
-            (p.start(), crate::roads::norm_deg(c.heading_at(0.0)), p.slope_start())
-        };
-        let geom = if at_end { c.heading_at(c.length.max(0.0)) } else { c.heading_at(0.0) };
-        Some(Joint { pos, heading, slope, flow: outward_flow(p.direction(), at_end), dir: p.direction(), travel: p.travel_at(at_end), geom, kind: p.kind() })
+        Some(path_end_joint(p, at_end))
     }
 
     // ---------------------------------------------------------------- undo
@@ -991,28 +1018,10 @@ impl CrossingPaths {
         }
     }
 
-    /// The nearby ends a new path can be started from, gathered from the lanes round the
-    /// crossing (other objects', and the roads' own).
-    /// The ends of the paths near the crossing - other objects', and the roads' own lanes -
-    /// with the way each runs away from it, all in the object's own frame (which is what the
-    /// drawing and a new path are written in).
-    fn gather_nearby(&self, ed: &mut Editor, assets: Option<&mut Assets>) -> Vec<Joint> {
+    /// External path ends around the crossing (other objects' paths and road splines' lanes)
+    /// converted into this crossing object's own frame.
+    fn gather_external_nearby(&self, ed: &Editor, assets: Option<&mut Assets>) -> Vec<Joint> {
         let mut out = Vec::new();
-        // (the crossing's own ends first, and on their own: they need no assets, and when the
-        // assets were not at hand the whole list came back empty - the green circles vanished)
-        if let Some(sheet) = self.sheet.as_ref() {
-            for (i, _q) in sheet.crossing.paths.iter().enumerate() {
-                if Some(i) == self.selected {
-                    continue;
-                }
-                if let Some(j) = self.joint_at(i, true) {
-                    out.push(j);
-                }
-                if let Some(j) = self.joint_at(i, false) {
-                    out.push(j);
-                }
-            }
-        }
         let (Some(Sel::Object(k, id)), Some(doc), Some(assets)) = (self.target, ed.doc.as_ref(), assets) else { return out };
         let Some(o) = doc.object(k, id) else { return out };
         let (file, rot) = (o.file.clone(), o.rot);
@@ -1048,7 +1057,63 @@ impl CrossingPaths {
             let travel = if t.direction == 1 { crate::roads::norm_deg(geom + 180.0) } else { geom };
             out.push(Joint { pos: local, heading, slope: along.z / len, flow: crate::crossing_edit::outward_flow(t.direction, t.at_end), dir: t.direction, travel, geom, kind: t.kind });
         }
-        log::trace!("crossing nearby: {} ends within {reach} m", out.len());
+        out
+    }
+
+    /// Snap the selected path(s)' free ends to the nearest compatible nearby path end (external
+    /// road/object lanes first, then other paths of this crossing) within `self.snap_reach_m`.
+    pub fn snap_selected_to_nearby(&mut self, ed: &mut Editor, assets: Option<&mut Assets>) -> SnapResult {
+        let sel = self.selection();
+        if sel.is_empty() {
+            return SnapResult::default();
+        }
+        let external = self.gather_external_nearby(ed, assets);
+        let Some(mut next) = self.sheet.as_ref().map(|s| s.crossing.clone()) else {
+            return SnapResult::default();
+        };
+        let res = snap_paths_to_nearby(&mut next, &sel, &external, self.snap_reach_m);
+        if res.ends > 0 {
+            self.push_undo();
+            if let Some(sheet) = self.sheet.as_mut() {
+                sheet.crossing = next;
+            }
+            self.rot_drag = None;
+            self.snap_pool = None;
+            let msg = format!("{}: {} ({})", tr("Snapped to nearby path", "Притянуто к соседнему пути"), res.ends, res.paths);
+            ed.toast(msg.clone());
+            self.message = Some((msg, false));
+        } else {
+            let msg = format!("{} ({:.1} m)", tr("No nearby path within reach", "Рядом нет пути в пределах расстояния"), self.snap_reach_m);
+            ed.toast(msg.clone());
+            self.message = Some((msg, false));
+        }
+        res
+    }
+
+    /// The nearby ends a new path can be started from, gathered from the lanes round the
+    /// crossing (other objects', and the roads' own).
+    /// The ends of the paths near the crossing - other objects', and the roads' own lanes -
+    /// with the way each runs away from it, all in the object's own frame (which is what the
+    /// drawing and a new path are written in).
+    fn gather_nearby(&self, ed: &mut Editor, assets: Option<&mut Assets>) -> Vec<Joint> {
+        let mut out = Vec::new();
+        // (the crossing's own ends first, and on their own: they need no assets, and when the
+        // assets were not at hand the whole list came back empty - the green circles vanished)
+        if let Some(sheet) = self.sheet.as_ref() {
+            for (i, _q) in sheet.crossing.paths.iter().enumerate() {
+                if Some(i) == self.selected {
+                    continue;
+                }
+                if let Some(j) = self.joint_at(i, true) {
+                    out.push(j);
+                }
+                if let Some(j) = self.joint_at(i, false) {
+                    out.push(j);
+                }
+            }
+        }
+        out.extend(self.gather_external_nearby(ed, assets));
+        log::trace!("crossing nearby: {} ends", out.len());
         out
     }
 

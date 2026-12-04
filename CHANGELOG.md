@@ -14,7 +14,12 @@ version from this file.
 - **Tiles exported as OBJ** (Tiles tool > Export objects and splines as OBJ…): a click chooses a tile, Shift+click adds more, and every object, road and row of objects on them is written into one OBJ for Blender (#157).
 - **Vertex and edge snap land on a spline's profile**, not only on objects (#157).
 
+- **Spline editor** (Tools > Spline editor, or from a spline selected on the map): a `.sli` road's cross-section edited in 2D (vertices, height profile, paths, the origin, with a grid and a ruler of the widths) and seen in 3D with its length, radius, grade, cant and seasons; textures assigned from a palette, UVs fitted, mirrored and scaled, profiles duplicated or mirrored, another `.sli` merged beside it. A spline of the OMSI 2 installation is saved into the content folder, never over the installation's (#159).
+- **Terrain brush "To the surface"**: the ground under the brush is fitted to just below the objects and splines covering it, with an offset to set, sloped surfaces keeping their slope (#158).
+- **Lean with the surface**: an object, a row along a road or an attached object is tilted to lie flush on the object or spline under it, its facing kept; the rotation fields now step by 0.01° (#161).
+- **Plants chosen several at once** for the plant brush, **paths of a crossing snapped to their neighbours' ends in one go**, and **Hide trees** in the View menu and the command search (#159).
 ### Changed
+- **Sculpting is drawn live**: the ground follows the brush at full frame rate on tiles with roads, and the road cuts are made again once the stroke pauses instead of on every frame (#160). Vertex and edge snap aim where the cursor points (#158).
 - **A whole map saved in 8 s instead of 111**: every file of a save was flushed out of the drive's cache on its own, twice, and on macOS such a flush costs 10 to 20 ms; Chistogorsk's 2 084 tiles took almost two minutes. The files are now prepared on several threads and the drive's cache is flushed once, before any of them replaces an old file. Autosaves go the same way.
 - **A big map's history starts in seconds**: the first version of Chistogorsk (2 114 tiles, 14 000 files) is kept in 2.7 s instead of a minute, Berlin-Spandau's in 0.3 s; the files are read on every core, and one a crash damaged is found out when it is read.
 - **Each way back says what it keeps**: File > Earlier versions (the files the last 10 saves replaced) and File > History and branches (every version) explain themselves on hover, and a greyed-out button of the history says what it waits for.

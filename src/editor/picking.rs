@@ -277,7 +277,7 @@ impl Editor {
     }
 
     /// The object or spline under a ray. `stack` receives everything the ray meets, nearest first.
-    pub(super) fn pick_into(&self, assets: &mut Assets, o: DVec3, d: DVec3, ground: Option<DVec3>, stack: &mut Vec<Sel>) -> Option<Sel> {
+    pub(crate) fn pick_into(&self, assets: &mut Assets, o: DVec3, d: DVec3, ground: Option<DVec3>, stack: &mut Vec<Sel>) -> Option<Sel> {
         let doc = self.doc.as_ref()?;
         let mut best: Option<(f64, Sel)> = None;
         // (every thing the ray meets, nearest first: a click takes the first, the next click the
@@ -402,7 +402,7 @@ impl Editor {
         // the lamps, posts and bays that stand along a spline (`[splineAtt]` rows): each record
         // is a thing of its own (its copies are one object), so a click on one of its copies
         // picks that record and its properties.
-        if !paths_only && !self.hide[1] {
+        if !paths_only && (!self.hide[0] || !self.hide[1]) {
             for (k, t) in doc.tiles.iter() {
                 if t.tile.spline_attachments.is_empty() || !near(k) {
                     continue;
@@ -410,6 +410,9 @@ impl Editor {
                 let rows = rows.get_or_insert_with(|| crate::place::row_index(doc));
                 for a in &t.tile.spline_attachments {
                     let Some(model) = assets.object(&a.file) else { continue };
+                    if unseen(&model) {
+                        continue;
+                    }
                     for ro in crate::place::row_objects(a, &t.tile.splines, tile_origin(*k), rows) {
                         let m = ro.pose.matrix_from(o);
                         let c = m.transform_point3(model.centre());

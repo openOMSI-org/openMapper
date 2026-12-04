@@ -153,6 +153,9 @@ impl CrossingPaths {
                                 if ui.button(icons::labelled(Icon::Fit, tr("Frame", "Вписать"))).on_hover_text(tr("Put the crossing in the middle of the map's view", "Поставить перекрёсток в середину вида карты")).clicked() {
                                     self.frame_on_map = true;
                                 }
+                                if ui.selectable_label(ed.hide[0], icons::labelled(Icon::Tree, tr("Hide trees", "Скрыть деревья"))).on_hover_text(tr("Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see", "Скрыть деревья: спрятать 2D- и 3D-деревья на виде, чтобы было видно дороги и перекрёстки под ними")).clicked() {
+                                    ed.hide[0] = !ed.hide[0];
+                                }
                             });
                             ui.label(RichText::new(tr("Click a path on the map to pick it. Drag an end there to move it: it snaps to another path's end - the crossing's own or a nearby object's - and Ctrl keeps it free. A snapped end takes that path's way and rise, so the two meet smoothly", "Щёлкните путь на карте, чтобы выбрать его. Тяните конец — он притягивается к концу другого пути (своего или соседнего объекта), с Ctrl — свободно. Притянутый конец принимает направление и уклон того пути, так что они сходятся плавно")).small().color(pal().text_dim));
                             ui.label(RichText::new(tr("Nearby paths are drawn paler: another object's, and the roads' own lanes. An end can be joined to theirs, but they are not changed from here", "Ближние пути нарисованы бледнее: чужих объектов и полосы самих дорог. К их концу можно присоединиться, но отсюда они не меняются")).small().color(pal().text_dim));
@@ -176,6 +179,10 @@ impl CrossingPaths {
         if self.link_now {
             self.link_now = false;
             self.link_roads(ed, assets.as_deref_mut());
+        }
+        if self.snap_now {
+            self.snap_now = false;
+            self.snap_selected_to_nearby(ed, assets.as_deref_mut());
         }
         // (the crossing put in the middle of the map's view: the object itself, in 3D)
         if self.frame_on_map {

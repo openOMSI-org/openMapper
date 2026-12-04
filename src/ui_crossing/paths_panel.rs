@@ -13,7 +13,8 @@ impl CrossingPaths {
         let numbers_first = self.view_3d && self.tab == Tab::Paths;
         // ---- the paths
         ui.horizontal(|ui| {
-            ui.label(RichText::new(format!("{} ({})", tr("Paths", "Пути"), sheet.crossing.paths.len())).strong());
+            let total = sheet.crossing.paths.len();
+            ui.label(RichText::new(format!("{} ({total})", tr("Paths", "Пути"))).strong());
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 if icons::small(ui, Icon::Add, tr("Add a path carried on from the picked one (N)", "Добавить путь, продолжающий выбранный (N)")).clicked() {
                     self.with_sheet(sheet, |me| me.push_undo());
@@ -30,6 +31,16 @@ impl CrossingPaths {
                         sheet.crossing.paths.push(q);
                         self.pick_only(sheet.crossing.paths.len() - 1);
                         changed = true;
+                    }
+                }
+                let all_picked = total > 0 && self.selection().len() >= total;
+                if ui.add_enabled(total > 0, egui::Button::selectable(all_picked, icons::labelled(Icon::SelectAll, tr("Select all", "Выделить всё"))).small()).on_hover_text(format!("{} (Ctrl+A)", tr("Select all", "Выделить всё"))).clicked() {
+                    if all_picked && total > 1 {
+                        if let Some(cur) = self.selected.filter(|&i| i < total) {
+                            self.pick_only(cur);
+                        }
+                    } else {
+                        self.select_all_paths(total);
                     }
                 }
             });
@@ -55,6 +66,13 @@ impl CrossingPaths {
         if ui.button(icons::labelled(Icon::Link, tr("Connect the roads", "Соединить с дорогами"))).on_hover_text(tr("Line the crossing's ends up with the road lanes' own ends. openOMSI joins lanes by their geometry, not by the spline helpers", "Совместить концы перекрёстка с концами полос дорог. openOMSI соединяет полосы по геометрии, а не по точкам привязки")).clicked() {
             self.link_now = true;
         }
+        ui.horizontal(|ui| {
+            let has_sel = !self.selection().is_empty();
+            if ui.add_enabled(has_sel, egui::Button::new(icons::labelled(Icon::Snap, tr("Snap to nearby path", "Притянуть к соседнему пути")))).on_hover_text(tr("Snap the ends of the selected paths to the nearest nearby path end within this distance", "Притянуть концы выбранных путей к ближайшему концу соседнего пути в пределах этого расстояния")).clicked() {
+                self.snap_now = true;
+            }
+            ui.add(egui::DragValue::new(&mut self.snap_reach_m).speed(0.1).range(0.1..=50.0).max_decimals(1).suffix(" m")).on_hover_text(tr("Maximum snap distance", "Наибольшее расстояние притягивания"));
+        });
         if !self.link_report.is_empty() {
             let ok = self.link_report.iter().filter(|n| n.ok).count();
             let total = self.link_report.len();

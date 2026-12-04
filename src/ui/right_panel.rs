@@ -102,6 +102,7 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
     let mut lay = false;
     let mut align_road = false;
     let mut lean = false;
+    let mut lean_surface = false;
     let mut alike = false;
     let mut replace_obj: Option<String> = None;
     let mut detach_road = false;
@@ -199,7 +200,7 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                         let r = o.rot;
                         let mut v = [r[1], r[2], r[0]];
                         ui.vertical(|ui| {
-                            let ch = crate::ui_xform::xyz(ui, &mut v, 0.5, "°", 2, Some((-360.0, 720.0)), [tr("Tilt forward (pitch)", "Наклон вперёд (тангаж)"), tr("Bank to the side (roll)", "Крен вбок"), tr("Heading", "Направление (курс)")]);
+                            let ch = crate::ui_xform::xyz(ui, &mut v, 0.01, "°", 2, Some((-360.0, 720.0)), [tr("Tilt forward (pitch)", "Наклон вперёд (тангаж)"), tr("Bank to the side (roll)", "Крен вбок"), tr("Heading", "Направление (курс)")]);
                             if ch.iter().any(|c| *c) {
                                 new_rot = Some([v[2].rem_euclid(360.0), v[0], v[1]]);
                             }
@@ -209,6 +210,9 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                                 }
                                 if icons::small(ui, Icon::Terrain, crate::ui_edit::lean_help()).clicked() {
                                     lean = true;
+                                }
+                                if icons::small(ui, Icon::Layers, crate::ui_edit::lean_surface_help()).clicked() {
+                                    lean_surface = true;
                                 }
                                 if (r[1] != 0.0 || r[2] != 0.0) && icons::small(ui, Icon::Restart, tr("Stand it upright again", "Поставить ровно")).clicked() {
                                     new_rot = Some([r[0].rem_euclid(360.0), 0.0, 0.0]);
@@ -404,6 +408,11 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                 help(st, &r, tr("Normal, roughness, metal and shadow maps made from the road type's textures", "Карты нормалей, шероховатости, металла и теней из текстур типа дороги"));
                 if r.clicked() {
                     actions.push(Action::PbrForSpline(s.file.clone()));
+                }
+                let r = ui.button(icons::labelled(Icon::Profile, tr("Spline editor", "Редактор сплайнов")));
+                help(st, &r, tr("Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source", "Редактировать файл .sli этого сплайна: 2D/3D просмотр, профили высот, текстуры, графические профили с выбором UV, пути, сдвиг точек и исходный текст"));
+                if r.clicked() {
+                    actions.push(Action::SplineEditor(Some(s.file.clone())));
                 }
                 ui.add_space(4.0);
                 egui::Grid::new("spl").num_columns(2).spacing(Vec2::new(8.0, 5.0)).show(ui, |ui| {
@@ -620,6 +629,10 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                 ed.lean_objects(true);
                 return;
             }
+            if lean_surface {
+                actions.push(Action::LeanToSurface);
+                return;
+            }
             if align_road && ed.align_to_roads() == 0 {
                 ed.toast(tr("No road within 60 m", "В пределах 60 м нет дороги"));
             }
@@ -715,6 +728,10 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
             }
             if let Some(f) = replace_obj {
                 ed.replace_selected_objects(&f);
+                return;
+            }
+            if lean_surface {
+                actions.push(Action::LeanToSurface);
                 return;
             }
             if new_att.is_some() || new_rot.is_some() || changed_labels.is_some() || new_row.is_some() {

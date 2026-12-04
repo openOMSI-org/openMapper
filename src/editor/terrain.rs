@@ -80,14 +80,18 @@ impl Editor {
         curves.len()
     }
 
-    pub(super) fn brush_terrain(&mut self, assets: &mut Assets, c: DVec2, dt: f64) {
-        let Some(doc) = self.doc.as_mut() else { return };
+    pub(crate) fn brush_terrain(&mut self, assets: &mut Assets, c: DVec2, dt: f64) {
         let r = self.brush_radius as f64;
-        // the roads near the brush: the ground is not raised up through them
-        let roads = if self.keep_ground_under_roads { road_points_near(doc, assets, c, r + 15.0) } else { Vec::new() };
-        let strength = self.brush_strength as f64;
         let mode = self.terrain_mode;
+        let cover = if mode == TerrainMode::ToSurface { self.surface_cover(assets, c, r) } else { crate::ed_surface::SurfaceCover::default() };
+        let Some(doc) = self.doc.as_mut() else { return };
+        // the roads near the brush: the ground is not raised up through them (the surface
+        // brush fits the ground under them on purpose)
+        let cap_roads = self.keep_ground_under_roads && matches!(mode, TerrainMode::Raise | TerrainMode::Smooth | TerrainMode::Flatten | TerrainMode::Roughen);
+        let roads = if cap_roads { road_points_near(doc, assets, c, r + 15.0) } else { Vec::new() };
+        let strength = self.brush_strength as f64;
         let flat = self.flatten_to.unwrap_or(0.0) as f64;
+        let surface_offset = self.surface_offset as f64;
         let cell = tile_size() / (TERRAIN_SAMPLES - 1) as f64;
         let n = (TERRAIN_SAMPLES - 1) as i64;
         let (gx0, gx1) = (((c.x - r) / cell).floor() as i64, ((c.x + r) / cell).ceil() as i64);
@@ -127,6 +131,7 @@ impl Editor {
                     TerrainMode::Roughen => h + rolls(p) * strength * 3.0 * dt * w,
                     // (clicked from end to end, not brushed)
                     TerrainMode::Ramp | TerrainMode::AlongSpline => h,
+                    TerrainMode::ToSurface => crate::ed_surface::lowest_surface(&cover, p, h, surface_offset).map(|z| z - 0.12 + surface_offset).unwrap_or(h),
                     // (dug towards the bed, never filled; the banks ease out with the brush's rim)
                     TerrainMode::Water => {
                         let bed = self.water_level.unwrap_or(0.0) as f64 - self.water_depth as f64;
@@ -137,13 +142,20 @@ impl Editor {
             }
         }
         for (gx, gy, h) in changes {
+            let old = world_sample(doc, gx, gy, n).unwrap_or(h);
             let p = DVec2::new(gx as f64 * cell, gy as f64 * cell);
-            let h = match ground_cap(&roads, p, cell) {
-                // (never above the road; ground that already was stays as it is)
-                Some(cap) => (h as f64).min(cap.max(world_sample(doc, gx, gy, n).unwrap_or(h) as f64)) as f32,
-                None => h,
+            let h = if !cap_roads {
+                h
+            } else {
+                match ground_cap(&roads, p, cell) {
+                    // (never above the road; ground that already was stays as it is)
+                    Some(cap) => (h as f64).min(cap.max(old as f64)) as f32,
+                    None => h,
+                }
             };
-            set_world_sample(doc, &mut self.history, gx, gy, n, h);
+            if (h - old).abs() > 1e-5 {
+                set_world_sample(doc, &mut self.history, gx, gy, n, h);
+            }
         }
         if mode == TerrainMode::Water {
             if let Some(level) = self.water_level {

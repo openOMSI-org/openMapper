@@ -126,9 +126,41 @@ pub struct Prefs {
     /// The status bar's snapping switches, as they were left.
     #[serde(default)]
     pub snap: SnapBar,
+    /// The Objects tool's plant brush settings and chosen plant mix, as they were left.
+    #[serde(default)]
+    pub plant: PlantSettings,
     /// Sets of path rules kept under a name, to put on other roads (`crate::path_rules`).
     #[serde(default)]
     pub rule_presets: Vec<crate::path_rules::Preset>,
+}
+
+/// The Objects tool's plant brush settings and selected mix, kept between runs.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct PlantSettings {
+    #[serde(default)]
+    pub mix: Vec<String>,
+    #[serde(default = "default_plant_spacing")]
+    pub spacing: f64,
+    #[serde(default = "default_plant_radius")]
+    pub radius: f32,
+    #[serde(default)]
+    pub area: bool,
+    #[serde(default)]
+    pub erase: bool,
+}
+
+fn default_plant_spacing() -> f64 {
+    6.0
+}
+
+fn default_plant_radius() -> f32 {
+    25.0
+}
+
+impl Default for PlantSettings {
+    fn default() -> Self {
+        Self { mix: Vec::new(), spacing: 6.0, radius: 25.0, area: false, erase: false }
+    }
 }
 
 /// The status bar's switches (Auto-Align, Surface, the knife, the ruler, and the rest).
@@ -516,5 +548,35 @@ mod tests {
         assert_eq!(p.last_view(Path::new("b")), None);
         assert_eq!(p.last_view(Path::new("c")), None);
         assert_eq!(p.last_view(Path::new("d")), Some([1.0, 2.0, 3.0, 20.0, 89.5, 8000.0]));
+    }
+
+    #[test]
+    fn plant_mix_multi_select_and_prefs_roundtrip() {
+        let mut ed = crate::editor::Editor::default();
+        ed.plant_brush = true;
+        ed.object_type = Some("Sceneryobjects\\Trees\\tree_a.sco".into());
+        // Shift+click second object keeps the first and adds the second
+        ed.toggle_plant_mix("Sceneryobjects\\Trees\\tree_b.sco");
+        assert_eq!(ed.plant_mix.len(), 2);
+        ed.toggle_plant_mix("Sceneryobjects\\Trees\\tree_c.sco");
+        assert_eq!(ed.plant_mix.len(), 3);
+        // Shift+click an already chosen object removes it
+        ed.toggle_plant_mix("Sceneryobjects\\Trees\\tree_b.sco");
+        assert_eq!(ed.plant_mix, vec!["Sceneryobjects\\Trees\\tree_a.sco", "Sceneryobjects\\Trees\\tree_c.sco"]);
+        ed.plant_spacing = 12.5;
+        ed.brush_radius = 42.0;
+        ed.plant_area = true;
+
+        let mut prefs = Prefs::default();
+        prefs.plant = ed.plant_settings(&prefs.plant);
+        let json = serde_json::to_string(&prefs).unwrap();
+        let loaded: Prefs = serde_json::from_str(&json).unwrap();
+
+        let mut ed2 = crate::editor::Editor::default();
+        ed2.apply_plant_settings(&loaded.plant);
+        assert_eq!(ed2.plant_mix, ed.plant_mix);
+        assert!((ed2.plant_spacing - 12.5).abs() < 1e-6);
+        assert!((ed2.brush_radius - 42.0).abs() < 1e-6);
+        assert!(ed2.plant_area);
     }
 }

@@ -92,6 +92,12 @@ pub enum Action {
     BinMap(PathBuf),
     /// The Road types window (road maker, junction styles).
     RoadTypes,
+    /// The native `.sli` Spline Editor window (optionally opening a specific spline rel path).
+    SplineEditor(Option<String>),
+    /// A `.sli` spline was saved on disk by the Spline Editor: reload it in the map view.
+    SplineSaved(PathBuf),
+    /// Reload the spline library and pick this saved `.sli` immediately in the Roads tool.
+    SplineUseOnMap(PathBuf),
     /// The complex junction editor window.
     ComplexJunctions,
     /// The crossing path editor window on the picked object (or a crossing picked there).
@@ -178,6 +184,8 @@ pub enum Action {
     SelectAll,
     /// Build the road drawn so far.
     BuildRoad,
+    /// Tilt selected objects to match the nearest object or spline surface underneath.
+    LeanToSurface,
     /// Move the camera over this point (the overview map).
     LookAt(glam::DVec2),
     AddGroundTexture(String),

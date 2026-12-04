@@ -219,8 +219,13 @@ struct GpuTile {
     /// while something is cut (else the shared uncut one).
     cut: Option<wgpu::Texture>,
     cut_key: u64,
+    /// Latest cut hash requested/wanted for this tile: stale background cuts are discarded.
+    want_cut_key: u64,
     bind: wgpu::BindGroup,
     terrain_rev: u64,
+    /// When this tile's terrain was last edited interactively, so heavy background `make_cut`
+    /// waits until brushing pauses while `vb` renders smoothly at 60 FPS.
+    terrain_edited_at: Option<std::time::Instant>,
     mask_rev: u64,
     /// The ground's walls down from the rims of its holes to the roads' edges (vertices,
     /// indices, index count; openOMSI's `terrain_hole_walls`).
@@ -489,6 +494,8 @@ pub struct Renderer {
     /// The map's signal heads, gathered when the scene is made over.
     signal_heads: Vec<Head>,
     scene_key: u64,
+    scene_terrain_key: u64,
+    scene_terrain_at: std::time::Instant,
     splines: HashMap<(TileKey, i64), SplineEntry>,
     /// Each tile's splines' hashes, and the tile revision they were worked out for (hashing a
     /// spline lowercases its file's name, so a map of thousands was an allocation each, each
@@ -726,6 +733,7 @@ impl Renderer {
         self.splines_quiet = None;
         self.cut_quiet = None;
         self.scene_key = 0;
+        self.scene_terrain_key = 0;
         self.tile_groups.clear();
         self.textures.clear();
         self.picture_alpha.clear();
@@ -750,6 +758,7 @@ impl Renderer {
         self.ground_key.clear();
         self.ground_bind = None;
         self.scene_key = 0;
+        self.scene_terrain_key = 0;
         self.tile_groups.clear();
         self.signal_heads.clear();
         self.signal_batches.clear();
@@ -783,6 +792,7 @@ impl Renderer {
         self.splines_quiet = None;
         self.cut_quiet = None;
         self.scene_key = 0;
+        self.scene_terrain_key = 0;
         self.tile_groups.clear();
     }
 
@@ -960,7 +970,7 @@ fn marker_mesh() -> MeshData {
 /// The object is in a layer left out of the view (trees, or the other objects; what the
 /// game does not show goes by its own switch).
 pub fn hidden_layer(model: &ObjectModel, extras: &FrameExtras) -> bool {
-    !model.technical && if model.tree.is_some() { extras.hide[0] } else { extras.hide[1] }
+    !model.technical && if model.tree.is_some() || model.is_tree { extras.hide[0] } else { extras.hide[1] }
 }
 
 /// The spline is left out of the view: `[onlyeditor]` ones - invisible streets, AI paths,

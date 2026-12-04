@@ -1385,6 +1385,36 @@ impl App {
                 }
             }
             Action::RoadTypes => self.road_types.open = !self.road_types.open,
+            Action::SplineEditor(rel) => {
+                if let Some(rel) = rel {
+                    self.spline_ed.open_rel(&rel, self.roots.as_ref());
+                } else {
+                    self.spline_ed.open = !self.spline_ed.open;
+                }
+            }
+            Action::SplineSaved(path) => {
+                self.reload_content();
+                let name = path.file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_default();
+                self.ed.toast(format!("{}: {name}", tr("Spline saved and reloaded", "Сплайн сохранён и перезагружен")));
+            }
+            Action::SplineUseOnMap(path) => {
+                self.reload_content();
+                let rel = self.roots.as_ref().and_then(|roots| {
+                    let norm_p = path.canonicalize().unwrap_or_else(|_| path.clone());
+                    roots.all().into_iter().find_map(|r| {
+                        let norm_r = r.canonicalize().unwrap_or_else(|_| r.to_path_buf());
+                        norm_p.strip_prefix(&norm_r).ok().map(|s| s.to_string_lossy().replace('/', "\\"))
+                    })
+                });
+                if let Some(rel) = rel {
+                    self.ed.set_tool(Tool::Roads);
+                    self.ed.road_type = Some(rel.clone());
+                    self.spline_ed.open = false;
+                    self.ed.toast(format!("{}: {rel}", tr("Ready to lay on the map", "Готово к укладке на карте")));
+                } else {
+                    self.ed.toast(tr("Save the .sli inside your OMSI Splines folder to place it on the map", "Сохраните .sli в папку Splines OMSI, чтобы уложить его на карте"));
+                }
+            }
             Action::ComplexJunctions => self.cj.open = !self.cj.open,
             Action::CrossingPaths => {
                 // (its copy of the object would be on this disk only, and the map's others would get a path they lack)
@@ -1491,6 +1521,13 @@ impl App {
                     match bin_asset(&r.content, &rel) {
                         Ok(()) => self.reload_content(),
                         Err(e) => self.ed.error(e.to_string()),
+                    }
+                }
+            }
+            Action::LeanToSurface => {
+                if let Some(assets) = self.assets.as_mut() {
+                    if self.ed.lean_objects_to_surface(assets) == 0 {
+                        self.ed.toast(tr("No object or spline surface underneath", "Под объектом нет поверхности объекта или сплайна"));
                     }
                 }
             }
@@ -1636,7 +1673,13 @@ impl App {
             }
             Action::SavedGroups => self.ui.groups.open = true,
             Action::Duplicate => self.ed.duplicate(&self.lib),
-            Action::SelectAll => self.ed.select_all(),
+            Action::SelectAll => {
+                if self.crossing_holds() {
+                    self.crossing.select_all();
+                } else {
+                    self.ed.select_all();
+                }
+            }
             Action::BuildRoad => {
                 if let Some(assets) = self.assets.as_mut() {
                     self.ed.confirm_road(assets, &self.lib);

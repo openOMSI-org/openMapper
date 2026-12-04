@@ -1788,3 +1788,156 @@ fn dragging_a_blocks_edge_changes_its_duration() {
     assert_eq!(segs[1].start, 20.0);
     assert_eq!(segs[1].end, 60.0);
 }
+
+/// `Select all` picks every path of the crossing while keeping the current active path.
+#[test]
+fn select_all_picks_every_path_and_keeps_active() {
+    let mut w = opened(Tab::Paths);
+    w.pick_only(1);
+    assert_eq!(w.selection(), vec![1]);
+    assert!(w.select_all());
+    let sel = w.selection();
+    let total = w.sheet.as_ref().unwrap().crossing.paths.len();
+    assert_eq!(sel.len(), total);
+    assert_eq!(sel[0], 1, "active path stays first");
+    for i in 0..total {
+        assert!(sel.contains(&i));
+    }
+}
+
+/// Snapping a single selected path aligns its free ends to nearby external path ends
+/// (including height and slope) and is idempotent on a second pass.
+#[test]
+fn snap_single_path_to_external_nearby_path() {
+    let mut crossing = Crossing::default();
+    let mut p = Path::default();
+    p.v[0] = 0.0;
+    p.v[1] = 0.0;
+    p.v[2] = 0.0;
+    p.v[3] = 0.0; // north (+Y)
+    p.v[5] = 10.0;
+    crossing.paths.push(p);
+
+    // External road end arriving into p.start from the south, and another leaving from p.end.
+    let ext_before = Joint {
+        pos: DVec3::new(0.2, -0.4, 1.0),
+        heading: 180.0, // body extends south
+        slope: 0.02,
+        flow: 0, // traffic leaves ext_before into p
+        dir: 0,
+        travel: 0.0,
+        geom: 0.0,
+        kind: 0,
+    };
+    let ext_after = Joint {
+        pos: DVec3::new(-0.1, 10.5, 1.5),
+        heading: 0.0, // body extends north
+        slope: 0.02,
+        flow: 1, // traffic enters ext_after from p
+        dir: 0,
+        travel: 0.0,
+        geom: 0.0,
+        kind: 0,
+    };
+
+    let res = snap_paths_to_nearby(&mut crossing, &[0], &[ext_before, ext_after], 2.0);
+    assert_eq!(res, SnapResult { ends: 2, paths: 1 });
+    assert!((crossing.paths[0].start() - ext_before.pos).length() < 0.01);
+    assert!((crossing.paths[0].end() - ext_after.pos).length() < 0.01);
+
+    // Running again must do nothing (already snapped).
+    let res2 = snap_paths_to_nearby(&mut crossing, &[0], &[ext_before, ext_after], 2.0);
+    assert_eq!(res2, SnapResult::default());
+}
+
+/// Selecting all paths snaps boundary ends to external roads and closes internal gaps, while
+/// refusing to snap opposite parallel lanes or paths on another elevation level.
+#[test]
+fn snap_all_paths_closes_gaps_without_folding_parallel_or_overpass() {
+    let mut crossing = Crossing::default();
+    // Path 0: northbound (0,0) -> (0,10)
+    let mut p0 = Path::default();
+    p0.v[0] = 0.0;
+    p0.v[1] = 0.0;
+    p0.v[3] = 0.0;
+    p0.v[5] = 10.0;
+    // Path 1: northbound continuation with a 0.6 m gap (0.1, 10.6) -> (0.1, 20.6)
+    let mut p1 = Path::default();
+    p1.v[0] = 0.1;
+    p1.v[1] = 10.6;
+    p1.v[3] = 0.0;
+    p1.v[5] = 10.0;
+    // Path 2: opposite southbound parallel lane 1.5 m east (1.5, 10.0) -> (1.5, 0.0)
+    let mut p2 = Path::default();
+    p2.v[0] = 1.5;
+    p2.v[1] = 10.0;
+    p2.v[3] = 180.0;
+    p2.v[5] = 10.0;
+    // Path 3: flyover 8 m above path 0 (0.0, 0.0, z=8.0) -> (0.0, 10.0, z=8.0)
+    let mut p3 = Path::default();
+    p3.v[0] = 0.0;
+    p3.v[1] = 0.0;
+    p3.v[2] = 8.0;
+    p3.v[3] = 0.0;
+    p3.v[5] = 10.0;
+    crossing.paths.extend([p0, p1, p2.clone(), p3.clone()]);
+
+    let ext_south = Joint {
+        pos: DVec3::new(0.0, -0.5, 0.0),
+        heading: 180.0,
+        slope: 0.0,
+        flow: 0,
+        dir: 0,
+        travel: 0.0,
+        geom: 0.0,
+        kind: 0,
+    };
+
+    let all = vec![0, 1, 2, 3];
+    let res = snap_paths_to_nearby(&mut crossing, &all, &[ext_south], 2.0);
+    assert!(res.ends >= 2, "boundary end and internal gap both snapped: {res:?}");
+    // Path 0 start snapped onto external road at (0, -0.5, 0)
+    assert!((crossing.paths[0].start() - ext_south.pos).length() < 0.01);
+    // Internal gap between path 0 end and path 1 start is closed
+    assert!((crossing.paths[0].end() - crossing.paths[1].start()).length() < 0.01);
+    // Parallel opposite lane was NOT folded onto northbound paths
+    assert!((crossing.paths[2].start() - p2.start()).length() < 0.01);
+    assert!((crossing.paths[2].end() - p2.end()).length() < 0.01);
+    // Overpass 8 m above was NOT dragged down to ground level
+    assert!((crossing.paths[3].start().z - 8.0).abs() < 0.01);
+    assert!((crossing.paths[3].end().z - 8.0).abs() < 0.01);
+
+    // Idempotent second pass
+    let res2 = snap_paths_to_nearby(&mut crossing, &all, &[ext_south], 2.0);
+    assert_eq!(res2, SnapResult::default());
+}
+
+/// `CrossingPaths::snap_selected_to_nearby` records one undo step so Ctrl+Z reverts it.
+#[test]
+fn snap_selected_to_nearby_supports_undo() {
+    let mut w = opened(Tab::Paths);
+    {
+        let sheet = w.sheet.as_mut().unwrap();
+        sheet.crossing.paths.clear();
+        let mut a = Path::default();
+        a.v[0] = 0.0;
+        a.v[1] = 0.0;
+        a.v[3] = 0.0;
+        a.v[5] = 10.0;
+        let mut b = Path::default();
+        b.v[0] = 0.0;
+        b.v[1] = 10.5;
+        b.v[3] = 0.0;
+        b.v[5] = 10.0;
+        sheet.crossing.paths.extend([a, b]);
+    }
+    w.pick_only(0);
+    w.snap_reach_m = 2.0;
+    let before = w.sheet.as_ref().unwrap().crossing.clone();
+    let mut ed = Editor::default();
+    let res = w.snap_selected_to_nearby(&mut ed, None);
+    assert_eq!(res, SnapResult { ends: 1, paths: 1 });
+    assert!((w.sheet.as_ref().unwrap().crossing.paths[0].end() - w.sheet.as_ref().unwrap().crossing.paths[1].start()).length() < 0.01);
+    assert!(w.undo());
+    assert_eq!(w.sheet.as_ref().unwrap().crossing, before);
+}

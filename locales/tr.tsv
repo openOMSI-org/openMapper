@@ -3413,3 +3413,100 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+tıklam
 Export objects and splines as OBJ…	Nesneleri ve spline'ları OBJ olarak dışa aktar…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Bir karoya tıklayın, Shift+tıklama daha ekler. O karolardaki her nesneyi, yolu ve nesne sırasını Blender için tek bir OBJ'ye yazar.
 Chosen:	Seçilen:
+Lean with the surface	Yüzeye göre eğ
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Altındaki en yakın nesne veya spline yüzeyine göre eğer (eğimli yol, köprü veya platforma uyması için X, Y ve Z dönüşünü ayarlar)
+No object or spline surface underneath	Altında nesne veya spline yüzeyi yok
+To the surface	Yüzeye
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Fırçayı sürükleyin: bir nesne veya spline zemini kapladığı yerde zemin bunların en alçağının hemen altına gelir. Daha yüksek zemin alçalır ve onların üstünde kalmaz. Hiçbirinin olmadığı yer ve fırçanın dışı olduğu gibi kalır.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Yüzey taban seviyesine (yüzeyin 0,12 m altı) ek yükseklik kaydırması: eksi daha fazla alçaltır, artı daha fazla yükseltir. Varsayılan 0 m.
+Spline saved and reloaded	Spline kaydedildi ve yeniden yüklendi
+Spline editor…	Spline düzenleyici…
+Spline editor	Spline düzenleyici
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Bu spline’ın .sli dosyasını düzenleyin: 2D/3D önizleme, yükseklik profilleri, dokular, UV seçicili grafik profiller, yollar, nokta kaydırıcı ve ham kaynak
+Could not find file	Dosya bulunamadı
+Could not read file	Dosya okunamadı
+No .sli file found in the chosen folder	Seçilen klasörde .sli dosyası bulunamadı
+New spline	Yeni spline
+Could not save	Kaydedilemedi
+Open folder…	Klasör aç…
+Open a spline folder and auto-load its .sli files and textures	Bir spline klasörü açın ve .sli dosyaları ile dokuları otomatik yükleyin
+Open spline folder	Spline klasörü aç
+Open .sli…	.sli aç…
+OMSI splines	OMSI spline’ları
+From map selection	Harita seçiminden
+Reload	Yeniden yükle
+2D preview	2D önizleme
+3D preview	3D önizleme
+Profiles	Profiller
+Height profiles	Yükseklik profilleri
+Drag to orbit · Scroll to zoom	Döndürmek için sürükleyin · Yakınlaştırmak için kaydırın
+Reset view	Görünümü sıfırla
+Open a .sli file or click New to start	Başlamak için bir .sli dosyası açın veya Yeni’ye tıklayın
+No profiles to preview in 3D	3D önizlenecek profil yok
+Shifter	Kaydırıcı
+Raw	Ham metin
+Add height profile	Yükseklik profili ekle
+Browse texture file…	Doku dosyası seç…
+Alpha	Alfa
+1 – Full alpha	1 – Tam alfa
+2 – Partial alpha	2 – Kısmi alfa
+0 – Opaque	0 – Opak
+Remove patchwork_chain	patchwork_chain kaldır
+Add texture	Doku ekle
+Profile	Profil
+Add point	Nokta ekle
+U range on texture (drag handles)	Dokuda U aralığı (tutamakları sürükleyin)
+Add profile	Profil ekle
+1 – Pedestrian	1 – Yaya
+2 – Rail	2 – Ray
+3 – Aircraft	3 – Uçak
+0 – Road	0 – Yol
+1 – Reverse	1 – Ters
+2 – Both	2 – Her ikisi
+0 – Forward	0 – İleri
+Add path	Yol ekle
+Offset / Move	Kaydırma / Taşı
+Also shift / flip paths	Yolları da kaydır / aynala
+Apply offset	Kaydırmayı uygula
+Flip / Mirror profile	Profili aynala
+Keep face direction (swap U)	Yüzey yönünü koru (U değiştir)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Profil noktalarını merkez eksene göre aynalar (X -> -X) ve doku yönünün korunması için nokta çiftlerini değiştirir.
+Flip / Mirror	Aynala
+Reset to original	Orijinale sıfırla
+Regenerate from editor	Düzenleyiciden yeniden oluştur
+Apply raw text	Ham metni uygula
+No file loaded	Dosya yüklenmedi
+textures	doku
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Aşağıda seçilen nesneyi eker. Birkaçını rastgele seçmek için öğelere Shift+tıklayın (veya sağ tıklayın: "Bitki karışımına ekle"). Temizleme ağaçları ve karışımın nesnelerini alır.
+Snap to nearby path	Yakındaki yola yapıştır
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Seçili yolların uçlarını bu mesafe içindeki en yakın komşu yol ucuna yapıştır
+Maximum snap distance	Azami yapıştırma mesafesi
+Snapped to nearby path	Yakındaki yola yapıştırıldı
+No nearby path within reach	Mesafe içinde yakında yol yok
+Merged spline	Spline birleştirildi
+Merge .sli…	.sli birleştir…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Başka bir .sli spline içe aktar ve profillerini, dokularını ve yollarını bunun yanına birleştir
+Use on map	Haritada kullan
+Save changes, reload the spline library and pick this spline in the Roads tool	Değişiklikleri kaydet, spline kütüphanesini yeniden yükle ve Yollar aracında bu spline'ı seç
+Snap	Yapıştır
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Sürüklenen köşeleri yakındaki noktalara veya 0,05 m ızgarasına yapıştır (devre dışı bırakmak için Ctrl basılı tutun)
+0 is straight; positive turns right, negative turns left	0 düzdür; pozitif sağa, negatif sola döner
+Grade	Eğim
+Assign	Ata
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Seçili palet dokusunu seçili profile ata (veya bir küçük resme çift tıklayın)
+Auto from profiles	Profillerden otomatik
+Generate height profiles automatically from the horizontal spans of graphical profiles	Grafik profillerin yatay bölümlerinden otomatik olarak yükseklik profilleri oluştur
+Scale texture by length	Dokuyu uzunluğa göre ölçekle
+Mirror copy	Ayna kopya
+Fit UVs	UV sığdır
+Mirror UVs	UV yansıt
+Lock U/V ratio	U/V oranını kilitle
+Spline properties	Spline özellikleri
+Editor only ([onlyeditor])	Yalnızca editörde ([onlyeditor])
+Centre origin	Kökeni ortala
+Move the root origin (0, 0) to the horizontal centre of the spline	Kök noktayı (0, 0) spline'ın yatay ortasına taşı
+Ready to lay on the map	Haritaya döşenmeye hazır
+Save the .sli inside your OMSI Splines folder to place it on the map	Haritaya yerleştirmek için .sli dosyasını OMSI Splines klasörüne kaydedin
+Hide trees	Ağaçları gizle
+Trees hidden: click to show trees in the view again	Ağaçlar gizli: görünümde ağaçları yeniden göstermek için tıklayın
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ağaçları gizle: alttaki yolların ve kavşakların kolayca görülmesi için görünümdeki 2D ve 3D ağaçları gizler

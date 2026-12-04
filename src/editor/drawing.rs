@@ -594,14 +594,14 @@ impl Editor {
         }
         crate::ruler_area::draw(&mut x, cam, self, w);
         if let Some(snap) = &self.vertex_snap {
-            let ball_r = (cam.distance * 0.007).clamp(0.06, 1.2);
+            let ball_r = (cam.distance * 0.0025).clamp(0.03, 0.35);
             let disc_r = (ball_r * 1.6) as f32;
             let line_w = (cam.distance * 0.0012).clamp(0.02, 0.2) as f32;
             match snap.stage {
                 VertexSnapStage::PickSource => {
                     for &(k, id) in &snap.objects {
                         let verts = Self::object_vertices_for_snap(doc, assets, k, id);
-                        let dot_r = (cam.distance * 0.003).clamp(0.03, 0.35);
+                        let dot_r = (cam.distance * 0.001).clamp(0.012, 0.08);
                         for p in verts {
                             ball(&mut x.overlay, p, dot_r, [1.0, 0.45, 0.45, 0.7]);
                         }
@@ -626,7 +626,7 @@ impl Editor {
 
                     for &(k, id) in &snap.objects {
                         let verts = Self::object_vertices_for_snap(doc, assets, k, id);
-                        let dot_r = (cam.distance * 0.003).clamp(0.03, 0.35);
+                        let dot_r = (cam.distance * 0.001).clamp(0.012, 0.08);
                         for p in verts {
                             if (p - anchor).length() > 0.02 {
                                 ball(&mut x.overlay, p, dot_r, [1.0, 0.6, 0.2, 0.7]);
@@ -655,7 +655,7 @@ impl Editor {
         }
         if let Some(snap) = &self.edge_snap {
             let line_w = (cam.distance * 0.002).clamp(0.04, 0.4) as f32;
-            let dot_r = (cam.distance * 0.005).clamp(0.05, 0.8);
+            let dot_r = (cam.distance * 0.0016).clamp(0.02, 0.16);
             match snap.stage {
                 EdgeSnapStage::PickSource => {
                     for &(k, id) in &snap.objects {

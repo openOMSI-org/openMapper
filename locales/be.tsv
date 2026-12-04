@@ -3413,3 +3413,100 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+пст�
 Export objects and splines as OBJ…	Экспарт аб'ектаў і сплайнаў у OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	Пстрыкніце тайл, Shift+пстрычка дадае яшчэ. Усе аб'екты, дарогі і рады аб'ектаў гэтых тайлаў пішуцца ў адзін OBJ для Blender.
 Chosen:	Выбрана:
+Lean with the surface	Нахіл па паверхні
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	Нахіл па бліжэйшай паверхні аб’екта або сплайна пад ім (падладжвае павароты X, Y і Z пад ухіл дарогі, моста або пляцоўкі)
+No object or spline surface underneath	Пад аб’ектам няма паверхні аб’екта або сплайна
+To the surface	Да паверхні
+Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Правядзіце пэндзаль: дзе аб'ект або сплайн закрывае зямлю, яна становіцца крыху ніжэй за самы нізкі з іх. Вышэйшая зямля апускаецца і не выступае над імі. Дзе іх няма, і па-за пэндзлем, зямля не мяняецца.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Дадатковае зрушэнне ад базавага ўзроўню (0,12 м ніжэй за паверхню): адмоўнае апускае ніжэй, дадатнае падымае вышэй. Па змаўчанні 0 м.
+Spline saved and reloaded	Сплайн захаваны і перазагружаны
+Spline editor…	Рэдактар сплайнаў…
+Spline editor	Рэдактар сплайнаў
+Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source	Рэдагаваць файл .sli гэтага сплайна: 2D/3D прагляд, профілі вышынь, тэкстуры, графічныя профілі з выбарам UV, шляхі, зрух кропак і зыходны тэкст
+Could not find file	Файл не знойдзены
+Could not read file	Не атрымалася прачытаць файл
+No .sli file found in the chosen folder	У выбранай папцы няма файлаў .sli
+New spline	Новы сплайн
+Could not save	Не атрымалася захаваць
+Open folder…	Адкрыць папку…
+Open a spline folder and auto-load its .sli files and textures	Адкрыць папку сплайнаў і аўтаматычна загрузіць .sli і тэкстуры
+Open spline folder	Адкрыць папку сплайнаў
+Open .sli…	Адкрыць .sli…
+OMSI splines	Сплайны OMSI
+From map selection	З вылучанага на карце
+Reload	Перазагрузіць
+2D preview	2D прагляд
+3D preview	3D прагляд
+Profiles	Профілі
+Height profiles	Профілі вышынь
+Drag to orbit · Scroll to zoom	Перацягвайце для павароту · Кола для маштабу
+Reset view	Скінуць выгляд
+Open a .sli file or click New to start	Адкрыйце файл .sli або націсніце «Новы»
+No profiles to preview in 3D	Няма профіляў для 3D прагляду
+Shifter	Зрух
+Raw	Тэкст
+Add height profile	Дадаць профіль вышыні
+Browse texture file…	Выбраць файл тэкстуры…
+Alpha	Альфа
+1 – Full alpha	1 – Поўная альфа
+2 – Partial alpha	2 – Частковая альфа
+0 – Opaque	0 – Непразрысты
+Remove patchwork_chain	Выдаліць patchwork_chain
+Add texture	Дадаць тэкстуру
+Profile	Профіль
+Add point	Дадаць кропку
+U range on texture (drag handles)	Дыяпазон U на тэкстуры (цягніце краі)
+Add profile	Дадаць профіль
+1 – Pedestrian	1 – Пешаходны
+2 – Rail	2 – Рэйкавы
+3 – Aircraft	3 – Авія
+0 – Road	0 – Дарога
+1 – Reverse	1 – Назад
+2 – Both	2 – У абодва бакі
+0 – Forward	0 – Наперад
+Add path	Дадаць шлях
+Offset / Move	Зрух / Перамяшчэнне
+Also shift / flip paths	Таксама зрушваць / адлюстроўваць шляхі
+Apply offset	Ужыць зрух
+Flip / Mirror profile	Адлюстраваць профіль
+Keep face direction (swap U)	Захоўваць бок грані (мяняць U)
+Mirrors profile points across the centre line (X -> -X) and swaps point pairs so texture facing stays valid.	Адлюстроўвае кропкі профілю адносна восі (X -> -X) і мяняе пары кропак месцамі, каб захаваць арыентацыю тэкстуры.
+Flip / Mirror	Адлюстраваць
+Reset to original	Скінуць да зыходнага
+Regenerate from editor	Сабраць з рэдактара
+Apply raw text	Ужыць тэкст
+No file loaded	Файл не загружаны
+textures	тэкстур
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Саджае аб'ект, абраны ніжэй. Shift+пстрычка па пунктах (або правая пстрычка: «Дадаць у сумесь»), каб абраць некалькі ўперамешку. Рэжым «Прыбіраць» прыбірае дрэвы і аб'екты сумесі.
+Snap to nearby path	Прыцягнуць да суседняга шляху
+Snap the ends of the selected paths to the nearest nearby path end within this distance	Прыцягнуць канцы выбраных шляхоў да бліжэйшага канца суседняга шляху ў межах гэтай адлегласці
+Maximum snap distance	Найбольшая адлегласць прыцягвання
+Snapped to nearby path	Прыцягнута да суседняга шляху
+No nearby path within reach	Побач няма шляху ў межах адлегласці
+Merged spline	Аб'яднаны сплайн
+Merge .sli…	Аб'яднаць .sli…
+Import another .sli spline and merge its profiles, textures and paths beside this one	Імпартаваць іншы сплайн .sli і аб'яднаць яго профілі, тэкстуры і шляхі побач з гэтым
+Use on map	Выкарыстаць на карце
+Save changes, reload the spline library and pick this spline in the Roads tool	Захаваць змены, перазагрузіць бібліятэку сплайнаў і выбраць гэты сплайн у інструменце дарог
+Snap	Прывязка
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Прыцягваць перацягнутыя вяршыні да блізкіх пунктаў або сеткі 0,05 м (Ctrl — адключыць)
+0 is straight; positive turns right, negative turns left	0 — прамая; дадатнае значэнне паварочвае направа, адмоўнае — налева
+Grade	Ухіл
+Assign	Прызначыць
+Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Прызначыць выбраную тэкстуру палітры выбранаму профілю (або двойчы пстрыкніце мініяцюру)
+Auto from profiles	Аўта з профіляў
+Generate height profiles automatically from the horizontal spans of graphical profiles	Аўтаматычна стварыць профілі вышынь з гарызантальных участкаў графічных профіляў
+Scale texture by length	Расцягваць тэкстуру па даўжыні
+Mirror copy	Люстраная копія
+Fit UVs	Падагнаць UV
+Mirror UVs	Адлюстраваць UV
+Lock U/V ratio	Звязаць маштаб U/V
+Spline properties	Уласцівасці сплайна
+Editor only ([onlyeditor])	Толькі ў рэдактары ([onlyeditor])
+Centre origin	Цэнтраваць пачатак
+Move the root origin (0, 0) to the horizontal centre of the spline	Перамясціць пачатак каардынат (0, 0) у гарызантальны цэнтр сплайна
+Ready to lay on the map	Гатова да ўкладкі на карце
+Save the .sli inside your OMSI Splines folder to place it on the map	Захавайце .sli у папцы Splines OMSI, каб пакласці яго на карце
+Hide trees	Схаваць дрэвы
+Trees hidden: click to show trees in the view again	Дрэвы схаваны: пстрыкніце, каб зноў паказаць іх на выглядзе
+Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Схаваць дрэвы: схаваць 2D- і 3D-дрэвы на выглядзе, каб добра бачыць дарогі і скрыжаванні пад імі
