@@ -3294,3 +3294,6 @@ Shift+click adds another. Right-click removes a tile from the map.	Shift+คล�
 Export objects and splines as OBJ…	ส่งออกวัตถุและสไปลน์เป็น OBJ…
 Click a tile, Shift+click to add more. Writes every object, road and row of objects on those tiles into one OBJ for Blender.	คลิกไทล์ แล้ว Shift+คลิกเพื่อเพิ่มอีก เขียนวัตถุ ถนน และแถววัตถุบนไทล์เหล่านั้นลงใน OBJ เดียวสำหรับ Blender
 Chosen:	ที่เลือก:
+Lean with the surface	เอียงตามพื้นผิวด้านล่าง
+Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z rotation to match a sloped road, bridge or deck)	เอียงตามพื้นผิวของวัตถุหรือสไปลน์ที่ใกล้ที่สุดด้านล่าง (ปรับการหมุน X, Y และ Z ให้แนบกับถนน สะพาน หรือพื้นลาดเอียง)
+No object or spline surface underneath	ไม่มีพื้นผิววัตถุหรือสไปลน์อยู่ด้านล่าง

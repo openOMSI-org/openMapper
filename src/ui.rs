@@ -176,6 +176,8 @@ pub enum Action {
     SelectAll,
     /// Build the road drawn so far.
     BuildRoad,
+    /// Tilt selected objects to match the nearest object or spline surface underneath.
+    LeanToSurface,
     /// Move the camera over this point (the overview map).
     LookAt(glam::DVec2),
     AddGroundTexture(String),
@@ -2485,6 +2487,7 @@ fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Librar
     let mut lay = false;
     let mut align_road = false;
     let mut lean = false;
+    let mut lean_surface = false;
     let mut alike = false;
     let mut replace_obj: Option<String> = None;
     let mut detach_road = false;
@@ -2582,7 +2585,7 @@ fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Librar
                         let r = o.rot;
                         let mut v = [r[1], r[2], r[0]];
                         ui.vertical(|ui| {
-                            let ch = crate::ui_xform::xyz(ui, &mut v, 0.5, "°", 2, Some((-360.0, 720.0)), [tr("Tilt forward (pitch)", "Наклон вперёд (тангаж)"), tr("Bank to the side (roll)", "Крен вбок"), tr("Heading", "Направление (курс)")]);
+                            let ch = crate::ui_xform::xyz(ui, &mut v, 0.01, "°", 2, Some((-360.0, 720.0)), [tr("Tilt forward (pitch)", "Наклон вперёд (тангаж)"), tr("Bank to the side (roll)", "Крен вбок"), tr("Heading", "Направление (курс)")]);
                             if ch.iter().any(|c| *c) {
                                 new_rot = Some([v[2].rem_euclid(360.0), v[0], v[1]]);
                             }
@@ -2592,6 +2595,9 @@ fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Librar
                                 }
                                 if icons::small(ui, Icon::Terrain, crate::ui_edit::lean_help()).clicked() {
                                     lean = true;
+                                }
+                                if icons::small(ui, Icon::Layers, crate::ui_edit::lean_surface_help()).clicked() {
+                                    lean_surface = true;
                                 }
                                 if (r[1] != 0.0 || r[2] != 0.0) && icons::small(ui, Icon::Restart, tr("Stand it upright again", "Поставить ровно")).clicked() {
                                     new_rot = Some([r[0].rem_euclid(360.0), 0.0, 0.0]);
@@ -3014,6 +3020,10 @@ fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Librar
                 ed.lean_objects(true);
                 return;
             }
+            if lean_surface {
+                actions.push(Action::LeanToSurface);
+                return;
+            }
             if align_road && ed.align_to_roads() == 0 {
                 ed.toast(tr("No road within 60 m", "В пределах 60 м нет дороги"));
             }
@@ -3109,6 +3119,10 @@ fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, lib: &Librar
             }
             if let Some(f) = replace_obj {
                 ed.replace_selected_objects(&f);
+                return;
+            }
+            if lean_surface {
+                actions.push(Action::LeanToSurface);
                 return;
             }
             if new_att.is_some() || new_rot.is_some() || changed_labels.is_some() || new_row.is_some() {

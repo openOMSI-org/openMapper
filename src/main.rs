@@ -29,6 +29,7 @@ mod gizmo;
 mod crossing_edit;
 mod editable;
 mod ed_cjunction;
+mod ed_lean;
 mod editor;
 mod end_snap;
 mod gpu;
