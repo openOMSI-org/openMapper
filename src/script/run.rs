@@ -531,6 +531,9 @@ fn run(setup: Setup, rx: Receiver<Cmd>, tx: Sender<Out>, wake: Option<egui::Cont
         cx.dbg.borrow_mut().busy_since = Some(Instant::now());
         let r = f.call::<()>(args);
         cx.dbg.borrow_mut().busy_since = None;
+        if cx.dbg.borrow().stop {
+            return false;
+        }
         match r {
             Err(e) if error_text(&e).contains(STOPPED) => false,
             Err(e) => {
@@ -1368,7 +1371,9 @@ mod tests {
 
     #[test]
     fn an_endless_loop_is_stopped_and_stop_ends_the_run() {
-        let s = Session::start(setup(&[("main.lua", "omsi.on(\"start\", function() while true do end end)")], "main.lua"), None);
+        let s = Session::start(setup(&[("main.lua", "omsi.on(\"start\", function() print(\"loop\") while true do end end)")], "main.lua"), None);
+        let out = collect(&s, |o| lines(o).iter().any(|l| l == "loop"));
+        assert!(lines(&out).iter().any(|l| l == "loop"), "{out:?}");
         s.send(Cmd::Stop);
         let out = collect(&s, |o| o.iter().any(|o| matches!(o, Out::Ended(_))));
         assert!(out.iter().any(|o| matches!(o, Out::Ended(None))), "{out:?}");
