@@ -449,8 +449,12 @@ impl SplineEditor {
         self.resolve_texture_for(filename, roots, Season::Summer)
     }
 
-    fn save_to(&mut self, path: &Path, actions: &mut Vec<Action>) -> bool {
+    fn save_to(&mut self, path: &Path, roots: Option<&Roots>, actions: &mut Vec<Action>) -> bool {
+        let path = &writable(path, roots);
         let content = self.doc.to_sli(true);
+        if let Some(dir) = path.parent() {
+            let _ = std::fs::create_dir_all(dir);
+        }
         match std::fs::write(path, content.as_bytes()) {
             Ok(()) => {
                 self.current_path = Some(path.to_path_buf());
@@ -594,7 +598,7 @@ impl SplineEditor {
             ui.separator();
             if let Some(path) = self.current_path.clone() {
                 if ui.button(icons::labelled(Icon::Save, tr("Save", "Сохранить"))).clicked() {
-                    self.save_to(&path, actions);
+                    self.save_to(&path, roots, actions);
                 }
             }
             if ui.button(icons::labelled(Icon::UploadFile, tr("Save as…", "Сохранить как…"))).clicked() {
@@ -616,14 +620,15 @@ impl SplineEditor {
                     dlg = dlg.set_file_name("exported.sli");
                 }
                 if let Some(dest) = dlg.save_file() {
-                    self.save_to(&dest, actions);
+                    self.save_to(&dest, roots, actions);
                 }
             }
             if let Some(path) = self.current_path.clone() {
                 if ui.button(icons::labelled(Icon::Play, tr("Use on map", "Использовать на карте"))).on_hover_text(tr("Save changes, reload the spline library and pick this spline in the Roads tool", "Сохранить изменения, перезагрузить библиотеку и выбрать этот сплайн в инструменте дорог")).clicked() {
-                    let ok = if self.dirty { self.save_to(&path, actions) } else { true };
+                    let ok = if self.dirty { self.save_to(&path, roots, actions) } else { true };
                     if ok {
-                        actions.push(Action::SplineUseOnMap(path));
+                        // (the copy in the content folder, when the installation's was saved)
+                        actions.push(Action::SplineUseOnMap(self.current_path.clone().unwrap_or(path)));
                     }
                 }
             }
@@ -2262,4 +2267,40 @@ fn dist_to_segment(p: Pos2, a: Pos2, b: Pos2) -> f32 {
     }
     let t = ((p - a).dot(ab) / len_sq).clamp(0.0, 1.0);
     p.distance(a + ab * t)
+}
+
+/// Where a spline is written: one of the OMSI 2 installation goes to the same place in
+/// openOMSI's content folder instead (the game reads that first; the installation is never
+/// written), anything else where it was asked for.
+fn writable(path: &Path, roots: Option<&Roots>) -> PathBuf {
+    let Some(r) = roots else { return path.to_path_buf() };
+    let canon = |p: &Path| std::fs::canonicalize(p).unwrap_or_else(|_| p.to_path_buf());
+    let omsi = canon(&r.omsi);
+    let full = path.parent().map(|d| canon(d).join(path.file_name().unwrap_or_default())).unwrap_or_else(|| path.to_path_buf());
+    match full.strip_prefix(&omsi) {
+        Ok(rel) => crate::doc::safe::own_path(&r.content, &rel.to_string_lossy()),
+        Err(_) => path.to_path_buf(),
+    }
+}
+
+#[cfg(test)]
+mod writable_tests {
+    use super::*;
+
+    /// A spline of the installation is saved into the content folder at the same place;
+    /// the installation itself is never written.
+    #[test]
+    fn a_spline_of_the_installation_is_saved_in_the_content_folder() {
+        let base = std::env::temp_dir().join(format!("openmapper-spline-save-{}", std::process::id()));
+        let (omsi, content) = (base.join("OMSI 2"), base.join("content"));
+        std::fs::create_dir_all(omsi.join("Splines/Strassen")).unwrap();
+        std::fs::create_dir_all(&content).unwrap();
+        let roots = Roots { omsi: omsi.clone(), content: content.clone() };
+        let to = writable(&omsi.join("Splines/Strassen/road.sli"), Some(&roots));
+        assert!(to.starts_with(&content), "written into the content folder: {}", to.display());
+        assert!(to.to_string_lossy().replace('\\', "/").to_lowercase().ends_with("splines/strassen/road.sli"));
+        let own = content.join("Splines/mine.sli");
+        assert_eq!(writable(&own, Some(&roots)), own, "the content folder's own stays where it is");
+        let _ = std::fs::remove_dir_all(&base);
+    }
 }
