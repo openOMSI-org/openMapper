@@ -225,7 +225,7 @@ fn merge_tile(cx: &mut Ctx, rel: &str, k: TileKey, b: Option<&Tile>, m: &Tile, t
             let conflict = xb != xm;
             let e = xt.or(xm).or(xb).unwrap();
             let at = diff::world(k, e.pos(if xt.is_some() { &et } else { &em }));
-            let label = format!("{} {} {} — {}", what_label(key.0), key.1, e.file(), kind_of(xb, xt));
+            let label = format!("{} {} {}: {}", what_label(key.0), key.1, e.file(), kind_of(xb, xt));
             match cx.pick(format!("item:{rel}:{:?}:{}", key.0, key.1), label, Some(at), conflict) {
                 Side::Mine => xm,
                 Side::Theirs => xt,

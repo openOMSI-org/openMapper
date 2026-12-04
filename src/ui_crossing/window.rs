@@ -157,7 +157,7 @@ impl CrossingPaths {
                                     ed.hide[0] = !ed.hide[0];
                                 }
                             });
-                            ui.label(RichText::new(tr("Click a path on the map to pick it. Drag an end there to move it: it snaps to another path's end - the crossing's own or a nearby object's - and Ctrl keeps it free. A snapped end takes that path's way and rise, so the two meet smoothly", "Щёлкните путь на карте, чтобы выбрать его. Тяните конец — он притягивается к концу другого пути (своего или соседнего объекта), с Ctrl — свободно. Притянутый конец принимает направление и уклон того пути, так что они сходятся плавно")).small().color(pal().text_dim));
+                            ui.label(RichText::new(tr("Click a path on the map to pick it. Drag an end there to move it: it snaps to another path's end - the crossing's own or a nearby object's - and Ctrl keeps it free. A snapped end takes that path's way and rise, so the two meet smoothly", "Щёлкните путь на карте, чтобы выбрать его. Тяните конец: он притягивается к концу другого пути (своего или соседнего объекта), с Ctrl: свободно. Притянутый конец принимает направление и уклон того пути, так что они сходятся плавно")).small().color(pal().text_dim));
                             ui.label(RichText::new(tr("Nearby paths are drawn paler: another object's, and the roads' own lanes. An end can be joined to theirs, but they are not changed from here", "Ближние пути нарисованы бледнее: чужих объектов и полосы самих дорог. К их концу можно присоединиться, но отсюда они не меняются")).small().color(pal().text_dim));
                             ui.separator();
                             self.paths_side(ui, ed, &mut sheet);
@@ -292,7 +292,7 @@ impl CrossingPaths {
         let menu = |ui: &mut egui::Ui, me: &mut CrossingPaths| {
             ui.menu_button("…", |ui| {
                 let in_place = me.save_mode == SaveMode::InPlace;
-                if ui.selectable_label(in_place, tr("In the object's own file (a .bak keeps the old one)", "В собственном файле объекта (старый — в .bak)")).on_hover_text(tr("The map's object already names this file: the paths are written into it, and the file as it stood is kept beside it as its .bak", "Объект карты уже ссылается на этот файл: пути пишутся в него, прежний сохраняется рядом как .bak")).clicked() {
+                if ui.selectable_label(in_place, tr("In the object's own file (a .bak keeps the old one)", "В собственном файле объекта (старый: в .bak)")).on_hover_text(tr("The map's object already names this file: the paths are written into it, and the file as it stood is kept beside it as its .bak", "Объект карты уже ссылается на этот файл: пути пишутся в него, прежний сохраняется рядом как .bak")).clicked() {
                     me.save_mode = SaveMode::InPlace;
                     ui.close();
                 }
@@ -341,7 +341,7 @@ impl CrossingPaths {
             ui.horizontal(|ui| {
                 ui.label(RichText::new(name).strong());
                 let note = if in_place {
-                    tr("in its own file (a .bak keeps the old one)", "в своём файле (старый — в .bak)")
+                    tr("in its own file (a .bak keeps the old one)", "в своём файле (старый: в .bak)")
                 } else if copied {
                     tr("openMapper's copy", "Копия openMapper")
                 } else {

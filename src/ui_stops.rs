@@ -44,7 +44,7 @@ pub fn settings(ui: &mut egui::Ui, labels: &mut Vec<String>) -> bool {
             ui.add(egui::DragValue::new(&mut s.enter_min).range(0..=s.enter_max.max(0)).speed(0.2));
         });
         prop_row(ui, tr("Getting off", "Выходят"), |ui| {
-            ui.add(egui::DragValue::new(&mut s.exit).range(0..=500).speed(0.2)).on_hover_text(tr("How many of those riding get off here, compared with the other stops: twice the number, twice the riders", "Сколько из едущих выходит здесь по сравнению с другими остановками: вдвое больше число — вдвое больше людей"));
+            ui.add(egui::DragValue::new(&mut s.exit).range(0..=500).speed(0.2)).on_hover_text(tr("How many of those riding get off here, compared with the other stops: twice the number, twice the riders", "Сколько из едущих выходит здесь по сравнению с другими остановками: вдвое больше число: вдвое больше людей"));
         });
         prop_row(ui, tr("Length", "Длина"), |ui| {
             ui.add(egui::DragValue::new(&mut s.length).range(5.0..=150.0).speed(0.5).suffix(" m")).on_hover_text(tr("How far along the stop people wait and a bus may stand", "На каком протяжении ждут люди и может стоять автобус"));

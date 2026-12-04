@@ -413,8 +413,8 @@ impl Editor {
         for (si, s) in net.streets.iter().enumerate() {
             let Some((rel, half)) = typ[si].clone() else { continue };
             let rel = &rel;
-            // (the axis runs exactly from node to node: whatever moved its ends a little — the
-            // imagery's shifts, the joints' smoothing — an end off its node is an end left free)
+            // (the axis runs exactly from node to node: whatever moved its ends a little, the
+            // imagery's shifts, the joints' smoothing, an end off its node is an end left free)
             let mut axis = s.axis.clone();
             if axis.len() >= 2 {
                 let n = axis.len();
@@ -605,7 +605,7 @@ impl Editor {
             }
         }
         // a small loop of service roads (a bus turning loop, a drive round a yard island, all
-        // under 150 m round): one junction of its outer arms, its pieces taken out — the plate
+        // under 150 m round): one junction of its outer arms, its pieces taken out, the plate
         // then lies over the whole loop with its island, as such places are paved
         {
             let len_of: std::collections::HashMap<usize, f64> = laid.iter().map(|(si, _, len, _)| (*si, *len)).collect();
@@ -668,7 +668,7 @@ impl Editor {
                     }
                 }
             }
-            // (and only a compact one: its nodes within 40 m of one another — a wider loop made one
+            // (and only a compact one: its nodes within 40 m of one another, a wider loop made one
             // plate spreads asphalt over the lawns between its roads)
             let mut spread: std::collections::HashMap<usize, (DVec2, DVec2)> = Default::default();
             for si in &in_loop {
@@ -716,7 +716,7 @@ impl Editor {
         for (n, ends) in nodes {
             // (a street with both its ends in one junction lies inside it: taken out)
             let mut ends = ends;
-            // (a long one — a turning loop leaving the junction and coming back to it — stays: its
+            // (a long one (a turning loop leaving the junction and coming back to it) stays: its
             // two ends are two arms)
             let twice: Vec<(TileKey, i64)> = match self.doc.as_ref() {
                 Some(doc) => ends.iter().filter(|e| ends.iter().filter(|o| (o.0, o.1) == (e.0, e.1)).count() > 1 && chain_length(doc, e.0, e.1, e.2) < 30.0).map(|e| (e.0, e.1)).collect(),

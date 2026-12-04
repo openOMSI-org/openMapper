@@ -67,9 +67,15 @@ fn stage(op: &Op) -> io::Result<Staged> {
     let staged = Staged { dir: dir.clone(), original };
     let ready = (|| {
         if original {
+            // The copy is written through a handle of its own, opened for writing: on Windows
+            // FlushFileBuffers refuses a read-only handle with "Access is denied (os error 5)"
+            // (#163), and `fs::copy` would also carry a read-only attribute over to the copy.
             let old = dir.join("old");
-            std::fs::copy(path, &old)?;
-            to_drive(&std::fs::File::open(&old)?)?;
+            let mut copy = std::fs::File::create(&old)?;
+            io::copy(&mut std::fs::File::open(path)?, &mut copy)?;
+            to_drive(&copy)?;
+            drop(copy);
+            std::fs::set_permissions(&old, std::fs::metadata(path)?.permissions())?;
         }
         if let Op::Write(_, bytes) = op {
             let mut file = std::fs::File::create(dir.join("new"))?;
@@ -229,6 +235,29 @@ mod tests {
         assert!(!root.join("remove").exists());
         assert!(root.join("created").is_file() && root.join("last").is_file());
         std::fs::remove_dir_all(root).unwrap();
+    }
+
+    /// A read-only original is replaced and its rollback copy keeps the original's permissions
+    /// (#163: the copy used to be synced through a read-only handle, which Windows refuses).
+    #[test]
+    fn a_read_only_original_is_staged_and_replaced() {
+        let root = std::env::temp_dir().join(format!("openmapper-readonly-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        let file = root.join("map.ter");
+        std::fs::write(&file, b"old").unwrap();
+        let mut perms = std::fs::metadata(&file).unwrap().permissions();
+        perms.set_readonly(true);
+        std::fs::set_permissions(&file, perms).unwrap();
+        let staged = stage(&Op::Write(file.clone(), b"new".to_vec())).unwrap();
+        assert_eq!(std::fs::read(staged.dir.join("old")).unwrap(), b"old");
+        assert!(std::fs::metadata(staged.dir.join("old")).unwrap().permissions().readonly());
+        let mut perms = std::fs::metadata(staged.dir.join("old")).unwrap().permissions();
+        #[allow(clippy::permissions_set_readonly_false)]
+        perms.set_readonly(false);
+        std::fs::set_permissions(staged.dir.join("old"), perms.clone()).unwrap();
+        std::fs::set_permissions(&file, perms).unwrap();
+        std::fs::remove_dir_all(&root).unwrap();
     }
 
     #[test]

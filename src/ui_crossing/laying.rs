@@ -1170,7 +1170,7 @@ pub(super) fn forward_segs(start: DVec2, heading: f64, end: DVec2, side: Side) -
         if deflect.abs() <= MAX_DEFLECT && side.allows(2.0 * deflect) {
             // (an arc that leaves on `h` and passes through the point leaves its chord at
             // half its turn: the turn is twice the deflection. Only this closing piece does
-            // that — doubling every piece swings past the point and the next one turns back,
+            // that, doubling every piece swings past the point and the next one turns back,
             // which is the snake)
             segs.push(arc_piece(pos, h, 2.0 * deflect, dist));
             return segs;
@@ -1237,7 +1237,7 @@ pub(super) fn most_turn(chord: f64) -> f64 {
 /// when the point lies the other way, which is the long way round.
 pub(super) fn steer(side: Side, way: f64, deflect: f64, chord: f64) -> f64 {
     // (the whole of the way the point lies, not a slice of it: a slice leaves the heading
-    // short, the chord walks past, and the next piece turns back — the snake)
+    // short, the chord walks past, and the next piece turns back, the snake)
     let toward = match side {
         Side::Auto => {
             if way * deflect > 0.0 { way * deflect.abs() } else { 0.0 }
@@ -1688,7 +1688,7 @@ pub(super) fn lay_join(template: &Path, a: DVec3, s_a: f64, segs: &[crate::roads
 
 /// A path carried on from the end of path `i`: it leaves in the way that one arrives, at
 /// the same rise, on the same radius, a short piece (not a copy of a kilometre-long path,
-/// and not straightened — a straight piece is only what the previous one already was).
+/// and not straightened, a straight piece is only what the previous one already was).
 /// None when `i` is not a path (a plain piece of ten metres is added instead).
 pub(super) fn continue_path(crossing: &mut Crossing, i: Option<usize>) -> Option<usize> {
     let q = match i.and_then(|i| crossing.paths.get(i)).cloned() {

@@ -10,7 +10,7 @@ use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 use super::sources::{self, GeoPrefs, Kind, Source};
 use crate::i18n::tr;
 
-pub const USER_AGENT: &str = concat!("openMapper/", env!("CARGO_PKG_VERSION"), " (+https://openomsi.org)");
+pub const USER_AGENT: &str = concat!("openMapper/", env!("CARGO_PKG_VERSION"), " (+https://github.com/turbo-devv/openMapper)");
 
 /// Requests on the network at once (all downloads together).
 const PARALLEL: usize = 4;

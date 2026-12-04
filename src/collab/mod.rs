@@ -375,7 +375,7 @@ impl Collab {
                     ed.error(format!("{what} ({tiles} {})", tr("tiles", "тайлов")));
                 }
                 Note::Replaced { by, parts } => ed.toast(format!("{} {} ({parts})", name(by), tr("changed what you were editing: it is as they left it", "изменил(а) то, что вы правили: оставлено как у него/неё"))),
-                Note::HostOnly => ed.error(tr("The timetable, the traffic and the descriptions are the host's in multiplayer: your change was put back", "Расписание, трафик и описания в совместной правке — у хоста: ваша правка отменена")),
+                Note::HostOnly => ed.error(tr("The timetable, the traffic and the descriptions are the host's in multiplayer: your change was put back", "Расписание, трафик и описания в совместной правке: у хоста: ваша правка отменена")),
                 Note::Unreadable(p) => log::warn!("multiplayer: {p:?} could not be read, left as it was"),
                 Note::Recovered(path) => ed.toast(format!("{}: {}", tr("Your conflicting edit was kept", "Ваша конфликтующая правка сохранена"), path.display())),
                 Note::RecoveryFailed(error) => {

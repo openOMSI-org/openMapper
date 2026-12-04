@@ -1,11 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Questions and help
-    url: https://discord.gg/openomsi
-    about: How do I...? Setting up, maps, mods, or a chat with other map makers - ask on our Discord server.
   - name: Security problem
-    url: https://github.com/openOMSI-org/openMapper/security/advisories/new
+    url: https://github.com/turbo-devv/openMapper/security/advisories/new
     about: A vulnerability in the editor or its packages - report it privately, not as an issue (see SECURITY.md).
   - name: Your first map
-    url: https://github.com/openOMSI-org/openMapper/blob/main/docs/TUTORIAL.md
+    url: https://github.com/turbo-devv/openMapper/blob/main/docs/TUTORIAL.md
     about: A walk from an empty window to a map you can drive in service.

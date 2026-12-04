@@ -70,7 +70,7 @@ named in an environment variable); they say so in their doc comments and are kep
 
 ### Promised features and closed issues
 
-All 65 issues of `openOMSI-org/openMapper` are closed. Rechecked against the current code on the
+All 65 issues of `turbo-devv/openMapper` are closed. Rechecked against the current code on the
 largest maps found (Berlin-Spandau, 329 tiles; Chistogorsk, 2 114 tiles): `openmapper --check` runs
 through both without a panic (234 and 4 264 issues, the latter almost all objects of add-ons not
 installed here), and both open, draw and save in the window (`OPENMAPPER_SAVE`). Issues closed recently (#150, #152, #153,

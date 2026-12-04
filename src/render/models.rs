@@ -11,7 +11,7 @@ impl Renderer {
         let readable = m.texture.as_ref().filter(|p| !assets.texture_failed(p)).cloned();
         let glow_path = m.glow.as_ref().filter(|g| !assets.texture_failed(&g.0)).map(|g| g.0.clone());
         // (the pictures are read before the mode is chosen: the picture itself decides it. A
-        // cut-out one — every texel clear or solid, only the antialiased outline between — is
+        // cut-out one (every texel clear or solid, only the antialiased outline between) is
         // what the parked buses and vans of the maps are painted on)
         if let Some(p) = &readable {
             if !self.textures.contains_key(p) {

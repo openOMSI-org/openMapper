@@ -223,7 +223,7 @@ impl TrolleyWindow {
                                         if has_mast {
                                             self.no_masts = !masts;
                                         }
-                                        ui.label(RichText::new(tr("Frogs and section insulators are put where the wire has them, as the kit names them.", "Стрелки и секционные изоляторы ставятся там, где они есть в сети, — те, что указаны в комплекте.")).small().color(pal().text_dim));
+                                        ui.label(RichText::new(tr("Frogs and section insulators are put where the wire has them, as the kit names them.", "Стрелки и секционные изоляторы ставятся там, где они есть в сети,: те, что указаны в комплекте.")).small().color(pal().text_dim));
                                         for p in roots.map(|r| k.problems(r)).unwrap_or_default() {
                                             ui.label(RichText::new(p).small().color(pal().warn));
                                         }
@@ -242,7 +242,7 @@ impl TrolleyWindow {
                     }
                     if let Some((_, Some(lanes))) = &self.lanes {
                         ui.add_space(6.0);
-                        ui.label(RichText::new(tr("The selected object's lanes (a junction): tick those the wire goes over. Three spans meeting make a frog.", "Полосы выбранного объекта (перекрёстка): отметьте, над какими пройдёт провод. Три сходящихся пролёта — стрелка.")).small().color(pal().text_dim));
+                        ui.label(RichText::new(tr("The selected object's lanes (a junction): tick those the wire goes over. Three spans meeting make a frog.", "Полосы выбранного объекта (перекрёстка): отметьте, над какими пройдёт провод. Три сходящихся пролёта: стрелка.")).small().color(pal().text_dim));
                         if lanes.is_empty() {
                             ui.label(RichText::new(tr("It has no street lanes.", "У него нет полос для машин.")).color(pal().text_dim));
                         }
@@ -267,7 +267,7 @@ impl TrolleyWindow {
                     ui.add_space(6.0);
                     match drawing.as_ref().map(|d| d.len()) {
                         None => {
-                            if ui.button(icons::labelled(Icon::Line, tr("Draw a span by hand", "Нарисовать пролёт вручную"))).on_hover_text(tr("Click its points in the view; started or ended on a span's end it joins it, on a span's middle it branches off there (a frog)", "Кликайте его точки в окне вида; начатый или законченный на конце пролёта присоединяется к нему, на середине — ответвляется (стрелка)")).clicked() {
+                            if ui.button(icons::labelled(Icon::Line, tr("Draw a span by hand", "Нарисовать пролёт вручную"))).on_hover_text(tr("Click its points in the view; started or ended on a span's end it joins it, on a span's middle it branches off there (a frog)", "Кликайте его точки в окне вида; начатый или законченный на конце пролёта присоединяется к нему, на середине: ответвляется (стрелка)")).clicked() {
                                 *drawing = Some(Vec::new());
                                 *picking = false;
                             }
@@ -297,7 +297,7 @@ impl TrolleyWindow {
                             ui.add(egui::DragValue::new(&mut wire.spacing).range(0.2..=2.0).speed(0.01).suffix(" m"));
                         });
                         prop_row(ui, tr("Roughness", "Неровность"), |ui| {
-                            ui.add(egui::DragValue::new(&mut wire.roughness).range(0.0..=0.05).speed(0.0001).max_decimals(4).suffix(" m")).on_hover_text(tr("How uneven the contact wire is: worn or icy wire 0.003 and more", "Неровность провода: изношенный или обледенелый — 0.003 и больше"));
+                            ui.add(egui::DragValue::new(&mut wire.roughness).range(0.0..=0.05).speed(0.0001).max_decimals(4).suffix(" m")).on_hover_text(tr("How uneven the contact wire is: worn or icy wire 0.003 and more", "Неровность провода: изношенный или обледенелый: 0.003 и больше"));
                         });
                     });
                     ui.add_space(10.0);
@@ -306,7 +306,7 @@ impl TrolleyWindow {
                     }
                 }
                 Tab::Sections => {
-                    ui.label(RichText::new(tr("Stretches fed by one substation. Where two meet there is a dead stretch (an insulator).", "Участки от одной подстанции. Где они встречаются — мёртвый участок (изолятор).")).small().color(pal().text_dim));
+                    ui.label(RichText::new(tr("Stretches fed by one substation. Where two meet there is a dead stretch (an insulator).", "Участки от одной подстанции. Где они встречаются: мёртвый участок (изолятор).")).small().color(pal().text_dim));
                     let mut drop = None;
                     for (i, c) in wire.sections.iter_mut().enumerate() {
                         let used = wire.spans.iter().filter(|s| s.section == c.id).count();
@@ -513,7 +513,7 @@ impl TrolleyWindow {
         let mut message: Option<String> = None;
         let title = format!("{}: {}", tr("Wire kit", "Комплект контактной сети"), e.def.name);
         egui::Window::new(icons::labelled(Icon::Tune, &title)).id(egui::Id::new("trolley kit window")).open(&mut open).default_size([620.0, 420.0]).resizable(true).show(ctx, |ui| {
-            ui.label(RichText::new(tr("Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map: the wire spline and the mast, frog and insulator objects. The kit is a .cfg file naming them; change it here, as text, or in any text editor.", "Ваши модели (сделанные в Blender или где угодно и положенные в папку контента), которыми сеть показывается на карте: сплайн провода и объекты опоры, стрелки и изолятора. Комплект — это файл .cfg, где они указаны; меняйте его здесь, как текст или в любом текстовом редакторе.")).small().color(pal().text_dim));
+            ui.label(RichText::new(tr("Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map: the wire spline and the mast, frog and insulator objects. The kit is a .cfg file naming them; change it here, as text, or in any text editor.", "Ваши модели (сделанные в Blender или где угодно и положенные в папку контента), которыми сеть показывается на карте: сплайн провода и объекты опоры, стрелки и изолятора. Комплект: это файл .cfg, где они указаны; меняйте его здесь, как текст или в любом текстовом редакторе.")).small().color(pal().text_dim));
             ui.horizontal(|ui| {
                 let mut as_text = e.text.is_some();
                 if ui.toggle_value(&mut as_text, icons::labelled(Icon::Description, tr("As text", "Как текст"))).changed() {
@@ -534,7 +534,7 @@ impl TrolleyWindow {
             } else {
                 egui::Grid::new("kit head").num_columns(2).spacing(Vec2::new(8.0, 6.0)).show(ui, |ui| {
                     kit_row(ui, tr("Name", "Название"), |ui| {
-                        ui.add_enabled(e.r.is_none(), egui::TextEdit::singleline(&mut e.def.name).desired_width(240.0)).on_disabled_hover_text(tr("The name is the kit's file: make a copy to rename it", "Название — это файл комплекта: чтобы переименовать, сделайте копию"));
+                        ui.add_enabled(e.r.is_none(), egui::TextEdit::singleline(&mut e.def.name).desired_width(240.0)).on_disabled_hover_text(tr("The name is the kit's file: make a copy to rename it", "Название: это файл комплекта: чтобы переименовать, сделайте копию"));
                     });
                     kit_row(ui, tr("For", "Для"), |ui| {
                         ui.radio_value(&mut e.scope, Scope::Map, tr("this map", "этой карты"));
@@ -710,7 +710,7 @@ fn switch_editor(ui: &mut egui::Ui, s: &mut trolley::Switch) {
                 }
             })
             .response
-            .on_hover_text(tr("Where it stands when the game reads the wire (at random: drawn once a run; straight in an online game)", "Положение, когда игра читает сеть (случайно: выбирается раз за запуск; в сетевой игре — прямо)"));
+            .on_hover_text(tr("Where it stands when the game reads the wire (at random: drawn once a run; straight in an online game)", "Положение, когда игра читает сеть (случайно: выбирается раз за запуск; в сетевой игре: прямо)"));
         });
         match s.mode {
             Mode::Power | Mode::Indicator => {

@@ -169,7 +169,7 @@ fn an_invisible_street_shares_its_tile_and_a_road_casts_the_shadow() {
     // (a road goes in the tile's shadowed mesh)
     assert_eq!(spline_batch(false, false, true), Some(false));
     // (`invis_street.sli`: one mesh with the tile's other editor-only splines, and that
-    // mesh is not the one the shadow pass draws — `Some(true)` is the editor batch)
+    // mesh is not the one the shadow pass draws, `Some(true)` is the editor batch)
     assert_eq!(spline_batch(true, false, true), Some(true));
     assert!(spline_batch(true, false, true).unwrap());
     // (picked: drawn on its own, so the tint can be its alone)

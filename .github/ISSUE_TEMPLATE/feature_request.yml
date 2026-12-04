@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Thanks for the idea! Write in English, one idea per issue, and check the
-        [roadmap](https://github.com/openOMSI-org/openMapper/blob/main/docs/ROADMAP.md) and the open issues first.
+        [roadmap](https://github.com/turbo-devv/openMapper/blob/main/docs/ROADMAP.md) and the open issues first.
 
   - type: textarea
     id: problem

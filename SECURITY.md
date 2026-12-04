@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please do not open a public issue for a security problem. Report it privately through GitHub
-instead: **[Report a vulnerability](https://github.com/openOMSI-org/openMapper/security/advisories/new)**
+instead: **[Report a vulnerability](https://github.com/turbo-devv/openMapper/security/advisories/new)**
 (the *Security* tab of the repository). Only the maintainers see it.
 
 Say what is affected, how to reproduce it and what an attacker could do with it. A small example (a

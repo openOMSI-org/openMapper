@@ -1123,7 +1123,7 @@ Sending your edits…	Wysyłanie Twoich zmian…
 In the session	W sesji
 Say something…	Napisz coś…
 Leave	Wyjdź
-Knife (K): a click on a road cuts it there, as often as you like; the pieces' lengths shown at the cursor, on whole grid steps with grid snapping on · right-click or Esc: off	Nóż (K): kliknięcie drogi przecina ją w tym miejscu, ile razy chcesz; długości odcinków widać przy kursorze, z przyciąganiem do siatki — w całych krokach siatki · prawy klik lub Esc: wyłącz
+Knife (K): a click on a road cuts it there, as often as you like; the pieces' lengths shown at the cursor, on whole grid steps with grid snapping on · right-click or Esc: off	Nóż (K): kliknięcie drogi przecina ją w tym miejscu, ile razy chcesz; długości odcinków widać przy kursorze, z przyciąganiem do siatki: w całych krokach siatki · prawy klik lub Esc: wyłącz
 The angle step: what snapping comes to and what R turns by	Krok kąta: do czego przyciąga i o ile obraca R
 Angle	Kąt
 Snap headings to the angle step	Przyciągaj kierunki do kroku kąta
@@ -2584,7 +2584,7 @@ Invert the wheel	Odwróć kółko
 Flying builds up speed the longer the keys are held	Lot nabiera prędkości, im dłużej trzymasz klawisze
 Reset the camera	Resetuj kamerę
 Surface	Powierzchnia
-A road drawn or a spline's end dragged onto a road lands on its edge (the ground just beside it counts, so an edge is easy to hold) and at the road's own height; over an object it lands on the object's own face (a kerb, a pavement, a bridge's deck, a platform - a ring marks the place).	Narysowana droga albo koniec splajnu przeciągnięty na drogę ląduje na jej krawędzi (ziemia tuż obok też się liczy, żeby krawędź łatwo było chwycić) i na wysokości tej drogi; nad obiektem ląduje na jego własnej powierzchni (krawężnik, chodnik, pomost mostu, peron — pierścień oznacza miejsce).
+A road drawn or a spline's end dragged onto a road lands on its edge (the ground just beside it counts, so an edge is easy to hold) and at the road's own height; over an object it lands on the object's own face (a kerb, a pavement, a bridge's deck, a platform - a ring marks the place).	Narysowana droga albo koniec splajnu przeciągnięty na drogę ląduje na jej krawędzi (ziemia tuż obok też się liczy, żeby krawędź łatwo było chwycić) i na wysokości tej drogi; nad obiektem ląduje na jego własnej powierzchni (krawężnik, chodnik, pomost mostu, peron: pierścień oznacza miejsce).
 The direction the road runs at this end, degrees. Dragging it rotates the end; the road joined there turns with it.	Kierunek, w którym droga biegnie na tym końcu, w stopniach. Przeciąganie obraca koniec; droga dołączona w tym miejscu obraca się razem z nim.
 Snap to road edges and surfaces	Przyciągaj do krawędzi dróg i powierzchni
 What is drawn beside a road starts on its edge; over an object it starts on the object's own face, at that height	To, co rysuje się obok drogi, zaczyna się na jej krawędzi; nad obiektem zaczyna się na jego własnej powierzchni, na tej wysokości
@@ -2638,7 +2638,7 @@ a file the object names is missing	brak pliku, który obiekt wymienia
 Another crossing file	Inny plik skrzyżowania
 Crossing paths of the picked object…	Ścieżki wybranego obiektu skrzyżowania…
 Crossing paths	Ścieżki skrzyżowania
-The paths of a crossing or junction object, its blocking and its traffic light program, edited in a copy of the object - the original is left as it is	Ścieżki obiektu skrzyżowania lub węzła, ich blokady i program sygnalizacji, edytowane w kopii obiektu — oryginał zostaje bez zmian
+The paths of a crossing or junction object, its blocking and its traffic light program, edited in a copy of the object - the original is left as it is	Ścieżki obiektu skrzyżowania lub węzła, ich blokady i program sygnalizacji, edytowane w kopii obiektu: oryginał zostaje bez zmian
 Footway	Chodnik
 Street	Jezdnia
 Against	Pod prąd

@@ -502,7 +502,7 @@ impl Editor {
                 let k = (s.length.ceil() as usize).max(1);
                 for i in 0..=k {
                     let q = c.point_at(s.length * i as f64 / k as f64);
-                    // (off the ground — bridge decks, stairs — nothing is done under it)
+                    // (off the ground (bridge decks, stairs), nothing is done under it)
                     if q.z - doc.ground(q.truncate()) > 1.5 {
                         continue;
                     }

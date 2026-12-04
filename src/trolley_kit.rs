@@ -128,7 +128,7 @@ impl KitDef {
         if self.wire.trim().is_empty() {
             out.push(tr("no wire spline: nothing of the wire is shown on the map", "нет сплайна провода: сам провод на карте не показывается").into());
         } else if roots.resolve(self.wire.trim()).is_file() && self.profile(roots).is_none() {
-            out.push(tr("the wire spline's profile is no pair of thin wires over 3 m: it is laid as it is, and openOMSI will not take it for the wire without trolley.txt", "профиль сплайна провода — не пара тонких проводов выше 3 м: он кладётся как есть, и openOMSI без trolley.txt не примет его за провод").into());
+            out.push(tr("the wire spline's profile is no pair of thin wires over 3 m: it is laid as it is, and openOMSI will not take it for the wire without trolley.txt", "профиль сплайна провода: не пара тонких проводов выше 3 м: он кладётся как есть, и openOMSI без trolley.txt не примет его за провод").into());
         }
         out
     }

@@ -321,7 +321,7 @@ fn modifier_ui(ui: &mut egui::Ui, id: usize, m: &mut Modifier, parts: &[String])
             });
             ui.horizontal(|ui| {
                 ui.label(RichText::new(tr("With the part", "С частью")).color(pal().text_dim));
-                egui::ComboBox::from_id_salt(("bool", id)).selected_text(if operand.is_empty() { "—" } else { operand.as_str() }).show_ui(ui, |ui| {
+                egui::ComboBox::from_id_salt(("bool", id)).selected_text(if operand.is_empty() { "-" } else { operand.as_str() }).show_ui(ui, |ui| {
                     for p in parts {
                         changed |= ui.selectable_value(operand, p.clone(), p).changed();
                     }
@@ -598,7 +598,7 @@ pub fn object_panel(ui: &mut egui::Ui, ed: &mut Editor, bake: &mut BakeChoice, a
             });
             ui.horizontal_wrapped(|ui| {
                 ui.label(RichText::new(tr("Texture", "Текстура")).color(pal().text_dim));
-                let tex = mat.texture.as_deref().unwrap_or("—");
+                let tex = mat.texture.as_deref().unwrap_or("-");
                 ui.add(egui::Label::new(tex.rsplit(['\\', '/']).next().unwrap_or(tex)).truncate()).on_hover_text(tex);
                 if ui.small_button(icons::labelled(Icon::Open, tr("Choose…", "Выбрать…"))).clicked() {
                     actions.push(Action::Mesh(MeshAction::PickTexture(i, TexSlot::Color)));
@@ -623,7 +623,7 @@ pub fn object_panel(ui: &mut egui::Ui, ed: &mut Editor, bake: &mut BakeChoice, a
             });
             ui.horizontal_wrapped(|ui| {
                 ui.label(RichText::new(tr("Glows", "Свечение")).color(pal().text_dim));
-                join(ui.color_edit_button_rgb(&mut mat.emissive).on_hover_text(tr("Light of its own: black for none", "Собственный свет: чёрный — без свечения")));
+                join(ui.color_edit_button_rgb(&mut mat.emissive).on_hover_text(tr("Light of its own: black for none", "Собственный свет: чёрный: без свечения")));
                 ui.label(RichText::new(tr("Shine", "Блеск")).color(pal().text_dim));
                 join(ui.add(egui::DragValue::new(&mut mat.power).speed(0.5).range(1.0..=200.0)));
             });
@@ -944,7 +944,7 @@ pub fn many_panel(ui: &mut egui::Ui, keep: &mut bool, objects: usize, splines: u
         return;
     }
     heading(ui, tr("As meshes", "Как меши"));
-    if ui.button(icons::labelled(Icon::Merge, tr("Join into one object (Ctrl+J)", "Объединить в один объект (Ctrl+J)"))).on_hover_text(tr("All their parts in the one shown in the properties, the others gone", "Все их части — в объекте из свойств, остальные удаляются")).clicked() {
+    if ui.button(icons::labelled(Icon::Merge, tr("Join into one object (Ctrl+J)", "Объединить в один объект (Ctrl+J)"))).on_hover_text(tr("All their parts in the one shown in the properties, the others gone", "Все их части: в объекте из свойств, остальные удаляются")).clicked() {
         actions.push(Action::Mesh(MeshAction::Join));
     }
     ui.label(RichText::new(tr("Solid modelling (CSG): the object shown in the properties with the others", "Твердотельное моделирование (CSG): объект из свойств с остальными")).small().color(pal().text_dim));
@@ -1028,7 +1028,7 @@ pub fn edit_panel(ui: &mut egui::Ui, ed: &mut Editor, uv_open: &mut bool, pics: 
             m.sel = edit::select_less(m.mesh(), &m.sel);
         }
     });
-    ui.label(RichText::new(tr("Click, Shift + click to add, drag on nothing for a box, a second click or Alt + click for a loop", "Клик, Shift + клик — добавить, протяжка по пустому — рамка, второй клик или Alt + клик — петля")).small().color(pal().text_dim));
+    ui.label(RichText::new(tr("Click, Shift + click to add, drag on nothing for a box, a second click or Alt + click for a loop", "Клик, Shift + клик: добавить, протяжка по пустому: рамка, второй клик или Alt + клик: петля")).small().color(pal().text_dim));
     });
 
     egui::CollapsingHeader::new(icons::heading(Icon::Edit, tr("Change", "Изменить"))).id_salt("tab change").default_open(true).show(ui, |ui| {

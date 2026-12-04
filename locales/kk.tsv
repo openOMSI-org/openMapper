@@ -157,7 +157,7 @@ An object or road names a picture that cannot be found. It will look white or bl
 Two road ends lie on one another but are not joined. Traffic still finds its way (the game joins lanes by their ends), but rows of lamps and posts and the road's texture do not run on across, and the editor does not treat them as one road. "Join" links them.	Екі жол ұшы бір-біріне түсіп тұр, бірақ жалғанбаған. Көлік бәрібір жүре алады (ойын жолақтарды ұштары бойынша жалғайды), бірақ шамдар мен бағандар қатарлары және жол текстурасы арғы жаққа жалғаспайды, ал редактор оларды бір жол деп санамайды. «Қосу» оларды байланыстырады.
 A spline says it goes on into another one that no longer exists. "Fix" forgets that link.	Сплайн енді жоқ басқа сплайнға жалғасады деп көрсетеді. «Түзету» бұл сілтемені ұмыттырады.
 A bus stop belongs to the lane it stands beside (within about 25 m). This one has none near, so buses cannot stop at it. Move it next to the road, or "Fix" puts it at the kerb of the nearest lane (within 80 m).	Аялдама қасында тұрған жолаққа (шамамен 25 м-ге дейін) тиесілі. Мұның қасында жолақ жоқ, сондықтан автобус тоқтай алмайды. Оны жолға жақындатыңыз немесе «Түзету» оны ең жақын жолақтың жиегіне қояды (80 м-ге дейін).
-A start point is where the bus appears. This one is away from any lane: fine in a depot yard, otherwise the bus starts off the road.	Старт нүктесі — автобус пайда болатын жер. Бұл ешбір жолақтан алыс: депо ауласында бұл қалыпты, әйтпесе автобус жолдан тыс басталады.
+A start point is where the bus appears. This one is away from any lane: fine in a depot yard, otherwise the bus starts off the road.	Старт нүктесі: автобус пайда болатын жер. Бұл ешбір жолақтан алыс: депо ауласында бұл қалыпты, әйтпесе автобус жолдан тыс басталады.
 A start point refers to an object that was deleted. "Fix" removes the start point.	Старт нүктесі жойылған нысанға сілтейді. «Түзету» старт нүктесін жояды.
 There is nowhere for the bus to appear. Place a start point (Game logic > Start points) on a road, or "Fix" puts one on a lane some 40 m before a bus stop.	Автобус пайда болатын жер жоқ. Жолға старт нүктесін қойыңыз (Ойын логикасы > Старт нүктелері) немесе «Түзету» оны аялдамаға дейін шамамен 40 м жердегі жолаққа қояды.
 Two things on the map share one IDCode: links, timetables and start points may pick the wrong one.	Картадағы екі нәрсе бір IDCode-ты бөліседі: байланыстар, кестелер және старт нүктелері дұрыс емесін таңдауы мүмкін.
@@ -499,7 +499,7 @@ Start point: where the bus appears in openOMSI	Старт нүктесі: openOM
 Bus stop: name it in the panel on the right	Аялдама: атын оң жақ панельде беріңіз
 openOMSI stopped with an error	openOMSI қатемен тоқтады
 Check in openOMSI	openOMSI-де тексеру
-The saved map run by the game itself, unseen, with its own checks; the picture is the game's, from your view	Сақталған картаны ойынның өзі терезесіз, өз тексерулерімен іске қосады; сурет — ойынның, сіздің көрінісіңізден
+The saved map run by the game itself, unseen, with its own checks; the picture is the game's, from your view	Сақталған картаны ойынның өзі терезесіз, өз тексерулерімен іске қосады; сурет: ойынның, сіздің көрінісіңізден
 Every tile (slower on a big map)	Барлық тайлдар (үлкен картада баяуырақ)
 Run again	Қайта іске қосу
 openOMSI is loading the map…	openOMSI картаны жүктеп жатыр…
@@ -532,9 +532,9 @@ Import…	Импорттау…
 over	үстінде
 a pixel	бір пиксель
 Black adds	Қара қосады
-Black is	Қара — бұл
+Black is	Қара: бұл
 White adds	Ақ қосады
-White is	Ақ — бұл
+White is	Ақ: бұл
 Smoothing	Тегістеу
 Replace the ground	Жерді ауыстыру
 Add to it	Оған қосу
@@ -873,7 +873,7 @@ Ratio	Қатынас
 Stop name	Аялдама атауы
 This tree	Бұл ағаш
 Texts	Мәтіндер
-Shown on the object (@ starts a new line)	Нысанда көрінеді (@ — жаңа жол)
+Shown on the object (@ starts a new line)	Нысанда көрінеді (@: жаңа жол)
 Model	Модель
 Triangles	Үшбұрыштар
 Parts	Бөліктер
@@ -883,7 +883,7 @@ colour only	тек түс
 opaque	мөлдір емес
 cut out	қиылған
 blended	жартылай мөлдір
-How the texture's transparency is used: cut out for leaves and fences, blended for glass	Текстура мөлдірлігі қалай қолданылады: қиылған — жапырақтар мен қоршаулар, жартылай мөлдір — әйнек
+How the texture's transparency is used: cut out for leaves and fences, blended for glass	Текстура мөлдірлігі қалай қолданылады: қиылған: жапырақтар мен қоршаулар, жартылай мөлдір: әйнек
 Textures	Текстуралар
 Normal, roughness, metal and shadow maps made from the road type's textures	Жол түрінің текстураларынан жасалған нормаль, кедір-бұдыр, металл және көлеңке карталары
 Length	Ұзындығы
@@ -895,7 +895,7 @@ start	басы
 end	соңы
 Mirrored	Айна
 Skew	Қиғаш
-The start cut on a slant: 1 is 45° (two fences meeting at a corner: 1 and -1)	Басындағы қиғаш кесік: 1 — 45° (бұрыштағы екі қоршау: 1 және -1)
+The start cut on a slant: 1 is 45° (two fences meeting at a corner: 1 and -1)	Басындағы қиғаш кесік: 1: 45° (бұрыштағы екі қоршау: 1 және -1)
 The end cut on a slant	Соңындағы қиғаш кесік
 Ground	Жер
 as it is	сол күйінде
@@ -925,7 +925,7 @@ None yet: openOMSI shows it where maps are chosen.	Әзірге жоқ: openOMSI
 Import your thumbnail	Өз нобайыңызды импорттау
 Choose a picture: it is cut to 370 × 280 and becomes the map's picture (picture.jpg).	Суретті таңдаңыз: ол 370 × 280 өлшеміне кесіліп, картаның суреті болады (picture.jpg).
 Open the map with this view	Картаны осы көріністен ашу
-The camera as it is now is where the map opens (here and in OMSI 2's editor).	Қазіргі камера — картаның ашылатын көрінісі (мұнда және OMSI 2 редакторында).
+The camera as it is now is where the map opens (here and in OMSI 2's editor).	Қазіргі камера: картаның ашылатын көрінісі (мұнда және OMSI 2 редакторында).
 Saved to	Сақталатын жері:
 Edit map	Картаны өңдеу
 Change the layer's texture	Қабат текстурасын ауыстыру
@@ -1008,7 +1008,7 @@ Last Sunday of March to last Sunday of October, replacing what is set for these 
 None	Жоқ
 Year	Жыл
 entries	жазба
-Public holidays run Sunday's timetable; school holidays the holiday one.	Мереке күндері жексенбілік кесте жүреді; мектеп демалысында — демалыс кестесі.
+Public holidays run Sunday's timetable; school holidays the holiday one.	Мереке күндері жексенбілік кесте жүреді; мектеп демалысында: демалыс кестесі.
 Public holidays	Мереке күндері
 Add a holiday	Мереке қосу
 Holiday	Мереке
@@ -1073,7 +1073,7 @@ Its own lines, trips and tours in the Lines window; Done writes only what differ
 The Traffic window shows its AI lists (the map's with its own added): vehicles and type groups added there, and a depot's own depot file, are the scenario's from its day.	Трафик терезесі оның ЖИ тізімдерін көрсетеді (картаныкі, өзі қосылған): ондағы қосылған көліктер мен түр топтары және депоның өз депо файлы оның күнінен бастап сценарийдікі.
 Done with its AI lists	ЖИ тізімдері дайын
 Edit its AI lists	Оның ЖИ тізімдерін өңдеу
-Vehicles it adds to the groups and depots (OMSI's ailists_#upd.cfg); taking one away is the map's own business	Топтар мен деполарға қосатын көліктері (OMSI ailists_#upd.cfg); көлікті алу — картаның өз ісі
+Vehicles it adds to the groups and depots (OMSI's ailists_#upd.cfg); taking one away is the map's own business	Топтар мен деполарға қосатын көліктері (OMSI ailists_#upd.cfg); көлікті алу: картаның өз ісі
 Write the scenario	Сценарийді жазу
 Close	Жабу
 The map has no chrono scenarios.	Картада хроно-сценарийлер жоқ.
@@ -1123,7 +1123,7 @@ Sending your edits…	Өзгерістеріңіз жіберілуде…
 In the session	Сеанста
 Say something…	Бірдеңе жазу…
 Leave	Шығу
-Knife (K): a click on a road cuts it there, as often as you like; the pieces' lengths shown at the cursor, on whole grid steps with grid snapping on · right-click or Esc: off	Пышақ (K): жолды басу оны сол жерден кеседі, қанша рет болса да; бөлік ұзындықтары курсор жанында көрінеді, тор бекітуі қосулы болса — тордың тұтас қадамдарымен · оң жақпен басу немесе Esc: өшіру
+Knife (K): a click on a road cuts it there, as often as you like; the pieces' lengths shown at the cursor, on whole grid steps with grid snapping on · right-click or Esc: off	Пышақ (K): жолды басу оны сол жерден кеседі, қанша рет болса да; бөлік ұзындықтары курсор жанында көрінеді, тор бекітуі қосулы болса: тордың тұтас қадамдарымен · оң жақпен басу немесе Esc: өшіру
 The angle step: what snapping comes to and what R turns by	Бұрыш қадамы: бағыт неге бекітіледі және R неше градусқа бұрады
 Angle	Бұрыш
 Snap headings to the angle step	Бағытты бұрыш қадамына бекіту
@@ -1196,7 +1196,7 @@ A second track or the other carriageway: the selected splines copied alongside, 
 To the left	Солға
 To the right	Оңға
 Left and right of the way the road runs (its arrows with AI lanes shown)	Жолдың жүру бағытынан солға және оңға (ЖИ жолақтары көрсетілгенде оның көрсеткілері)
-For trams and electric trains: a wire spline laid on the selected track, piece for piece and linked (its height is the wire spline's own); the masts go in with Objects along the road	Трамвайлар мен электр пойыздары үшін: таңдалған жолдың үстіне сым сплайны, бөлікпен бөлік және байланыстармен (биіктігі — сым сплайнының өз биіктігі); діңгектер «Жол бойындағы нысандармен» қойылады
+For trams and electric trains: a wire spline laid on the selected track, piece for piece and linked (its height is the wire spline's own); the masts go in with Objects along the road	Трамвайлар мен электр пойыздары үшін: таңдалған жолдың үстіне сым сплайны, бөлікпен бөлік және байланыстармен (биіктігі: сым сплайнының өз биіктігі); діңгектер «Жол бойындағы нысандармен» қойылады
 No wire spline installed (one whose name says Fahrdraht, Oberleitung or wire)	Сым сплайны орнатылмаған (атында Fahrdraht, Oberleitung немесе wire бар)
 Lay it	Төсеу
 Wire pieces laid:	Төселген сым бөліктері:
@@ -1212,7 +1212,7 @@ A gravel verge, dirt by a track, grass along a path: the brush of the Paint tool
 Beside	Бүйірінде
 Lean with the road	Жолмен бірге еңкею
 Each object leans with the road's gradient and banking (bays and arrows on the road); off, it stands upright	Әрбір нысан жолдың еңісі мен виражына қарай еңкейеді (қалталар мен көрсеткілер); өшірулі болса, тік тұрады
-A text the row's objects show (@ starts a new line)	Қатар нысандары көрсететін мәтін (@ — жаңа жол)
+A text the row's objects show (@ starts a new line)	Қатар нысандары көрсететін мәтін (@: жаңа жол)
 Object:	Нысан:
 Pick an object (a lamp, a tree, a bollard) in the Objects tool's catalogue	«Нысандар» құралының каталогынан нысанды (шам, ағаш, бағана) таңдаңыз
 Right of the road's direction; negative: left	Жол бағытының оң жағы; теріс: сол жақ
@@ -1231,13 +1231,13 @@ Traffic lights	Бағдаршамдар
 Lights need three roads or more	Бағдаршамдарға кемінде үш жол керек
 Main road green	Негізгі жолға жасыл
 Side roads green	Қосымша жолдарға жасыл
-The main road is the pair of roads most in line; red-yellow 2 s, yellow 3 s, 2 s all red between	Негізгі жол — бір сызыққа ең жақын екі жол; қызыл-сары 2 с, сары 3 с, фазалар арасында 2 с бәріне қызыл
+The main road is the pair of roads most in line; red-yellow 2 s, yellow 3 s, 2 s all red between	Негізгі жол: бір сызыққа ең жақын екі жол; қызыл-сары 2 с, сары 3 с, фазалар арасында 2 с бәріне қызыл
 Zebra crossings	Жаяу жүргіншілер өткелдері
 Road	Жол
 Build it again	Қайта салу
 Makes the plate, its kerbs and lanes again for the roads as they are now	Алаңды, оның жиектері мен жолақтарын жолдарға қазіргі күйінде қайта жасайды
 Linked objects	Байланысқан нысандар
-An object can take its state from another ([varparent]): a signal head shows a light of its crossing's program, a stop's display its stop.	Нысан күйін басқасынан алуы мүмкін ([varparent]): бағдаршам басы өз қиылысы бағдарламасының жарығын көрсетеді, аялдама табло — өз аялдамасын.
+An object can take its state from another ([varparent]): a signal head shows a light of its crossing's program, a stop's display its stop.	Нысан күйін басқасынан алуы мүмкін ([varparent]): бағдаршам басы өз қиылысы бағдарламасының жарығын көрсетеді, аялдама табло: өз аялдамасын.
 Takes its state from	Күйін мұнан алады
 Select it: IDCode	Оны таңдау: IDCode
 Takes its state from an object that is gone: IDCode	Күйін жоғалған нысаннан алады: IDCode
@@ -1299,7 +1299,7 @@ Satellite and terrain	Спутник және жер бедері
 Find a place: a town, a street, an address… (Enter)	Орынды табу: қала, көше, мекенжай… (Enter)
 Searching…	Іздеу…
 Search © OpenStreetMap contributors	Іздеу © OpenStreetMap contributors
-This map has world coordinates ([worldcoordinates]): it lies on the Earth by itself, its tiles are Web Mercator tiles.	Бұл картада әлемдік координаттар бар ([worldcoordinates]): ол Жерде өзі жатыр, оның тайлдары — Web Mercator тайлдары.
+This map has world coordinates ([worldcoordinates]): it lies on the Earth by itself, its tiles are Web Mercator tiles.	Бұл картада әлемдік координаттар бар ([worldcoordinates]): ол Жерде өзі жатыр, оның тайлдары: Web Mercator тайлдары.
 Click on the map where the orange tile goes…	Қызғылт сары тайл қойылатын жерді картадан басыңыз…
 Place the map here	Картаны осында орналастыру
 Then click on the map: the middle of the orange tile goes there	Сосын картаны басыңыз: қызғылт сары тайлдың ортасы сонда қойылады
@@ -1354,7 +1354,7 @@ Finest zoom	Ең жақын масштаб
 Kind	Түрі
 XYZ / WMTS tiles	XYZ / WMTS тайлдары
 Terrarium heights	Terrarium биіктіктері
-{z} {x} {y} are filled in; a WMS gets {bbox} (EPSG:3857) and {width} {height}; {key} is your key.	{z} {x} {y} толтырылады; WMS {bbox} (EPSG:3857) және {width} {height} алады; {key} — сіздің кілтіңіз.
+{z} {x} {y} are filled in; a WMS gets {bbox} (EPSG:3857) and {width} {height}; {key} is your key.	{z} {x} {y} толтырылады; WMS {bbox} (EPSG:3857) және {width} {height} алады; {key}: сіздің кілтіңіз.
 Add	Қосу
 Own pictures	Өз суреттері
 A scan, a screenshot, an old plan: laid on tiles and lined up by eye. No place on the Earth needed.	Скан, скриншот, ескі жоспар: тайлдарға салынып, көзбен тураланады. Жерге орналастыру қажет емес.
@@ -1478,7 +1478,7 @@ real rail (trams and trains follow their tracks' switches)	нақты рельс
 Helper	Көмекші
 dynamic helper active (the original editor's map option, kept as it is)	динамикалық көмекші қосулы (түпнұсқа редактордың карта параметрі, сол күйінде)
 Seasons	Жыл мезгілдері
-Summer where none is set. The days count from 1 January.	Ештеңе берілмеген жерде — жаз. Күндер 1 қаңтардан саналады.
+Summer where none is set. The days count from 1 January.	Ештеңе берілмеген жерде: жаз. Күндер 1 қаңтардан саналады.
 Add a season	Жыл мезгілін қосу
 A season ends before it starts	Жыл мезгілі басталмай жатып аяқталады
 Nothing selected	Ештеңе таңдалмаған
@@ -1597,7 +1597,7 @@ Opaque	Жоқ
 Cut out	Қию
 Blended	Араластыру
 Glows	Жарқырау
-Light of its own: black for none	Өз жарығы: қара — жарықсыз
+Light of its own: black for none	Өз жарығы: қара: жарықсыз
 Shine	Жылтыр
 Normal map	Нормаль картасы
 ORM map	ORM
@@ -1672,7 +1672,7 @@ Invert (Ctrl+I)	Инверсия (Ctrl+I)
 Linked (Ctrl+L)	Байланысқаны (Ctrl+L)
 More	Көбірек
 Less	Азырақ
-Click, Shift + click to add, drag on nothing for a box, a second click or Alt + click for a loop	Басу, Shift + басу — қосу, бос жерде сүйреу — жақтау, екінші басу немесе Alt + басу — ілмек
+Click, Shift + click to add, drag on nothing for a box, a second click or Alt + click for a loop	Басу, Shift + басу: қосу, бос жерде сүйреу: жақтау, екінші басу немесе Alt + басу: ілмек
 Change	Өзгерту
 Extrude (E)	Экструзия (E)
 Inset (I)	Ішке кіргізу (I)
@@ -1795,12 +1795,12 @@ Downloading…	Жүктелуде…
 no type chosen	түр таңдалмаған
 Use the chosen	Таңдалғанды алу
 One-way roads	Бір жақты жолдар
-Each carriageway of a dual road and one-way streets: with a one-way road type they lie side by side as they should; with none chosen they get their kind's	Бөлгіш жолағы бар жолдың әр жарты бөлігі және бір жақты көшелер: бір жақты түрмен олар қатар жатады, қалай болу керек; таңдалмаса — өз түрінің түрін алады
+Each carriageway of a dual road and one-way streets: with a one-way road type they lie side by side as they should; with none chosen they get their kind's	Бөлгіш жолағы бар жолдың әр жарты бөлігі және бір жақты көшелер: бір жақты түрмен олар қатар жатады, қалай болу керек; таңдалмаса: өз түрінің түрін алады
 as their kind	өз түріндей
 no stop object	аялдама нысаны жоқ
 The stop chosen in Game logic > Bus stops	«Ойын логикасы > Аялдамалар» бөлімінде таңдалған аялдама
 Bus lines	Автобус желілері
-Each bus route through two or more of the map's stops a trip of its line, the way found along the roads; a tour from 06:00 to 22:00 for each new line	Картаның екі немесе одан көп аялдамасы арқылы өтетін әр маршрут — өз желісінің рейсі, жол жолдар бойымен өзі табылады; әр жаңа желіге 06:00-ден 22:00-ге дейінгі шығу
+Each bus route through two or more of the map's stops a trip of its line, the way found along the roads; a tour from 06:00 to 22:00 for each new line	Картаның екі немесе одан көп аялдамасы арқылы өтетін әр маршрут: өз желісінің рейсі, жол жолдар бойымен өзі табылады; әр жаңа желіге 06:00-ден 22:00-ге дейінгі шығу
 Trees and woods	Ағаштар мен ормандар
 Single trees, rows of them and woods, planted with the plant mix (Objects tool > Plant brush) or the tree chosen; none on a road	Жеке ағаштар, олардың қатарлары және ормандар, өсімдік қоспасымен («Нысандар» құралы > Өсімдік қылқаламы) немесе таңдалған ағашпен отырғызылады; жолдарға емес
 no plants chosen	өсімдіктер таңдалмаған
@@ -1918,7 +1918,7 @@ Kerb	Жиек
 Roadway texture	Жүріс бөлігінің текстурасы
 Footway texture	Жаяу жол текстурасы
 Own…	Өзіндік…
-The roadway texture is laid once across all its lanes (as OMSI 2's lane textures are painted: pick one with as many lanes); the footway texture's right end is the kerb.	Жүріс бөлігінің текстурасы барлық жолақтар бойымен бір рет салынады (OMSI 2 жолақ текстуралары қалай боялған болса: жолақ саны бірдей біреуін алыңыз); жаяу жол текстурасының оң жақ шеті — жиек.
+The roadway texture is laid once across all its lanes (as OMSI 2's lane textures are painted: pick one with as many lanes); the footway texture's right end is the kerb.	Жүріс бөлігінің текстурасы барлық жолақтар бойымен бір рет салынады (OMSI 2 жолақ текстуралары қалай боялған болса: жолақ саны бірдей біреуін алыңыз); жаяу жол текстурасының оң жақ шеті: жиек.
 not on the map	картада жоқ
 Signal routes	Сигнал маршруттары
 Each railway signal clears when a train wants the track pieces of its route and none stands on them.	Әр теміржол сигналы пойызға маршруттың жол бөліктері керек болғанда және онда ешкім тұрмағанда ашылады.
@@ -1937,7 +1937,7 @@ Speed limit	Шектеу
 OMSI's route kind (the stock maps have 0 and 1)	OMSI маршрут түрі (стандартты карталарда 0 және 1)
 Track pieces	Жол бөліктері
 Take the selected track	Таңдалған жолдарды алу
-Every rail path of the selected tracks and switches (double-click a track: all of it); replaces the pieces	Таңдалған рельстер мен бұрмалағыштардың барлық рельс жолдары (жолды екі рет басу — түгел); бөліктерді ауыстырады
+Every rail path of the selected tracks and switches (double-click a track: all of it); replaces the pieces	Таңдалған рельстер мен бұрмалағыштардың барлық рельс жолдары (жолды екі рет басу: түгел); бөліктерді ауыстырады
 Select the signal and its pieces in the view	Сигнал мен оның бөліктерін көріністе таңдау
 Delete the route	Маршрутты жою
 Lines and timetable	Желілер және кесте
@@ -1955,8 +1955,8 @@ Delete the line and its trips	Желі мен оның рейстерін жою
 Players can drive it	Ойыншы оны жүргізе алады
 Trips	Рейстер
 Tours and times	Шығулар және уақыт
-A tour is one bus's day: the trips it drives, one after the other, and when each leaves.	Шығу — бір автобустың күні: ол бірінен соң бірін жүретін рейстер және әрқайсысының жөнелу уақыты.
-A trip is one way along the line: its stops in order. Most lines have two, there and back.	Рейс — желі бойымен бір сапар: аялдамалары ретімен. Көбіне екеу болады: барып-келу.
+A tour is one bus's day: the trips it drives, one after the other, and when each leaves.	Шығу: бір автобустың күні: ол бірінен соң бірін жүретін рейстер және әрқайсысының жөнелу уақыты.
+A trip is one way along the line: its stops in order. Most lines have two, there and back.	Рейс: желі бойымен бір сапар: аялдамалары ретімен. Көбіне екеу болады: барып-келу.
 New trip	Жаңа рейс
 Make the way back	Кері рейс жасау
 A new trip with the same stops the other way round	Сол аялдамалары бар, кері бағыттағы жаңа рейс
@@ -2098,7 +2098,7 @@ Stretched to fill the picture	Бүкіл суретке созу
 Pack islands	Аралдарды жинау
 Average island scale	Аралдар масштабын теңестіру
 Seams from islands	Аралдардан тігістер
-Click: a face (Shift adds) · drag: move the selected · wheel: zoom · right button: pan	Басу: жақ (Shift — қосу) · сүйреу: таңдалғанды жылжыту · дөңгелек: масштаб · оң батырма: жылжыту
+Click: a face (Shift adds) · drag: move the selected · wheel: zoom · right button: pan	Басу: жақ (Shift: қосу) · сүйреу: таңдалғанды жылжыту · дөңгелек: масштаб · оң батырма: жылжыту
 Could not keep the views	Көріністерді сақтау мүмкін болмады
 Saved views	Сақталған көріністер
 Places of the map to come back to: Ctrl+1…9 goes to the first nine, Ctrl+Shift+1…9 keeps the view there	Қайта оралатын карта орындары: Ctrl+1…9 алғашқы тоғызына апарады, Ctrl+Shift+1…9 көріністі сонда сақтайды
@@ -2281,7 +2281,7 @@ mark the arms (where roads come in): at least two	кіреберістерді (
 the spline cannot be read	сплайнды оқу мүмкін емес
 Draw some pieces first	Алдымен бөлшектерді сызыңыз
 Complex junction	Күрделі қиылыс
-Complex junction put on the map: its pieces are ordinary splines	Күрделі қиылыс картаға қойылды: оның бөлшектері — қарапайым сплайндар
+Complex junction put on the map: its pieces are ordinary splines	Күрделі қиылыс картаға қойылды: оның бөлшектері: қарапайым сплайндар
 Pick the road type of the pocket first	Алдымен қалтаның жол түрін таңдаңыз
 The pocket's road type could not be read	Қалтаның жол түрін оқу мүмкін болмады
 Press on a road	Жолды басыңыз
@@ -2321,7 +2321,7 @@ Click a piece or an arm to pick it, drag it to move it	Таңдау үшін б�
 Click the start of the piece, then its end	Бөлшектің басын, содан соң соңын нұқыңыз
 Click the start, a point the arc passes, then the end	Басын, доға өтетін нүктені, содан соң соңын нұқыңыз
 Click where a road comes in, then a point out along the road	Жол кіретін жерді, содан соң жол бойымен сыртқа қарай нүктені нұқыңыз
-Wheel zooms, right or middle drag pans, Esc cancels	Дөңгелек — масштаб, оң немесе орта батырмамен сүйреу — жылжыту, Esc — болдырмау
+Wheel zooms, right or middle drag pans, Esc cancels	Дөңгелек: масштаб, оң немесе орта батырмамен сүйреу: жылжыту, Esc: болдырмау
 Pick a spline type on the left first	Алдымен сол жақтан сплайн түрін таңдаңыз
 Too short: the points are too close	Тым қысқа: нүктелер тым жақын
 arms	кіреберіс
@@ -2459,7 +2459,7 @@ Dashed	Үзік
 Double	Қос
 Solid and dashed	Тұтас және үзік
 Crossing (bars)	Өткел (зебра)
-A line's width (each line of a double one); a crossing's reach along the road	Сызық ені (қоста — әрқайсысы); өткелдің жол бойындағы тереңдігі
+A line's width (each line of a double one); a crossing's reach along the road	Сызық ені (қоста: әрқайсысы); өткелдің жол бойындағы тереңдігі
 Bar	Жолақ
 Dash	Штрих
 Gap	Үзіліс
@@ -2478,7 +2478,7 @@ Dash length	Үзік ұзындығы
 Gap between dashes	Үзіктер арасындағы бос орын
 Pointing back	Артқа қараған
 Snap to 5 cm	5 см-ге тіркеу
-Drag to draw. The picture is the roadway as the texture lies on it, up is the way of the road; it repeats along, so what leaves at the top comes in at the bottom.	Сызу үшін сүйреңіз. Сурет — текстура төселген жолдың өзі, жоғары жағы — жол бағыты; ол бойына қайталанады, сондықтан жоғарыдан шыққан нәрсе төменнен кіреді.
+Drag to draw. The picture is the roadway as the texture lies on it, up is the way of the road; it repeats along, so what leaves at the top comes in at the bottom.	Сызу үшін сүйреңіз. Сурет: текстура төселген жолдың өзі, жоғары жағы: жол бағыты; ол бойына қайталанады, сондықтан жоғарыдан шыққан нәрсе төменнен кіреді.
 Pick a roadway texture first	Алдымен жүру бөлігінің текстурасын таңдаңыз
 Display	Көрсетілім
 X-ray (Alt+Z): see and pick through the mesh	Рентген (Alt+Z): меш арқылы көру және таңдау
@@ -2496,7 +2496,7 @@ Add a line	Сызық қосу
 Draw by hand…	Қолмен салу…
 A drawing board with a pen, lines, arrows and an eraser: what you draw goes onto the roadway	Қаламы, сызықтары, көрсеткілері және өшіргіші бар сызу тақтасы: салғаныңыз жүру бөлігіне түседі
 a drawing is on the road	сурет жолда тұр
-Across the roadway from its middle (right of the road's way is plus)	Жолды көлденеңінен ортасынан бастап (жол бағытының оң жағы — плюс)
+Across the roadway from its middle (right of the road's way is plus)	Жолды көлденеңінен ортасынан бастап (жол бағытының оң жағы: плюс)
 Double solid	Қос тұтас
 The line's width	Сызық ені
 Delete object along a road	Жол бойымен нысанды жою
@@ -2584,7 +2584,7 @@ Invert the wheel	Дөңгелекті кері бұру
 Flying builds up speed the longer the keys are held	Пернелер ұзағырақ басылған сайын ұшу жылдамдығы артады
 Reset the camera	Камераны тастау
 Surface	Бет
-A road drawn or a spline's end dragged onto a road lands on its edge (the ground just beside it counts, so an edge is easy to hold) and at the road's own height; over an object it lands on the object's own face (a kerb, a pavement, a bridge's deck, a platform - a ring marks the place).	Сызлған жол немесе жолға сүйреген сплайн ұшы оның жиегіне түседі (жанындағы жер де есептеледі, жиекті ұстау оңай болсын) және сол жолдың биіктігіне; нысанның үстінде нысанның өз бетіне түседі (жиек тас, жаяу жол, көпір төсемі, платформа — орынды сақина белгілейді).
+A road drawn or a spline's end dragged onto a road lands on its edge (the ground just beside it counts, so an edge is easy to hold) and at the road's own height; over an object it lands on the object's own face (a kerb, a pavement, a bridge's deck, a platform - a ring marks the place).	Сызлған жол немесе жолға сүйреген сплайн ұшы оның жиегіне түседі (жанындағы жер де есептеледі, жиекті ұстау оңай болсын) және сол жолдың биіктігіне; нысанның үстінде нысанның өз бетіне түседі (жиек тас, жаяу жол, көпір төсемі, платформа: орынды сақина белгілейді).
 The direction the road runs at this end, degrees. Dragging it rotates the end; the road joined there turns with it.	Осы ұшта жолдың бағыты, градуспен. Сүйреу ұшты бұрады; сонда жалғанған жол бірге бұрылады.
 Snap to road edges and surfaces	Жол жиегі мен беттерге жабыстыру
 What is drawn beside a road starts on its edge; over an object it starts on the object's own face, at that height	Жолдың жанында салынғаны оның жиегінен басталады; нысанның үстінде нысанның өз бетінен, сол биіктіктен басталады
@@ -2597,7 +2597,7 @@ Click the spline it should stand on. It follows that road and keeps its IDCode	�
 That is the one	Міне, осы
 Along a spline	Сплайн бойымен
 Click a spline: the ground under it, as wide as the brush either side, is brought to the spline's height, and the pieces joined to it come with it	Сплайнды басыңыз: астындағы жер, қылқалам енімен екі жаққа, сплайн биіктігіне келтіріледі, жалғасқан бөліктері де бірге
-The brush size is how far either side of the spline the ground is brought to its height.	Қылқалам өлшемі — сплайнның екі жағында жер оның биіктігіне қаншалықты алыс келтірілетіні.
+The brush size is how far either side of the spline the ground is brought to its height.	Қылқалам өлшемі: сплайнның екі жағында жер оның биіктігіне қаншалықты алыс келтірілетіні.
 Align the selected splines	Таңдалған сплайндарға келтіру
 Select splines first	Алдымен сплайндарды таңдаңыз
 No spline under the cursor	Курсор астында сплайн жоқ
@@ -2638,7 +2638,7 @@ a file the object names is missing	нысан атаған файл жоқ
 Another crossing file	Басқа айқас файлы
 Crossing paths of the picked object…	Таңдалған айқас нысанының жолдары…
 Crossing paths	Айқас жолдары
-The paths of a crossing or junction object, its blocking and its traffic light program, edited in a copy of the object - the original is left as it is	Айқас немесе түйін нысанының жолдары, олардың бөгеулері және бағдаршам бағдарламасы нысанның көшірмесінде өңделеді — түпнұсқа сол күйінде қалады
+The paths of a crossing or junction object, its blocking and its traffic light program, edited in a copy of the object - the original is left as it is	Айқас немесе түйін нысанының жолдары, олардың бөгеулері және бағдаршам бағдарламасы нысанның көшірмесінде өңделеді: түпнұсқа сол күйінде қалады
 Footway	Жаяу жүргінші жолы
 Street	Жүріс бөлігі
 Against	Бағытына қарсы
@@ -2657,14 +2657,14 @@ in its own file (a copy is made on saving)	өз файлында (сақтаға
 Paths	Жолдар
 Add a path	Жол қосу
 Remove this path	Осы жолды жою
-0 is a straight line, above 0 turns right, below 0 left	0 — түзу, 0-ден жоғары — оңға, 0-ден төмен — солға
+0 is a straight line, above 0 turns right, below 0 left	0: түзу, 0-ден жоғары: оңға, 0-ден төмен: солға
 Direction	Қозғалыс бағыты
 Turn signal	Бұрылыс көрсеткіші
 Keeps the junction clear	Айқасты бос ұстайды
 A vehicle waiting on this path holds the crossing empty for the others (`[crossingproblem]`)	Осы жолда күткен көлік айқасты басқалар үшін бос ұстайды (`[crossingproblem]`)
 Blocks	Бөгейді
 Cycle	Цикл
-`[traffic_lights_group]`: the seconds of one run. Unset, the longest light's phases add up to it	`[traffic_lights_group]`: бір айналымның секундтары. Көрсетілмесе — ең ұзын бағдаршам фазаларының қосындысы
+`[traffic_lights_group]`: the seconds of one run. Unset, the longest light's phases add up to it	`[traffic_lights_group]`: бір айналымның секундтары. Көрсетілмесе: ең ұзын бағдаршам фазаларының қосындысы
 The phases do not add up to the cycle: the last one holds to its end	Фазалар циклге қосылмайды: соңғысы оның соңына дейін созылады
 (no name)	(атауы жоқ)
 Detector	Детектор
@@ -2687,7 +2687,7 @@ Back to how the object was when it was opened (the file is not touched)	Ныса
 Zoom out	Алыстату
 Zoom in	Жақындату
 The whole crossing in view	Бүкіл айқас көріністе
-Drag an end to move it. Ctrl snaps it to another path's end. Wheel zooms, right or middle drag pans	Ұшын сүйреп жылжытыңыз. Ctrl оны басқа жолдың ұшына бекітеді. Дөңгелек — масштаб, оң немесе ортаңғы түйме — жылжыту
+Drag an end to move it. Ctrl snaps it to another path's end. Wheel zooms, right or middle drag pans	Ұшын сүйреп жылжытыңыз. Ctrl оны басқа жолдың ұшына бекітеді. Дөңгелек: масштаб, оң немесе ортаңғы түйме: жылжыту
 Back to how it was opened	Ашылған күйіне қайту
 Nothing to edit yet	Әзірге өңдейтін нәрсе жоқ
 Crossing paths…	Айқас жолдары…
@@ -2945,11 +2945,11 @@ indicator	бұрылыс көрсеткіші бойынша
 radio	радио бойынша
 to the branch	тармаққа
 at random	кездейсоқ
-spans meet in one point: the game makes no switch there (a frog is three)	аралық бір нүктеде түйіседі: ойын мұнда бұрмалағыш жасамайды (бұрмалағыш — үшеу)
+spans meet in one point: the game makes no switch there (a frog is three)	аралық бір нүктеде түйіседі: ойын мұнда бұрмалағыш жасамайды (бұрмалағыш: үшеу)
 Switch	Бұрмалағыш
 no three spans meet there any more	мұнда енді үш аралық түйіспейді
 A span is in section	Аралық секцияда
-that the network does not have	— ол желіде жоқ
+that the network does not have	ол желіде жоқ
 the wire spline	сым сплайны
 the mast	діңгек
 the frog	айрық
@@ -3070,7 +3070,7 @@ Code the scripts share: local util = require("modules.util")	Скрипттер�
 Data	Деректер
 Files the scripts read (data/), pictures and sounds	Скрипттер оқитын файлдар (data/), суреттер мен дыбыстар
 Made by openMapper	openMapper жасаған
-Open a script on the left, or make a new one.\n\nF5 runs the scripts here in the editor, F9 sets a breakpoint, F10 / F11 step,\nCtrl+Space completes, Ctrl+F finds, Ctrl+G goes to a line, Ctrl+/ comments out.	Сол жақтан скриптті ашыңыз немесе жаңасын жасаңыз.\n\nF5 скрипттерді осы жерде, редакторда іске қосады, F9 тоқтау нүктесін қояды, F10 / F11 — қадам,\nCtrl+Space толықтырады, Ctrl+F іздейді, Ctrl+G жолға өтеді, Ctrl+/ түсініктемеге айналдырады.
+Open a script on the left, or make a new one.\n\nF5 runs the scripts here in the editor, F9 sets a breakpoint, F10 / F11 step,\nCtrl+Space completes, Ctrl+F finds, Ctrl+G goes to a line, Ctrl+/ comments out.	Сол жақтан скриптті ашыңыз немесе жаңасын жасаңыз.\n\nF5 скрипттерді осы жерде, редакторда іске қосады, F9 тоқтау нүктесін қояды, F10 / F11: қадам,\nCtrl+Space толықтырады, Ctrl+F іздейді, Ctrl+G жолға өтеді, Ctrl+/ түсініктемеге айналдырады.
 Read only: a file of the installation or made by openMapper	Тек оқу: орнату файлы немесе openMapper жасаған файл
 Problems	Мәселелер
 Console	Консоль
@@ -3137,7 +3137,7 @@ lane	жолақ
 Over the ticked lanes	Белгіленген жолақтардың үстінен
 Select one junction to lay the wire over its lanes.	Сымды жолақтарының үстінен салу үшін бір қиылысты таңдаңыз.
 Draw a span by hand	Аралықты қолмен сызу
-Click its points in the view; started or ended on a span's end it joins it, on a span's middle it branches off there (a frog)	Оның нүктелерін көріністе басыңыз; аралықтың ұшында басталса не аяқталса, соған жалғанады, ортасында — сол жерден тармақталады (айрық)
+Click its points in the view; started or ended on a span's end it joins it, on a span's middle it branches off there (a frog)	Оның нүктелерін көріністе басыңыз; аралықтың ұшында басталса не аяқталса, соған жалғанады, ортасында: сол жерден тармақталады (айрық)
 points: click the next in the view	нүкте: келесісін көріністе басыңыз
 Finish	Дайын
 Read the map's wire splines	Картаның сым сплайндарын оқу
@@ -3169,9 +3169,9 @@ A switch where three spans meet (yellow in the view). Every frog gets one.	Үш 
 No frogs yet: lay three spans meeting in one point (a branch).	Әзірге айрықтар жоқ: бір нүктеде түйісетін үш аралық салыңыз (тармақ).
 Spans laid:	Салынған аралықтар:
 Wire kit	Байланыс желісінің жинағы
-Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map: the wire spline and the mast, frog and insulator objects. The kit is a .cfg file naming them; change it here, as text, or in any text editor.	Сымды картада көрсететін өз үлгілеріңіз (Blender-де немесе басқа жерде жасалып, контент қалтасына салынған): сым сплайны және діңгек, айрық пен оқшаулағыш нысандары. Жинақ — оларды атайтын .cfg файлы; оны осы жерде, мәтін ретінде немесе кез келген мәтіндік редакторда өзгертіңіз.
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map: the wire spline and the mast, frog and insulator objects. The kit is a .cfg file naming them; change it here, as text, or in any text editor.	Сымды картада көрсететін өз үлгілеріңіз (Blender-де немесе басқа жерде жасалып, контент қалтасына салынған): сым сплайны және діңгек, айрық пен оқшаулағыш нысандары. Жинақ: оларды атайтын .cfg файлы; оны осы жерде, мәтін ретінде немесе кез келген мәтіндік редакторда өзгертіңіз.
 As text	Мәтін ретінде
-The name is the kit's file: make a copy to rename it	Атау — жинақтың файлы: атын өзгерту үшін көшірмесін жасаңыз
+The name is the kit's file: make a copy to rename it	Атау: жинақтың файлы: атын өзгерту үшін көшірмесін жасаңыз
 For	Кімге
 this map	осы карта
 every map	барлық карталар
@@ -3206,7 +3206,7 @@ Show the file	Файлды көрсету
 Changed to the kit's files:	Жинақ файлдарына ауыстырылды:
 a display shows the switch of its name	табло осы атаумен бұрмалағышты көрсетеді
 Set by	Басқарылуы
-Where it stands when the game reads the wire (at random: drawn once a run; straight in an online game)	Ойын желіні оқыған кездегі күйі (кездейсоқ: әр іске қосуда бір рет таңдалады; желілік ойында — тура)
+Where it stands when the game reads the wire (at random: drawn once a run; straight in an online game)	Ойын желіні оқыған кездегі күйі (кездейсоқ: әр іске қосуда бір рет таңдалады; желілік ойында: тура)
 Contact plate	Түйіспе
  m before the frog	 м айрыққа дейін
 Power on from	Ток мәні
@@ -3284,7 +3284,7 @@ Branch length	Тармақтардың ұзындығы
 Fork length	Айырықтың ұзындығы
 From the road's end to where the branches start; auto: a taper of 1 in 4	Жол ұшынан тармақтардың басына дейін; авто: 1-ге 4 өтпелі
 Slip road of the chosen road type	Шығу жолы таңдалған жол түрінде
-The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Шығу жолы «Жолдар» құралында таңдалған түрде болады (тар бір бағытты пандус); өшірулі — жолдың өз түрі
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	Шығу жолы «Жолдар» құралында таңдалған түрде болады (тар бір бағытты пандус); өшірулі: жолдың өз түрі
 History and branches…	Тарих және тармақтар…
 days ago	күн бұрын
 (no message)	(хабарсыз)
@@ -3322,7 +3322,7 @@ The map as it was then, kept as a new version: nothing after it is lost	Сол �
 The map is back as it was in that version	Карта сол нұсқадағыдай күйіне қайтарылды
 Could not restore	Қайтару мүмкін болмады
 Open as a new branch	Жаңа тармақ ретінде ашу
-A new branch from this version (named in the field above), and the map switched to it	Осы нұсқадан жаңа тармақ (атауы — жоғарыдағы өрісте), карта соған ауысады
+A new branch from this version (named in the field above), and the map switched to it	Осы нұсқадан жаңа тармақ (атауы: жоғарыдағы өрісте), карта соған ауысады
 Could not open it as a branch	Тармақ ретінде ашу мүмкін болмады
 Compare with the map as saved	Сақталған картамен салыстыру
 Mark the changes on the map	Өзгерістерді картада белгілеу
@@ -3418,7 +3418,7 @@ Tilted to the nearest object or spline surface underneath (adjusts X, Y and Z ro
 No object or spline surface underneath	Астында нысан немесе сплайн беті жоқ
 To the surface	Бетке
 Drag the brush: where an object or a spline covers the ground, it is brought to just under the lowest of them. Ground that was higher is lowered, so it never stands above them. A place with neither, and everything outside the brush, stays as it is.	Қылқаламды жүргізіңіз: нысан немесе сплайн жерді жапқан жерде жер олардың ең төменінің астына түседі. Биік жер төмендетіледі және олардан жоғары қалмайды. Ештеңе жоқ жер және қылқаламнан тыс жер өзгермейді.
-Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Базалық деңгейге (беттен 0,12 м төмен) қосымша биіктік ығысуы: теріс мән одан әрі түсіреді, оң мән көтереді. Әдепкісі — 0 м.
+Extra height added to the surface baseline (0.12 m below the surface): negative lowers further, positive raises higher. Default is 0 m.	Базалық деңгейге (беттен 0,12 м төмен) қосымша биіктік ығысуы: теріс мән одан әрі түсіреді, оң мән көтереді. Әдепкісі: 0 м.
 Spline saved and reloaded	Сплайн сақталды және қайта жүктелді
 Spline editor…	Сплайн редакторы…
 Spline editor	Сплайн редакторы
@@ -3477,7 +3477,7 @@ Regenerate from editor	Редактордан қайта құру
 Apply raw text	Мәтінді қолдану
 No file loaded	Файл жүктелмеген
 textures	текстура
-Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Төменде таңдалған нысанды егеді. Тізім тармақтарын Shift+басыңыз (немесе оң жақпен: «Қоспаға қосу») — бірнешеуін кездейсоқ таңдау үшін. Тазалау ағаштарды және қоспа нысандарын алады.
+Sows the object chosen below. Shift+click entries (or right-click: "Add to the plant mix") to select several at random. Clearing takes trees and the mix's objects.	Төменде таңдалған нысанды егеді. Тізім тармақтарын Shift+басыңыз (немесе оң жақпен: «Қоспаға қосу»): бірнешеуін кездейсоқ таңдау үшін. Тазалау ағаштарды және қоспа нысандарын алады.
 Snap to nearby path	Жақын жолға тарту
 Snap the ends of the selected paths to the nearest nearby path end within this distance	Таңдалған жолдардың ұштарын осы қашықтық ішіндегі ең жақын көрші жолдың ұшына тарту
 Maximum snap distance	Ең үлкен тарту қашықтығы
@@ -3490,7 +3490,7 @@ Use on map	Картада қолдану
 Save changes, reload the spline library and pick this spline in the Roads tool	Өзгерістерді сақтап, сплайн кітапханасын қайта жүктеп, Жолдар құралында осы сплайнды таңдау
 Snap	Байлау
 Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Сүйрелген төбелерді жақын нүктелерге немесе 0,05 м торына байлау (өшіру үшін Ctrl басып тұрыңыз)
-0 is straight; positive turns right, negative turns left	0 — түзу; оң мән оңға, теріс мән солға бұрылады
+0 is straight; positive turns right, negative turns left	0: түзу; оң мән оңға, теріс мән солға бұрылады
 Grade	Еңістік
 Assign	Тағайындау
 Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Палитрада таңдалған текстураны таңдалған профильге тағайындау (немесе эскизді екі рет басыңыз)

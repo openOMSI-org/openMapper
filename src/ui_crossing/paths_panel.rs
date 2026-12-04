@@ -458,7 +458,7 @@ impl CrossingPaths {
                 ui.end_row();
                 ui.label(RichText::new(tr("Radius", "Радиус")).small().color(pal().text_dim));
                 let mut r = p.radius();
-                if ui.add(egui::DragValue::new(&mut r).speed(0.1).suffix(" m")).on_hover_text(tr("0 is a straight line, above 0 turns right, below 0 left", "0 — прямая, больше 0 — направо, меньше 0 — налево")).changed() {
+                if ui.add(egui::DragValue::new(&mut r).speed(0.1).suffix(" m")).on_hover_text(tr("0 is a straight line, above 0 turns right, below 0 left", "0: прямая, больше 0: направо, меньше 0: налево")).changed() {
                     p.v[4] = r as f32;
                     changed = true;
                 }
@@ -639,6 +639,6 @@ impl CrossingPaths {
         });
         // (below the row, where it wraps: in the row it would not, and the window would grow to
         // its length)
-        ui.label(RichText::new(tr("Drag an end to move it. Snaps to another path's end; hold Ctrl to move it freely. A snapped end takes the other path's way and rise too, so the two meet smoothly. Wheel zooms, right or middle drag pans", "Тяните конец, чтобы сдвинуть его. Притягивается к концу другого пути; с Ctrl — свободно. Притянутый конец принимает и направление, и уклон другого пути, так что они сходятся плавно. Колесо — масштаб, правая/средняя кнопка — сдвиг")).small().color(pal().text_dim));
+        ui.label(RichText::new(tr("Drag an end to move it. Snaps to another path's end; hold Ctrl to move it freely. A snapped end takes the other path's way and rise too, so the two meet smoothly. Wheel zooms, right or middle drag pans", "Тяните конец, чтобы сдвинуть его. Притягивается к концу другого пути; с Ctrl: свободно. Притянутый конец принимает и направление, и уклон другого пути, так что они сходятся плавно. Колесо: масштаб, правая/средняя кнопка: сдвиг")).small().color(pal().text_dim));
     }
 }

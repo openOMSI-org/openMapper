@@ -136,7 +136,7 @@ impl Editor {
                 }
                 let c = omsi_geometry::SplineCurve::from_map(s, org);
                 let k = (s.length.ceil() as usize).max(1);
-                // (a structure — a bridge deck, a ramp, stairs — stands on its own: either end more
+                // (a structure: a bridge deck, a ramp, stairs, stands on its own: either end more
                 // than 1.5 m over the ground, nothing under any of it is shaped)
                 let over = |q: DVec3| doc.height_at(q.truncate()).map(|g| q.z - g as f64).unwrap_or(0.0);
                 if !track && (over(c.point_at(0.0)) > 1.5 || over(c.end_point()) > 1.5) {
@@ -155,7 +155,7 @@ impl Editor {
                         off(&s.file, q.truncate(), &mut rep);
                         continue;
                     };
-                    // (off the ground — bridge decks, stairs — nothing is done under it)
+                    // (off the ground (bridge decks, stairs), nothing is done under it)
                     if q.z - g as f64 > 1.5 {
                         continue;
                     }

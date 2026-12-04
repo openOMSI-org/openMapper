@@ -972,7 +972,7 @@ impl App {
             self.ed.select(Some(s));
         }
         self.lib.start_scan(&roots);
-        self.ed.toast(tr("Made into an object: Tab edits its mesh", "Превращено в объект: Tab — редактировать меш"));
+        self.ed.toast(tr("Made into an object: Tab edits its mesh", "Превращено в объект (Tab: редактировать меш)"));
         Ok(())
     }
 
@@ -1025,7 +1025,7 @@ impl App {
         };
         self.lib.start_scan(&roots);
         self.ed.select(Some(added));
-        self.ed.toast(tr("Polygon made: Tab edits its mesh", "Многоугольник создан: Tab — редактировать меш"));
+        self.ed.toast(tr("Polygon made: Tab edits its mesh", "Многоугольник создан (Tab: редактировать меш)"));
         Ok(())
     }
 

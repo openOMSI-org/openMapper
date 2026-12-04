@@ -104,7 +104,7 @@ select a road or spline first	спачатку вылучыце дарогу а�
 the road's type is still loading: try again in a moment	тып дарогі яшчэ загружаецца: паспрабуйце праз імгненне
 these splines have no shape to see	у гэтых сплайнаў няма бачнай формы
 Replace by an object	Замена аб'ектам
-Made into an object: Tab edits its mesh	Ператворана ў аб'ект: Tab — рэдагаваць меш
+Made into an object: Tab edits its mesh	Ператворана ў аб'ект (Tab: рэдагаваць меш)
 Signal head made: click where it stands (near a crossing with a light program it links to it)	Святлафор створаны: пстрыкніце, дзе ён стаіць (побач са скрыжаваннем са святлафорнай праграмай ён да яе прывяжацца)
 Choose a picture or a texture	Абярыце малюнак або тэкстуру
 cannot read the picture	малюнак не чытаецца
@@ -247,7 +247,7 @@ The host takes no more: the edit is too big, or the session holds as much as it 
 That lies too far from the map for this session: your edit was put back	Гэта занадта далёка ад карты для гэтай сесіі: ваша праўка скасавана
 tiles	тайлаў
 changed what you were editing: it is as they left it	змяніў(ла) тое, што вы правілі: пакінута як у яго/яе
-The timetable, the traffic and the descriptions are the host's in multiplayer: your change was put back	Расклад, трафік і апісанні ў сумеснай праўцы — у хоста: ваша змяненне скасавана
+The timetable, the traffic and the descriptions are the host's in multiplayer: your change was put back	Расклад, трафік і апісанні ў сумеснай праўцы: у хоста: ваша змяненне скасавана
 Your conflicting edit was kept	Ваша канфліктная праўка захавана
 Could not keep your conflicting edit; multiplayer stopped	Не ўдалося захаваць канфліктную праўку; сумесная праўка спынена
 Too much of the others' work came in while your edit was held open: multiplayer stopped. The map stays open; it can be saved as a copy.	Пакуль ваша праўка была адкрыта, прыйшло занадта шмат чужых правак: сумесная праўка спынена. Карта застаецца адкрытай, яе можна захаваць як копію.
@@ -368,9 +368,9 @@ Where passengers wait. Put it beside the road at the kerb; name it on the right.
 Where parked cars stand. Click for one; with a row on, click the start and end of a row along the kerb.	Дзе стаяць прыпаркаваныя машыны. Пстрычка: адно месца; з радам: пстрыкніце ў пачатку і ў канцы рада ўздоўж бардзюра.
 Lanes the AI's cars or people follow. Draw like a road: it snaps to lane ends (green: joined, red: dead end) and along lanes. A car path runs the way you draw it.	Паласы, па якіх едуць машыны ШІ або ідуць людзі. Малюецца як дарога: прыліпае да канцоў палос (зялёныя: злучаны, чырвоныя: тупік) і ўздоўж палос. Шлях машын ідзе ў той бок, куды вы яго малюеце.
 Sound sources, help arrows and other helpers the game does not show.	Крыніцы гуку, стрэлкі-падказкі і іншыя памочнікі, якіх не відаць у гульні.
-Move (V): drag an arrow along X, Y or Z, a square in its plane, the circle over the ground	Перамяшчэнне (V): цягніце стрэлку ўздоўж X, Y або Z, квадрат — у яго плоскасці, круг — па зямлі
+Move (V): drag an arrow along X, Y or Z, a square in its plane, the circle over the ground	Перамяшчэнне (V): цягніце стрэлку ўздоўж X, Y або Z, квадрат: у яго плоскасці, круг: па зямлі
 Rotate (C): drag a ring to turn about X, Y or Z	Паварот (C): цягніце кольца, каб круціць вакол X, Y або Z
-Scale (X): drag an arrow to scale along that axis, a square for two, the circle for all three	Маштаб (X): цягніце стрэлку для маштабу па восі, квадрат — па дзвюх, круг — па ўсіх трох
+Scale (X): drag an arrow to scale along that axis, a square for two, the circle for all three	Маштаб (X): цягніце стрэлку для маштабу па восі, квадрат: па дзвюх, круг: па ўсіх трох
 These roads have no lanes of their own to take apart (rails stay as they are)	У гэтых дарог няма палос, якія можна разабраць (рэйкі застаюцца як ёсць)
 Make the lanes editable	Паласы сталі рэдагавальнымі
 Roads whose lanes are now editable:	Дарог з рэдагавальнымі паласамі:
@@ -499,7 +499,7 @@ Start point: where the bus appears in openOMSI	Кропка старту: тут
 Bus stop: name it in the panel on the right	Прыпынак: задайце імя ў панэлі справа
 openOMSI stopped with an error	openOMSI завершылася з памылкай
 Check in openOMSI	Праверка ў openOMSI
-The saved map run by the game itself, unseen, with its own checks; the picture is the game's, from your view	Захаваная карта, запушчаная самой гульнёй без акна, з яе ўласнымі праверкамі; малюнак — гульні, з вашага выгляду
+The saved map run by the game itself, unseen, with its own checks; the picture is the game's, from your view	Захаваная карта, запушчаная самой гульнёй без акна, з яе ўласнымі праверкамі; малюнак: гульні, з вашага выгляду
 Every tile (slower on a big map)	Усе тайлы (даўжэй на вялікай карце)
 Run again	Запусціць зноў
 openOMSI is loading the map…	openOMSI загружае карту…
@@ -769,7 +769,7 @@ In a row along a line	Побач удоўж лініі
 Every	Праз кожныя
 Draw new	Маляваць новыя
 Edit existing	Правіць гатовыя
-Click a path to pick it: every point is a dot to drag (the small ones in the middle of a piece bend it). Double-click the path to put a point in. Click a dot, then Del, to take that point out; Del with no dot picked deletes the whole path (Ctrl+Z brings it back). Lanes of roads and junctions belong to their road type: use Edit its AI lanes on the road.	Пстрычка па шляху вылучае яго: кожная кропка — кружок, які можна цягнуць (маленькія ў сярэдзіне кавалка выгінаюць яго). Двайны пстрык па шляху ставіць кропку. Пстрычка па кружку, потым Del: прыбраць гэту кропку; Del без абранай кропкі выдаляе ўвесь шлях (Ctrl+Z верне). Паласы дарог і скрыжаванняў належаць тыпу дарогі: карыстайцеся «Правіць паласы ШІ» ля дарогі.
+Click a path to pick it: every point is a dot to drag (the small ones in the middle of a piece bend it). Double-click the path to put a point in. Click a dot, then Del, to take that point out; Del with no dot picked deletes the whole path (Ctrl+Z brings it back). Lanes of roads and junctions belong to their road type: use Edit its AI lanes on the road.	Пстрычка па шляху вылучае яго: кожная кропка: кружок, які можна цягнуць (маленькія ў сярэдзіне кавалка выгінаюць яго). Двайны пстрык па шляху ставіць кропку. Пстрычка па кружку, потым Del: прыбраць гэту кропку; Del без абранай кропкі выдаляе ўвесь шлях (Ctrl+Z верне). Паласы дарог і скрыжаванняў належаць тыпу дарогі: карыстайцеся «Правіць паласы ШІ» ля дарогі.
 Cars	Машыны
 People	Людзі
 Show these in the other tools too	Паказваць гэта і ў іншых інструментах
@@ -845,7 +845,7 @@ Tile	Тайл
 A water surface over the whole tile: it shows where the ground lies below it (lower the ground with the Terrain tool for a lake or a river)	Воданая роўнядзь на ўвесь тайл: відаць там, дзе зямля ніжэй за яе (апусціце зямлю інструментам «Рэльеф» для возера ці ракі)
 at 	на
 Lamps light the ground at night	Ліхтары асвятляюць зямлю ноччу
-The game works out the light pools of the street lamps on and round this tile when it loads it ([variable_terrainlightmap]); off, it shows the tile's light map file as it is	Гульня разлічвае плямы святла ліхтароў на гэтым тайле і вакол пры загрузцы ([variable_terrainlightmap]); выключана — паказвае файл карты асвятлення тайла як ёсць
+The game works out the light pools of the street lamps on and round this tile when it loads it ([variable_terrainlightmap]); off, it shows the tile's light map file as it is	Гульня разлічвае плямы святла ліхтароў на гэтым тайле і вакол пры загрузцы ([variable_terrainlightmap]); выключана: паказвае файл карты асвятлення тайла як ёсць
 Edit history	Гісторыя правак
 Click a step to go back to just after it	Пстрычка па кроку: вярнуцца да стану адразу пасля яго
 Opened	Адкрыта
@@ -873,7 +873,7 @@ Ratio	Прапорцыі
 Stop name	Назва прыпынку
 This tree	Гэта дрэва
 Texts	Тэксты
-Shown on the object (@ starts a new line)	Бачныя на аб'екце (@ — новы радок)
+Shown on the object (@ starts a new line)	Бачныя на аб'екце (@: новы радок)
 Model	Мадэль
 Triangles	Трохкутнікі
 Parts	Часткі
@@ -883,7 +883,7 @@ colour only	толькі колер
 opaque	непразрысты
 cut out	выразны
 blended	паўпразрысты
-How the texture's transparency is used: cut out for leaves and fences, blended for glass	Як выкарыстоўваецца празрыстасць тэкстуры: выразны — лісты і платы, паўпразрысты — шкло
+How the texture's transparency is used: cut out for leaves and fences, blended for glass	Як выкарыстоўваецца празрыстасць тэкстуры: выразны: лісты і платы, паўпразрысты: шкло
 Textures	Тэкстуры
 Normal, roughness, metal and shadow maps made from the road type's textures	Карты нармаляў, шурпатасці, металу і ценяў з тэкстур тыпу дарогі
 Length	Даўжыня
@@ -895,7 +895,7 @@ start	пачатак
 end	канец
 Mirrored	Люстэрка
 Skew	Пераком
-The start cut on a slant: 1 is 45° (two fences meeting at a corner: 1 and -1)	Скошаны зрэз у пачатку: 1 — гэта 45° (два платы ў куце: 1 і -1)
+The start cut on a slant: 1 is 45° (two fences meeting at a corner: 1 and -1)	Скошаны зрэз у пачатку: 1: гэта 45° (два платы ў куце: 1 і -1)
 The end cut on a slant	Скошаны зрэз у канцы
 Ground	Зямля
 as it is	як ёсць
@@ -912,7 +912,7 @@ Replace with	Замяніць на
 The object chosen in the Objects tool's catalogue takes this one's place	Аб'ект, абраны ў каталогу інструмента «Аб'екты», становіцца на месца гэтага
 Go to	Перайсці
 Level ground	Выраўнаваць зямлю
-The ground under it made level with its foot, blending in 3 m round it (a house on a slope)	Зямля пад ім — роўна на ўзроўні асновы, з плыўным пераходам 3 м вакол (дом на схіле)
+The ground under it made level with its foot, blending in 3 m round it (a house on a slope)	Зямля пад ім: роўна на ўзроўні асновы, з плыўным пераходам 3 м вакол (дом на схіле)
 All like it	Усе такія
 Select every one of this type on the map	Вылучыць усе такія на карце
 No road within 60 m	У межах 60 м няма дарогі
@@ -1008,7 +1008,7 @@ Last Sunday of March to last Sunday of October, replacing what is set for these 
 None	Няма
 Year	Год
 entries	запісаў
-Public holidays run Sunday's timetable; school holidays the holiday one.	У святы ходзіць нядзельны расклад, у канікулы — канікулярны.
+Public holidays run Sunday's timetable; school holidays the holiday one.	У святы ходзіць нядзельны расклад, у канікулы: канікулярны.
 Public holidays	Святы
 Add a holiday	Дадаць свята
 Holiday	Свята
@@ -1044,7 +1044,7 @@ Own money	Свая валюта
 the map's	мапы
 Takes off	Здымае лініі
 What changes (shown where the date is chosen)	Што змяняецца (відаць пры выбары даты)
-From its first day, the selection in the view:	З яго першага дня — вылучанае ў акне выгляду:
+From its first day, the selection in the view:	З яго першага дня: вылучанае ў акне выгляду:
 appears	з'яўляецца
 Taken out of the map into the scenario: it is there from the scenario's first day on (place it first, then press this)	Прыбіраецца з карты ў сцэнар: з'яўляецца з першага дня сцэнара (спачатку пастаўце, потым націсніце)
 is gone	знікае
@@ -1066,14 +1066,14 @@ Its own things are on the map: select, move, change and place as usual. The map'
 Done: back into the scenario	Гатова: назад у сцэнар
 Edit its own things on the map	Правіць яго рэчы на карце
 What it brings in is put on the map to work with as with anything else; Done writes it back (undo starts afresh)	Тое, што ён дадае, ставіцца на карту, з ім працуюць як з любым іншым; «Гатова» запісвае назад (гісторыя адмены пачынаецца нанова)
-The Lines window shows its timetable (the map's with its own laid over): lines, trips and tours edited there are the scenario's; a line of the map taken away is taken off from its day.	Акно ліній паказвае яго расклад (карты з накладзеным сваім): праўкі ліній, рэйсаў і абаротаў там — сцэнара; прыбраная лінія карты здымаецца з яго дня.
+The Lines window shows its timetable (the map's with its own laid over): lines, trips and tours edited there are the scenario's; a line of the map taken away is taken off from its day.	Акно ліній паказвае яго расклад (карты з накладзеным сваім): праўкі ліній, рэйсаў і абаротаў там: сцэнара; прыбраная лінія карты здымаецца з яго дня.
 Done with its timetable	Гатова з раскладам
 Edit its timetable	Правіць яго расклад
 Its own lines, trips and tours in the Lines window; Done writes only what differs from the map's (undo starts afresh)	Яго лініі, рэйсы і абароты ў акне ліній; «Гатова» запісвае толькі адрозненні ад карты (гісторыя адмены пачынаецца нанова)
-The Traffic window shows its AI lists (the map's with its own added): vehicles and type groups added there, and a depot's own depot file, are the scenario's from its day.	Акно трафіку паказвае яго спісы ШІ (карты з дададзеным сваім): дададзеныя там машыны і групы тыпаў і свой файл дэпо — сцэнара з яго дня.
+The Traffic window shows its AI lists (the map's with its own added): vehicles and type groups added there, and a depot's own depot file, are the scenario's from its day.	Акно трафіку паказвае яго спісы ШІ (карты з дададзеным сваім): дададзеныя там машыны і групы тыпаў і свой файл дэпо: сцэнара з яго дня.
 Done with its AI lists	Гатова са спісамі ШІ
 Edit its AI lists	Правіць яго спісы ШІ
-Vehicles it adds to the groups and depots (OMSI's ailists_#upd.cfg); taking one away is the map's own business	Машыны, якія ён дадае ў групы і дэпо (ailists_#upd.cfg OMSI); прыбіраць машыны — справа самой карты
+Vehicles it adds to the groups and depots (OMSI's ailists_#upd.cfg); taking one away is the map's own business	Машыны, якія ён дадае ў групы і дэпо (ailists_#upd.cfg OMSI); прыбіраць машыны: справа самой карты
 Write the scenario	Запісаць сцэнар
 Close	Закрыць
 The map has no chrono scenarios.	У карты няма храно-сцэнараў.
@@ -1123,7 +1123,7 @@ Sending your edits…	Адпраўка вашых правак…
 In the session	У сесіі
 Say something…	Напісаць…
 Leave	Выйсці
-Knife (K): a click on a road cuts it there, as often as you like; the pieces' lengths shown at the cursor, on whole grid steps with grid snapping on · right-click or Esc: off	Нож (K): пстрычка па дарозе разразае яе ў гэтым месцы, колькі заўгодна разоў; даўжыні кавалкаў відаць ля курсора, з прывязкай да сеткі — па цэлых крокам сеткі · правая пстрычка або Esc: выключыць
+Knife (K): a click on a road cuts it there, as often as you like; the pieces' lengths shown at the cursor, on whole grid steps with grid snapping on · right-click or Esc: off	Нож (K): пстрычка па дарозе разразае яе ў гэтым месцы, колькі заўгодна разоў; даўжыні кавалкаў відаць ля курсора, з прывязкай да сеткі: па цэлых крокам сеткі · правая пстрычка або Esc: выключыць
 The angle step: what snapping comes to and what R turns by	Крок вугла: да чаго прывязваецца напрамак і на колькі паварочвае R
 Angle	Вугал
 Snap headings to the angle step	Прывязка напрамку да кроку вугла
@@ -1138,12 +1138,12 @@ Auto-Junction	Аўта-скрыжаванне
 Auto-Align	Аўта-выраўноўванне
 Line objects up with the nearest road (Shift: put it freely)	Раўняць аб'екты па бліжэйшай дарозе (Shift: ставіць свабодна)
 Selection	Вылучэнне
-A click on one of it selects all of it, Ctrl + click one alone	Пстрычка па любым яе аб'екце вылучае ўсю групу, Ctrl + пстрычка — адзін аб'ект
+A click on one of it selects all of it, Ctrl + click one alone	Пстрычка па любым яе аб'екце вылучае ўсю групу, Ctrl + пстрычка: адзін аб'ект
 Keep these together: a click on one selects all, a drag moves all (Ctrl+G)	Трымаць разам: пстрычка па адным вылучае ўсе, перацягванне рухае ўсе (Ctrl+G)
 Apply	Ужыць
 Turn	Паварот
 Level the ground under them	Выраўнаваць зямлю пад імі
-Each one's outline made level with its foot, blending into the ground 3 m round it	Пад кожным — роўна на ўзроўні яго асновы, з плыўным пераходам 3 м вакол
+Each one's outline made level with its foot, blending into the ground 3 m round it	Пад кожным: роўна на ўзроўні яго асновы, з плыўным пераходам 3 м вакол
 Make every object	Зрабіць усе аб'екты
 The object chosen in the Objects tool's catalogue	Аб'ект, абраны ў каталогу інструмента «Аб'екты»
 Random headings	Выпадковыя павароты
@@ -1196,7 +1196,7 @@ A second track or the other carriageway: the selected splines copied alongside, 
 To the left	Злева
 To the right	Справа
 Left and right of the way the road runs (its arrows with AI lanes shown)	Злева і справа па ходзе дарогі (яе стрэлкі пры паказе палос ШІ)
-For trams and electric trains: a wire spline laid on the selected track, piece for piece and linked (its height is the wire spline's own); the masts go in with Objects along the road	Для трамваяў і электрычак: сплайн провада паверх вылучанага шляху, кавалак за кавалкам і са сувязямі (вышыня — свая ў сплайна провада); мачты ставяцца «Аб'ектамі ўздоўж дарогі»
+For trams and electric trains: a wire spline laid on the selected track, piece for piece and linked (its height is the wire spline's own); the masts go in with Objects along the road	Для трамваяў і электрычак: сплайн провада паверх вылучанага шляху, кавалак за кавалкам і са сувязямі (вышыня: свая ў сплайна провада); мачты ставяцца «Аб'ектамі ўздоўж дарогі»
 No wire spline installed (one whose name says Fahrdraht, Oberleitung or wire)	Няма сплайна провада (з Fahrdraht, Oberleitung або wire ў назве)
 Lay it	Пракласці
 Wire pieces laid:	Кавалкаў провада:
@@ -1211,8 +1211,8 @@ Soft edge	Мяккі край
 A gravel verge, dirt by a track, grass along a path: the brush of the Paint tool touches it up afterwards	Жвіровае ўзбочча, грунт ля шляхоў, трава ўздоўж сцежкі: пэндзаль «Афарбоўкі» паправіць потым
 Beside	Збоку
 Lean with the road	Нахіл разам з дарогай
-Each object leans with the road's gradient and banking (bays and arrows on the road); off, it stands upright	Кожны аб'ект нахіляецца па ўхіле і віражы дарогі (кішэні і стрэлкі на дарозе); выключана — стаіць прама
-A text the row's objects show (@ starts a new line)	Тэкст, які паказваюць аб'екты рада (@ — новы радок)
+Each object leans with the road's gradient and banking (bays and arrows on the road); off, it stands upright	Кожны аб'ект нахіляецца па ўхіле і віражы дарогі (кішэні і стрэлкі на дарозе); выключана: стаіць прама
+A text the row's objects show (@ starts a new line)	Тэкст, які паказваюць аб'екты рада (@: новы радок)
 Object:	Аб'ект:
 Pick an object (a lamp, a tree, a bollard) in the Objects tool's catalogue	Абярыце аб'ект (ліхтар, дрэва, слупок) у каталогу інструмента «Аб'екты»
 Right of the road's direction; negative: left	Справа па напрамку дарогі; менш за нуль: злева
@@ -1237,7 +1237,7 @@ Road	Дарога
 Build it again	Пабудаваць нанова
 Makes the plate, its kerbs and lanes again for the roads as they are now	Нанова будуе пляцоўку, бардзюры і паласы пад дарогі, як яны цяпер
 Linked objects	Звязаныя аб'екты
-An object can take its state from another ([varparent]): a signal head shows a light of its crossing's program, a stop's display its stop.	Аб'ект можа браць стан ад іншага ([varparent]): святлафор паказвае сігнал праграмы свайго скрыжавання, табло прыпынку — свой прыпынак.
+An object can take its state from another ([varparent]): a signal head shows a light of its crossing's program, a stop's display its stop.	Аб'ект можа браць стан ад іншага ([varparent]): святлафор паказвае сігнал праграмы свайго скрыжавання, табло прыпынку: свой прыпынак.
 Takes its state from	Бярэ стан ад
 Select it: IDCode	Вылучыць яго: IDCode
 Takes its state from an object that is gone: IDCode	Бярэ стан ад знікшага аб'екта: IDCode
@@ -1299,7 +1299,7 @@ Satellite and terrain	Спадарожнік і рэльеф
 Find a place: a town, a street, an address… (Enter)	Знайсці месца: горад, вуліца, адрас… (Enter)
 Searching…	Пошук…
 Search © OpenStreetMap contributors	Пошук © удзельнікі OpenStreetMap
-This map has world coordinates ([worldcoordinates]): it lies on the Earth by itself, its tiles are Web Mercator tiles.	У гэтай карты сусветныя каардынаты ([worldcoordinates]): яна сама ляжыць на Зямлі, яе тайлы — тайлы Web Mercator.
+This map has world coordinates ([worldcoordinates]): it lies on the Earth by itself, its tiles are Web Mercator tiles.	У гэтай карты сусветныя каардынаты ([worldcoordinates]): яна сама ляжыць на Зямлі, яе тайлы: тайлы Web Mercator.
 Click on the map where the orange tile goes…	Пстрыкніце па карце, дзе будзе аранжавы тайл…
 Place the map here	Размясціць карту тут
 Then click on the map: the middle of the orange tile goes there	Потым пстрыкніце па карце: туды стане сярэдзіна аранжавага тайла
@@ -1478,7 +1478,7 @@ real rail (trams and trains follow their tracks' switches)	сапраўдныя 
 Helper	Памочнік
 dynamic helper active (the original editor's map option, kept as it is)	дынамічны памочнік уключаны (параметр карты з арыгінальнага рэдактара)
 Seasons	Поры года
-Summer where none is set. The days count from 1 January.	Дзе нічога не зададзена — лета. Дні лічацца ад 1 студзеня.
+Summer where none is set. The days count from 1 January.	Дзе нічога не зададзена: лета. Дні лічацца ад 1 студзеня.
 Add a season	Дадаць пару года
 A season ends before it starts	Пара года канчаецца раней, чым пачынаецца
 Nothing selected	Нічога не вылучана
@@ -1486,7 +1486,7 @@ Paste here	Уставіць сюды
 Cut the road here	Разрэзаць дарогу тут
 Select all like it	Вылучыць усе такія
 Keep for other maps…	Захаваць для іншых карт…
-Its ground, painting, water, objects and roads, put beside or into this map. Lines, timetable and AI lists stay with the other map.	Яе зямля, афарбоўка, вада, аб'екты і дарогі — побач з гэтай картай або ў яе. Лініі, расклад і спісы ШІ застаюцца ў той карце.
+Its ground, painting, water, objects and roads, put beside or into this map. Lines, timetable and AI lists stay with the other map.	Яе зямля, афарбоўка, вада, аб'екты і дарогі: побач з гэтай картай або ў яе. Лініі, расклад і спісы ШІ застаюцца ў той карце.
 Choose a map…	Абярыце карту…
 Other…	Іншая…
 A map to take tiles from (its global.cfg)	Карта, з якой узяць тайлы (яе global.cfg)
@@ -1597,7 +1597,7 @@ Opaque	Няма
 Cut out	Выраз
 Blended	Змешванне
 Glows	Свячэнне
-Light of its own: black for none	Уласнае святло: чорны — без свячэння
+Light of its own: black for none	Уласнае святло: чорны: без свячэння
 Shine	Бляск
 Normal map	Нармалі
 ORM map	ORM
@@ -1656,7 +1656,7 @@ Replace by one object	Замяніць адным аб'ектам
 Export the selection…	Экспарт вылучанага…
 As meshes	Як мешы
 Join into one object (Ctrl+J)	Аб'яднаць у адзін аб'ект (Ctrl+J)
-All their parts in the one shown in the properties, the others gone	Усе іх часткі — у аб'екце з уласцівасцяў, астатнія выдаляюцца
+All their parts in the one shown in the properties, the others gone	Усе іх часткі: у аб'екце з уласцівасцяў, астатнія выдаляюцца
 Solid modelling (CSG): the object shown in the properties with the others	Цвёрдацельнае мадэліраванне (CSG): аб'ект з уласцівасцяў з астатнімі
 Keep the cutting objects	Пакінуць рэжучыя аб'екты
 Vertices	Вяршыні
@@ -1672,7 +1672,7 @@ Invert (Ctrl+I)	Інвертаваць (Ctrl+I)
 Linked (Ctrl+L)	Звязанае (Ctrl+L)
 More	Больш
 Less	Менш
-Click, Shift + click to add, drag on nothing for a box, a second click or Alt + click for a loop	Пстрычка, Shift + пстрычка — дадаць, цяга па пустым — рамка, другая пстрычка або Alt + пстрычка — пятля
+Click, Shift + click to add, drag on nothing for a box, a second click or Alt + click for a loop	Пстрычка, Shift + пстрычка: дадаць, цяга па пустым: рамка, другая пстрычка або Alt + пстрычка: пятля
 Change	Змяніць
 Extrude (E)	Выдавіць (E)
 Inset (I)	Упіска (I)
@@ -1795,7 +1795,7 @@ Downloading…	Загрузка…
 no type chosen	тып не абраны
 Use the chosen	Узяць абраны
 One-way roads	Аднабаковыя
-Each carriageway of a dual road and one-way streets: with a one-way road type they lie side by side as they should; with none chosen they get their kind's	Кожная палова дарогі з раздзяляльнай паласой і вуліцы з аднабаковым рухам: з аднабаковым тыпам яны ляжаць побач, як трэба; без выбару — тып свайго віду
+Each carriageway of a dual road and one-way streets: with a one-way road type they lie side by side as they should; with none chosen they get their kind's	Кожная палова дарогі з раздзяляльнай паласой і вуліцы з аднабаковым рухам: з аднабаковым тыпам яны ляжаць побач, як трэба; без выбару: тып свайго віду
 as their kind	як у іх віду
 no stop object	аб'ект не абраны
 The stop chosen in Game logic > Bus stops	Прыпынак, абраны ў «Службовае > Прыпынкі»
@@ -1930,14 +1930,14 @@ pieces	участкаў
 Signal	Сігнал
 the selected	вылучаны
 Aspect	Паказанне
-What the signal shows when this route is clear: 1 proceed, 2 proceed slowly (with a speed limit)…	Што паказвае сігнал, калі маршрут свабодны: 1 — ехаць, 2 — ехаць павольна (з абмежаваннем)…
+What the signal shows when this route is clear: 1 proceed, 2 proceed slowly (with a speed limit)…	Што паказвае сігнал, калі маршрут свабодны: 1: ехаць, 2: ехаць павольна (з абмежаваннем)…
 Distant signal	Папярэдні сігнал
 Next signal	Наступны сігнал
 Speed limit	Абмежаванне
 OMSI's route kind (the stock maps have 0 and 1)	Від маршрута OMSI (на стокавых картах 0 і 1)
 Track pieces	Участкі шляху
 Take the selected track	Узяць вылучаныя шляхі
-Every rail path of the selected tracks and switches (double-click a track: all of it); replaces the pieces	Усе рэйкавыя шляхі вылучаных рэек і стрэлак (двайны пстрык па шляху — увесь); замяняе ўчасткі
+Every rail path of the selected tracks and switches (double-click a track: all of it); replaces the pieces	Усе рэйкавыя шляхі вылучаных рэек і стрэлак (двайны пстрык па шляху: увесь); замяняе ўчасткі
 Select the signal and its pieces in the view	Вылучыць сігнал і яго ўчасткі ў акне выгляду
 Delete the route	Выдаліць маршрут
 Lines and timetable	Лініі і расклад
@@ -1955,7 +1955,7 @@ Delete the line and its trips	Выдаліць лінію і яе рэйсы
 Players can drive it	Гулец можа яе вадзіць
 Trips	Рэйсы
 Tours and times	Абароты і час
-A tour is one bus's day: the trips it drives, one after the other, and when each leaves.	Абарот — дзень аднаго аўтобуса: рэйсы, якія ён едзе адзін за адным, і час адпраўлення кожнага.
+A tour is one bus's day: the trips it drives, one after the other, and when each leaves.	Абарот: дзень аднаго аўтобуса: рэйсы, якія ён едзе адзін за адным, і час адпраўлення кожнага.
 A trip is one way along the line: its stops in order. Most lines have two, there and back.	Рэйс: адна паездка па лініі: прыпынкі па парадку. Звычайна іх два: туды і назад.
 New trip	Новы рэйс
 Make the way back	Зрабіць зваротны
@@ -2098,7 +2098,7 @@ Stretched to fill the picture	Расцягнуць на ўвесь малюна�
 Pack islands	Упакаваць астравы
 Average island scale	Выраўнаваць маштаб астравоў
 Seams from islands	Швы па астравах
-Click: a face (Shift adds) · drag: move the selected · wheel: zoom · right button: pan	Пстрычка: грань (Shift — дадаць) · цяга: рухаць вылучанае · кола: маштаб · правая кнопка: панарама
+Click: a face (Shift adds) · drag: move the selected · wheel: zoom · right button: pan	Пстрычка: грань (Shift: дадаць) · цяга: рухаць вылучанае · кола: маштаб · правая кнопка: панарама
 Could not keep the views	Не ўдалося захаваць віды
 Saved views	Захаваныя віды
 Places of the map to come back to: Ctrl+1…9 goes to the first nine, Ctrl+Shift+1…9 keeps the view there	Месцы карты, да якіх зручна вяртацца: Ctrl+1…9 вядзе да першых дзевяці, Ctrl+Shift+1…9 запамінае выгляд туды
@@ -2226,7 +2226,7 @@ Kind of stop	Выгляд прыпынку
 Waiting, at most	Чакаюць, не больш
 Waiting, at least	Чакаюць, не менш
 Getting off	Выходзяць
-How many of those riding get off here, compared with the other stops: twice the number, twice the riders	Колькі з тых, хто едзе, выходзіць тут у параўнанні з іншымі прыпынкамі: удвая большы лік — удвая больш людзей
+How many of those riding get off here, compared with the other stops: twice the number, twice the riders	Колькі з тых, хто едзе, выходзіць тут у параўнанні з іншымі прыпынкамі: удвая большы лік: удвая больш людзей
 How far along the stop people wait and a bus may stand	На якой даўжыні прыпынку чакаюць людзі і можа стаяць аўтобус
 Platform	Платформа
 Paired with the stop across the road: one name for both	У пары з прыпынкам насупраць: адна назва на абодва
@@ -2281,7 +2281,7 @@ mark the arms (where roads come in): at least two	пазначце ўезды (�
 the spline cannot be read	сплайн не чытаецца
 Draw some pieces first	Спачатку намалюйце дэталі
 Complex junction	Складанае скрыжаванне
-Complex junction put on the map: its pieces are ordinary splines	Складанае скрыжаванне пастаўлена на карту: яго дэталі — звычайныя сплайны
+Complex junction put on the map: its pieces are ordinary splines	Складанае скрыжаванне пастаўлена на карту: яго дэталі: звычайныя сплайны
 Pick the road type of the pocket first	Спачатку абярыце тып дарогі для кішэні
 The pocket's road type could not be read	Не ўдалося прачытаць тып дарогі кішэні
 Press on a road	Націсніце на дарогу
@@ -2321,7 +2321,7 @@ Click a piece or an arm to pick it, drag it to move it	Клік па дэтал�
 Click the start of the piece, then its end	Клік у пачатак дэталі, затым у яе канец
 Click the start, a point the arc passes, then the end	Клік у пачатак, у кропку дугі, затым у канец
 Click where a road comes in, then a point out along the road	Клік, дзе ўваходзіць дарога, затым кропка ўздоўж дарогі вонкі
-Wheel zooms, right or middle drag pans, Esc cancels	Кола — маштаб, правая/сярэдняя кнопка — зрух, Esc — адмена
+Wheel zooms, right or middle drag pans, Esc cancels	Кола: маштаб, правая/сярэдняя кнопка: зрух, Esc: адмена
 Pick a spline type on the left first	Спачатку абярыце тып сплайна злева
 Too short: the points are too close	Занадта кораткі: кропкі занадта блізка
 arms	уездаў
@@ -2360,7 +2360,7 @@ A smooth path through every point clicked, for complex turns: Enter, a double cl
 Finish the curve	Завяршыць крывую
 A piece started at the end of another goes on in line with it: a line along its way or across it, an arc or a curve tangent to it. Elsewhere lines keep to steps of 15°	Элемент, пачаты ў канцы іншага, працягваецца па лініі з ім: прамая ўздоўж або поперак яго, дуга ці крывая, датычная да яго. У іншых месцах прамыя трымаюцца крокаў 15°
 A road of another width started at the end of a road keeps its edge on the side it bends to, and a taper is laid to get there	Дарога іншай шырыні, пачатая ў канцы дарогі, захоўвае свой край з таго боку, куды паварочвае, і для гэтага кладзецца звужэнне
-The arms are found by themselves: every free end of a road is where a road comes in. Arms put by hand stay as they are	Рукавы знаходзяцца самі: кожны вольны канец дарогі — гэта месца, дзе ўваходзіць дарога. Рукавы, пастаўленыя ўручную, застаюцца як ёсць
+The arms are found by themselves: every free end of a road is where a road comes in. Arms put by hand stay as they are	Рукавы знаходзяцца самі: кожны вольны канец дарогі: гэта месца, дзе ўваходзіць дарога. Рукавы, пастаўленыя ўручную, застаюцца як ёсць
 found from a road's free end	знойдзена па вольным канцы дарогі
 The whole drawing	Увесь чарцёж
 Left and right swapped	Левае і правае памянялі месцамі
@@ -2401,7 +2401,7 @@ Tapers in metres	Звужэнні ў метрах
 Give the length of each taper in metres instead of a ratio	Задайце даўжыню кожнага звужэння ў метрах замест прапорцыі
 Stand a scenery object (a lamp, a shelter, a bin): on a piece it is turned along it, with Auto-Align on	Паставіць аб'ект дэкору (ліхтар, павільён, смеццевую ўрну): на дэталі ён паварочваецца ўздоўж яе, калі ўключана Аўта-выраўноўванне
 Standing:	Стаіць:
-Added to the way the piece goes where it stands on one (180° faces it the other way)	Дадаецца да напрамку дэталі там, дзе аб'ект стаіць на ёй (180° — тварам у іншы бок)
+Added to the way the piece goes where it stands on one (180° faces it the other way)	Дадаецца да напрамку дэталі там, дзе аб'ект стаіць на ёй (180°: тварам у іншы бок)
 Across the piece to the right, for 'Along the piece'	Упоперак дэталі направа, для «Уздоўж дэталі»
 Layers	Пласты
 Shown: a hidden layer is not put on the map or written	Паказваецца: схаваны пласт не ставіцца на карту і не запісваецца
@@ -2412,7 +2412,7 @@ Pick an object on the left first	Спачатку абярыце аб'ект з�
 Turns	Павароты
 A turn of the arm's road type between each two neighbouring arms, so traffic has lanes through the junction	Паварот тыпу дарогі ўезду паміж кожнымі двума суседнімі ўездамі, каб на скрыжаванні былі палосы для руху
 Rounded corners	Закругленыя куты
-Where the roads' middle lines meet, the turn is an arc of this radius (a turn is still made where it does not fit)	Там, дзе сярэднія лініі дарог сыходзяцца, паварот — дуга гэтага радыуса (паварот робіцца і там, дзе дуга не ўмяшчаецца)
+Where the roads' middle lines meet, the turn is an arc of this radius (a turn is still made where it does not fit)	Там, дзе сярэднія лініі дарог сыходзяцца, паварот: дуга гэтага радыуса (паварот робіцца і там, дзе дуга не ўмяшчаецца)
 Corner radius	Радыус кута
 Straight on	Наўпрост
 A piece straight on between arms that face each other	Адрэзак наўпрост паміж уездамі, што стаяць насупраць адзін аднаго
@@ -2478,7 +2478,7 @@ Dash length	Даўжыня штрыха
 Gap between dashes	Прамежак паміж штрыхамі
 Pointing back	Назад
 Snap to 5 cm	Прывязка да 5 см
-Drag to draw. The picture is the roadway as the texture lies on it, up is the way of the road; it repeats along, so what leaves at the top comes in at the bottom.	Цягніце, каб маляваць. На малюнку — праезджая частка такой, якой на ёй ляжыць тэкстура, уверх — напрамак дарогі; тэкстура паўтараецца ўздоўж, таму тое, што сыходзіць уверсе, уваходзіць унізе.
+Drag to draw. The picture is the roadway as the texture lies on it, up is the way of the road; it repeats along, so what leaves at the top comes in at the bottom.	Цягніце, каб маляваць. На малюнку: праезджая частка такой, якой на ёй ляжыць тэкстура, уверх: напрамак дарогі; тэкстура паўтараецца ўздоўж, таму тое, што сыходзіць уверсе, уваходзіць унізе.
 Pick a roadway texture first	Спачатку абярыце тэкстуру праезджай часткі
 Display	Адлюстраванне
 X-ray (Alt+Z): see and pick through the mesh	Рэнтген (Alt+Z): бачыць і выбіраць праз мэш
@@ -2496,7 +2496,7 @@ Add a line	Дадаць лінію
 Draw by hand…	Маляваць ад рукі…
 A drawing board with a pen, lines, arrows and an eraser: what you draw goes onto the roadway	Дошка для малявання з пяром, лініямі, стрэлкамі і гумкай: тое, што вы малюеце, трапляе на праезджую частку
 a drawing is on the road	малюнак на дарозе
-Across the roadway from its middle (right of the road's way is plus)	Упоперак праезнай часткі ад яе сярэдзіны (справа ад напрамку дарогі — плюс)
+Across the roadway from its middle (right of the road's way is plus)	Упоперак праезнай часткі ад яе сярэдзіны (справа ад напрамку дарогі: плюс)
 Double solid	Падвойная суцэльная
 The line's width	Шырыня лініі
 Delete object along a road	Выдаліць аб'ект уздоўж дарогі
@@ -2535,7 +2535,7 @@ Grab	Захват
 X / Y / Z: lock the axis, numbers: how far, Enter or a click: done, Esc: cancel	X / Y / Z: замацаваць вось, лічбы: наколькі, Enter або пстрычка: гатова, Esc: адмена
 Preset Key Shortcut (from other applications)	Хуткія клавішы з іншых праграм
 Blender's keys: G moves the selection, Shift+S scales it, X deletes, Tab edits the mesh, Shift+A adds an object, Shift+D duplicates, F3 searches. W A S D and Q E move the camera as they always do	Клавішы Blender: G перамяшчае вылучанае, Shift+S маштабуе, X выдаляе, Tab правіць меш, Shift+A дадае аб'ект, Shift+D дубліруе, F3 шукае. W A S D і Q E рухаюць камеру, як заўсёды
-G moves the selection, Shift+S scales it, X deletes, Tab edits the mesh, Shift+A adds an object, Shift+D duplicates, F3 searches, Numpad 7 looks straight down. W A S D and Q E move the camera as they always do; the mouse as openMapper's own	G перамяшчае вылучанае, Shift+S маштабуе, X выдаляе, Tab правіць меш, Shift+A дадае аб'ект, Shift+D дубліруе, F3 шукае, Num 7 глядзіць уніз. W A S D і Q E рухаюць камеру, як заўсёды; мыш — як у openMapper
+G moves the selection, Shift+S scales it, X deletes, Tab edits the mesh, Shift+A adds an object, Shift+D duplicates, F3 searches, Numpad 7 looks straight down. W A S D and Q E move the camera as they always do; the mouse as openMapper's own	G перамяшчае вылучанае, Shift+S маштабуе, X выдаляе, Tab правіць меш, Shift+A дадае аб'ект, Shift+D дубліруе, F3 шукае, Num 7 глядзіць уніз. W A S D і Q E рухаюць камеру, як заўсёды; мыш: як у openMapper
 Connect to	Злучыць з
 Click the other point (Esc cancels)	Пстрыкніце іншую кропку (Esc адмяняе)
 Pick an end point of a path first	Спачатку абярыце канцавую кропку шляху
@@ -2548,7 +2548,7 @@ The graphics API changes the next time openMapper starts	Графічны API з
 Settings…	Налады…
 Graphics API	Графічны API
 Automatic	Аўтаматычна
-DirectX 12 is the usual choice on Windows; if the chosen API cannot start, openMapper falls back to the automatic one. Takes effect after a restart (OPENMAPPER_BACKEND=dx12 for one run).	DirectX 12 — звычайны выбар у Windows; калі выбраны API не запускаецца, openMapper пераходзіць на аўтаматычны. Дзейнічае пасля перазапуску (OPENMAPPER_BACKEND=dx12 для аднаго запуску).
+DirectX 12 is the usual choice on Windows; if the chosen API cannot start, openMapper falls back to the automatic one. Takes effect after a restart (OPENMAPPER_BACKEND=dx12 for one run).	DirectX 12: звычайны выбар у Windows; калі выбраны API не запускаецца, openMapper пераходзіць на аўтаматычны. Дзейнічае пасля перазапуску (OPENMAPPER_BACKEND=dx12 для аднаго запуску).
 Settings	Налады
 General	Агульныя
 Graphics	Графіка
@@ -2584,10 +2584,10 @@ Invert the wheel	Інвертаваць колца
 Flying builds up speed the longer the keys are held	Палёт набірае хуткасць, чым даўжэй утрымліваюцца клавішы
 Reset the camera	Скінуць камеру
 Surface	Паверхня
-A road drawn or a spline's end dragged onto a road lands on its edge (the ground just beside it counts, so an edge is easy to hold) and at the road's own height; over an object it lands on the object's own face (a kerb, a pavement, a bridge's deck, a platform - a ring marks the place).	Дарога або канец сплайна, наведзеныя на дарогу, кладуцца на яе край (зямля побач таксама лічыцца, каб за край было лёгка ўзяцца) і на яе вышыню; над аб'ектам — на яго грань (бардзюр, тратуар, насціл моста, платформа; месца адзначана кольцам).
+A road drawn or a spline's end dragged onto a road lands on its edge (the ground just beside it counts, so an edge is easy to hold) and at the road's own height; over an object it lands on the object's own face (a kerb, a pavement, a bridge's deck, a platform - a ring marks the place).	Дарога або канец сплайна, наведзеныя на дарогу, кладуцца на яе край (зямля побач таксама лічыцца, каб за край было лёгка ўзяцца) і на яе вышыню; над аб'ектам: на яго грань (бардзюр, тратуар, насціл моста, платформа; месца адзначана кольцам).
 The direction the road runs at this end, degrees. Dragging it rotates the end; the road joined there turns with it.	Кірунак дарогі на гэтым канцы, градусы. Перацягванне паварочвае канец; дарога, злучаная там, паварочваецца разам з ім.
 Snap to road edges and surfaces	Да краёў дарог і паверхняў
-What is drawn beside a road starts on its edge; over an object it starts on the object's own face, at that height	Тое, што малюецца побач з дарогай, пачынаецца на яе краі; над аб'ектам — на яго грані, на яе вышыні
+What is drawn beside a road starts on its edge; over an object it starts on the object's own face, at that height	Тое, што малюецца побач з дарогай, пачынаецца на яе краі; над аб'ектам: на яго грані, на яе вышыні
 Load all tiles at once	Загружаць усе тайлы адразу
 Off: only the tiles round the camera are loaded, as in OMSI 2's editor, and the others are hidden until you click on the empty zone	Выключана: загружаюцца толькі тайлы вакол камеры, як у рэдактары OMSI 2, астатнія схаваныя, пакуль вы не клікнеце па пустой зоне
 Click a spline in the view	Пстрыкніце сплайн у выглядзе
@@ -2597,7 +2597,7 @@ Click the spline it should stand on. It follows that road and keeps its IDCode	�
 That is the one	Гэта ён
 Along a spline	Уздоўж сплайна
 Click a spline: the ground under it, as wide as the brush either side, is brought to the spline's height, and the pieces joined to it come with it	Пстрыкніце па сплайне: зямля пад ім, шырынёй пэндзля ў абодва бакі, прыводзіцца да яго вышыні, і злучаныя з ім кавалкі таксама
-The brush size is how far either side of the spline the ground is brought to its height.	Памер пэндзля — як далёка ў абодва бакі ад сплайна зямля прыводзіцца да яго вышыні.
+The brush size is how far either side of the spline the ground is brought to its height.	Памер пэндзля: як далёка ў абодва бакі ад сплайна зямля прыводзіцца да яго вышыні.
 Align the selected splines	Зямля па выбраных сплайнах
 Select splines first	Спачатку выберыце сплайны
 No spline under the cursor	Пад курсорам няма сплайна
@@ -2638,7 +2638,7 @@ a file the object names is missing	файл, названы аб'ектам, з�
 Another crossing file	Іншы файл скрыжавання
 Crossing paths of the picked object…	Шляхі выбранага скрыжавання…
 Crossing paths	Шляхі скрыжавання
-The paths of a crossing or junction object, its blocking and its traffic light program, edited in a copy of the object - the original is left as it is	Шляхі аб'екта скрыжавання ці развязкі, іх блакаванні і праграму святлафора правяць у копіі аб'екта — арыгінал застаецца як быў
+The paths of a crossing or junction object, its blocking and its traffic light program, edited in a copy of the object - the original is left as it is	Шляхі аб'екта скрыжавання ці развязкі, іх блакаванні і праграму святлафора правяць у копіі аб'екта: арыгінал застаецца як быў
 Footway	Тратуар
 Street	Праезная частка
 Against	Супраць напрамку
@@ -2657,14 +2657,14 @@ in its own file (a copy is made on saving)	у сваім файле (копія 
 Paths	Шляхі
 Add a path	Дадаць шлях
 Remove this path	Выдаліць гэты шлях
-0 is a straight line, above 0 turns right, below 0 left	0 — прамая, больш за 0 — направа, менш за 0 — налева
+0 is a straight line, above 0 turns right, below 0 left	0: прамая, больш за 0: направа, менш за 0: налева
 Direction	Напрамак руху
 Turn signal	Паварот
 Keeps the junction clear	Трымае скрыжаванне вольным
 A vehicle waiting on this path holds the crossing empty for the others (`[crossingproblem]`)	Машына на гэтым шляху трымае скрыжаванне вольным для іншых (`[crossingproblem]`)
 Blocks	Блакуе
 Cycle	Цыкл
-`[traffic_lights_group]`: the seconds of one run. Unset, the longest light's phases add up to it	`[traffic_lights_group]`: секунды аднаго круга. Калі не зададзена — сума фаз самай доўгай праграмы
+`[traffic_lights_group]`: the seconds of one run. Unset, the longest light's phases add up to it	`[traffic_lights_group]`: секунды аднаго круга. Калі не зададзена: сума фаз самай доўгай праграмы
 The phases do not add up to the cycle: the last one holds to its end	Фазы не складаюцца ў цыкл: апошняя трывае да яго канца
 (no name)	(без імя)
 Detector	Дэтэктар
@@ -2687,7 +2687,7 @@ Back to how the object was when it was opened (the file is not touched)	Наза
 Zoom out	Аддаліць
 Zoom in	Наблізіць
 The whole crossing in view	Усё скрыжаванне ў акне
-Drag an end to move it. Ctrl snaps it to another path's end. Wheel zooms, right or middle drag pans	Цягніце канец, каб зрушыць яго. Ctrl прыцягвае да канца іншага шляху. Кола — маштаб, правая ці сярэдняя кнопка — зрух
+Drag an end to move it. Ctrl snaps it to another path's end. Wheel zooms, right or middle drag pans	Цягніце канец, каб зрушыць яго. Ctrl прыцягвае да канца іншага шляху. Кола: маштаб, правая ці сярэдняя кнопка: зрух
 Back to how it was opened	Назад да стану пры адкрыцці
 Nothing to edit yet	Пакуль няма чаго правіць
 Crossing paths…	Шляхі скрыжавання…
@@ -2917,9 +2917,9 @@ Form the ground	Рэльеф па пакрыццях
 Select a road piece first	Спачатку вылучыце кавалак дарогі
 Nothing is joined at its end	Да яго канца нічога не далучана
 Nothing is joined at its start	Да яго пачатку нічога не далучана
-Move: drag an arrow along X, Y or Z, a square in its plane, the circle over the ground	Перамяшчэнне: цягніце стрэлку ўздоўж X, Y або Z, квадрат — у яго плоскасці, круг — па зямлі
+Move: drag an arrow along X, Y or Z, a square in its plane, the circle over the ground	Перамяшчэнне: цягніце стрэлку ўздоўж X, Y або Z, квадрат: у яго плоскасці, круг: па зямлі
 Rotate: drag a ring to turn about X, Y or Z	Паварот: цягніце кольца, каб круціць вакол X, Y або Z
-Scale: drag an arrow to scale along that axis, a square for two, the circle for all three	Маштаб: цягніце стрэлку для маштабу па восі, квадрат — па дзвюх, круг — па ўсіх трох
+Scale: drag an arrow to scale along that axis, a square for two, the circle for all three	Маштаб: цягніце стрэлку для маштабу па восі, квадрат: па дзвюх, круг: па ўсіх трох
 Junctions where the roads meet	Скрыжаванні там, дзе дарогі сустракаюцца
 Streets from the street model	Вуліцы па мадэлі вуліц
 perimeter	перыметр
@@ -2945,7 +2945,7 @@ indicator	па паказальніку павароту
 radio	па радыё
 to the branch	на адгалінаванне
 at random	выпадкова
-spans meet in one point: the game makes no switch there (a frog is three)	пралётаў сыходзяцца ў адной кропцы: гульня не зробіць тут стрэлку (стрэлка — гэта тры)
+spans meet in one point: the game makes no switch there (a frog is three)	пралётаў сыходзяцца ў адной кропцы: гульня не зробіць тут стрэлку (стрэлка: гэта тры)
 Switch	Стрэлка
 no three spans meet there any more	тут больш не сыходзяцца тры пралёты
 A span is in section	Пралёт у секцыі
@@ -2956,7 +2956,7 @@ the frog	развілка
 the insulator	ізалятар
 is not there	не знойдзены
 no wire spline: nothing of the wire is shown on the map	няма сплайна провада: самога провада на карце не відаць
-the wire spline's profile is no pair of thin wires over 3 m: it is laid as it is, and openOMSI will not take it for the wire without trolley.txt	профіль сплайна провада — не пара тонкіх правадоў вышэй за 3 м: ён кладзецца як ёсць, і openOMSI без trolley.txt не прыме яго за провад
+the wire spline's profile is no pair of thin wires over 3 m: it is laid as it is, and openOMSI will not take it for the wire without trolley.txt	профіль сплайна провада: не пара тонкіх правадоў вышэй за 3 м: ён кладзецца як ёсць, і openOMSI без trolley.txt не прыме яго за провад
 a kit of that name is there already	камплект з такім імем ужо ёсць
 Renew the wire from its kit	Абнавіць провад па камплекце
 Theme	Тэма
@@ -3070,7 +3070,7 @@ Code the scripts share: local util = require("modules.util")	Код, агуль�
 Data	Даныя
 Files the scripts read (data/), pictures and sounds	Файлы, якія чытаюць скрыпты (data/), малюнкі і гукі
 Made by openMapper	Зроблена openMapper
-Open a script on the left, or make a new one.\n\nF5 runs the scripts here in the editor, F9 sets a breakpoint, F10 / F11 step,\nCtrl+Space completes, Ctrl+F finds, Ctrl+G goes to a line, Ctrl+/ comments out.	Адкрыйце скрыпт злева або стварыце новы.\n\nF5 запускае скрыпты тут, у рэдактары, F9 ставіць кропку спынення, F10 / F11 — крок,\nCtrl+Space дапаўняе, Ctrl+F шукае, Ctrl+G пераходзіць да радка, Ctrl+/ каментуе.
+Open a script on the left, or make a new one.\n\nF5 runs the scripts here in the editor, F9 sets a breakpoint, F10 / F11 step,\nCtrl+Space completes, Ctrl+F finds, Ctrl+G goes to a line, Ctrl+/ comments out.	Адкрыйце скрыпт злева або стварыце новы.\n\nF5 запускае скрыпты тут, у рэдактары, F9 ставіць кропку спынення, F10 / F11: крок,\nCtrl+Space дапаўняе, Ctrl+F шукае, Ctrl+G пераходзіць да радка, Ctrl+/ каментуе.
 Read only: a file of the installation or made by openMapper	Толькі чытанне: файл усталёўкі або зроблены openMapper
 Problems	Праблемы
 Console	Кансоль
@@ -3127,7 +3127,7 @@ Change this kit	Змяніць гэты камплект
 its wire spline	яго сплайн провада
 its masts, every	яго мачты, кожныя
 The kit names no mast	У камплекце не ўказана мачта
-Frogs and section insulators are put where the wire has them, as the kit names them.	Развілкі і секцыйныя ізалятары ставяцца там, дзе яны ёсць у сетцы, — тыя, што ўказаны ў камплекце.
+Frogs and section insulators are put where the wire has them, as the kit names them.	Развілкі і секцыйныя ізалятары ставяцца там, дзе яны ёсць у сетцы,: тыя, што ўказаны ў камплекце.
 Nothing is laid on the map, the wire is for the game only. A kit (+) names your own models of the wire, its masts, frogs and insulators.	На карту нічога не кладзецца, провад толькі для гульні. Камплект (+) указвае вашы ўласныя мадэлі провада, мачтаў, развілак і ізалятараў.
 Over the selected roads	Над вылучанымі дарогамі
 Select roads in the view first (double-click: a whole road)	Спачатку вылучыце дарогі ў акне выгляду (двайны пстрык: уся дарога)
@@ -3137,7 +3137,7 @@ lane	паласа
 Over the ticked lanes	Над адзначанымі паласамі
 Select one junction to lay the wire over its lanes.	Вылучыце адно скрыжаванне, каб пракласці провад над яго паласамі.
 Draw a span by hand	Намаляваць пралёт уручную
-Click its points in the view; started or ended on a span's end it joins it, on a span's middle it branches off there (a frog)	Пстрыкайце яго кропкі ў акне выгляду; пачаты ці скончаны на канцы пралёта, ён далучаецца да яго, на сярэдзіне пралёта — адгалінаваецца там (развілка)
+Click its points in the view; started or ended on a span's end it joins it, on a span's middle it branches off there (a frog)	Пстрыкайце яго кропкі ў акне выгляду; пачаты ці скончаны на канцы пралёта, ён далучаецца да яго, на сярэдзіне пралёта: адгалінаваецца там (развілка)
 points: click the next in the view	кропак: пстрыкніце наступную ў акне выгляду
 Finish	Гатова
 Read the map's wire splines	Узяць правады са сплайнаў провада карты
@@ -3145,7 +3145,7 @@ Splines drawn as a pair of wires (trolleybus maps made for OMSI 2): a span along
 Network	Сетка
 Voltage	Напружанне
 Wire spacing	Адлегласць паміж правадамі
-How uneven the contact wire is: worn or icy wire 0.003 and more	Няроўнасць кантактнага провада: зношаны або абледзянелы провад — 0.003 і больш
+How uneven the contact wire is: worn or icy wire 0.003 and more	Няроўнасць кантактнага провада: зношаны або абледзянелы провад: 0.003 і больш
 Delete the whole wire	Выдаліць усю кантактную сетку
 trolley.txt goes with the next save; the game reads the map's wire splines again	trolley.txt будзе выдалены пры наступным захаванні; гульня зноў будзе браць правады са сплайнаў провада карты
 Stretches fed by one substation. Where two meet there is a dead stretch (an insulator).	Участкі, якія сілкуюцца ад адной падстанцыі. Там, дзе два сустракаюцца, ёсць мёртвы ўчастак (ізалятар).
@@ -3169,9 +3169,9 @@ A switch where three spans meet (yellow in the view). Every frog gets one.	Ст�
 No frogs yet: lay three spans meeting in one point (a branch).	Развілак пакуль няма: пракладзіце тры пралёты, што сыходзяцца ў адной кропцы (адгалінаванне).
 Spans laid:	Пралётаў пракладзена:
 Wire kit	Камплект кантактнай сеткі
-Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map: the wire spline and the mast, frog and insulator objects. The kit is a .cfg file naming them; change it here, as text, or in any text editor.	Вашы ўласныя мадэлі (зробленыя ў Blender ці дзе заўгодна і пакладзеныя ў тэчку кантэнту), якімі сетка паказваецца на карце: сплайн провада і аб'екты мачты, развілкі і ізалятара. Камплект — гэта файл .cfg, дзе яны ўказаны; змяняйце яго тут, як тэкст, або ў любым тэкставым рэдактары.
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map: the wire spline and the mast, frog and insulator objects. The kit is a .cfg file naming them; change it here, as text, or in any text editor.	Вашы ўласныя мадэлі (зробленыя ў Blender ці дзе заўгодна і пакладзеныя ў тэчку кантэнту), якімі сетка паказваецца на карце: сплайн провада і аб'екты мачты, развілкі і ізалятара. Камплект: гэта файл .cfg, дзе яны ўказаны; змяняйце яго тут, як тэкст, або ў любым тэкставым рэдактары.
 As text	Як тэкст
-The name is the kit's file: make a copy to rename it	Назва — гэта файл камплекта: каб перайменаваць, зрабіце копію
+The name is the kit's file: make a copy to rename it	Назва: гэта файл камплекта: каб перайменаваць, зрабіце копію
 For	Для
 this map	гэтай карты
 every map	усіх карт
@@ -3194,7 +3194,7 @@ every	кожныя
 From a mast's foot to its wire, across the road	Ад асновы мачты да яе провада, упоперак дарогі
 from the wire	ад провада
 Mast turned	Паварот мачты
-For a model whose arm does not reach along its -y: 90 when it reaches along -x, -90 along +x, 180 along +y	Для мадэлі, у якой кранштэйн цягнецца не ўздоўж -y: 90, калі ўздоўж -x, -90 — уздоўж +x, 180 — уздоўж +y
+For a model whose arm does not reach along its -y: 90 when it reaches along -x, -90 along +x, 180 along +y	Для мадэлі, у якой кранштэйн цягнецца не ўздоўж -y: 90, калі ўздоўж -x, -90: уздоўж +x, 180: уздоўж +y
 arm	кранштэйн
 The wire spline's wires	Правады сплайна провада
 high	вышыня
@@ -3206,7 +3206,7 @@ Show the file	Паказаць файл
 Changed to the kit's files:	Заменена на файлы камплекта:
 a display shows the switch of its name	табло паказвае стрэлку з гэтай назвай
 Set by	Кіраванне
-Where it stands when the game reads the wire (at random: drawn once a run; straight in an online game)	Становішча, калі гульня чытае сетку (выпадкова: выбіраецца раз за запуск; у сеткавай гульні — проста)
+Where it stands when the game reads the wire (at random: drawn once a run; straight in an online game)	Становішча, калі гульня чытае сетку (выпадкова: выбіраецца раз за запуск; у сеткавай гульні: проста)
 Contact plate	Кантакт
  m before the frog	 м да развілкі
 Power on from	Ток ад
@@ -3284,7 +3284,7 @@ Branch length	Даўжыня галін
 Fork length	Даўжыня развілкі
 From the road's end to where the branches start; auto: a taper of 1 in 4	Ад канца дарогі да пачатку галін; аўта: пераход 1 да 4
 Slip road of the chosen road type	З'езд выбранага тыпу дарогі
-The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	З'езд будзе выбранага ў інструменце «Дарогі» тыпу (напрыклад, вузкі аднабаковы); выключана — таго ж тыпу, што дарога
+The slip road is of the road type chosen in the Roads tool (a narrower one-way ramp); off, of the road's own	З'езд будзе выбранага ў інструменце «Дарогі» тыпу (напрыклад, вузкі аднабаковы); выключана: таго ж тыпу, што дарога
 History and branches…	Гісторыя і галіны…
 days ago	дн. таму
 (no message)	(без апісання)
@@ -3314,7 +3314,7 @@ The branch goes; versions other branches lead to stay	Галіна выдаля�
 Send as a proposal…	Адправіць як прапанову…
 What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)	Змены выбранай вышэй галіны адным файлам для адпраўкі (ад выбранай версіі або з моманту адгалінавання ад бягучай)
 No versions yet.	Версій пакуль няма.
-Click a version to see what it changed; Ctrl+click a second one to compare the two.	Пстрыкніце версію, каб убачыць яе змены; Ctrl+пстрычка па другой — параўнаць дзве.
+Click a version to see what it changed; Ctrl+click a second one to compare the two.	Пстрыкніце версію, каб убачыць яе змены; Ctrl+пстрычка па другой: параўнаць дзве.
 Keep the message	Захаваць апісанне
 Edit the message	Змяніць апісанне
 Restore this version	Вярнуць гэтую версію
@@ -3322,7 +3322,7 @@ The map as it was then, kept as a new version: nothing after it is lost	Карт
 The map is back as it was in that version	Карта вернута да той версіі
 Could not restore	Не атрымалася вярнуць
 Open as a new branch	Адкрыць як новую галіну
-A new branch from this version (named in the field above), and the map switched to it	Новая галіна ад гэтай версіі (імя — у полі вышэй), і карта пераключаецца на яе
+A new branch from this version (named in the field above), and the map switched to it	Новая галіна ад гэтай версіі (імя: у полі вышэй), і карта пераключаецца на яе
 Could not open it as a branch	Не атрымалася адкрыць як галіну
 Compare with the map as saved	Параўнаць з захаванай картай
 Mark the changes on the map	Паказаць змены на карце
@@ -3489,8 +3489,8 @@ Import another .sli spline and merge its profiles, textures and paths beside thi
 Use on map	Выкарыстаць на карце
 Save changes, reload the spline library and pick this spline in the Roads tool	Захаваць змены, перазагрузіць бібліятэку сплайнаў і выбраць гэты сплайн у інструменце дарог
 Snap	Прывязка
-Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Прыцягваць перацягнутыя вяршыні да блізкіх пунктаў або сеткі 0,05 м (Ctrl — адключыць)
-0 is straight; positive turns right, negative turns left	0 — прамая; дадатнае значэнне паварочвае направа, адмоўнае — налева
+Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)	Прыцягваць перацягнутыя вяршыні да блізкіх пунктаў або сеткі 0,05 м (Ctrl: адключыць)
+0 is straight; positive turns right, negative turns left	0: прамая; дадатнае значэнне паварочвае направа, адмоўнае: налева
 Grade	Ухіл
 Assign	Прызначыць
 Assign the selected palette texture to the selected profile (or double-click a thumbnail)	Прызначыць выбраную тэкстуру палітры выбранаму профілю (або двойчы пстрыкніце мініяцюру)

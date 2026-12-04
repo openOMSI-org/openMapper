@@ -101,7 +101,7 @@ impl SignalWindow {
                         }
                     });
                     prop_row(ui, tr("Aspect", "Показание"), |ui| {
-                        ui.add(egui::DragValue::new(&mut r.signal.1).range(0..=9)).on_hover_text(tr("What the signal shows when this route is clear: 1 proceed, 2 proceed slowly (with a speed limit)…", "Что показывает сигнал, когда маршрут свободен: 1 — ехать, 2 — ехать медленно (с ограничением)…"));
+                        ui.add(egui::DragValue::new(&mut r.signal.1).range(0..=9)).on_hover_text(tr("What the signal shows when this route is clear: 1 proceed, 2 proceed slowly (with a speed limit)…", "Что показывает сигнал, когда маршрут свободен: 1: ехать, 2: ехать медленно (с ограничением)…"));
                     });
                     for (label, v) in [(tr("Distant signal", "Предсигнал"), &mut r.dist_signal), (tr("Next signal", "Следующий сигнал"), &mut r.next_signal)] {
                         prop_row(ui, label, |ui| {
@@ -134,7 +134,7 @@ impl SignalWindow {
                 ui.label(RichText::new(format!("{}: {}", tr("Track pieces", "Участки пути"), r.entries.len())).strong());
                 ui.horizontal_wrapped(|ui| {
                     let label = format!("{} ({})", tr("Take the selected track", "Взять выбранные пути"), pieces.len());
-                    if ui.add_enabled(!pieces.is_empty(), egui::Button::new(label)).on_hover_text(tr("Every rail path of the selected tracks and switches (double-click a track: all of it); replaces the pieces", "Все рельсовые пути выбранных рельсов и стрелок (двойной клик по пути — весь); заменяет участки")).clicked() {
+                    if ui.add_enabled(!pieces.is_empty(), egui::Button::new(label)).on_hover_text(tr("Every rail path of the selected tracks and switches (double-click a track: all of it); replaces the pieces", "Все рельсовые пути выбранных рельсов и стрелок (двойной клик по пути: весь); заменяет участки")).clicked() {
                         r.entries = pieces.iter().map(|(id, p)| [*id, *p, 0, 0]).collect();
                     }
                     if ui.add_enabled(!pieces.is_empty(), egui::Button::new(icons::labelled(Icon::Add, tr("Add them", "Добавить их")))).clicked() {

@@ -195,8 +195,8 @@ impl Editor {
                 }
             }
             // (after the neighbours, which are drawn on top of everything before them: a lane
-            // that runs on the picked path covered it, and only turning the view — which
-            // swings a camera-facing ribbon — let it show again)
+            // that runs on the picked path covered it, and only turning the view, which
+            // swings a camera-facing ribbon, let it show again)
             if let Some(o) = doc.object(k, id) {
                 let abs = assets.object(&o.file).map(|m| m.abs_height).unwrap_or(true);
                 let world = doc.object_world(k, o, abs);

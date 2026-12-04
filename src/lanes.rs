@@ -200,7 +200,7 @@ pub struct LaneTip {
 }
 
 /// The ends within `radius` of `centre`, and nothing else. [`near_skipping`] lays out every
-/// lane in full — hundreds of points a path, then a link check over all of them — which is
+/// lane in full (hundreds of points a path, then a link check over all of them) which is
 /// what the lines on the map need. A click on an end needs the two ends only, and doing the
 /// whole of that every frame is what made the nearby-path modes stall.
 pub fn tips_skipping(doc: &Document, assets: &mut Assets, centre: DVec2, radius: f64, skip: Option<(TileKey, i64)>) -> Vec<LaneTip> {

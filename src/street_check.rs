@@ -65,7 +65,7 @@ fn carriageway(model: &crate::assets::SplineModel, mirror: bool) -> Option<(f64,
 }
 
 /// Whether the ground at `p` is paved: a ground layer of asphalt, concrete or paving laid there
-/// (half strength or more) — a yard drive or car park a road may end on.
+/// (half strength or more), a yard drive or car park a road may end on.
 pub fn on_paving(doc: &Document, p: DVec2) -> bool {
     let k = tile_of(p);
     let Some(t) = doc.tiles.get(&k) else { return false };
@@ -285,7 +285,7 @@ pub fn check(doc: &Document, lib: &Library, assets: &mut Assets, area: Option<(D
                 if !near(pa.truncate()) {
                     continue;
                 }
-                // (structures off the ground — a footbridge's flights and landings — are drawn as they
+                // (structures off the ground (a footbridge's flights and landings) are drawn as they
                 // are built, turning at their landings)
                 if pa.z - doc.ground(pa.truncate()) > 1.5 && pb.z - doc.ground(pb.truncate()) > 1.5 {
                     continue;

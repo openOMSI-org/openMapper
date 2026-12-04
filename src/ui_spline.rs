@@ -482,7 +482,7 @@ impl SplineEditor {
             .current_path
             .as_ref()
             .and_then(|p| p.file_name())
-            .map(|f| format!(" — {}{}", f.to_string_lossy(), if self.dirty { " *" } else { "" }))
+            .map(|f| format!(" - {}{}", f.to_string_lossy(), if self.dirty { " *" } else { "" }))
             .unwrap_or_default();
         let title = format!("{}{title_suffix}", tr("Spline editor", "Редактор сплайнов"));
 
@@ -649,7 +649,7 @@ impl SplineEditor {
                 ui.checkbox(&mut self.show_profiles, tr("Profiles", "Профили"));
                 ui.checkbox(&mut self.show_heights, tr("Height profiles", "Профили высот"));
                 ui.checkbox(&mut self.show_ruler, tr("Ruler", "Линейка"));
-                ui.checkbox(&mut self.snap_2d, tr("Snap", "Привязка")).on_hover_text(tr("Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)", "Притягивать вершины к соседним точкам или сетке 0.05 м (Ctrl — отключить)"));
+                ui.checkbox(&mut self.snap_2d, tr("Snap", "Привязка")).on_hover_text(tr("Snap dragged vertices to nearby points or 0.05 m grid (hold Ctrl to disable)", "Притягивать вершины к соседним точкам или сетке 0.05 м (Ctrl: отключить)"));
                 ui.add(egui::Slider::new(&mut self.view_scale, 0.2..=6.0).fixed_decimals(1).suffix("x"));
                 if ui.small_button(tr("Reset view", "Сбросить вид")).clicked() {
                     self.view_scale = 1.0;
@@ -680,7 +680,7 @@ impl SplineEditor {
                 ui.label(RichText::new(tr("Length", "Длина")).small().color(pal().text_dim));
                 ui.add(egui::DragValue::new(&mut self.preview.length).speed(0.5).range(4.0..=100.0).fixed_decimals(0).suffix(" m"));
                 ui.label(RichText::new(tr("Radius", "Радиус")).small().color(pal().text_dim));
-                ui.add(egui::DragValue::new(&mut self.preview.radius).speed(1.0).range(-500.0..=500.0).fixed_decimals(0).suffix(" m")).on_hover_text(tr("0 is straight; positive turns right, negative turns left", "0 — прямая; больше 0 — направо, меньше 0 — налево"));
+                ui.add(egui::DragValue::new(&mut self.preview.radius).speed(1.0).range(-500.0..=500.0).fixed_decimals(0).suffix(" m")).on_hover_text(tr("0 is straight; positive turns right, negative turns left", "0: прямая; больше 0: направо, меньше 0: налево"));
                 ui.label(RichText::new(tr("Grade", "Уклон")).small().color(pal().text_dim));
                 ui.add(egui::DragValue::new(&mut self.preview.grade_start).speed(0.2).range(-20.0..=20.0).fixed_decimals(1).suffix("%"));
                 ui.add(egui::DragValue::new(&mut self.preview.grade_end).speed(0.2).range(-20.0..=20.0).fixed_decimals(1).suffix("%"));

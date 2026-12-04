@@ -109,7 +109,7 @@ pub(super) fn controls(ctx: &egui::Context, st: &mut UiState, prefs: &Prefs, act
                 }
                 ui.label(cmd.label());
                 let waiting = st.key_capture == Some(*cmd);
-                let text = if waiting { tr("press a key…", "нажмите клавишу…").to_string() } else { map.chord(*cmd).map(|k| k.text()).unwrap_or_else(|| "—".into()) };
+                let text = if waiting { tr("press a key…", "нажмите клавишу…").to_string() } else { map.chord(*cmd).map(|k| k.text()).unwrap_or_else(|| "-".into()) };
                 let also = cmd.also();
                 let mut b = ui.add_sized([130.0, 20.0], egui::Button::new(RichText::new(text).monospace()).selected(waiting));
                 if !also.is_empty() {

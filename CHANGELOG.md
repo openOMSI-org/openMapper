@@ -1,8 +1,18 @@
 # Changelog
 
 Releases are tagged `v<version>`; the downloads are on the
-[Releases](https://github.com/openOMSI-org/openMapper/releases) page, each with the notes of its
+[Releases](https://github.com/turbo-devv/openMapper/releases) page, each with the notes of its
 version from this file.
+
+## 0.3.1 - 2026-12-04
+
+### Changed
+- **Branches made plain** (File > History and branches…): the window says which branch you are on, and picking another in "Switch branch" goes there at once. "+ New branch" asks for a name and the version to start from, and switches to it unless told not to. "Merge into …" lists the other branches with how many versions each has that yours does not. Renaming, deleting (asked once more) and sending a branch as a proposal are under "More", and the (i) beside the branch explains what branches are for. A version's "New branch from here" starts a branch at that version.
+- **openMapper has a website**: [turbo-devv.github.io/openMapper](https://turbo-devv.github.io/openMapper/), with the downloads of the latest release, the documentation and this changelog. The project now lives at [turbo-devv/openMapper](https://github.com/turbo-devv/openMapper); the editor looks for updates there, and the About window and every link point there.
+
+### Fixed
+- **Saving on Windows failed with "Access is denied (os error 5)"** (#163): the copy kept to roll a save back was flushed to the drive through a read-only handle, which Windows refuses. It is now written and flushed through a handle of its own, so maps whose files are read-only save too.
+- **Traffic lights whose script runs its own lamps** (#164): OMSI 2 reads a crossing's light number from a signal head's first text, and openMapper wrote that number over it. A head whose script names its first text for something else (Moskur's lights: `Green_time`, the seconds of their countdown) is no longer taken for a light of the crossing: its texts are kept as typed, nothing is linked or overwritten when it is placed, and the map check no longer says its light is not one of the crossing's. It can still be linked by hand with "Link to an object".
 
 ## 0.3.0 - 2026-12-03
 
@@ -287,7 +297,7 @@ URGENT UPDATE: IMPORTANT FIXES
 - **Faster on big maps**: the overview map's roads are drawn once into a picture instead of being laid out again in every frame, the scene's materials are no longer collected anew in every frame, and which picture a tile shows is looked up on the disk once a second rather than every frame (a map of 66,000 splines went from about 10 to 45 frames a second).
 
 ### Fixed
-- **Start-up on old GL drivers** ([#48](https://github.com/openOMSI-org/openMapper/issues/48)): a driver without surface view formats (such as a GeForce GTX 550 Ti on driver 391.35) no longer ends start-up with "Downlevel flags SURFACE_VIEW_FORMATS are required"; the frame is made sRGB itself and the interface draws into it.
+- **Start-up on old GL drivers** ([#48](https://github.com/turbo-devv/openMapper/issues/48)): a driver without surface view formats (such as a GeForce GTX 550 Ti on driver 391.35) no longer ends start-up with "Downlevel flags SURFACE_VIEW_FORMATS are required"; the frame is made sRGB itself and the interface draws into it.
 
 ## 0.1.15 - 2026-10-27
 
@@ -317,20 +327,20 @@ URGENT UPDATE: IMPORTANT FIXES
 - **Bus pocket settings**: the bay's own width (a road type made in the road maker is written again with that pocket lane), the taper into and out of the bay set separately (or kept alike), as a ratio or as a length in metres, and a bay always gets a taper at both ends: near a road's end or a junction it slides along the road to where there is room, and where there is none nothing is changed (no step in the road).
 - **Complex junction editor, rebuilt**: Auto-Align (a piece goes on in line with the piece it starts from, tangent arcs in two clicks, lines in steps of 15°), Auto-Adapt (a road of another width keeps the edge on the side it bends to, with a taper), Auto-Junction (arms are found from the roads' free ends), a Curve tool for complex turns (a smooth path through any number of points), a Preview of the junction with the roads running out of its arms and the AI's lanes, zoom (wheel, pinch, buttons, F to fit), undo and redo, drag handles at a piece's ends, numbers for the picked piece, mirror, turn, reverse and copy.
 
-- **Controls as in OMSI 2's editor** ([#44](https://github.com/openOMSI-org/openMapper/issues/44)): a new submenu in the View menu next to Camera, then called "Advanced users", off by default. With it on, the middle button turns the view, the right button held and moved up and down zooms, a right click on the ground goes there (Shift + right click opens the menu), the arrows move the camera and the wheel zooms. The scheme is put together from what players report of the original editor, so tell us what differs.
+- **Controls as in OMSI 2's editor** ([#44](https://github.com/turbo-devv/openMapper/issues/44)): a new submenu in the View menu next to Camera, then called "Advanced users", off by default. With it on, the middle button turns the view, the right button held and moved up and down zooms, a right click on the ground goes there (Shift + right click opens the menu), the arrows move the camera and the wheel zooms. The scheme is put together from what players report of the original editor, so tell us what differs.
 
 ### Changed
-- **Junction plates keep the road's texture format** ([#41](https://github.com/openOMSI-org/openMapper/issues/41)): the asphalt made for a plate is written in the format of the road's own texture (bmp, dds, tga, jpg) as `<name>_junction.<ext>`, with its seasonal pictures made the same way and its .cfg and .surf files copied alongside.
-- **Equal junctions share one object** ([#43](https://github.com/openOMSI-org/openMapper/issues/43)): plates that come out the same (shape, lanes, textures) are one object file and one model, named by their contents, instead of a copy for every junction.
+- **Junction plates keep the road's texture format** ([#41](https://github.com/turbo-devv/openMapper/issues/41)): the asphalt made for a plate is written in the format of the road's own texture (bmp, dds, tga, jpg) as `<name>_junction.<ext>`, with its seasonal pictures made the same way and its .cfg and .surf files copied alongside.
+- **Equal junctions share one object** ([#43](https://github.com/turbo-devv/openMapper/issues/43)): plates that come out the same (shape, lanes, textures) are one object file and one model, named by their contents, instead of a copy for every junction.
 
 ### Fixed
-- **Start-up hangs leave a trace** ([#40](https://github.com/openOMSI-org/openMapper/issues/40)): the program logs the stage it is at, writes to the log when the window does not answer for ten seconds (`logs/openmapper.log` in openOMSI's data folder), and lists the installation's maps on a thread of its own.
+- **Start-up hangs leave a trace** ([#40](https://github.com/turbo-devv/openMapper/issues/40)): the program logs the stage it is at, writes to the log when the window does not answer for ten seconds (`logs/openmapper.log` in openOMSI's data folder), and lists the installation's maps on a thread of its own.
 
 ## 0.1.12 - 2026-10-26
 
 ### Fixed
-- **A junction's roadway is as high as the roads' surface** ([#39](https://github.com/openOMSI-org/openMapper/issues/39)): road types drawn above the line they are laid along (the road maker's own sit 10 cm over it) got a junction whose asphalt lay that much under the roads and the kerbs; the plate's roadway now takes the height of the roads' surface.
-- **No crash on exit on Wayland** ([#37](https://github.com/openOMSI-org/openMapper/issues/37)): the program ends right after saving instead of tearing its threads down in order, which crashed in libwayland-client on some Linux systems.
+- **A junction's roadway is as high as the roads' surface** ([#39](https://github.com/turbo-devv/openMapper/issues/39)): road types drawn above the line they are laid along (the road maker's own sit 10 cm over it) got a junction whose asphalt lay that much under the roads and the kerbs; the plate's roadway now takes the height of the roads' surface.
+- **No crash on exit on Wayland** ([#37](https://github.com/turbo-devv/openMapper/issues/37)): the program ends right after saving instead of tearing its threads down in order, which crashed in libwayland-client on some Linux systems.
 
 ## 0.1.11 - 2026-10-26
 
@@ -357,13 +367,13 @@ URGENT UPDATE: IMPORTANT FIXES
 ## 0.1.8 - 2026-10-25
 
 ### Fixed
-- **A cable, a fence or a footpath no longer joins a junction** ([#24](https://github.com/openOMSI-org/openMapper/issues/24)): drawn near a junction plate or a road end, splines nothing drives on took them for roads and became arms of the junction or snapped to its places. Only roads join now, and holding Ctrl while drawing joins nothing, not even a road (no arm, no junction made where it crosses another road).
+- **A cable, a fence or a footpath no longer joins a junction** ([#24](https://github.com/turbo-devv/openMapper/issues/24)): drawn near a junction plate or a road end, splines nothing drives on took them for roads and became arms of the junction or snapped to its places. Only roads join now, and holding Ctrl while drawing joins nothing, not even a road (no arm, no junction made where it crosses another road).
 
 ### Changed
-- **How many tiles are loaded at once is a choice** ([#29](https://github.com/openOMSI-org/openMapper/issues/29)): View > Tiles loaded at once: 9, 25, 49, 100 (as before) or 225 tiles round the camera, the others hidden until a click on the empty zone, for big or very detailed maps that were too heavy.
+- **How many tiles are loaded at once is a choice** ([#29](https://github.com/turbo-devv/openMapper/issues/29)): View > Tiles loaded at once: 9, 25, 49, 100 (as before) or 225 tiles round the camera, the others hidden until a click on the empty zone, for big or very detailed maps that were too heavy.
 
 ### Added
-- **Roads of different width are joined by a taper** ([#30](https://github.com/openOMSI-org/openMapper/issues/30)): where a road is drawn on from the end of one of another width (a 4-lane into a 6-lane), or two such roads meet at a node, a plate that narrows or widens at 1:10 is laid between them, with its lanes joined, as for a junction of two roads. Roads of one width are joined as before. Auto-Adapt in the bottom bar (on by default) turns it off.
+- **Roads of different width are joined by a taper** ([#30](https://github.com/turbo-devv/openMapper/issues/30)): where a road is drawn on from the end of one of another width (a 4-lane into a 6-lane), or two such roads meet at a node, a plate that narrows or widens at 1:10 is laid between them, with its lanes joined, as for a junction of two roads. Roads of one width are joined as before. Auto-Adapt in the bottom bar (on by default) turns it off.
 - **Compulsory stops, request stops and termini**: a bus stop has a kind (Game logic > Bus stops while placing, and in the stop's properties). A compulsory stop always has people waiting and every bus stops; a request stop only serves a bus when somebody gets on or off; a terminus has everybody get off. Each trip says how its buses serve every stop (Lines > a trip > How the stops are served: always, when wanted, drive through, when early: OMSI 2's own `[profile_otherstopping]`), by default from the stop's kind.
 - **How many people wait, get off and where**: a stop's properties hold the most and the fewest people waiting, how many get off (the weight among the stops ahead), the length of the stop and the side of its platform, as OMSI 2 and openOMSI read them from the stop's texts.
 - **Split a pair of stops, and no stop names twice**: the two stops across a road keep one name (renaming one renames the other) until "Split" gives one a name of its own; stops put down by hand get a name no other stop far from them has; a stop whose name another far stop has says so with a button to make it different; the map check lists stops sharing a name with one click to fix.
@@ -375,9 +385,9 @@ URGENT UPDATE: IMPORTANT FIXES
 ## 0.1.7 - 2026-10-25
 
 ### Fixed
-- **Signs and gantries take the picture the map names** ([#28](https://github.com/openOMSI-org/openMapper/pull/28)): an object whose material is declared `[matl_freetex]` ships no picture on purpose, the map's label for the object names one; openMapper ignored the tag and drew a blank board. Now the Hong Kong gantries, light boxes and bus huts show their pictures, each placement its own, and the map check no longer calls such a slot's missing picture missing.
-- **A sign panel or road marking is no longer eaten by the road it stands on** ([#26](https://github.com/openOMSI-org/openMapper/pull/26)): a picture with no transparency at all is drawn solid, so it keeps its whole face instead of being cut in bands. A sign whose picture the content does not ship stays bare, as in the game, instead of taking a same-named picture from another folder.
-- **Fences and guard rails no longer flicker** ([#27](https://github.com/openOMSI-org/openMapper/pull/27)): splines are drawn from the side their faces face, as OMSI draws them, so the two faces a couple of centimetres apart stop fighting in the depth buffer (`OPENMAPPER_NO_CULL=1` draws both sides again, for a comparison).
+- **Signs and gantries take the picture the map names** ([#28](https://github.com/turbo-devv/openMapper/pull/28)): an object whose material is declared `[matl_freetex]` ships no picture on purpose, the map's label for the object names one; openMapper ignored the tag and drew a blank board. Now the Hong Kong gantries, light boxes and bus huts show their pictures, each placement its own, and the map check no longer calls such a slot's missing picture missing.
+- **A sign panel or road marking is no longer eaten by the road it stands on** ([#26](https://github.com/turbo-devv/openMapper/pull/26)): a picture with no transparency at all is drawn solid, so it keeps its whole face instead of being cut in bands. A sign whose picture the content does not ship stays bare, as in the game, instead of taking a same-named picture from another folder.
+- **Fences and guard rails no longer flicker** ([#27](https://github.com/turbo-devv/openMapper/pull/27)): splines are drawn from the side their faces face, as OMSI draws them, so the two faces a couple of centimetres apart stop fighting in the depth buffer (`OPENMAPPER_NO_CULL=1` draws both sides again, for a comparison).
 - **Junction plates came out a dull dark grey** beside the roads they join: they were laid with the installation's dark junction asphalt. They are made of the asphalt of the roads that meet there again (the widest road's, cut so no patch comes along in rows), the installation's only where those roads have none. Use Map > Make the junctions again for junctions made before.
 
 ## 0.1.6 - 2026-10-25
@@ -389,9 +399,9 @@ URGENT UPDATE: IMPORTANT FIXES
 - **Quicker names over stops and start points**: looking up an object in the catalogue no longer allocates, and the map picture's file is checked once a second instead of every frame.
 
 ### Fixed
-- **Objects were drawn from both sides** ([#20](https://github.com/openOMSI-org/openMapper/issues/20)): text on OMSI's helpers and signs (stop signs, numbers) showed through mirrored, and windows modelled once per side showed twice. The back of a face shows nothing now, as in the game.
-- **A long object name or path broke the properties panel** ([#21](https://github.com/openOMSI-org/openMapper/issues/21)): a name without spaces made the panel wider than its range, its rows were cut off and the view shifted on a click. Long names and paths wrap anywhere, long names on buttons are shortened.
-- **Junction plates are written with both sides** ([#23](https://github.com/openOMSI-org/openMapper/issues/23)): a game that culls back faces by another rule than the one tested no longer leaves a gap where the plate should be. Use Edit > Make the junctions again for junctions made before.
+- **Objects were drawn from both sides** ([#20](https://github.com/turbo-devv/openMapper/issues/20)): text on OMSI's helpers and signs (stop signs, numbers) showed through mirrored, and windows modelled once per side showed twice. The back of a face shows nothing now, as in the game.
+- **A long object name or path broke the properties panel** ([#21](https://github.com/turbo-devv/openMapper/issues/21)): a name without spaces made the panel wider than its range, its rows were cut off and the view shifted on a click. Long names and paths wrap anywhere, long names on buttons are shortened.
+- **Junction plates are written with both sides** ([#23](https://github.com/turbo-devv/openMapper/issues/23)): a game that culls back faces by another rule than the one tested no longer leaves a gap where the plate should be. Use Edit > Make the junctions again for junctions made before.
 
 ## 0.1.5 - 2026-10-24
 
@@ -416,21 +426,21 @@ URGENT UPDATE: IMPORTANT FIXES
 
 ### Changed
 - A window nobody touches redraws about 20 times a second instead of every frame.
-- New editor installations start with Medium graphics ([#15](https://github.com/openOMSI-org/openMapper/issues/15)).
-- Both ZIP dependencies and TLS updated; ZIP 9 compatibility fixed ([#14](https://github.com/openOMSI-org/openMapper/pull/14)).
+- New editor installations start with Medium graphics ([#15](https://github.com/turbo-devv/openMapper/issues/15)).
+- Both ZIP dependencies and TLS updated; ZIP 9 compatibility fixed ([#14](https://github.com/turbo-devv/openMapper/pull/14)).
 
 ### Fixed
-- **The editor starts on native Wayland**: an 8-bit window format is picked first ([#19](https://github.com/openOMSI-org/openMapper/pull/19)).
-- **A save that cannot finish rolls the map files back** instead of leaving them half written ([#13](https://github.com/openOMSI-org/openMapper/pull/13)).
+- **The editor starts on native Wayland**: an 8-bit window format is picked first ([#19](https://github.com/turbo-devv/openMapper/pull/19)).
+- **A save that cannot finish rolls the map files back** instead of leaving them half written ([#13](https://github.com/turbo-devv/openMapper/pull/13)).
 - **The Map editor camera** looks and flies like a 3D editor's: the right button held looks round (the cursor held and hidden), W A S D fly with Q down and E up, the wheel sets the speed meanwhile and otherwise zooms to the cursor, the middle button pans.
 - **Unity-style camera was jerky** with the right button: the cursor is held and hidden while it looks round, the turn comes from the mouse's own motion applied once per frame (no more jumps at the screen's edge), and lifting the eye over the ground is shown at once instead of easing while the view turns.
-- **A road can leave a junction** ([#18](https://github.com/openOMSI-org/openMapper/issues/18)): clicking on a junction's plate (anywhere on it, its corners and the open side too) starts a new road from its middle, as another arm of it. The road ends at the plate's edge and a loose road end at it no longer takes the click.
-- **Out of graphics memory** ([#16](https://github.com/openOMSI-org/openMapper/issues/16)): a tile of plain ground now costs the graphics card only its terrain (the paint masks and the ground cut are made only for tiles that have paint or roads, and one shared blank is used otherwise), so a map of thousands of tiles fits. If the graphics memory still runs out, the editor lets go of what it can build again and goes on instead of closing; blocks are no longer set aside beyond what is used.
+- **A road can leave a junction** ([#18](https://github.com/turbo-devv/openMapper/issues/18)): clicking on a junction's plate (anywhere on it, its corners and the open side too) starts a new road from its middle, as another arm of it. The road ends at the plate's edge and a loose road end at it no longer takes the click.
+- **Out of graphics memory** ([#16](https://github.com/turbo-devv/openMapper/issues/16)): a tile of plain ground now costs the graphics card only its terrain (the paint masks and the ground cut are made only for tiles that have paint or roads, and one shared blank is used otherwise), so a map of thousands of tiles fits. If the graphics memory still runs out, the editor lets go of what it can build again and goes on instead of closing; blocks are no longer set aside beyond what is used.
 
 ## 0.1.3 - 2026-10-24
 
 ### Changed
-- **Selection no longer covers what is selected** ([#11](https://github.com/openOMSI-org/openMapper/issues/11)): a selected road or object is not painted orange any more. A road shows a thin outline along its two edges, an object a small ball; the road, kerb or object stays visible under it.
+- **Selection no longer covers what is selected** ([#11](https://github.com/turbo-devv/openMapper/issues/11)): a selected road or object is not painted orange any more. A road shows a thin outline along its two edges, an object a small ball; the road, kerb or object stays visible under it.
 - **Grips are balls sized by the road**: the points that reshape a selected spline are small shaded balls, as big as the spline is wide (a kerb's small, a street's larger) and never smaller than a few pixels however far the camera is. They are picked by the ray through the ball, with room beyond its edge, so a click near the edge works.
 - The licence is GNU AGPL v3 only (`AGPL-3.0-only`), as openOMSI's; the earlier MIT notice stays for the versions distributed under it.
 - Dependencies updated: `rfd` 0.17, `base64` 0.23, `tiny-skia` 0.12, `serde_json`, and the GitHub Actions of the release setup.
@@ -465,12 +475,12 @@ URGENT UPDATE: IMPORTANT FIXES
 - The Objects tool shows the points where roads and junction pieces can be joined (free road ends and the helper points of pieces on the map); a junction piece lines up with another piece's point as well as with a road end.
 
 ### Fixed
-- Google imagery: when Google refuses with "not available for your account and region" (accounts billed in the European Economic Area get no Google satellite tiles) the message now says so and what to do ([#7](https://github.com/openOMSI-org/openMapper/issues/7)).
+- Google imagery: when Google refuses with "not available for your account and region" (accounts billed in the European Economic Area get no Google satellite tiles) the message now says so and what to do ([#7](https://github.com/turbo-devv/openMapper/issues/7)).
 - An object put on a road stays on it, turned along the road when Auto-Align is on, at the road's own height, instead of being pushed to the roadside or sunk in the ground under a raised road.
 
 ## 0.1.0 - 2026-10-23
 
-The first release: a map editor for [openOMSI](https://openomsi.org/) that opens, edits and saves
+The first release: a map editor for [openOMSI](https://github.com/turbo-devv/openOMSI-fork) that opens, edits and saves
 OMSI 2 maps. Builds for Windows, macOS and Linux, each for x64 and ARM64. It needs an installed
 OMSI 2; the original folder is never written to, maps and imported assets go into openOMSI's
 content folder.

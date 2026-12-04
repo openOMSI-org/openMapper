@@ -29,7 +29,7 @@ pub(super) fn water_panel(ui: &mut egui::Ui, ed: &mut Editor) {
         ed.end_panel_step_if_idle(ui.ctx());
     }
     let mut lamps = ed.doc.as_ref().and_then(|d| d.tiles.get(&k)).map(|t| t.tile.variable_terrain_lightmap).unwrap_or(false);
-    if check(ui, &mut lamps, tr("Lamps light the ground at night", "Фонари освещают землю ночью")).on_hover_text(tr("The game works out the light pools of the street lamps on and round this tile when it loads it ([variable_terrainlightmap]); off, it shows the tile's light map file as it is", "Игра рассчитывает пятна света фонарей на этом тайле и вокруг при загрузке ([variable_terrainlightmap]); выключено — показывает файл карты освещения тайла как есть")).changed() {
+    if check(ui, &mut lamps, tr("Lamps light the ground at night", "Фонари освещают землю ночью")).on_hover_text(tr("The game works out the light pools of the street lamps on and round this tile when it loads it ([variable_terrainlightmap]); off, it shows the tile's light map file as it is", "Игра рассчитывает пятна света фонарей на этом тайле и вокруг при загрузке ([variable_terrainlightmap]); выключено: показывает файл карты освещения тайла как есть")).changed() {
         ed.set_tile_lamplight(k, lamps);
     }
 }
@@ -242,7 +242,7 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                     egui::Grid::new("att row").num_columns(2).spacing(Vec2::new(8.0, 5.0)).show(ui, |ui| {
                         prop_row(ui, tr("Every", "Шаг"), |ui| {
                             // (0: one object only)
-                            let r = ui.add(egui::DragValue::new(&mut every).speed(0.1).range(0.0..=500.0).max_decimals(2).suffix(" m")).on_hover_text(tr("Distance between two copies; 0: one object only", "Расстояние между копиями; 0 — только один объект"));
+                            let r = ui.add(egui::DragValue::new(&mut every).speed(0.1).range(0.0..=500.0).max_decimals(2).suffix(" m")).on_hover_text(tr("Distance between two copies; 0: one object only", "Расстояние между копиями; 0: только один объект"));
                             if r.changed() {
                                 changed = Some((Some(every.max(0.0)), None, None));
                             }
@@ -300,7 +300,7 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                     ui.add_space(6.0);
                     ui.label(RichText::new(if is_stop { tr("Stop name", "Название остановки") } else if tree { tr("This tree", "Это дерево") } else { tr("Texts", "Тексты") }).strong());
                     if !is_stop && !tree && !names.is_empty() {
-                        ui.label(RichText::new(tr("Shown on the object (@ starts a new line)", "Видны на объекте (@ — новая строка)")).small().color(pal().text_dim));
+                        ui.label(RichText::new(tr("Shown on the object (@ starts a new line)", "Видны на объекте (@: новая строка)")).small().color(pal().text_dim));
                     }
                     let n = if is_stop { 1 } else { labels.len().max(names.len()).max(1) };
                     while labels.len() < n {
@@ -378,7 +378,7 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                                                 for (n, name) in names.iter().enumerate() {
                                                     ui.selectable_value(&mut v, n as u8, *name);
                                                 }
-                                            }).response.on_hover_text(tr("How the texture's transparency is used: cut out for leaves and fences, blended for glass", "Как используется прозрачность текстуры: вырезной — листья и заборы, полупрозрачный — стекло"));
+                                            }).response.on_hover_text(tr("How the texture's transparency is used: cut out for leaves and fences, blended for glass", "Как используется прозрачность текстуры: вырезной: листья и заборы, полупрозрачный: стекло"));
                                         });
                                         if v != *alpha {
                                             actions.push(Action::SetAlpha(o.file.clone(), pi, tex.clone(), *index, v));
@@ -463,7 +463,7 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                     let mut mode = s.terrain_align.map(|v| v as u8).unwrap_or(s.terrain_align_flag as u8);
                     prop_row(ui, tr("Skew", "Скос"), |ui| {
                         ui.horizontal(|ui| {
-                            let a = ui.add(egui::DragValue::new(&mut skew.0).speed(0.01).range(-4.0..=4.0).max_decimals(3)).on_hover_text(tr("The start cut on a slant: 1 is 45° (two fences meeting at a corner: 1 and -1)", "Скошенный срез в начале: 1 — это 45° (два забора в углу: 1 и -1)"));
+                            let a = ui.add(egui::DragValue::new(&mut skew.0).speed(0.01).range(-4.0..=4.0).max_decimals(3)).on_hover_text(tr("The start cut on a slant: 1 is 45° (two fences meeting at a corner: 1 and -1)", "Скошенный срез в начале: 1: это 45° (два забора в углу: 1 и -1)"));
                             let b = ui.add(egui::DragValue::new(&mut skew.1).speed(0.01).range(-4.0..=4.0).max_decimals(3)).on_hover_text(tr("The end cut on a slant", "Скошенный срез в конце"));
                             if a.changed() || b.changed() {
                                 spline_extra = Some((skew.0, skew.1, mode));
@@ -544,7 +544,7 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                 Sel::Object(k, id) => ed.doc.as_ref().and_then(|d| crate::selection::any_object(d, k, id)).and_then(|o| lib.find(&o.file)).map(|a| a.category == crate::library::Category::Trees).unwrap_or(false),
                 _ => false,
             };
-            if matches!(sel, Sel::Object(..)) && !is_tree && ui.button(icons::labelled(Icon::Flatten, tr("Level ground", "Выровнять землю"))).on_hover_text(tr("The ground under it made level with its foot, blending in 3 m round it (a house on a slope)", "Земля под ним — ровно на уровне основания, с плавным переходом 3 м вокруг (дом на склоне)")).clicked() {
+            if matches!(sel, Sel::Object(..)) && !is_tree && ui.button(icons::labelled(Icon::Flatten, tr("Level ground", "Выровнять землю"))).on_hover_text(tr("The ground under it made level with its foot, blending in 3 m round it (a house on a slope)", "Земля под ним: ровно на уровне основания, с плавным переходом 3 м вокруг (дом на склоне)")).clicked() {
                 ed.level_request = true;
             }
             if ui.button(icons::labelled(Icon::SelectAll, tr("All like it", "Все такие"))).on_hover_text(tr("Select every one of this type on the map", "Выбрать все такие на карте")).clicked() {

@@ -481,7 +481,7 @@ impl ChronoWindow {
                 });
                 ui.add(egui::TextEdit::multiline(&mut e.description).hint_text(tr("What changes (shown where the date is chosen)", "Что меняется (видно при выборе даты)")).desired_rows(2).desired_width(f32::INFINITY));
                 ui.add_space(4.0);
-                ui.label(RichText::new(tr("From its first day, the selection in the view:", "С его первого дня — выделенное в окне вида:")).strong());
+                ui.label(RichText::new(tr("From its first day, the selection in the view:", "С его первого дня: выделенное в окне вида:")).strong());
                 ui.horizontal_wrapped(|ui| {
                     let any = n_sel > 0;
                     if ui.add_enabled(any, egui::Button::new(icons::labelled(Icon::Add, tr("appears", "появляется")))).on_hover_text(tr("Taken out of the map into the scenario: it is there from the scenario's first day on (place it first, then press this)", "Убирается из карты в сценарий: появляется с первого дня сценария (сначала поставьте, потом нажмите)")).clicked() {
@@ -609,7 +609,7 @@ impl ChronoWindow {
                     session_toggle = true;
                 }
                 if self.tt_session.is_some() {
-                    ui.label(RichText::new(tr("The Lines window shows its timetable (the map's with its own laid over): lines, trips and tours edited there are the scenario's; a line of the map taken away is taken off from its day.", "Окно линий показывает его расписание (карты с наложенным своим): правки линий, рейсов и выходов там — сценария; убранная линия карты снимается с его дня.")).color(pal().accent));
+                    ui.label(RichText::new(tr("The Lines window shows its timetable (the map's with its own laid over): lines, trips and tours edited there are the scenario's; a line of the map taken away is taken off from its day.", "Окно линий показывает его расписание (карты с наложенным своим): правки линий, рейсов и выходов там: сценария; убранная линия карты снимается с его дня.")).color(pal().accent));
                     ui.horizontal(|ui| {
                         if ui.button(icons::labelled(Icon::Check, tr("Done with its timetable", "Готово с расписанием"))).clicked() {
                             tt_toggle = true;
@@ -622,7 +622,7 @@ impl ChronoWindow {
                     tt_toggle = true;
                 }
                 if self.lists_session.is_some() {
-                    ui.label(RichText::new(tr("The Traffic window shows its AI lists (the map's with its own added): vehicles and type groups added there, and a depot's own depot file, are the scenario's from its day.", "Окно трафика показывает его списки ИИ (карты с добавленным своим): добавленные там машины и группы типов и свой файл депо — сценария с его дня.")).color(pal().accent));
+                    ui.label(RichText::new(tr("The Traffic window shows its AI lists (the map's with its own added): vehicles and type groups added there, and a depot's own depot file, are the scenario's from its day.", "Окно трафика показывает его списки ИИ (карты с добавленным своим): добавленные там машины и группы типов и свой файл депо: сценария с его дня.")).color(pal().accent));
                     ui.horizontal(|ui| {
                         if ui.button(icons::labelled(Icon::Check, tr("Done with its AI lists", "Готово со списками ИИ"))).clicked() {
                             lists_toggle = true;
@@ -631,7 +631,7 @@ impl ChronoWindow {
                             actions.push(crate::ui::Action::OpenTraffic);
                         }
                     });
-                } else if ui.button(icons::labelled(Icon::Edit, tr("Edit its AI lists", "Править его списки ИИ"))).on_hover_text(tr("Vehicles it adds to the groups and depots (OMSI's ailists_#upd.cfg); taking one away is the map's own business", "Машины, которые он добавляет в группы и депо (ailists_#upd.cfg OMSI); убирать машины — дело самой карты")).clicked() {
+                } else if ui.button(icons::labelled(Icon::Edit, tr("Edit its AI lists", "Править его списки ИИ"))).on_hover_text(tr("Vehicles it adds to the groups and depots (OMSI's ailists_#upd.cfg); taking one away is the map's own business", "Машины, которые он добавляет в группы и депо (ailists_#upd.cfg OMSI); убирать машины: дело самой карты")).clicked() {
                     lists_toggle = true;
                 }
                 ui.horizontal(|ui| {

@@ -1,0 +1,19 @@
+{
+  "name": "openmapper-site",
+  "private": true,
+  "type": "module",
+  "description": "The openMapper website: a static site generated from site/, docs/ and CHANGELOG.md",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check",
+    "preview": "node build.mjs && mkdir -p .preview && ln -sfn ../dist .preview/openMapper && echo 'http://localhost:4173/openMapper/' && python3 -m http.server 4173 -d .preview"
+  },
+  "dependencies": {
+    "highlight.js": "11.11.1",
+    "markdown-it": "14.3.3"
+  }
+}

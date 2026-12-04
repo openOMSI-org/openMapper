@@ -591,7 +591,7 @@ impl App {
         let Some((world, m)) = self.crossing_place() else { return };
         let Some((o, d)) = self.view_ray() else { return };
         // (the disc is drawn just above the end: the ray meets that height, not the object's
-        // own ground — meeting the ground put the point tens of metres from the cursor
+        // own ground, meeting the ground put the point tens of metres from the cursor
         // whenever the path sat above the pivot)
         let handle = self.crossing.map_ends().into_iter().find(|(ii, ae, _)| *ii == i && *ae == at_end).map(|(_, _, q)| q);
         let Some(q) = handle else { return };

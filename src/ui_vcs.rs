@@ -43,6 +43,14 @@ struct MergeView {
     renumbered: usize,
 }
 
+/// The small form under the branch bar: one thing at a time, its own name field.
+#[derive(Debug, Clone, PartialEq)]
+enum BranchForm {
+    /// A new branch from `from` (a version), switched to at once when `switch`.
+    New { name: String, from: String, from_label: String, switch: bool },
+    Rename { name: String },
+}
+
 #[derive(Default)]
 pub struct VcsWindow {
     pub open: bool,
@@ -58,9 +66,17 @@ pub struct VcsWindow {
     diff_running: bool,
     /// The changes marked on the map.
     overlay: bool,
-    /// The branch the buttons act on.
+    /// The branch a proposal is sent from (the one the map is on unless one is picked in the
+    /// "Send" menu).
     branch: String,
-    name: String,
+    /// The branch form open under the branch bar, if any.
+    form: Option<BranchForm>,
+    /// Each branch: when its last version was made and how many versions it has that the
+    /// branch the map is on has not (read with the timeline).
+    tips: BTreeMap<String, (u64, usize)>,
+    /// A branch to delete, waiting for the second click.
+    confirm_delete: Option<String>,
+    help: bool,
     message: String,
     edit: Option<(String, String)>,
     merge: Option<MergeView>,
@@ -184,8 +200,20 @@ impl VcsWindow {
         let Some(repo) = &self.repo else { return };
         self.refs = repo.refs();
         self.timeline = repo.timeline();
-        if !self.refs.branches.contains_key(&self.branch) {
-            self.branch = self.refs.head.clone();
+        self.branch = self.refs.head.clone();
+        let here = self.refs.branches.get(&self.refs.head).map(|id| repo.ancestors(id)).unwrap_or_default();
+        self.tips = self
+            .refs
+            .branches
+            .iter()
+            .map(|(b, id)| {
+                let time = self.timeline.iter().find(|c| c.id == *id).map(|c| c.time).unwrap_or(0);
+                let ahead = if *b == self.refs.head { 0 } else { repo.ancestors(id).difference(&here).count() };
+                (b.clone(), (time, ahead))
+            })
+            .collect();
+        if self.confirm_delete.as_ref().is_some_and(|b| !self.refs.branches.contains_key(b)) {
+            self.confirm_delete = None;
         }
         self.selected.retain(|id| self.timeline.iter().any(|c| c.id == *id));
         self.stale = false;
@@ -260,12 +288,9 @@ impl VcsWindow {
             ui.separator();
             ui.horizontal(|ui| {
                 ui.add(egui::TextEdit::singleline(&mut self.message).hint_text(tr("What this version is", "Что это за версия")).desired_width(240.0));
-                if ui.add_enabled(!dirty, egui::Button::new(icons::labelled(Icon::Bookmark, tr("Keep a version", "Сохранить версию")))).on_hover_text(tr("The map as saved, kept in its history with this message", "Карта в сохранённом виде попадёт в историю с этим описанием")).on_disabled_hover_text(tr("Save the map first, and choose a branch other than the one the map is on", "Сначала сохраните карту и выберите другую ветку, не ту, на которой карта")).clicked() {
+                if ui.add_enabled(!dirty, egui::Button::new(icons::labelled(Icon::Bookmark, tr("Keep a version", "Сохранить версию")))).on_hover_text(tr("The map as saved, kept in its history with this message", "Карта в сохранённом виде попадёт в историю с этим описанием")).on_disabled_hover_text(tr("Save the map first: a version is the map as saved", "Сначала сохраните карту: версия это карта в сохранённом виде")).clicked() {
                     let m = std::mem::take(&mut self.message);
                     self.record(if m.trim().is_empty() { tr("Version", "Версия").to_string() } else { m });
-                }
-                if ui.button(icons::labelled(Icon::Import, tr("Open a proposal…", "Открыть предложение…"))).clicked() {
-                    self.open_proposal(ed, &repo);
                 }
             });
             if let Some(e) = &self.error {
@@ -281,72 +306,225 @@ impl VcsWindow {
     }
 
     fn branches(&mut self, ui: &mut egui::Ui, ed: &mut Editor, repo: &Repo, dirty: bool, actions: &mut Vec<Action>) {
+        let head = self.refs.head.clone();
+        let head_tip = self.refs.branches.get(&head).cloned();
+        // Where the map is: one line, always in sight.
         ui.horizontal(|ui| {
-            ui.label(tr("Branch:", "Ветка:"));
-            egui::ComboBox::from_id_salt("vcs branch").width(180.0).selected_text(&self.branch).show_ui(ui, |ui| {
-                for b in self.refs.branches.keys() {
-                    let mark = if *b == self.refs.head { format!("{b}  ✓") } else { b.clone() };
-                    ui.selectable_value(&mut self.branch, b.clone(), mark);
+            ui.label(Icon::Split.text(16.0).color(pal().accent));
+            ui.label(RichText::new(tr("You are on branch", "Вы на ветке")).color(pal().text_dim));
+            ui.label(RichText::new(&head).strong().color(pal().accent));
+            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                if ui.add(egui::Button::new(Icon::Info.text(14.0)).frame(false)).on_hover_text(tr("What are branches?", "Что такое ветки?")).clicked() {
+                    self.help = !self.help;
                 }
             });
-            let other = self.branch != self.refs.head;
-            if ui.add_enabled(other && !dirty, egui::Button::new(icons::labelled(Icon::Swap, tr("Switch to it", "Перейти на неё")))).on_hover_text(tr("The map's files become this branch's; the map is read again", "Файлы карты станут файлами этой ветки; карта будет прочитана заново")).on_disabled_hover_text(tr("Save the map first, and choose a branch other than the one the map is on", "Сначала сохраните карту и выберите другую ветку, не ту, на которой карта")).clicked() {
-                match repo.switch(&self.branch, &self.author()) {
-                    Ok(()) => {
-                        ed.toast(format!("{} {}", tr("On branch", "На ветке"), self.branch));
-                        self.reopen(actions);
-                    }
-                    Err(e) => self.failed(ed, tr("Could not switch", "Не удалось переключиться"), e),
-                }
-            }
-            if ui.add_enabled(other && !dirty, egui::Button::new(icons::labelled(Icon::Merge, tr("Merge into the current one", "Влить в текущую")))).on_disabled_hover_text(tr("Save the map first", "Сначала сохраните карту")).clicked() {
-                if let Some(c) = self.refs.branches.get(&self.branch).and_then(|id| repo.commit(id)) {
-                    self.preview_merge(ed, repo, c);
-                }
-            }
         });
+        if self.help {
+            egui::Frame::group(ui.style()).show(ui, |ui| {
+                ui.label(RichText::new(tr(
+                    "Every save of the map is kept as a version on the branch you are on.\n\
+                     A branch is a separate line of versions: make one to try something out (a new district, another timetable) without touching the main map.\n\
+                     Switching branch puts that branch's map on disk and opens it. Your other branches stay as they were.\n\
+                     Happy with a branch? Switch back to main and merge it in. Not happy? Delete it.",
+                    "Каждое сохранение карты становится версией на текущей ветке.\n\
+                     Ветка это отдельная линия версий: создайте её, чтобы попробовать что-то (новый район, другое расписание), не трогая основную карту.\n\
+                     При переключении ветки её карта записывается на диск и открывается. Остальные ветки остаются как были.\n\
+                     Ветка удалась? Вернитесь на main и влейте её. Не удалась? Удалите её.",
+                )).small());
+            });
+        }
         if dirty {
-            ui.horizontal(|ui| {
-                ui.label(RichText::new(tr("The map has unsaved changes: save it before switching or merging.", "На карте есть несохранённые изменения: сохраните её перед переключением или слиянием.")).color(pal().warn));
+            ui.horizontal_wrapped(|ui| {
+                ui.label(RichText::new(tr("Unsaved changes: save the map before switching or merging.", "Есть несохранённые изменения: сохраните карту перед переключением или слиянием.")).color(pal().warn));
                 if ui.small_button(icons::labelled(Icon::Save, tr("Save", "Сохранить"))).clicked() {
                     actions.push(Action::Save);
                 }
             });
         }
-        ui.horizontal(|ui| {
-            ui.add(egui::TextEdit::singleline(&mut self.name).hint_text(tr("branch name", "имя ветки")).desired_width(150.0));
-            let at = self.selected.first().cloned().or_else(|| self.refs.branches.get(&self.refs.head).cloned());
-            let named = !self.name.trim().is_empty();
-            if ui.add_enabled(named && at.is_some(), egui::Button::new(icons::labelled(Icon::Split, tr("New branch", "Новая ветка")))).on_hover_text(tr("From the version selected (or the last one); the map stays on its branch", "От выбранной версии (или последней); карта остаётся на своей ветке")).on_disabled_hover_text(tr("Type a name in the field first", "Сначала введите имя в поле")).clicked() {
-                match repo.create_branch(&self.name, &at.unwrap_or_default()) {
+        let ago_of = |tips: &BTreeMap<String, (u64, usize)>, b: &str| tips.get(b).map(|(t, _)| if *t > 0 { ago(*t) } else { String::new() }).unwrap_or_default();
+        let mut switch_to: Option<String> = None;
+        let mut merge_from: Option<String> = None;
+        let mut send_from: Option<String> = None;
+        let mut open_proposal = false;
+        ui.horizontal_wrapped(|ui| {
+            // Switch: pick a branch and the map is on it.
+            egui::ComboBox::from_id_salt("vcs branch").width(200.0).selected_text(icons::labelled(Icon::Swap, tr("Switch branch", "Сменить ветку"))).show_ui(ui, |ui| {
+                for b in self.refs.branches.keys() {
+                    let here = *b == head;
+                    let when = ago_of(&self.tips, b);
+                    let text = if here { format!("✓ {b}   {}", tr("(you are here)", "(вы здесь)")) } else { format!("    {b}   {when}") };
+                    let r = ui.add_enabled(!here && !dirty, egui::Button::selectable(here, text));
+                    let r = if dirty { r.on_disabled_hover_text(tr("Save the map first", "Сначала сохраните карту")) } else { r };
+                    if r.clicked() {
+                        switch_to = Some(b.clone());
+                    }
+                }
+            })
+            .response
+            .on_hover_text(tr("The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.", "Файлы карты станут файлами выбранной ветки, и карта откроется заново. Ничего не теряется: ветка, с которой вы уходите, сохраняет свои версии."));
+            if ui.add_enabled(head_tip.is_some(), egui::Button::new(icons::labelled(Icon::Add, tr("New branch", "Новая ветка")))).on_hover_text(tr("A new branch starting from the map as it is now", "Новая ветка, начиная с карты в её нынешнем виде")).clicked() {
+                let (from, from_label) = match self.selected.as_slice() {
+                    [one] => (one.clone(), self.timeline.iter().find(|c| c.id == *one).map(short).unwrap_or_default()),
+                    _ => (head_tip.clone().unwrap_or_default(), format!("{} {head}", tr("the latest version of", "последней версии ветки"))),
+                };
+                self.form = Some(BranchForm::New { name: String::new(), from, from_label, switch: true });
+            }
+            let others: Vec<String> = self.refs.branches.keys().filter(|b| **b != head).cloned().collect();
+            ui.add_enabled_ui(!others.is_empty() && !dirty, |ui| {
+                ui.menu_button(icons::labelled(Icon::Merge, &format!("{} {head}…", tr("Merge into", "Влить в"))), |ui| {
+                    ui.label(RichText::new(tr("Bring a branch's changes into the one you are on:", "Перенести изменения ветки в текущую:")).small().color(pal().text_dim));
+                    for b in &others {
+                        let ahead = self.tips.get(b).map(|t| t.1).unwrap_or(0);
+                        let text = if ahead == 0 { format!("{b}   ({})", tr("nothing new", "ничего нового")) } else { format!("{b}   (+{ahead} {})", tr("versions", "версий")) };
+                        if ui.button(text).clicked() {
+                            merge_from = Some(b.clone());
+                            ui.close();
+                        }
+                    }
+                });
+            })
+            .response
+            .on_disabled_hover_text(if dirty { tr("Save the map first", "Сначала сохраните карту") } else { tr("There is no other branch to merge yet", "Пока нет другой ветки для слияния") });
+            ui.menu_button(tr("More", "Ещё"), |ui| {
+                if ui.button(icons::labelled(Icon::Edit, &format!("{} «{head}»…", tr("Rename", "Переименовать")))).clicked() {
+                    self.form = Some(BranchForm::Rename { name: head.clone() });
+                    ui.close();
+                }
+                ui.menu_button(icons::labelled(Icon::Delete, tr("Delete a branch", "Удалить ветку")), |ui| {
+                    if others.is_empty() {
+                        ui.label(RichText::new(tr("Only the branch you are on: it cannot be deleted", "Только текущая ветка: её нельзя удалить")).small().color(pal().text_dim));
+                    }
+                    for b in &others {
+                        if ui.button(b).clicked() {
+                            self.confirm_delete = Some(b.clone());
+                            ui.close();
+                        }
+                    }
+                });
+                ui.separator();
+                ui.menu_button(icons::labelled(Icon::Share, tr("Send a branch as a proposal", "Отправить ветку как предложение")), |ui| {
+                    ui.label(RichText::new(tr("Its changes, as one file someone else can open in their copy of the map", "Её изменения одним файлом, который другой человек откроет в своей копии карты")).small().color(pal().text_dim));
+                    for b in self.refs.branches.keys() {
+                        if ui.button(b).clicked() {
+                            send_from = Some(b.clone());
+                            ui.close();
+                        }
+                    }
+                });
+                if ui.button(icons::labelled(Icon::Import, tr("Open a proposal…", "Открыть предложение…"))).clicked() {
+                    open_proposal = true;
+                    ui.close();
+                }
+            });
+        });
+        self.branch_form(ui, ed, repo, dirty, actions);
+        if let Some(b) = self.confirm_delete.clone() {
+            ui.horizontal_wrapped(|ui| {
+                ui.label(RichText::new(format!("{} «{b}»? {}", tr("Delete the branch", "Удалить ветку"), tr("Its versions that no other branch has are no longer shown.", "Её версии, которых нет в других ветках, больше не будут показаны."))).color(pal().warn));
+                if ui.button(icons::labelled(Icon::Delete, tr("Delete", "Удалить"))).clicked() {
+                    match repo.delete_branch(&b) {
+                        Ok(()) => ed.toast(format!("{} {b}", tr("Branch deleted:", "Ветка удалена:"))),
+                        Err(e) => self.error = Some(e.to_string()),
+                    }
+                    self.confirm_delete = None;
+                    self.stale = true;
+                }
+                if ui.button(tr("Cancel", "Отмена")).clicked() {
+                    self.confirm_delete = None;
+                }
+            });
+        }
+        if let Some(b) = switch_to {
+            match repo.switch(&b, &self.author()) {
+                Ok(()) => {
+                    ed.toast(format!("{} {b}", tr("Now on branch", "Теперь на ветке")));
+                    self.reopen(actions);
+                }
+                Err(e) => self.failed(ed, tr("Could not switch", "Не удалось переключиться"), e),
+            }
+        }
+        if let Some(b) = merge_from {
+            if let Some(c) = self.refs.branches.get(&b).and_then(|id| repo.commit(id)) {
+                self.preview_merge(ed, repo, c);
+            }
+        }
+        if let Some(b) = send_from {
+            self.branch = b;
+            self.send_proposal(ed, repo);
+            self.branch = head.clone();
+        }
+        if open_proposal {
+            self.open_proposal(ed, repo);
+        }
+    }
+
+    /// The form under the branch bar: a new branch's name (and whether to go onto it), or the
+    /// current branch's new name.
+    fn branch_form(&mut self, ui: &mut egui::Ui, ed: &mut Editor, repo: &Repo, dirty: bool, actions: &mut Vec<Action>) {
+        let Some(form) = self.form.as_mut() else { return };
+        let mut close = false;
+        let mut submit = false;
+        egui::Frame::group(ui.style()).show(ui, |ui| match form {
+            BranchForm::New { name, from_label, switch, .. } => {
+                ui.label(RichText::new(format!("{} {from_label}", tr("New branch, starting from", "Новая ветка, начиная с"))).strong());
+                let r = ui.add(egui::TextEdit::singleline(name).hint_text(tr("its name, e.g. new-district", "её имя, например new-district")).desired_width(240.0));
+                r.request_focus();
+                ui.add_enabled(!dirty, egui::Checkbox::new(switch, tr("Switch to it now (your changes go on it)", "Сразу перейти на неё (изменения пойдут в неё)"))).on_disabled_hover_text(tr("Save the map first", "Сначала сохраните карту"));
+                let enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
+                ui.horizontal(|ui| {
+                    let ok = !name.trim().is_empty() && !self.refs.branches.contains_key(name.trim());
+                    if ui.add_enabled(ok, egui::Button::new(icons::labelled(Icon::Add, tr("Create", "Создать")))).on_disabled_hover_text(tr("Type a name no other branch has", "Введите имя, которого нет у других веток")).clicked() || (ok && enter) {
+                        submit = true;
+                    }
+                    if ui.button(tr("Cancel", "Отмена")).clicked() {
+                        close = true;
+                    }
+                });
+            }
+            BranchForm::Rename { name } => {
+                ui.label(RichText::new(format!("{} «{}»", tr("Rename the branch", "Переименовать ветку"), self.refs.head)).strong());
+                let r = ui.add(egui::TextEdit::singleline(name).desired_width(240.0));
+                r.request_focus();
+                let enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
+                ui.horizontal(|ui| {
+                    let ok = !name.trim().is_empty() && name.trim() != self.refs.head && !self.refs.branches.contains_key(name.trim());
+                    if ui.add_enabled(ok, egui::Button::new(icons::labelled(Icon::Edit, tr("Rename", "Переименовать")))).clicked() || (ok && enter) {
+                        submit = true;
+                    }
+                    if ui.button(tr("Cancel", "Отмена")).clicked() {
+                        close = true;
+                    }
+                });
+            }
+        });
+        let done = submit.then(|| form.clone());
+        match done {
+            Some(BranchForm::New { name, from, switch, .. }) => {
+                let name = name.trim().to_string();
+                let r = repo.create_branch(&name, &from).and_then(|_| if switch && !dirty { repo.switch(&name, &self.author()) } else { Ok(()) });
+                match r {
+                    Ok(()) if switch && !dirty => {
+                        ed.toast(format!("{} {name}", tr("Branch created; now on", "Ветка создана; теперь на")));
+                        self.reopen(actions);
+                    }
                     Ok(()) => {
-                        self.branch = self.name.trim().to_string();
-                        self.name.clear();
+                        ed.toast(format!("{} {name}", tr("Branch created:", "Ветка создана:")));
                         self.stale = true;
                     }
                     Err(e) => self.error = Some(e.to_string()),
                 }
+                self.form = None;
             }
-            if ui.add_enabled(named, egui::Button::new(icons::labelled(Icon::Edit, tr("Rename", "Переименовать")))).on_hover_text(tr("The branch chosen above gets this name", "Ветка, выбранная выше, получит это имя")).on_disabled_hover_text(tr("Type a name in the field first", "Сначала введите имя в поле")).clicked() {
-                match repo.rename_branch(&self.branch, &self.name) {
-                    Ok(()) => {
-                        self.branch = self.name.trim().to_string();
-                        self.name.clear();
-                        self.stale = true;
-                    }
-                    Err(e) => self.error = Some(e.to_string()),
-                }
-            }
-            if ui.add_enabled(self.branch != self.refs.head, egui::Button::new(icons::labelled(Icon::Delete, tr("Delete", "Удалить")))).on_hover_text(tr("The branch goes; versions other branches lead to stay", "Ветка удаляется; версии, к которым ведут другие ветки, остаются")).clicked() {
-                match repo.delete_branch(&self.branch) {
+            Some(BranchForm::Rename { name }) => {
+                match repo.rename_branch(&self.refs.head, &name) {
                     Ok(()) => self.stale = true,
                     Err(e) => self.error = Some(e.to_string()),
                 }
+                self.form = None;
             }
-            if ui.button(icons::labelled(Icon::Share, tr("Send as a proposal…", "Отправить как предложение…"))).on_hover_text(tr("What the branch chosen above changed, as one file to send (since the version selected, or since it left the current branch)", "Изменения выбранной ветки одним файлом для отправки (с выбранной версии или с момента ответвления от текущей)")).clicked() {
-                self.send_proposal(ed, repo);
-            }
-        });
+            None if close => self.form = None,
+            None => {}
+        }
     }
 
     fn timeline_list(&mut self, ui: &mut egui::Ui) {
@@ -398,7 +576,7 @@ impl VcsWindow {
 
     fn details(&mut self, ui: &mut egui::Ui, ed: &mut Editor, repo: &Repo, dirty: bool, actions: &mut Vec<Action>) {
         if self.selected.is_empty() {
-            ui.label(RichText::new(tr("Click a version to see what it changed; Ctrl+click a second one to compare the two.", "Кликните версию, чтобы увидеть её изменения; Ctrl+клик по второй — сравнить две.")).color(pal().text_dim));
+            ui.label(RichText::new(tr("Click a version to see what it changed; Ctrl+click a second one to compare the two.", "Кликните версию, чтобы увидеть её изменения; Ctrl+клик по второй: сравнить две.")).color(pal().text_dim));
             return;
         }
         if let [one] = self.selected.as_slice() {
@@ -434,17 +612,8 @@ impl VcsWindow {
                         Err(e) => self.failed(ed, tr("Could not restore", "Не удалось вернуть"), e),
                     }
                 }
-                let named = !self.name.trim().is_empty();
-                if ui.add_enabled(!dirty && named, egui::Button::new(icons::labelled(Icon::Split, tr("Open as a new branch", "Открыть как новую ветку"))).small()).on_hover_text(tr("A new branch from this version (named in the field above), and the map switched to it", "Новая ветка от этой версии (имя — в поле выше), и карта переключается на неё")).on_disabled_hover_text(tr("Save the map first, and type the new branch's name in the field above", "Сначала сохраните карту и введите имя новой ветки в поле выше")).clicked() {
-                    let name = self.name.trim().to_string();
-                    match repo.create_branch(&name, &c.id).and_then(|_| repo.switch(&name, &self.author())) {
-                        Ok(()) => {
-                            self.name.clear();
-                            self.branch = name;
-                            self.reopen(actions);
-                        }
-                        Err(e) => self.failed(ed, tr("Could not open it as a branch", "Не удалось открыть как ветку"), e),
-                    }
+                if ui.add(egui::Button::new(icons::labelled(Icon::Split, tr("New branch from here", "Новая ветка отсюда"))).small()).on_hover_text(tr("A new branch that starts from this version", "Новая ветка, которая начинается с этой версии")).clicked() {
+                    self.form = Some(BranchForm::New { name: String::new(), from: c.id.clone(), from_label: short(&c), switch: true });
                 }
                 if ui.small_button(tr("Compare with the map as saved", "Сравнить с сохранённой картой")).clicked() {
                     self.start_diff(true);
@@ -479,7 +648,7 @@ impl VcsWindow {
         let mut go = None;
         egui::ScrollArea::vertical().id_salt("vcs diff").auto_shrink([false, true]).max_height(ui.available_height() - 60.0).show(ui, |ui| {
             for f in &d.files {
-                ui.label(format!("{}  {} — {}", f.rel, f.about, f.kind.label()));
+                ui.label(format!("{}  {}: {}", f.rel, f.about, f.kind.label()));
             }
             for k in &d.ground {
                 if ui.add(egui::Label::new(format!("{} {} {}: {}", tr("tile", "тайл"), k.0, k.1, tr("terrain, painting or water", "рельеф, раскраска или вода"))).sense(egui::Sense::click())).on_hover_text(tr("Click to fly there", "Клик: перелететь туда")).clicked() {
@@ -527,7 +696,7 @@ impl VcsWindow {
         });
         match &self.blame {
             Some((s, Ok(b))) if *s == sel => {
-                let line = |c: &Option<Commit>| c.as_ref().map(|c| format!("{} — {}, {}", short(c), c.author, date(c.time))).unwrap_or_else(|| tr("not in the history", "нет в истории").to_string());
+                let line = |c: &Option<Commit>| c.as_ref().map(|c| format!("{}: {}, {}", short(c), c.author, date(c.time))).unwrap_or_else(|| tr("not in the history", "нет в истории").to_string());
                 ui.label(format!("{} {}", tr("Added:", "Добавлен:"), line(&b.added)));
                 ui.label(format!("{} {}", tr("Last changed:", "Последнее изменение:"), line(&b.changed)));
             }
@@ -645,7 +814,7 @@ impl VcsWindow {
                 if !imp.base_known {
                     ed.toast(tr("This map never had the version the proposal was made against: it is compared with the copies the proposal brings", "У этой карты не было версии, от которой сделано предложение: сравнение идёт с копиями из самого предложения"));
                 }
-                ed.toast(format!("{} {} — {}", tr("Proposal opened as branch", "Предложение открыто как ветка"), imp.branch, imp.manifest.author));
+                ed.toast(format!("{} {} ({})", tr("Proposal opened as branch", "Предложение открыто как ветка"), imp.branch, imp.manifest.author));
                 self.branch = imp.branch;
                 self.selected = vec![imp.commit.id];
                 self.stale = true;

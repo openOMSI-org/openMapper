@@ -6,11 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/openOMSI-org/openMapper/releases/latest"><img alt="Version" src="https://img.shields.io/github/v/release/openOMSI-org/openMapper?label=version&color=2e86ff&style=for-the-badge"></a>
+  <a href="https://github.com/turbo-devv/openMapper/releases/latest"><img alt="Version" src="https://img.shields.io/github/v/release/turbo-devv/openMapper?label=version&color=2e86ff&style=for-the-badge"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/windows%20%C2%B7%20linux%20%C2%B7%20macos-x64%20%7C%20arm64-2d3138?style=for-the-badge">
   <img alt="Rust" src="https://img.shields.io/badge/rust-2024-2d3138?style=for-the-badge&logo=rust&logoColor=white">
-  <a href="https://openomsi.org/"><img alt="Docs" src="https://img.shields.io/badge/openOMSI-website-2d3138?style=for-the-badge"></a>
-  <a href="https://discord.gg/openomsi"><img alt="Discord" src="https://img.shields.io/badge/discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
+  <a href="https://turbo-devv.github.io/openMapper/"><img alt="Docs" src="https://img.shields.io/badge/openMapper-website-2d3138?style=for-the-badge"></a>
   <a href="https://buymeacoffee.com/usonskyyy"><img alt="Buy me a coffee" src="https://img.shields.io/badge/buy%20me%20a%20coffee-support-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
   <a href="https://ko-fi.com/usonance"><img alt="Ko-fi" src="https://img.shields.io/badge/ko--fi-support-29abe0?style=for-the-badge&logo=kofi&logoColor=white"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0--only-2e86ff?style=for-the-badge"></a>
@@ -19,11 +18,10 @@
 > [!WARNING]
 > **Early release. Expect bugs.** openMapper is in an early stage of development: things may be
 > missing, broken or change between versions. Please report problems in
-> [Issues](https://github.com/openOMSI-org/openMapper/issues) or on our
-> [Discord server](https://discord.gg/openomsi). Keep a copy of a map you care about: saving
+> [Issues](https://github.com/turbo-devv/openMapper/issues). Keep a copy of a map you care about: saving
 > keeps the last ten versions, but a copy is cheaper than a regret.
 
-**openMapper** is a simple map editor for [openOMSI](https://openomsi.org/). Draw roads with a
+**openMapper** is a simple map editor for [openOMSI](https://github.com/turbo-devv/openOMSI-fork). Draw roads with a
 couple of clicks, place buildings and trees from a visual catalogue, shape and paint the ground,
 and drive your map in openOMSI with a single button. It's built for anyone to pick up, not just
 experienced map makers.
@@ -35,14 +33,14 @@ experienced map makers.
 
 ## Download
 
-Every release is on the [**Releases**](https://github.com/openOMSI-org/openMapper/releases)
+Every release is on the [**Releases**](https://github.com/turbo-devv/openMapper/releases)
 page, built by GitHub Actions for each system and processor:
 
 | Platform | Intel / AMD (x64) | ARM64 |
 | --- | --- | --- |
-| Windows 10 / 11 | `openMapper-0.3.0-windows-x64-setup.exe` or `-windows-x64.zip` | `openMapper-0.3.0-windows-arm64-setup.exe` or `-windows-arm64.zip` |
-| macOS 11 or newer | `openMapper-0.3.0-macos-x64.dmg` or `-macos-x64.zip` | `openMapper-0.3.0-macos-arm64.dmg` or `-macos-arm64.zip` (Apple silicon) |
-| Linux | `openMapper-0.3.0-linux-x64.tar.gz` | `openMapper-0.3.0-linux-arm64.tar.gz` |
+| Windows 10 / 11 | `openMapper-0.3.1-windows-x64-setup.exe` or `-windows-x64.zip` | `openMapper-0.3.1-windows-arm64-setup.exe` or `-windows-arm64.zip` |
+| macOS 11 or newer | `openMapper-0.3.1-macos-x64.dmg` or `-macos-x64.zip` | `openMapper-0.3.1-macos-arm64.dmg` or `-macos-arm64.zip` (Apple silicon) |
+| Linux | `openMapper-0.3.1-linux-x64.tar.gz` | `openMapper-0.3.1-linux-arm64.tar.gz` |
 
 * **Windows:** run the `-setup.exe`: it installs for you alone (no administrator rights), adds
   a Start menu entry and a desktop shortcut, and `Settings > Apps` removes it again. Or unpack the zip
@@ -118,7 +116,7 @@ are reported privately, see [SECURITY.md](SECURITY.md). What is planned is in
 
 openMapper is made by volunteers. If it helps you, you can support the work on
 [Buy Me a Coffee](https://buymeacoffee.com/usonskyyy) or [Ko-fi](https://ko-fi.com/usonance);
-questions and chat are on [Discord](https://discord.gg/openomsi).
+questions go to [Issues](https://github.com/turbo-devv/openMapper/issues).
 
 ## License
 

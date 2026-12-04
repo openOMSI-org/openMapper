@@ -103,7 +103,7 @@ pub fn window(ctx: &egui::Context, st: &mut UvEditor, open: &mut bool, ed: &mut 
                 });
             }
         });
-        ui.label(egui::RichText::new(tr("Click: a face (Shift adds) · drag: move the selected · wheel: zoom · right button: pan", "Клик: грань (Shift — добавить) · протяжка: двигать выделенное · колесо: масштаб · правая кнопка: панорама")).small().color(pal().text_dim));
+        ui.label(egui::RichText::new(tr("Click: a face (Shift adds) · drag: move the selected · wheel: zoom · right button: pan", "Клик: грань (Shift: добавить) · протяжка: двигать выделенное · колесо: масштаб · правая кнопка: панорама")).small().color(pal().text_dim));
         let (rect, resp) = ui.allocate_exact_size(ui.available_size().max(Vec2::splat(200.0)), Sense::click_and_drag());
         let painter = ui.painter_at(rect);
         painter.rect_filled(rect, 0.0, pal().view);

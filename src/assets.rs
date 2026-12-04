@@ -64,8 +64,8 @@ pub struct ObjectModel {
     pub abs_height: bool,
     /// A tree: drawn as two crossed cards of this texture folder, (texture, height, ratio).
     pub tree: Option<(Vec<PathBuf>, String, f32, f32)>,
-    /// True for any tree/foliage object — both `[tree]` crossed-card billboards and 3D mesh
-    /// trees/bushes/hedges — so the `Hide trees` view toggle hides all of them.
+    /// True for any tree/foliage object, both `[tree]` crossed-card billboards and 3D mesh
+    /// trees/bushes/hedges, so the `Hide trees` view toggle hides all of them.
     pub is_tree: bool,
     /// Where splines meet the object: (x, y, z, heading) in its frame, both ends of each.
     /// (and the spline type each one is for)
@@ -563,7 +563,7 @@ fn find_tex(name: &str, dirs: &[PathBuf]) -> Option<PathBuf> {
 ///
 /// The variable the tag names is a label of the object's `[stringvarnamelist]`, and its value
 /// (the map's `[object]` record holds it) is the picture's name. Failing that, OMSI falls back
-/// to the order the freetex slots are declared in, one label each — which is what a model whose
+/// to the order the freetex slots are declared in, one label each, which is what a model whose
 /// labels are unnamed relies on.
 fn freetex_label(names: &[String], var: &str, order: usize) -> Option<usize> {
     let var = var.trim();
@@ -746,7 +746,7 @@ pub(crate) fn load_object(path: &Path, omsi: &Path, content: &Path) -> Option<Ob
             && sco.spline_helpers.is_empty()
             && !sco.is_traffic_light
             && is_tree_object(path, &sco.friendly_name, &sco.groups));
-    Some(ObjectModel { parts, lo, hi, abs_height: sco.absolute_height(), tree, is_tree, helpers, attachments, surface, holes, technical, editor_parts: sco.only_editor, paths: sco.paths.clone(), deform: deform.map(Arc::new), texts: model.text_textures.clone(), labels: label_names, lights: sco.traffic_lights.clone(), cycle: sco.traffic_lights_group, light_head: sco.is_traffic_light && sco.traffic_lights.is_empty() })
+    Some(ObjectModel { parts, lo, hi, abs_height: sco.absolute_height(), tree, is_tree, helpers, attachments, surface, holes, technical, editor_parts: sco.only_editor, paths: sco.paths.clone(), deform: deform.map(Arc::new), texts: model.text_textures.clone(), labels: label_names.clone(), lights: sco.traffic_lights.clone(), cycle: sco.traffic_lights_group, light_head: sco.is_traffic_light && sco.traffic_lights.is_empty() && !crate::texts::first_label_is_own(&label_names) })
 }
 
 /// Heuristic for 3D mesh trees, bushes, hedges, and foliage `.sco` objects that do not use OMSI's

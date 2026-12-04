@@ -73,7 +73,7 @@ impl Editor {
                 }
                 self.history.commit();
                 self.set_selection(made.into_iter().map(|(k, id)| Sel::Spline(k, id)).chain(things.into_iter().map(|(k, id)| Sel::Object(k, id))).collect());
-                self.toast(tr("Complex junction put on the map: its pieces are ordinary splines", "Сложный перекрёсток на карте: его детали — обычные сплайны"));
+                self.toast(tr("Complex junction put on the map: its pieces are ordinary splines", "Сложный перекрёсток на карте: его детали: обычные сплайны"));
             }
             Err(e) => {
                 if let Some(d) = self.doc.as_mut() {

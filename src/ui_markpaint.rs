@@ -125,7 +125,7 @@ impl MarkCanvas {
                         }
                     });
                     ui.add_space(6.0);
-                    ui.label(RichText::new(tr("Drag to draw. The picture is the roadway as the texture lies on it, up is the way of the road; it repeats along, so what leaves at the top comes in at the bottom.", "Рисуйте протяжкой. Картинка — проезжая часть так, как на ней лежит текстура, вверх — по ходу дороги; она повторяется вдоль, и что уходит вверх, входит снизу.")).small().color(pal().text_dim));
+                    ui.label(RichText::new(tr("Drag to draw. The picture is the roadway as the texture lies on it, up is the way of the road; it repeats along, so what leaves at the top comes in at the bottom.", "Рисуйте протяжкой. Картинка: проезжая часть так, как на ней лежит текстура, вверх: по ходу дороги; она повторяется вдоль, и что уходит вверх, входит снизу.")).small().color(pal().text_dim));
                 });
                 ui.separator();
                 self.board(ui, spec, cw, len);

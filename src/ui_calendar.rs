@@ -195,7 +195,7 @@ impl CalendarWindow {
                         let n = c.holidays.iter().filter(|h| h.date / 10_000 == self.year).count() + c.ranges.iter().filter(|r| r.start / 10_000 == self.year).count();
                         ui.label(RichText::new(format!("{n} {}", tr("entries", "записей"))).color(pal().text_dim));
                     });
-                    ui.label(RichText::new(tr("Public holidays run Sunday's timetable; school holidays the holiday one.", "В праздники ходит воскресное расписание, в каникулы — каникулярное.")).small().color(pal().text_dim));
+                    ui.label(RichText::new(tr("Public holidays run Sunday's timetable; school holidays the holiday one.", "В праздники ходит воскресное расписание, в каникулы: каникулярное.")).small().color(pal().text_dim));
                     let y = self.year;
                     egui::ScrollArea::vertical().auto_shrink([false, true]).max_height(360.0).show(ui, |ui| {
                         ui.label(RichText::new(tr("Public holidays", "Праздники")).strong());

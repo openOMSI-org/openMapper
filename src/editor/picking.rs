@@ -560,8 +560,8 @@ impl Editor {
         // place on the ground, however far behind it, so a spline drawn in front of a building
         // could not be picked until the building was moved off the ray. A few centimetres still
         // go to the object: the road under its foot can be met a hair sooner than the foot.
-        // More than that, and a spline lying over an object — a marking, a kerb, a cable a
-        // hand's breadth above a wall — is the one the click gives, not the object below it.)
+        // More than that, and a spline lying over an object, a marking, a kerb, a cable a
+        // hand's breadth above a wall, is the one the click gives, not the object below it.)
         match (best, sbest) {
             (Some((a, sel)), Some((b, _, _, ssel))) => Some(if a <= b + 0.05 { sel } else { ssel }),
             (Some((_, sel)), None) => Some(sel),

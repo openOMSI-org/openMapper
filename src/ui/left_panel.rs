@@ -589,7 +589,7 @@ pub(super) fn terrain_panel(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor
         help(st, &r, h);
     }
     if ed.terrain_mode == TerrainMode::AlongSpline {
-        ui.label(RichText::new(tr("The brush size is how far either side of the spline the ground is brought to its height.", "Размер кисти — как далеко в обе стороны от сплайна земля приводится к его высоте.")).small().color(pal().text_dim));
+        ui.label(RichText::new(tr("The brush size is how far either side of the spline the ground is brought to its height.", "Размер кисти: как далеко в обе стороны от сплайна земля приводится к его высоте.")).small().color(pal().text_dim));
         if ui.button(icons::labelled(Icon::Road, tr("Align the selected splines", "Земля по выбранным сплайнам"))).clicked() {
             let which: Vec<_> = ed.selection().into_iter().filter_map(|s| match s {
                 Sel::Spline(k, id) => Some((k, id)),

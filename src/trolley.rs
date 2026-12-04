@@ -476,7 +476,7 @@ pub fn problems(w: &Wire) -> Vec<(DVec3, String)> {
     let js = joints(w);
     let mut out = Vec::new();
     for j in js.iter().filter(|j| j.ends.len() > 3) {
-        out.push((j.pos, format!("{} {}", j.ends.len(), tr("spans meet in one point: the game makes no switch there (a frog is three)", "пролётов сходятся в одной точке: игра не сделает здесь стрелку (стрелка — это три)"))));
+        out.push((j.pos, format!("{} {}", j.ends.len(), tr("spans meet in one point: the game makes no switch there (a frog is three)", "пролётов сходятся в одной точке: игра не сделает здесь стрелку (стрелка: это три)"))));
     }
     for s in &w.switches {
         if !js.iter().any(|j| j.ends.len() == 3 && j.pos.distance(s.pos) < SWITCH_REACH) {

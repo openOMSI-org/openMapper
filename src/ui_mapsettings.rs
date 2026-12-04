@@ -127,7 +127,7 @@ impl MapSettings {
                 });
                 ui.add_space(10.0);
                 ui.label(RichText::new(tr("Seasons", "Времена года")).strong());
-                ui.label(RichText::new(tr("Summer where none is set. The days count from 1 January.", "Где ничего не задано — лето. Дни считаются от 1 января.")).small().color(pal().text_dim));
+                ui.label(RichText::new(tr("Summer where none is set. The days count from 1 January.", "Где ничего не задано: лето. Дни считаются от 1 января.")).small().color(pal().text_dim));
                 let mut remove = None;
                 for (i, s) in g.seasons.iter_mut().enumerate() {
                     ui.horizontal(|ui| {

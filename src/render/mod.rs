@@ -904,14 +904,14 @@ fn mat_key_with(m: &Material, alpha: Alpha) -> MatKey {
 /// How a material is really drawn: a `[matl_alpha] 2` slot that has nothing to fade by is drawn
 /// as an opaque one, so that it writes depth.
 ///
-/// Omsi.exe's blend writes depth there — its ZWRITEENABLE is cleared by `[matl_noZwrite]` alone
-/// — which is why a sign panel or a road marking stays whole there, while a slot drawn as a
+/// Omsi.exe's blend writes depth there (its ZWRITEENABLE is cleared by `[matl_noZwrite]` alone),
+/// which is why a sign panel or a road marking stays whole there, while a slot drawn as a
 /// no-write blend here was eaten in bands by the surfaces drawn after it (the road, the terrain,
 /// the markings), coming back as the camera moved. That is what a panel shows as the wide
 /// pale band in a gantry's face.
 ///
-/// A slot has nothing to fade by when its picture has no transparency at all — no alpha channel,
-/// or 255 throughout, as many sign and marking textures are — and then blending it draws exactly
+/// A slot has nothing to fade by when its picture has no transparency at all, no alpha channel,
+/// or 255 throughout, as many sign and marking textures are, and then blending it draws exactly
 /// what drawing it opaque draws, only without the depth. A picture with a real fade stays blended
 /// (glass, a soft shadow, a feathered border). So does a slot with a tint of its own
 /// (`[matl] … alpha`), which is how a glass panel gets its look from a picture that is opaque.

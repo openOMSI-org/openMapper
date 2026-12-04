@@ -16,8 +16,8 @@ use crate::icons::{self, Icon};
 use crate::install::Prefs;
 use crate::theme::pal;
 
-const LATEST: &str = "https://api.github.com/repos/openOMSI-org/openMapper/releases/latest";
-const PAGE: &str = "https://github.com/openOMSI-org/openMapper/releases/latest";
+const LATEST: &str = "https://api.github.com/repos/turbo-devv/openMapper/releases/latest";
+const PAGE: &str = "https://github.com/turbo-devv/openMapper/releases/latest";
 
 /// What to do about new versions (`Prefs::update_mode`).
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]

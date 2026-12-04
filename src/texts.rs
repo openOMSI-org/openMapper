@@ -172,9 +172,35 @@ pub fn label_names(lists: &[PathBuf], texts: &[TextTexture]) -> Vec<String> {
     names
 }
 
+/// Does a signal head's own script give its first label a meaning of its own? OMSI 2 reads
+/// a crossing's light number from a head's first label, so a head whose `[stringvarnamelist]`
+/// names that label for something else (Moskur's lights: `Green_time`, the seconds of its
+/// countdown) runs its own lamps: the editor must not write a light number over it (#164).
+/// A first variable named like a light number (`Ampel_Nr`, `Light_index`, `Signal`) is one.
+pub fn first_label_is_own(names: &[String]) -> bool {
+    let Some(first) = names.first().map(|n| n.trim().to_lowercase()) else { return false };
+    if first.is_empty() {
+        return false;
+    }
+    const LIGHT_NUMBER: [&str; 7] = ["index", "idx", "ampel", "signal", "nummer", "number", "light_nr"];
+    let exact = matches!(first.as_str(), "light" | "nr" | "no" | "num" | "lightnr" | "light_no");
+    !(exact || LIGHT_NUMBER.iter().any(|w| first.contains(w)))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_head_whose_script_names_its_first_label_runs_its_own_lamps() {
+        let names = |l: &[&str]| l.iter().map(|s| s.to_string()).collect::<Vec<_>>();
+        assert!(first_label_is_own(&names(&["Green_time", "Red_time"])));
+        assert!(!first_label_is_own(&names(&[])));
+        assert!(!first_label_is_own(&names(&["", "Text"])));
+        assert!(!first_label_is_own(&names(&["Ampel_Nr"])));
+        assert!(!first_label_is_own(&names(&["Light_Index", "Green_time"])));
+        assert!(!first_label_is_own(&names(&["Signal"])));
+    }
 
     #[test]
     fn a_text_path_carries_what_draws_it() {

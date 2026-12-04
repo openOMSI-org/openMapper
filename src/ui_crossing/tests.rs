@@ -445,7 +445,7 @@ fn a_new_path_carries_on_from_the_picked_one() {
 }
 
 /// A curved path carried on stays curved, in the way and at the rise it arrived, and only
-/// a short piece — not a straight line of the whole previous length.
+/// a short piece, not a straight line of the whole previous length.
 #[test]
 fn a_carried_path_keeps_the_curve_and_the_rise() {
     let mut crossing = crate::crossing_edit::Sheet::parse(SCO).crossing;

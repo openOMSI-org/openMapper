@@ -380,7 +380,9 @@ fn describe(root: &Path, path: &Path, kind: Kind, from_content: bool) -> Option<
             a.is_car_park = sco.is_car_park;
             a.abs_height = sco.absolute_height();
             a.lamp = !sco.map_lights.is_empty();
-            a.light_head = sco.is_traffic_light && sco.traffic_lights.is_empty();
+            // (a head whose script gives its first label a meaning of its own runs its own lamps:
+            // it is linked as any object, its labels left alone, #164)
+            a.light_head = sco.is_traffic_light && sco.traffic_lights.is_empty() && !crate::texts::first_label_is_own(&crate::texts::label_names(&sco.scripts.stringvarlists, &[]));
             a.light_program = !sco.traffic_lights.is_empty();
             a.helpers = sco.spline_helpers.clone();
             a.paths = sco.paths.len();

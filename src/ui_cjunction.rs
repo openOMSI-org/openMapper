@@ -425,7 +425,7 @@ impl ComplexJunctions {
         check(ui, &mut self.snap, tr("Snap to the grid and to ends", "Привязка к сетке и концам"));
         check(ui, &mut self.auto_align, tr("Auto-Align", "Авто-выравнивание")).on_hover_text(tr("A piece started at the end of another goes on in line with it: a line along its way or across it, an arc or a curve tangent to it. Elsewhere lines keep to steps of 15°", "Деталь от конца другой продолжает её: линия вдоль или поперёк, дуга и кривая касательно. В остальных местах линии держатся шагов в 15°"));
         check(ui, &mut self.auto_adapt, tr("Auto-Adapt", "Авто-переход")).on_hover_text(tr("A road of another width started at the end of a road keeps its edge on the side it bends to, and a taper is laid to get there", "Дорога другой ширины от конца дороги сохраняет её край со стороны поворота, переход укладывается сам"));
-        if check(ui, &mut self.auto_arms, tr("Auto-Junction", "Авто-перекрёсток")).on_hover_text(tr("The arms are found by themselves: every free end of a road is where a road comes in. Arms put by hand stay as they are", "Въезды находятся сами: каждый свободный конец дороги — место, где входит дорога. Въезды, поставленные вручную, остаются")).changed() && self.auto_arms {
+        if check(ui, &mut self.auto_arms, tr("Auto-Junction", "Авто-перекрёсток")).on_hover_text(tr("The arms are found by themselves: every free end of a road is where a road comes in. Arms put by hand stay as they are", "Въезды находятся сами: каждый свободный конец дороги: место, где входит дорога. Въезды, поставленные вручную, остаются")).changed() && self.auto_arms {
             self.layout.sync_arms(&|f| is_road(lib, f), &|f| half_of(lib, f));
             self.rebuild();
         }
@@ -472,7 +472,7 @@ impl ComplexJunctions {
             ui.label(RichText::new(format!("{} {name}", tr("Standing:", "Ставится:"))).small().color(pal().text_dim));
             ui.horizontal(|ui| {
                 ui.label(tr("Turn", "Поворот"));
-                ui.add(egui::DragValue::new(&mut self.obj_turn).speed(1.0).suffix("°")).on_hover_text(tr("Added to the way the piece goes where it stands on one (180° faces it the other way)", "Добавляется к направлению детали, на которой он стоит (180° — в другую сторону)"));
+                ui.add(egui::DragValue::new(&mut self.obj_turn).speed(1.0).suffix("°")).on_hover_text(tr("Added to the way the piece goes where it stands on one (180° faces it the other way)", "Добавляется к направлению детали, на которой он стоит (180°: в другую сторону)"));
                 ui.label(tr("Offset", "Сдвиг"));
                 ui.add(egui::DragValue::new(&mut self.obj_offset).speed(0.1).suffix(" m")).on_hover_text(tr("Across the piece to the right, for 'Along the piece'", "Поперёк детали вправо, для «Вдоль детали»"));
                 ui.label(tr("Every", "Через"));
@@ -634,7 +634,7 @@ impl ComplexJunctions {
             let dashes = matches!(p.style, PaintStyle::Dashed | PaintStyle::SolidDashed | PaintStyle::Zebra);
             ui.horizontal(|ui| {
                 ui.label(if zebra { tr("Reaches", "Глубина") } else { tr("Width", "Ширина") });
-                ui.add(egui::DragValue::new(&mut p.width).speed(0.01).range(0.05..=6.0).suffix(" m")).on_hover_text(tr("A line's width (each line of a double one); a crossing's reach along the road", "Ширина линии (каждой у двойной); у перехода — как далеко он тянется вдоль дороги"));
+                ui.add(egui::DragValue::new(&mut p.width).speed(0.01).range(0.05..=6.0).suffix(" m")).on_hover_text(tr("A line's width (each line of a double one); a crossing's reach along the road", "Ширина линии (каждой у двойной); у перехода: как далеко он тянется вдоль дороги"));
                 ui.label(tr("Colour", "Цвет"));
                 ui.color_edit_button_srgb(&mut p.color);
             });
@@ -761,7 +761,7 @@ impl ComplexJunctions {
             });
             ui.horizontal(|ui| {
                 ui.label(tr("Radius", "Радиус"));
-                ui.add(egui::DragValue::new(&mut s.radius).speed(0.1).range(-4000.0..=4000.0).suffix(" m")).on_hover_text(tr("0: a straight; positive: turns right; negative: turns left", "0 — прямая; больше нуля — вправо; меньше — влево"));
+                ui.add(egui::DragValue::new(&mut s.radius).speed(0.1).range(-4000.0..=4000.0).suffix(" m")).on_hover_text(tr("0: a straight; positive: turns right; negative: turns left", "0: прямая; больше нуля: вправо; меньше: влево"));
             });
             s.heading = roads::norm_deg(s.heading);
         }
@@ -1049,7 +1049,7 @@ impl ComplexJunctions {
             self.interact(ui, &resp, &painter, rect, lib, assets, &to_screen, &from_screen);
         }
         let hint = if preview {
-            tr("Preview: the junction as it will look. Wheel zooms, right or middle drag pans", "Просмотр: перекрёсток таким, каким будет. Колесо — масштаб, правая/средняя кнопка — сдвиг")
+            tr("Preview: the junction as it will look. Wheel zooms, right or middle drag pans", "Просмотр: перекрёсток таким, каким будет. Колесо: масштаб, правая/средняя кнопка: сдвиг")
         } else {
             match self.tool {
                 Tool::Select => tr("Click a piece or an arm to pick it, drag it to move it", "Клик по детали или въезду выбирает, перетаскивание двигает"),
@@ -1061,7 +1061,7 @@ impl ComplexJunctions {
             }
         };
         painter.text(rect.left_top() + Vec2::new(8.0, 6.0), egui::Align2::LEFT_TOP, hint, egui::FontId::proportional(11.5), if preview { Color32::from_gray(235) } else { pal().view_text });
-        painter.text(rect.left_top() + Vec2::new(8.0, 22.0), egui::Align2::LEFT_TOP, tr("Wheel zooms, right or middle drag pans, F fits, Ctrl+Z undoes, Esc cancels", "Колесо — масштаб, правая/средняя кнопка — сдвиг, F — вписать, Ctrl+Z — отмена, Esc — сброс"), egui::FontId::proportional(10.5), if preview { Color32::from_gray(220) } else { pal().view_text_dim });
+        painter.text(rect.left_top() + Vec2::new(8.0, 22.0), egui::Align2::LEFT_TOP, tr("Wheel zooms, right or middle drag pans, F fits, Ctrl+Z undoes, Esc cancels", "Колесо: масштаб, правая/средняя кнопка: сдвиг, F: вписать, Ctrl+Z: отмена, Esc: сброс"), egui::FontId::proportional(10.5), if preview { Color32::from_gray(220) } else { pal().view_text_dim });
     }
 
     /// Clicks, keys, dragging and what follows the cursor while drawing.
