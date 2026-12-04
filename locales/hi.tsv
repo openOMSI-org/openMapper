@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	नक्�
 Hide trees	पेड़ छिपाएँ
 Trees hidden: click to show trees in the view again	पेड़ छिपे हुए हैं: दृश्य में पेड़ फिर से दिखाने के लिए क्लिक करें
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	पेड़ छिपाएँ: दृश्य में 2D और 3D पेड़ छिपाएँ ताकि नीचे की सड़कें और चौराहे साफ़ दिखें
+Save the map first: a version is the map as saved	पहले मैप सहेजें: संस्करण मैप की सहेजी हुई स्थिति है
+You are on branch	आप इस ब्रांच पर हैं:
+What are branches?	ब्रांच क्या हैं?
+Unsaved changes: save the map before switching or merging.	बिना सहेजे बदलाव: ब्रांच बदलने या मिलाने से पहले मैप सहेजें।
+Switch branch	ब्रांच बदलें
+(you are here)	(आप यहाँ हैं)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	मैप की फ़ाइलें चुनी गई ब्रांच की हो जाती हैं और मैप फिर से खुलता है। कुछ नहीं खोता: जो ब्रांच आप छोड़ते हैं, वह अपने संस्करण रखती है।
+A new branch starting from the map as it is now	मैप की अभी की स्थिति से एक नई ब्रांच
+the latest version of	का नवीनतम संस्करण:
+Merge into	इसमें मिलाएँ:
+Bring a branch's changes into the one you are on:	किसी ब्रांच के बदलाव उस ब्रांच में लाएँ जिस पर आप हैं:
+nothing new	कुछ नया नहीं
+versions	संस्करण
+There is no other branch to merge yet	अभी मिलाने के लिए कोई दूसरी ब्रांच नहीं है
+Delete a branch	कोई ब्रांच हटाएँ
+Only the branch you are on: it cannot be deleted	सिर्फ़ वही ब्रांच है जिस पर आप हैं: उसे हटाया नहीं जा सकता
+Send a branch as a proposal	किसी ब्रांच को प्रस्ताव के रूप में भेजें
+Its changes, as one file someone else can open in their copy of the map	उसके बदलाव, एक फ़ाइल के रूप में जिसे कोई और मैप की अपनी कॉपी में खोल सकता है
+Delete the branch	ब्रांच हटाएँ
+Its versions that no other branch has are no longer shown.	उसके वे संस्करण जो किसी और ब्रांच में नहीं हैं, अब नहीं दिखाए जाते।
+Branch deleted:	ब्रांच हटाई गई:
+Now on branch	अब इस ब्रांच पर:
+New branch, starting from	नई ब्रांच, शुरुआत:
+its name, e.g. new-district	उसका नाम, जैसे new-district
+Switch to it now (your changes go on it)	अभी उस पर जाएँ (आपके बदलाव उस पर जाएँगे)
+Type a name no other branch has	ऐसा नाम लिखें जो किसी और ब्रांच का न हो
+Rename the branch	ब्रांच का नाम बदलें
+Branch created; now on	ब्रांच बनाई गई; अब इस पर:
+Branch created:	ब्रांच बनाई गई:
+New branch from here	यहाँ से नई ब्रांच
+A new branch that starts from this version	इस संस्करण से शुरू होने वाली नई ब्रांच

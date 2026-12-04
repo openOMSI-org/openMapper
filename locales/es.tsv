@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Guarda el a
 Hide trees	Ocultar árboles
 Trees hidden: click to show trees in the view again	Árboles ocultos: haz clic para volver a mostrar los árboles en la vista
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ocultar árboles: oculta los árboles 2D y 3D en la vista para ver fácilmente las carreteras y cruces debajo
+Save the map first: a version is the map as saved	Guarda primero el mapa: una versión es el mapa tal como se guardó
+You are on branch	Estás en la rama
+What are branches?	¿Qué son las ramas?
+Unsaved changes: save the map before switching or merging.	Cambios sin guardar: guarda el mapa antes de cambiar de rama o fusionar.
+Switch branch	Cambiar de rama
+(you are here)	(estás aquí)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Los archivos del mapa pasan a ser los de la rama elegida y el mapa se abre de nuevo. No se pierde nada: la rama que dejas conserva sus versiones.
+A new branch starting from the map as it is now	Una rama nueva a partir del mapa tal como está ahora
+the latest version of	la última versión de
+Merge into	Fusionar en
+Bring a branch's changes into the one you are on:	Traer los cambios de una rama a aquella en la que estás:
+nothing new	nada nuevo
+versions	versiones
+There is no other branch to merge yet	Todavía no hay otra rama que fusionar
+Delete a branch	Eliminar una rama
+Only the branch you are on: it cannot be deleted	Solo la rama en la que estás: no se puede eliminar
+Send a branch as a proposal	Enviar una rama como propuesta
+Its changes, as one file someone else can open in their copy of the map	Sus cambios, en un solo archivo que otra persona puede abrir en su copia del mapa
+Delete the branch	Eliminar la rama
+Its versions that no other branch has are no longer shown.	Sus versiones que no tiene ninguna otra rama ya no se muestran.
+Branch deleted:	Rama eliminada:
+Now on branch	Ahora en la rama
+New branch, starting from	Rama nueva, a partir de
+its name, e.g. new-district	su nombre, p. ej. new-district
+Switch to it now (your changes go on it)	Pasar a ella ahora (tus cambios van en ella)
+Type a name no other branch has	Escribe un nombre que no tenga ninguna otra rama
+Rename the branch	Renombrar la rama
+Branch created; now on	Rama creada; ahora en
+Branch created:	Rama creada:
+New branch from here	Rama nueva desde aquí
+A new branch that starts from this version	Una rama nueva que empieza en esta versión

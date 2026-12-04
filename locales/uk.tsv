@@ -3508,3 +3508,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Збере�
 Hide trees	Сховати дерева
 Trees hidden: click to show trees in the view again	Дерева сховано: клацніть, щоб знову показати їх на виді
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Сховати дерева: сховати 2D- і 3D-дерева на виді, щоб було легко бачити дороги й перехрестя під ними
+Save the map first: a version is the map as saved	Спершу збережіть карту: версія це карта у збереженому вигляді
+You are on branch	Ви на гілці
+What are branches?	Що таке гілки?
+Unsaved changes: save the map before switching or merging.	Є незбережені зміни: збережіть карту перед перемиканням або злиттям.
+Switch branch	Перемкнути гілку
+(you are here)	(ви тут)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Файли карти стають файлами обраної гілки, і карта відкривається знову. Нічого не втрачається: гілка, з якої ви йдете, зберігає свої версії.
+A new branch starting from the map as it is now	Нова гілка від карти в її теперішньому вигляді
+the latest version of	остання версія
+Merge into	Злити в
+Bring a branch's changes into the one you are on:	Перенести зміни гілки в ту, на якій ви:
+nothing new	нічого нового
+versions	версій
+There is no other branch to merge yet	Поки немає іншої гілки для злиття
+Delete a branch	Видалити гілку
+Only the branch you are on: it cannot be deleted	Лише гілка, на якій ви: її не можна видалити
+Send a branch as a proposal	Надіслати гілку як пропозицію
+Its changes, as one file someone else can open in their copy of the map	Її зміни одним файлом, який інший може відкрити у своїй копії карти
+Delete the branch	Видалити гілку
+Its versions that no other branch has are no longer shown.	Її версії, яких немає в інших гілках, більше не показуються.
+Branch deleted:	Гілку видалено:
+Now on branch	Тепер на гілці
+New branch, starting from	Нова гілка від
+its name, e.g. new-district	її назва, напр. new-district
+Switch to it now (your changes go on it)	Одразу перейти на неї (ваші зміни підуть на неї)
+Type a name no other branch has	Введіть назву, якої немає в інших гілок
+Rename the branch	Перейменувати гілку
+Branch created; now on	Гілку створено; тепер на
+Branch created:	Гілку створено:
+New branch from here	Нова гілка звідси
+A new branch that starts from this version	Нова гілка, що починається з цієї версії

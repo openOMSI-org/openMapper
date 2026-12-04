@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Hãy lưu t
 Hide trees	Ẩn cây
 Trees hidden: click to show trees in the view again	Đang ẩn cây: nhấp để hiển thị lại cây trong khung nhìn
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ẩn cây: ẩn cây 2D và 3D trong khung nhìn để dễ thấy đường và giao lộ bên dưới
+Save the map first: a version is the map as saved	Hãy lưu bản đồ trước: một phiên bản là bản đồ như khi đã lưu
+You are on branch	Bạn đang ở nhánh
+What are branches?	Nhánh là gì?
+Unsaved changes: save the map before switching or merging.	Có thay đổi chưa lưu: hãy lưu bản đồ trước khi chuyển hoặc gộp.
+Switch branch	Chuyển nhánh
+(you are here)	(bạn đang ở đây)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Các tệp của bản đồ trở thành tệp của nhánh đã chọn và bản đồ được mở lại. Không mất gì: nhánh bạn rời đi vẫn giữ các phiên bản của nó.
+A new branch starting from the map as it is now	Một nhánh mới từ bản đồ như hiện tại
+the latest version of	phiên bản mới nhất của
+Merge into	Gộp vào
+Bring a branch's changes into the one you are on:	Đưa thay đổi của một nhánh vào nhánh bạn đang ở:
+nothing new	không có gì mới
+versions	phiên bản
+There is no other branch to merge yet	Chưa có nhánh nào khác để gộp
+Delete a branch	Xóa một nhánh
+Only the branch you are on: it cannot be deleted	Chỉ có nhánh bạn đang ở: không thể xóa
+Send a branch as a proposal	Gửi một nhánh làm đề xuất
+Its changes, as one file someone else can open in their copy of the map	Các thay đổi của nó, trong một tệp mà người khác có thể mở trong bản sao bản đồ của họ
+Delete the branch	Xóa nhánh
+Its versions that no other branch has are no longer shown.	Các phiên bản của nó mà không nhánh nào khác có sẽ không còn hiển thị.
+Branch deleted:	Đã xóa nhánh:
+Now on branch	Giờ đang ở nhánh
+New branch, starting from	Nhánh mới, bắt đầu từ
+its name, e.g. new-district	tên của nó, ví dụ new-district
+Switch to it now (your changes go on it)	Chuyển sang nó ngay (thay đổi của bạn sẽ vào nó)
+Type a name no other branch has	Nhập một tên mà nhánh khác chưa có
+Rename the branch	Đổi tên nhánh
+Branch created; now on	Đã tạo nhánh; giờ đang ở
+Branch created:	Đã tạo nhánh:
+New branch from here	Nhánh mới từ đây
+A new branch that starts from this version	Một nhánh mới bắt đầu từ phiên bản này

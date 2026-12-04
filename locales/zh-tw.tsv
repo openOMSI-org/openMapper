@@ -3506,3 +3506,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	請將 .sli
 Hide trees	隱藏樹木
 Trees hidden: click to show trees in the view again	已隱藏樹木：點擊可於畫面重新顯示樹木
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	隱藏樹木：於畫面隱藏 2D 及 3D 樹木，方便檢視底下的道路及路口
+Save the map first: a version is the map as saved	請先儲存地圖：版本就是儲存時的地圖
+You are on branch	目前分支：
+What are branches?	什麼是分支？
+Unsaved changes: save the map before switching or merging.	有未儲存的變更：切換或合併前請先儲存地圖。
+Switch branch	切換分支
+(you are here)	（目前所在）
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	地圖的檔案會變成所選分支的檔案，地圖會重新開啟。不會遺失任何內容：你離開的分支保留它的版本。
+A new branch starting from the map as it is now	從地圖目前狀態開始的新分支
+the latest version of	的最新版本：
+Merge into	合併到
+Bring a branch's changes into the one you are on:	把一個分支的變更帶入你所在的分支：
+nothing new	沒有新內容
+versions	個版本
+There is no other branch to merge yet	還沒有可合併的其他分支
+Delete a branch	刪除分支
+Only the branch you are on: it cannot be deleted	只有你所在的分支：它不能被刪除
+Send a branch as a proposal	將分支作為提案傳送
+Its changes, as one file someone else can open in their copy of the map	它的變更，作為一個檔案，別人可以在自己的地圖副本中開啟
+Delete the branch	刪除該分支
+Its versions that no other branch has are no longer shown.	其他分支沒有的版本將不再顯示。
+Branch deleted:	分支已刪除：
+Now on branch	現在位於分支
+New branch, starting from	新分支，起點：
+its name, e.g. new-district	分支名稱，例如 new-district
+Switch to it now (your changes go on it)	立即切換到它（你的變更會進入它）
+Type a name no other branch has	請輸入其他分支沒有用過的名稱
+Rename the branch	重新命名分支
+Branch created; now on	分支已建立；現在位於
+Branch created:	分支已建立：
+New branch from here	從這裡新增分支
+A new branch that starts from this version	從此版本開始的新分支

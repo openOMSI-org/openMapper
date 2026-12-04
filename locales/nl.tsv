@@ -3511,3 +3511,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Sla het .sl
 Hide trees	Bomen verbergen
 Trees hidden: click to show trees in the view again	Bomen verborgen: klik om bomen weer in de weergave te tonen
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Bomen verbergen: verbergt 2D- en 3D-bomen in de weergave zodat wegen en kruispunten eronder goed zichtbaar zijn
+Save the map first: a version is the map as saved	Sla eerst de kaart op: een versie is de kaart zoals die is opgeslagen
+You are on branch	Je zit op vertakking
+What are branches?	Wat zijn vertakkingen?
+Unsaved changes: save the map before switching or merging.	Niet-opgeslagen wijzigingen: sla de kaart op voordat je wisselt of samenvoegt.
+Switch branch	Vertakking wisselen
+(you are here)	(je bent hier)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	De bestanden van de kaart worden die van de gekozen vertakking en de kaart wordt opnieuw geopend. Er gaat niets verloren: de vertakking die je verlaat houdt haar versies.
+A new branch starting from the map as it is now	Een nieuwe vertakking vanaf de kaart zoals die nu is
+the latest version of	de laatste versie van
+Merge into	Samenvoegen in
+Bring a branch's changes into the one you are on:	De wijzigingen van een vertakking overnemen in die waarop je zit:
+nothing new	niets nieuws
+versions	versies
+There is no other branch to merge yet	Er is nog geen andere vertakking om samen te voegen
+Delete a branch	Een vertakking verwijderen
+Only the branch you are on: it cannot be deleted	Alleen de vertakking waarop je zit: die kan niet worden verwijderd
+Send a branch as a proposal	Een vertakking als voorstel versturen
+Its changes, as one file someone else can open in their copy of the map	Haar wijzigingen, als één bestand dat iemand anders in zijn kopie van de kaart kan openen
+Delete the branch	De vertakking verwijderen
+Its versions that no other branch has are no longer shown.	Haar versies die geen andere vertakking heeft, worden niet meer getoond.
+Branch deleted:	Vertakking verwijderd:
+Now on branch	Nu op vertakking
+New branch, starting from	Nieuwe vertakking, vanaf
+its name, e.g. new-district	haar naam, bijv. new-district
+Switch to it now (your changes go on it)	Er nu naartoe wisselen (je wijzigingen gaan erop)
+Type a name no other branch has	Typ een naam die geen andere vertakking heeft
+Rename the branch	De vertakking hernoemen
+Branch created; now on	Vertakking gemaakt; nu op
+Branch created:	Vertakking gemaakt:
+New branch from here	Nieuwe vertakking vanaf hier
+A new branch that starts from this version	Een nieuwe vertakking die bij deze versie begint

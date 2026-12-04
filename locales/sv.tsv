@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Spara .sli-
 Hide trees	Dölj träd
 Trees hidden: click to show trees in the view again	Träd dolda: klicka för att visa träd i vyn igen
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Dölj träd: döljer 2D- och 3D-träd i vyn så att vägar och korsningar under dem syns tydligt
+Save the map first: a version is the map as saved	Spara kartan först: en version är kartan som den sparades
+You are on branch	Du är på grenen
+What are branches?	Vad är grenar?
+Unsaved changes: save the map before switching or merging.	Osparade ändringar: spara kartan innan du byter eller slår ihop.
+Switch branch	Byt gren
+(you are here)	(du är här)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Kartans filer blir den valda grenens och kartan öppnas igen. Inget går förlorat: grenen du lämnar behåller sina versioner.
+A new branch starting from the map as it is now	En ny gren från kartan som den är nu
+the latest version of	den senaste versionen av
+Merge into	Slå ihop med
+Bring a branch's changes into the one you are on:	Hämta en grens ändringar till den du är på:
+nothing new	inget nytt
+versions	versioner
+There is no other branch to merge yet	Det finns ingen annan gren att slå ihop än
+Delete a branch	Ta bort en gren
+Only the branch you are on: it cannot be deleted	Bara grenen du är på: den kan inte tas bort
+Send a branch as a proposal	Skicka en gren som förslag
+Its changes, as one file someone else can open in their copy of the map	Dess ändringar, som en fil som någon annan kan öppna i sin kopia av kartan
+Delete the branch	Ta bort grenen
+Its versions that no other branch has are no longer shown.	Dess versioner som ingen annan gren har visas inte längre.
+Branch deleted:	Gren borttagen:
+Now on branch	Nu på grenen
+New branch, starting from	Ny gren, från
+its name, e.g. new-district	dess namn, t.ex. new-district
+Switch to it now (your changes go on it)	Byt till den nu (dina ändringar hamnar på den)
+Type a name no other branch has	Skriv ett namn som ingen annan gren har
+Rename the branch	Byt namn på grenen
+Branch created; now on	Gren skapad; nu på
+Branch created:	Gren skapad:
+New branch from here	Ny gren härifrån
+A new branch that starts from this version	En ny gren som börjar vid den här versionen

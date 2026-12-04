@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Haritaya ye
 Hide trees	Ağaçları gizle
 Trees hidden: click to show trees in the view again	Ağaçlar gizli: görünümde ağaçları yeniden göstermek için tıklayın
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ağaçları gizle: alttaki yolların ve kavşakların kolayca görülmesi için görünümdeki 2D ve 3D ağaçları gizler
+Save the map first: a version is the map as saved	Önce haritayı kaydedin: sürüm, haritanın kaydedilmiş hâlidir
+You are on branch	Bulunduğunuz dal:
+What are branches?	Dallar nedir?
+Unsaved changes: save the map before switching or merging.	Kaydedilmemiş değişiklikler: geçiş yapmadan veya birleştirmeden önce haritayı kaydedin.
+Switch branch	Dal değiştir
+(you are here)	(buradasınız)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Haritanın dosyaları seçilen dalın dosyaları olur ve harita yeniden açılır. Hiçbir şey kaybolmaz: ayrıldığınız dal sürümlerini korur.
+A new branch starting from the map as it is now	Haritanın şu anki hâlinden başlayan yeni bir dal
+the latest version of	son sürümü:
+Merge into	Şuna birleştir:
+Bring a branch's changes into the one you are on:	Bir dalın değişikliklerini bulunduğunuz dala getirin:
+nothing new	yeni bir şey yok
+versions	sürüm
+There is no other branch to merge yet	Henüz birleştirilecek başka dal yok
+Delete a branch	Bir dalı sil
+Only the branch you are on: it cannot be deleted	Yalnızca bulunduğunuz dal var: silinemez
+Send a branch as a proposal	Bir dalı öneri olarak gönder
+Its changes, as one file someone else can open in their copy of the map	Değişiklikleri, başka birinin haritanın kendi kopyasında açabileceği tek bir dosya olarak
+Delete the branch	Dalı sil
+Its versions that no other branch has are no longer shown.	Başka hiçbir dalda olmayan sürümleri artık gösterilmez.
+Branch deleted:	Dal silindi:
+Now on branch	Şimdi bu dalda:
+New branch, starting from	Yeni dal, başlangıç:
+its name, e.g. new-district	adı, örn. new-district
+Switch to it now (your changes go on it)	Hemen ona geç (değişiklikleriniz ona gider)
+Type a name no other branch has	Başka hiçbir dalda olmayan bir ad yazın
+Rename the branch	Dalı yeniden adlandır
+Branch created; now on	Dal oluşturuldu; şimdi:
+Branch created:	Dal oluşturuldu:
+New branch from here	Buradan yeni dal
+A new branch that starts from this version	Bu sürümden başlayan yeni bir dal

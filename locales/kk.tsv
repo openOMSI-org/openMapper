@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Карта�
 Hide trees	Ағаштарды жасыру
 Trees hidden: click to show trees in the view again	Ағаштар жасырылған: көріністе қайта көрсету үшін басыңыз
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Ағаштарды жасыру: астындағы жолдар мен қиылыстар анық көрінуі үшін 2D және 3D ағаштарды жасыру
+Save the map first: a version is the map as saved	Алдымен картаны сақтаңыз: нұсқа деген сақталған күйдегі карта
+You are on branch	Сіз осы тармақтасыз:
+What are branches?	Тармақтар деген не?
+Unsaved changes: save the map before switching or merging.	Сақталмаған өзгерістер бар: ауыстыру не қосу алдында картаны сақтаңыз.
+Switch branch	Тармақты ауыстыру
+(you are here)	(сіз осындасыз)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Карта файлдары таңдалған тармақтың файлдарына айналады да, карта қайта ашылады. Ештеңе жоғалмайды: сіз кететін тармақ өз нұсқаларын сақтайды.
+A new branch starting from the map as it is now	Картаның қазіргі күйінен басталатын жаңа тармақ
+the latest version of	соңғы нұсқасы:
+Merge into	Мынаған қосу:
+Bring a branch's changes into the one you are on:	Тармақтың өзгерістерін сіз тұрған тармаққа әкелу:
+nothing new	жаңа ештеңе жоқ
+versions	нұсқа
+There is no other branch to merge yet	Қосатын басқа тармақ әзірге жоқ
+Delete a branch	Тармақты жою
+Only the branch you are on: it cannot be deleted	Тек сіз тұрған тармақ бар: оны жоюға болмайды
+Send a branch as a proposal	Тармақты ұсыныс ретінде жіберу
+Its changes, as one file someone else can open in their copy of the map	Оның өзгерістері бір файлда, оны басқа адам картаның өз көшірмесінде аша алады
+Delete the branch	Тармақты жою
+Its versions that no other branch has are no longer shown.	Оның басқа тармақтарда жоқ нұсқалары енді көрсетілмейді.
+Branch deleted:	Тармақ жойылды:
+Now on branch	Енді мына тармақта:
+New branch, starting from	Жаңа тармақ, басы:
+its name, e.g. new-district	атауы, мысалы new-district
+Switch to it now (your changes go on it)	Бірден соған өту (өзгерістеріңіз соған түседі)
+Type a name no other branch has	Басқа тармақта жоқ атау енгізіңіз
+Rename the branch	Тармақтың атын өзгерту
+Branch created; now on	Тармақ жасалды; енді мында:
+Branch created:	Тармақ жасалды:
+New branch from here	Осы жерден жаңа тармақ
+A new branch that starts from this version	Осы нұсқадан басталатын жаңа тармақ

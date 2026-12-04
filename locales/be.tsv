@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Захав�
 Hide trees	Схаваць дрэвы
 Trees hidden: click to show trees in the view again	Дрэвы схаваны: пстрыкніце, каб зноў паказаць іх на выглядзе
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Схаваць дрэвы: схаваць 2D- і 3D-дрэвы на выглядзе, каб добра бачыць дарогі і скрыжаванні пад імі
+Save the map first: a version is the map as saved	Спачатку захавайце карту: версія гэта карта ў захаваным выглядзе
+You are on branch	Вы на галіне
+What are branches?	Што такое галіны?
+Unsaved changes: save the map before switching or merging.	Ёсць незахаваныя змены: захавайце карту перад пераключэннем або зліццём.
+Switch branch	Пераключыць галіну
+(you are here)	(вы тут)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Файлы карты становяцца файламі абранай галіны, і карта адкрываецца нанова. Нічога не губляецца: галіна, з якой вы сыходзіце, захоўвае свае версіі.
+A new branch starting from the map as it is now	Новая галіна ад карты ў цяперашнім выглядзе
+the latest version of	апошняя версія
+Merge into	Зліць у
+Bring a branch's changes into the one you are on:	Перанесці змены галіны ў тую, на якой вы:
+nothing new	нічога новага
+versions	версій
+There is no other branch to merge yet	Пакуль няма іншай галіны для зліцця
+Delete a branch	Выдаліць галіну
+Only the branch you are on: it cannot be deleted	Толькі галіна, на якой вы: яе нельга выдаліць
+Send a branch as a proposal	Адправіць галіну як прапанову
+Its changes, as one file someone else can open in their copy of the map	Яе змены адным файлам, які іншы можа адкрыць у сваёй копіі карты
+Delete the branch	Выдаліць галіну
+Its versions that no other branch has are no longer shown.	Яе версіі, якіх няма ў іншых галінах, больш не паказваюцца.
+Branch deleted:	Галіна выдалена:
+Now on branch	Цяпер на галіне
+New branch, starting from	Новая галіна ад
+its name, e.g. new-district	яе назва, напр. new-district
+Switch to it now (your changes go on it)	Адразу перайсці на яе (вашы змены пойдуць на яе)
+Type a name no other branch has	Увядзіце назву, якой няма ў іншых галін
+Rename the branch	Перайменаваць галіну
+Branch created; now on	Галіна створана; цяпер на
+Branch created:	Галіна створана:
+New branch from here	Новая галіна адсюль
+A new branch that starts from this version	Новая галіна, што пачынаецца з гэтай версіі

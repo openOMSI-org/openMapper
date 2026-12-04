@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	I-save ang 
 Hide trees	Itago ang mga puno
 Trees hidden: click to show trees in the view again	Nakatago ang mga puno: i-click upang ipakita muli ang mga puno sa view
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Itago ang mga puno: itago ang mga 2D at 3D na puno sa view upang madaling makita ang mga kalsada at interseksyon sa ilalim
+Save the map first: a version is the map as saved	I-save muna ang mapa: ang bersyon ay ang mapa ayon sa pagkaka-save
+You are on branch	Nasa branch ka na
+What are branches?	Ano ang mga branch?
+Unsaved changes: save the map before switching or merging.	May mga pagbabagong hindi pa naka-save: i-save ang mapa bago lumipat o magsama.
+Switch branch	Lumipat ng branch
+(you are here)	(narito ka)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Ang mga file ng mapa ay nagiging sa napiling branch at muling binubuksan ang mapa. Walang nawawala: pinananatili ng branch na iniwan mo ang mga bersyon nito.
+A new branch starting from the map as it is now	Bagong branch mula sa mapa ayon sa kasalukuyan nito
+the latest version of	ang pinakabagong bersyon ng
+Merge into	Isama sa
+Bring a branch's changes into the one you are on:	Dalhin ang mga pagbabago ng isang branch sa branch na kinaroroonan mo:
+nothing new	walang bago
+versions	bersyon
+There is no other branch to merge yet	Wala pang ibang branch na maisasama
+Delete a branch	Burahin ang isang branch
+Only the branch you are on: it cannot be deleted	Ang branch lang na kinaroroonan mo: hindi ito mabubura
+Send a branch as a proposal	Ipadala ang isang branch bilang panukala
+Its changes, as one file someone else can open in their copy of the map	Ang mga pagbabago nito, bilang isang file na mabubuksan ng iba sa kanilang kopya ng mapa
+Delete the branch	Burahin ang branch
+Its versions that no other branch has are no longer shown.	Hindi na ipinapakita ang mga bersyon nito na wala sa ibang branch.
+Branch deleted:	Nabura ang branch:
+Now on branch	Nasa branch na ngayon
+New branch, starting from	Bagong branch, simula sa
+its name, e.g. new-district	ang pangalan nito, hal. new-district
+Switch to it now (your changes go on it)	Lumipat dito ngayon (dito mapupunta ang mga pagbabago mo)
+Type a name no other branch has	Mag-type ng pangalang wala pa sa ibang branch
+Rename the branch	Palitan ang pangalan ng branch
+Branch created; now on	Nagawa ang branch; nasa ngayon
+Branch created:	Nagawa ang branch:
+New branch from here	Bagong branch mula rito
+A new branch that starts from this version	Bagong branch na nagsisimula sa bersyong ito

@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	マップ�
 Hide trees	木を非表示
 Trees hidden: click to show trees in the view again	木は非表示です：クリックするとビューに再表示します
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	木を非表示：ビュー内の2D・3Dの木を隠し、下の道路や交差点を見やすくします
+Save the map first: a version is the map as saved	先にマップを保存してください。バージョンは保存されたときのマップです
+You are on branch	現在のブランチ:
+What are branches?	ブランチとは?
+Unsaved changes: save the map before switching or merging.	未保存の変更があります。切り替えやマージの前にマップを保存してください。
+Switch branch	ブランチを切り替え
+(you are here)	(現在地)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	マップのファイルが選んだブランチのものになり、マップが開き直されます。何も失われません。離れるブランチは自分のバージョンを保ちます。
+A new branch starting from the map as it is now	今のマップから始まる新しいブランチ
+the latest version of	の最新バージョン:
+Merge into	マージ先:
+Bring a branch's changes into the one you are on:	あるブランチの変更を今いるブランチに取り込みます:
+nothing new	新しいものなし
+versions	バージョン
+There is no other branch to merge yet	マージできる他のブランチはまだありません
+Delete a branch	ブランチを削除
+Only the branch you are on: it cannot be deleted	今いるブランチしかありません。削除できません
+Send a branch as a proposal	ブランチを提案として送信
+Its changes, as one file someone else can open in their copy of the map	その変更を、他の人がマップのコピーで開ける1つのファイルにします
+Delete the branch	ブランチを削除
+Its versions that no other branch has are no longer shown.	他のブランチにないバージョンは表示されなくなります。
+Branch deleted:	ブランチを削除しました:
+Now on branch	現在のブランチ:
+New branch, starting from	新しいブランチ、開始点:
+its name, e.g. new-district	名前(例: new-district)
+Switch to it now (your changes go on it)	すぐに切り替える(変更はそのブランチに入ります)
+Type a name no other branch has	他のブランチにない名前を入力してください
+Rename the branch	ブランチ名を変更
+Branch created; now on	ブランチを作成しました。現在:
+Branch created:	ブランチを作成しました:
+New branch from here	ここから新しいブランチ
+A new branch that starts from this version	このバージョンから始まる新しいブランチ

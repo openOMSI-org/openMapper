@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	맵에 배�
 Hide trees	나무 숨기기
 Trees hidden: click to show trees in the view again	나무가 숨겨져 있습니다: 클릭하여 뷰에 다시 표시합니다
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	나무 숨기기: 아래의 도로와 교차로가 잘 보이도록 뷰에서 2D 및 3D 나무를 숨깁니다
+Save the map first: a version is the map as saved	먼저 맵을 저장하세요: 버전은 저장된 상태의 맵입니다
+You are on branch	현재 브랜치:
+What are branches?	브랜치란?
+Unsaved changes: save the map before switching or merging.	저장하지 않은 변경 사항이 있습니다: 전환하거나 병합하기 전에 맵을 저장하세요.
+Switch branch	브랜치 전환
+(you are here)	(현재 위치)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	맵의 파일이 선택한 브랜치의 것으로 바뀌고 맵이 다시 열립니다. 잃는 것은 없습니다: 떠나는 브랜치는 자신의 버전을 유지합니다.
+A new branch starting from the map as it is now	지금 상태의 맵에서 시작하는 새 브랜치
+the latest version of	의 최신 버전:
+Merge into	병합 대상:
+Bring a branch's changes into the one you are on:	한 브랜치의 변경 사항을 현재 브랜치로 가져옵니다:
+nothing new	새로운 것 없음
+versions	버전
+There is no other branch to merge yet	아직 병합할 다른 브랜치가 없습니다
+Delete a branch	브랜치 삭제
+Only the branch you are on: it cannot be deleted	현재 브랜치뿐입니다: 삭제할 수 없습니다
+Send a branch as a proposal	브랜치를 제안으로 보내기
+Its changes, as one file someone else can open in their copy of the map	그 변경 사항을, 다른 사람이 자기 맵 사본에서 열 수 있는 하나의 파일로
+Delete the branch	브랜치 삭제
+Its versions that no other branch has are no longer shown.	다른 브랜치에 없는 버전은 더 이상 표시되지 않습니다.
+Branch deleted:	브랜치 삭제됨:
+Now on branch	현재 브랜치:
+New branch, starting from	새 브랜치, 시작:
+its name, e.g. new-district	이름, 예: new-district
+Switch to it now (your changes go on it)	바로 전환 (변경 사항이 그 브랜치에 들어갑니다)
+Type a name no other branch has	다른 브랜치에 없는 이름을 입력하세요
+Rename the branch	브랜치 이름 바꾸기
+Branch created; now on	브랜치 생성됨; 현재:
+Branch created:	브랜치 생성됨:
+New branch from here	여기서 새 브랜치
+A new branch that starts from this version	이 버전에서 시작하는 새 브랜치

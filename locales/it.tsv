@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Salva il fi
 Hide trees	Nascondi alberi
 Trees hidden: click to show trees in the view again	Alberi nascosti: clicca per mostrare di nuovo gli alberi nella vista
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Nascondi alberi: nasconde alberi 2D e 3D nella vista per vedere facilmente strade e incroci sottostanti
+Save the map first: a version is the map as saved	Salva prima la mappa: una versione è la mappa come è stata salvata
+You are on branch	Sei sul ramo
+What are branches?	Che cosa sono i rami?
+Unsaved changes: save the map before switching or merging.	Modifiche non salvate: salva la mappa prima di cambiare ramo o unire.
+Switch branch	Cambia ramo
+(you are here)	(sei qui)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	I file della mappa diventano quelli del ramo scelto e la mappa viene riaperta. Non si perde nulla: il ramo che lasci conserva le sue versioni.
+A new branch starting from the map as it is now	Un nuovo ramo a partire dalla mappa com'è ora
+the latest version of	l'ultima versione di
+Merge into	Unisci in
+Bring a branch's changes into the one you are on:	Porta le modifiche di un ramo in quello su cui sei:
+nothing new	niente di nuovo
+versions	versioni
+There is no other branch to merge yet	Non c'è ancora un altro ramo da unire
+Delete a branch	Elimina un ramo
+Only the branch you are on: it cannot be deleted	Solo il ramo su cui sei: non può essere eliminato
+Send a branch as a proposal	Invia un ramo come proposta
+Its changes, as one file someone else can open in their copy of the map	Le sue modifiche, in un unico file che un'altra persona può aprire nella sua copia della mappa
+Delete the branch	Elimina il ramo
+Its versions that no other branch has are no longer shown.	Le sue versioni che nessun altro ramo ha non vengono più mostrate.
+Branch deleted:	Ramo eliminato:
+Now on branch	Ora sul ramo
+New branch, starting from	Nuovo ramo, a partire da
+its name, e.g. new-district	il suo nome, ad es. new-district
+Switch to it now (your changes go on it)	Passa subito a esso (le tue modifiche vanno su di esso)
+Type a name no other branch has	Scrivi un nome che nessun altro ramo ha
+Rename the branch	Rinomina il ramo
+Branch created; now on	Ramo creato; ora su
+Branch created:	Ramo creato:
+New branch from here	Nuovo ramo da qui
+A new branch that starts from this version	Un nuovo ramo che parte da questa versione

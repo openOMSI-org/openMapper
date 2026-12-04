@@ -3508,3 +3508,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Speichern S
 Hide trees	Bäume ausblenden
 Trees hidden: click to show trees in the view again	Bäume ausgeblendet: Klicken, um Bäume in der Ansicht wieder anzuzeigen
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Bäume ausblenden: Blendet 2D- und 3D-Bäume in der Ansicht aus, damit Straßen und Kreuzungen darunter gut sichtbar sind
+Save the map first: a version is the map as saved	Erst die Karte speichern: eine Version ist die Karte, wie sie gespeichert ist
+You are on branch	Du bist auf dem Zweig
+What are branches?	Was sind Zweige?
+Unsaved changes: save the map before switching or merging.	Ungespeicherte Änderungen: die Karte vor dem Wechseln oder Zusammenführen speichern.
+Switch branch	Zweig wechseln
+(you are here)	(du bist hier)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Die Dateien der Karte werden die des gewählten Zweigs, und die Karte wird neu geöffnet. Nichts geht verloren: der Zweig, den du verlässt, behält seine Versionen.
+A new branch starting from the map as it is now	Ein neuer Zweig ab der Karte, wie sie jetzt ist
+the latest version of	die letzte Version von
+Merge into	Zusammenführen in
+Bring a branch's changes into the one you are on:	Die Änderungen eines Zweigs in den holen, auf dem du bist:
+nothing new	nichts Neues
+versions	Versionen
+There is no other branch to merge yet	Es gibt noch keinen anderen Zweig zum Zusammenführen
+Delete a branch	Einen Zweig löschen
+Only the branch you are on: it cannot be deleted	Nur der Zweig, auf dem du bist: er kann nicht gelöscht werden
+Send a branch as a proposal	Einen Zweig als Vorschlag senden
+Its changes, as one file someone else can open in their copy of the map	Seine Änderungen als eine Datei, die jemand anderes in seiner Kopie der Karte öffnen kann
+Delete the branch	Den Zweig löschen
+Its versions that no other branch has are no longer shown.	Seine Versionen, die kein anderer Zweig hat, werden nicht mehr angezeigt.
+Branch deleted:	Zweig gelöscht:
+Now on branch	Jetzt auf dem Zweig
+New branch, starting from	Neuer Zweig, ab
+its name, e.g. new-district	sein Name, z. B. new-district
+Switch to it now (your changes go on it)	Gleich zu ihm wechseln (deine Änderungen kommen auf ihn)
+Type a name no other branch has	Einen Namen eingeben, den kein anderer Zweig hat
+Rename the branch	Den Zweig umbenennen
+Branch created; now on	Zweig angelegt; jetzt auf
+Branch created:	Zweig angelegt:
+New branch from here	Neuer Zweig von hier
+A new branch that starts from this version	Ein neuer Zweig, der bei dieser Version beginnt

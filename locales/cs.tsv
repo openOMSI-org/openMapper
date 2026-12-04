@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Uložte sou
 Hide trees	Skrýt stromy
 Trees hidden: click to show trees in the view again	Stromy jsou skryté: kliknutím je znovu zobrazíte v pohledu
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Skrýt stromy: skryje 2D i 3D stromy v pohledu, aby byly dobře vidět silnice a křižovatky pod nimi
+Save the map first: a version is the map as saved	Nejdřív mapu uložte: verze je mapa tak, jak byla uložena
+You are on branch	Jste na větvi
+What are branches?	Co jsou větve?
+Unsaved changes: save the map before switching or merging.	Neuložené změny: před přepnutím nebo sloučením mapu uložte.
+Switch branch	Přepnout větev
+(you are here)	(jste zde)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Soubory mapy se stanou soubory zvolené větve a mapa se znovu otevře. Nic se neztratí: větev, kterou opouštíte, si ponechá své verze.
+A new branch starting from the map as it is now	Nová větev od mapy v jejím současném stavu
+the latest version of	nejnovější verze
+Merge into	Sloučit do
+Bring a branch's changes into the one you are on:	Převzít změny větve do té, na které jste:
+nothing new	nic nového
+versions	verzí
+There is no other branch to merge yet	Zatím není jiná větev ke sloučení
+Delete a branch	Smazat větev
+Only the branch you are on: it cannot be deleted	Jen větev, na které jste: nelze ji smazat
+Send a branch as a proposal	Poslat větev jako návrh
+Its changes, as one file someone else can open in their copy of the map	Její změny v jednom souboru, který může někdo jiný otevřít ve své kopii mapy
+Delete the branch	Smazat větev
+Its versions that no other branch has are no longer shown.	Její verze, které nemá žádná jiná větev, se už nezobrazují.
+Branch deleted:	Větev smazána:
+Now on branch	Nyní na větvi
+New branch, starting from	Nová větev, od
+its name, e.g. new-district	její název, např. new-district
+Switch to it now (your changes go on it)	Hned na ni přepnout (vaše změny půjdou na ni)
+Type a name no other branch has	Zadejte název, který nemá žádná jiná větev
+Rename the branch	Přejmenovat větev
+Branch created; now on	Větev vytvořena; nyní na
+Branch created:	Větev vytvořena:
+New branch from here	Nová větev odsud
+A new branch that starts from this version	Nová větev začínající touto verzí

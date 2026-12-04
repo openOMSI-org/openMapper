@@ -3510,3 +3510,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	บัน�
 Hide trees	ซ่อนต้นไม้
 Trees hidden: click to show trees in the view again	ซ่อนต้นไม้อยู่: คลิกเพื่อแสดงต้นไม้ในมุมมองอีกครั้ง
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	ซ่อนต้นไม้: ซ่อนต้นไม้ 2D และ 3D ในมุมมองเพื่อให้มองเห็นถนนและทางแยกด้านล่างได้ง่าย
+Save the map first: a version is the map as saved	บันทึกแผนที่ก่อน: เวอร์ชันคือแผนที่ตามที่บันทึกไว้
+You are on branch	คุณอยู่บนสาขา
+What are branches?	สาขาคืออะไร?
+Unsaved changes: save the map before switching or merging.	มีการเปลี่ยนแปลงที่ยังไม่บันทึก: บันทึกแผนที่ก่อนสลับหรือรวม
+Switch branch	สลับสาขา
+(you are here)	(คุณอยู่ที่นี่)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	ไฟล์ของแผนที่จะกลายเป็นของสาขาที่เลือก และแผนที่จะเปิดใหม่ ไม่มีอะไรหาย: สาขาที่คุณออกมายังเก็บเวอร์ชันของมันไว้
+A new branch starting from the map as it is now	สาขาใหม่จากแผนที่ตามที่เป็นอยู่ตอนนี้
+the latest version of	เวอร์ชันล่าสุดของ
+Merge into	รวมเข้ากับ
+Bring a branch's changes into the one you are on:	นำการเปลี่ยนแปลงของสาขาหนึ่งมาไว้ในสาขาที่คุณอยู่:
+nothing new	ไม่มีอะไรใหม่
+versions	เวอร์ชัน
+There is no other branch to merge yet	ยังไม่มีสาขาอื่นให้รวม
+Delete a branch	ลบสาขา
+Only the branch you are on: it cannot be deleted	มีเพียงสาขาที่คุณอยู่: ลบไม่ได้
+Send a branch as a proposal	ส่งสาขาเป็นข้อเสนอ
+Its changes, as one file someone else can open in their copy of the map	การเปลี่ยนแปลงของมัน เป็นไฟล์เดียวที่คนอื่นเปิดในสำเนาแผนที่ของเขาได้
+Delete the branch	ลบสาขานี้
+Its versions that no other branch has are no longer shown.	เวอร์ชันของมันที่ไม่มีในสาขาอื่นจะไม่แสดงอีก
+Branch deleted:	ลบสาขาแล้ว:
+Now on branch	ตอนนี้อยู่บนสาขา
+New branch, starting from	สาขาใหม่ เริ่มจาก
+its name, e.g. new-district	ชื่อของมัน เช่น new-district
+Switch to it now (your changes go on it)	สลับไปที่สาขานี้เลย (การเปลี่ยนแปลงของคุณจะไปอยู่บนนั้น)
+Type a name no other branch has	พิมพ์ชื่อที่ยังไม่มีสาขาอื่นใช้
+Rename the branch	เปลี่ยนชื่อสาขา
+Branch created; now on	สร้างสาขาแล้ว ตอนนี้อยู่บน
+Branch created:	สร้างสาขาแล้ว:
+New branch from here	สาขาใหม่จากตรงนี้
+A new branch that starts from this version	สาขาใหม่ที่เริ่มจากเวอร์ชันนี้

@@ -3508,3 +3508,34 @@ Save the .sli inside your OMSI Splines folder to place it on the map	Enregistrez
 Hide trees	Masquer les arbres
 Trees hidden: click to show trees in the view again	Arbres masqués : cliquez pour afficher à nouveau les arbres dans la vue
 Hide trees: hide 2D and 3D trees in the view so roads and crossings underneath are easy to see	Masquer les arbres : masque les arbres 2D et 3D dans la vue afin de bien voir les routes et carrefours dessous
+Save the map first: a version is the map as saved	Enregistrez d'abord la carte : une version est la carte telle qu'enregistrée
+You are on branch	Vous êtes sur la branche
+What are branches?	Que sont les branches ?
+Unsaved changes: save the map before switching or merging.	Modifications non enregistrées : enregistrez la carte avant de changer de branche ou de fusionner.
+Switch branch	Changer de branche
+(you are here)	(vous êtes ici)
+The map's files become the chosen branch's and the map is opened again. Nothing is lost: the branch you leave keeps its versions.	Les fichiers de la carte deviennent ceux de la branche choisie et la carte est rouverte. Rien n'est perdu : la branche que vous quittez garde ses versions.
+A new branch starting from the map as it is now	Une nouvelle branche à partir de la carte telle qu'elle est maintenant
+the latest version of	la dernière version de
+Merge into	Fusionner dans
+Bring a branch's changes into the one you are on:	Apporter les changements d'une branche dans celle où vous êtes :
+nothing new	rien de nouveau
+versions	versions
+There is no other branch to merge yet	Il n'y a pas encore d'autre branche à fusionner
+Delete a branch	Supprimer une branche
+Only the branch you are on: it cannot be deleted	Seulement la branche où vous êtes : elle ne peut pas être supprimée
+Send a branch as a proposal	Envoyer une branche comme proposition
+Its changes, as one file someone else can open in their copy of the map	Ses changements, en un seul fichier que quelqu'un d'autre peut ouvrir dans sa copie de la carte
+Delete the branch	Supprimer la branche
+Its versions that no other branch has are no longer shown.	Ses versions qu'aucune autre branche n'a ne sont plus affichées.
+Branch deleted:	Branche supprimée :
+Now on branch	Maintenant sur la branche
+New branch, starting from	Nouvelle branche, à partir de
+its name, e.g. new-district	son nom, p. ex. new-district
+Switch to it now (your changes go on it)	Y passer maintenant (vos changements vont dessus)
+Type a name no other branch has	Saisissez un nom qu'aucune autre branche n'a
+Rename the branch	Renommer la branche
+Branch created; now on	Branche créée ; maintenant sur
+Branch created:	Branche créée :
+New branch from here	Nouvelle branche à partir d'ici
+A new branch that starts from this version	Une nouvelle branche qui part de cette version
