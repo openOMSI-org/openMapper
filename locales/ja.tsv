@@ -3874,15 +3874,11 @@ Could not write the shape	シェイプを書き出せませんでした
 Now a plain mesh: Tab edits it	通常のメッシュになりました：Tabで編集
 Custom shape	カスタムシェイプ
 Edit custom shape	カスタムシェイプを編集
-New custom shape	新しいカスタムシェイプ
 Back to moving the whole shape	シェイプ全体の移動に戻る
 Undo the last change of the shape	シェイプの最後の変更を元に戻す
 Redo the change of the shape	シェイプの変更をやり直す
 The name the object has in the catalogue	カタログでのオブジェクトの名前
 Turn into a plain mesh	通常のメッシュに変換
-UV check (stripes)	UVチェック（縞模様）
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	シェイプに貼る画像またはテクスチャを選択（オブジェクトの横にコピーされます）
-No texture: red, green and blue stripes that show how a texture would run	テクスチャなし：赤・緑・青の縞模様で、テクスチャがどう貼られるかを示します
 Scale U, V (m)	拡大縮小 U, V（m）
 Metres one repeat of the texture covers along U	テクスチャ1回分がU方向に占めるメートル数
 Scale U and V together, keeping their ratio	比率を保ってUとVを一緒に拡大縮小
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	下からも見え
 Fit To Mesh	メッシュに沿わせる
 Above it (m)	面からの高さ（m）
 How far above the surface it lies, so the two do not flicker through each other	面からどれだけ上に置くか。両者が互いに透けてちらつかないようにします
-Detail (m)	細かさ（m）
 Lay it now	今すぐ沿わせる
 Lay the shape on what is under it again (after the road under it has changed)	シェイプを下にあるものに改めて沿わせます（下の道路が変わった後に）
 Done (Tab)	完了（Tab）
@@ -4442,13 +4437,72 @@ Export UV grid	UVグリッドをエクスポート
 UV grid written	UVグリッドを書き出しました
 UV grid	UVグリッド
 No texture: the UV grid, whose named cells show how a texture would lie	テクスチャなし：UVグリッドの名前付きセルで、テクスチャがどう貼られるかを示します
-Grid size	グリッドサイズ
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UVグリッド画像の一辺のピクセル数：セルはA1〜H8、2048以上ではA1〜P16
 UV layout	UV配置
 The size of the pictures exported, pixels a side	エクスポートする画像の一辺のピクセル数
 Over the grid	グリッドの上に
 The layout drawn over the UV grid, else on a clear ground	配置をUVグリッドの上に描画します。オフなら透明な背景に描画します
 Export UV layout…	UV配置をエクスポート…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	シェイプの三角形を、テクスチャ上の位置にPNGまたはSVGで描きます。任意の画像エディタでその上にテクスチャを描き、「選択…」で選び直してください（先に「1回分に合わせる」を使うと、シェイプが画像をちょうど1回分で覆います）
 Export UV grid…	UVグリッドをエクスポート…
 The UV grid itself as a PNG picture	UVグリッドそのものをPNG画像で
+Choose the main texture first: a season's picture stands in for it	先にメインテクスチャを選んでください：季節の画像はその代わりになります
+Choose the season's picture	季節の画像を選択
+Season's picture set	季節の画像を設定しました
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	先に道路、2本の線（縁石、道路の端）、または輪郭を囲むスプラインを選択してください
+That spline has no width to make a shape of	そのスプラインには形を作る幅がありません
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	選択したスプラインは1つの輪郭になりません：端と端がつながっている必要があります（または2本の線を選択）
+Export to o3d	o3dにエクスポート
+Exported to o3d	o3dにエクスポートしました
+Create shape from edges	端からシェイプを作成
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	選択した道路とスプラインの間のシェイプ：道路1本ならその全幅に沿って、2本の線（縁石、道路の端）ならその間の空間、輪郭を囲んでつながるスプラインならそれが閉じる範囲
+Draw shape	シェイプを描く
+Mesh resolution (m)	メッシュ解像度（m）
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	シェイプのメッシュを OMSI 独自のモデル形式 .o3d で、テクスチャをその隣に
+Shape selection	シェイプの選択
+A click picks a vertex	クリックで頂点を選択
+A click picks an edge (both its ends)	クリックで辺を選択（両端）
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	クリックで面を選択：「割り当て」またはストリップのテクスチャで、その面だけのテクスチャとマッピングを与えます
+Whole mesh	メッシュ全体
+A click picks every vertex: the whole mesh moves together	クリックですべての頂点を選択：メッシュ全体が一緒に動きます
+The whole shape (pick faces for their own)	シェイプ全体（面ごとに設定するには面を選択）
+faces picked	面を選択中
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	選択した面にこのマッピングと、下のストリップで選んだテクスチャ（またはメインテクスチャ）を与える
+The picked faces back to the shape's own texture and mapping	選択した面をシェイプ自体のテクスチャとマッピングに戻す
+Move the texture left by an eighth	テクスチャを左へ1/8移動
+Move the texture right by an eighth	テクスチャを右へ1/8移動
+Move the texture up by an eighth	テクスチャを上へ1/8移動
+Move the texture down by an eighth	テクスチャを下へ1/8移動
+No presets	プリセットなし
+Load preset	プリセットを読み込む
+Use this texture mapping	このテクスチャマッピングを使う
+Texture mapping presets kept under a name, for every map	名前を付けて保存したテクスチャマッピングのプリセット（すべてのマップ共通）
+Preset name	プリセット名
+The name to keep the mapping under	マッピングを保存する名前
+Save preset	プリセットを保存
+Keep this texture mapping under that name (one of the same name is replaced)	このテクスチャマッピングをその名前で保存（同じ名前のものは置き換えられます）
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	雨で濡れて光ります（テクスチャの .cfg の [moisture]）
+Puddles stand on it in the rain ([puddles])	雨のとき水たまりができます（[puddles]）
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	ゲームはテクスチャをシェイプ自体のマッピングではなく、地面と同じく世界での位置に合わせて貼ります（[terrainmapping]）
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	画像の透明部分の描き方（[matl_alpha]）：なし、透明な部分を切り抜く、またはブレンド
+Surface mode	路面モード
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	車輪にとっての材質：グリップと音（テクスチャの .cfg の [surface]）
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	テクスチャなし：シェイプは自身の見た目（下）で表示されます。メインテクスチャを変更するか、ストリップに追加してください
+Change main texture	メインテクスチャを変更
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	シェイプ全体の画像またはテクスチャを選択（オブジェクトの隣にコピーされ、ストリップに追加されます）
+Change winter texture	冬のテクスチャを変更
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	雪のない冬にテクスチャが表示する画像（隣の Winter フォルダー内、OMSI 2 が探す場所）
+Change snow texture	雪のテクスチャを変更
+The picture the texture shows in winter under snow (the WinterSnow folder)	雪に覆われた冬にテクスチャが表示する画像（WinterSnow フォルダー）
+Change winter snowfall texture	降雪のテクスチャを変更
+The picture the texture shows while snow falls (the WinterSnowfall folder)	雪が降っている間にテクスチャが表示する画像（WinterSnowfall フォルダー）
+PBR settings	PBR 設定
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	画像から作る、オブジェクトのテクスチャ用 openOMSI の PBR マップ（法線、粗さ、金属）
+Without a texture	テクスチャなしのとき
+rainbow	虹色
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	U方向の虹色の帯：シェイプが狭まる所や伸びる所で帯が詰まったり広がったりするので、マッピングがひと目でわかります
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	シェイプの三角形をテクスチャ上の位置に描いた PNG または SVG：任意の画像エディターでその上にテクスチャを描き、追加し直してください（先に「1回分に合わせる」でシェイプが画像をちょうど1回分覆うようにします）
+Fit shape	シェイプを合わせる
+Click: give it to the picked faces	クリック：選択した面に与える
+Click: the whole shape wears it (the main texture)	クリック：シェイプ全体に使う（メインテクスチャ）
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	画像またはテクスチャをシェイプのテクスチャに追加（オブジェクトの隣にコピーされます）。選択した面に適用されます
+Take the picked texture away: what wore it wears the main texture	選択したテクスチャを削除：それを使っていた所はメインテクスチャになります

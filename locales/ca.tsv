@@ -3874,15 +3874,11 @@ Could not write the shape	No s'ha pogut escriure la forma
 Now a plain mesh: Tab edits it	Ara és una malla normal: Tab l'edita
 Custom shape	Forma lliure
 Edit custom shape	Edita la forma lliure
-New custom shape	Nova forma lliure
 Back to moving the whole shape	Torna a moure tota la forma
 Undo the last change of the shape	Desfés l'últim canvi de la forma
 Redo the change of the shape	Refés el canvi de la forma
 The name the object has in the catalogue	El nom de l'objecte al catàleg
 Turn into a plain mesh	Converteix en una malla normal
-UV check (stripes)	Comprovació UV (ratlles)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Tria una imatge o una textura per posar a la forma (es copia al costat de l'objecte)
-No texture: red, green and blue stripes that show how a texture would run	Sense textura: ratlles vermelles, verdes i blaves que mostren com aniria una textura
 Scale U, V (m)	Escala U, V (m)
 Metres one repeat of the texture covers along U	Metres que cobreix una repetició de la textura al llarg d'U
 Scale U and V together, keeping their ratio	Escala U i V alhora, mantenint-ne la proporció
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Visible també des
 Fit To Mesh	Ajust a la malla
 Above it (m)	Per sobre (m)
 How far above the surface it lies, so the two do not flicker through each other	Quant queda per sobre de la superfície, perquè totes dues no parpellegin l'una a través de l'altra
-Detail (m)	Detall (m)
 Lay it now	Col·loca-la ara
 Lay the shape on what is under it again (after the road under it has changed)	Torna a col·locar la forma sobre el que té a sota (després que hagi canviat la carretera de sota)
 Done (Tab)	Fet (Tab)
@@ -4442,13 +4437,72 @@ Export UV grid	Exporta la quadrícula UV
 UV grid written	Quadrícula UV escrita
 UV grid	Quadrícula UV
 No texture: the UV grid, whose named cells show how a texture would lie	Sense textura: la quadrícula UV, amb cel·les amb nom que mostren com quedaria una textura
-Grid size	Mida de la quadrícula
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	La imatge de la quadrícula UV, en píxels per costat: cel·les d'A1 a H8, d'A1 a P16 a partir de 2048
 UV layout	Esquema UV
 The size of the pictures exported, pixels a side	La mida de les imatges exportades, en píxels per costat
 Over the grid	Sobre la quadrícula
 The layout drawn over the UV grid, else on a clear ground	L'esquema dibuixat sobre la quadrícula UV; si no, sobre fons transparent
 Export UV layout…	Exporta l'esquema UV…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Els triangles de la forma dibuixats on queden a la textura, en PNG o SVG: pinta-hi una textura per sobre amb qualsevol editor d'imatges i torna-la a assignar amb «Tria…» (abans, «Ajusta una vegada» fa que la forma cobreixi la imatge exactament una vegada)
 Export UV grid…	Exporta la quadrícula UV…
 The UV grid itself as a PNG picture	La mateixa quadrícula UV com a imatge PNG
+Choose the main texture first: a season's picture stands in for it	Tria primer la textura principal: una imatge d'estació la substitueix
+Choose the season's picture	Tria la imatge d'estació
+Season's picture set	Imatge d'estació assignada
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Tria primer una carretera, dues línies (vorades, vores de la carretera) o els splines al voltant d'un contorn
+That spline has no width to make a shape of	Aquest spline no té amplada amb què fer una forma
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Els splines triats no formen un contorn: s'han d'unir extrem amb extrem (o tria dues línies)
+Export to o3d	Exporta a o3d
+Exported to o3d	Exportat a o3d
+Create shape from edges	Forma a partir de vores
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Una forma entre les carreteres i els splines triats: una carretera, tota la seva amplada al llarg; dues línies (vorades, vores de la carretera), l'espai entre elles; splines que s'uneixen al voltant d'un contorn, el que tanquen
+Draw shape	Dibuixa una forma
+Mesh resolution (m)	Resolució de la malla (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	La malla de la forma com a .o3d, el format de models propi d'OMSI, amb les textures al costat
+Shape selection	Selecció a la forma
+A click picks a vertex	Un clic tria un vèrtex
+A click picks an edge (both its ends)	Un clic tria una aresta (els seus dos extrems)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Un clic tria una cara: la seva pròpia textura i mapatge se li donen amb Assigna o amb una textura de la franja
+Whole mesh	Malla sencera
+A click picks every vertex: the whole mesh moves together	Un clic tria tots els vèrtexs: tota la malla es mou junta
+The whole shape (pick faces for their own)	Tota la forma (tria cares per donar-los les seves)
+faces picked	cares triades
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Dona a les cares triades aquest mapatge i la textura triada a la franja de sota (o la principal)
+The picked faces back to the shape's own texture and mapping	Torna les cares triades a la textura i el mapatge de la forma
+Move the texture left by an eighth	Mou la textura un vuitè a l'esquerra
+Move the texture right by an eighth	Mou la textura un vuitè a la dreta
+Move the texture up by an eighth	Mou la textura un vuitè amunt
+Move the texture down by an eighth	Mou la textura un vuitè avall
+No presets	Cap predefinit
+Load preset	Carrega un predefinit
+Use this texture mapping	Fes servir aquest mapatge de textura
+Texture mapping presets kept under a name, for every map	Predefinits de mapatge de textura desats amb un nom, per a tots els mapes
+Preset name	Nom del predefinit
+The name to keep the mapping under	El nom amb què desar el mapatge
+Save preset	Desa el predefinit
+Keep this texture mapping under that name (one of the same name is replaced)	Desa aquest mapatge de textura amb aquest nom (un amb el mateix nom se substitueix)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Es mulla i brilla amb la pluja ([moisture] al .cfg de la textura)
+Puddles stand on it in the rain ([puddles])	Amb la pluja s'hi formen bassals ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	El joc col·loca la textura segons el lloc al món, com la del terra, no segons el mapatge propi de la forma ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Com es dibuixa la transparència de la imatge ([matl_alpha]): gens, retallada on és transparent, o barrejada
+Surface mode	Tipus de superfície
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	De què està feta per a les rodes: la seva adherència i el seu so ([surface] al .cfg de la textura)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Sense textura: la forma mostra el seu aspecte (a sota). Canvia la textura principal o afegeix-ne una a la franja
+Change main texture	Canvia la textura principal
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Tria una imatge o una textura per a tota la forma (es copia al costat de l'objecte i s'afegeix a la franja)
+Change winter texture	Canvia la textura d'hivern
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	La imatge que mostra la textura a l'hivern sense neu (a la carpeta Winter al seu costat, on la cerca OMSI 2)
+Change snow texture	Canvia la textura de neu
+The picture the texture shows in winter under snow (the WinterSnow folder)	La imatge que mostra la textura a l'hivern sota la neu (la carpeta WinterSnow)
+Change winter snowfall texture	Canvia la textura de nevada
+The picture the texture shows while snow falls (the WinterSnowfall folder)	La imatge que mostra la textura mentre neva (la carpeta WinterSnowfall)
+PBR settings	Ajustos PBR
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	Mapes PBR de les textures de l'objecte per a openOMSI (normals, rugositat i metall), fets a partir de les imatges
+Without a texture	Sense textura
+rainbow	arc de Sant Martí
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Bandes d'arc de Sant Martí al llarg d'U: on la forma s'estreny o s'estira, es comprimeixen o s'obren en ventall, així el mapatge es veu d'un cop d'ull
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Els triangles de la forma dibuixats on queden sobre la textura, en PNG o SVG: pinta-hi una textura a sobre en qualsevol editor d'imatges i torna-la a afegir (primer «Ajusta una vegada» fa que la forma cobreixi la imatge una sola vegada)
+Fit shape	Ajusta la forma
+Click: give it to the picked faces	Clic: dona-la a les cares triades
+Click: the whole shape wears it (the main texture)	Clic: tota la forma la porta (la textura principal)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Afegeix una imatge o una textura a les textures de la forma (es copia al costat de l'objecte); les cares triades la reben
+Take the picked texture away: what wore it wears the main texture	Treu la textura triada: el que la portava porta la textura principal

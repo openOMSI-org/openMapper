@@ -3870,15 +3870,11 @@ Could not write the shape	无法写入形状
 Now a plain mesh: Tab edits it	现已是普通网格：按 Tab 编辑
 Custom shape	自定义形状
 Edit custom shape	编辑自定义形状
-New custom shape	新建自定义形状
 Back to moving the whole shape	返回移动整个形状
 Undo the last change of the shape	撤销形状的上一次更改
 Redo the change of the shape	重做形状的更改
 The name the object has in the catalogue	物体在目录中的名称
 Turn into a plain mesh	转为普通网格
-UV check (stripes)	UV 检查（条纹）
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	选择要铺在形状上的图片或纹理（会复制到物体旁边）
-No texture: red, green and blue stripes that show how a texture would run	无纹理：红、绿、蓝条纹显示纹理的走向
 Scale U, V (m)	缩放 U, V (m)
 Metres one repeat of the texture covers along U	纹理重复一次在 U 方向覆盖的米数
 Scale U and V together, keeping their ratio	同时缩放 U 和 V，保持比例
@@ -3901,7 +3897,6 @@ Seen from below as well (OMSI draws only the front of a face)	从下方也可见
 Fit To Mesh	贴合网格
 Above it (m)	高出表面 (m)
 How far above the surface it lies, so the two do not flicker through each other	高出表面多少，使两者不会相互穿插闪烁
-Detail (m)	细分 (m)
 Lay it now	立即贴合
 Lay the shape on what is under it again (after the road under it has changed)	将形状重新贴合到其下方的表面（在下方道路更改之后）
 Done (Tab)	完成 (Tab)
@@ -4438,13 +4433,72 @@ Export UV grid	导出 UV 栅格
 UV grid written	UV 栅格已写入
 UV grid	UV 栅格
 No texture: the UV grid, whose named cells show how a texture would lie	无纹理：UV 栅格，以带名称的格子显示纹理的铺放方式
-Grid size	栅格大小
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV 栅格图片的边长像素：格子 A1 到 H8，2048 起为 A1 到 P16
 UV layout	UV 布局
 The size of the pictures exported, pixels a side	导出图片的边长像素
 Over the grid	叠加在栅格上
 The layout drawn over the UV grid, else on a clear ground	在 UV 栅格上绘制布局，否则绘制在透明背景上
 Export UV layout…	导出 UV 布局…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	将形状的三角形按其在纹理上的位置绘制为 PNG 或 SVG：在任意图像编辑器中在其上绘制纹理，再用“选择…”选回来（先点“铺满一次”，使形状恰好覆盖图片一次）
 Export UV grid…	导出 UV 栅格…
 The UV grid itself as a PNG picture	UV 栅格本身，PNG 图片
+Choose the main texture first: a season's picture stands in for it	请先选择主纹理：季节图片会代替它
+Choose the season's picture	选择季节图片
+Season's picture set	季节图片已设置
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	请先选中一条道路、两条线（路缘、路边）或围成轮廓的样条
+That spline has no width to make a shape of	该样条没有可构成形状的宽度
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	选中的样条无法构成一个轮廓：它们必须首尾相连（或选中两条线）
+Export to o3d	导出为 o3d
+Exported to o3d	已导出为 o3d
+Create shape from edges	由边缘创建形状
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	选中的道路和样条之间的形状：一条道路时为沿道路的整个宽度；两条线（路缘、路边）时为它们之间的空间；首尾相连围成轮廓的样条时为其围住的区域
+Draw shape	绘制形状
+Mesh resolution (m)	网格分辨率 (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	形状的网格导出为 .o3d（OMSI 自己的模型格式），纹理放在旁边
+Shape selection	形状选择
+A click picks a vertex	单击选中一个顶点
+A click picks an edge (both its ends)	单击选中一条边（两个端点）
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	单击选中一个面：用“指定”或条带中的纹理给它单独的纹理和映射
+Whole mesh	整个网格
+A click picks every vertex: the whole mesh moves together	单击选中所有顶点：整个网格一起移动
+The whole shape (pick faces for their own)	整个形状（选中面可单独设置）
+faces picked	个面已选中
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	为选中的面指定此映射和下方条带中选中的纹理（或主纹理）
+The picked faces back to the shape's own texture and mapping	让选中的面恢复为形状本身的纹理和映射
+Move the texture left by an eighth	将纹理向左移动八分之一
+Move the texture right by an eighth	将纹理向右移动八分之一
+Move the texture up by an eighth	将纹理向上移动八分之一
+Move the texture down by an eighth	将纹理向下移动八分之一
+No presets	没有预设
+Load preset	加载预设
+Use this texture mapping	使用此纹理映射
+Texture mapping presets kept under a name, for every map	以名称保存的纹理映射预设，所有地图通用
+Preset name	预设名称
+The name to keep the mapping under	保存映射所用的名称
+Save preset	保存预设
+Keep this texture mapping under that name (one of the same name is replaced)	以该名称保存此纹理映射（同名的会被替换）
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	下雨时变湿并反光（纹理 .cfg 中的 [moisture]）
+Puddles stand on it in the rain ([puddles])	下雨时上面会积水（[puddles]）
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	游戏按世界中的位置铺设纹理，像地面那样，而不是按形状自身的映射（[terrainmapping]）
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	图片透明部分的绘制方式（[matl_alpha]）：不处理、在透明处镂空，或混合
+Surface mode	路面模式
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	对车轮而言它是什么材质：抓地力和声音（纹理 .cfg 中的 [surface]）
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	没有纹理：形状显示其外观（见下方）。请更换主纹理，或在条带中添加一个
+Change main texture	更换主纹理
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	为整个形状选择图片或纹理（会复制到物体旁并添加到条带）
+Change winter texture	更换冬季纹理
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	纹理在无雪冬季显示的图片（在旁边的 Winter 文件夹中，OMSI 2 在那里查找）
+Change snow texture	更换雪天纹理
+The picture the texture shows in winter under snow (the WinterSnow folder)	纹理在冬季积雪时显示的图片（WinterSnow 文件夹）
+Change winter snowfall texture	更换降雪纹理
+The picture the texture shows while snow falls (the WinterSnowfall folder)	纹理在下雪时显示的图片（WinterSnowfall 文件夹）
+PBR settings	PBR 设置
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	由图片生成的物体纹理的 openOMSI PBR 贴图（法线、粗糙度和金属度）
+Without a texture	无纹理时
+rainbow	彩虹
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	沿 U 方向的彩虹条纹：形状变窄或拉伸处条纹会收紧或散开，映射一目了然
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	形状的三角形按其在纹理上的位置绘制，导出为 PNG 或 SVG：在任意图像编辑器中在上面绘制纹理，然后再添加回来（先用“铺满一次”让形状恰好覆盖图片一次）
+Fit shape	贴合形状
+Click: give it to the picked faces	单击：指定给选中的面
+Click: the whole shape wears it (the main texture)	单击：整个形状使用它（主纹理）
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	将图片或纹理添加到形状的纹理中（会复制到物体旁）；选中的面会使用它
+Take the picked texture away: what wore it wears the main texture	移除选中的纹理：原本使用它的部分改用主纹理

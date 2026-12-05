@@ -3874,15 +3874,11 @@ Could not write the shape	Пішінді жазу мүмкін болмады
 Now a plain mesh: Tab edits it	Енді кәдімгі меш: Tab оны өңдейді
 Custom shape	Еркін пішін
 Edit custom shape	Пішінді өңдеу
-New custom shape	Жаңа еркін пішін
 Back to moving the whole shape	Бүкіл пішінді жылжытуға оралу
 Undo the last change of the shape	Пішіннің соңғы өзгерісін болдырмау
 Redo the change of the shape	Пішіннің өзгерісін қайталау
 The name the object has in the catalogue	Нысанның каталогтағы аты
 Turn into a plain mesh	Кәдімгі мешке айналдыру
-UV check (stripes)	UV тексеру (жолақтар)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Пішінге жабатын сурет немесе текстура таңдаңыз (ол нысанның жанына көшіріледі)
-No texture: red, green and blue stripes that show how a texture would run	Текстурасыз: қызыл, жасыл және көк жолақтар текстураның қалай жататынын көрсетеді
 Scale U, V (m)	U, V масштабы (м)
 Metres one repeat of the texture covers along U	Текстураның бір қайталауы U бойымен неше метр алады
 Scale U and V together, keeping their ratio	U мен V-ны қатынасын сақтап бірге масштабтау
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Астынан д�
 Fit To Mesh	Мешке жабысу
 Above it (m)	Үстінде (м)
 How far above the surface it lies, so the two do not flicker through each other	Бір-бірінен жыпылықтап көрінбеуі үшін беттен қаншалықты жоғары жатады
-Detail (m)	Детализация (м)
 Lay it now	Қазір төсеу
 Lay the shape on what is under it again (after the road under it has changed)	Пішінді астындағыға қайта төсеу (астындағы жол өзгергеннен кейін)
 Done (Tab)	Дайын (Tab)
@@ -4442,13 +4437,72 @@ Export UV grid	UV торын экспорттау
 UV grid written	UV торы жазылды
 UV grid	UV торы
 No texture: the UV grid, whose named cells show how a texture would lie	Текстурасыз: UV торы, оның белгіленген ұяшықтары текстураның қалай жататынын көрсетеді
-Grid size	Тор өлшемі
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV торының суреті, бір жағындағы пиксель саны: A1-ден H8-ге дейінгі ұяшықтар, 2048-ден бастап A1-ден P16-ға дейін
 UV layout	UV орналасуы
 The size of the pictures exported, pixels a side	Экспортталатын суреттердің өлшемі, бір жағындағы пиксель саны
 Over the grid	Тордың үстінен
 The layout drawn over the UV grid, else on a clear ground	Орналасу UV торының үстіне салынады, әйтпесе мөлдір фонға
 Export UV layout…	UV орналасуын экспорттау…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Пішіннің үшбұрыштары текстурада жатқан жерлерінде, PNG немесе SVG түрінде: кез келген кескін редакторында олардың үстіне текстура салып, оны «Таңдау…» батырмасымен қайта тағайындаңыз (алдымен «Бір рет сыйғызу», сонда пішін суретті дәл бір рет жабады)
 Export UV grid…	UV торын экспорттау…
 The UV grid itself as a PNG picture	UV торының өзі PNG суреті ретінде
+Choose the main texture first: a season's picture stands in for it	Алдымен негізгі текстураны таңдаңыз: маусым суреті оның орнын басады
+Choose the season's picture	Маусым суретін таңдаңыз
+Season's picture set	Маусым суреті орнатылды
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Алдымен жолды, екі сызықты (бордюрлер, жол жиектері) немесе контурды қоршайтын сплайндарды таңдаңыз
+That spline has no width to make a shape of	Бұл сплайнның пішін жасайтын ені жоқ
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Таңдалған сплайндар бір контур құрамайды: олар ұшпа-ұш жалғасуы керек (немесе екі сызықты таңдаңыз)
+Export to o3d	o3d-ге экспорттау
+Exported to o3d	o3d-ге экспортталды
+Create shape from edges	Жиектерден пішін
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Таңдалған жолдар мен сплайндар арасындағы пішін: бір жол — оның бойындағы бүкіл ені; екі сызық (бордюрлер, жол жиектері) — олардың арасындағы кеңістік; контурға тұйықталатын сплайндар — олар қоршаған аумақ
+Draw shape	Пішін салу
+Mesh resolution (m)	Меш ажыратымдылығы (м)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	Пішіннің меші .o3d түрінде — OMSI-дің өз модель пішімінде, текстуралары жанында
+Shape selection	Пішіндегі таңдау
+A click picks a vertex	Басу төбені таңдайды
+A click picks an edge (both its ends)	Басу қырды таңдайды (оның екі ұшын)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Басу жақты таңдайды: оның өз текстурасы мен жазбасын «Тағайындау» немесе таспадағы текстура береді
+Whole mesh	Бүкіл меш
+A click picks every vertex: the whole mesh moves together	Басу барлық төбені таңдайды: бүкіл меш бірге қозғалады
+The whole shape (pick faces for their own)	Бүкіл пішін (өз текстурасы үшін жақтарды таңдаңыз)
+faces picked	жақ таңдалды
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Таңдалған жақтарға осы жазбаны және төмендегі таспада таңдалған текстураны (немесе негізгісін) беру
+The picked faces back to the shape's own texture and mapping	Таңдалған жақтарды пішіннің өз текстурасы мен жазбасына қайтару
+Move the texture left by an eighth	Текстураны сегізден бірге солға жылжыту
+Move the texture right by an eighth	Текстураны сегізден бірге оңға жылжыту
+Move the texture up by an eighth	Текстураны сегізден бірге жоғары жылжыту
+Move the texture down by an eighth	Текстураны сегізден бірге төмен жылжыту
+No presets	Жинақтар жоқ
+Load preset	Жинақты жүктеу
+Use this texture mapping	Осы текстура жазбасын алу
+Texture mapping presets kept under a name, for every map	Атпен сақталған текстура жазбасы жинақтары, барлық карталар үшін
+Preset name	Жинақ атауы
+The name to keep the mapping under	Жазба қандай атпен сақталады
+Save preset	Жинақты сақтау
+Keep this texture mapping under that name (one of the same name is replaced)	Осы текстура жазбасын сол атпен сақтау (аттас жинақ ауыстырылады)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Жаңбырда суланып, жылтырайды (текстураның .cfg ішіндегі [moisture])
+Puddles stand on it in the rain ([puddles])	Жаңбырда оның үстінде шалшықтар тұрады ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	Ойын текстураны пішіннің жазбасы бойынша емес, жер сияқты әлемдегі орны бойынша салады ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Суреттің мөлдірлігі қалай салынады ([matl_alpha]): мүлде салынбайды, мөлдір жерлері кесіледі немесе араластырылады
+Surface mode	Жабын
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Доңғалақтар үшін неден жасалған: олардың ілінісі мен дыбысы (текстураның .cfg ішіндегі [surface])
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Текстура жоқ: пішін өз көрінісін көрсетеді (төменде). Негізгі текстураны ауыстырыңыз немесе таспаға текстура қосыңыз
+Change main texture	Негізгі текстураны ауыстыру
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Бүкіл пішінге сурет немесе текстура таңдаңыз (ол нысанның жанына көшіріліп, таспаға қосылады)
+Change winter texture	Қысқы текстураны ауыстыру
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	Текстураның қарсыз қыстағы суреті (жанындағы Winter қалтасында, OMSI 2 оны сол жерден іздейді)
+Change snow texture	Қарлы текстураны ауыстыру
+The picture the texture shows in winter under snow (the WinterSnow folder)	Текстураның қар астындағы қыстағы суреті (WinterSnow қалтасы)
+Change winter snowfall texture	Қар жауу текстурасын ауыстыру
+The picture the texture shows while snow falls (the WinterSnowfall folder)	Қар жауып тұрғандағы текстура суреті (WinterSnowfall қалтасы)
+PBR settings	PBR параметрлері
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	Нысан текстураларының openOMSI үшін PBR карталары (нормаль, кедір-бұдыр және металл), суреттерден жасалған
+Without a texture	Текстурасыз
+rainbow	кемпірқосақ
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	U бойымен кемпірқосақ жолақтары: пішін тарылған не созылған жерде олар сығылады не жайылады, сондықтан жазба бірден көрінеді
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Пішіннің үшбұрыштары текстурада жатқан жерлерінде, PNG немесе SVG түрінде: кез келген кескін редакторында олардың үстіне текстура салып, оны қайта қосыңыз (алдымен «Бір рет сыйғызу», сонда пішін суретті дәл бір рет жабады)
+Fit shape	Пішінді сыйғызу
+Click: give it to the picked faces	Басу: оны таңдалған жақтарға беру
+Click: the whole shape wears it (the main texture)	Басу: бүкіл пішін оны киеді (негізгі текстура)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Пішін текстураларына сурет немесе текстура қосу (ол нысанның жанына көшіріледі); таңдалған жақтар оны алады
+Take the picked texture away: what wore it wears the main texture	Таңдалған текстураны алып тастау: оны кигендердің бәрі негізгі текстураны киеді

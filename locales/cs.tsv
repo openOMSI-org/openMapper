@@ -3874,15 +3874,11 @@ Could not write the shape	Tvar se nepodařilo zapsat
 Now a plain mesh: Tab edits it	Nyní obyčejný mesh: Tab ho upraví
 Custom shape	Vlastní tvar
 Edit custom shape	Úprava tvaru
-New custom shape	Nový vlastní tvar
 Back to moving the whole shape	Zpět k posouvání celého tvaru
 Undo the last change of the shape	Vrátit poslední změnu tvaru
 Redo the change of the shape	Znovu provést změnu tvaru
 The name the object has in the catalogue	Název objektu v katalogu
 Turn into a plain mesh	Změnit na obyčejný mesh
-UV check (stripes)	Kontrola UV (pruhy)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Vyberte obrázek nebo texturu, která se položí na tvar (zkopíruje se vedle objektu)
-No texture: red, green and blue stripes that show how a texture would run	Bez textury: červené, zelené a modré pruhy ukazují, jak by textura vedla
 Scale U, V (m)	Měřítko U, V (m)
 Metres one repeat of the texture covers along U	Kolik metrů pokryje jedno opakování textury podél U
 Scale U and V together, keeping their ratio	Měnit U a V společně a zachovat jejich poměr
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Viditelný i zespo
 Fit To Mesh	Přilnutí k meshi
 Above it (m)	Nad ním (m)
 How far above the surface it lies, so the two do not flicker through each other	Jak vysoko nad povrchem leží, aby skrz sebe navzájem neblikaly
-Detail (m)	Podrobnost (m)
 Lay it now	Položit teď
 Lay the shape on what is under it again (after the road under it has changed)	Znovu položit tvar na to, co je pod ním (po změně silnice pod ním)
 Done (Tab)	Hotovo (Tab)
@@ -4442,13 +4437,72 @@ Export UV grid	Exportovat mřížku UV
 UV grid written	Mřížka UV zapsána
 UV grid	Mřížka UV
 No texture: the UV grid, whose named cells show how a texture would lie	Bez textury: mřížka UV, jejíž pojmenovaná pole ukazují, jak by textura ležela
-Grid size	Velikost mřížky
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Obrázek mřížky UV, v pixelech na stranu: pole A1 až H8, od 2048 A1 až P16
 UV layout	Rozložení UV
 The size of the pictures exported, pixels a side	Velikost exportovaných obrázků, v pixelech na stranu
 Over the grid	Přes mřížku
 The layout drawn over the UV grid, else on a clear ground	Rozložení nakreslené přes mřížku UV, jinak na průhledném pozadí
 Export UV layout…	Exportovat rozložení UV…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Trojúhelníky tvaru nakreslené tam, kde leží na textuře, jako PNG nebo SVG: namalujte přes ně texturu v libovolném editoru obrázků a přiřaďte ji zpět tlačítkem „Vybrat…“ (nejdřív „Přizpůsobit jednou“, aby tvar pokryl obrázek právě jednou)
 Export UV grid…	Exportovat mřížku UV…
 The UV grid itself as a PNG picture	Samotná mřížka UV jako obrázek PNG
+Choose the main texture first: a season's picture stands in for it	Nejdřív vyberte hlavní texturu: obrázek ročního období ji zastupuje
+Choose the season's picture	Vyberte obrázek ročního období
+Season's picture set	Obrázek ročního období nastaven
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Nejdřív vyberte silnici, dvě čáry (obrubníky, okraje silnice) nebo splajny kolem obrysu
+That spline has no width to make a shape of	Tento splajn nemá šířku, ze které by šel udělat tvar
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Vybrané splajny netvoří jeden obrys: musí na sebe navazovat konci (nebo vyberte dvě čáry)
+Export to o3d	Exportovat do o3d
+Exported to o3d	Exportováno do o3d
+Create shape from edges	Tvar z okrajů
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Tvar mezi vybranými silnicemi a splajny: jedna silnice — celá její šířka podél ní; dvě čáry (obrubníky, okraje silnice) — prostor mezi nimi; splajny, které se uzavírají do obrysu — to, co uzavírají
+Draw shape	Nakreslit tvar
+Mesh resolution (m)	Rozlišení meshe (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	Mesh tvaru jako .o3d, vlastní formát modelů OMSI, s texturami vedle
+Shape selection	Výběr v tvaru
+A click picks a vertex	Kliknutí vybere vrchol
+A click picks an edge (both its ends)	Kliknutí vybere hranu (oba její konce)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Kliknutí vybere stěnu: vlastní texturu a mapování jí dá „Přiřadit“ nebo textura z pásu
+Whole mesh	Celý mesh
+A click picks every vertex: the whole mesh moves together	Kliknutí vybere všechny vrcholy: celý mesh se pohybuje společně
+The whole shape (pick faces for their own)	Celý tvar (vyberte stěny pro jejich vlastní)
+faces picked	vybraných stěn
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Dát vybraným stěnám toto mapování a texturu vybranou v pásu níže (nebo hlavní)
+The picked faces back to the shape's own texture and mapping	Vrátit vybraným stěnám texturu a mapování celého tvaru
+Move the texture left by an eighth	Posunout texturu doleva o osminu
+Move the texture right by an eighth	Posunout texturu doprava o osminu
+Move the texture up by an eighth	Posunout texturu nahoru o osminu
+Move the texture down by an eighth	Posunout texturu dolů o osminu
+No presets	Žádné předvolby
+Load preset	Načíst předvolbu
+Use this texture mapping	Použít toto mapování textury
+Texture mapping presets kept under a name, for every map	Předvolby mapování textury uložené pod názvem, pro všechny mapy
+Preset name	Název předvolby
+The name to keep the mapping under	Název, pod kterým mapování uložit
+Save preset	Uložit předvolbu
+Keep this texture mapping under that name (one of the same name is replaced)	Uložit toto mapování textury pod tímto názvem (předvolba se stejným názvem se nahradí)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Za deště zvlhne a leskne se ([moisture] v .cfg textury)
+Puddles stand on it in the rain ([puddles])	Za deště na ní stojí kaluže ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	Hra klade texturu podle místa ve světě, jako terén, ne podle mapování tvaru ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Jak se kreslí průhlednost obrázku ([matl_alpha]): vůbec, výřezem tam, kde je průhledný, nebo prolnutím
+Surface mode	Druh povrchu
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Z čeho je pro kola: jejich přilnavost a zvuk ([surface] v .cfg textury)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Žádná textura: tvar ukazuje svůj vzhled (níže). Změňte hlavní texturu nebo přidejte texturu do pásu
+Change main texture	Změnit hlavní texturu
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Vyberte obrázek nebo texturu pro celý tvar (zkopíruje se vedle objektu a přidá se do pásu)
+Change winter texture	Změnit zimní texturu
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	Obrázek textury v zimě bez sněhu (ve složce Winter vedle ní, kde ho OMSI 2 hledá)
+Change snow texture	Změnit sněhovou texturu
+The picture the texture shows in winter under snow (the WinterSnow folder)	Obrázek textury v zimě pod sněhem (složka WinterSnow)
+Change winter snowfall texture	Změnit texturu sněžení
+The picture the texture shows while snow falls (the WinterSnowfall folder)	Obrázek textury, když sněží (složka WinterSnowfall)
+PBR settings	Nastavení PBR
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	PBR mapy textur objektu pro openOMSI (normály, drsnost a kov), vytvořené z obrázků
+Without a texture	Bez textury
+rainbow	duha
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Duhové pruhy podél U: kde se tvar zužuje nebo roztahuje, stlačují se nebo rozbíhají, takže mapování je vidět na první pohled
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Trojúhelníky tvaru nakreslené tam, kde leží na textuře, jako PNG nebo SVG: namalujte přes ně texturu v libovolném editoru obrázků a přidejte ji zpět (nejdřív „Přizpůsobit jednou“, aby tvar pokryl obrázek právě jednou)
+Fit shape	Přizpůsobit tvar
+Click: give it to the picked faces	Klik: dát ji vybraným stěnám
+Click: the whole shape wears it (the main texture)	Klik: celý tvar ji nosí (hlavní textura)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Přidat obrázek nebo texturu k texturám tvaru (zkopíruje se vedle objektu); dostanou ji vybrané stěny
+Take the picked texture away: what wore it wears the main texture	Odebrat vybranou texturu: co ji neslo, dostane hlavní texturu

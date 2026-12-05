@@ -3875,15 +3875,11 @@ Could not write the shape	De vorm kon niet worden geschreven
 Now a plain mesh: Tab edits it	Nu een gewone mesh: Tab bewerkt hem
 Custom shape	Eigen vorm
 Edit custom shape	Eigen vorm bewerken
-New custom shape	Nieuwe eigen vorm
 Back to moving the whole shape	Terug naar het verplaatsen van de hele vorm
 Undo the last change of the shape	De laatste wijziging van de vorm ongedaan maken
 Redo the change of the shape	De wijziging van de vorm opnieuw doen
 The name the object has in the catalogue	De naam van het object in de catalogus
 Turn into a plain mesh	Omzetten in een gewone mesh
-UV check (stripes)	UV-controle (strepen)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Kies een afbeelding of textuur om op de vorm te leggen (die wordt naast het object gekopieerd)
-No texture: red, green and blue stripes that show how a texture would run	Geen textuur: rode, groene en blauwe strepen laten zien hoe een textuur zou lopen
 Scale U, V (m)	Schaal U, V (m)
 Metres one repeat of the texture covers along U	Meters die één herhaling van de textuur langs U beslaat
 Scale U and V together, keeping their ratio	U en V samen schalen, met behoud van hun verhouding
@@ -3906,7 +3902,6 @@ Seen from below as well (OMSI draws only the front of a face)	Ook van onderen zi
 Fit To Mesh	Aan mesh aanpassen
 Above it (m)	Erboven (m)
 How far above the surface it lies, so the two do not flicker through each other	Hoe ver hij boven het oppervlak ligt, zodat de twee niet door elkaar heen flikkeren
-Detail (m)	Detail (m)
 Lay it now	Nu neerleggen
 Lay the shape on what is under it again (after the road under it has changed)	De vorm opnieuw neerleggen op wat eronder ligt (nadat de weg eronder is veranderd)
 Done (Tab)	Gereed (Tab)
@@ -4443,13 +4438,72 @@ Export UV grid	UV-raster exporteren
 UV grid written	UV-raster geschreven
 UV grid	UV-raster
 No texture: the UV grid, whose named cells show how a texture would lie	Geen textuur: het UV-raster, waarvan de benoemde vakken laten zien hoe een textuur zou liggen
-Grid size	Rastergrootte
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	De afbeelding van het UV-raster, pixels per zijde: vakken A1 tot H8, vanaf 2048 A1 tot P16
 UV layout	UV-layout
 The size of the pictures exported, pixels a side	De grootte van de geëxporteerde afbeeldingen, pixels per zijde
 Over the grid	Over het raster
 The layout drawn over the UV grid, else on a clear ground	De layout over het UV-raster getekend, anders op een transparante achtergrond
 Export UV layout…	UV-layout exporteren…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	De driehoeken van de vorm getekend waar ze op de textuur liggen, als PNG of SVG: schilder er in een willekeurig beeldbewerkingsprogramma een textuur overheen en wijs die weer toe met "Kiezen…" ("Eén keer inpassen" laat de vorm eerst de afbeelding precies één keer bedekken)
 Export UV grid…	UV-raster exporteren…
 The UV grid itself as a PNG picture	Het UV-raster zelf als PNG-afbeelding
+Choose the main texture first: a season's picture stands in for it	Kies eerst de hoofdtextuur: een seizoensplaatje vervangt die
+Choose the season's picture	Kies het seizoensplaatje
+Season's picture set	Seizoensplaatje ingesteld
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Kies eerst een weg, twee lijnen (stoepranden, wegranden) of de splines rond een omtrek
+That spline has no width to make a shape of	Die spline heeft geen breedte om een vorm van te maken
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	De gekozen splines vormen geen omtrek: ze moeten eind aan eind aansluiten (of kies twee lijnen)
+Export to o3d	Exporteren naar o3d
+Exported to o3d	Geëxporteerd naar o3d
+Create shape from edges	Vorm uit randen
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Een vorm tussen de gekozen wegen en splines: één weg, zijn hele breedte erlangs; twee lijnen (stoepranden, wegranden), de ruimte ertussen; splines die rond een omtrek sluiten, wat ze omsluiten
+Draw shape	Vorm tekenen
+Mesh resolution (m)	Meshresolutie (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	De mesh van de vorm als .o3d, het eigen modelformaat van OMSI, met de texturen ernaast
+Shape selection	Selectie in de vorm
+A click picks a vertex	Een klik kiest een hoekpunt
+A click picks an edge (both its ends)	Een klik kiest een rand (beide uiteinden)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Een klik kiest een vlak: een eigen textuur en mapping krijgt het met Toewijzen of een textuur uit de strook
+Whole mesh	Hele mesh
+A click picks every vertex: the whole mesh moves together	Een klik kiest alle hoekpunten: de hele mesh beweegt samen
+The whole shape (pick faces for their own)	De hele vorm (kies vlakken voor hun eigen)
+faces picked	vlakken gekozen
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	De gekozen vlakken deze mapping geven en de textuur die in de strook hieronder is gekozen (of de hoofdtextuur)
+The picked faces back to the shape's own texture and mapping	De gekozen vlakken terug naar de textuur en mapping van de vorm
+Move the texture left by an eighth	De textuur een achtste naar links schuiven
+Move the texture right by an eighth	De textuur een achtste naar rechts schuiven
+Move the texture up by an eighth	De textuur een achtste omhoog schuiven
+Move the texture down by an eighth	De textuur een achtste omlaag schuiven
+No presets	Geen voorinstellingen
+Load preset	Voorinstelling laden
+Use this texture mapping	Deze textuurmapping gebruiken
+Texture mapping presets kept under a name, for every map	Voorinstellingen voor de textuurmapping, onder een naam bewaard, voor alle kaarten
+Preset name	Naam van de voorinstelling
+The name to keep the mapping under	De naam waaronder de mapping wordt bewaard
+Save preset	Voorinstelling opslaan
+Keep this texture mapping under that name (one of the same name is replaced)	Deze textuurmapping onder die naam bewaren (een met dezelfde naam wordt vervangen)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Wordt nat en glanst in de regen ([moisture] in de .cfg van de textuur)
+Puddles stand on it in the rain ([puddles])	In de regen staan er plassen op ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	Het spel legt de textuur volgens de plek in de wereld, zoals bij de grond, niet volgens de eigen mapping van de vorm ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Hoe de doorzichtigheid van het plaatje wordt getekend ([matl_alpha]): helemaal niet, uitgesneden waar het doorzichtig is, of gemengd
+Surface mode	Ondergrond
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Waar het voor de wielen van gemaakt is: hun grip en geluid ([surface] in de .cfg van de textuur)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Geen textuur: de vorm toont zijn uiterlijk (hieronder). Wijzig de hoofdtextuur of voeg er een toe aan de strook
+Change main texture	Hoofdtextuur wijzigen
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Kies een plaatje of een textuur voor de hele vorm (het wordt naast het object gekopieerd en aan de strook toegevoegd)
+Change winter texture	Wintertextuur wijzigen
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	Het plaatje dat de textuur in de winter zonder sneeuw toont (in de map Winter ernaast, waar OMSI 2 het zoekt)
+Change snow texture	Sneeuwtextuur wijzigen
+The picture the texture shows in winter under snow (the WinterSnow folder)	Het plaatje dat de textuur in de winter onder sneeuw toont (de map WinterSnow)
+Change winter snowfall texture	Sneeuwvaltextuur wijzigen
+The picture the texture shows while snow falls (the WinterSnowfall folder)	Het plaatje dat de textuur toont terwijl het sneeuwt (de map WinterSnowfall)
+PBR settings	PBR-instellingen
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	PBR-maps van de texturen van het object voor openOMSI (normal, ruwheid en metaal), gemaakt van de plaatjes
+Without a texture	Zonder textuur
+rainbow	regenboog
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Regenboogbanden langs U: waar de vorm smaller wordt of uitrekt, worden ze samengedrukt of waaieren ze uit, zodat de mapping meteen te zien is
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	De driehoeken van de vorm getekend waar ze op de textuur liggen, als PNG of SVG: schilder er in een willekeurig tekenprogramma een textuur overheen en voeg die weer toe (eerst "Eén keer inpassen" laat de vorm het plaatje precies één keer bedekken)
+Fit shape	Vorm inpassen
+Click: give it to the picked faces	Klik: aan de gekozen vlakken geven
+Click: the whole shape wears it (the main texture)	Klik: de hele vorm draagt hem (de hoofdtextuur)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Een plaatje of een textuur aan de texturen van de vorm toevoegen (het wordt naast het object gekopieerd); de gekozen vlakken krijgen het
+Take the picked texture away: what wore it wears the main texture	De gekozen textuur weghalen: wat hem droeg, draagt de hoofdtextuur

@@ -3874,15 +3874,11 @@ Could not write the shape	Не ўдалося запісаць форму
 Now a plain mesh: Tab edits it	Цяпер звычайны меш: Tab — рэдагаванне
 Custom shape	Адвольная форма
 Edit custom shape	Рэдагаванне формы
-New custom shape	Новая адвольная форма
 Back to moving the whole shape	Вярнуцца да перамяшчэння ўсёй формы
 Undo the last change of the shape	Адрабіць апошнюю змену формы
 Redo the change of the shape	Паўтарыць змену формы
 The name the object has in the catalogue	Імя аб'екта ў каталогу
 Turn into a plain mesh	Ператварыць у звычайны меш
-UV check (stripes)	Праверка UV (палосы)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Абярыце малюнак або тэкстуру для формы (яна капіюецца да аб'екта)
-No texture: red, green and blue stripes that show how a texture would run	Без тэкстуры: чырвоныя, зялёныя і сінія палосы паказваюць, як ляжа тэкстура
 Scale U, V (m)	Маштаб U, V (м)
 Metres one repeat of the texture covers along U	Колькі метраў займае адзін паўтор тэкстуры па U
 Scale U and V together, keeping their ratio	Маштабаваць U і V разам, захоўваючы суадносіны
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Бачна і зн
 Fit To Mesh	Прыляганне да меша
 Above it (m)	Над ёй (м)
 How far above the surface it lies, so the two do not flicker through each other	Наколькі вышэй за паверхню яна ляжыць, каб яны не мігцелі адна праз адну
-Detail (m)	Дэталізацыя (м)
 Lay it now	Пакласці зараз
 Lay the shape on what is under it again (after the road under it has changed)	Зноў пакласці форму на тое, што пад ёй (пасля змены дарогі пад ёй)
 Done (Tab)	Гатова (Tab)
@@ -4442,13 +4437,72 @@ Export UV grid	Экспарт UV-сеткі
 UV grid written	UV-сетка запісана
 UV grid	UV-сетка
 No texture: the UV grid, whose named cells show how a texture would lie	Без тэкстуры: UV-сетка, па падпісаных клетках відаць, як ляжа тэкстура
-Grid size	Памер сеткі
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Малюнак UV-сеткі, пікселяў на бок: клеткі ад A1 да H8, з 2048 ад A1 да P16
 UV layout	Разгортка UV
 The size of the pictures exported, pixels a side	Памер экспартаваных малюнкаў, пікселяў на бок
 Over the grid	Па-над сеткай
 The layout drawn over the UV grid, else on a clear ground	Разгортка па-над UV-сеткай, інакш на празрыстым фоне
 Export UV layout…	Экспарт разгорткі UV…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Трохвугольнікі формы там, дзе яны ляжаць на тэкстуры, у PNG або SVG: намалюйце па іх тэкстуру ў любым рэдактары і прызначце яе назад кнопкай «Абраць…» (спачатку «Упісаць адзін раз», каб форма пакрыла малюнак адзін раз)
 Export UV grid…	Экспарт UV-сеткі…
 The UV grid itself as a PNG picture	Сама UV-сетка малюнкам PNG
+Choose the main texture first: a season's picture stands in for it	Спачатку абярыце асноўную тэкстуру: карцінка сезона замяняе яе
+Choose the season's picture	Абярыце карцінку сезона
+Season's picture set	Карцінка сезона зададзена
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Спачатку вылучыце дарогу, дзве лініі (бардзюры, краі дарогі) або сплайны вакол контуру
+That spline has no width to make a shape of	У гэтага сплайна няма шырыні, каб зрабіць з яго форму
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Вылучаныя сплайны не ўтвараюць адзін контур: яны павінны змыкацца канцамі (або вылучыце дзве лініі)
+Export to o3d	Экспарт у o3d
+Exported to o3d	Экспартавана ў o3d
+Create shape from edges	Форма па краях
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Форма паміж вылучанымі дарогамі і сплайнамі: адна дарога — уся яе шырыня ўздоўж яе; дзве лініі (бардзюры, краі дарогі) — прастора паміж імі; сплайны, што змыкаюцца ў контур, — тое, што яны замыкаюць
+Draw shape	Намаляваць форму
+Mesh resolution (m)	Раздзяляльнасць меша (м)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	Меш формы ў .o3d, уласным фармаце мадэляў OMSI, тэкстуры побач
+Shape selection	Выбар у форме
+A click picks a vertex	Клік выбірае вяршыню
+A click picks an edge (both its ends)	Клік выбірае рабро (абодва яго канцы)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Клік выбірае грань: яе ўласную тэкстуру і разгортку ёй даюць «Прызначыць» або тэкстура са стужкі
+Whole mesh	Увесь меш
+A click picks every vertex: the whole mesh moves together	Клік выбірае ўсе вяршыні: увесь меш рухаецца разам
+The whole shape (pick faces for their own)	Уся форма (выберыце грані для іх уласнай)
+faces picked	граняў выбрана
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Даць выбраным граням гэту разгортку і тэкстуру, выбраную ў стужцы ўнізе (або асноўную)
+The picked faces back to the shape's own texture and mapping	Вярнуць выбраным граням тэкстуру і разгортку ўсёй формы
+Move the texture left by an eighth	Зрушыць тэкстуру ўлева на восьмую
+Move the texture right by an eighth	Зрушыць тэкстуру ўправа на восьмую
+Move the texture up by an eighth	Зрушыць тэкстуру ўверх на восьмую
+Move the texture down by an eighth	Зрушыць тэкстуру ўніз на восьмую
+No presets	Няма набораў
+Load preset	Загрузіць набор
+Use this texture mapping	Узяць гэту разгортку тэкстуры
+Texture mapping presets kept under a name, for every map	Наборы разгорткі тэкстуры пад сваімі імёнамі, для ўсіх карт
+Preset name	Імя набору
+The name to keep the mapping under	Імя, пад якім захаваць разгортку
+Save preset	Захаваць набор
+Keep this texture mapping under that name (one of the same name is replaced)	Захаваць гэту разгортку тэкстуры пад гэтым імем (набор з тым жа імем замяняецца)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Мокне і блішчыць пад дажджом ([moisture] у .cfg тэкстуры)
+Puddles stand on it in the rain ([puddles])	Пад дажджом на ёй стаяць лужыны ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	Гульня кладзе тэкстуру па месцы ў свеце, як у зямлі, а не па разгортцы формы ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Як малюецца празрыстасць карцінкі ([matl_alpha]): ніяк, выразам там, дзе празрыста, або змешваннем
+Surface mode	Пакрыццё
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	З чаго яна для колаў: іх счапленне і гук ([surface] у .cfg тэкстуры)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Няма тэкстуры: форма паказвае свой выгляд (ніжэй). Змяніце асноўную тэкстуру або дадайце тэкстуру ў стужку
+Change main texture	Змяніць асноўную тэкстуру
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Абярыце карцінку або тэкстуру для ўсёй формы (яна капіюецца да аб'екта і дадаецца ў стужку)
+Change winter texture	Змяніць зімовую тэкстуру
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	Карцінка тэкстуры зімой без снегу (у папцы Winter побач з ёй, дзе яе шукае OMSI 2)
+Change snow texture	Змяніць снежную тэкстуру
+The picture the texture shows in winter under snow (the WinterSnow folder)	Карцінка тэкстуры зімой пад снегам (папка WinterSnow)
+Change winter snowfall texture	Змяніць тэкстуру снегападу
+The picture the texture shows while snow falls (the WinterSnowfall folder)	Карцінка тэкстуры падчас снегападу (папка WinterSnowfall)
+PBR settings	Налады PBR
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	PBR-карты тэкстур аб'екта для openOMSI (нармалі, шурпатасць і метал), зробленыя з карцінак
+Without a texture	Без тэкстуры
+rainbow	вясёлка
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Вясёлкавыя палосы ўздоўж U: дзе форма звужаецца або расцягваецца, яны сціскаюцца або разыходзяцца, і разгортку відаць адразу
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Трохвугольнікі формы там, дзе яны ляжаць на тэкстуры, у PNG або SVG: намалюйце па іх тэкстуру ў любым рэдактары і дадайце яе назад (спачатку «Упісаць адзін раз», каб форма пакрыла малюнак адзін раз)
+Fit shape	Падагнаць форму
+Click: give it to the picked faces	Клік: даць яе выбраным граням
+Click: the whole shape wears it (the main texture)	Клік: уся форма носіць яе (асноўная тэкстура)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Дадаць карцінку або тэкстуру да тэкстур формы (яна капіюецца да аб'екта); выбраныя грані атрымаюць яе
+Take the picked texture away: what wore it wears the main texture	Прыбраць выбраную тэкстуру: тое, што яе насіла, атрымае асноўную

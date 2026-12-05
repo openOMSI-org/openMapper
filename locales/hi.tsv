@@ -3874,15 +3874,11 @@ Could not write the shape	आकृति लिखी नहीं जा स�
 Now a plain mesh: Tab edits it	अब साधारण मेश: Tab से इसे बदलें
 Custom shape	कस्टम आकृति
 Edit custom shape	कस्टम आकृति बदलें
-New custom shape	नई कस्टम आकृति
 Back to moving the whole shape	पूरी आकृति को हिलाने पर वापस
 Undo the last change of the shape	आकृति का पिछला बदलाव पूर्ववत करें
 Redo the change of the shape	आकृति का बदलाव फिर करें
 The name the object has in the catalogue	कैटलॉग में ऑब्जेक्ट का नाम
 Turn into a plain mesh	साधारण मेश में बदलें
-UV check (stripes)	UV जाँच (धारियाँ)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	आकृति पर बिछाने के लिए तस्वीर या टेक्सचर चुनें (यह ऑब्जेक्ट के बगल में कॉपी होता है)
-No texture: red, green and blue stripes that show how a texture would run	बिना टेक्सचर: लाल, हरी और नीली धारियाँ जो दिखाती हैं कि टेक्सचर कैसे चलेगा
 Scale U, V (m)	स्केल U, V (m)
 Metres one repeat of the texture covers along U	टेक्सचर का एक दोहराव U के साथ कितने मीटर ढकता है
 Scale U and V together, keeping their ratio	U और V को साथ में स्केल करें, उनका अनुपात बनाए रखते हुए
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	नीचे स�
 Fit To Mesh	मेश पर फ़िट
 Above it (m)	उसके ऊपर (m)
 How far above the surface it lies, so the two do not flicker through each other	यह सतह से कितना ऊपर रहती है, ताकि दोनों एक-दूसरे के आर-पार न झिलमिलाएँ
-Detail (m)	विवरण (m)
 Lay it now	अभी बिछाएँ
 Lay the shape on what is under it again (after the road under it has changed)	आकृति को फिर से उसके नीचे की चीज़ पर बिछाएँ (नीचे की सड़क बदलने के बाद)
 Done (Tab)	हो गया (Tab)
@@ -4442,13 +4437,72 @@ Export UV grid	UV ग्रिड एक्सपोर्ट करें
 UV grid written	UV ग्रिड लिखी गई
 UV grid	UV ग्रिड
 No texture: the UV grid, whose named cells show how a texture would lie	बिना टेक्सचर: UV ग्रिड, जिसके नाम वाले खाने दिखाते हैं कि टेक्सचर कैसे बिछेगा
-Grid size	ग्रिड का आकार
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV ग्रिड की तस्वीर, हर तरफ़ पिक्सेल: खाने A1 से H8 तक, 2048 से A1 से P16 तक
 UV layout	UV लेआउट
 The size of the pictures exported, pixels a side	एक्सपोर्ट की गई तस्वीरों का आकार, हर तरफ़ पिक्सेल
 Over the grid	ग्रिड के ऊपर
 The layout drawn over the UV grid, else on a clear ground	लेआउट UV ग्रिड के ऊपर बनता है, नहीं तो पारदर्शी पृष्ठभूमि पर
 Export UV layout…	UV लेआउट एक्सपोर्ट करें…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	आकृति के त्रिभुज वहीं बने हुए जहाँ वे टेक्सचर पर पड़ते हैं, PNG या SVG में: किसी भी इमेज एडिटर में इनके ऊपर टेक्सचर पेंट करें और "चुनें…" से उसे वापस चुनें (पहले "एक बार फ़िट करें" से आकृति तस्वीर को एक बार ढक लेती है)
 Export UV grid…	UV ग्रिड एक्सपोर्ट करें…
 The UV grid itself as a PNG picture	खुद UV ग्रिड, PNG तस्वीर के रूप में
+Choose the main texture first: a season's picture stands in for it	पहले मुख्य टेक्सचर चुनें: मौसम की तस्वीर उसकी जगह लेती है
+Choose the season's picture	मौसम की तस्वीर चुनें
+Season's picture set	मौसम की तस्वीर सेट हो गई
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	पहले एक सड़क, दो रेखाएँ (कर्ब, सड़क के किनारे) या किसी रूपरेखा को घेरने वाले स्प्लाइन चुनें
+That spline has no width to make a shape of	उस स्प्लाइन की कोई चौड़ाई नहीं है जिससे आकृति बने
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	चुने गए स्प्लाइन एक रूपरेखा नहीं बनाते: उन्हें सिरे से सिरा जुड़ना होगा (या दो रेखाएँ चुनें)
+Export to o3d	o3d में एक्सपोर्ट करें
+Exported to o3d	o3d में एक्सपोर्ट हुआ
+Create shape from edges	किनारों से आकृति बनाएँ
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	चुनी गई सड़कों और स्प्लाइन के बीच एक आकृति: एक सड़क, उसकी लंबाई में उसकी पूरी चौड़ाई; दो रेखाएँ (कर्ब, सड़क के किनारे), उनके बीच की जगह; किसी रूपरेखा के चारों ओर जुड़े स्प्लाइन, जो वे घेरते हैं
+Draw shape	आकृति खींचें
+Mesh resolution (m)	मेश रेज़ोल्यूशन (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	आकृति का मेश .o3d के रूप में, OMSI का अपना मॉडल फ़ॉर्मेट, उसके टेक्सचर साथ में
+Shape selection	आकृति में चयन
+A click picks a vertex	क्लिक एक वर्टेक्स चुनता है
+A click picks an edge (both its ends)	क्लिक एक एज चुनता है (उसके दोनों सिरे)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	क्लिक एक फ़ेस चुनता है: उसका अपना टेक्सचर और मैपिंग "लागू करें" या पट्टी के किसी टेक्सचर से दिया जाता है
+Whole mesh	पूरा मेश
+A click picks every vertex: the whole mesh moves together	क्लिक सभी वर्टेक्स चुनता है: पूरा मेश एक साथ खिसकता है
+The whole shape (pick faces for their own)	पूरी आकृति (अलग टेक्सचर के लिए फ़ेस चुनें)
+faces picked	फ़ेस चुने गए
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	चुने गए फ़ेस को यह मैपिंग और नीचे की पट्टी में चुना टेक्सचर (या मुख्य) दें
+The picked faces back to the shape's own texture and mapping	चुने गए फ़ेस को आकृति के अपने टेक्सचर और मैपिंग पर लौटाएँ
+Move the texture left by an eighth	टेक्सचर को आठवाँ हिस्सा बाएँ खिसकाएँ
+Move the texture right by an eighth	टेक्सचर को आठवाँ हिस्सा दाएँ खिसकाएँ
+Move the texture up by an eighth	टेक्सचर को आठवाँ हिस्सा ऊपर खिसकाएँ
+Move the texture down by an eighth	टेक्सचर को आठवाँ हिस्सा नीचे खिसकाएँ
+No presets	कोई प्रीसेट नहीं
+Load preset	प्रीसेट लोड करें
+Use this texture mapping	यह टेक्सचर मैपिंग इस्तेमाल करें
+Texture mapping presets kept under a name, for every map	नाम से सहेजे गए टेक्सचर मैपिंग प्रीसेट, हर मैप के लिए
+Preset name	प्रीसेट का नाम
+The name to keep the mapping under	वह नाम जिससे मैपिंग सहेजी जाए
+Save preset	प्रीसेट सहेजें
+Keep this texture mapping under that name (one of the same name is replaced)	इस टेक्सचर मैपिंग को उस नाम से सहेजें (उसी नाम वाला बदल दिया जाता है)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	बारिश में गीला होकर चमकता है (टेक्सचर की .cfg में [moisture])
+Puddles stand on it in the rain ([puddles])	बारिश में इस पर पोखर बनते हैं ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	गेम टेक्सचर को आकृति की अपनी मैपिंग से नहीं, बल्कि ज़मीन की तरह दुनिया में जगह के हिसाब से बिछाता है ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	तस्वीर की पारदर्शिता कैसे बनती है ([matl_alpha]): बिल्कुल नहीं, जहाँ पारदर्शी है वहाँ कटकर, या मिलाकर
+Surface mode	सतह मोड
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	पहियों के लिए यह किस चीज़ का बना है: उनकी ग्रिप और आवाज़ (टेक्सचर की .cfg में [surface])
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	कोई टेक्सचर नहीं: आकृति अपना रूप दिखाती है (नीचे)। मुख्य टेक्सचर बदलें, या पट्टी में एक जोड़ें
+Change main texture	मुख्य टेक्सचर बदलें
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	पूरी आकृति के लिए कोई तस्वीर या टेक्सचर चुनें (वह ऑब्जेक्ट के पास कॉपी होकर पट्टी में जुड़ जाता है)
+Change winter texture	सर्दी का टेक्सचर बदलें
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	बर्फ़ के बिना सर्दी में टेक्सचर जो तस्वीर दिखाता है (उसके पास के Winter फ़ोल्डर में, जहाँ OMSI 2 उसे ढूँढता है)
+Change snow texture	बर्फ़ का टेक्सचर बदलें
+The picture the texture shows in winter under snow (the WinterSnow folder)	बर्फ़ के नीचे सर्दी में टेक्सचर जो तस्वीर दिखाता है (WinterSnow फ़ोल्डर)
+Change winter snowfall texture	हिमपात का टेक्सचर बदलें
+The picture the texture shows while snow falls (the WinterSnowfall folder)	बर्फ़ गिरते समय टेक्सचर जो तस्वीर दिखाता है (WinterSnowfall फ़ोल्डर)
+PBR settings	PBR सेटिंग
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	ऑब्जेक्ट के टेक्सचर के लिए openOMSI के PBR मैप (नॉर्मल, रफ़नेस और मेटल), तस्वीरों से बने
+Without a texture	बिना टेक्सचर के
+rainbow	इंद्रधनुष
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	U के साथ इंद्रधनुषी पट्टियाँ: जहाँ आकृति सिकुड़ती या फैलती है, वे सिमटती या खुलती हैं, ताकि मैपिंग एक नज़र में दिखे
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	आकृति के त्रिभुज वहाँ बने जहाँ वे टेक्सचर पर पड़ते हैं, PNG या SVG में: किसी भी इमेज एडिटर में उन पर टेक्सचर पेंट करें और उसे वापस जोड़ें (पहले "एक बार फ़िट करें" से आकृति तस्वीर को एक बार ढकती है)
+Fit shape	आकृति फ़िट करें
+Click: give it to the picked faces	क्लिक: चुने गए फ़ेस को दें
+Click: the whole shape wears it (the main texture)	क्लिक: पूरी आकृति इसे पहनती है (मुख्य टेक्सचर)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	आकृति के टेक्सचर में कोई तस्वीर या टेक्सचर जोड़ें (वह ऑब्जेक्ट के पास कॉपी होता है); चुने गए फ़ेस उसे पाते हैं
+Take the picked texture away: what wore it wears the main texture	चुना गया टेक्सचर हटाएँ: जो उसे पहने था वह मुख्य टेक्सचर पहनेगा

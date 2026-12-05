@@ -3874,15 +3874,11 @@ Could not write the shape	Nie można zapisać kształtu
 Now a plain mesh: Tab edits it	Teraz zwykła siatka: Tab ją edytuje
 Custom shape	Własny kształt
 Edit custom shape	Edycja kształtu
-New custom shape	Nowy własny kształt
 Back to moving the whole shape	Wróć do przesuwania całego kształtu
 Undo the last change of the shape	Cofnij ostatnią zmianę kształtu
 Redo the change of the shape	Ponów zmianę kształtu
 The name the object has in the catalogue	Nazwa obiektu w katalogu
 Turn into a plain mesh	Zamień na zwykłą siatkę
-UV check (stripes)	Kontrola UV (paski)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Wybierz obraz lub teksturę do nałożenia na kształt (zostanie skopiowana obok obiektu)
-No texture: red, green and blue stripes that show how a texture would run	Bez tekstury: czerwone, zielone i niebieskie paski pokazują, jak biegłaby tekstura
 Scale U, V (m)	Skala U, V (m)
 Metres one repeat of the texture covers along U	Ile metrów zajmuje jedno powtórzenie tekstury wzdłuż U
 Scale U and V together, keeping their ratio	Skaluj U i V razem, zachowując ich proporcje
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Widoczny także od
 Fit To Mesh	Dopasowanie do siatki
 Above it (m)	Nad nią (m)
 How far above the surface it lies, so the two do not flicker through each other	Jak wysoko nad powierzchnią leży, by nie migotały przez siebie nawzajem
-Detail (m)	Szczegółowość (m)
 Lay it now	Ułóż teraz
 Lay the shape on what is under it again (after the road under it has changed)	Ułóż kształt ponownie na tym, co pod nim (po zmianie drogi pod nim)
 Done (Tab)	Gotowe (Tab)
@@ -4442,13 +4437,72 @@ Export UV grid	Eksportuj siatkę UV
 UV grid written	Siatka UV zapisana
 UV grid	Siatka UV
 No texture: the UV grid, whose named cells show how a texture would lie	Bez tekstury: siatka UV, której podpisane pola pokazują, jak leżałaby tekstura
-Grid size	Rozmiar siatki
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Obraz siatki UV, w pikselach na bok: pola od A1 do H8, od 2048 od A1 do P16
 UV layout	Układ UV
 The size of the pictures exported, pixels a side	Rozmiar eksportowanych obrazów, w pikselach na bok
 Over the grid	Na siatce
 The layout drawn over the UV grid, else on a clear ground	Układ narysowany na siatce UV, w przeciwnym razie na przezroczystym tle
 Export UV layout…	Eksportuj układ UV…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Trójkąty kształtu narysowane tam, gdzie leżą na teksturze, jako PNG lub SVG: namaluj na nich teksturę w dowolnym edytorze grafiki i przypisz ją z powrotem przyciskiem „Wybierz…” (najpierw „Dopasuj raz”, by kształt pokrył obraz dokładnie raz)
 Export UV grid…	Eksportuj siatkę UV…
 The UV grid itself as a PNG picture	Sama siatka UV jako obraz PNG
+Choose the main texture first: a season's picture stands in for it	Najpierw wybierz główną teksturę: obrazek pory roku ją zastępuje
+Choose the season's picture	Wybierz obrazek pory roku
+Season's picture set	Obrazek pory roku ustawiony
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Najpierw zaznacz drogę, dwie linie (krawężniki, krawędzie drogi) lub splajny wokół obrysu
+That spline has no width to make a shape of	Ten splajn nie ma szerokości, z której można zrobić kształt
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Zaznaczone splajny nie tworzą jednego obrysu: muszą łączyć się końcami (albo zaznacz dwie linie)
+Export to o3d	Eksportuj do o3d
+Exported to o3d	Wyeksportowano do o3d
+Create shape from edges	Kształt z krawędzi
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Kształt między zaznaczonymi drogami i splajnami: jedna droga — cała jej szerokość wzdłuż niej; dwie linie (krawężniki, krawędzie drogi) — przestrzeń między nimi; splajny zamykające się w obrys — to, co obejmują
+Draw shape	Narysuj kształt
+Mesh resolution (m)	Rozdzielczość siatki (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	Siatka kształtu jako .o3d, własny format modeli OMSI, z teksturami obok
+Shape selection	Zaznaczanie w kształcie
+A click picks a vertex	Kliknięcie zaznacza wierzchołek
+A click picks an edge (both its ends)	Kliknięcie zaznacza krawędź (oba jej końce)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Kliknięcie zaznacza ścianę: własną teksturę i mapowanie nadaje jej „Przypisz” albo tekstura z pasa
+Whole mesh	Cała siatka
+A click picks every vertex: the whole mesh moves together	Kliknięcie zaznacza wszystkie wierzchołki: cała siatka porusza się razem
+The whole shape (pick faces for their own)	Cały kształt (zaznacz ściany, by nadać im własne)
+faces picked	zaznaczonych ścian
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Nadaj zaznaczonym ścianom to mapowanie i teksturę wybraną w pasie poniżej (albo główną)
+The picked faces back to the shape's own texture and mapping	Przywróć zaznaczonym ścianom teksturę i mapowanie całego kształtu
+Move the texture left by an eighth	Przesuń teksturę w lewo o jedną ósmą
+Move the texture right by an eighth	Przesuń teksturę w prawo o jedną ósmą
+Move the texture up by an eighth	Przesuń teksturę w górę o jedną ósmą
+Move the texture down by an eighth	Przesuń teksturę w dół o jedną ósmą
+No presets	Brak zestawów
+Load preset	Wczytaj zestaw
+Use this texture mapping	Użyj tego mapowania tekstury
+Texture mapping presets kept under a name, for every map	Zestawy mapowania tekstury zapisane pod nazwą, dla wszystkich map
+Preset name	Nazwa zestawu
+The name to keep the mapping under	Nazwa, pod którą zapisać mapowanie
+Save preset	Zapisz zestaw
+Keep this texture mapping under that name (one of the same name is replaced)	Zapisz to mapowanie tekstury pod tą nazwą (zestaw o tej samej nazwie zostanie zastąpiony)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	W deszczu robi się mokra i błyszczy ([moisture] w .cfg tekstury)
+Puddles stand on it in the rain ([puddles])	W deszczu stoją na niej kałuże ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	Gra układa teksturę według miejsca w świecie, jak teren, a nie według mapowania kształtu ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Jak rysowana jest przezroczystość obrazka ([matl_alpha]): wcale, wycięciem tam, gdzie jest przezroczysty, albo mieszaniem
+Surface mode	Rodzaj nawierzchni
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Z czego jest dla kół: ich przyczepność i dźwięk ([surface] w .cfg tekstury)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Brak tekstury: kształt pokazuje swój wygląd (poniżej). Zmień główną teksturę albo dodaj teksturę do pasa
+Change main texture	Zmień główną teksturę
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Wybierz obrazek lub teksturę dla całego kształtu (zostanie skopiowana obok obiektu i dodana do pasa)
+Change winter texture	Zmień teksturę zimową
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	Obrazek tekstury zimą bez śniegu (w folderze Winter obok niej, gdzie szuka go OMSI 2)
+Change snow texture	Zmień teksturę śnieżną
+The picture the texture shows in winter under snow (the WinterSnow folder)	Obrazek tekstury zimą pod śniegiem (folder WinterSnow)
+Change winter snowfall texture	Zmień teksturę opadów śniegu
+The picture the texture shows while snow falls (the WinterSnowfall folder)	Obrazek tekstury podczas opadów śniegu (folder WinterSnowfall)
+PBR settings	Ustawienia PBR
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	Mapy PBR tekstur obiektu dla openOMSI (normalne, chropowatość i metal), zrobione z obrazków
+Without a texture	Bez tekstury
+rainbow	tęcza
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Tęczowe pasy wzdłuż U: gdzie kształt się zwęża lub rozciąga, ściskają się lub rozchodzą, więc mapowanie widać od razu
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Trójkąty kształtu narysowane tam, gdzie leżą na teksturze, jako PNG lub SVG: namaluj na nich teksturę w dowolnym edytorze grafiki i dodaj ją z powrotem (najpierw „Dopasuj raz”, by kształt pokrył obraz dokładnie raz)
+Fit shape	Dopasuj kształt
+Click: give it to the picked faces	Klik: nadaj ją zaznaczonym ścianom
+Click: the whole shape wears it (the main texture)	Klik: cały kształt ją nosi (główna tekstura)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Dodaj obrazek lub teksturę do tekstur kształtu (zostanie skopiowana obok obiektu); dostaną ją zaznaczone ściany
+Take the picked texture away: what wore it wears the main texture	Usuń zaznaczoną teksturę: to, co ją nosiło, dostanie główną

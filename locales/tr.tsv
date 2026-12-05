@@ -3874,15 +3874,11 @@ Could not write the shape	Şekil yazılamadı
 Now a plain mesh: Tab edits it	Artık düz bir ağ: Tab ile düzenlenir
 Custom shape	Özel şekil
 Edit custom shape	Özel şekli düzenle
-New custom shape	Yeni özel şekil
 Back to moving the whole shape	Tüm şekli taşımaya geri dön
 Undo the last change of the shape	Şeklin son değişikliğini geri al
 Redo the change of the shape	Şeklin değişikliğini yinele
 The name the object has in the catalogue	Nesnenin katalogdaki adı
 Turn into a plain mesh	Düz ağa dönüştür
-UV check (stripes)	UV kontrolü (çizgiler)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Şeklin üzerine döşenecek bir resim veya doku seçin (nesnenin yanına kopyalanır)
-No texture: red, green and blue stripes that show how a texture would run	Doku yok: bir dokunun nasıl uzanacağını gösteren kırmızı, yeşil ve mavi çizgiler
 Scale U, V (m)	Ölçek U, V (m)
 Metres one repeat of the texture covers along U	Dokunun bir tekrarının U boyunca kapladığı metre
 Scale U and V together, keeping their ratio	U ve V'yi oranlarını koruyarak birlikte ölçekle
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Alttan da görün�
 Fit To Mesh	Ağa uydur
 Above it (m)	Üstünde (m)
 How far above the surface it lies, so the two do not flicker through each other	Yüzeyin ne kadar üstünde durduğu; ikisi birbirinin içinden titreşmesin diye
-Detail (m)	Ayrıntı (m)
 Lay it now	Şimdi döşe
 Lay the shape on what is under it again (after the road under it has changed)	Şekli altındakinin üzerine yeniden döşe (altındaki yol değiştikten sonra)
 Done (Tab)	Bitti (Tab)
@@ -4442,13 +4437,72 @@ Export UV grid	UV ızgarasını dışa aktar
 UV grid written	UV ızgarası yazıldı
 UV grid	UV ızgarası
 No texture: the UV grid, whose named cells show how a texture would lie	Doku yok: adlandırılmış hücreleriyle bir dokunun nasıl yerleşeceğini gösteren UV ızgarası
-Grid size	Izgara boyutu
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV ızgarası resmi, kenar başına piksel: hücreler A1'den H8'e, 2048'den itibaren A1'den P16'ya
 UV layout	UV düzeni
 The size of the pictures exported, pixels a side	Dışa aktarılan resimlerin boyutu, kenar başına piksel
 Over the grid	Izgaranın üzerinde
 The layout drawn over the UV grid, else on a clear ground	Düzen UV ızgarasının üzerine çizilir, aksi halde saydam zemine
 Export UV layout…	UV düzenini dışa aktar…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Şeklin üçgenleri dokuda durdukları yerde, PNG veya SVG olarak çizilir: herhangi bir resim düzenleyicide üzerine bir doku boyayın ve "Seç…" ile geri seçin (önce "Bir kez sığdır" şeklin resmi bir kez kaplamasını sağlar)
 Export UV grid…	UV ızgarasını dışa aktar…
 The UV grid itself as a PNG picture	UV ızgarasının kendisi, PNG resmi olarak
+Choose the main texture first: a season's picture stands in for it	Önce ana dokuyu seçin: mevsimin resmi onun yerine geçer
+Choose the season's picture	Mevsimin resmini seçin
+Season's picture set	Mevsim resmi ayarlandı
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Önce bir yol, iki çizgi (kaldırım kenarları, yol kenarları) ya da bir konturu çevreleyen spline'ları seçin
+That spline has no width to make a shape of	Bu spline'ın şekil yapacak genişliği yok
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Seçili spline'lar tek bir kontur oluşturmuyor: uç uca birleşmeleri gerekir (ya da iki çizgi seçin)
+Export to o3d	o3d'ye aktar
+Exported to o3d	o3d'ye aktarıldı
+Create shape from edges	Kenarlardan şekil oluştur
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Seçili yollar ve spline'lar arasında bir şekil: tek bir yol için boyunca tüm genişliği; iki çizgi (kaldırım kenarları, yol kenarları) için aradaki alan; bir konturu çevreleyen spline'lar için kapattıkları alan
+Draw shape	Şekil çiz
+Mesh resolution (m)	Ağ çözünürlüğü (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	Şeklin ağı .o3d olarak, OMSI'nin kendi model biçiminde, dokuları yanında
+Shape selection	Şekil seçimi
+A click picks a vertex	Tıklama bir köşe seçer
+A click picks an edge (both its ends)	Tıklama bir kenar seçer (iki ucunu da)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Tıklama bir yüz seçer: kendi dokusu ve kaplaması ona "Ata" ile ya da banttaki bir dokuyla verilir
+Whole mesh	Tüm ağ
+A click picks every vertex: the whole mesh moves together	Tıklama tüm köşeleri seçer: tüm ağ birlikte hareket eder
+The whole shape (pick faces for their own)	Tüm şekil (kendi dokuları için yüzleri seçin)
+faces picked	yüz seçili
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Seçili yüzlere bu kaplamayı ve aşağıdaki bantta seçili dokuyu (ya da ana dokuyu) ver
+The picked faces back to the shape's own texture and mapping	Seçili yüzleri şeklin kendi dokusuna ve kaplamasına geri döndür
+Move the texture left by an eighth	Dokuyu sekizde bir sola kaydır
+Move the texture right by an eighth	Dokuyu sekizde bir sağa kaydır
+Move the texture up by an eighth	Dokuyu sekizde bir yukarı kaydır
+Move the texture down by an eighth	Dokuyu sekizde bir aşağı kaydır
+No presets	Hazır ayar yok
+Load preset	Hazır ayarı yükle
+Use this texture mapping	Bu doku kaplamasını kullan
+Texture mapping presets kept under a name, for every map	Bir adla saklanan doku kaplaması hazır ayarları, tüm haritalar için
+Preset name	Hazır ayar adı
+The name to keep the mapping under	Kaplamanın saklanacağı ad
+Save preset	Hazır ayarı kaydet
+Keep this texture mapping under that name (one of the same name is replaced)	Bu doku kaplamasını o adla sakla (aynı adlı olanın yerine geçer)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Yağmurda ıslanır ve parlar (dokunun .cfg dosyasında [moisture])
+Puddles stand on it in the rain ([puddles])	Yağmurda üzerinde su birikintileri oluşur ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	Oyun dokuyu şeklin kendi kaplamasına göre değil, arazininki gibi dünyadaki konuma göre yerleştirir ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Resmin saydamlığı nasıl çizilir ([matl_alpha]): hiç, saydam yerlerde kesilerek ya da karıştırılarak
+Surface mode	Yüzey kipi
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Tekerlekler için neyden yapıldığı: tutuş ve sesleri (dokunun .cfg dosyasında [surface])
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Doku yok: şekil kendi görünümünü gösterir (aşağıda). Ana dokuyu değiştirin ya da banta bir doku ekleyin
+Change main texture	Ana dokuyu değiştir
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Tüm şekil için bir resim ya da doku seçin (nesnenin yanına kopyalanır ve banta eklenir)
+Change winter texture	Kış dokusunu değiştir
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	Dokunun kışın karsız gösterdiği resim (yanındaki Winter klasöründe, OMSI 2'nin aradığı yerde)
+Change snow texture	Kar dokusunu değiştir
+The picture the texture shows in winter under snow (the WinterSnow folder)	Dokunun kışın kar altında gösterdiği resim (WinterSnow klasörü)
+Change winter snowfall texture	Kar yağışı dokusunu değiştir
+The picture the texture shows while snow falls (the WinterSnowfall folder)	Dokunun kar yağarken gösterdiği resim (WinterSnowfall klasörü)
+PBR settings	PBR ayarları
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	Nesnenin dokuları için openOMSI'nin PBR haritaları (normal, pürüzlülük ve metal), resimlerden yapılır
+Without a texture	Doku olmadan
+rainbow	gökkuşağı
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	U boyunca gökkuşağı bantları: şeklin daraldığı ya da gerildiği yerlerde sıkışır ya da açılırlar, böylece kaplama bir bakışta görülür
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Şeklin üçgenleri dokuda bulundukları yerde, PNG ya da SVG olarak: herhangi bir resim düzenleyicide üzerine bir doku boyayın ve geri ekleyin (önce "Bir kez sığdır" şeklin resmi bir kez kaplamasını sağlar)
+Fit shape	Şekli uydur
+Click: give it to the picked faces	Tıklama: seçili yüzlere ver
+Click: the whole shape wears it (the main texture)	Tıklama: tüm şekil onu kullanır (ana doku)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Şeklin dokularına bir resim ya da doku ekle (nesnenin yanına kopyalanır); seçili yüzler onu alır
+Take the picked texture away: what wore it wears the main texture	Seçili dokuyu kaldır: onu kullananlar ana dokuyu kullanır

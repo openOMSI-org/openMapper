@@ -3874,15 +3874,11 @@ Could not write the shape	Hindi maisulat ang hugis
 Now a plain mesh: Tab edits it	Plain mesh na ngayon: Tab para i-edit ito
 Custom shape	Custom na hugis
 Edit custom shape	I-edit ang custom na hugis
-New custom shape	Bagong custom na hugis
 Back to moving the whole shape	Bumalik sa paglilipat ng buong hugis
 Undo the last change of the shape	I-undo ang huling pagbabago ng hugis
 Redo the change of the shape	I-redo ang pagbabago ng hugis
 The name the object has in the catalogue	Ang pangalan ng object sa catalogue
 Turn into a plain mesh	Gawing plain mesh
-UV check (stripes)	UV check (mga guhit)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Pumili ng larawan o texture na ilalatag sa hugis (kinokopya ito sa tabi ng object)
-No texture: red, green and blue stripes that show how a texture would run	Walang texture: pula, berde at asul na guhit na nagpapakita kung paano tatakbo ang isang texture
 Scale U, V (m)	Scale U, V (m)
 Metres one repeat of the texture covers along U	Ilang metro ang sakop ng isang ulit ng texture sa kahabaan ng U
 Scale U and V together, keeping their ratio	I-scale ang U at V nang sabay, pinapanatili ang ratio nila
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Nakikita rin mula 
 Fit To Mesh	Iayon sa mesh
 Above it (m)	Taas sa ibabaw (m)
 How far above the surface it lies, so the two do not flicker through each other	Gaano kataas ito sa ibabaw ng surface, para hindi kumislap ang dalawa sa isa't isa
-Detail (m)	Detalye (m)
 Lay it now	Ilatag ngayon
 Lay the shape on what is under it again (after the road under it has changed)	Ilatag muli ang hugis sa nasa ilalim nito (pagkatapos magbago ang kalsada sa ilalim)
 Done (Tab)	Tapos (Tab)
@@ -4442,13 +4437,72 @@ Export UV grid	I-export ang UV grid
 UV grid written	Naisulat ang UV grid
 UV grid	UV grid
 No texture: the UV grid, whose named cells show how a texture would lie	Walang texture: ang UV grid, na ipinapakita ng mga may-pangalang cell nito kung paano lalapat ang isang texture
-Grid size	Laki ng grid
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Ang larawan ng UV grid, pixel bawat gilid: mga cell A1 hanggang H8, A1 hanggang P16 mula 2048
 UV layout	UV layout
 The size of the pictures exported, pixels a side	Ang laki ng mga ine-export na larawan, pixel bawat gilid
 Over the grid	Sa ibabaw ng grid
 The layout drawn over the UV grid, else on a clear ground	Iginuguhit ang layout sa ibabaw ng UV grid, kung hindi ay sa transparent na background
 Export UV layout…	I-export ang UV layout…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Ang mga triangle ng hugis, iginuhit kung saan sila nakalatag sa texture, bilang PNG o SVG: magpinta ng texture sa ibabaw nito sa anumang image editor at piliin itong muli gamit ang "Pumili…" (unahin ang "Iayon nang isang beses" para matakpan ng hugis ang larawan nang isang beses)
 Export UV grid…	I-export ang UV grid…
 The UV grid itself as a PNG picture	Ang UV grid mismo bilang PNG na larawan
+Choose the main texture first: a season's picture stands in for it	Pumili muna ng pangunahing texture: ang larawan ng panahon ang papalit dito
+Choose the season's picture	Piliin ang larawan ng panahon
+Season's picture set	Naitakda ang larawan ng panahon
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Pumili muna ng kalsada, dalawang linya (kerb, gilid ng kalsada) o ng mga spline na nakapaligid sa isang balangkas
+That spline has no width to make a shape of	Walang lapad ang spline na iyon para gawing hugis
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Hindi bumubuo ng iisang balangkas ang mga napiling spline: kailangang magdugtong ang mga dulo nila (o pumili ng dalawang linya)
+Export to o3d	I-export sa o3d
+Exported to o3d	Na-export sa o3d
+Create shape from edges	Gumawa ng hugis mula sa mga gilid
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Isang hugis sa pagitan ng mga napiling kalsada at spline: isang kalsada, ang buong lapad nito sa kahabaan nito; dalawang linya (kerb, gilid ng kalsada), ang espasyo sa pagitan nila; mga spline na nagdudugtong paikot sa isang balangkas, ang sinasaklaw nila
+Draw shape	Gumuhit ng hugis
+Mesh resolution (m)	Resolution ng mesh (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	Ang mesh ng hugis bilang .o3d, ang sariling model format ng OMSI, kasama ang mga texture nito sa tabi
+Shape selection	Pagpili sa hugis
+A click picks a vertex	Pumipili ng isang vertex ang isang click
+A click picks an edge (both its ends)	Pumipili ng isang edge ang isang click (ang dalawang dulo nito)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Pumipili ng isang face ang isang click: binibigyan ito ng sariling texture at mapping gamit ang "Ilapat" o isang texture ng strip
+Whole mesh	Buong mesh
+A click picks every vertex: the whole mesh moves together	Pinipili ng isang click ang bawat vertex: sabay-sabay gumagalaw ang buong mesh
+The whole shape (pick faces for their own)	Ang buong hugis (pumili ng mga face para sa sarili nilang texture)
+faces picked	napiling face
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Ibigay sa mga napiling face ang mapping na ito at ang texture na napili sa strip sa ibaba (o ang pangunahin)
+The picked faces back to the shape's own texture and mapping	Ibalik ang mga napiling face sa sariling texture at mapping ng hugis
+Move the texture left by an eighth	Ilipat ang texture pakaliwa nang isang ikawalo
+Move the texture right by an eighth	Ilipat ang texture pakanan nang isang ikawalo
+Move the texture up by an eighth	Ilipat ang texture pataas nang isang ikawalo
+Move the texture down by an eighth	Ilipat ang texture pababa nang isang ikawalo
+No presets	Walang preset
+Load preset	I-load ang preset
+Use this texture mapping	Gamitin ang texture mapping na ito
+Texture mapping presets kept under a name, for every map	Mga preset ng texture mapping na naka-save sa isang pangalan, para sa bawat mapa
+Preset name	Pangalan ng preset
+The name to keep the mapping under	Ang pangalang pag-iimbakan ng mapping
+Save preset	I-save ang preset
+Keep this texture mapping under that name (one of the same name is replaced)	I-save ang texture mapping na ito sa pangalang iyon (papalitan ang may parehong pangalan)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Nababasa at kumikinang ito sa ulan ([moisture] sa .cfg ng texture)
+Puddles stand on it in the rain ([puddles])	Nagkakaroon ng mga puddle dito sa ulan ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	Inilalatag ng laro ang texture ayon sa lugar sa mundo, gaya ng sa lupa, hindi ayon sa sariling mapping ng hugis ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Paano iginuguhit ang transparency ng larawan ([matl_alpha]): hindi talaga, ginugupit kung saan ito malinaw, o hinahalo
+Surface mode	Surface mode
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Kung saan ito gawa para sa mga gulong: ang kapit at tunog nila ([surface] sa .cfg ng texture)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Walang texture: ipinapakita ng hugis ang itsura nito (sa ibaba). Palitan ang pangunahing texture, o magdagdag ng isa sa strip
+Change main texture	Palitan ang pangunahing texture
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Pumili ng larawan o texture para sa buong hugis (kokopyahin ito sa tabi ng object at idaragdag sa strip)
+Change winter texture	Palitan ang winter texture
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	Ang larawang ipinapakita ng texture sa taglamig nang walang niyebe (sa Winter folder sa tabi nito, kung saan ito hinahanap ng OMSI 2)
+Change snow texture	Palitan ang snow texture
+The picture the texture shows in winter under snow (the WinterSnow folder)	Ang larawang ipinapakita ng texture sa taglamig sa ilalim ng niyebe (ang WinterSnow folder)
+Change winter snowfall texture	Palitan ang snowfall texture
+The picture the texture shows while snow falls (the WinterSnowfall folder)	Ang larawang ipinapakita ng texture habang bumabagsak ang niyebe (ang WinterSnowfall folder)
+PBR settings	Mga setting ng PBR
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	Mga PBR map ng openOMSI para sa mga texture ng object (normal, roughness at metal), ginawa mula sa mga larawan
+Without a texture	Nang walang texture
+rainbow	bahaghari
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Mga guhit na bahaghari sa kahabaan ng U: kung saan kumikitid o humahaba ang hugis, sumisiksik o lumalapad ang mga ito, kaya kita agad ang mapping
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Ang mga triangle ng hugis na iginuhit kung saan sila nakalatag sa texture, bilang PNG o SVG: magpinta ng texture sa ibabaw nito sa anumang image editor at idagdag itong muli (gamitin muna ang "Iayon nang isang beses" para matakpan ng hugis ang larawan nang isang beses)
+Fit shape	Iayon ang hugis
+Click: give it to the picked faces	Click: ibigay ito sa mga napiling face
+Click: the whole shape wears it (the main texture)	Click: suot ito ng buong hugis (ang pangunahing texture)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Magdagdag ng larawan o texture sa mga texture ng hugis (kokopyahin ito sa tabi ng object); makukuha ito ng mga napiling face
+Take the picked texture away: what wore it wears the main texture	Alisin ang napiling texture: ang nagsuot nito ay magsusuot ng pangunahing texture

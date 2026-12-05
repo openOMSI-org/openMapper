@@ -3874,15 +3874,11 @@ Could not write the shape	Não foi possível gravar a forma
 Now a plain mesh: Tab edits it	Agora uma malha comum: Tab a edita
 Custom shape	Forma livre
 Edit custom shape	Editar forma livre
-New custom shape	Nova forma livre
 Back to moving the whole shape	Voltar a mover a forma inteira
 Undo the last change of the shape	Desfazer a última alteração da forma
 Redo the change of the shape	Refazer a alteração da forma
 The name the object has in the catalogue	O nome do objeto no catálogo
 Turn into a plain mesh	Transformar em malha comum
-UV check (stripes)	Verificação UV (listras)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Escolha uma imagem ou uma textura para aplicar na forma (ela é copiada ao lado do objeto)
-No texture: red, green and blue stripes that show how a texture would run	Sem textura: listras vermelhas, verdes e azuis mostram como uma textura correria
 Scale U, V (m)	Escala U, V (m)
 Metres one repeat of the texture covers along U	Metros que uma repetição da textura cobre ao longo de U
 Scale U and V together, keeping their ratio	Escalar U e V juntos, mantendo a proporção
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Visível também p
 Fit To Mesh	Ajustar à malha
 Above it (m)	Acima (m)
 How far above the surface it lies, so the two do not flicker through each other	Quanto acima da superfície ela fica, para que as duas não pisquem uma através da outra
-Detail (m)	Detalhe (m)
 Lay it now	Aplicar agora
 Lay the shape on what is under it again (after the road under it has changed)	Aplicar a forma de novo sobre o que está embaixo (depois que a estrada embaixo mudou)
 Done (Tab)	Concluir (Tab)
@@ -4442,13 +4437,72 @@ Export UV grid	Exportar grade UV
 UV grid written	Grade UV gravada
 UV grid	Grade UV
 No texture: the UV grid, whose named cells show how a texture would lie	Sem textura: a grade UV, cujas células nomeadas mostram como uma textura ficaria
-Grid size	Tamanho da grade
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	A imagem da grade UV, em pixels por lado: células de A1 a H8, de A1 a P16 a partir de 2048
 UV layout	Layout UV
 The size of the pictures exported, pixels a side	O tamanho das imagens exportadas, em pixels por lado
 Over the grid	Sobre a grade
 The layout drawn over the UV grid, else on a clear ground	O layout desenhado sobre a grade UV; senão, sobre fundo transparente
 Export UV layout…	Exportar layout UV…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Os triângulos da forma desenhados onde ficam na textura, em PNG ou SVG: pinte uma textura sobre eles em qualquer editor de imagens e escolha-a de volta com "Escolher…" (antes, "Ajustar uma vez" faz a forma cobrir a imagem uma vez)
 Export UV grid…	Exportar grade UV…
 The UV grid itself as a PNG picture	A própria grade UV como imagem PNG
+Choose the main texture first: a season's picture stands in for it	Escolha primeiro a textura principal: a imagem de uma estação a substitui
+Choose the season's picture	Escolha a imagem da estação
+Season's picture set	Imagem da estação definida
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Escolha primeiro uma estrada, duas linhas (meios-fios, bordas da estrada) ou os splines em volta de um contorno
+That spline has no width to make a shape of	Esse spline não tem largura para fazer uma forma
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Os splines escolhidos não formam um contorno: eles precisam se unir ponta a ponta (ou escolha duas linhas)
+Export to o3d	Exportar para o3d
+Exported to o3d	Exportado para o3d
+Create shape from edges	Criar forma pelas bordas
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Uma forma entre as estradas e splines escolhidos: uma estrada, toda a sua largura ao longo dela; duas linhas (meios-fios, bordas da estrada), o espaço entre elas; splines que se unem em volta de um contorno, o que eles fecham
+Draw shape	Desenhar forma
+Mesh resolution (m)	Resolução da malha (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	A malha da forma como .o3d, o formato de modelos do próprio OMSI, com as texturas ao lado
+Shape selection	Seleção na forma
+A click picks a vertex	Um clique escolhe um vértice
+A click picks an edge (both its ends)	Um clique escolhe uma aresta (suas duas pontas)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Um clique escolhe uma face: sua própria textura e mapeamento são dados a ela com "Atribuir" ou com uma textura da tira
+Whole mesh	Malha inteira
+A click picks every vertex: the whole mesh moves together	Um clique escolhe todos os vértices: a malha inteira se move junta
+The whole shape (pick faces for their own)	A forma inteira (escolha faces para dar a elas as suas próprias)
+faces picked	faces escolhidas
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Dar às faces escolhidas este mapeamento e a textura escolhida na tira abaixo (ou a principal)
+The picked faces back to the shape's own texture and mapping	As faces escolhidas voltam à textura e ao mapeamento da própria forma
+Move the texture left by an eighth	Mover a textura um oitavo para a esquerda
+Move the texture right by an eighth	Mover a textura um oitavo para a direita
+Move the texture up by an eighth	Mover a textura um oitavo para cima
+Move the texture down by an eighth	Mover a textura um oitavo para baixo
+No presets	Nenhuma predefinição
+Load preset	Carregar predefinição
+Use this texture mapping	Usar este mapeamento de textura
+Texture mapping presets kept under a name, for every map	Predefinições de mapeamento de textura guardadas com um nome, para todos os mapas
+Preset name	Nome da predefinição
+The name to keep the mapping under	O nome com que guardar o mapeamento
+Save preset	Salvar predefinição
+Keep this texture mapping under that name (one of the same name is replaced)	Guardar este mapeamento de textura com esse nome (uma com o mesmo nome é substituída)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Fica molhada e brilha na chuva ([moisture] no .cfg da textura)
+Puddles stand on it in the rain ([puddles])	Formam-se poças sobre ela na chuva ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	O jogo aplica a textura pela posição no mundo, como a do terreno, e não pelo mapeamento da própria forma ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Como a transparência da imagem é desenhada ([matl_alpha]): de jeito nenhum, recortada onde é transparente, ou mesclada
+Surface mode	Modo de superfície
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Do que ela é feita para as rodas: aderência e som ([surface] no .cfg da textura)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Sem textura: a forma mostra sua aparência (abaixo). Troque a textura principal ou adicione uma na tira
+Change main texture	Trocar textura principal
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Escolha uma imagem ou uma textura para a forma inteira (ela é copiada ao lado do objeto e adicionada à tira)
+Change winter texture	Trocar textura de inverno
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	A imagem que a textura mostra no inverno sem neve (na pasta Winter ao lado dela, onde o OMSI 2 a procura)
+Change snow texture	Trocar textura de neve
+The picture the texture shows in winter under snow (the WinterSnow folder)	A imagem que a textura mostra no inverno sob a neve (a pasta WinterSnow)
+Change winter snowfall texture	Trocar textura de nevasca
+The picture the texture shows while snow falls (the WinterSnowfall folder)	A imagem que a textura mostra enquanto neva (a pasta WinterSnowfall)
+PBR settings	Configurações PBR
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	Os mapas PBR do openOMSI para as texturas do objeto (normal, rugosidade e metal), feitos a partir das imagens
+Without a texture	Sem textura
+rainbow	arco-íris
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Faixas de arco-íris ao longo de U: onde a forma se estreita ou se estica, elas se comprimem ou se abrem, e o mapeamento aparece num relance
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Os triângulos da forma desenhados onde ficam na textura, em PNG ou SVG: pinte uma textura sobre eles em qualquer editor de imagens e adicione-a de volta (antes, "Ajustar uma vez" faz a forma cobrir a imagem uma vez)
+Fit shape	Ajustar forma
+Click: give it to the picked faces	Clique: aplicá-la às faces escolhidas
+Click: the whole shape wears it (the main texture)	Clique: a forma inteira a usa (a textura principal)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Adicionar uma imagem ou uma textura às texturas da forma (ela é copiada ao lado do objeto); as faces escolhidas a recebem
+Take the picked texture away: what wore it wears the main texture	Remover a textura escolhida: o que a usava passa a usar a textura principal

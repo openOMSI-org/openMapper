@@ -3874,15 +3874,11 @@ Could not write the shape	เขียนรูปทรงไม่ได้
 Now a plain mesh: Tab edits it	ตอนนี้เป็นเมชธรรมดาแล้ว: กด Tab เพื่อแก้ไข
 Custom shape	รูปทรงกำหนดเอง
 Edit custom shape	แก้ไขรูปทรงกำหนดเอง
-New custom shape	รูปทรงกำหนดเองใหม่
 Back to moving the whole shape	กลับไปย้ายทั้งรูปทรง
 Undo the last change of the shape	เลิกทำการเปลี่ยนแปลงล่าสุดของรูปทรง
 Redo the change of the shape	ทำซ้ำการเปลี่ยนแปลงของรูปทรง
 The name the object has in the catalogue	ชื่อของวัตถุในแค็ตตาล็อก
 Turn into a plain mesh	แปลงเป็นเมชธรรมดา
-UV check (stripes)	ตรวจ UV (ลายแถบ)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	เลือกรูปภาพหรือพื้นผิวที่จะปูบนรูปทรง (จะถูกคัดลอกไว้ข้างวัตถุ)
-No texture: red, green and blue stripes that show how a texture would run	ไม่มีพื้นผิว: ลายแถบสีแดง เขียว และน้ำเงินแสดงว่าพื้นผิวจะวางไปทางไหน
 Scale U, V (m)	ปรับขนาด U, V (m)
 Metres one repeat of the texture covers along U	ระยะเป็นเมตรที่พื้นผิวหนึ่งรอบครอบคลุมตาม U
 Scale U and V together, keeping their ratio	ปรับขนาด U และ V พร้อมกันโดยรักษาสัดส่วน
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	มองเห็
 Fit To Mesh	แนบกับเมช
 Above it (m)	สูงเหนือผิว (m)
 How far above the surface it lies, so the two do not flicker through each other	อยู่สูงกว่าผิวเท่าไร เพื่อไม่ให้ทั้งสองกะพริบทะลุกัน
-Detail (m)	ความละเอียด (m)
 Lay it now	แนบตอนนี้
 Lay the shape on what is under it again (after the road under it has changed)	แนบรูปทรงกับสิ่งที่อยู่ข้างใต้อีกครั้ง (หลังจากถนนข้างใต้เปลี่ยน)
 Done (Tab)	เสร็จ (Tab)
@@ -4442,13 +4437,72 @@ Export UV grid	ส่งออกตาราง UV
 UV grid written	เขียนตาราง UV แล้ว
 UV grid	ตาราง UV
 No texture: the UV grid, whose named cells show how a texture would lie	ไม่มีพื้นผิว: ตาราง UV ที่มีชื่อกำกับแต่ละช่อง แสดงว่าพื้นผิวจะวางอย่างไร
-Grid size	ขนาดตาราง
 The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	ภาพตาราง UV จำนวนพิกเซลต่อด้าน: ช่อง A1 ถึง H8 ตั้งแต่ 2048 เป็น A1 ถึง P16
 UV layout	เลย์เอาต์ UV
 The size of the pictures exported, pixels a side	ขนาดของภาพที่ส่งออก จำนวนพิกเซลต่อด้าน
 Over the grid	ทับบนตาราง
 The layout drawn over the UV grid, else on a clear ground	วาดเลย์เอาต์ทับบนตาราง UV ไม่เช่นนั้นวาดบนพื้นโปร่งใส
 Export UV layout…	ส่งออกเลย์เอาต์ UV…
-The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	สามเหลี่ยมของรูปทรงวาดตรงตำแหน่งที่อยู่บนพื้นผิว เป็น PNG หรือ SVG: วาดพื้นผิวทับในโปรแกรมแก้ไขภาพใดก็ได้ แล้วเลือกกลับด้วย "เลือก…" (กด "พอดีหนึ่งรอบ" ก่อนเพื่อให้รูปทรงคลุมภาพพอดีหนึ่งรอบ)
 Export UV grid…	ส่งออกตาราง UV…
 The UV grid itself as a PNG picture	ตาราง UV เอง เป็นภาพ PNG
+Choose the main texture first: a season's picture stands in for it	เลือกพื้นผิวหลักก่อน: ภาพของฤดูจะใช้แทนพื้นผิวนั้น
+Choose the season's picture	เลือกภาพของฤดู
+Season's picture set	ตั้งภาพของฤดูแล้ว
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	เลือกถนน เส้นสองเส้น (ขอบทาง ขอบถนน) หรือสไปลน์ที่ล้อมรอบเส้นขอบก่อน
+That spline has no width to make a shape of	สไปลน์นั้นไม่มีความกว้างที่จะทำเป็นรูปทรง
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	สไปลน์ที่เลือกไม่ได้เป็นเส้นขอบเดียว: ปลายต้องต่อกัน (หรือเลือกเส้นสองเส้น)
+Export to o3d	ส่งออกเป็น o3d
+Exported to o3d	ส่งออกเป็น o3d แล้ว
+Create shape from edges	สร้างรูปทรงจากขอบ
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	รูปทรงระหว่างถนนและสไปลน์ที่เลือก: ถนนหนึ่งเส้น คือความกว้างทั้งหมดตลอดแนว; เส้นสองเส้น (ขอบทาง ขอบถนน) คือพื้นที่ระหว่างเส้น; สไปลน์ที่ต่อกันล้อมรอบเส้นขอบ คือส่วนที่ปิดล้อมไว้
+Draw shape	วาดรูปทรง
+Mesh resolution (m)	ความละเอียดเมช (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	เมชของรูปทรงเป็น .o3d ซึ่งเป็นรูปแบบโมเดลของ OMSI เอง พร้อมพื้นผิวไว้ข้างกัน
+Shape selection	การเลือกในรูปทรง
+A click picks a vertex	คลิกเพื่อเลือกจุดยอด
+A click picks an edge (both its ends)	คลิกเพื่อเลือกขอบ (ทั้งสองปลาย)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	คลิกเพื่อเลือกหน้า: ให้พื้นผิวและการแมปของหน้านั้นเองด้วย "กำหนดใช้" หรือพื้นผิวในแถบ
+Whole mesh	ทั้งเมช
+A click picks every vertex: the whole mesh moves together	คลิกเพื่อเลือกจุดยอดทั้งหมด: ทั้งเมชเคลื่อนไปด้วยกัน
+The whole shape (pick faces for their own)	ทั้งรูปทรง (เลือกหน้าเพื่อกำหนดแยก)
+faces picked	หน้าที่เลือก
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	ให้หน้าที่เลือกใช้การแมปนี้และพื้นผิวที่เลือกในแถบด้านล่าง (หรือพื้นผิวหลัก)
+The picked faces back to the shape's own texture and mapping	คืนหน้าที่เลือกกลับไปใช้พื้นผิวและการแมปของรูปทรงเอง
+Move the texture left by an eighth	เลื่อนพื้นผิวไปทางซ้ายหนึ่งในแปด
+Move the texture right by an eighth	เลื่อนพื้นผิวไปทางขวาหนึ่งในแปด
+Move the texture up by an eighth	เลื่อนพื้นผิวขึ้นหนึ่งในแปด
+Move the texture down by an eighth	เลื่อนพื้นผิวลงหนึ่งในแปด
+No presets	ไม่มีชุดที่ตั้งไว้
+Load preset	โหลดชุดที่ตั้งไว้
+Use this texture mapping	ใช้การแมปพื้นผิวนี้
+Texture mapping presets kept under a name, for every map	ชุดการแมปพื้นผิวที่บันทึกไว้ตามชื่อ ใช้ได้กับทุกแผนที่
+Preset name	ชื่อชุดที่ตั้งไว้
+The name to keep the mapping under	ชื่อที่จะใช้บันทึกการแมป
+Save preset	บันทึกชุดที่ตั้งไว้
+Keep this texture mapping under that name (one of the same name is replaced)	บันทึกการแมปพื้นผิวนี้ด้วยชื่อนั้น (ชุดที่ชื่อซ้ำจะถูกแทนที่)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	เปียกและเป็นเงาเมื่อฝนตก ([moisture] ใน .cfg ของพื้นผิว)
+Puddles stand on it in the rain ([puddles])	มีแอ่งน้ำขังบนนั้นเมื่อฝนตก ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	เกมวางพื้นผิวตามตำแหน่งในโลกเหมือนพื้นดิน ไม่ใช่ตามการแมปของรูปทรงเอง ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	วิธีวาดความโปร่งใสของภาพ ([matl_alpha]): ไม่วาดเลย ตัดออกตรงที่โปร่งใส หรือผสม
+Surface mode	โหมดพื้นผิวถนน
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	ทำจากอะไรสำหรับล้อ: การยึดเกาะและเสียง ([surface] ใน .cfg ของพื้นผิว)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	ไม่มีพื้นผิว: รูปทรงแสดงลักษณะของตัวเอง (ด้านล่าง) เปลี่ยนพื้นผิวหลัก หรือเพิ่มพื้นผิวลงในแถบ
+Change main texture	เปลี่ยนพื้นผิวหลัก
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	เลือกภาพหรือพื้นผิวสำหรับทั้งรูปทรง (คัดลอกไปไว้ข้างวัตถุและเพิ่มลงในแถบ)
+Change winter texture	เปลี่ยนพื้นผิวฤดูหนาว
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	ภาพที่พื้นผิวแสดงในฤดูหนาวเมื่อไม่มีหิมะ (ในโฟลเดอร์ Winter ข้างกัน ซึ่ง OMSI 2 จะค้นหา)
+Change snow texture	เปลี่ยนพื้นผิวหิมะ
+The picture the texture shows in winter under snow (the WinterSnow folder)	ภาพที่พื้นผิวแสดงในฤดูหนาวเมื่อมีหิมะปกคลุม (โฟลเดอร์ WinterSnow)
+Change winter snowfall texture	เปลี่ยนพื้นผิวหิมะตก
+The picture the texture shows while snow falls (the WinterSnowfall folder)	ภาพที่พื้นผิวแสดงขณะหิมะตก (โฟลเดอร์ WinterSnowfall)
+PBR settings	การตั้งค่า PBR
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	แผนที่ PBR ของ openOMSI สำหรับพื้นผิวของวัตถุ (นอร์มอล ความหยาบ และโลหะ) ที่สร้างจากภาพ
+Without a texture	เมื่อไม่มีพื้นผิว
+rainbow	สีรุ้ง
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	แถบสีรุ้งตาม U: ตรงที่รูปทรงแคบลงหรือยืดออก แถบจะบีบเข้าหรือกางออก จึงเห็นการแมปได้ในแวบเดียว
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	สามเหลี่ยมของรูปทรงที่วาดตรงตำแหน่งบนพื้นผิว เป็น PNG หรือ SVG: วาดพื้นผิวทับในโปรแกรมแก้ไขภาพใดก็ได้แล้วเพิ่มกลับเข้ามา (ใช้ "พอดีหนึ่งรอบ" ก่อนเพื่อให้รูปทรงคลุมภาพพอดีหนึ่งรอบ)
+Fit shape	ปรับรูปทรงให้พอดี
+Click: give it to the picked faces	คลิก: ให้หน้าที่เลือกใช้
+Click: the whole shape wears it (the main texture)	คลิก: ทั้งรูปทรงใช้พื้นผิวนี้ (พื้นผิวหลัก)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	เพิ่มภาพหรือพื้นผิวลงในพื้นผิวของรูปทรง (คัดลอกไปไว้ข้างวัตถุ); หน้าที่เลือกจะได้รับพื้นผิวนั้น
+Take the picked texture away: what wore it wears the main texture	นำพื้นผิวที่เลือกออก: ส่วนที่ใช้อยู่จะใช้พื้นผิวหลักแทน
