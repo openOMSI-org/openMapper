@@ -84,7 +84,7 @@ mod script;
 mod scripting;
 mod selection;
 mod signals;
-mod spline_edit;
+mod sli;
 mod stops;
 mod street_model;
 mod road_ends;

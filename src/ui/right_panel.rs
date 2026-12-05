@@ -410,7 +410,7 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                     actions.push(Action::PbrForSpline(s.file.clone()));
                 }
                 let r = ui.button(icons::labelled(Icon::Profile, tr("Spline editor", "Редактор сплайнов")));
-                help(st, &r, tr("Edit this spline's .sli file: 2D/3D preview, height profiles, textures, graphical profiles with UV picker, paths, point shifter and raw source", "Редактировать файл .sli этого сплайна: 2D/3D просмотр, профили высот, текстуры, графические профили с выбором UV, пути, сдвиг точек и исходный текст"));
+                help(st, &r, tr("Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles", "Править .sli этого сплайна: сечение в 2D и 3D, грани, текстуры и их развёртку, полосы и профили высот"));
                 if r.clicked() {
                     actions.push(Action::SplineEditor(Some(s.file.clone())));
                 }
