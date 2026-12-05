@@ -120,6 +120,21 @@ fn two_roads_crossing_meet_once() {
     assert!((x[0].1 - 55.0).abs() < 1e-9 && (x[0].2 - 50.0).abs() < 1e-9);
 }
 
+/// A road crossing another right where two of its pieces join (one ending a hair short of
+/// where the next begins) meets it: it fell between the two pieces and got no junction.
+#[test]
+fn a_road_crossing_at_a_joint_meets_it() {
+    let road: Vec<(DVec2, f64)> = (0..=10).map(|i| (DVec2::new(i as f64 * 10.0 - 50.0, 0.0), i as f64 * 10.0)).collect();
+    let first: Vec<(DVec2, f64)> = (0..=5).map(|i| (DVec2::new(5.0, i as f64 * 2.0 - 10.0 - 1e-6), i as f64 * 2.0)).collect();
+    let next: Vec<(DVec2, f64)> = (0..=5).map(|i| (DVec2::new(5.0, i as f64 * 2.0 + 1e-6), i as f64 * 2.0)).collect();
+    let found: Vec<_> = [&first, &next].iter().flat_map(|piece| crossings(piece, &road)).collect();
+    assert!(!found.is_empty(), "the crossing at the joint is found");
+    assert!(found.iter().all(|x| (x.0 - DVec2::new(5.0, 0.0)).length() < 1e-5), "{found:?}");
+    // (and nothing a centimetre off the end)
+    let short: Vec<(DVec2, f64)> = (0..=5).map(|i| (DVec2::new(5.0, i as f64 * 2.0 - 10.01), i as f64 * 2.0)).collect();
+    assert!(crossings(&short, &road).is_empty());
+}
+
 #[test]
 fn a_kerb_rounds_a_corner_smoothly() {
     // an arm running out east with its left kerb 4 m north of the centre line, ending
@@ -424,10 +439,10 @@ fn a_plates_asphalt_brings_its_seasons_cfg_and_surf() {
     std::fs::write(road.join("asph.png.cfg"), "[matl_nightmap]\r\n").unwrap();
     std::fs::write(road.join("asph.surf"), "[surface]\r\n1\r\n").unwrap();
     let out = plain_like(&road.join("asph.png"), 0.25, 0.125, 8.0, 3.0 / 0.9, &to).expect("the plate's asphalt");
-    assert_eq!(out, to.join("asph_junction2.png"));
-    assert!(omsi_texture::decode_file(&to.join("asph_junction2_wintersnow.png")).is_ok(), "the winter picture, made the same way");
-    assert_eq!(std::fs::read_to_string(to.join("asph_junction2.png.cfg")).unwrap(), "[matl_nightmap]\r\n");
-    assert_eq!(std::fs::read_to_string(to.join("asph_junction2.surf")).unwrap(), "[surface]\r\n1\r\n");
+    assert_eq!(out, to.join("asph_junction2_800.png"));
+    assert!(omsi_texture::decode_file(&to.join("asph_junction2_800_wintersnow.png")).is_ok(), "the winter picture, made the same way");
+    assert_eq!(std::fs::read_to_string(to.join("asph_junction2_800.png.cfg")).unwrap(), "[matl_nightmap]\r\n");
+    assert_eq!(std::fs::read_to_string(to.join("asph_junction2_800.surf")).unwrap(), "[surface]\r\n1\r\n");
     assert!(!std::fs::read_dir(&to).unwrap().flatten().any(|e| e.file_name().to_string_lossy().contains("old")), "another texture taken along");
     let _ = std::fs::remove_dir_all(&dir);
 }
@@ -553,5 +568,142 @@ fn a_junction_mesh_reads_back_through_openomsi() {
     std::fs::write(dir.join("j.x"), x).unwrap();
     let m = omsi_o3d::load_mesh(&dir.join("j.x")).unwrap();
     assert_eq!(m.triangles.len(), mesh.tris.len() * 2);
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
+/// A road `half` metres each side of its line whose texture (the painted one of
+/// `painted_road`) repeats every 8 m along it.
+fn textured_road(dir: &Path, half: f32) -> SplineModel {
+    let mut m = painted_road(dir, true, false);
+    m.def.profiles[0].points[0].x = -half;
+    m.def.profiles[0].points[1].x = half;
+    for p in &mut m.def.profiles[0].points {
+        p.v_scale = 0.125;
+    }
+    m.half_width = half;
+    m
+}
+
+/// The plate `make_with` makes where `roads` meet (each its road type, its heading out of the
+/// junction on the map, and whether its spline ends there rather than starts), the roads' ends
+/// 10 m out: the way its roadway's asphalt runs on the map (a heading, 0..180) and the metres
+/// it repeats over across and along, triangle by triangle.
+fn asphalt_on_map(roads: &[(&SplineModel, f64, bool)], dir: &Path) -> Vec<Asphalt> {
+    let centre = DVec3::new(300.0, 200.0, 0.0);
+    let geo: Vec<ArmGeo> = roads.iter().map(|(m, out, at_end)| arm_geo_of(m, false, *at_end, centre + (roads::dir(*out) * 10.0).extend(0.0), *out, 0.0)).collect();
+    let files: Vec<String> = roads.iter().map(|(m, _, _)| format!("splines\\w{}.sli", m.half_width)).collect();
+    let plate = plate_frame(&geo, &files, &[], centre, false);
+    let (tex, period, along) = roadway_texture(&plate.arms, Some(dir), None);
+    assert!(tex.is_some(), "the plate's asphalt is made from its roads'");
+    let mesh = junction_mesh(&plate.arms, DVec3::ZERO, tex, period, along);
+    let tris: Vec<_> = mesh.tris.iter().filter(|(_, mat)| *mat == 0).collect();
+    assert!(!tris.is_empty());
+    tris.iter()
+        .filter_map(|(t, _)| {
+            let p = |k: usize| DVec2::new(mesh.verts[t[k]].0[0], mesh.verts[t[k]].0[1]);
+            let uv = |k: usize| DVec2::from(mesh.verts[t[k]].2);
+            let (e1, e2) = (p(1) - p(0), p(2) - p(0));
+            let det = e1.perp_dot(e2);
+            if det.abs() < 1e-3 {
+                return None;
+            }
+            // (how u and v change over the map: solved from the triangle's two sides)
+            let grad = |d1: f64, d2: f64| DVec2::new(d1 * e2.y - d2 * e1.y, d2 * e1.x - d1 * e2.x) / det;
+            let (du, dv) = ((uv(1) - uv(0)), (uv(2) - uv(0)));
+            let (gu, gv) = (grad(du.x, dv.x), grad(du.y, dv.y));
+            assert!(gu.dot(gv).abs() < 1e-9, "the asphalt is not sheared");
+            let way = roads::norm_deg(roads::heading_of(gv) + plate.turn) % 180.0;
+            Some((way, 1.0 / gu.length(), 1.0 / gv.length()))
+        })
+        .collect()
+}
+
+/// A plate's asphalt, triangle by triangle: its way on the map (0..180), the metres it repeats
+/// over across and along.
+type Asphalt = (f64, f64, f64);
+
+/// Headings the same way along a line (mod 180), to a tenth of a degree.
+fn same_way(a: f64, b: f64) -> bool {
+    let d = (a - b).rem_euclid(180.0);
+    d.min(180.0 - d) < 0.1
+}
+
+/// Every order the arms can be listed in (turned round) and both ways each spline can run (its
+/// end or its start at the junction: bit `r` of `ends` for road `r`), the junction turned to
+/// `turns` on the map: `check` sees the turn, `ends` and each plate's asphalt (its way on the
+/// map, its repeat across and along).
+fn every_way(roads: &[(&SplineModel, f64)], turns: &[f64], dir: &Path, check: &dyn Fn(f64, u32, &[Asphalt])) {
+    let n = roads.len();
+    for &turn in turns {
+        for ends in 0..(1u32 << n) {
+            for first in 0..n {
+                let arms: Vec<(&SplineModel, f64, bool)> = (0..n).map(|k| {
+                    let r = (first + k) % n;
+                    (roads[r].0, roads::norm_deg(turn + roads[r].1), ends >> r & 1 == 1)
+                }).collect();
+                check(turn, ends, &asphalt_on_map(&arms, dir));
+            }
+        }
+    }
+}
+
+/// A plate's asphalt runs along the main road through it, at the roads' own scale, however the
+/// junction is turned on the map, in whatever order its roads are listed and whichever way
+/// their splines run. (It ran along the widest arm, the last of equals in the plate's order of
+/// arms: as often the side road of a T, the asphalt then slanting across the road carried on.)
+#[test]
+fn a_plates_asphalt_runs_along_its_main_road() {
+    let dir = test_dir("asphalt-way");
+    let road = textured_road(&dir, 4.0);
+    let turns = [0.0, 23.0, 37.5, 101.0, 200.0, 333.0];
+    // a T: along the road carried on, not the side road
+    every_way(&[(&road, 0.0), (&road, 90.0), (&road, 270.0)], &turns, &dir, &|turn, _, a| {
+        for (way, across, along) in a {
+            assert!(same_way(*way, turn + 90.0), "turned {turn}: {way}");
+            assert!((across - 8.0).abs() < 1e-6 && (along - 8.0).abs() < 1e-6, "the road's 8 m: {across} {along}");
+        }
+    });
+    // the main road bent 10° at the T: along the middle of its two arms
+    every_way(&[(&road, 0.0), (&road, 85.0), (&road, 275.0)], &turns, &dir, &|turn, _, a| {
+        assert!(a.iter().all(|(way, _, _)| same_way(*way, turn + 90.0)), "turned {turn}: {a:?}");
+    });
+    // a side road at a slant (a T at 50°)
+    every_way(&[(&road, 50.0), (&road, 90.0), (&road, 270.0)], &turns, &dir, &|turn, _, a| {
+        assert!(a.iter().all(|(way, _, _)| same_way(*way, turn + 90.0)), "turned {turn}: {a:?}");
+    });
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
+/// Two roads crossing at 60°: of equals, the asphalt runs along one of them, the same one
+/// whichever order and way they come in; of a wide and a narrow one, along the wide one.
+#[test]
+fn a_crossings_asphalt_runs_along_one_of_its_roads() {
+    let dir = test_dir("asphalt-cross");
+    let (road, wide) = (textured_road(&dir, 4.0), textured_road(&dir, 6.0));
+    let turns = [0.0, 37.5, 200.0];
+    // (the road the asphalt follows, by how the roads' splines run)
+    let seen = std::cell::RefCell::new(std::collections::HashMap::<u32, f64>::new());
+    every_way(&[(&road, 0.0), (&road, 60.0), (&road, 180.0), (&road, 240.0)], &turns, &dir, &|turn, ends, a| {
+        let way = a[0].0;
+        assert!(a.iter().all(|(w, _, _)| same_way(*w, way)), "one way over the whole plate: {a:?}");
+        let rel = roads::norm_deg(way - turn) % 180.0;
+        assert!(same_way(rel, 0.0) || same_way(rel, 60.0), "turned {turn}: {way}");
+        let first = *seen.borrow_mut().entry(ends).or_insert(rel);
+        assert!(same_way(rel, first), "turned {turn}, ends {ends:b}: {rel} where it was {first}");
+    });
+    every_way(&[(&road, 0.0), (&wide, 60.0), (&road, 180.0), (&wide, 240.0)], &turns, &dir, &|turn, _, a| {
+        assert!(a.iter().all(|(way, _, _)| same_way(*way, turn + 60.0)), "turned {turn}: {a:?}");
+    });
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
+/// A fork: the asphalt runs along the road that splits, not along a branch.
+#[test]
+fn a_forks_asphalt_runs_along_the_road_that_splits() {
+    let dir = test_dir("asphalt-fork");
+    let road = textured_road(&dir, 4.0);
+    every_way(&[(&road, 0.0), (&road, 165.0), (&road, 195.0)], &[0.0, 71.0], &dir, &|turn, _, a| {
+        assert!(a.iter().all(|(way, _, _)| same_way(*way, turn)), "turned {turn}: {a:?}");
+    });
     let _ = std::fs::remove_dir_all(&dir);
 }

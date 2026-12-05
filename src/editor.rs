@@ -1867,6 +1867,7 @@ mod grab;
 mod junctions;
 mod objects;
 mod picking;
+mod ring;
 mod road_edits;
 mod terrain;
 mod tiles;
@@ -1877,3 +1878,5 @@ pub use streets::*;
 
 #[cfg(test)]
 mod slip_tests;
+#[cfg(test)]
+mod junction_views;

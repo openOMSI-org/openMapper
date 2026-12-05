@@ -1187,6 +1187,67 @@ fn main_through(arms: &[ArmGeo]) -> Vec<bool> {
     out
 }
 
+/// The way the roadway's asphalt runs over a plate (a heading in the arms' frame) and the arm of
+/// the road it is laid along. The asphalt lies flat, one way over the whole plate, so it goes
+/// along the main road through the junction and its grain and patches go on as that road's do:
+/// the road a fork splits off from (an arm two others carry straight on); else the pair of arms
+/// carried straight on through each other, the wider first, then the straighter (laid along the
+/// middle of the two, so a road bent a little at the junction meets it as well at both mouths;
+/// along the wider one where they differ); else a pair bent by under 60° the same way; else the
+/// widest arm. Ties go to the arm first round
+/// the plate, which `plate_frame` chooses from the junction's shape: the roads meeting the same
+/// way get the same asphalt whichever was drawn first. (It went along the widest arm, the last
+/// of equals in that order: as often a side road as the main one, the asphalt slanting across
+/// the road it carried on.)
+fn texture_way(arms: &[ArmGeo]) -> (f64, Option<usize>) {
+    let n = arms.len();
+    // (widths to a quarter of a metre, bends to half a degree: no float noise decides)
+    let width = |i: usize| ((arms[i].left_w + arms[i].right_w) * 4.0).round() as i64;
+    let bent = |i: usize, j: usize| ((roads::norm_deg(arms[j].out - arms[i].out) - 180.0).abs() * 2.0).round() as i64;
+    let widest = |of: &mut dyn Iterator<Item = usize>| of.max_by_key(|i| (width(*i), std::cmp::Reverse(*i)));
+    if n >= 3 {
+        let trunk = widest(&mut (0..n).filter(|&i| (0..n).filter(|&j| j != i && straight_on(&arms[i], &arms[j])).count() >= 2));
+        if let Some(t) = trunk {
+            return (arms[t].out, Some(t));
+        }
+    }
+    // (a pair carried straight on; else one bent by under 60°: a ring's two arms either side of
+    // the road coming into a small roundabout)
+    let in_line = |most: i64| (0..n).flat_map(|i| (i + 1..n).map(move |j| (i, j))).filter(|&(i, j)| bent(i, j) < most * 2).min_by_key(|&(i, j)| (-width(i).min(width(j)), bent(i, j), i, j));
+    if let Some((i, j)) = in_line(30).or_else(|| in_line(60)) {
+        if width(i) != width(j) {
+            let k = if width(i) > width(j) { i } else { j };
+            return (arms[k].out, Some(k));
+        }
+        return (roads::heading_of(roads::dir(arms[i].out) - roads::dir(arms[j].out)), Some(i));
+    }
+    match widest(&mut (0..n)) {
+        Some(k) => (arms[k].out, Some(k)),
+        None => (0.0, None),
+    }
+}
+
+/// The roadway's asphalt for a plate of these arms: the road's own along which it is laid (see
+/// `texture_way`), cut clean of its markings into `tex_dir` (else that of the widest road that
+/// has one; else the installation's `asphalt`), the metres it repeats over (the road's own, so
+/// the plate's grain is the size of the road's), and the heading it runs.
+fn roadway_texture(arms: &[ArmGeo], tex_dir: Option<&Path>, asphalt: Option<&Path>) -> (Option<PathBuf>, f64, f64) {
+    let (along, main) = texture_way(arms);
+    let width = |g: &ArmGeo| ((g.left_w + g.right_w) * 4.0).round() as i64;
+    let source = main.filter(|i| arms[*i].road_tex.is_some()).or_else(|| (0..arms.len()).filter(|i| arms[*i].road_tex.is_some()).max_by_key(|i| (width(&arms[*i]), std::cmp::Reverse(*i))));
+    match (source.and_then(|i| arms[i].road_tex.clone()), tex_dir) {
+        (Some((tex, u, range, period, width, lane)), Some(dir)) => {
+            // (most of a lane: slabs and patches keep their size; the markings at its edges
+            // stay out. Named, formatted and accompanied as the road's own texture is)
+            let period = period.clamp(2.0, 40.0);
+            let out = plain_like(&tex, u, range / width, period, lane, dir);
+            (out.or_else(|| asphalt.map(Path::to_path_buf)), period, along)
+        }
+        (_, Some(_)) => (asphalt.map(Path::to_path_buf), 8.0, along),
+        _ => (None, 8.0, along),
+    }
+}
+
 /// Whether `p` lies in arm `b`'s band: `span` across (right of its way out), from `from` to
 /// `to` metres along its way out from its end.
 fn in_band(b: &ArmGeo, p: DVec2, span: (f64, f64), from: f64, to: f64) -> bool {
@@ -1556,15 +1617,18 @@ pub fn copy_texture(tex: &Path, to_dir: &Path) {
     }
 }
 
-/// The plain asphalt made from `tex` as `<stem>_junction2.<same extension>` in `to_dir`, with
-/// the same made from each of its companions (its winter pictures, in their formats) and the
-/// others (.cfg, .surf) copied under the new name. Gives the main picture's path.
+/// The plain asphalt made from `tex` as `<stem>_junction2_<cm>.<same extension>` in `to_dir`
+/// (`cm`: the metres it spans, which the picture is cut for), with the same made from each of
+/// its companions (its winter pictures, in their formats) and the others (.cfg, .surf) copied
+/// under the new name. Gives the main picture's path.
 fn plain_like(tex: &Path, u: f64, u_per_m: f64, period: f64, lane_m: f64, to_dir: &Path) -> Option<PathBuf> {
     let stem = tex.file_stem()?.to_string_lossy().to_string();
     let ext = tex.extension().map(|e| e.to_string_lossy().to_string()).unwrap_or_else(|| "png".into());
     // (2: made with every painted line, dashed ones too, kept out; a `_junction` picture made
-    // before may hold a dashed line, and a name already there is not made again)
-    let new_stem = format!("{stem}_junction2");
+    // before may hold a dashed line, and a name already there is not made again. The span in
+    // the name: two road types sharing a texture over different lengths each get a picture
+    // of their own scale, where one made for the other stretched the plate's grain)
+    let new_stem = format!("{stem}_junction2_{}", (period * 100.0).round() as i64);
     let out = to_dir.join(format!("{new_stem}.{ext}"));
     // (one cut short, a full disk say, is made again)
     if out.exists() && omsi_texture::decode_file(&out).is_err() {
@@ -1866,19 +1930,8 @@ pub fn make_with(doc: &mut Document, assets: &mut Assets, content: &Path, asphal
     std::fs::create_dir_all(&tex_dir)?;
     // the roadway's texture: the asphalt of the roads that meet (a plate in the colour of its
     // roads, cut so that no patch comes along in rows), else the installation's own junction
-    // asphalt
-    let widest = plate.arms.iter().filter(|g| g.road_tex.is_some()).max_by(|a, b| (a.left_w + a.right_w).total_cmp(&(b.left_w + b.right_w)));
-    let road_tex = widest.and_then(|g| g.road_tex.clone());
-    let (core_tex, period) = match road_tex {
-        Some((tex, u, range, period, width, lane)) => {
-            // (most of a lane: slabs and patches keep their size; the markings at its edges
-            // stay out. Named, formatted and accompanied as the road's own texture is)
-            let out = plain_like(&tex, u, range / width, period.clamp(2.0, 40.0), lane, &tex_dir);
-            (out.or_else(|| asphalt.map(Path::to_path_buf)), period.clamp(2.0, 40.0))
-        }
-        None => (asphalt.map(Path::to_path_buf), 8.0),
-    };
-    let along = widest.map(|g| g.out).unwrap_or(0.0);
+    // asphalt, laid along the main road through it
+    let (core_tex, period, along) = roadway_texture(&plate.arms, Some(&tex_dir), asphalt);
     let mut mesh = junction_mesh(&plate.arms, DVec3::ZERO, core_tex, period, along);
     // the roads' markings carried on to it: their lines, and stop lines (not across an arm
     // with a zebra crossing, which is where its traffic stops)
@@ -2059,16 +2112,7 @@ pub fn layout_plate(assets: &mut Assets, arms: &[PlateArm], tex_dir: Option<&Pat
     let mid = arms.iter().map(|a| a.pos).sum::<DVec2>() / arms.len() as f64;
     let centre = DVec3::new(mid.x, mid.y, 0.0);
     let recs = paths(&lanes, centre, &vec![None; arms.len()], false);
-    let widest = geo.iter().filter(|g| g.road_tex.is_some()).max_by(|a, b| (a.left_w + a.right_w).total_cmp(&(b.left_w + b.right_w)));
-    let (core_tex, period) = match (widest.and_then(|g| g.road_tex.clone()), tex_dir) {
-        (Some((tex, u, range, period, width, lane)), Some(dir)) => {
-            let out = plain_like(&tex, u, range / width, period.clamp(2.0, 40.0), lane, dir);
-            (out.or_else(|| asphalt.map(Path::to_path_buf)), period.clamp(2.0, 40.0))
-        }
-        (_, Some(_)) => (asphalt.map(Path::to_path_buf), 8.0),
-        _ => (None, 8.0),
-    };
-    let along = widest.map(|g| g.out).unwrap_or(0.0);
+    let (core_tex, period, along) = roadway_texture(&geo, tex_dir, asphalt);
     let mut mesh = junction_mesh(&geo, centre, core_tex, period.max(1.0), along);
     // the roads' markings carried on to it (where its textures are written); stop lines where
     // three roads or more meet, not on a joint between two
@@ -2211,7 +2255,10 @@ pub fn children(doc: &Document, id: i64) -> Vec<(TileKey, i64)> {
     doc.tiles.iter().flat_map(|(k, t)| t.tile.objects.iter().filter(|o| o.var_parent == Some(id)).map(move |o| (*k, o.id))).collect()
 }
 
-/// Where two polylines cross: (point, distance along a, distance along b).
+/// Where two polylines cross: (point, distance along a, distance along b). A crossing on a
+/// polyline's very end counts, to a millimetre: where a road's pieces join, one ends a hair
+/// short of where the next begins, and a road crossing it right at the joint fell between the
+/// two and got no junction.
 pub fn crossings(a: &[(DVec2, f64)], b: &[(DVec2, f64)]) -> Vec<(DVec2, f64, f64)> {
     let mut out = Vec::new();
     for wa in a.windows(2) {
@@ -2224,7 +2271,9 @@ pub fn crossings(a: &[(DVec2, f64)], b: &[(DVec2, f64)]) -> Vec<(DVec2, f64, f64
             }
             let t = (q - p).perp_dot(s) / rxs;
             let u = (q - p).perp_dot(r) / rxs;
-            if (0.0..=1.0).contains(&t) && (0.0..=1.0).contains(&u) {
+            let (ta, tb) = (1e-3 / r.length().max(1e-9), 1e-3 / s.length().max(1e-9));
+            if (-ta..=1.0 + ta).contains(&t) && (-tb..=1.0 + tb).contains(&u) {
+                let (t, u) = (t.clamp(0.0, 1.0), u.clamp(0.0, 1.0));
                 let pt = p + r * t;
                 // (a crossing right on a joint of the lines is found on both sides of it)
                 if !out.iter().any(|o: &(DVec2, f64, f64)| (o.0 - pt).length() < 0.01) {
