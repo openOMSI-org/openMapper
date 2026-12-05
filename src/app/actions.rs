@@ -317,16 +317,15 @@ impl App {
                 self.cam.snap();
             }
         }
-        // OPENMAPPER_CJ=<layout.json>: the complex junction editor open on that drawing
+        // OPENMAPPER_CJ=x,y[,build]: the complex junction creator started at that place
+        // (OPENMAPPER_CJ_ARMS=h1,h2,...: a new junction of arms with these headings)
         if let Ok(p) = std::env::var("OPENMAPPER_CJ") {
-            if let Some(l) = std::fs::read_to_string(&p).ok().and_then(|t| serde_json::from_str::<crate::cjunction::Layout>(&t).ok()) {
-                self.cj.layout = l;
+            let v: Vec<&str> = p.split(',').collect();
+            if let (Some(x), Some(y)) = (v.first().and_then(|x| x.parse().ok()), v.get(1).and_then(|y| y.parse().ok())) {
+                let arms = std::env::var("OPENMAPPER_CJ_ARMS").ok().map(|a| a.split(',').filter_map(|h| h.trim().parse().ok()).collect());
+                self.cj.start_at(DVec2::new(x, y), arms, v.get(2) == Some(&"build"));
+                self.cam.target = DVec3::new(x, y, self.cam.target.z);
             }
-            self.cj.open = true;
-            // OPENMAPPER_CJ_LANES=1: with the lanes drawn
-            self.cj.show_lanes(std::env::var_os("OPENMAPPER_CJ_LANES").is_some());
-            // OPENMAPPER_CJ_PREVIEW=1: on the Preview tab
-            self.cj.show_preview(std::env::var_os("OPENMAPPER_CJ_PREVIEW").is_some());
         }
         // OPENMAPPER_MAKER=1: the Road types window open on a new road type in the road maker
         // (`pocket`: with a bus pocket)
@@ -1415,7 +1414,7 @@ impl App {
                     self.ed.toast(tr("Save the .sli inside your OMSI Splines folder to place it on the map", "Сохраните .sli в папку Splines OMSI, чтобы уложить его на карте"));
                 }
             }
-            Action::ComplexJunctions => self.cj.open = !self.cj.open,
+            Action::ComplexJunctions => self.cj.toggle(),
             Action::CrossingPaths => {
                 // (its copy of the object would be on this disk only, and the map's others would get a path they lack)
                 if self.collab.is_guest() {
@@ -1431,41 +1430,9 @@ impl App {
                     self.ed.toast(tr("Choose the OMSI installation first", "Сначала укажите установку OMSI"));
                 }
             }
-            Action::PlaceComplex(layout, turn) => {
-                let at = self.cam.target.truncate();
-                if let Some(assets) = self.assets.as_mut() {
-                    self.ed.place_layout(assets, &layout, at, turn);
-                }
-            }
-            Action::SaveComplexObject(layout) => {
-                let mut layout = *layout;
-                layout.baked = None;
-                let (Some(roots), Some(assets)) = (self.roots.clone(), self.assets.as_mut()) else { return };
-                match crate::cjunction::bake(&roots, &layout, assets, false) {
-                    Ok(_) => {
-                        self.reload_content();
-                        self.cj.succeeded(tr("Saved as an object", "Сохранён как объект").into());
-                        self.ed.toast(tr("Saved as an object: it is in the catalogue under Objects, to place like any other", "Сохранён как объект: он в каталоге «Объекты», ставится как любой другой"));
-                    }
-                    Err(e) => self.cj.failed(e.to_string()),
-                }
-            }
-            Action::SaveCustomJunction(layout) => {
-                let mut layout = *layout;
-                let (Some(roots), Some(assets)) = (self.roots.clone(), self.assets.as_mut()) else { return };
-                match crate::cjunction::bake(&roots, &layout, assets, true).and_then(|rel| {
-                    layout.baked = Some(rel.clone());
-                    layout.save(&roots.content)?;
-                    Ok(rel)
-                }) {
-                    Ok(rel) => {
-                        self.ed.custom_layouts = None;
-                        self.cj.saved_as(rel);
-                        self.reload_content();
-                        self.ed.toast(tr("Custom junction saved: the Roads tool's automatic junctions use it where roads meet as it was drawn", "Свой перекрёсток сохранён: автоматические перекрёстки «Дорог» ставят его там, где дороги сходятся как нарисовано"));
-                    }
-                    Err(e) => self.cj.failed(e.to_string()),
-                }
+            Action::EditComplexJunction(k, id) => {
+                self.cj.edit(k, id);
+                self.ed.select(None);
             }
             Action::Scripts => self.scripts.toggle(),
             Action::ScriptObject { lua } => {
