@@ -8,7 +8,7 @@ use super::edit::{self, Item};
 use super::{lanes_pick, spread, ComplexJunctions};
 use crate::assets::Assets;
 use crate::cjunction::geom::Plan;
-use crate::cjunction::{arrow, Free, Profile, Way};
+use crate::cjunction::{arrow, Control, Free, Junction, LaneKind, Profile, Stage, Way};
 use crate::editor::Editor;
 use crate::i18n::tr;
 use crate::icons::{self, Icon};
@@ -76,6 +76,10 @@ fn junction(cj: &mut ComplexJunctions, ui: &mut egui::Ui, ed: &Editor, plan: &Pl
     let _ = ed;
     section(ui, Icon::Junction, tr("The junction", "Перекрёсток"));
     let Some(d) = cj.draft.as_mut() else { return };
+    ui.horizontal(|ui| {
+        ui.label(tr("Name", "Имя"));
+        ui.add(egui::TextEdit::singleline(&mut d.junction.name).hint_text(tr("name it to save it", "назовите, чтобы сохранить")).desired_width(f32::INFINITY)).on_hover_text(tr("The name it is saved under and shows by in the objects' catalogue", "Имя, под которым он сохраняется и виден в каталоге объектов"));
+    });
     let mut pick = None;
     for (i, a) in d.junction.arms.iter().enumerate() {
         let name = lib.find(&a.road).map(|x| x.name.clone()).unwrap_or_else(|| if a.road.is_empty() { tr("no road type", "нет типа дороги").to_string() } else { a.road.clone() });
@@ -140,6 +144,14 @@ fn junction(cj: &mut ComplexJunctions, ui: &mut egui::Ui, ed: &Editor, plan: &Pl
         }
         ui.end_row();
     });
+    control(ui, &mut d.junction, plan);
+    ui.add_space(4.0);
+    section(ui, Icon::Texture, tr("Surfaces and kerbs", "Покрытия и бордюры"));
+    picture(ui, "cj asphalt", tr("Roadway", "Проезжая часть"), &mut d.junction.asphalt, tr("The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt", "Текстура проезжей части: любой файл (копируется к перекрёстку при сохранении); без неё: асфальт перекрёстков редактора"));
+    check(ui, &mut d.junction.dropped_kerbs, tr("Kerbs lowered at crossings", "Бордюры понижены у переходов")).on_hover_text(tr("Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs", "Там, где переход подходит к тротуару, бордюр опускается почти до дороги, с пандусом по сторонам, для колясок"));
+    if d.junction.arms.iter().any(|a| a.profile.lanes.iter().any(|l| l.kind == 2)) {
+        check(ui, &mut d.junction.tram_turns, tr("Trams turn too", "Трамваи поворачивают")).on_hover_text(tr("Tram tracks run from every arm with track into every other; off: only straight on", "Трамвайные пути идут с каждого въезда с путями на все остальные; выкл.: только прямо"));
+    }
     if !d.junction.cut.is_empty() || !d.junction.added.is_empty() || !d.junction.bends.is_empty() {
         let r = ui.button(icons::labelled(Icon::Restart, tr("All ways through as the arrows give", "Все пути по стрелкам")));
         if r.on_hover_text(tr("Forget the ways taken away, added and bent by hand", "Забыть пути, убранные, добавленные и изогнутые вручную")).clicked() {
@@ -153,6 +165,111 @@ fn junction(cj: &mut ComplexJunctions, ui: &mut egui::Ui, ed: &Editor, plan: &Pl
         "Click an arm, a lane, a corner, a crossing, an island or a way through to set it. The tools above draw islands, crossings and ways; Del deletes, Ctrl+D duplicates, M mirrors, Ctrl+Z undoes.",
         "Щёлкните въезд, полосу, угол, переход, островок или путь, чтобы настроить его. Инструменты сверху рисуют островки, переходы и пути; Del удаляет, Ctrl+D дублирует, M отражает, Ctrl+Z отменяет.",
     )).small().color(pal().text_dim));
+}
+
+/// A picture chosen from a file, or none.
+fn picture(ui: &mut egui::Ui, id: &str, label: &str, v: &mut Option<String>, hint: &str) {
+    ui.horizontal(|ui| {
+        ui.label(label);
+        let shown = v.as_deref().and_then(|f| std::path::Path::new(f).file_name()).map(|f| f.to_string_lossy().to_string()).unwrap_or_else(|| tr("as given", "по умолчанию").to_string());
+        let r = ui.button(icons::labelled(Icon::Image, &shown)).on_hover_text(hint);
+        if r.clicked()
+            && let Some(f) = rfd::FileDialog::new().add_filter(tr("Pictures", "Изображения"), &["dds", "png", "jpg", "jpeg", "bmp", "tga"]).pick_file()
+        {
+            *v = Some(f.to_string_lossy().to_string());
+        }
+        if v.is_some() && ui.small_button(Icon::Close.text(13.0)).on_hover_text(tr("Back to the picture given", "Вернуть текстуру по умолчанию")).clicked() {
+            *v = None;
+        }
+        let _ = id;
+    });
+}
+
+/// Who goes first: nobody, the main road, or traffic lights and their program.
+fn control(ui: &mut egui::Ui, j: &mut Junction, plan: &Plan) {
+    ui.add_space(4.0);
+    section(ui, Icon::Traffic, tr("Who goes first", "Кто едет первым"));
+    ui.horizontal_wrapped(|ui| {
+        ui.selectable_value(&mut j.control, Control::Open, tr("Nobody", "Никто")).on_hover_text(tr("No signs or lights: ways that cross block each other, who comes first goes first", "Без знаков и светофоров: пересекающиеся пути блокируют друг друга, кто первый, тот и едет"));
+        ui.selectable_value(&mut j.control, Control::Priority, tr("Main road", "Главная дорога")).on_hover_text(tr("The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on", "Отмеченные ниже въезды: главная дорога, её транспорт едет первым, остальные уступают; поворачивающие через встречку уступают едущим прямо"));
+        ui.selectable_value(&mut j.control, Control::Lights, tr("Traffic lights", "Светофоры")).on_hover_text(tr("A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it", "Свой светофор у входящих полос каждого въезда, зелёный в стадиях ниже; поворачивающие через встречку уступают едущим прямо. Светофорные головы, поставленные рядом, берут сигнал от него"));
+    });
+    let name = |j: &Junction, id: u32| j.arm_at(id).map(|i| format!("{}", i + 1)).unwrap_or_default();
+    match j.control {
+        Control::Open => {}
+        Control::Priority => {
+            ui.horizontal_wrapped(|ui| {
+                ui.label(tr("Main road:", "Главная:"));
+                for a in j.arms.clone() {
+                    let mut on = j.major.contains(&a.id);
+                    if check(ui, &mut on, format!("{} {}", tr("arm", "въезд"), name(j, a.id))).on_hover_text(tr("This arm is part of the main road", "Этот въезд: часть главной дороги")).changed() {
+                        j.major.retain(|x| *x != a.id);
+                        if on {
+                            j.major.push(a.id);
+                        }
+                    }
+                }
+            });
+            if j.major.is_empty() {
+                ui.label(RichText::new(tr("Tick the arms of the main road", "Отметьте въезды главной дороги")).small().color(pal().warn));
+            }
+        }
+        Control::Lights => {
+            let auto = j.stages.is_empty();
+            let mut stages = j.stages_now();
+            let mut changed = false;
+            let mut gone = None;
+            for (k, st) in stages.iter_mut().enumerate() {
+                ui.horizontal_wrapped(|ui| {
+                    ui.label(RichText::new(format!("{} {}", tr("Stage", "Стадия"), k + 1)).strong());
+                    for a in &j.arms {
+                        let mut on = st.arms.contains(&a.id);
+                        if check(ui, &mut on, name(j, a.id)).on_hover_text(tr("This arm's lanes in have green in this stage", "Входящие полосы этого въезда в этой стадии на зелёный")).changed() {
+                            st.arms.retain(|x| *x != a.id);
+                            if on {
+                                st.arms.push(a.id);
+                            }
+                            changed = true;
+                        }
+                    }
+                    changed |= num(ui, &mut st.secs, 0.5, 3.0..=180.0, " s", tr("How long its green lasts", "Сколько длится её зелёный")).changed();
+                    if ui.small_button(Icon::Delete.text(13.0)).on_hover_text(tr("Remove this stage", "Убрать эту стадию")).clicked() {
+                        gone = Some(k);
+                    }
+                });
+            }
+            if let Some(k) = gone {
+                stages.remove(k);
+                changed = true;
+            }
+            ui.horizontal_wrapped(|ui| {
+                if ui.button(icons::labelled(Icon::Add, tr("Stage", "Стадия"))).on_hover_text(tr("Another stage at the end of the cycle", "Ещё одна стадия в конце цикла")).clicked() {
+                    stages.push(Stage::default());
+                    changed = true;
+                }
+                if !auto && ui.button(icons::labelled(Icon::Restart, tr("Opposite arms together", "Встречные вместе"))).on_hover_text(tr("Back to the program given: arms facing each other green together, every other arm alone", "Вернуть программу по умолчанию: встречные въезды на зелёный вместе, остальные по одному")).clicked() {
+                    stages.clear();
+                    changed = true;
+                }
+            });
+            if changed {
+                j.stages = stages;
+            }
+            Grid::new("cj lights").num_columns(2).spacing([10.0, 4.0]).show(ui, |ui| {
+                ui.label(tr("Yellow", "Жёлтый"));
+                num(ui, &mut j.yellow, 0.1, 0.0..=10.0, " s", tr("How long the yellow shows after green", "Сколько горит жёлтый после зелёного"));
+                ui.end_row();
+                ui.label(tr("Red all round", "Красный для всех"));
+                num(ui, &mut j.all_red, 0.1, 0.0..=10.0, " s", tr("Between stages, red for everyone so the junction clears (its last second red and yellow for the next)", "Между стадиями красный для всех, чтобы перекрёсток освободился (последняя секунда: красный с жёлтым для следующих)"));
+                ui.end_row();
+            });
+            let cycle: f64 = j.light_phases(plan).first().map(|p| p.iter().map(|x| x.1).sum()).unwrap_or(0.0);
+            ui.label(RichText::new(format!("{} {cycle:.0} s", tr("Cycle", "Цикл"))).small().color(pal().text_dim));
+            if j.arms.iter().any(|a| !j.stages_now().iter().any(|s| s.arms.contains(&a.id))) {
+                ui.label(RichText::new(tr("An arm has green in no stage: its traffic never goes", "У въезда нет зелёного ни в одной стадии: его транспорт никогда не поедет")).small().color(pal().warn));
+            }
+        }
+    }
 }
 
 fn turn(p: glam::DVec2, deg: f64) -> glam::DVec2 {
@@ -195,6 +312,12 @@ fn arm(cj: &mut ComplexJunctions, ui: &mut egui::Ui, a: u32, plan: &Plan, lib: &
         ui.end_row();
         ui.label(tr("Off the centre", "Смещение"));
         num(ui, &mut arm.shift, 0.05, -40.0..=40.0, " m", tr("The arm's middle line this far right of the centre (looking out): roads that do not meet at one point", "Средняя линия въезда на столько правее центра (глядя наружу): дороги, которые не сходятся в одной точке"));
+        ui.end_row();
+        ui.label(tr("Climbs", "Уклон"));
+        let mut pc = arm.grade * 100.0;
+        if num(ui, &mut pc, 0.1, -15.0..=15.0, " %", tr("How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher", "Насколько въезд поднимается от центра наружу (− опускается): въезды на разной высоте. Его конец, где присоединяется дорога, на столько выше")).changed() {
+            arm.grade = pc / 100.0;
+        }
         ui.end_row();
         ui.label(tr("Length", "Длина"));
         auto_num(ui, &mut arm.length, ap.reach, 0.1, 1.0..=300.0, " m", tr("Shortest", "Кратчайшая"), tr("From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need", "От центра до конца въезда, где присоединяется дорога. Не короче, чем нужно углам, разметке и полосам"));
@@ -339,6 +462,13 @@ fn lane(cj: &mut ComplexJunctions, ui: &mut egui::Ui, a: u32, l: u32, plan: &Pla
             ui.label(tr("Width", "Ширина"));
             num(ui, &mut lane.width, 0.05, 1.5..=8.0, " m", tr("How wide it is (or drag its edge's handle in the plan)", "Её ширина (или тяните ручку её края на плане)"));
             ui.end_row();
+            ui.label(tr("For", "Для"));
+            ui.horizontal(|ui| {
+                ui.selectable_value(&mut lane.kind, LaneKind::General, tr("All", "Всех")).on_hover_text(tr("A lane for all traffic", "Полоса для всего транспорта"));
+                ui.selectable_value(&mut lane.kind, LaneKind::Bus, tr("Buses", "Автобусов")).on_hover_text(tr("A bus lane: its surface red by the stop line", "Автобусная полоса: у стоп-линии покрашена красным"));
+                ui.selectable_value(&mut lane.kind, LaneKind::Cycle, tr("Bicycles", "Велосипедов")).on_hover_text(tr("A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)", "Велополоса: покрашена зелёным; пути машин по ней не идут (в OMSI нет велосипедистов)"));
+            });
+            ui.end_row();
         });
         if lane.way == Way::In {
             ui.label(RichText::new(tr("Arrows: the ways traffic may go from it", "Стрелки: куда можно ехать с неё")).small().strong());
@@ -445,6 +575,9 @@ fn corner(cj: &mut ComplexJunctions, ui: &mut egui::Ui, a: u32, plan: &Plan) {
             }
         });
         ui.end_row();
+        ui.label(tr("Kerb", "Бордюр"));
+        auto_num(ui, &mut arm.corner_kerb, c.kerb_h.0, 0.005, 0.0..=0.5, " m", tr("The roads'", "Как у дорог"), tr("How high the kerb round this corner stands over the road; 0: level", "Высота бордюра на этом углу над дорогой; 0: вровень"));
+        ui.end_row();
         ui.label(tr("Footway", "Тротуар"));
         auto_num(ui, &mut arm.corner_walk, c.walk.0.max(c.walk.1), 0.05, 0.0..=15.0, " m", tr("The roads'", "Как у дорог"), tr("How wide the footway round this corner is; 0: none", "Ширина тротуара на этом углу; 0: без тротуара"));
         ui.end_row();
@@ -490,10 +623,24 @@ fn island(cj: &mut ComplexJunctions, ui: &mut egui::Ui, id: u32) {
     Grid::new("cj island").num_columns(2).spacing([10.0, 6.0]).show(ui, |ui| {
         ui.label(tr("Kind", "Вид"));
         ui.horizontal(|ui| {
-            ui.selectable_value(&mut isl.raised, true, tr("Raised", "Приподнятый")).on_hover_text(tr("Raised with a kerb round it, paved like the footways; walkers may cross over it", "Приподнят, с бордюром вокруг, вымощен как тротуары; пешеходы могут переходить по нему"));
-            ui.selectable_value(&mut isl.raised, false, tr("Painted", "Разметкой")).on_hover_text(tr("Only painted on the road: an outline and hatching", "Только разметка на дороге: контур и штриховка"));
+            if ui.selectable_label(isl.raised, tr("Raised", "Приподнятый")).on_hover_text(tr("Raised with a kerb round it, paved like the footways; walkers may cross over it", "Приподнят, с бордюром вокруг, вымощен как тротуары; пешеходы могут переходить по нему")).clicked() {
+                isl.raised = true;
+                isl.area = false;
+            }
+            if ui.selectable_label(!isl.raised && !isl.area, tr("Painted", "Разметкой")).on_hover_text(tr("Only painted on the road: an outline and hatching", "Только разметка на дороге: контур и штриховка")).clicked() {
+                isl.raised = false;
+                isl.area = false;
+            }
+            if ui.selectable_label(!isl.raised && isl.area, tr("Surface", "Покрытие")).on_hover_text(tr("A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed", "Участок другого покрытия на дороге: брусчатка, цветная зона, трамвайное полотно")).clicked() {
+                isl.raised = false;
+                isl.area = true;
+            }
         });
         ui.end_row();
+        if isl.raised || isl.area {
+            picture(ui, "cj island picture", tr("Picture", "Текстура"), &mut isl.surface, tr("Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'", "Текстура его поверхности: любой файл (копируется к перекрёстку при сохранении); без неё: как у тротуаров"));
+            ui.end_row();
+        }
         ui.label(tr("Rounded", "Скругление"));
         num(ui, &mut isl.round, 0.05, 0.0..=10.0, " m", tr("Its corners rounded this much", "Насколько скруглены его углы"));
         ui.end_row();
