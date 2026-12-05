@@ -116,6 +116,7 @@ mod ui;
 mod markdown;
 mod mcp;
 mod updater;
+mod uv_grid;
 mod vcs;
 #[cfg(test)]
 mod golden;

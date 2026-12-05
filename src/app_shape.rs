@@ -193,6 +193,8 @@ impl App {
                     self.shape_toggle();
                 }
                 ShapeAction::PickTexture => self.shape_texture()?,
+                ShapeAction::ExportLayout => self.export_layout()?,
+                ShapeAction::ExportGrid => self.export_grid()?,
                 ShapeAction::MakePlain => {
                     let Some(roots) = self.roots.clone() else { return Ok(()) };
                     let Some(mut s) = self.ed.shape.take() else { return Ok(()) };
@@ -294,7 +296,7 @@ impl App {
         let src = Source { name: tr("Custom shape", "Произвольная форма").to_string(), model: shape.model(None), abs_height: true, shape: Some(shape), ..Default::default() };
         let rel = editable::new_rel(&roots, &self.map_folder(), "Shape");
         let tex = editable::folder_of(&roots, &rel).0.join("texture");
-        crate::shape_edit::write_uv_check(&tex)?;
+        crate::shape_edit::write_uv_grid(&tex, 512)?;
         let Some(sel) = self.add_map_object_abs_pending(&roots, &rel, &src, at)? else {
             anyhow::bail!("{}", tr("The shape lies outside the map", "Форма вне карты"));
         };
@@ -307,6 +309,42 @@ impl App {
         self.ed.set_tool(crate::editor::Tool::Select);
         self.ed.xform = crate::editor::Xform::Select;
         self.ed.toast(tr("Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done", "Произвольная форма создана: тащите вершины, Ctrl+клик добавляет вершину, Tab — готово"));
+        Ok(())
+    }
+
+    /// The selected shape's triangles drawn where they lie on the texture, as a PNG (over the
+    /// grid, if so chosen) or an SVG, where the user says.
+    fn export_layout(&mut self) -> anyhow::Result<()> {
+        let Some(s) = self.ed.shape.as_ref() else { return Ok(()) };
+        let stem = std::path::Path::new(&s.rel.replace('\\', "/")).file_stem().map(|f| f.to_string_lossy().to_string()).unwrap_or_else(|| "Shape".into());
+        let Some(path) = rfd::FileDialog::new()
+            .set_title(tr("Export UV layout", "Экспорт развёртки UV"))
+            .set_file_name(format!("{stem}_uv.png"))
+            .add_filter("PNG", &["png"])
+            .add_filter("SVG", &["svg"])
+            .save_file()
+        else {
+            return Ok(());
+        };
+        let tris = s.shape().layout_triangles();
+        let size = crate::uv_grid::size_of(s.export_size);
+        write_layout(&path, &tris, size, s.export_over)?;
+        // (what lies outside the picture is not on it)
+        let outside = tris.iter().flatten().any(|uv| uv.x < -1e-3 || uv.y < -1e-3 || uv.x > 1.001 || uv.y > 1.001);
+        self.ed.toast(if outside {
+            tr("UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)", "Развёртка записана; часть формы вне картинки («Уложить один раз» уложит её на картинку один раз)")
+        } else {
+            tr("UV layout written", "Развёртка UV записана")
+        });
+        Ok(())
+    }
+
+    /// The UV test grid as a picture, where the user says.
+    fn export_grid(&mut self) -> anyhow::Result<()> {
+        let size = self.ed.shape.as_ref().map_or(1024, |s| crate::uv_grid::size_of(s.export_size));
+        let Some(path) = rfd::FileDialog::new().set_title(tr("Export UV grid", "Экспорт UV-сетки")).set_file_name(format!("uvgrid_{size}.png")).add_filter("PNG", &["png"]).save_file() else { return Ok(()) };
+        crate::uv_grid::grid(size).save(path.with_extension("png"))?;
+        self.ed.toast(tr("UV grid written", "UV-сетка записана"));
         Ok(())
     }
 
@@ -357,6 +395,18 @@ fn build(s: &mut Session, doc: Option<&crate::doc::Document>, assets: Option<&mu
     s.cover = cover;
 }
 
+/// The UV layout of these triangles written to `path`: an SVG drawing if it ends so, else a
+/// PNG `size` pixels square, over the UV grid with `over`.
+pub(crate) fn write_layout(path: &std::path::Path, tris: &[[glam::Vec2; 3]], size: u32, over: bool) -> anyhow::Result<()> {
+    if path.extension().is_some_and(|e| e.eq_ignore_ascii_case("svg")) {
+        std::fs::write(path, crate::uv_grid::layout_svg(tris, size))?;
+    } else {
+        let under = over.then(|| crate::uv_grid::grid(size));
+        crate::uv_grid::layout(tris, size, under.as_ref()).save(path.with_extension("png"))?;
+    }
+    Ok(())
+}
+
 /// The world box of the shape's vertices.
 fn world_box(s: &Session) -> (DVec2, DVec2) {
     let (mut lo, mut hi) = (DVec2::splat(f64::INFINITY), DVec2::splat(f64::NEG_INFINITY));
@@ -370,4 +420,61 @@ fn world_box(s: &Session) -> (DVec2, DVec2) {
         return (c, c);
     }
     (lo, hi)
+}
+
+#[cfg(test)]
+mod tests {
+    use glam::{DMat4, DVec3, Vec2, Vec3};
+
+    use crate::doc::Sel;
+    use crate::editable::Source;
+    use crate::shape::CustomShape;
+    use crate::shape_edit::Session;
+
+    /// The faces' texture coordinates, in order.
+    fn uvs(s: &Session) -> Vec<Vec2> {
+        s.src.model.parts[0].mesh.faces.iter().flat_map(|f| f.uvs.iter().copied()).collect()
+    }
+
+    #[test]
+    fn a_texture_painted_over_the_exported_layout_lies_where_the_layout_was() {
+        let dir = std::env::temp_dir().join(format!("openmapper-uvlayout-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        // (an L-shaped shape with a hole, the texture laid over it once and turned)
+        let mut shape = CustomShape::outline([(0.0, 0.0), (8.0, 0.0), (8.0, 3.0), (3.0, 3.0), (3.0, 7.0), (0.0, 7.0)].iter().map(|(x, y)| Vec3::new(*x, *y, 0.0)).collect());
+        shape.add_hole([(1.0, 1.0), (2.0, 1.0), (2.0, 2.0)].iter().map(|(x, y)| Vec3::new(*x, *y, 0.0)).collect());
+        shape.uv.rotate = 30.0;
+        let raw = shape.raw_uvs();
+        shape.uv.fit(&raw);
+        let src = Source { name: "Shape".into(), shape: Some(shape), abs_height: true, ..Default::default() };
+        let mut s = Session::of(src, "x.sco", Sel::Object((0, 0), 1), dir.clone());
+        s.place = DMat4::from_translation(DVec3::new(50.0, 50.0, 0.0));
+        s.build(None);
+        let tris = s.shape().layout_triangles();
+        let before = uvs(&s);
+        // (the layout written: each triangle's corners are on its lines)
+        let png = dir.join("layout.png");
+        super::write_layout(&png, &tris, 512, false).unwrap();
+        let img = image::open(&png).unwrap().to_rgba8();
+        assert_eq!(img.width(), 512);
+        for uv in tris.iter().flatten() {
+            let (x, y) = crate::uv_grid::uv_px(*uv, 512);
+            let (x, y) = ((x.round() as u32).min(511), (y.round() as u32).min(511));
+            assert!(img.get_pixel(x, y).0[3] > 100, "no line at {uv:?}");
+        }
+        super::write_layout(&dir.join("layout.svg"), &tris, 512, true).unwrap();
+        assert_eq!(std::fs::read_to_string(dir.join("layout.svg")).unwrap().matches("<polygon").count(), tris.len());
+        // (painted over and chosen back as the shape's texture: nothing of the mapping moves)
+        std::fs::copy(&png, dir.join("x_texture.png")).unwrap();
+        s.apply(|sh, _| sh.texture = Some("x_texture.png".into()));
+        s.build(None);
+        assert_eq!(uvs(&s), before);
+        assert_eq!(s.shape().layout_triangles(), tris);
+        // (nor once it is laid on a surface and cut finer: the corners keep theirs)
+        s.shape_mut().fit.on = true;
+        s.build(Some(&|p: DVec3| p + DVec3::Z * 0.3));
+        assert_eq!(s.shape().layout_triangles(), tris);
+        let _ = std::fs::remove_dir_all(&dir);
+    }
 }

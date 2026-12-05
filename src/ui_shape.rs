@@ -21,6 +21,10 @@ pub enum ShapeAction {
     ToggleEdit,
     /// A picture or a texture chosen from a file laid on it.
     PickTexture,
+    /// Its triangles drawn where they lie on the texture (PNG or SVG), to paint a texture over.
+    ExportLayout,
+    /// The UV test grid as a picture.
+    ExportGrid,
     /// Its vertices let go: an object whose mesh is edited as any other's.
     MakePlain,
 }
@@ -95,6 +99,7 @@ pub fn object_panel(ui: &mut egui::Ui, ed: &mut Editor, actions: &mut Vec<Action
     let before = s.shape().clone();
     let mut sh = before.clone();
     texture_ui(ui, &mut sh, actions);
+    export_ui(ui, s, actions);
     fit_ui(ui, &mut sh, s);
     panel_changed(s, before, sh, ui);
     ui.add_space(8.0);
@@ -110,16 +115,22 @@ pub fn object_panel(ui: &mut egui::Ui, ed: &mut Editor, actions: &mut Vec<Action
 fn texture_ui(ui: &mut egui::Ui, sh: &mut CustomShape, actions: &mut Vec<Action>) {
     heading(ui, Icon::Texture, tr("Texture", "Текстура"));
     ui.horizontal_wrapped(|ui| {
-        let name = sh.texture.clone().unwrap_or_else(|| tr("UV check (stripes)", "Проверка UV (полосы)").to_string());
+        let name = sh.texture.clone().unwrap_or_else(|| tr("UV grid", "UV-сетка").to_string());
         ui.label(RichText::new(name).color(pal().text));
         if ui.button(icons::labelled(Icon::Image, tr("Choose…", "Выбрать…"))).on_hover_text(tr("Choose a picture or a texture to lay on the shape (it is copied beside the object)", "Выберите картинку или текстуру для формы (она копируется к объекту)")).clicked() {
             actions.push(Action::Shape(ShapeAction::PickTexture));
         }
-        if sh.texture.is_some() && icons::small(ui, Icon::Close, tr("No texture: red, green and blue stripes that show how a texture would run", "Без текстуры: красные, зелёные и синие полосы показывают, как ляжет текстура")).clicked() {
+        if sh.texture.is_some() && icons::small(ui, Icon::Close, tr("No texture: the UV grid, whose named cells show how a texture would lie", "Без текстуры: UV-сетка, по подписанным клеткам видно, как ляжет текстура")).clicked() {
             sh.texture = None;
             sh.alpha = 0;
         }
     });
+    if sh.texture.is_none() {
+        ui.horizontal(|ui| {
+            ui.label(dim(tr("Grid size", "Размер сетки")));
+            size_combo(ui, "shape grid size", &mut sh.grid, tr("The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048", "Картинка UV-сетки, пикселей по стороне: клетки от A1 до H8, с 2048 от A1 до P16"));
+        });
+    }
     egui::Grid::new("shape uv").num_columns(2).spacing([6.0, 4.0]).show(ui, |ui| {
         ui.label(dim(tr("Scale U, V (m)", "Масштаб U, V (м)")));
         ui.horizontal(|ui| {
@@ -170,6 +181,41 @@ fn texture_ui(ui: &mut egui::Ui, sh: &mut CustomShape, actions: &mut Vec<Action>
         }
         ui.checkbox(&mut sh.surface, tr("Part of the road", "Часть дороги")).on_hover_text(tr("A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)", "Поверхность, как плита перекрёстка ([surface]): автобусы едут по ней, и она рисуется поверх дороги, а не мерцает с ней. Выключите для стоящей формы (стена, знак)"));
         ui.checkbox(&mut sh.two_sided, tr("Two-sided", "Двусторонняя")).on_hover_text(tr("Seen from below as well (OMSI draws only the front of a face)", "Видна и снизу (OMSI рисует только лицевую сторону грани)"));
+    });
+}
+
+/// A power-of-two size picked from `uv_grid::SIZES`.
+fn size_combo(ui: &mut egui::Ui, id: &str, v: &mut u32, hint: &str) {
+    egui::ComboBox::from_id_salt(id)
+        .selected_text(format!("{} px", crate::uv_grid::size_of(*v)))
+        .show_ui(ui, |ui| {
+            for s in crate::uv_grid::SIZES {
+                ui.selectable_value(v, s, format!("{s} px"));
+            }
+        })
+        .response
+        .on_hover_text(hint);
+}
+
+/// Blender's Export UV Layout: the shape's triangles drawn where they lie on the texture, to
+/// paint a texture over; and the grid itself.
+fn export_ui(ui: &mut egui::Ui, s: &mut Session, actions: &mut Vec<Action>) {
+    heading(ui, Icon::UploadFile, tr("UV layout", "Развёртка UV"));
+    ui.horizontal_wrapped(|ui| {
+        size_combo(ui, "shape layout size", &mut s.export_size, tr("The size of the pictures exported, pixels a side", "Размер экспортируемых картинок, пикселей по стороне"));
+        ui.checkbox(&mut s.export_over, tr("Over the grid", "Поверх сетки")).on_hover_text(tr("The layout drawn over the UV grid, else on a clear ground", "Развёртка поверх UV-сетки, иначе на прозрачном фоне"));
+    });
+    ui.horizontal_wrapped(|ui| {
+        if ui
+            .button(icons::labelled(Icon::UploadFile, tr("Export UV layout…", "Экспорт развёртки UV…")))
+            .on_hover_text(tr("The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)", "Треугольники формы там, где они лежат на текстуре, в PNG или SVG: нарисуйте по ним текстуру в любом редакторе и назначьте её обратно кнопкой «Выбрать…» (сначала «Уложить один раз», чтобы форма покрыла картинку один раз)"))
+            .clicked()
+        {
+            actions.push(Action::Shape(ShapeAction::ExportLayout));
+        }
+        if ui.button(icons::labelled(Icon::Image, tr("Export UV grid…", "Экспорт UV-сетки…"))).on_hover_text(tr("The UV grid itself as a PNG picture", "Сама UV-сетка картинкой PNG")).clicked() {
+            actions.push(Action::Shape(ShapeAction::ExportGrid));
+        }
     });
 }
 

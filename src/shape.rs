@@ -16,9 +16,11 @@ use openmapper_mesh::{Material, Mesh, Model, Part};
 use serde::{Deserialize, Serialize};
 use spade::{ConstrainedDelaunayTriangulation, Point2, Triangulation};
 
-/// The texture a shape without one of its own shows: red, green and blue stripes along U, a
-/// grid and steps of brightness along V.
-pub const UV_CHECK: &str = "uvcheck.bmp";
+/// The texture a shape without one of its own shows: the UV test grid (`uv_grid`) of that
+/// many pixels a side.
+pub fn grid_name(size: u32) -> String {
+    format!("uvgrid_{}.png", crate::uv_grid::size_of(size))
+}
 
 /// The name of the part a shape's mesh is written as.
 pub const PART: &str = "Shape";
@@ -142,8 +144,10 @@ pub struct CustomShape {
     pub rings: Vec<Vec<Vec3>>,
     /// Vertices inside it, for a relief.
     pub inner: Vec<Vec3>,
-    /// Its picture, a file in the object's `texture` folder; None: the UV check.
+    /// Its picture, a file in the object's `texture` folder; None: the UV test grid.
     pub texture: Option<String>,
+    /// The UV test grid's size (pixels a side), while it has no picture of its own.
+    pub grid: u32,
     /// The picture's transparency, as OMSI's `[matl_alpha]` (0 none, 1 cut out, 2 blended).
     pub alpha: u8,
     pub uv: UvMap,
@@ -171,7 +175,7 @@ const SAME: f64 = 1e-3;
 impl CustomShape {
     /// A shape of this outline (in either direction), nothing cut out of it.
     pub fn outline(pts: Vec<Vec3>) -> CustomShape {
-        CustomShape { rings: vec![pts], inner: Vec::new(), texture: None, alpha: 0, uv: UvMap::default(), fit: Fit::default(), two_sided: false, surface: true }
+        CustomShape { rings: vec![pts], inner: Vec::new(), texture: None, grid: 512, alpha: 0, uv: UvMap::default(), fit: Fit::default(), two_sided: false, surface: true }
     }
 
     pub fn vertex(&self, v: Vid) -> Option<Vec3> {
@@ -204,7 +208,7 @@ impl CustomShape {
 
     /// The material its mesh is drawn with.
     pub fn material(&self) -> Material {
-        Material { name: "Shape".into(), color: [1.0, 1.0, 1.0, 1.0], texture: Some(self.texture.clone().unwrap_or_else(|| UV_CHECK.to_string())), alpha: self.alpha, specular: [0.0; 3], ..Default::default() }
+        Material { name: "Shape".into(), color: [1.0, 1.0, 1.0, 1.0], texture: Some(self.texture.clone().unwrap_or_else(|| grid_name(self.grid))), alpha: self.alpha, specular: [0.0; 3], ..Default::default() }
     }
 
     /// Whether a point (seen from above) is inside the shape: in its outline and in none of
@@ -287,6 +291,12 @@ impl CustomShape {
     /// The texture's plain coordinates (metres) of a point: seen from above, north up.
     pub fn raw_uv(p: Vec3) -> Vec2 {
         Vec2::new(p.x, -p.y)
+    }
+
+    /// Its triangles where they lie on the texture (texture coordinates), as the UV layout is
+    /// drawn: the same coordinates its mesh has, cut finer or not.
+    pub fn layout_triangles(&self) -> Vec<[Vec2; 3]> {
+        self.triangles().iter().map(|t| t.map(|v| self.uv.apply(CustomShape::raw_uv(self.vertex(v).unwrap_or_default())))).collect()
     }
 
     pub fn raw_uvs(&self) -> Vec<Vec2> {
@@ -455,29 +465,6 @@ pub fn with_surface(extra: &str, on: bool) -> String {
         out.insert_str(0, "[surface]\n\n");
     }
     out
-}
-
-/// The UV check picture: red, green and blue stripes along U, steps of brightness along V, a
-/// grid of eighths and a white corner at (0, 0), so that the way the texture runs shows.
-pub fn uv_check(size: u32) -> image::RgbaImage {
-    let size = size.max(16);
-    let bands = [[226u8, 52, 52], [48, 186, 72], [52, 96, 230]];
-    image::RgbaImage::from_fn(size, size, |x, y| {
-        let band = bands[((x * 3) / size).min(2) as usize];
-        // (V in four steps, lighter towards 1)
-        let step = (y * 4) / size;
-        let k = [0.62, 0.76, 0.88, 1.0][step.min(3) as usize];
-        let cell = size / 8;
-        let line = x % cell == 0 || y % cell == 0;
-        let corner = x < size / 10 && y < size / 10;
-        if corner {
-            image::Rgba([255, 255, 255, 255])
-        } else if line {
-            image::Rgba([24, 24, 28, 255])
-        } else {
-            image::Rgba([(band[0] as f32 * k) as u8, (band[1] as f32 * k) as u8, (band[2] as f32 * k) as u8, 255])
-        }
-    })
 }
 
 #[cfg(test)]
@@ -683,7 +670,7 @@ mod tests {
         let old: CustomShape = serde_json::from_str(r#"{"rings":[[[0,0,0],[1,0,0],[0,1,0]]]}"#).unwrap();
         assert_eq!(old.fit, Fit::default());
         assert!(old.surface);
-        assert_eq!(old.material().texture.as_deref(), Some(UV_CHECK));
+        assert_eq!(old.material().texture.as_deref(), Some("uvgrid_512.png"));
     }
 
     #[test]
@@ -693,16 +680,5 @@ mod tests {
         assert_eq!(with_surface(&on, true).matches("[surface]").count(), 1);
         let off = with_surface(&on, false);
         assert!(!off.contains("[surface]") && off.contains("[onlyeditor]"));
-    }
-
-    #[test]
-    fn the_uv_check_shows_three_stripes() {
-        let img = uv_check(96);
-        let px = |x: u32| img.get_pixel(x, 62).0;
-        let (r, g, b) = (px(17), px(49), px(81));
-        assert!(r[0] > r[1] && r[0] > r[2]);
-        assert!(g[1] > g[0] && g[1] > g[2]);
-        assert!(b[2] > b[0] && b[2] > b[1]);
-        assert_eq!(img.get_pixel(1, 1).0, [255, 255, 255, 255]);
     }
 }

@@ -21,7 +21,7 @@ use crate::editable::{self, Source};
 use crate::gizmo::{self, View};
 use crate::install::Roots;
 use crate::render::{FrameExtras, OverlayPoint};
-use crate::shape::{CustomShape, Vid, UV_CHECK};
+use crate::shape::{CustomShape, Vid};
 use crate::shape_fit::Cover;
 
 /// What is under the cursor in the vertex mode.
@@ -77,6 +77,9 @@ pub struct Session {
     drag_base: Option<CustomShape>,
     /// A number of the panel is being dragged: its changes are one step of undo.
     pub panel_drag: bool,
+    /// The UV layout's export: its size (pixels a side), and whether it is drawn over the grid.
+    pub export_size: u32,
+    pub export_over: bool,
     /// The object's `texture` folder.
     pub tex_dir: std::path::PathBuf,
 }
@@ -110,6 +113,8 @@ impl Session {
             redo: Vec::new(),
             drag_base: None,
             panel_drag: false,
+            export_size: 1024,
+            export_over: true,
             tex_dir,
         }
     }
@@ -206,7 +211,7 @@ impl Session {
             return Ok(false);
         }
         if self.shape().texture.is_none() {
-            write_uv_check(&self.tex_dir)?;
+            write_uv_grid(&self.tex_dir, self.shape().grid)?;
         }
         editable::save(roots, &self.rel, &self.src)?;
         self.dirty = false;
@@ -610,24 +615,22 @@ fn seg_dist(a: Vec3, b: Vec3, p: Vec3) -> f32 {
     (a + d * t - p).length()
 }
 
-/// The UV check's colour at a texture coordinate (for the mesh drawn in the view): its stripe,
-/// lighter along V.
+/// The UV grid's colour at a texture coordinate (for the mesh drawn in the view): its cell's.
 fn check_color(uv: glam::Vec2) -> [f32; 3] {
-    let u = uv.x.rem_euclid(1.0);
-    let v = uv.y.rem_euclid(1.0);
-    let band = [[0.89, 0.2, 0.2], [0.19, 0.73, 0.28], [0.2, 0.38, 0.9]][((u * 3.0) as usize).min(2)];
-    let k = [0.62, 0.76, 0.88, 1.0][((v * 4.0) as usize).min(3)];
-    [band[0] * k, band[1] * k, band[2] * k]
+    let cells = 8;
+    let at = |t: f32| ((t.rem_euclid(1.0) * cells as f32) as u32).min(cells - 1);
+    crate::uv_grid::cell_color(at(uv.x), at(uv.y), cells).map(|c| c as f32 / 255.0)
 }
 
-/// The UV check picture written into a `texture` folder, unless it is there.
-pub fn write_uv_check(dir: &std::path::Path) -> anyhow::Result<()> {
-    let path = dir.join(UV_CHECK);
+/// The UV test grid written into a `texture` folder at that size, unless it is there.
+pub fn write_uv_grid(dir: &std::path::Path, size: u32) -> anyhow::Result<()> {
+    let path = dir.join(crate::shape::grid_name(size));
     if path.is_file() {
         return Ok(());
     }
     std::fs::create_dir_all(dir)?;
-    crate::app::mesh::save_picture(&crate::shape::uv_check(128), &path)
+    crate::uv_grid::grid(size).save(&path)?;
+    Ok(())
 }
 
 /// A small square facing the eye.
@@ -807,8 +810,8 @@ mod tests {
         assert!(sco.contains("[surface]"), "it lies on the road as part of it");
         assert!(obj.join("model").join("Shape_Shape.x").is_file());
         let x = std::fs::read_to_string(obj.join("model").join("Shape_Shape.x")).unwrap();
-        assert!(x.contains(UV_CHECK), "the mesh names its texture");
-        assert!(obj.join("texture").join(UV_CHECK).is_file());
+        assert!(x.contains("uvgrid_512.png"), "the mesh names its texture");
+        assert!(obj.join("texture").join("uvgrid_512.png").is_file());
         // (and comes back as a shape)
         let back = Session::open(&roots, rel, Sel::Object((0, 0), 1)).expect("a shape again");
         assert_eq!(back.shape(), s.shape());
