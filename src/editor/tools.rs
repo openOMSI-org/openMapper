@@ -162,7 +162,6 @@ impl Editor {
         let clockwise = self.ring_clockwise(assets, &rel);
         let segs = crate::roundabout::ring(centre.truncate(), r, clockwise);
         let Some(doc) = self.doc.as_ref() else { return };
-        let z = doc.ground(segs[0].start);
         // (the roads one sees that come into the circle: they are cut back to it)
         let mut inside: Vec<(TileKey, i64)> = Vec::new();
         for (k, t) in &doc.tiles {
@@ -178,6 +177,8 @@ impl Editor {
                 }
             }
         }
+        // (level, at the height the roads meet it)
+        let z = crate::roundabout::ring_height(&crate::roundabout::heights_at(doc, &inside, centre.truncate(), r), doc.ground(centre.truncate()));
         let Some(made) = self.build_road(assets, &rel, &segs, z, z, Anchor::default(), None, half) else { return };
         let Some(doc) = self.doc.as_mut() else { return };
         // the ring closes on itself
@@ -189,12 +190,14 @@ impl Editor {
             s.next_id = first.1;
         }
         // (cut a metre inside the ring's centre line, so each road still crosses it there)
-        crate::roundabout::clear_inside(doc, &inside, centre.truncate(), r - 1.0);
+        let (_, cut) = crate::roundabout::clear_inside(doc, &inside, centre.truncate(), r - 1.0);
         // openMapper's junctions inside go with the roads they joined
         crate::roundabout::remove_junctions_inside(doc, centre.truncate(), r - 1.0);
         for k in made.iter().map(|m| m.0).collect::<Vec<_>>() {
             doc.tiles.get_mut(&k).map(|t| t.touch_content());
         }
+        // the roads brought in square to the ring, at its height
+        self.ring_entries(assets, centre.truncate(), r, z, half, &made, &cut);
         let n = if self.auto_junctions { self.make_junctions(assets, &made, half, None, None) } else { 0 };
         self.history.commit();
         self.toast(format!("{} {n}", tr("Roundabout built; roads joined to it:", "Кольцо построено; дорог присоединено:")));
