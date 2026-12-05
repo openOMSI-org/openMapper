@@ -4435,3 +4435,73 @@ stop line at	garisan henti pada
 moved by	dialih sebanyak
 Show the whole junction (F)	Tunjuk seluruh simpang (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Seret (atau seret kanan): putar pandangan, seret tengah: anjak, roda: zum
+Give the junction a name first	Namakan simpang dahulu
+T junction on a main road	Simpang T di jalan utama
+The road running through goes first; the side road gives way	Jalan yang lurus melaluinya jalan dahulu; jalan sisi memberi laluan
+Crossroads with traffic lights	Simpang empat dengan lampu isyarat
+Turn lanes on every arm and lights in two stages, opposite arms together	Lorong belok pada setiap lengan dan lampu dalam dua fasa, lengan bertentangan serentak
+not saved	belum disimpan
+No junction saved yet	Belum ada simpang disimpan
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Buka simpang yang disimpan sebelum ini untuk mengubahnya (semua salinan pada peta turut berubah), atau ambil satu daripada jalan pada peta
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Simpan simpang sebagai satu objek tersendiri dalam folder kandungan (Ctrl+S): permukaannya, laluan setiap lorong dan laluan pejalan kaki, lampunya dan titik tempat jalan bercantum dengannya. Ia muncul dalam katalog objek dan diletakkan seperti objek lain, sebanyak mana kali yang anda mahu; disimpan semula, semua salinan berubah
+Save it under another name: a junction of its own	Simpan dengan nama lain: simpang tersendiri
+Place on the map	Letak pada peta
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Simpan, kemudian letak salinan dengan alat Objek: setiap satu melekat pada hujung jalan berdekatan dan berpusing untuk menyambungnya
+Click on the map to place the junction: it clicks onto the road ends near it	Klik pada peta untuk meletakkan simpang: ia melekat pada hujung jalan berdekatan
+Build into the roads	Bina ke dalam jalan
+One junction made for one place: the roads there are cut back or carried on to it	Satu simpang dibuat untuk satu tempat: jalan di situ dipotong atau dipanjangkan hingga ke simpang
+Instead of a saved object: build this junction into the roads at one place on the map	Ganti objek tersimpan: bina simpang ini ke dalam jalan di satu tempat pada peta
+Junction saved	Simpang disimpan
+Save the junction	Simpan simpang
+Its name (the object's file is named after it):	Namanya (fail objek dinamakan mengikutnya):
+Letters, digits, spaces; it shows in the objects' catalogue	Huruf, digit, ruang; ia muncul dalam katalog objek
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Simpang bernama ini sudah disimpan: menyimpan akan menggantikannya dan semua salinannya pada peta
+Save it under this name	Simpan dengan nama ini
+Do not save	Jangan simpan
+Could not read the junction	Tidak dapat membaca simpang
+Change this junction (every copy)…	Ubah simpang ini (semua salinan)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Membuka simpang tersimpan dalam editor simpang: disimpan semula, semua salinannya pada peta berubah
+name it to save it	namakan untuk menyimpan
+The name it is saved under and shows by in the objects' catalogue	Nama simpanannya dan paparannya dalam katalog objek
+Surfaces and kerbs	Permukaan dan kerb
+Roadway	Jalan raya
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Gambar jalan raya: mana-mana fail tekstur (disalin di sebelah simpang apabila disimpan); tiada: asfalt simpang editor
+Kerbs lowered at crossings	Kerb direndahkan pada lintasan
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Di tempat lintasan pejalan kaki bertemu laluan pejalan kaki, kerb turun hampir sama aras dengan jalan, dengan tanjakan di kedua-dua sisi, untuk kereta sorong dan kerusi roda
+Trams turn too	Trem turut membelok
+Tram tracks run from every arm with track into every other; off: only straight on	Trek trem bermula dari setiap lengan bertrek ke setiap lengan bertrek yang lain; mati: lurus sahaja
+as given	lalai
+Back to the picture given	Kembali ke gambar lalai
+Who goes first	Siapa jalan dahulu
+Nobody	Tiada
+No signs or lights: ways that cross block each other, who comes first goes first	Tiada papan tanda atau lampu: laluan yang bersilang saling menghalang, siapa tiba dahulu jalan dahulu
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Lengan yang ditandakan di bawah ialah jalan utama: lalu lintasnya jalan dahulu, yang lain memberi laluan; yang membelok memotong memberi laluan kepada yang terus
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Satu lampu untuk lorong masuk setiap lengan, hijau pada fasa di bawah; yang membelok memotong memberi laluan kepada yang terus. Kepala isyarat yang diletakkan berhampiran simpang mengambil isyarat daripadanya
+Main road:	Jalan utama:
+This arm is part of the main road	Lengan ini sebahagian daripada jalan utama
+Tick the arms of the main road	Tandakan lengan jalan utama
+Stage	Fasa
+This arm's lanes in have green in this stage	Lorong masuk lengan ini hijau pada fasa ini
+How long its green lasts	Berapa lama hijaunya
+Remove this stage	Buang fasa ini
+Another stage at the end of the cycle	Satu lagi fasa di hujung kitaran
+Opposite arms together	Lengan bertentangan serentak
+Back to the program given: arms facing each other green together, every other arm alone	Kembali ke program lalai: lengan yang saling berhadapan hijau serentak, setiap lengan lain bersendirian
+How long the yellow shows after green	Berapa lama kuning menyala selepas hijau
+Red all round	Merah semua
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Antara fasa, merah untuk semua supaya simpang kosong (saat terakhir: merah dan kuning untuk fasa seterusnya)
+An arm has green in no stage: its traffic never goes	Ada lengan tidak hijau pada mana-mana fasa: lalu lintasnya tidak pernah jalan
+Climbs	Cerun
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Berapa curam lengan mendaki ke luar dari tengah (− menurun): lengan pada ketinggian berbeza. Hujungnya, tempat jalan bercantum, setinggi itu
+A lane for all traffic	Lorong untuk semua lalu lintas
+Buses	Bas
+A bus lane: its surface red by the stop line	Lorong bas: permukaannya merah pada garisan henti
+Bicycles	Basikal
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Lorong basikal: permukaannya hijau; tiada laluan kereta di sepanjangnya (OMSI tiada penunggang basikal)
+How high the kerb round this corner stands over the road; 0: level	Setinggi mana kerb di sudut ini di atas jalan; 0: sama aras
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Sekeping permukaan lain di atas jalan: batu bulat, kotak berwarna, tapak trek trem
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Gambar permukaan atasnya: mana-mana fail tekstur (disalin di sebelah simpang apabila disimpan); tiada: seperti laluan pejalan kaki
+main road	jalan utama
+give way	beri laluan
+never green	tiada hijau
+green in stage	hijau pada fasa

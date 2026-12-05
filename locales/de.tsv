@@ -4433,3 +4433,73 @@ stop line at	Haltelinie bei
 moved by	verschoben um
 Show the whole junction (F)	Ganze Kreuzung zeigen (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Ziehen (oder rechts ziehen): Ansicht drehen, mittlere Taste: verschieben, Rad: zoomen
+Give the junction a name first	Gib der Kreuzung zuerst einen Namen
+T junction on a main road	T-Kreuzung auf einer Hauptstraße
+The road running through goes first; the side road gives way	Die durchgehende Straße fährt zuerst; die Nebenstraße gibt Vorfahrt
+Crossroads with traffic lights	Kreuzung mit Ampeln
+Turn lanes on every arm and lights in two stages, opposite arms together	Abbiegespuren an jeder Zufahrt und Ampeln in zwei Phasen, gegenüberliegende Zufahrten zusammen
+not saved	nicht gespeichert
+No junction saved yet	Noch keine Kreuzung gespeichert
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Eine früher gespeicherte Kreuzung öffnen, um sie zu ändern (alle Kopien auf den Karten ändern sich mit), oder eine von den Straßen auf der Karte übernehmen
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Die Kreuzung als ein eigenes Objekt im Inhaltsordner speichern (Strg+S): ihre Oberflächen, die Pfade jeder Spur und jedes Gehwegs, ihre Ampeln und die Punkte, an denen Straßen anschließen. Sie erscheint im Objektkatalog und wird wie jedes Objekt gesetzt, beliebig oft; erneut gespeichert, ändern sich alle Kopien
+Save it under another name: a junction of its own	Unter anderem Namen speichern: eine eigene Kreuzung
+Place on the map	Auf die Karte setzen
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Speichern, dann Kopien mit dem Objekt-Werkzeug setzen: Jede rastet an den Straßenenden in der Nähe ein und dreht sich zu ihnen
+Click on the map to place the junction: it clicks onto the road ends near it	Klicke auf die Karte, um die Kreuzung zu setzen: Sie rastet an den Straßenenden in der Nähe ein
+Build into the roads	In die Straßen einbauen
+One junction made for one place: the roads there are cut back or carried on to it	Eine Kreuzung für genau einen Ort: Die Straßen dort werden gekürzt oder bis zu ihr verlängert
+Instead of a saved object: build this junction into the roads at one place on the map	Statt eines gespeicherten Objekts: diese Kreuzung an einem Ort der Karte in die Straßen einbauen
+Junction saved	Kreuzung gespeichert
+Save the junction	Kreuzung speichern
+Its name (the object's file is named after it):	Ihr Name (nach ihm wird die Objektdatei benannt):
+Letters, digits, spaces; it shows in the objects' catalogue	Buchstaben, Ziffern, Leerzeichen; so heißt sie im Objektkatalog
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Eine Kreuzung mit diesem Namen ist schon gespeichert: Speichern ersetzt sie und alle ihre Kopien auf den Karten
+Save it under this name	Unter diesem Namen speichern
+Do not save	Nicht speichern
+Could not read the junction	Die Kreuzung konnte nicht gelesen werden
+Change this junction (every copy)…	Diese Kreuzung ändern (alle Kopien)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Öffnet die gespeicherte Kreuzung im Kreuzungseditor: erneut gespeichert, ändern sich alle ihre Kopien auf den Karten
+name it to save it	zum Speichern benennen
+The name it is saved under and shows by in the objects' catalogue	Der Name, unter dem sie gespeichert wird und im Objektkatalog erscheint
+Surfaces and kerbs	Oberflächen und Bordsteine
+Roadway	Fahrbahn
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Textur der Fahrbahn: eine beliebige Texturdatei (wird beim Speichern neben die Kreuzung kopiert); keine: der Kreuzungsasphalt des Editors
+Kerbs lowered at crossings	Bordsteine an Übergängen abgesenkt
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Wo ein Fußgängerüberweg auf den Gehweg trifft, senkt sich der Bordstein fast auf Fahrbahnhöhe, mit einer Rampe auf jeder Seite, für Kinderwagen und Rollstühle
+Trams turn too	Straßenbahnen biegen auch ab
+Tram tracks run from every arm with track into every other; off: only straight on	Gleise führen von jeder Zufahrt mit Gleis in jede andere; aus: nur geradeaus
+as given	Standard
+Back to the picture given	Zurück zur Standardtextur
+Who goes first	Wer zuerst fährt
+Nobody	Niemand
+No signs or lights: ways that cross block each other, who comes first goes first	Keine Schilder oder Ampeln: sich kreuzende Fahrwege blockieren einander, wer zuerst kommt, fährt zuerst
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Die unten markierten Zufahrten sind die Hauptstraße: ihr Verkehr fährt zuerst, die anderen geben Vorfahrt; wer über die Gegenspur abbiegt, gibt dem Geradeausverkehr Vorfahrt
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Eine Ampel für die einfahrenden Spuren jeder Zufahrt, grün in den Phasen unten; wer über die Gegenspur abbiegt, gibt dem Geradeausverkehr Vorfahrt. Signalgeber in der Nähe der Kreuzung übernehmen ihr Signal von ihr
+Main road:	Hauptstraße:
+This arm is part of the main road	Diese Zufahrt gehört zur Hauptstraße
+Tick the arms of the main road	Markiere die Zufahrten der Hauptstraße
+Stage	Phase
+This arm's lanes in have green in this stage	Die einfahrenden Spuren dieser Zufahrt haben in dieser Phase Grün
+How long its green lasts	Wie lange ihr Grün dauert
+Remove this stage	Diese Phase entfernen
+Another stage at the end of the cycle	Noch eine Phase am Ende des Zyklus
+Opposite arms together	Gegenüberliegende zusammen
+Back to the program given: arms facing each other green together, every other arm alone	Zurück zum Standardprogramm: gegenüberliegende Zufahrten zusammen grün, jede andere allein
+How long the yellow shows after green	Wie lange Gelb nach Grün leuchtet
+Red all round	Alle Rot
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Zwischen den Phasen Rot für alle, damit die Kreuzung geräumt wird (in der letzten Sekunde Rot-Gelb für die nächsten)
+An arm has green in no stage: its traffic never goes	Eine Zufahrt hat in keiner Phase Grün: ihr Verkehr fährt nie
+Climbs	Steigung
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Wie die Zufahrt vom Zentrum nach außen ansteigt (− fällt): Zufahrten auf unterschiedlicher Höhe. Ihr Ende, wo die Straße anschließt, liegt um so viel höher
+A lane for all traffic	Eine Spur für den gesamten Verkehr
+Buses	Busse
+A bus lane: its surface red by the stop line	Eine Busspur: ihre Oberfläche an der Haltelinie rot
+Bicycles	Fahrräder
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Ein Radfahrstreifen: seine Oberfläche grün; kein Fahrweg für Autos führt darüber (OMSI hat keine Radfahrer)
+How high the kerb round this corner stands over the road; 0: level	Wie hoch der Bordstein um diese Ecke über der Fahrbahn steht; 0: bündig
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Eine Fläche mit anderer Oberfläche auf der Straße: Kopfsteinpflaster, eine farbige Fläche, das Gleisbett einer Straßenbahn
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Textur ihrer Oberseite: eine beliebige Texturdatei (wird beim Speichern neben die Kreuzung kopiert); keine: die der Gehwege
+main road	Hauptstraße
+give way	Vorfahrt gewähren
+never green	nie grün
+green in stage	grün in Phase

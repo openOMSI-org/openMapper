@@ -4431,3 +4431,73 @@ stop line at	停止线位置
 moved by	移动量
 Show the whole junction (F)	显示整个路口 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	拖动（或右键拖动）：旋转视角，中键拖动：平移，滚轮：缩放
+Give the junction a name first	请先给路口命名
+T junction on a main road	主路上的T形路口
+The road running through goes first; the side road gives way	直行的道路优先通行，支路让行
+Crossroads with traffic lights	带红绿灯的十字路口
+Turn lanes on every arm and lights in two stages, opposite arms together	每个入口都有转弯车道，红绿灯分两个相位，相对入口同时放行
+not saved	未保存
+No junction saved yet	还没有已保存的路口
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	打开之前保存的路口进行修改（地图上的所有副本会随之改变），或从地图上的道路中提取
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	将路口作为单个物体保存到内容文件夹 (Ctrl+S)：包括表面、每条车道和人行道的路径、红绿灯以及道路接入的点。它会出现在物体目录中，可像其他物体一样放置任意多次；再次保存时所有副本都会改变
+Save it under another name: a junction of its own	另存为其他名称：独立的路口
+Place on the map	放置到地图上
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	保存后用“物体”工具放置副本：每个副本会吸附到附近的道路端点并转向对齐
+Click on the map to place the junction: it clicks onto the road ends near it	点击地图放置路口：它会吸附到附近的道路端点
+Build into the roads	嵌入道路
+One junction made for one place: the roads there are cut back or carried on to it	仅用于一处的路口：该处的道路会被截短或延伸到路口
+Instead of a saved object: build this junction into the roads at one place on the map	代替已保存的物体：将路口嵌入地图上某一处的道路
+Junction saved	路口已保存
+Save the junction	保存路口
+Its name (the object's file is named after it):	名称（物体文件以此命名）：
+Letters, digits, spaces; it shows in the objects' catalogue	字母、数字、空格；它会以此名称显示在物体目录中
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	已存在同名路口：保存将替换它及其在地图上的所有副本
+Save it under this name	以此名称保存
+Do not save	不保存
+Could not read the junction	无法读取路口
+Change this junction (every copy)…	修改此路口（所有副本）…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	在路口编辑器中打开已保存的路口：再次保存后，它在地图上的所有副本都会改变
+name it to save it	命名后才能保存
+The name it is saved under and shows by in the objects' catalogue	保存时使用的名称，也是它在物体目录中显示的名称
+Surfaces and kerbs	表面与路缘
+Roadway	路面
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	路面贴图：任意纹理文件（保存时会复制到路口旁）；无：编辑器的路口沥青
+Kerbs lowered at crossings	人行横道处降低路缘
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	人行横道与人行道相接处，路缘降到几乎与路面齐平，两侧带坡道，方便婴儿车和轮椅
+Trams turn too	有轨电车也转弯
+Tram tracks run from every arm with track into every other; off: only straight on	有轨电车轨道从每个有轨道的入口通向其他所有入口；关：仅直行
+as given	默认
+Back to the picture given	恢复默认纹理
+Who goes first	谁先行
+Nobody	无
+No signs or lights: ways that cross block each other, who comes first goes first	无标志和红绿灯：交叉的路径互相阻挡，先到者先行
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	下方勾选的入口为主路：其车流优先，其他让行；穿越对向车流转弯的车辆让行直行车辆
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	每个入口的进入车道各有一个红绿灯，在下方相位中为绿灯；穿越对向车流转弯的车辆让行直行车辆。附近放置的信号灯头从它获取信号
+Main road:	主路：
+This arm is part of the main road	此入口属于主路
+Tick the arms of the main road	请勾选主路的入口
+Stage	相位
+This arm's lanes in have green in this stage	此入口的进入车道在此相位为绿灯
+How long its green lasts	绿灯持续时间
+Remove this stage	移除此相位
+Another stage at the end of the cycle	在周期末尾再加一个相位
+Opposite arms together	相对同行
+Back to the program given: arms facing each other green together, every other arm alone	恢复默认方案：相对的入口同时绿灯，其余入口单独放行
+How long the yellow shows after green	绿灯后黄灯亮多久
+Red all round	全红
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	相位之间所有方向红灯，让路口清空（最后一秒：下一相位红灯加黄灯）
+An arm has green in no stage: its traffic never goes	有入口在任何相位都没有绿灯：其车流永远无法通行
+Climbs	坡度
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	入口从中心向外爬升的幅度（−为下降）：入口高度不同。道路接入的端点会相应抬高
+A lane for all traffic	供所有车辆使用的车道
+Buses	巴士
+A bus lane: its surface red by the stop line	巴士车道：停止线附近路面涂成红色
+Bicycles	自行车
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	自行车道：路面涂成绿色；没有汽车路径经过（OMSI中没有骑行者）
+How high the kerb round this corner stands over the road; 0: level	此转角周围的路缘高出路面的高度；0：齐平
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	铺在道路上的另一种表面：鹅卵石、彩色区域、有轨电车的轨道床
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	其顶面的贴图：任意纹理文件（保存时会复制到路口旁）；无：与人行道相同
+main road	主路
+give way	让行
+never green	无绿灯
+green in stage	相位绿灯

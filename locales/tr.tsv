@@ -4435,3 +4435,73 @@ stop line at	durma çizgisi yeri
 moved by	kayma miktarı
 Show the whole junction (F)	Tüm kavşağı göster (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Sürükle (veya sağ tuşla): görünümü döndür, orta tuşla: kaydır, tekerlek: yakınlaştır
+Give the junction a name first	Önce kavşağa bir ad verin
+T junction on a main road	Ana yolda T kavşağı
+The road running through goes first; the side road gives way	Geçen yol önce gider; yan yol yol verir
+Crossroads with traffic lights	Trafik ışıklı kavşak
+Turn lanes on every arm and lights in two stages, opposite arms together	Her kolda dönüş şeritleri ve iki evreli ışıklar, karşılıklı kollar birlikte
+not saved	kaydedilmedi
+No junction saved yet	Henüz kayıtlı kavşak yok
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Daha önce kaydedilmiş bir kavşağı değiştirmek için açın (haritalardaki tüm kopyaları onunla değişir) ya da haritadaki yollardan birini alın
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Kavşağı içerik klasörüne tek bir nesne olarak kaydedin (Ctrl+S): yüzeyleri, her şeridin ve kaldırımın güzergâhı, ışıkları ve yolların ona bağlandığı noktalar. Nesne kataloğunda görünür ve herhangi bir nesne gibi istediğiniz kadar yerleştirilir; yeniden kaydedilince tüm kopyalar değişir
+Save it under another name: a junction of its own	Başka adla kaydet: ayrı bir kavşak
+Place on the map	Haritaya yerleştir
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Kaydedin, sonra kopyaları Nesneler aracıyla yerleştirin: her biri yakındaki yol uçlarına oturur, onlara dönerek
+Click on the map to place the junction: it clicks onto the road ends near it	Kavşağı yerleştirmek için haritaya tıklayın: yakındaki yol uçlarına oturur
+Build into the roads	Yollara göm
+One junction made for one place: the roads there are cut back or carried on to it	Tek bir yer için yapılmış kavşak: oradaki yollar ona kadar kısaltılır veya uzatılır
+Instead of a saved object: build this junction into the roads at one place on the map	Kayıtlı nesne yerine: kavşağı haritada tek bir yerde yollara göm
+Junction saved	Kavşak kaydedildi
+Save the junction	Kavşağı kaydet
+Its name (the object's file is named after it):	Adı (nesnenin dosyası bununla adlandırılır):
+Letters, digits, spaces; it shows in the objects' catalogue	Harfler, rakamlar, boşluklar; nesne kataloğunda bu adla görünür
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Bu adda bir kavşak zaten kayıtlı: kaydetmek onu ve haritalardaki tüm kopyalarını değiştirir
+Save it under this name	Bu adla kaydet
+Do not save	Kaydetme
+Could not read the junction	Kavşak okunamadı
+Change this junction (every copy)…	Bu kavşağı değiştir (tüm kopyalar)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Kayıtlı kavşağı kavşak düzenleyicide açar: yeniden kaydedilince haritalardaki tüm kopyaları değişir
+name it to save it	kaydetmek için ad verin
+The name it is saved under and shows by in the objects' catalogue	Kaydedildiği ve nesne kataloğunda göründüğü ad
+Surfaces and kerbs	Yüzeyler ve kaldırım kenarları
+Roadway	Yol gövdesi
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Yol gövdesinin resmi: herhangi bir doku dosyası (kaydedilirken kavşağın yanına kopyalanır); yok: düzenleyicinin kavşak asfaltı
+Kerbs lowered at crossings	Geçitlerde alçaltılmış kaldırım kenarları
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Yaya geçidinin kaldırımla buluştuğu yerde kaldırım kenarı yola neredeyse inene kadar alçalır, iki yanında rampa ile, bebek arabaları ve tekerlekli sandalyeler için
+Trams turn too	Tramvaylar da döner
+Tram tracks run from every arm with track into every other; off: only straight on	Tramvay yolları rayı olan her koldan diğer tümüne gider; kapalı: yalnızca düz
+as given	varsayılan
+Back to the picture given	Varsayılan resme dön
+Who goes first	Kim önce gider
+Nobody	Hiç kimse
+No signs or lights: ways that cross block each other, who comes first goes first	İşaret ve ışık yok: kesişen güzergâhlar birbirini engeller, kim önce gelirse o önce gider
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Aşağıda işaretlenen kollar ana yoldur: trafiği önce gider, diğerleri yol verir; karşıdan dönenler düz gidenlere yol verir
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Her kolun gelen şeritleri için ayrı bir ışık, aşağıdaki evrelerde yeşil; karşıdan dönenler düz gidenlere yol verir. Kavşağın yakınına konan sinyal başlıkları ışığını ondan alır
+Main road:	Ana yol:
+This arm is part of the main road	Bu kol ana yolun parçasıdır
+Tick the arms of the main road	Ana yolun kollarını işaretleyin
+Stage	Evre
+This arm's lanes in have green in this stage	Bu kolun gelen şeritleri bu evrede yeşil yanar
+How long its green lasts	Yeşilinin ne kadar sürdüğü
+Remove this stage	Bu evreyi kaldır
+Another stage at the end of the cycle	Döngünün sonuna bir evre daha
+Opposite arms together	Karşılıklı kollar birlikte
+Back to the program given: arms facing each other green together, every other arm alone	Varsayılan programa dön: karşı karşıya kollar birlikte yeşil, diğer her kol tek başına
+How long the yellow shows after green	Yeşilden sonra sarının ne kadar yandığı
+Red all round	Herkese kırmızı
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Evreler arasında kavşak boşalsın diye herkese kırmızı (son saniye: sonrakiler için kırmızı ve sarı)
+An arm has green in no stage: its traffic never goes	Bir kolun hiçbir evrede yeşili yok: trafiği hiç gitmez
+Climbs	Yokuş yukarı
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Kolun merkezden dışa doğru ne kadar yükseldiği (− alçalır): farklı yüksekliklerde kollar. Yolun bağlandığı ucu o kadar yüksektir
+A lane for all traffic	Tüm trafik için şerit
+Buses	Otobüsler
+A bus lane: its surface red by the stop line	Otobüs şeridi: yüzeyi durma çizgisinde kırmızı
+Bicycles	Bisikletler
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Bisiklet şeridi: yüzeyi yeşil; arabaların güzergâhı boyunca gitmez (OMSI'de bisikletli yok)
+How high the kerb round this corner stands over the road; 0: level	Bu köşedeki kaldırım kenarının yoldan ne kadar yüksek durduğu; 0: aynı seviye
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Yolun üzerine serilmiş başka bir yüzey parçası: parke taşı, renkli bir alan, tramvay yol yatağı
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Üst yüzünün resmi: herhangi bir doku dosyası (kaydedilirken kavşağın yanına kopyalanır); yok: kaldırımlarınki
+main road	ana yol
+give way	yol verir
+never green	hiç yeşil yok
+green in stage	evrede yeşil

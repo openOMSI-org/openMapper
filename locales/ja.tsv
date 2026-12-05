@@ -4435,3 +4435,73 @@ stop line at	停止線位置
 moved by	移動量
 Show the whole junction (F)	交差点全体を表示 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	ドラッグ（または右ドラッグ）：視点を回転、中ボタンドラッグ：移動、ホイール：ズーム
+Give the junction a name first	先に交差点に名前を付けてください
+T junction on a main road	幹線道路のT字路
+The road running through goes first; the side road gives way	直進する道路が優先で、側道は譲る
+Crossroads with traffic lights	信号機付きの十字路
+Turn lanes on every arm and lights in two stages, opposite arms together	全アームに右左折レーン、信号機は2フェーズで対向アームが同時
+not saved	未保存
+No junction saved yet	保存済みの交差点はまだありません
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	保存済みの交差点を開いて変更する（マップ上のすべてのコピーも一緒に変わります）、またはマップ上の道路から取り込む
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	交差点を1つのオブジェクトとしてコンテンツフォルダに保存します（Ctrl+S）：表面、すべての車線と歩道の経路、信号機、道路が接続する点。オブジェクトのカタログに表示され、ほかのオブジェクトと同様に何度でも配置できます。再保存するとすべてのコピーが変わります
+Save it under another name: a junction of its own	別の名前で保存：独立した交差点
+Place on the map	マップに配置
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	保存してから「オブジェクト」ツールでコピーを配置：それぞれ近くの道路端に向きを合わせて吸着します
+Click on the map to place the junction: it clicks onto the road ends near it	マップをクリックして交差点を配置：近くの道路端に吸着します
+Build into the roads	道路に組み込む
+One junction made for one place: the roads there are cut back or carried on to it	1か所専用の交差点：そこの道路は切り詰められるか、交差点まで延長されます
+Instead of a saved object: build this junction into the roads at one place on the map	保存済みオブジェクトの代わりに：マップ上の1か所で交差点を道路に組み込みます
+Junction saved	交差点を保存しました
+Save the junction	交差点を保存
+Its name (the object's file is named after it):	名前（オブジェクトのファイル名になります）：
+Letters, digits, spaces; it shows in the objects' catalogue	文字、数字、スペース。オブジェクトのカタログにこの名前で表示されます
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	この名前の交差点はすでに保存されています。保存すると、それとマップ上のすべてのコピーが置き換わります
+Save it under this name	この名前で保存
+Do not save	保存しない
+Could not read the junction	交差点を読み込めませんでした
+Change this junction (every copy)…	この交差点を変更（すべてのコピー）…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	保存済みの交差点を交差点エディタで開きます。再保存すると、マップ上のすべてのコピーが変わります
+name it to save it	保存するには名前を付けてください
+The name it is saved under and shows by in the objects' catalogue	保存時の名前で、オブジェクトのカタログに表示されます
+Surfaces and kerbs	表面と縁石
+Roadway	車道
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	車道のテクスチャ：任意のファイル（保存時に交差点の隣へコピーされます）。なし：エディタの交差点用アスファルト
+Kerbs lowered at crossings	横断歩道部の縁石を下げる
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	横断歩道が歩道に接する所では、縁石が道路近くまで下がり、両側にスロープが付きます（ベビーカーや車椅子用）
+Trams turn too	路面電車も曲がる
+Tram tracks run from every arm with track into every other; off: only straight on	線路のある各アームから、ほかのすべてのアームへ線路が通ります。オフ：直進のみ
+as given	標準
+Back to the picture given	標準のテクスチャに戻す
+Who goes first	優先順位
+Nobody	なし
+No signs or lights: ways that cross block each other, who comes first goes first	標識も信号機もなし：交差する経路は互いに塞ぎ合い、先に来た方が先に進む
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	下でチェックしたアームが幹線道路：その交通が優先で、ほかは譲る。対向を横切って曲がる車は直進車に譲る
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	各アームの進入レーンごとに信号機、下のフェーズで青。対向を横切って曲がる車は直進車に譲る。近くに置いた信号灯器はここから信号を受け取ります
+Main road:	幹線：
+This arm is part of the main road	このアームは幹線道路の一部
+Tick the arms of the main road	幹線道路のアームをチェック
+Stage	フェーズ
+This arm's lanes in have green in this stage	このアームの進入レーンはこのフェーズで青
+How long its green lasts	青の長さ
+Remove this stage	このフェーズを削除
+Another stage at the end of the cycle	サイクルの最後にフェーズを追加
+Opposite arms together	対向同時
+Back to the program given: arms facing each other green together, every other arm alone	標準のプログラムに戻す：向かい合うアームは同時に青、ほかは1つずつ
+How long the yellow shows after green	青の後に黄を表示する時間
+Red all round	全方向赤
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	フェーズの間は全員赤にして交差点を空ける（最後の1秒は次のための赤と黄）
+An arm has green in no stage: its traffic never goes	どのフェーズでも青にならないアームがあります：その交通は進めません
+Climbs	勾配
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	アームが中心から外側へ上る量（−は下り）：高さの異なるアーム。道路が接続する端はその分高くなります
+A lane for all traffic	すべての交通用のレーン
+Buses	バス
+A bus lane: its surface red by the stop line	バスレーン：停止線の近くを赤く塗装
+Bicycles	自転車
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	自転車レーン：緑に塗装。車の経路は通らない（OMSIに自転車はありません）
+How high the kerb round this corner stands over the road; 0: level	この角の縁石が道路から立ち上がる高さ。0：同じ高さ
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	道路上に敷く別の表面の区画：石畳、色付きゾーン、トラムの軌道床
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	その上面のテクスチャ：任意のファイル（保存時に交差点の隣へコピーされます）。なし：歩道と同じ
+main road	幹線
+give way	譲る
+never green	青なし
+green in stage	フェーズで青

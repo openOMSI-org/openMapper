@@ -4435,3 +4435,73 @@ stop line at	linha de paragem em
 moved by	deslocado
 Show the whole junction (F)	Mostrar todo o cruzamento (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrastar (ou botão direito): girar a vista, botão do meio: deslocar, roda: zoom
+Give the junction a name first	Dê primeiro um nome ao cruzamento
+T junction on a main road	Cruzamento em T numa estrada principal
+The road running through goes first; the side road gives way	A estrada que segue em frente passa primeiro; a secundária cede a passagem
+Crossroads with traffic lights	Cruzamento com semáforos
+Turn lanes on every arm and lights in two stages, opposite arms together	Faixas de viragem em cada braço e semáforos em duas fases, braços opostos juntos
+not saved	não guardado
+No junction saved yet	Ainda não há cruzamentos guardados
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Abrir um cruzamento guardado antes, para o alterar (todas as cópias nos mapas mudam com ele), ou tirar um das estradas do mapa
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Guardar o cruzamento como um objeto próprio na pasta de conteúdo (Ctrl+S): as suas superfícies, o percurso de cada faixa e de cada passeio, os seus semáforos e os pontos em que as estradas se ligam a ele. Aparece no catálogo de objetos e é colocado como qualquer objeto, as vezes que quiser; guardado de novo, todas as cópias mudam
+Save it under another name: a junction of its own	Guardar com outro nome: um cruzamento próprio
+Place on the map	Colocar no mapa
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Guarde-o e depois coloque cópias com a ferramenta Objetos: cada uma encaixa nas pontas de estrada próximas, virada para elas
+Click on the map to place the junction: it clicks onto the road ends near it	Clique no mapa para colocar o cruzamento: encaixa nas pontas de estrada próximas
+Build into the roads	Incorporar nas estradas
+One junction made for one place: the roads there are cut back or carried on to it	Um cruzamento feito para um só local: as estradas aí são encurtadas ou prolongadas até ele
+Instead of a saved object: build this junction into the roads at one place on the map	Em vez de um objeto guardado: incorporar este cruzamento nas estradas num local do mapa
+Junction saved	Cruzamento guardado
+Save the junction	Guardar o cruzamento
+Its name (the object's file is named after it):	O seu nome (o ficheiro do objeto tem esse nome):
+Letters, digits, spaces; it shows in the objects' catalogue	Letras, algarismos, espaços; é como aparece no catálogo de objetos
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Já existe um cruzamento guardado com este nome: guardar substitui-o, com todas as suas cópias nos mapas
+Save it under this name	Guardar com este nome
+Do not save	Não guardar
+Could not read the junction	Não foi possível ler o cruzamento
+Change this junction (every copy)…	Alterar este cruzamento (todas as cópias)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Abre o cruzamento guardado no editor de cruzamentos: guardado de novo, todas as suas cópias nos mapas mudam
+name it to save it	dê-lhe um nome para guardar
+The name it is saved under and shows by in the objects' catalogue	O nome com que é guardado e aparece no catálogo de objetos
+Surfaces and kerbs	Superfícies e lancis
+Roadway	Faixa de rodagem
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Textura da faixa de rodagem: qualquer ficheiro de textura (copiado para junto do cruzamento ao guardar); nenhuma: o asfalto de cruzamentos do editor
+Kerbs lowered at crossings	Lancis rebaixados nas passadeiras
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Onde uma passadeira encontra o passeio, o lancil desce quase ao nível da estrada, com uma rampa de cada lado, para carrinhos de bebé e cadeiras de rodas
+Trams turn too	Os elétricos também viram
+Tram tracks run from every arm with track into every other; off: only straight on	As linhas vão de cada braço com linha para todos os outros; desligado: só em frente
+as given	predefinida
+Back to the picture given	Voltar à textura predefinida
+Who goes first	Quem passa primeiro
+Nobody	Ninguém
+No signs or lights: ways that cross block each other, who comes first goes first	Sem sinais nem semáforos: os percursos que se cruzam bloqueiam-se uns aos outros, quem chega primeiro passa primeiro
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Os braços assinalados abaixo são a estrada principal: o seu tráfego passa primeiro, os outros cedem a passagem; quem vira cruzando a faixa cede a passagem a quem segue em frente
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Um semáforo para as faixas de entrada de cada braço, verde nas fases abaixo; quem vira cruzando a faixa cede a passagem a quem segue em frente. Os focos de semáforo colocados perto do cruzamento tomam o sinal dele
+Main road:	Principal:
+This arm is part of the main road	Este braço faz parte da estrada principal
+Tick the arms of the main road	Assinale os braços da estrada principal
+Stage	Fase
+This arm's lanes in have green in this stage	As faixas de entrada deste braço têm verde nesta fase
+How long its green lasts	Quanto dura o seu verde
+Remove this stage	Remover esta fase
+Another stage at the end of the cycle	Mais uma fase no fim do ciclo
+Opposite arms together	Braços opostos juntos
+Back to the program given: arms facing each other green together, every other arm alone	Voltar ao programa predefinido: braços frente a frente em verde juntos, cada um dos outros sozinho
+How long the yellow shows after green	Quanto tempo o amarelo dura depois do verde
+Red all round	Vermelho para todos
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Entre as fases, vermelho para todos para o cruzamento se esvaziar (último segundo: vermelho e amarelo para os seguintes)
+An arm has green in no stage: its traffic never goes	Um braço não tem verde em nenhuma fase: o seu tráfego nunca passa
+Climbs	Inclinação
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Quanto o braço sobe indo do centro para fora (− desce): braços a alturas diferentes. A sua ponta, onde a estrada se liga, fica tanto mais alta
+A lane for all traffic	Uma faixa para todo o tráfego
+Buses	Autocarros
+A bus lane: its surface red by the stop line	Uma faixa de autocarros: a sua superfície é vermelha junto à linha de paragem
+Bicycles	Bicicletas
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Uma ciclovia: a sua superfície é verde; nenhum percurso de carros passa por ela (o OMSI não tem ciclistas)
+How high the kerb round this corner stands over the road; 0: level	Altura do lancil deste canto acima da estrada; 0: ao nível
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Um troço de outra superfície sobre a estrada: calçada de pedra, uma zona colorida, a plataforma de um elétrico
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Textura da sua face superior: qualquer ficheiro de textura (copiado para junto do cruzamento ao guardar); nenhuma: a dos passeios
+main road	principal
+give way	ceda
+never green	nunca verde
+green in stage	verde na fase

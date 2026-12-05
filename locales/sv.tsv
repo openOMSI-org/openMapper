@@ -4435,3 +4435,73 @@ stop line at	stopplinje vid
 moved by	flyttad med
 Show the whole junction (F)	Visa hela korsningen (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Dra (eller högerdra): vrid vyn, mittendrag: panorera, hjul: zooma
+Give the junction a name first	Ge korsningen ett namn först
+T junction on a main road	T-korsning på en huvudväg
+The road running through goes first; the side road gives way	Genomfartsvägen går först; sidovägen lämnar företräde
+Crossroads with traffic lights	Fyrvägskorsning med trafikljus
+Turn lanes on every arm and lights in two stages, opposite arms together	Svängfält på varje arm och trafikljus i två faser, motstående armar tillsammans
+not saved	inte sparad
+No junction saved yet	Ingen korsning sparad ännu
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Öppna en tidigare sparad korsning för att ändra den (alla kopior på kartorna ändras med den), eller ta en från vägarna på kartan
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Spara korsningen som ett eget objekt i innehållsmappen (Ctrl+S): dess ytor, banan för varje körfält och gångväg, dess ljus och punkterna där vägar ansluter. Den visas i objektkatalogen och placeras som vilket objekt som helst, så många gånger du vill; sparad igen ändras alla kopior
+Save it under another name: a junction of its own	Spara under ett annat namn: en egen korsning
+Place on the map	Placera på kartan
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Spara den och placera sedan kopior med verktyget Objekt: varje kopia fäster vid vägändar i närheten, vänd mot dem
+Click on the map to place the junction: it clicks onto the road ends near it	Klicka på kartan för att placera korsningen: den fäster vid vägändar i närheten
+Build into the roads	Bygg in i vägarna
+One junction made for one place: the roads there are cut back or carried on to it	En korsning gjord för en plats: vägarna där kortas av eller förlängs till den
+Instead of a saved object: build this junction into the roads at one place on the map	I stället för ett sparat objekt: bygg in korsningen i vägarna på en plats på kartan
+Junction saved	Korsningen sparad
+Save the junction	Spara korsningen
+Its name (the object's file is named after it):	Dess namn (objektets fil får samma namn):
+Letters, digits, spaces; it shows in the objects' catalogue	Bokstäver, siffror, mellanslag; så visas den i objektkatalogen
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	En korsning med det här namnet är redan sparad: att spara ersätter den och alla dess kopior på kartorna
+Save it under this name	Spara under det här namnet
+Do not save	Spara inte
+Could not read the junction	Kunde inte läsa korsningen
+Change this junction (every copy)…	Ändra den här korsningen (alla kopior)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Öppnar den sparade korsningen i korsningseditorn: sparad igen ändras alla dess kopior på kartorna
+name it to save it	ge den ett namn för att spara
+The name it is saved under and shows by in the objects' catalogue	Namnet den sparas under och visas med i objektkatalogen
+Surfaces and kerbs	Ytor och trottoarkanter
+Roadway	Vägbana
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Vägbanans bild: valfri texturfil (kopieras bredvid korsningen när den sparas); ingen: editorns korsningsasfalt
+Kerbs lowered at crossings	Sänkta trottoarkanter vid övergångsställen
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Där ett övergångsställe möter trottoaren sänks kanten nästan ner till vägen, med en ramp på varje sida, för barnvagnar och rullstolar
+Trams turn too	Spårvagnar svänger också
+Tram tracks run from every arm with track into every other; off: only straight on	Spårvägsspår går från varje arm med spår till alla andra; av: bara rakt fram
+as given	standard
+Back to the picture given	Tillbaka till standardbilden
+Who goes first	Vem går först
+Nobody	Ingen
+No signs or lights: ways that cross block each other, who comes first goes first	Inga skyltar eller ljus: korsande färdvägar blockerar varandra, den som kommer först går först
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Armarna som är markerade nedan är huvudvägen: deras trafik går först, de andra lämnar företräde; den som svänger över lämnar företräde åt trafik rakt fram
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Ett ljus för varje arms infartsfält, grönt i faserna nedan; den som svänger över lämnar företräde åt trafik rakt fram. Signalhuvuden placerade nära korsningen får sitt ljus från det
+Main road:	Huvudväg:
+This arm is part of the main road	Den här armen är en del av huvudvägen
+Tick the arms of the main road	Markera huvudvägens armar
+Stage	Fas
+This arm's lanes in have green in this stage	Den här armens infartsfält har grönt i den här fasen
+How long its green lasts	Hur länge dess gröna varar
+Remove this stage	Ta bort den här fasen
+Another stage at the end of the cycle	Ännu en fas i slutet av cykeln
+Opposite arms together	Motstående armar tillsammans
+Back to the program given: arms facing each other green together, every other arm alone	Tillbaka till standardprogrammet: armar mitt emot varandra får grönt samtidigt, varje annan arm för sig
+How long the yellow shows after green	Hur länge gult visas efter grönt
+Red all round	Rött åt alla håll
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Mellan faserna rött för alla så att korsningen töms (sista sekunden rött och gult för nästa)
+An arm has green in no stage: its traffic never goes	En arm har grönt i ingen fas: dess trafik kör aldrig
+Climbs	Stiger
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Hur armen stiger utåt från mitten (− sjunker): armar på olika höjd. Dess ände, där vägen ansluter, ligger så mycket högre
+A lane for all traffic	Ett körfält för all trafik
+Buses	Bussar
+A bus lane: its surface red by the stop line	Ett bussfält: ytan röd vid stopplinjen
+Bicycles	Cyklar
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Ett cykelfält: ytan grön; ingen bils färdväg går längs det (OMSI har inga cyklister)
+How high the kerb round this corner stands over the road; 0: level	Hur högt trottoarkanten runt det här hörnet står över vägen; 0: i nivå
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	En bit av en annan yta lagd på vägen: kullersten, en färgad ruta, en spårvagns banbädd
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Bilden på dess ovansida: valfri texturfil (kopieras bredvid korsningen när den sparas); ingen: gångvägarnas
+main road	huvudväg
+give way	lämnar företräde
+never green	aldrig grönt
+green in stage	grönt i fas

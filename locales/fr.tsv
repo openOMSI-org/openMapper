@@ -4433,3 +4433,73 @@ stop line at	ligne d'arrêt à
 moved by	décalé de
 Show the whole junction (F)	Afficher tout le carrefour (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Glisser (ou clic droit) : tourner la vue, clic milieu : déplacer, molette : zoom
+Give the junction a name first	Donnez d'abord un nom au carrefour
+T junction on a main road	Carrefour en T sur une route principale
+The road running through goes first; the side road gives way	La route qui traverse passe en premier ; la route secondaire cède le passage
+Crossroads with traffic lights	Carrefour avec feux
+Turn lanes on every arm and lights in two stages, opposite arms together	Voies de virage sur chaque branche et feux en deux phases, branches opposées ensemble
+not saved	non enregistré
+No junction saved yet	Aucun carrefour enregistré pour l'instant
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Ouvrir un carrefour enregistré auparavant, pour le modifier (toutes les copies sur les cartes changent avec lui), ou en prendre un parmi les routes de la carte
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Enregistrer le carrefour comme un objet à part dans le dossier de contenu (Ctrl+S) : ses surfaces, le parcours de chaque voie et de chaque trottoir, ses feux et les points où les routes le rejoignent. Il apparaît dans le catalogue d'objets et se pose comme n'importe quel objet, autant de fois que vous voulez ; enregistré de nouveau, toutes les copies changent
+Save it under another name: a junction of its own	Enregistrer sous un autre nom : un carrefour à part
+Place on the map	Poser sur la carte
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Enregistrez-le, puis posez des copies avec l'outil Objets : chacune s'accroche aux extrémités de routes proches, tournée vers elles
+Click on the map to place the junction: it clicks onto the road ends near it	Cliquez sur la carte pour poser le carrefour : il s'accroche aux extrémités de routes proches
+Build into the roads	Intégrer aux routes
+One junction made for one place: the roads there are cut back or carried on to it	Un carrefour fait pour un seul endroit : les routes y sont raccourcies ou prolongées jusqu'à lui
+Instead of a saved object: build this junction into the roads at one place on the map	Au lieu d'un objet enregistré : intégrer ce carrefour aux routes à un endroit de la carte
+Junction saved	Carrefour enregistré
+Save the junction	Enregistrer le carrefour
+Its name (the object's file is named after it):	Son nom (le fichier de l'objet porte ce nom) :
+Letters, digits, spaces; it shows in the objects' catalogue	Lettres, chiffres, espaces ; c'est son nom dans le catalogue d'objets
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Un carrefour de ce nom est déjà enregistré : l'enregistrement le remplace, ainsi que toutes ses copies sur les cartes
+Save it under this name	Enregistrer sous ce nom
+Do not save	Ne pas enregistrer
+Could not read the junction	Impossible de lire le carrefour
+Change this junction (every copy)…	Modifier ce carrefour (toutes les copies)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Ouvre le carrefour enregistré dans l'éditeur de carrefours : enregistré de nouveau, toutes ses copies sur les cartes changent
+name it to save it	nommez-le pour l'enregistrer
+The name it is saved under and shows by in the objects' catalogue	Le nom sous lequel il est enregistré et apparaît dans le catalogue d'objets
+Surfaces and kerbs	Surfaces et bordures
+Roadway	Chaussée
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Texture de la chaussée : n'importe quel fichier de texture (copié à côté du carrefour à l'enregistrement) ; aucune : l'asphalte de carrefour de l'éditeur
+Kerbs lowered at crossings	Bordures abaissées aux passages
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Là où un passage piéton rejoint le trottoir, la bordure descend presque au niveau de la route, avec une rampe de chaque côté, pour les poussettes et les fauteuils roulants
+Trams turn too	Les tramways tournent aussi
+Tram tracks run from every arm with track into every other; off: only straight on	Des voies de tram vont de chaque branche équipée de rails vers toutes les autres ; désactivé : tout droit seulement
+as given	par défaut
+Back to the picture given	Revenir à la texture par défaut
+Who goes first	Qui passe en premier
+Nobody	Personne
+No signs or lights: ways that cross block each other, who comes first goes first	Ni panneaux ni feux : les trajets qui se croisent se bloquent, le premier arrivé passe le premier
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Les branches cochées ci-dessous forment la route principale : sa circulation passe en premier, les autres cèdent le passage ; qui tourne en coupant la circulation cède le passage à ceux qui vont tout droit
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Un feu pour les voies entrantes de chaque branche, au vert dans les phases ci-dessous ; qui tourne en coupant la circulation cède le passage à ceux qui vont tout droit. Les têtes de feux posées près du carrefour prennent leur signal de lui
+Main road:	Principale :
+This arm is part of the main road	Cette branche fait partie de la route principale
+Tick the arms of the main road	Cochez les branches de la route principale
+Stage	Phase
+This arm's lanes in have green in this stage	Les voies entrantes de cette branche ont le vert dans cette phase
+How long its green lasts	Durée de son vert
+Remove this stage	Supprimer cette phase
+Another stage at the end of the cycle	Une autre phase à la fin du cycle
+Opposite arms together	Branches opposées ensemble
+Back to the program given: arms facing each other green together, every other arm alone	Revenir au programme par défaut : les branches face à face au vert ensemble, chacune des autres seule
+How long the yellow shows after green	Durée du jaune après le vert
+Red all round	Rouge pour tous
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Entre les phases, rouge pour tous afin que le carrefour se vide (dernière seconde : rouge et jaune pour les suivants)
+An arm has green in no stage: its traffic never goes	Une branche n'a le vert dans aucune phase : sa circulation ne passe jamais
+Climbs	Pente
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	De combien la branche monte en s'éloignant du centre (− elle descend) : branches à des hauteurs différentes. Son extrémité, où la route la rejoint, est plus haute d'autant
+A lane for all traffic	Une voie pour tous les véhicules
+Buses	Bus
+A bus lane: its surface red by the stop line	Une voie de bus : sa surface est rouge près de la ligne d'arrêt
+Bicycles	Vélos
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Une piste cyclable : sa surface est verte ; aucun trajet de voiture ne la suit (OMSI n'a pas de cyclistes)
+How high the kerb round this corner stands over the road; 0: level	Hauteur de la bordure autour de cet angle au-dessus de la route ; 0 : à niveau
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Une zone d'une autre surface posée sur la route : pavés, une zone colorée, la plateforme d'un tramway
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Texture de son dessus : n'importe quel fichier de texture (copié à côté du carrefour à l'enregistrement) ; aucune : celle des trottoirs
+main road	principale
+give way	cédez
+never green	jamais vert
+green in stage	vert en phase

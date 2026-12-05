@@ -4435,3 +4435,73 @@ stop line at	vạch dừng tại
 moved by	dời
 Show the whole junction (F)	Hiện cả nút giao (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Kéo (hoặc kéo chuột phải): xoay góc nhìn, kéo chuột giữa: dịch chuyển, con lăn: thu phóng
+Give the junction a name first	Hãy đặt tên cho nút giao trước
+T junction on a main road	Ngã ba trên đường chính
+The road running through goes first; the side road gives way	Đường chạy thẳng đi trước; đường nhánh nhường đường
+Crossroads with traffic lights	Ngã tư có đèn giao thông
+Turn lanes on every arm and lights in two stages, opposite arms together	Làn rẽ ở mọi nhánh và đèn hai pha, các nhánh đối diện cùng pha
+not saved	chưa lưu
+No junction saved yet	Chưa có nút giao nào được lưu
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Mở nút giao đã lưu để sửa (mọi bản sao trên bản đồ đổi theo), hoặc lấy một nút giao từ các đường trên bản đồ
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Lưu nút giao thành một đối tượng riêng trong thư mục nội dung (Ctrl+S): bề mặt, đường đi của mọi làn và vỉa hè, đèn giao thông và các điểm đường nối vào. Nó hiện trong danh mục đối tượng và được đặt như mọi đối tượng, bao nhiêu lần tùy ý; lưu lại thì mọi bản sao đổi theo
+Save it under another name: a junction of its own	Lưu dưới tên khác: một nút giao riêng
+Place on the map	Đặt lên bản đồ
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Lưu, rồi đặt các bản sao bằng công cụ Đối tượng: mỗi bản bám vào đầu các đường gần nó và xoay cho khớp
+Click on the map to place the junction: it clicks onto the road ends near it	Nhấp lên bản đồ để đặt nút giao: nó bám vào đầu các đường gần đó
+Build into the roads	Gắn vào các đường
+One junction made for one place: the roads there are cut back or carried on to it	Một nút giao làm cho một nơi: các đường ở đó được cắt ngắn hoặc kéo dài tới nó
+Instead of a saved object: build this junction into the roads at one place on the map	Thay cho đối tượng đã lưu: gắn nút giao này vào các đường tại một nơi trên bản đồ
+Junction saved	Đã lưu nút giao
+Save the junction	Lưu nút giao
+Its name (the object's file is named after it):	Tên của nó (tệp đối tượng đặt theo tên này):
+Letters, digits, spaces; it shows in the objects' catalogue	Chữ, số, dấu cách; nó hiện trong danh mục đối tượng
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Đã có nút giao tên này: lưu sẽ thay nó và mọi bản sao của nó trên các bản đồ
+Save it under this name	Lưu với tên này
+Do not save	Không lưu
+Could not read the junction	Không đọc được nút giao
+Change this junction (every copy)…	Sửa nút giao này (mọi bản sao)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Mở nút giao đã lưu trong trình sửa nút giao: lưu lại thì mọi bản sao của nó trên các bản đồ đổi theo
+name it to save it	hãy đặt tên để lưu
+The name it is saved under and shows by in the objects' catalogue	Tên dùng để lưu và hiện trong danh mục đối tượng
+Surfaces and kerbs	Bề mặt và lề đường
+Roadway	Lòng đường
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Hình của lòng đường: tệp texture bất kỳ (được chép cạnh nút giao khi lưu); không chọn: nhựa đường nút giao của trình sửa
+Kerbs lowered at crossings	Hạ lề đường tại chỗ qua đường
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Chỗ vạch qua đường gặp vỉa hè, lề đường hạ xuống gần ngang mặt đường, có dốc hai bên, cho xe đẩy và xe lăn
+Trams turn too	Tàu điện cũng rẽ
+Tram tracks run from every arm with track into every other; off: only straight on	Đường ray tàu điện đi từ mọi nhánh có ray tới mọi nhánh có ray khác; tắt: chỉ đi thẳng
+as given	mặc định
+Back to the picture given	Về hình mặc định
+Who goes first	Ai đi trước
+Nobody	Không ai
+No signs or lights: ways that cross block each other, who comes first goes first	Không biển báo hay đèn: các lối cắt nhau chặn nhau, ai đến trước đi trước
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Các nhánh đánh dấu bên dưới là đường chính: xe của chúng đi trước, các nhánh khác nhường; xe rẽ cắt ngang nhường xe đi thẳng
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Mỗi nhánh có một đèn cho các làn vào, xanh ở các pha bên dưới; xe rẽ cắt ngang nhường xe đi thẳng. Đèn tín hiệu đặt gần nút giao lấy tín hiệu từ nó
+Main road:	Đường chính:
+This arm is part of the main road	Nhánh này thuộc đường chính
+Tick the arms of the main road	Đánh dấu các nhánh của đường chính
+Stage	Pha
+This arm's lanes in have green in this stage	Các làn vào của nhánh này được đèn xanh ở pha này
+How long its green lasts	Đèn xanh của nó kéo dài bao lâu
+Remove this stage	Xóa pha này
+Another stage at the end of the cycle	Thêm một pha ở cuối chu kỳ
+Opposite arms together	Nhánh đối diện cùng pha
+Back to the program given: arms facing each other green together, every other arm alone	Về chương trình mặc định: các nhánh đối diện nhau xanh cùng lúc, các nhánh khác đi riêng
+How long the yellow shows after green	Đèn vàng sáng bao lâu sau đèn xanh
+Red all round	Đỏ toàn bộ
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Giữa các pha, đèn đỏ cho mọi hướng để nút giao thông thoáng (giây cuối: đỏ và vàng cho pha kế tiếp)
+An arm has green in no stage: its traffic never goes	Có nhánh không được đèn xanh ở pha nào: xe của nó không bao giờ đi
+Climbs	Độ dốc
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Nhánh dốc lên bao nhiêu khi đi ra từ tâm (− là dốc xuống): các nhánh ở độ cao khác nhau. Đầu nhánh, nơi đường nối vào, cao hơn chừng đó
+A lane for all traffic	Làn cho mọi phương tiện
+Buses	Xe buýt
+A bus lane: its surface red by the stop line	Làn xe buýt: bề mặt sơn đỏ ở vạch dừng
+Bicycles	Xe đạp
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Làn xe đạp: bề mặt xanh; không có lối đi nào của ô tô chạy dọc theo nó (OMSI không có người đi xe đạp)
+How high the kerb round this corner stands over the road; 0: level	Lề đường quanh góc này cao hơn mặt đường bao nhiêu; 0: ngang bằng
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Một mảng bề mặt khác lát trên đường: đá lát, một ô tô màu, nền đường ray tàu điện
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Hình của mặt trên: tệp texture bất kỳ (được chép cạnh nút giao khi lưu); không chọn: như vỉa hè
+main road	đường chính
+give way	nhường
+never green	không bao giờ xanh
+green in stage	xanh ở pha
