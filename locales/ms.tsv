@@ -4435,3 +4435,133 @@ stop line at	garisan henti pada
 moved by	dialih sebanyak
 Show the whole junction (F)	Tunjuk seluruh simpang (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Seret (atau seret kanan): putar pandangan, seret tengah: anjak, roda: zum
+The selection	Pilihan
+What can be done to what is selected	Apa yang boleh dilakukan pada yang dipilih
+Beside the map	Di sebelah peta
+Nothing here	Tiada apa-apa di sini
+How high above the point the camera's eye is	Setinggi mana mata kamera di atas titik
+Words of its name or folder; empty: the same kind as this one	Perkataan daripada namanya atau folder; kosong: jenis yang sama dengan ini
+More: type more of its name	Lagi: taip lebih banyak daripada namanya
+Copy the file's path	Salin laluan fail
+Its path in the content folder, as the map's files name it	Laluannya dalam folder kandungan, seperti yang disebut fail peta
+Hide	Sembunyikan
+Lock	Kunci
+Show what is hidden	Tunjukkan yang tersembunyi
+Unlock all	Buka kunci semua
+Same type on this tile	Jenis sama pada jubin ini
+Same type on the map	Jenis sama pada peta
+Along the nearest road	Di sepanjang jalan terdekat
+Reset rotation	Set semula putaran
+Reset scale	Set semula skala
+Put on the nearest road	Letak pada jalan terdekat
+Level the ground under it	Ratakan tanah di bawahnya
+Open its folder	Buka foldernya
+The whole road	Seluruh jalan
+Join with the piece before	Sambung dengan bahagian sebelumnya
+Straighten	Luruskan
+Make a junction here	Buat simpang di sini
+Bus bay here	Teluk bas di sini
+Copy its profile	Salin profilnya
+Same east	Timur sama
+Same north	Utara sama
+Save as preset…	Simpan sebagai pratetap…
+Measure from here	Ukur dari sini
+Turn round this point	Pusing mengelilingi titik ini
+East, north, height	Timur, utara, ketinggian
+Tile and place on it	Jubin dan tempat di atasnya
+Add a tile here	Tambah jubin di sini
+Tile properties	Sifat jubin
+Export as OBJ…	Eksport sebagai OBJ…
+Remove the tile	Buang jubin
+Double-click	Klik dua kali
+The selection to the clipboard	Pilihan ke papan keratan
+The selection to the clipboard, taken off the map	Pilihan ke papan keratan, diambil daripada peta
+What was copied, put where the click was	Yang disalin, diletakkan di tempat klik
+A copy of the selection beside it	Salinan pilihan di sebelahnya
+The selection taken off the map (Undo brings it back)	Pilihan diambil daripada peta (Buat asal mengembalikannya)
+Everything on the map	Segala-galanya pada peta
+The view moves to the selection	Paparan beralih ke pilihan
+Keep these together: a click on one selects all of them	Kekalkan ini bersama: satu klik pada satu memilih kesemuanya
+They are single things again	Ia kembali menjadi benda tunggal
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Dikecualikan daripada paparan dan klik sehingga ditunjukkan semula atau peta ditutup; fail peta tidak berubah
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Klik dan kotak dalam paparan melepasinya, jadi ia tidak boleh dialihkan secara tidak sengaja; sehingga dibuka kunci atau peta ditutup
+Everything hidden from this menu is drawn again and selected	Semua yang disembunyikan daripada menu ini dilukis semula dan dipilih
+Everything locked from this menu can be clicked again and is selected	Semua yang dikunci daripada menu ini boleh diklik semula dan dipilih
+Every one of this type on the tile it stands on	Setiap satu jenis ini pada jubin tempatnya berada
+This object takes this one's place, where it stands, turned so	Objek ini mengambil tempat yang ini, di tempatnya berdiri, dipusing begini
+The selected roads become this type	Jalan terpilih menjadi jenis ini
+Facing north and standing upright, as it was made	Menghadap utara dan tegak, seperti ketika dibuat
+Back to the object it was a scaled copy of	Kembali kepada objek yang disalin dengan skala
+It becomes part of the nearest road's objects and follows the road from then on	Ia menjadi sebahagian daripada objek jalan terdekat dan mengikut jalan itu selepas ini
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Laluan objek lintasan atau simpang, sekatannya dan atur cara lampu isyarat, diedit pada peta
+Its file shown in the file manager	Failnya dipaparkan dalam pengurus fail
+Two pieces where the click was, still joined	Dua bahagian di tempat klik, masih bersambung
+One piece again with the one before it, where the two make one curve	Satu bahagian semula dengan yang sebelumnya, di mana kedua-duanya membentuk satu lengkung
+A straight line between its two ends; a road joined to it keeps its own shape	Garis lurus antara kedua-dua hujungnya; jalan yang bersambung dengannya kekal berbentuk sendiri
+A flat polygon object inside the selected splines (a square, a car park)	Objek poligon rata di dalam splin terpilih (dataran, tempat letak kereta)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Di mana jalan bertemu atau bersilang dalam 25 m dari klik, simpang dibuat, seperti yang dibuat Auto-Simpang
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Teluk bas di sebelah jalan yang diklik, dengan tetapan teluk alat Jalan
+Edit this spline's .sli: its cross-section, textures and paths	Edit .sli splin ini: keratan rentas, tekstur dan laluan
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Ingat jenis jalannya: Jenis jalan kemudian menawarkannya untuk jalan lain, dan alat Jalan melukis dengannya
+Each moved east or west to the east of the one in the properties (a column)	Setiap satu dialihkan ke timur atau barat ke timur milik yang ada dalam sifat (satu lajur)
+Each moved north or south to the north of the one in the properties (a row)	Setiap satu dialihkan ke utara atau selatan ke utara milik yang ada dalam sifat (satu baris)
+The selection kept to be placed again, here and in other maps	Pilihan disimpan untuk diletakkan semula, di sini dan dalam peta lain
+The selection written as a 3D model (OBJ, glTF, FBX and more)	Pilihan ditulis sebagai model 3D (OBJ, glTF, FBX dan lain-lain)
+This object put where the click was	Objek ini diletakkan di tempat klik
+The ground round the click made level at its height there, blending back 6 m further out	Tanah di sekeliling klik diratakan pada ketinggian di situ, bersebati semula 6 m lebih jauh
+The ruler starts here: the next click ends it	Pembaris bermula di sini: klik seterusnya menamatkannya
+The camera turns round this point from now on, the eye staying where it is	Kamera berpusing mengelilingi titik ini mulai sekarang, mata kekal di tempatnya
+The camera looks at this point from this height above it	Kamera memandang titik ini dari ketinggian ini di atasnya
+The coordinates of the point clicked, to the clipboard	Koordinat titik yang diklik, ke papan keratan
+Click the corners of a flat polygon object on the map	Klik penjuru objek poligon rata pada peta
+An empty tile where the click was, next to the map	Jubin kosong di tempat klik, di sebelah peta
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Alat Jubin dengan jubin ini dipilih: air, lampu dan imejnya di sebelah kanan
+The tile's ground, roads and objects written as an OBJ model	Tanah, jalan dan objek jubin ditulis sebagai model OBJ
+The tile and everything on it taken off the map (Undo brings it back)	Jubin dan semua yang di atasnya diambil daripada peta (Buat asal mengembalikannya)
+Select more things like this one	Pilih lebih banyak yang seperti ini
+Another object in its place: search the catalogue	Objek lain di tempatnya: cari dalam katalog
+Align	Jajarkan
+Turn, lean and line up	Pusing, condongkan dan jajarkan
+It hangs on another object	Ia bergantung pada objek lain
+Not under a tree or a hanging object	Bukan di bawah pokok atau objek yang bergantung
+What it is: its type, file, place and size	Apa itu: jenis, fail, tempat dan saiznya
+Right-click on the road itself to cut it there	Klik kanan pada jalan itu sendiri untuk memotongnya di situ
+Nothing runs on into its start	Tiada apa-apa yang bersambung ke permulaannya
+Another road type for the selected roads: search the catalogue	Jenis jalan lain untuk jalan terpilih: cari dalam katalog
+Straighten it, even its slope, lay it on the ground	Luruskan, ratakan cerunnya, letakkan di atas tanah
+It is straight already	Ia sudah lurus
+Height and grade	Ketinggian dan kecerunan
+Heights, gradients, cant and headings at its two ends	Ketinggian, kecerunan, kecondongan dan arah di kedua-dua hujungnya
+Rows of lamps, posts or trees along the road	Barisan lampu, tiang atau pokok di sepanjang jalan
+The models are not loaded yet	Model belum dimuatkan
+Right-click on the road where the bay is to be	Klik kanan pada jalan di mana teluk hendak dibuat
+Needs two or more roads in one chain	Perlukan dua atau lebih jalan dalam satu rantai
+What can be done to the selected roads	Apa yang boleh dilakukan pada jalan terpilih
+Only objects can be hidden	Hanya objek boleh disembunyikan
+Level the ground here	Ratakan tanah di sini
+The ground round the click made level, this far out	Tanah di sekeliling klik diratakan, sejauh ini
+The tile the click was on	Jubin tempat klik berada
+Right-click on the ground to paste there	Klik kanan pada tanah untuk menampal di situ
+Select two or more things to group them	Pilih dua atau lebih untuk dikumpulkan
+It stands upright already	Ia sudah tegak
+It is not turned	Ia tidak dipusing
+It is not scaled	Ia tidak diskalakan
+Needs three or more objects	Perlukan tiga atau lebih objek
+Needs two or more things	Perlukan dua atau lebih benda
+Needs two or more objects	Perlukan dua atau lebih objek
+Place here	Letak di sini
+The object chosen in the catalogue or one used lately, put where the click was	Objek yang dipilih dalam katalog atau yang baru digunakan, diletakkan di tempat klik
+Look at this point from above, or turn round it	Pandang titik ini dari atas, atau pusing mengelilinginya
+Copy coordinates	Salin koordinat
+Where the click was, to the clipboard	Tempat klik, ke papan keratan
+Hidden:	Disembunyikan:
+Locked:	Dikunci:
+Shown again:	Ditunjukkan semula:
+Unlocked:	Dibuka kunci:
+No roads meet or cross here	Tiada jalan yang bertemu atau bersilang di sini
+Profile copied: Road type offers it for other roads	Profil disalin: Jenis jalan menawarkannya untuk jalan lain
+Coordinates copied	Koordinat disalin
+Tile added:	Jubin ditambah:
+Its ends are too close together	Kedua-dua hujungnya terlalu dekat
+There is a tile here already	Sudah ada jubin di sini
+Only a free object can go onto a road	Hanya objek bebas boleh diletakkan pada jalan

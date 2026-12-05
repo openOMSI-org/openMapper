@@ -4430,3 +4430,133 @@ stop line at	停止線位置
 moved by	移動量
 Show the whole junction (F)	顯示整個路口 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	拖動（或右鍵拖動）：旋轉視角，中鍵拖動：平移，滾輪：縮放
+The selection	選取內容
+What can be done to what is selected	可對選取內容執行的操作
+Beside the map	地圖旁邊
+Nothing here	此處沒有內容
+How high above the point the camera's eye is	攝影機視點在該點上方的高度
+Words of its name or folder; empty: the same kind as this one	名稱或資料夾中的字詞；留空：與此相同的類型
+More: type more of its name	更多：請輸入更多名稱
+Copy the file's path	複製檔案路徑
+Its path in the content folder, as the map's files name it	其在內容資料夾中的路徑，即地圖檔案所用的名稱
+Hide	隱藏
+Lock	鎖定
+Show what is hidden	顯示已隱藏項目
+Unlock all	全部解鎖
+Same type on this tile	此圖塊上的同類型
+Same type on the map	整張地圖上的同類型
+Along the nearest road	沿最近的道路
+Reset rotation	重設旋轉
+Reset scale	重設縮放
+Put on the nearest road	放到最近的道路上
+Level the ground under it	整平其下方的地面
+Open its folder	開啟其資料夾
+The whole road	整條道路
+Join with the piece before	與前一段連接
+Straighten	拉直
+Make a junction here	在此建立路口
+Bus bay here	此處建巴士灣
+Copy its profile	複製其斷面
+Same east	東向對齊
+Same north	北向對齊
+Save as preset…	另存為預設…
+Measure from here	從此處量度
+Turn round this point	繞此點旋轉
+East, north, height	東、北、高度
+Tile and place on it	圖塊及其上的位置
+Add a tile here	在此新增圖塊
+Tile properties	圖塊內容
+Export as OBJ…	匯出為 OBJ…
+Remove the tile	移除圖塊
+Double-click	按兩下
+The selection to the clipboard	將選取內容複製到剪貼簿
+The selection to the clipboard, taken off the map	將選取內容剪下到剪貼簿（從地圖上移除）
+What was copied, put where the click was	將複製的內容放到點擊處
+A copy of the selection beside it	在旁邊建立選取內容的副本
+The selection taken off the map (Undo brings it back)	將選取內容從地圖上移除（復原可還原）
+Everything on the map	地圖上的全部內容
+The view moves to the selection	檢視移動到選取內容
+Keep these together: a click on one selects all of them	將它們綁在一起：點擊其中一個即選取全部
+They are single things again	重新變回單獨的個體
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	從檢視和點擊中排除，直至重新顯示或關閉地圖；地圖檔案不會更改
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	檢視中的點擊和框選會穿過它，因此不會被誤移動；直至解鎖或關閉地圖
+Everything hidden from this menu is drawn again and selected	透過此選單隱藏的全部內容將重新顯示並被選取
+Everything locked from this menu can be clicked again and is selected	透過此選單鎖定的全部內容可再次點擊並被選取
+Every one of this type on the tile it stands on	它所在圖塊上的所有同類型物件
+This object takes this one's place, where it stands, turned so	此物件將按相同朝向取代它在原位的位置
+The selected roads become this type	選取的道路將變為此類型
+Facing north and standing upright, as it was made	如出廠時那樣朝北並保持直立
+Back to the object it was a scaled copy of	還原為它所縮放自的原物件
+It becomes part of the nearest road's objects and follows the road from then on	成為最近道路的物件之一，此後跟隨該道路
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	在地圖上編輯路口物件的路徑、阻擋及紅綠燈程式
+Its file shown in the file manager	在檔案管理員中顯示其檔案
+Two pieces where the click was, still joined	在點擊處分成兩段，仍保持連接
+One piece again with the one before it, where the two make one curve	若兩段構成同一條曲線，則與前一段重新合為一段
+A straight line between its two ends; a road joined to it keeps its own shape	兩端之間的直線；與其相連的道路保持自身形狀
+A flat polygon object inside the selected splines (a square, a car park)	在選取的Spline內部建立平面多邊形物件（廣場、停車場）
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	在點擊處 25 m 範圍內道路相遇或交叉的位置建立路口，與自動路口相同
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	在點擊所在側的道路旁建立巴士灣，使用「道路」工具的巴士灣設定
+Edit this spline's .sli: its cross-section, textures and paths	編輯此Spline的 .sli：斷面、貼圖和路徑
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	記住其道路類型：「道路類型」會將其提供給其他道路，「道路」工具也用它繪製
+Each moved east or west to the east of the one in the properties (a column)	各自沿東西方向移動到內容中那一個的東座標（一列）
+Each moved north or south to the north of the one in the properties (a row)	各自沿南北方向移動到內容中那一個的北座標（一行）
+The selection kept to be placed again, here and in other maps	儲存選取內容，以便在此地圖及其他地圖中再次放置
+The selection written as a 3D model (OBJ, glTF, FBX and more)	將選取內容寫出為 3D 模型（OBJ、glTF、FBX 等）
+This object put where the click was	將此物件放到點擊處
+The ground round the click made level at its height there, blending back 6 m further out	將點擊處周圍的地面整平到該處高度，並在向外 6 m 處平滑過渡
+The ruler starts here: the next click ends it	從此處開始量度：下次點擊結束
+The camera turns round this point from now on, the eye staying where it is	此後攝影機繞此點旋轉，視點位置保持不變
+The camera looks at this point from this height above it	攝影機從該點上方此高度望向該點
+The coordinates of the point clicked, to the clipboard	將點擊點的座標複製到剪貼簿
+Click the corners of a flat polygon object on the map	在地圖上點擊平面多邊形物件的各個角點
+An empty tile where the click was, next to the map	在點擊處、地圖旁邊建立空圖塊
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	選中此圖塊的「圖塊」工具：其水體、燈具和影像在右側
+The tile's ground, roads and objects written as an OBJ model	將圖塊的地面、道路和物件寫出為 OBJ 模型
+The tile and everything on it taken off the map (Undo brings it back)	將圖塊及其上全部內容從地圖上移除（復原可還原）
+Select more things like this one	選取更多類似的項目
+Another object in its place: search the catalogue	在其位置換另一個物件：搜尋目錄
+Align	對齊
+Turn, lean and line up	旋轉、傾斜和排列
+It hangs on another object	它懸掛在另一個物件上
+Not under a tree or a hanging object	不在樹木或懸掛物件之下
+What it is: its type, file, place and size	它是什麼：類型、檔案、位置和大小
+Right-click on the road itself to cut it there	在道路本身上按右鍵即可在該處切斷
+Nothing runs on into its start	沒有道路接入其起點
+Another road type for the selected roads: search the catalogue	為選取的道路換另一種道路類型：搜尋目錄
+Straighten it, even its slope, lay it on the ground	拉直、均勻斜度、貼地
+It is straight already	它已經是直的
+Height and grade	高度和斜度
+Heights, gradients, cant and headings at its two ends	兩端的高度、斜度、超高和朝向
+Rows of lamps, posts or trees along the road	沿道路排列的路燈、杆或樹木
+The models are not loaded yet	模型尚未載入
+Right-click on the road where the bay is to be	在要放置巴士灣的道路上按右鍵
+Needs two or more roads in one chain	需要同一鏈上的兩條或更多道路
+What can be done to the selected roads	可對選取的道路執行的操作
+Only objects can be hidden	只能隱藏物件
+Level the ground here	在此整平地面
+The ground round the click made level, this far out	將點擊處周圍的地面整平到這個範圍
+The tile the click was on	點擊所在的圖塊
+Right-click on the ground to paste there	在地面上按右鍵以貼上到那裏
+Select two or more things to group them	選取兩個以上項目才能群組
+It stands upright already	它已經直立
+It is not turned	它沒有旋轉
+It is not scaled	它沒有縮放
+Needs three or more objects	需要三個或更多物件
+Needs two or more things	需要兩個或更多項目
+Needs two or more objects	需要兩個或更多物件
+Place here	放置在此
+The object chosen in the catalogue or one used lately, put where the click was	將在目錄中選取的物件或最近使用的物件放到點擊處
+Look at this point from above, or turn round it	從上方觀察此點，或繞其旋轉
+Copy coordinates	複製座標
+Where the click was, to the clipboard	將點擊處的位置複製到剪貼簿
+Hidden:	已隱藏：
+Locked:	已鎖定：
+Shown again:	已重新顯示：
+Unlocked:	已解鎖：
+No roads meet or cross here	此處沒有道路相遇或交叉
+Profile copied: Road type offers it for other roads	已複製斷面：「道路類型」會將其提供給其他道路
+Coordinates copied	座標已複製
+Tile added:	已新增圖塊：
+Its ends are too close together	兩端太近
+There is a tile here already	此處已有圖塊
+Only a free object can go onto a road	只有自由物件才能放到道路上

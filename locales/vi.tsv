@@ -4435,3 +4435,133 @@ stop line at	vạch dừng tại
 moved by	dời
 Show the whole junction (F)	Hiện cả nút giao (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Kéo (hoặc kéo chuột phải): xoay góc nhìn, kéo chuột giữa: dịch chuyển, con lăn: thu phóng
+The selection	Vùng chọn
+What can be done to what is selected	Có thể làm gì với phần đã chọn
+Beside the map	Bên cạnh bản đồ
+Nothing here	Không có gì ở đây
+How high above the point the camera's eye is	Mắt camera cao bao nhiêu so với điểm
+Words of its name or folder; empty: the same kind as this one	Từ trong tên hoặc thư mục của nó; để trống: cùng loại với cái này
+More: type more of its name	Thêm: gõ thêm tên của nó
+Copy the file's path	Sao chép đường dẫn tệp
+Its path in the content folder, as the map's files name it	Đường dẫn trong thư mục nội dung, như các tệp của bản đồ gọi nó
+Hide	Ẩn
+Lock	Khóa
+Show what is hidden	Hiện những gì đã ẩn
+Unlock all	Mở khóa tất cả
+Same type on this tile	Cùng loại trên ô này
+Same type on the map	Cùng loại trên bản đồ
+Along the nearest road	Dọc theo đường gần nhất
+Reset rotation	Đặt lại góc xoay
+Reset scale	Đặt lại tỉ lệ
+Put on the nearest road	Đặt lên đường gần nhất
+Level the ground under it	San bằng mặt đất bên dưới
+Open its folder	Mở thư mục của nó
+The whole road	Cả con đường
+Join with the piece before	Nối với đoạn trước
+Straighten	Làm thẳng
+Make a junction here	Tạo nút giao tại đây
+Bus bay here	Vịnh đỗ xe buýt tại đây
+Copy its profile	Sao chép profile của nó
+Same east	Cùng hướng đông
+Same north	Cùng hướng bắc
+Save as preset…	Lưu thành preset…
+Measure from here	Đo từ đây
+Turn round this point	Xoay quanh điểm này
+East, north, height	Đông, bắc, độ cao
+Tile and place on it	Ô và vị trí trên đó
+Add a tile here	Thêm ô tại đây
+Tile properties	Thuộc tính ô
+Export as OBJ…	Xuất thành OBJ…
+Remove the tile	Gỡ ô
+Double-click	Nhấp đúp
+The selection to the clipboard	Vùng chọn vào clipboard
+The selection to the clipboard, taken off the map	Vùng chọn vào clipboard, gỡ khỏi bản đồ
+What was copied, put where the click was	Phần đã sao chép, đặt tại chỗ nhấp
+A copy of the selection beside it	Một bản sao của vùng chọn bên cạnh nó
+The selection taken off the map (Undo brings it back)	Vùng chọn được gỡ khỏi bản đồ (Hoàn tác sẽ đưa lại)
+Everything on the map	Mọi thứ trên bản đồ
+The view moves to the selection	Khung nhìn chuyển tới vùng chọn
+Keep these together: a click on one selects all of them	Giữ chúng lại với nhau: nhấp vào một cái sẽ chọn tất cả
+They are single things again	Chúng lại là từng thứ riêng
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Bị loại khỏi khung nhìn và các lần nhấp cho đến khi hiện lại hoặc đóng bản đồ; tệp bản đồ không bị đổi
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Nhấp và khung chọn trong khung nhìn bỏ qua nó nên không thể vô tình di chuyển; cho đến khi mở khóa hoặc đóng bản đồ
+Everything hidden from this menu is drawn again and selected	Mọi thứ đã ẩn từ menu này được vẽ lại và được chọn
+Everything locked from this menu can be clicked again and is selected	Mọi thứ đã khóa từ menu này lại nhấp được và được chọn
+Every one of this type on the tile it stands on	Mọi đối tượng cùng loại trên ô nó đứng
+This object takes this one's place, where it stands, turned so	Đối tượng này thay chỗ của nó, tại vị trí nó đứng, xoay theo cùng hướng
+The selected roads become this type	Các đường đã chọn chuyển sang loại này
+Facing north and standing upright, as it was made	Hướng bắc và đứng thẳng, như lúc được tạo
+Back to the object it was a scaled copy of	Về lại đối tượng mà nó là bản sao đã đổi tỉ lệ
+It becomes part of the nearest road's objects and follows the road from then on	Nó trở thành một phần đối tượng của đường gần nhất và đi theo đường từ đó
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Lối đi của đối tượng ngã tư hoặc nút giao, vùng chặn và chương trình đèn giao thông, được sửa trên bản đồ
+Its file shown in the file manager	Tệp của nó được hiện trong trình quản lý tệp
+Two pieces where the click was, still joined	Hai đoạn tại chỗ nhấp, vẫn nối với nhau
+One piece again with the one before it, where the two make one curve	Lại thành một đoạn với đoạn trước, nơi hai đoạn tạo thành một đường cong
+A straight line between its two ends; a road joined to it keeps its own shape	Một đường thẳng giữa hai đầu; đường nối với nó giữ hình dạng riêng
+A flat polygon object inside the selected splines (a square, a car park)	Một đối tượng đa giác phẳng bên trong các spline đã chọn (quảng trường, bãi đỗ xe)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Nơi các đường gặp hoặc cắt nhau trong 25 m quanh chỗ nhấp, một nút giao được tạo, như Auto-Junction tạo
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Một vịnh đỗ xe buýt ở bên đường được nhấp, với cài đặt vịnh của công cụ Đường
+Edit this spline's .sli: its cross-section, textures and paths	Sửa .sli của spline này: mặt cắt ngang, texture và lối đi
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Ghi nhớ loại đường của nó: Loại đường sẽ gợi ý nó cho các đường khác, và công cụ Đường vẽ bằng nó
+Each moved east or west to the east of the one in the properties (a column)	Mỗi cái dời sang đông hoặc tây tới hoành độ đông của cái trong thuộc tính (một cột)
+Each moved north or south to the north of the one in the properties (a row)	Mỗi cái dời sang bắc hoặc nam tới độ bắc của cái trong thuộc tính (một hàng)
+The selection kept to be placed again, here and in other maps	Vùng chọn được giữ lại để đặt lại, tại đây và trong các bản đồ khác
+The selection written as a 3D model (OBJ, glTF, FBX and more)	Vùng chọn được ghi thành mô hình 3D (OBJ, glTF, FBX và hơn nữa)
+This object put where the click was	Đối tượng này được đặt tại chỗ nhấp
+The ground round the click made level at its height there, blending back 6 m further out	Mặt đất quanh chỗ nhấp được san bằng ở độ cao tại đó, hòa dần về cũ trong 6 m xa hơn
+The ruler starts here: the next click ends it	Thước bắt đầu từ đây: lần nhấp tiếp theo kết thúc nó
+The camera turns round this point from now on, the eye staying where it is	Từ giờ camera xoay quanh điểm này, mắt vẫn ở nguyên chỗ
+The camera looks at this point from this height above it	Camera nhìn điểm này từ độ cao này phía trên nó
+The coordinates of the point clicked, to the clipboard	Tọa độ điểm đã nhấp, vào clipboard
+Click the corners of a flat polygon object on the map	Nhấp các góc của một đối tượng đa giác phẳng trên bản đồ
+An empty tile where the click was, next to the map	Một ô trống tại chỗ nhấp, bên cạnh bản đồ
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Công cụ Ô với ô này được chọn: nước, đèn và ảnh nền của nó ở bên phải
+The tile's ground, roads and objects written as an OBJ model	Mặt đất, đường và đối tượng của ô được ghi thành mô hình OBJ
+The tile and everything on it taken off the map (Undo brings it back)	Ô và mọi thứ trên nó được gỡ khỏi bản đồ (Hoàn tác sẽ đưa lại)
+Select more things like this one	Chọn thêm những thứ giống cái này
+Another object in its place: search the catalogue	Đối tượng khác thế chỗ: tìm trong danh mục
+Align	Căn chỉnh
+Turn, lean and line up	Xoay, nghiêng và căn thẳng hàng
+It hangs on another object	Nó treo trên đối tượng khác
+Not under a tree or a hanging object	Không dưới cây hoặc đối tượng treo
+What it is: its type, file, place and size	Nó là gì: loại, tệp, vị trí và kích thước
+Right-click on the road itself to cut it there	Nhấp phải vào chính con đường để cắt tại đó
+Nothing runs on into its start	Không có gì nối tiếp vào đầu nó
+Another road type for the selected roads: search the catalogue	Loại đường khác cho các đường đã chọn: tìm trong danh mục
+Straighten it, even its slope, lay it on the ground	Làm thẳng, đều độ dốc, đặt sát mặt đất
+It is straight already	Nó đã thẳng rồi
+Height and grade	Độ cao và độ dốc
+Heights, gradients, cant and headings at its two ends	Độ cao, độ dốc, siêu cao và hướng tại hai đầu
+Rows of lamps, posts or trees along the road	Hàng đèn, cột hoặc cây dọc đường
+The models are not loaded yet	Các mô hình chưa được tải
+Right-click on the road where the bay is to be	Nhấp phải vào đường nơi sẽ đặt vịnh đỗ
+Needs two or more roads in one chain	Cần hai đường trở lên trong một chuỗi
+What can be done to the selected roads	Có thể làm gì với các đường đã chọn
+Only objects can be hidden	Chỉ ẩn được đối tượng
+Level the ground here	San bằng mặt đất tại đây
+The ground round the click made level, this far out	Mặt đất quanh chỗ nhấp được san bằng, xa chừng này
+The tile the click was on	Ô mà chỗ nhấp nằm trên
+Right-click on the ground to paste there	Nhấp phải vào mặt đất để dán vào đó
+Select two or more things to group them	Chọn hai thứ trở lên để nhóm
+It stands upright already	Nó đã đứng thẳng rồi
+It is not turned	Nó chưa bị xoay
+It is not scaled	Nó chưa bị đổi tỉ lệ
+Needs three or more objects	Cần ba đối tượng trở lên
+Needs two or more things	Cần hai thứ trở lên
+Needs two or more objects	Cần hai đối tượng trở lên
+Place here	Đặt tại đây
+The object chosen in the catalogue or one used lately, put where the click was	Đối tượng chọn trong danh mục hoặc dùng gần đây, đặt tại chỗ nhấp
+Look at this point from above, or turn round it	Nhìn điểm này từ trên cao, hoặc xoay quanh nó
+Copy coordinates	Sao chép tọa độ
+Where the click was, to the clipboard	Chỗ đã nhấp, vào clipboard
+Hidden:	Đã ẩn:
+Locked:	Đã khóa:
+Shown again:	Đã hiện lại:
+Unlocked:	Đã mở khóa:
+No roads meet or cross here	Không có đường nào gặp hoặc cắt nhau ở đây
+Profile copied: Road type offers it for other roads	Đã sao chép profile: Loại đường gợi ý nó cho các đường khác
+Coordinates copied	Đã sao chép tọa độ
+Tile added:	Đã thêm ô:
+Its ends are too close together	Hai đầu của nó quá gần nhau
+There is a tile here already	Đã có ô ở đây rồi
+Only a free object can go onto a road	Chỉ đối tượng tự do mới đặt lên đường được

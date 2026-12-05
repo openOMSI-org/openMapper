@@ -4433,3 +4433,133 @@ stop line at	стоп-лінія на
 moved by	зсув на
 Show the whole junction (F)	Показати все перехрестя (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Тягти (або правою кнопкою): обертати вигляд, середня кнопка: зсув, колесо: масштаб
+The selection	Виділене
+What can be done to what is selected	Що можна зробити з виділеним
+Beside the map	Поряд із картою
+Nothing here	Тут нічого немає
+How high above the point the camera's eye is	Як високо над точкою знаходиться око камери
+Words of its name or folder; empty: the same kind as this one	Слова з назви чи теки; порожньо: того самого виду, що й цей
+More: type more of its name	Ще: введіть більше від назви
+Copy the file's path	Копіювати шлях до файлу
+Its path in the content folder, as the map's files name it	Його шлях у теці вмісту, як його називають файли карти
+Hide	Сховати
+Lock	Заблокувати
+Show what is hidden	Показати приховане
+Unlock all	Розблокувати все
+Same type on this tile	Такі самі на цьому тайлі
+Same type on the map	Такі самі на всій карті
+Along the nearest road	Уздовж найближчої дороги
+Reset rotation	Скинути поворот
+Reset scale	Скинути масштаб
+Put on the nearest road	Поставити на найближчу дорогу
+Level the ground under it	Вирівняти землю під ним
+Open its folder	Відкрити його теку
+The whole road	Усю дорогу
+Join with the piece before	З'єднати з попереднім шматком
+Straighten	Випрямити
+Make a junction here	Зробити перехрестя тут
+Bus bay here	Автобусна кишеня тут
+Copy its profile	Копіювати його профіль
+Same east	Однаковий схід
+Same north	Однакова північ
+Save as preset…	Зберегти як пресет…
+Measure from here	Виміряти звідси
+Turn round this point	Обертати навколо цієї точки
+East, north, height	Схід, північ, висота
+Tile and place on it	Тайл і місце на ньому
+Add a tile here	Додати тайл тут
+Tile properties	Властивості тайла
+Export as OBJ…	Експорт в OBJ…
+Remove the tile	Видалити тайл
+Double-click	Подвійний клік
+The selection to the clipboard	Виділене в буфер обміну
+The selection to the clipboard, taken off the map	Виділене в буфер обміну, з карти прибирається
+What was copied, put where the click was	Скопійоване ставиться туди, де був клік
+A copy of the selection beside it	Копія виділеного поряд із ним
+The selection taken off the map (Undo brings it back)	Виділене прибирається з карти (скасування поверне)
+Everything on the map	Усе на карті
+The view moves to the selection	Вигляд переходить до виділеного
+Keep these together: a click on one selects all of them	Тримати разом: клік по одному виділяє всі
+They are single things again	Знову окремі речі
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Не видно і не вибирається кліком, доки не буде показано знову або карту не закрито; файли карти не змінюються
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Кліки та рамки у вигляді його оминають, тож його не зсунути випадково; доки не розблоковано або карту не закрито
+Everything hidden from this menu is drawn again and selected	Усе приховане з цього меню знову видно і виділено
+Everything locked from this menu can be clicked again and is selected	Усе заблоковане з цього меню знову вибирається кліком і виділено
+Every one of this type on the tile it stands on	Усі такі на тайлі, де він стоїть
+This object takes this one's place, where it stands, turned so	Цей об'єкт стає на його місце, так само повернутий
+The selected roads become this type	Виділені дороги стають цим типом
+Facing north and standing upright, as it was made	Дивиться на північ і стоїть рівно, як був створений
+Back to the object it was a scaled copy of	Назад до об'єкта, масштабованою копією якого був
+It becomes part of the nearest road's objects and follows the road from then on	Стає об'єктом найближчої дороги і далі слідує за нею
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Шляхи об'єкта перехрестя, блокування та програма світлофора правляться на карті
+Its file shown in the file manager	Його файл показується у файловому менеджері
+Two pieces where the click was, still joined	Два шматки там, де був клік, усе ще з'єднані
+One piece again with the one before it, where the two make one curve	Знову один шматок із попереднім, якщо разом вони утворюють одну криву
+A straight line between its two ends; a road joined to it keeps its own shape	Пряма між його кінцями; приєднана дорога зберігає свою форму
+A flat polygon object inside the selected splines (a square, a car park)	Плоский багатокутний об'єкт усередині виділених сплайнів (площа, парковка)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Де дороги зустрічаються або перетинаються в межах 25 м від кліка, робиться перехрестя, як це робить авто-перехрестя
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Автобусна кишеня з того боку дороги, де був клік, з налаштуваннями кишені інструмента «Дороги»
+Edit this spline's .sli: its cross-section, textures and paths	Редагувати .sli цього сплайна: переріз, текстури та шляхи
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Запам'ятати тип дороги: «Тип дороги» запропонує його для інших доріг, а інструмент «Дороги» малює ним
+Each moved east or west to the east of the one in the properties (a column)	Кожен зсунутий на схід або захід до східної координати того, що у властивостях (стовпець)
+Each moved north or south to the north of the one in the properties (a row)	Кожен зсунутий на північ або південь до північної координати того, що у властивостях (ряд)
+The selection kept to be placed again, here and in other maps	Виділене зберігається, щоб ставити знову, тут і в інших картах
+The selection written as a 3D model (OBJ, glTF, FBX and more)	Виділене записується як 3D-модель (OBJ, glTF, FBX та ін.)
+This object put where the click was	Цей об'єкт ставиться туди, де був клік
+The ground round the click made level at its height there, blending back 6 m further out	Земля навколо кліка вирівнюється на її висоті там, із переходом ще 6 м
+The ruler starts here: the next click ends it	Лінійка починається тут: наступний клік її закінчує
+The camera turns round this point from now on, the eye staying where it is	Камера далі обертається навколо цієї точки, око лишається на місці
+The camera looks at this point from this height above it	Камера дивиться на цю точку з цієї висоти над нею
+The coordinates of the point clicked, to the clipboard	Координати точки кліка в буфер обміну
+Click the corners of a flat polygon object on the map	Клікайте кути плоского багатокутного об'єкта на карті
+An empty tile where the click was, next to the map	Порожній тайл там, де був клік, поряд із картою
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Інструмент «Тайли» з цим тайлом: його вода, ліхтарі та знімки праворуч
+The tile's ground, roads and objects written as an OBJ model	Земля, дороги та об'єкти тайла записуються як модель OBJ
+The tile and everything on it taken off the map (Undo brings it back)	Тайл і все на ньому прибирається з карти (скасування поверне)
+Select more things like this one	Вибрати ще такі самі
+Another object in its place: search the catalogue	Інший об'єкт на його місце: пошук у каталозі
+Align	Вирівняти
+Turn, lean and line up	Повернути, нахилити та вишикувати
+It hangs on another object	Він висить на іншому об'єкті
+Not under a tree or a hanging object	Не під деревом і не під підвішеним об'єктом
+What it is: its type, file, place and size	Що це: тип, файл, місце і розмір
+Right-click on the road itself to cut it there	Клацніть правою кнопкою по самій дорозі, щоб розрізати її там
+Nothing runs on into its start	У його початок нічого не входить
+Another road type for the selected roads: search the catalogue	Інший тип для виділених доріг: пошук у каталозі
+Straighten it, even its slope, lay it on the ground	Випрямити, вирівняти ухил, покласти на землю
+It is straight already	Він уже прямий
+Height and grade	Висота та ухил
+Heights, gradients, cant and headings at its two ends	Висоти, ухили, віраж і напрямки на двох кінцях
+Rows of lamps, posts or trees along the road	Ряди ліхтарів, стовпів або дерев уздовж дороги
+The models are not loaded yet	Моделі ще не завантажено
+Right-click on the road where the bay is to be	Клацніть правою кнопкою по дорозі там, де потрібна кишеня
+Needs two or more roads in one chain	Потрібні дві дороги або більше в одному ланцюжку
+What can be done to the selected roads	Що можна зробити з виділеними дорогами
+Only objects can be hidden	Сховати можна лише об'єкти
+Level the ground here	Вирівняти землю тут
+The ground round the click made level, this far out	Земля навколо кліка вирівнюється на такій відстані
+The tile the click was on	Тайл, на якому був клік
+Right-click on the ground to paste there	Клацніть правою кнопкою по землі, щоб вставити туди
+Select two or more things to group them	Виділіть дві речі або більше, щоб згрупувати
+It stands upright already	Він уже стоїть рівно
+It is not turned	Він не повернутий
+It is not scaled	Він не масштабований
+Needs three or more objects	Потрібні три об'єкти або більше
+Needs two or more things	Потрібні дві речі або більше
+Needs two or more objects	Потрібні два об'єкти або більше
+Place here	Поставити тут
+The object chosen in the catalogue or one used lately, put where the click was	Об'єкт із каталогу або нещодавно використаний ставиться туди, де був клік
+Look at this point from above, or turn round it	Дивитися на цю точку зверху або обертатися навколо неї
+Copy coordinates	Копіювати координати
+Where the click was, to the clipboard	Місце кліка в буфер обміну
+Hidden:	Сховано:
+Locked:	Заблоковано:
+Shown again:	Знову видно:
+Unlocked:	Розблоковано:
+No roads meet or cross here	Тут дороги не зустрічаються і не перетинаються
+Profile copied: Road type offers it for other roads	Профіль скопійовано: «Тип дороги» запропонує його для інших доріг
+Coordinates copied	Координати скопійовано
+Tile added:	Тайл додано:
+Its ends are too close together	Його кінці надто близько
+There is a tile here already	Тут уже є тайл
+Only a free object can go onto a road	На дорогу можна поставити лише вільний об'єкт

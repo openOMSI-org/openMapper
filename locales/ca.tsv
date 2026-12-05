@@ -4435,3 +4435,133 @@ stop line at	línia de detenció a
 moved by	desplaçat
 Show the whole junction (F)	Mostra tot el creuament (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrossega (o amb el botó dret): gira la vista, botó central: desplaça, roda: zoom
+The selection	La selecció
+What can be done to what is selected	Què es pot fer amb el que està seleccionat
+Beside the map	Al costat del mapa
+Nothing here	Res aquí
+How high above the point the camera's eye is	A quina alçada sobre el punt és l'ull de la càmera
+Words of its name or folder; empty: the same kind as this one	Paraules del nom o de la carpeta; buit: el mateix tipus que aquest
+More: type more of its name	Més: escriu més del nom
+Copy the file's path	Copia la ruta del fitxer
+Its path in the content folder, as the map's files name it	La seva ruta a la carpeta de contingut, tal com la donen els fitxers del mapa
+Hide	Amaga
+Lock	Bloqueja
+Show what is hidden	Mostra el que és amagat
+Unlock all	Desbloqueja-ho tot
+Same type on this tile	El mateix tipus en aquesta tessel·la
+Same type on the map	El mateix tipus al mapa
+Along the nearest road	Al llarg de la carretera més propera
+Reset rotation	Restableix el gir
+Reset scale	Restableix l'escala
+Put on the nearest road	Posa-ho a la carretera més propera
+Level the ground under it	Anivella el terra de sota
+Open its folder	Obre'n la carpeta
+The whole road	Tota la carretera
+Join with the piece before	Uneix amb la peça anterior
+Straighten	Redreça
+Make a junction here	Fes un creuament aquí
+Bus bay here	Baia d'autobús aquí
+Copy its profile	Copia'n el perfil
+Same east	El mateix est
+Same north	El mateix nord
+Save as preset…	Desa com a predefinit…
+Measure from here	Mesura des d'aquí
+Turn round this point	Gira entorn d'aquest punt
+East, north, height	Est, nord, alçada
+Tile and place on it	Tessel·la i lloc que hi ha
+Add a tile here	Afegeix-hi una tessel·la aquí
+Tile properties	Propietats de la tessel·la
+Export as OBJ…	Exporta com a OBJ…
+Remove the tile	Elimina la tessel·la
+Double-click	Doble clic
+The selection to the clipboard	La selecció al porta-retalls
+The selection to the clipboard, taken off the map	La selecció al porta-retalls, treta del mapa
+What was copied, put where the click was	El que es va copiar, posat on s'ha fet clic
+A copy of the selection beside it	Una còpia de la selecció al costat
+The selection taken off the map (Undo brings it back)	La selecció treta del mapa (Desfés la torna)
+Everything on the map	Tot el que hi ha al mapa
+The view moves to the selection	La vista es mou cap a la selecció
+Keep these together: a click on one selects all of them	Mantén-los junts: un clic en un selecciona tots
+They are single things again	Tornen a ser coses soltes
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Fora de la vista i dels clics fins que es mostri de nou o es tanqui el mapa; els fitxers del mapa no canvien
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Els clics i els requadres de la vista el passen per alt, així que no es pot moure per error; fins que es desbloquegi o es tanqui el mapa
+Everything hidden from this menu is drawn again and selected	Tot el que s'ha amagat des d'aquest menú es dibuixa de nou i queda seleccionat
+Everything locked from this menu can be clicked again and is selected	Tot el que s'ha bloquejat des d'aquest menú es pot tornar a clicar i queda seleccionat
+Every one of this type on the tile it stands on	Tots d'aquest tipus a la tessel·la on es troba
+This object takes this one's place, where it stands, turned so	Aquest objecte pren el lloc d'aquest, on és, girat així
+The selected roads become this type	Les carreteres seleccionades passen a ser d'aquest tipus
+Facing north and standing upright, as it was made	Mirant al nord i dret, tal com es va fer
+Back to the object it was a scaled copy of	Torna a l'objecte del qual era una còpia escalada
+It becomes part of the nearest road's objects and follows the road from then on	Passa a formar part dels objectes de la carretera més propera i la segueix des d'aleshores
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Els camins d'un objecte de pas o creuament, el seu bloqueig i el programa del semàfor, editats al mapa
+Its file shown in the file manager	El seu fitxer mostrat al gestor de fitxers
+Two pieces where the click was, still joined	Dues peces on s'ha fet clic, encara unides
+One piece again with the one before it, where the two make one curve	Una sola peça de nou amb l'anterior, on les dues fan una sola corba
+A straight line between its two ends; a road joined to it keeps its own shape	Una línia recta entre els dos extrems; una carretera unida a ella conserva la seva forma
+A flat polygon object inside the selected splines (a square, a car park)	Un objecte polígon pla dins dels splines seleccionats (una plaça, un aparcament)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Allà on carreteres es troben o es creuen a menys de 25 m del clic, es fa un creuament, com ho fa l'Auto-creuament
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Una baia d'autobús al costat de la carretera on s'ha fet clic, amb els ajustos de baia de l'eina Carreteres
+Edit this spline's .sli: its cross-section, textures and paths	Edita el .sli d'aquest spline: secció, textures i camins
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Recorda'n el tipus de carretera: Tipus de carretera l'ofereix per a altres carreteres i l'eina Carreteres dibuixa amb ell
+Each moved east or west to the east of the one in the properties (a column)	Cada un mogut a l'est o a l'oest fins a l'est del de les propietats (una columna)
+Each moved north or south to the north of the one in the properties (a row)	Cada un mogut al nord o al sud fins al nord del de les propietats (una fila)
+The selection kept to be placed again, here and in other maps	La selecció guardada per tornar-la a col·locar, aquí i en altres mapes
+The selection written as a 3D model (OBJ, glTF, FBX and more)	La selecció escrita com a model 3D (OBJ, glTF, FBX i més)
+This object put where the click was	Aquest objecte posat on s'ha fet clic
+The ground round the click made level at its height there, blending back 6 m further out	El terra al voltant del clic anivellat a l'altura d'allà, fonent-se 6 m més enllà
+The ruler starts here: the next click ends it	La regla comença aquí: el clic següent l'acaba
+The camera turns round this point from now on, the eye staying where it is	La càmera gira des d'ara entorn d'aquest punt, i l'ull es queda on és
+The camera looks at this point from this height above it	La càmera mira aquest punt des d'aquesta altura per sobre
+The coordinates of the point clicked, to the clipboard	Les coordenades del punt clicat, al porta-retalls
+Click the corners of a flat polygon object on the map	Fes clic als vèrtexs d'un objecte polígon pla al mapa
+An empty tile where the click was, next to the map	Una tessel·la buida on s'ha fet clic, al costat del mapa
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	L'eina Tessel·les amb aquesta tessel·la triada: aigua, llums i imatges a la dreta
+The tile's ground, roads and objects written as an OBJ model	El terra, les carreteres i els objectes de la tessel·la escrits com a model OBJ
+The tile and everything on it taken off the map (Undo brings it back)	La tessel·la i tot el que hi ha treta del mapa (Desfés la torna)
+Select more things like this one	Selecciona més coses com aquesta
+Another object in its place: search the catalogue	Un altre objecte al seu lloc: cerca al catàleg
+Align	Alinea
+Turn, lean and line up	Gira, inclina i alinea
+It hangs on another object	Penja d'un altre objecte
+Not under a tree or a hanging object	No sota un arbre ni un objecte penjat
+What it is: its type, file, place and size	Què és: tipus, fitxer, lloc i mida
+Right-click on the road itself to cut it there	Fes clic dret a la carretera mateixa per tallar-la allà
+Nothing runs on into its start	Res no hi continua cap al seu inici
+Another road type for the selected roads: search the catalogue	Un altre tipus de carretera per a les carreteres seleccionades: cerca al catàleg
+Straighten it, even its slope, lay it on the ground	Redreça-la, fes-ne uniforme el pendent, posa-la a terra
+It is straight already	Ja és recta
+Height and grade	Alçada i pendent
+Heights, gradients, cant and headings at its two ends	Alçades, pendents, peralt i rumbs als seus dos extrems
+Rows of lamps, posts or trees along the road	Fileres de fanals, pals o arbres al llarg de la carretera
+The models are not loaded yet	Els models encara no estan carregats
+Right-click on the road where the bay is to be	Fes clic dret a la carretera on ha d'anar la baia
+Needs two or more roads in one chain	Cal tenir dues o més carreteres en una cadena
+What can be done to the selected roads	Què es pot fer amb les carreteres seleccionades
+Only objects can be hidden	Només es poden amagar objectes
+Level the ground here	Anivella el terra aquí
+The ground round the click made level, this far out	El terra al voltant del clic anivellat, fins a aquesta distància
+The tile the click was on	La tessel·la on s'ha fet clic
+Right-click on the ground to paste there	Fes clic dret al terra per enganxar-hi
+Select two or more things to group them	Selecciona dues o més coses per agrupar-les
+It stands upright already	Ja està dret
+It is not turned	No està girat
+It is not scaled	No està escalat
+Needs three or more objects	Calen tres o més objectes
+Needs two or more things	Calen dues o més coses
+Needs two or more objects	Calen dos o més objectes
+Place here	Col·loca aquí
+The object chosen in the catalogue or one used lately, put where the click was	L'objecte triat al catàleg o un d'usat fa poc, posat on s'ha fet clic
+Look at this point from above, or turn round it	Mira aquest punt des de dalt, o gira entorn d'ell
+Copy coordinates	Copia les coordenades
+Where the click was, to the clipboard	On s'ha fet clic, al porta-retalls
+Hidden:	Amagat:
+Locked:	Bloquejat:
+Shown again:	Mostrat de nou:
+Unlocked:	Desbloquejat:
+No roads meet or cross here	Cap carretera es troba ni es creua aquí
+Profile copied: Road type offers it for other roads	Perfil copiat: Tipus de carretera l'ofereix per a altres carreteres
+Coordinates copied	Coordenades copiades
+Tile added:	Tessel·la afegida:
+Its ends are too close together	Els seus extrems són massa a prop
+There is a tile here already	Ja hi ha una tessel·la aquí
+Only a free object can go onto a road	Només un objecte lliure es pot posar sobre una carretera

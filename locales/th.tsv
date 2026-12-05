@@ -4435,3 +4435,133 @@ stop line at	เส้นหยุดที่
 moved by	ย้ายไป
 Show the whole junction (F)	แสดงทางแยกทั้งหมด (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	ลาก (หรือลากด้วยปุ่มขวา): หมุนมุมมอง, ลากปุ่มกลาง: เลื่อน, ลูกกลิ้ง: ซูม
+The selection	ส่วนที่เลือก
+What can be done to what is selected	สิ่งที่ทำได้กับส่วนที่เลือก
+Beside the map	ข้างแผนที่
+Nothing here	ที่นี่ไม่มีอะไร
+How high above the point the camera's eye is	ความสูงของตากล้องเหนือจุดนี้
+Words of its name or folder; empty: the same kind as this one	คำในชื่อหรือโฟลเดอร์ ถ้าว่าง: ชนิดเดียวกับอันนี้
+More: type more of its name	เพิ่มเติม: พิมพ์ชื่อให้มากขึ้น
+Copy the file's path	คัดลอกพาธของไฟล์
+Its path in the content folder, as the map's files name it	พาธในโฟลเดอร์เนื้อหา ตามที่ไฟล์ของแผนที่เรียก
+Hide	ซ่อน
+Lock	ล็อก
+Show what is hidden	แสดงสิ่งที่ซ่อนไว้
+Unlock all	ปลดล็อกทั้งหมด
+Same type on this tile	ชนิดเดียวกันบนไทล์นี้
+Same type on the map	ชนิดเดียวกันบนแผนที่
+Along the nearest road	ตามถนนที่ใกล้ที่สุด
+Reset rotation	รีเซ็ตการหมุน
+Reset scale	รีเซ็ตขนาด
+Put on the nearest road	วางบนถนนที่ใกล้ที่สุด
+Level the ground under it	ปรับระดับพื้นดินใต้มัน
+Open its folder	เปิดโฟลเดอร์ของมัน
+The whole road	ทั้งเส้นถนน
+Join with the piece before	ต่อกับชิ้นก่อนหน้า
+Straighten	ทำให้ตรง
+Make a junction here	สร้างทางแยกที่นี่
+Bus bay here	ช่องจอดรถบัสที่นี่
+Copy its profile	คัดลอกโปรไฟล์
+Same east	ตะวันออกเท่ากัน
+Same north	เหนือเท่ากัน
+Save as preset…	บันทึกเป็นพรีเซ็ต…
+Measure from here	วัดจากตรงนี้
+Turn round this point	หมุนรอบจุดนี้
+East, north, height	ตะวันออก เหนือ ความสูง
+Tile and place on it	ไทล์และตำแหน่งบนไทล์
+Add a tile here	เพิ่มไทล์ที่นี่
+Tile properties	คุณสมบัติของไทล์
+Export as OBJ…	ส่งออกเป็น OBJ…
+Remove the tile	ลบไทล์
+Double-click	ดับเบิลคลิก
+The selection to the clipboard	ส่วนที่เลือกไปยังคลิปบอร์ด
+The selection to the clipboard, taken off the map	ส่วนที่เลือกไปยังคลิปบอร์ด และนำออกจากแผนที่
+What was copied, put where the click was	สิ่งที่คัดลอกไว้จะถูกวางตรงที่คลิก
+A copy of the selection beside it	สำเนาของส่วนที่เลือกวางไว้ข้างๆ
+The selection taken off the map (Undo brings it back)	นำส่วนที่เลือกออกจากแผนที่ (เลิกทำจะนำกลับมา)
+Everything on the map	ทุกอย่างบนแผนที่
+The view moves to the selection	มุมมองเลื่อนไปที่ส่วนที่เลือก
+Keep these together: a click on one selects all of them	จัดให้อยู่ด้วยกัน: คลิกอันเดียวจะเลือกทั้งหมด
+They are single things again	กลับเป็นชิ้นเดี่ยวอีกครั้ง
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	ถูกเว้นจากมุมมองและการคลิกจนกว่าจะแสดงอีกครั้งหรือปิดแผนที่ ไฟล์ของแผนที่ไม่เปลี่ยน
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	การคลิกและกรอบเลือกในมุมมองจะผ่านมันไป จึงไม่ถูกย้ายโดยไม่ตั้งใจ จนกว่าจะปลดล็อกหรือปิดแผนที่
+Everything hidden from this menu is drawn again and selected	ทุกอย่างที่ซ่อนจากเมนูนี้จะแสดงอีกครั้งและถูกเลือก
+Everything locked from this menu can be clicked again and is selected	ทุกอย่างที่ล็อกจากเมนูนี้จะคลิกได้อีกครั้งและถูกเลือก
+Every one of this type on the tile it stands on	ทุกอันของชนิดนี้บนไทล์ที่มันอยู่
+This object takes this one's place, where it stands, turned so	วัตถุนี้จะเข้าแทนที่ตำแหน่งของอันนี้ ในทิศทางเดียวกัน
+The selected roads become this type	ถนนที่เลือกจะเปลี่ยนเป็นชนิดนี้
+Facing north and standing upright, as it was made	หันไปทางเหนือและตั้งตรง ตามที่สร้างมา
+Back to the object it was a scaled copy of	กลับไปเป็นวัตถุที่มันเป็นสำเนาปรับขนาดมา
+It becomes part of the nearest road's objects and follows the road from then on	กลายเป็นส่วนหนึ่งของวัตถุของถนนที่ใกล้ที่สุด และตามถนนนั้นไปจากนี้
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	แก้ไขบนแผนที่: เส้นทางของวัตถุทางแยก การปิดกั้น และโปรแกรมสัญญาณไฟจราจร
+Its file shown in the file manager	แสดงไฟล์ของมันในตัวจัดการไฟล์
+Two pieces where the click was, still joined	สองชิ้นตรงที่คลิก ยังคงเชื่อมต่อกัน
+One piece again with the one before it, where the two make one curve	กลับเป็นชิ้นเดียวกับชิ้นก่อนหน้า เมื่อทั้งสองรวมเป็นเส้นโค้งเดียว
+A straight line between its two ends; a road joined to it keeps its own shape	เส้นตรงระหว่างปลายทั้งสอง ถนนที่เชื่อมอยู่ยังคงรูปร่างของตัวเอง
+A flat polygon object inside the selected splines (a square, a car park)	วัตถุรูปหลายเหลี่ยมแบนภายในสไปลน์ที่เลือก (ลาน ที่จอดรถ)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	ตรงที่ถนนมาบรรจบหรือตัดกันภายใน 25 m จากจุดคลิก จะสร้างทางแยกเหมือนที่ทางแยกอัตโนมัติสร้าง
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	ช่องจอดรถบัสข้างถนนด้านที่คลิก ด้วยการตั้งค่าช่องจอดของเครื่องมือถนน
+Edit this spline's .sli: its cross-section, textures and paths	แก้ไข .sli ของสไปลน์นี้: หน้าตัด พื้นผิว และเส้นทาง
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	จดจำชนิดถนน: "ชนิดถนน" จะเสนอให้ถนนอื่น และเครื่องมือถนนจะวาดด้วยชนิดนี้
+Each moved east or west to the east of the one in the properties (a column)	แต่ละอันย้ายไปทางตะวันออกหรือตะวันตกให้ตรงกับพิกัดตะวันออกของอันที่อยู่ในคุณสมบัติ (เป็นคอลัมน์)
+Each moved north or south to the north of the one in the properties (a row)	แต่ละอันย้ายไปทางเหนือหรือใต้ให้ตรงกับพิกัดเหนือของอันที่อยู่ในคุณสมบัติ (เป็นแถว)
+The selection kept to be placed again, here and in other maps	เก็บส่วนที่เลือกไว้วางใหม่ได้ ทั้งที่นี่และในแผนที่อื่น
+The selection written as a 3D model (OBJ, glTF, FBX and more)	เขียนส่วนที่เลือกเป็นโมเดล 3D (OBJ, glTF, FBX และอื่นๆ)
+This object put where the click was	วางวัตถุนี้ตรงที่คลิก
+The ground round the click made level at its height there, blending back 6 m further out	ปรับระดับพื้นดินรอบจุดคลิกให้เท่าความสูงตรงนั้น และไล่ระดับกลับออกไปอีก 6 m
+The ruler starts here: the next click ends it	ไม้บรรทัดเริ่มที่นี่: คลิกถัดไปคือจุดสิ้นสุด
+The camera turns round this point from now on, the eye staying where it is	จากนี้กล้องจะหมุนรอบจุดนี้ ตากล้องอยู่ที่เดิม
+The camera looks at this point from this height above it	กล้องมองจุดนี้จากความสูงนี้เหนือจุด
+The coordinates of the point clicked, to the clipboard	คัดลอกพิกัดของจุดที่คลิกไปยังคลิปบอร์ด
+Click the corners of a flat polygon object on the map	คลิกมุมของวัตถุรูปหลายเหลี่ยมแบนบนแผนที่
+An empty tile where the click was, next to the map	ไทล์ว่างตรงที่คลิก ข้างแผนที่
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	เครื่องมือไทล์ที่เลือกไทล์นี้ไว้: น้ำ โคมไฟ และภาพถ่ายอยู่ทางขวา
+The tile's ground, roads and objects written as an OBJ model	พื้นดิน ถนน และวัตถุของไทล์ เขียนเป็นโมเดล OBJ
+The tile and everything on it taken off the map (Undo brings it back)	นำไทล์และทุกอย่างบนไทล์ออกจากแผนที่ (เลิกทำจะนำกลับมา)
+Select more things like this one	เลือกสิ่งที่คล้ายกันเพิ่ม
+Another object in its place: search the catalogue	วัตถุอื่นแทนที่มัน: ค้นหาในแค็ตตาล็อก
+Align	จัดแนว
+Turn, lean and line up	หมุน เอียง และเรียงแนว
+It hangs on another object	มันห้อยอยู่กับวัตถุอื่น
+Not under a tree or a hanging object	ไม่ได้อยู่ใต้ต้นไม้หรือวัตถุที่ห้อยอยู่
+What it is: its type, file, place and size	มันคืออะไร: ชนิด ไฟล์ ตำแหน่ง และขนาด
+Right-click on the road itself to cut it there	คลิกขวาที่ตัวถนนเพื่อตัดตรงนั้น
+Nothing runs on into its start	ไม่มีอะไรต่อเข้ามาที่จุดเริ่มต้น
+Another road type for the selected roads: search the catalogue	ชนิดถนนอื่นสำหรับถนนที่เลือก: ค้นหาในแค็ตตาล็อก
+Straighten it, even its slope, lay it on the ground	ทำให้ตรง ปรับความลาดให้สม่ำเสมอ วางลงบนพื้น
+It is straight already	มันตรงอยู่แล้ว
+Height and grade	ความสูงและความลาดชัน
+Heights, gradients, cant and headings at its two ends	ความสูง ความลาด ความเอียงโค้ง และทิศทางที่ปลายทั้งสอง
+Rows of lamps, posts or trees along the road	แถวโคมไฟ เสา หรือต้นไม้ตามถนน
+The models are not loaded yet	ยังไม่ได้โหลดโมเดล
+Right-click on the road where the bay is to be	คลิกขวาบนถนนตรงที่จะวางช่องจอด
+Needs two or more roads in one chain	ต้องมีถนนสองเส้นขึ้นไปในสายเดียวกัน
+What can be done to the selected roads	สิ่งที่ทำได้กับถนนที่เลือก
+Only objects can be hidden	ซ่อนได้เฉพาะวัตถุ
+Level the ground here	ปรับระดับพื้นดินที่นี่
+The ground round the click made level, this far out	ปรับระดับพื้นดินรอบจุดคลิกในระยะนี้
+The tile the click was on	ไทล์ที่คลิก
+Right-click on the ground to paste there	คลิกขวาที่พื้นเพื่อวางตรงนั้น
+Select two or more things to group them	เลือกตั้งแต่สองอย่างขึ้นไปเพื่อจัดกลุ่ม
+It stands upright already	มันตั้งตรงอยู่แล้ว
+It is not turned	มันไม่ได้หมุน
+It is not scaled	มันไม่ได้ปรับขนาด
+Needs three or more objects	ต้องมีวัตถุสามชิ้นขึ้นไป
+Needs two or more things	ต้องมีสองอย่างขึ้นไป
+Needs two or more objects	ต้องมีวัตถุสองชิ้นขึ้นไป
+Place here	วางที่นี่
+The object chosen in the catalogue or one used lately, put where the click was	วัตถุที่เลือกในแค็ตตาล็อกหรือที่ใช้ล่าสุด วางตรงที่คลิก
+Look at this point from above, or turn round it	มองจุดนี้จากด้านบน หรือหมุนรอบจุดนี้
+Copy coordinates	คัดลอกพิกัด
+Where the click was, to the clipboard	ตำแหน่งที่คลิกไปยังคลิปบอร์ด
+Hidden:	ซ่อนแล้ว:
+Locked:	ล็อกแล้ว:
+Shown again:	แสดงอีกครั้ง:
+Unlocked:	ปลดล็อกแล้ว:
+No roads meet or cross here	ไม่มีถนนมาบรรจบหรือตัดกันที่นี่
+Profile copied: Road type offers it for other roads	คัดลอกโปรไฟล์แล้ว: "ชนิดถนน" จะเสนอให้ถนนอื่น
+Coordinates copied	คัดลอกพิกัดแล้ว
+Tile added:	เพิ่มไทล์แล้ว:
+Its ends are too close together	ปลายทั้งสองอยู่ใกล้กันเกินไป
+There is a tile here already	มีไทล์อยู่ที่นี่แล้ว
+Only a free object can go onto a road	วางบนถนนได้เฉพาะวัตถุอิสระ
