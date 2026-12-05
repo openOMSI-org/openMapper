@@ -3541,3 +3541,218 @@ Branch created; now on	Větev vytvořena; nyní na
 Branch created:	Větev vytvořena:
 New branch from here	Nová větev odsud
 A new branch that starts from this version	Nová větev začínající touto verzí
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	Úprava souboru .sli tohoto splajnu: jeho příčný řez ve 2D a 3D, stěny, textury a jejich mapování, pruhy a výškové profily
+Asphalt	Asfalt
+Concrete	Beton
+Cobblestones	Dlažební kostky
+Dirt	Hlína
+Grass	Tráva
+Gravel	Štěrk
+Deep snow	Hluboký sníh
+Snowfall	Sněžení
+Could not find the file	Soubor nebyl nalezen
+A new spline	Nový splajn
+Could not read the file	Soubor se nepodařilo přečíst
+Not written	Nezapsáno
+Save the spline	Uložit splajn
+new spline	nový splajn
+Start a new spline: one face 3 m wide with a lane	Začít nový splajn: jedna stěna široká 3 m s pruhem
+Open…	Otevřít…
+Open a .sli file	Otevřít soubor .sli
+Selected road	Vybraná silnice
+Open the spline selected on the map:	Otevřít splajn vybraný na mapě:
+The other splines of this folder: pick one to open it	Ostatní splajny z této složky: vyberte jeden, aby se otevřel
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	Uložit .sli (Ctrl+S). Splajn z instalace OMSI 2 se uloží do složky content, na stejné místo
+Save the .sli under another name	Uložit .sli pod jiným názvem
+Save, then lay this road on the map with the Roads tool	Uložit a pak položit tuto silnici na mapu nástrojem Silnice
+Insert .sli…	Vložit .sli…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Přinést stěny, textury a pruhy jiného splajnu, vedle tohoto, vpravo
+Undo (Ctrl+Z)	Zpět (Ctrl+Z)
+Redo (Ctrl+Y)	Znovu (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	Příčný řez a silnice ve 3D vedle sebe
+Only the cross-section	Jen příčný řez
+Only the road in 3D	Jen silnice ve 3D
+The file's text, to read or edit by hand	Text souboru, ke čtení nebo ruční úpravě
+Back to a window	Zpět do okna
+Fill the screen	Vyplnit obrazovku
+Read the text as the spline (one step of the history)	Přečíst text jako splajn (jeden krok historie)
+The text has no [texture], [profile] or [path]	Text neobsahuje [texture], [profile] ani [path]
+Show the text as the spline is now	Ukázat text, jak splajn vypadá teď
+Changes not saved	Změny nejsou uloženy
+This spline has changes that are not saved.	Tento splajn má neuložené změny.
+Save them, then go on	Uložit je a pokračovat
+Discard	Zahodit
+Drop the changes and go on	Zahodit změny a pokračovat
+Stay with this spline	Zůstat u tohoto splajnu
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	Kliknutí vybírá rohy příčného řezu (1); ve 3D je roh hrana, kterou kreslí podél silnice
+A click picks faces, the strips between two corners (2)	Kliknutí vybírá stěny, pásy mezi dvěma rohy (2)
+Move joined corners together	Posouvat spojené rohy společně
+Snap to grid	Přichytávat k mřížce
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	Tažené rohy dosednou na mřížku, otáčení jde po 5°, měřítko po 5 % (Ctrl při tažení: naopak)
+The grid's step	Krok mřížky
+Nothing selected: click a corner or a face, or draw a box	Nic nevybráno: klikněte na roh nebo stěnu, nebo nakreslete rámeček
+corners	rohy
+lanes	pruhy
+heights	výšky
+no name in the file	v souboru není název
+Strip	Pás
+The [profile] the selection is in, named by the comment the file has before it	[profile], ve kterém výběr leží, pojmenovaný komentářem před ním v souboru
+Select every corner or face (Ctrl+A)	Vybrat všechny rohy nebo stěny (Ctrl+A)
+Whole strips	Celé pásy
+Grow the selection to the whole strips ([profile]) it touches (L)	Rozšířit výběr na celé pásy ([profile]), kterých se dotýká (L)
+Select nothing (Esc)	Nevybrat nic (Esc)
+Across	Napříč
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	Kde leží střed výběru, v metrech vpravo od osy splajnu: po zadání se výběr přesune tam
+The selection's middle above the spline's line	Střed výběru nad osou splajnu
+The face's width across: its right corner moves, and with "push" the road to its right goes along	Šířka stěny: její pravý roh se posune a s „push“ i silnice vpravo od ní
+push	push
+A wider face pushes everything to its right along, a narrower one pulls it in	Širší stěna posune vše vpravo od sebe, užší to přitáhne
+How much higher the face's second corner is than its first (a kerb's height, a slope)	O kolik výš leží druhý roh stěny než první (výška obrubníku, svah)
+Length · slope	Délka · sklon
+The angle the buttons turn by	Úhel, o který tlačítka otáčejí
+Turn the selection anticlockwise about its middle	Otočit výběr proti směru hodin kolem jeho středu
+Turn the selection clockwise about its middle	Otočit výběr po směru hodin kolem jeho středu
+Up	Nahoru
+Scale the selection about its middle by these factors	Změnit měřítko výběru kolem jeho středu těmito činiteli
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	Kopie výběru vedle, vpravo (Ctrl+D). Pruhy se přidávají na konec, aby mapy ty své zachovaly
+Mirror the selection in place, about its middle (M)	Zrcadlit výběr na místě kolem jeho středu (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	Zrcadlená kopie na druhé straně osy splajnu: chodník vlevo z toho vpravo. Jeho pruhy vedou opačným směrem
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Rozpůlit každou vybranou stěnu novým rohem uprostřed (pravý klik na stěnu ji rozdělí tam, kam kliknete)
+Extend	Prodloužit
+A new face from the selected end corner of a strip, a metre on the way its last face goes	Nová stěna z vybraného koncového rohu pásu, metr ve směru její poslední stěny
+New face	Nová stěna
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	Nový pás o jedné stěně, široký 3 m, vpravo od všeho, s texturou vybranou níže
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	Odebrat výběr (Del): stěna přeruší svůj pás, roh spojí stěny po obou stranách
+Faces UV mapping	UV mapování stěn
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	Položit texturu rovnoměrně na vybrané stěny podle délky, od jejího začátku přes její šířku (natažené mapování se vyrovná)
+The texture once across the selected faces, from 0 to 1	Textura jednou přes vybrané stěny, od 0 do 1
+Slide the texture to the left by the step	Posunout texturu doleva o krok
+Slide the texture to the right by the step	Posunout texturu doprava o krok
+The texture the other way round across the faces	Textura přes stěny opačně
+U start	Začátek U
+Where across the texture the faces begin (0 its left edge, 1 its right)	Kde v textuře stěny začínají (0 její levý okraj, 1 pravý)
+U scale	Měřítko U
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	Kolik textury leží přes stěny (1: jednou, 2: dvakrát, záporné: zrcadlově)
+Keep U and V scale in step, so the texture keeps its proportions	Držet měřítko U a V spolu, aby textura zachovala proporce
+V scale	Měřítko V
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Kolikrát se textura opakuje na metr podél silnice (čtvrtá hodnota [profilepnt] v OMSI)
+How far the arrows slide the texture	O kolik šipky texturu posouvají
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: textura běží jednou přes celý splajn, jakkoli dlouhý (prověšené dráty), místo měřítko V krát na metr. Platí pro texturu, pro všechny její stěny
+Texture properties	Vlastnosti textury
+No texture: add one in the strip below	Žádná textura: přidejte ji v pásu níže
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	Soubor textury, jak ho .sli nazývá: hledá se ve složce textur splajnu, pak v Texture
+Change main texture…	Změnit hlavní texturu…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	Jiný obrázek pro tuto texturu (všechny její stěny): jeden ze složky textur splajnu nebo libovolný (zkopíruje se tam)
+Alpha mode	Režim alfa
+No alpha	Bez alfa
+See-through	Průhledná
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: alfa obrázku vyřízne do stěny díry (plot) nebo ji nechá prosvítat (sklo); žádná: plná
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: textura běží jednou přes celý splajn, jakkoli dlouhý, místo na metr
+In the texture's .cfg (for everything using this picture)	V .cfg textury (pro vše, co tento obrázek používá)
+The picture is not found, so its .cfg cannot be set	Obrázek nebyl nalezen, jeho .cfg proto nejde nastavit
+Moisture	Vlhkost
+[moisture]: the surface gets wet and dark in the rain	[moisture]: povrch za deště zvlhne a ztmavne
+Puddles	Kaluže
+[puddles]: water stands on it in puddles in the rain	[puddles]: za deště na něm stojí voda v kalužích
+Terrain mapping	Mapování terénu
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: textura se klade podle souřadnic mapy, jako terén, ne podél silnice
+with alpha	s alfa
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: mapování terénu s alfou obrázku splývající se zemí
+Not set (asphalt)	Nenastaveno (asfalt)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: po čem se kola valí (jejich zvuk a přilnavost; Axle_SurfaceID ve skriptech)
+Written with the next save	Zapíše se při dalším uložení
+Season pictures (folders beside the texture)	Obrázky ročních dob (složky vedle textury)
+summer's	letní
+Choose the picture OMSI shows in this season: it is copied into	Vyberte obrázek, který OMSI v tomto ročním období ukazuje: zkopíruje se do
+PBR settings… (openOMSI only)	Nastavení PBR… (jen openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Normálové mapy, mapy drsnosti a stínů z textur tohoto splajnu. Kreslí je jen openOMSI; OMSI 2 je ignoruje
+Patchwork chain	Patchworkový řetěz
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: obrázek se podélně nařeže na části, které po sobě podél silnice následují v náhodném pořadí, jak dovolují písmena řetězu
+Part length	Délka části
+About how many metres each part takes	Zhruba kolik metrů každá část zabere
+Chain	Řetěz
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Písmena: část i vede od písmene i k písmenu i+1; části na sebe navazují tam, kde se jejich písmena shodují
+Weights	Váhy
+One digit per part: how often it is drawn	Jedna číslice na část: jak často se losuje
+Reversible	Obrátitelná
+One 0 or 1 per part: whether it may also be laid backwards	Jedna 0 nebo 1 na část: zda ji lze položit i pozpátku
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI tento řetěz vynechá: potřebuje jednu váhu a jednu 0/1 na část (o jednu méně než písmen)
+Lanes (paths)	Pruhy (cesty)
+Show the lanes in the views	Ukázat pruhy v pohledech
+Add lane	Přidat pruh
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Nový pruh, široký 3,5 m, uprostřed výběru (nebo osy splajnu), stojící na tamních stěnách. Přidá se na konec, aby čísla, podle nichž mapy znají ostatní, zůstala
+No lanes: nothing drives or walks on this spline	Žádné pruhy: nic po tomto splajnu nejezdí ani nechodí
+Select the lane (its number is how maps and timetables know it)	Vybrat pruh (jeho číslo je to, podle čeho ho znají mapy a jízdní řády)
+Who uses the lane: cars and buses, people, trains and trams	Kdo pruh používá: auta a autobusy, lidé, vlaky a tramvaje
+The lane's middle, metres to the right of the spline's line	Střed pruhu, v metrech vpravo od osy splajnu
+The lane's width	Šířka pruhu
+↑ along the spline	↑ podél splajnu
+↓ against it	↓ proti němu
+↕ both ways	↕ oběma směry
+Which way the lane is driven or walked	Kterým směrem se pruhem jezdí nebo chodí
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	Odebrat pruh (pruhy za ním dostanou číslo o jedna nižší: mapy, které je používají, je možná třeba zkontrolovat)
+How high the lane runs above the spline's line	Jak vysoko pruh vede nad osou splajnu
+Written as [path_2], with a sixth value some add-ons use	Zapisuje se jako [path_2], se šestou hodnotou, kterou používají některé doplňky
+[path_2]'s sixth value	Šestá hodnota [path_2]
+Show the height profiles in the views (dashed, light blue)	Ukázat výškové profily v pohledech (čárkované, světle modré)
+From the faces	Ze stěn
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	Vytvořit výškové profily znovu z horní strany stěn (bez svislých): kudy jezdí vozidla a chodí lidé. Stávající se nahradí
+A height profile under each selected face (or a flat one 3 m wide)	Výškový profil pod každou vybranou stěnou (nebo plochý, široký 3 m)
+Select the height profile	Vybrat výškový profil
+Where it starts across	Kde začíná napříč
+Where it ends across	Kde končí napříč
+Its height at the start	Jeho výška na začátku
+Its height at the end	Jeho výška na konci
+Take it away	Odebrat
+Half cant width	Poloviční šířka převýšení
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: polovina šířky, přes kterou se měří převýšení; koleje používají polovinu rozchodu
+Only in the editor	Jen v editoru
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: splajn se ve hře nekreslí (AI cesta pod silnicí)
+[length] as the file gives it	[length], jak ho udává soubor
+Rail values ([rail_enh], [third_rail])	Hodnoty kolejí ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	Hodnota bloku, v pořadí, v jakém je soubor zapisuje
+Terrain hole outlines	Obrysy děr v terénu
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: zůstanou, jak jsou (upravte je v pohledu Text)
+Split the face here	Rozdělit stěnu zde
+A new corner in the face where you clicked	Nový roh ve stěně, kam jste klikli
+Select the whole strip	Vybrat celý pás
+Every face of this [profile] (double-click does it too)	Každá stěna tohoto [profile] (dvojklik to také udělá)
+Give this texture to the selected faces	Dát tuto texturu vybraným stěnám
+A copy beside it, to its right (Ctrl+D)	Kopie vedle, vpravo (Ctrl+D)
+Mirror copy to the other side	Zrcadlená kopie na druhou stranu
+A mirrored copy on the other side of the spline's line	Zrcadlená kopie na druhé straně osy splajnu
+Mirror in place	Zrcadlit na místě
+Mirror about the selection's middle (M)	Zrcadlit kolem středu výběru (M)
+Take the selection away (Del)	Odebrat výběr (Del)
+Add a lane here	Přidat sem pruh
+A new lane, 3.5 m wide, where you clicked, on the faces there	Nový pruh, široký 3,5 m, kam jste klikli, na tamních stěnách
+No textures: add one	Žádné textury: přidejte jednu
+TEXTURES	TEXTURY
+Add new	Přidat novou
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Přidat texturu: jeden z obrázků ve složce textur splajnu nebo libovolný obrázek (zkopíruje se tam)
+Move the texture one place to the left (its faces keep their picture)	Posunout texturu o jedno místo doleva (její stěny si ponechají obrázek)
+Move the texture one place to the right (its faces keep their picture)	Posunout texturu o jedno místo doprava (její stěny si ponechají obrázek)
+Take the texture away: its faces take the texture before it	Odebrat texturu: její stěny převezmou texturu před ní
+Take the texture away	Odebrat texturu
+The picture is not found	Obrázek nebyl nalezen
+Faces drawn with it:	Stěny jí kreslené:
+Click: give it to the selected faces	Klik: dát ji vybraným stěnám
+Click: show its properties. Double-click: select its faces	Klik: ukázat její vlastnosti. Dvojklik: vybrat její stěny
+The spline's texture folder has no pictures	Složka textur splajnu neobsahuje žádné obrázky
+In the spline's texture folder:	Ve složce textur splajnu:
+Other picture…	Jiný obrázek…
+Any picture: it is copied into the spline's texture folder	Libovolný obrázek: zkopíruje se do složky textur splajnu
+Turning (Ctrl: free)	Otáčení (Ctrl: volně)
+Scaling (Ctrl: free)	Měřítko (Ctrl: volně)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	Vybírat rohy příčného řezu (1). Ve 3D je roh hrana, kterou kreslí podél silnice
+Pick faces: the strip between two corners along the road (2)	Vybírat stěny: pás mezi dvěma rohy podél silnice (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Úchyty posunu (W): tažením šipky posouvejte podél ní, kruhem volně
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Úchyt otáčení (E): tažením kruhu otočíte výběr kolem jeho středu (po 5° při přichytávání)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Úchyty měřítka (R): tažením čtverce natáhnete podél té osy, kruhem v obou
+Show the whole cross-section (F)	Ukázat celý příčný řez (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	Které obrázky textur ukázat: OMSI bere obrázek ročního období ze složek Winter, WinterSnow a WinterSnowfall vedle nich
+How long a stretch of the road the view shows (only the view)	Jak dlouhý úsek silnice pohled ukazuje (jen pohled)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Ohnout úsek na tento poloměr, aby byl příčný řez vidět v oblouku: kladný doprava, 0 rovně (jen pohled)
+Front	Zepředu
+Look along the road from its start	Dívat se podél silnice od jejího začátku

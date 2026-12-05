@@ -3541,3 +3541,218 @@ Branch created; now on	Nagawa ang branch; nasa ngayon
 Branch created:	Nagawa ang branch:
 New branch from here	Bagong branch mula rito
 A new branch that starts from this version	Bagong branch na nagsisimula sa bersyong ito
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	I-edit ang .sli ng spline na ito: ang cross-section nito sa 2D at 3D, mga face, mga texture at ang mapping nila, mga lane at height profile
+Asphalt	Aspalto
+Concrete	Konkreto
+Cobblestones	Cobblestone
+Dirt	Lupa
+Grass	Damo
+Gravel	Graba
+Deep snow	Makapal na niyebe
+Snowfall	Pagbagsak ng niyebe
+Could not find the file	Hindi mahanap ang file
+A new spline	Bagong spline
+Could not read the file	Hindi mabasa ang file
+Not written	Hindi naisulat
+Save the spline	I-save ang spline
+new spline	bagong spline
+Start a new spline: one face 3 m wide with a lane	Magsimula ng bagong spline: isang face na 3 m ang lapad na may isang lane
+Open…	Buksan…
+Open a .sli file	Buksan ang isang .sli file
+Selected road	Napiling kalsada
+Open the spline selected on the map:	Buksan ang spline na napili sa mapa:
+The other splines of this folder: pick one to open it	Ang iba pang spline sa folder na ito: pumili ng isa para buksan
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	I-save ang .sli (Ctrl+S). Ang spline ng OMSI 2 installation ay sine-save sa content folder, sa parehong lugar
+Save the .sli under another name	I-save ang .sli sa ibang pangalan
+Save, then lay this road on the map with the Roads tool	I-save, tapos ilatag ang kalsadang ito sa mapa gamit ang Roads tool
+Insert .sli…	Isingit ang .sli…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Dalhin dito ang mga face, texture at lane ng ibang spline, sa kanan nito
+Undo (Ctrl+Z)	I-undo (Ctrl+Z)
+Redo (Ctrl+Y)	I-redo (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	Magkatabi ang cross-section at ang kalsada sa 3D
+Only the cross-section	Cross-section lang
+Only the road in 3D	Kalsada lang sa 3D
+The file's text, to read or edit by hand	Ang teksto ng file, para basahin o i-edit nang mano-mano
+Back to a window	Bumalik sa window
+Fill the screen	Punuin ang screen
+Read the text as the spline (one step of the history)	Basahin ang teksto bilang spline (isang hakbang ng history)
+The text has no [texture], [profile] or [path]	Walang [texture], [profile] o [path] ang teksto
+Show the text as the spline is now	Ipakita ang teksto ayon sa spline ngayon
+Changes not saved	Hindi pa nase-save ang mga pagbabago
+This spline has changes that are not saved.	May mga pagbabago ang spline na ito na hindi pa nase-save.
+Save them, then go on	I-save, tapos magpatuloy
+Discard	Itapon
+Drop the changes and go on	Itapon ang mga pagbabago at magpatuloy
+Stay with this spline	Manatili sa spline na ito
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	Ang click ay pumipili ng mga corner ng cross-section (1); sa 3D, ang corner ay ang edge na iginuguhit nito sa kahabaan ng kalsada
+A click picks faces, the strips between two corners (2)	Ang click ay pumipili ng mga face, ang mga strip sa pagitan ng dalawang corner (2)
+Move joined corners together	Sabay na igalaw ang mga magkakabit na corner
+Snap to grid	Mag-snap sa grid
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	Dumadapo sa grid ang mga hinilang corner, ang pag-ikot ay 5° kada hakbang, ang scale ay 5% (Ctrl habang humihila: kabaligtaran)
+The grid's step	Hakbang ng grid
+Nothing selected: click a corner or a face, or draw a box	Walang napili: mag-click ng corner o face, o gumuhit ng kahon
+corners	mga corner
+lanes	mga lane
+heights	mga taas
+no name in the file	walang pangalan sa file
+Strip	Strip
+The [profile] the selection is in, named by the comment the file has before it	Ang [profile] na kinaroroonan ng napili, na pinangalanan ayon sa komentong nasa file bago nito
+Select every corner or face (Ctrl+A)	Piliin ang bawat corner o face (Ctrl+A)
+Whole strips	Buong strip
+Grow the selection to the whole strips ([profile]) it touches (L)	Palakihin ang napili hanggang sa buong strip ([profile]) na nahahawakan nito (L)
+Select nothing (Esc)	Walang piliin (Esc)
+Across	Pahalang
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	Gitna ng napili, sa metro sa kanan ng linya ng spline: kapag tinipa, lilipat doon ang napili
+The selection's middle above the spline's line	Ang gitna ng napili sa itaas ng linya ng spline
+The face's width across: its right corner moves, and with "push" the road to its right goes along	Lapad ng face pahalang: gumagalaw ang kanang corner nito, at kapag naka-"push", sumasama ang kalsada sa kanan nito
+push	push
+A wider face pushes everything to its right along, a narrower one pulls it in	Itinutulak ng mas malapad na face ang lahat sa kanan nito, hinihila naman ng mas makitid
+How much higher the face's second corner is than its first (a kerb's height, a slope)	Gaano kataas ang pangalawang corner ng face kaysa sa una (taas ng kerb, slope)
+Length · slope	Haba · slope
+The angle the buttons turn by	Ang anggulong ikinaikot ng mga button
+Turn the selection anticlockwise about its middle	I-ikot ang napili nang pakaliwa sa paligid ng gitna nito
+Turn the selection clockwise about its middle	I-ikot ang napili nang pakanan sa paligid ng gitna nito
+Up	Pataas
+Scale the selection about its middle by these factors	I-scale ang napili sa paligid ng gitna nito gamit ang mga salik na ito
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	Kopya ng napili sa tabi nito, sa kanan (Ctrl+D). Idinaragdag ang mga lane sa dulo, kaya nananatili ang mga lane ng mga mapa
+Mirror the selection in place, about its middle (M)	I-mirror ang napili sa lugar, sa paligid ng gitna nito (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	Naka-mirror na kopya sa kabilang panig ng linya ng spline: footway sa kaliwa mula sa nasa kanan. Kabaligtaran ang takbo ng mga lane nito
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Hatiin sa dalawa ang bawat napiling face gamit ang bagong corner sa gitna (i-right-click ang face para hatiin kung saan ka nag-click)
+Extend	Pahabain
+A new face from the selected end corner of a strip, a metre on the way its last face goes	Bagong face mula sa napiling dulong corner ng strip, isang metro sa direksyon ng huling face nito
+New face	Bagong face
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	Bagong strip na may isang face, 3 m ang lapad, sa kanan ng lahat, gamit ang texture na napili sa ibaba
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	Alisin ang napili (Del): pinuputol ng face ang strip nito, pinagdudugtong ng corner ang mga face sa magkabilang panig
+Faces UV mapping	UV mapping ng mga face
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	Ilatag nang pantay ang texture sa mga napiling face ayon sa haba nila, mula sa simula nito sa buong lapad (inaayos ang nakaunat na mapping)
+The texture once across the selected faces, from 0 to 1	Minsan lang ang texture sa mga napiling face, mula 0 hanggang 1
+Slide the texture to the left by the step	Isulong sa kaliwa ang texture nang isang hakbang
+Slide the texture to the right by the step	Isulong sa kanan ang texture nang isang hakbang
+The texture the other way round across the faces	Ang texture sa kabaligtaran na direksyon sa mga face
+U start	U simula
+Where across the texture the faces begin (0 its left edge, 1 its right)	Kung saan sa texture nagsisimula ang mga face (0 ang kaliwang gilid, 1 ang kanan)
+U scale	U scale
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	Gaano karami ng texture ang nasa mga face (1: isang beses, 2: dalawang beses, negatibo: naka-mirror)
+Keep U and V scale in step, so the texture keeps its proportions	Panatilihing magkasabay ang U at V scale, para manatili ang proporsyon ng texture
+V scale	V scale
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Ilang beses inuulit ang texture kada metro sa kahabaan ng kalsada (ikaapat na halaga ng [profilepnt] ng OMSI)
+How far the arrows slide the texture	Gaano kalayo ang itinutulak ng mga arrow sa texture
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: minsan lang tumatakbo ang texture sa buong spline, gaano man kahaba (lumulundag na kable), sa halip na V scale na beses kada metro. Sa texture ito, para sa lahat ng face nito
+Texture properties	Mga katangian ng texture
+No texture: add one in the strip below	Walang texture: magdagdag ng isa sa strip sa ibaba
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	Ang file ng texture ayon sa pangalan sa .sli: hinahanap sa texture folder ng spline, tapos sa Texture
+Change main texture…	Palitan ang pangunahing texture…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	Ibang larawan para sa texture na ito (lahat ng face nito): isa mula sa texture folder ng spline o anuman (kokopyahin doon)
+Alpha mode	Alpha mode
+No alpha	Walang alpha
+See-through	Transparent
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: binubutasan ng alpha ng larawan ang face (bakod) o hinahayaang makita ang kabila (salamin); none: solid
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: minsan lang tumatakbo ang texture sa buong spline, gaano man kahaba, sa halip na kada metro
+In the texture's .cfg (for everything using this picture)	Sa .cfg ng texture (para sa lahat ng gumagamit ng larawang ito)
+The picture is not found, so its .cfg cannot be set	Hindi mahanap ang larawan, kaya hindi maitakda ang .cfg nito
+Moisture	Moisture
+[moisture]: the surface gets wet and dark in the rain	[moisture]: nababasa at dumidilim ang ibabaw kapag umuulan
+Puddles	Mga puddle
+[puddles]: water stands on it in puddles in the rain	[puddles]: tumitigil ang tubig dito bilang mga puddle kapag umuulan
+Terrain mapping	Terrain mapping
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: inilalatag ang texture ayon sa mga coordinate ng mapa, tulad ng lupa, hindi sa kahabaan ng kalsada
+with alpha	may alpha
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: terrain mapping kung saan humahalo sa lupa ang alpha ng larawan
+Not set (asphalt)	Hindi nakatakda (aspalto)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: ang tinatakbuhan ng mga gulong (tunog at kapit nila; ang Axle_SurfaceID ng mga script)
+Written with the next save	Isusulat sa susunod na save
+Season pictures (folders beside the texture)	Mga larawan ng panahon (mga folder sa tabi ng texture)
+summer's	tag-init
+Choose the picture OMSI shows in this season: it is copied into	Piliin ang larawang ipinapakita ng OMSI sa panahong ito: kokopyahin ito sa
+PBR settings… (openOMSI only)	Mga setting ng PBR… (openOMSI lang)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Normal, roughness at shadow map na ginawa mula sa mga texture ng spline na ito. Ang openOMSI lang ang gumuguhit sa mga ito; hindi pinapansin ng OMSI 2
+Patchwork chain	Patchwork chain
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: hinihiwa nang pahaba ang larawan sa mga bahaging sunud-sunod sa kalsada sa random na ayos, ayon sa pinapayagan ng mga letra ng chain
+Part length	Haba ng bahagi
+About how many metres each part takes	Mga ilang metro ang kinukuha ng bawat bahagi
+Chain	Chain
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Mga letra: ang bahaging i ay mula letra i hanggang letra i+1; nagtatagpo ang mga bahagi kung saan magkapareho ang letra
+Weights	Mga weight
+One digit per part: how often it is drawn	Isang digit kada bahagi: gaano kadalas ito napipili
+Reversible	Reversible
+One 0 or 1 per part: whether it may also be laid backwards	Isang 0 o 1 kada bahagi: kung puwede rin itong ilatag nang pabalik
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	Nilalaktawan ng OMSI ang chain na ito: kailangan nito ng isang weight at isang 0/1 kada bahagi (isang kulang sa mga letra)
+Lanes (paths)	Mga lane (path)
+Show the lanes in the views	Ipakita ang mga lane sa mga view
+Add lane	Magdagdag ng lane
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Bagong lane na 3.5 m ang lapad, sa gitna ng napili (o ng linya ng spline), nakatayo sa mga face doon. Idinaragdag ito sa dulo, kaya nananatili ang mga numerong ginagamit ng mga mapa para sa iba
+No lanes: nothing drives or walks on this spline	Walang lane: walang dumadaan o naglalakad sa spline na ito
+Select the lane (its number is how maps and timetables know it)	Piliin ang lane (ang numero nito ang paraan ng pagkilala rito ng mga mapa at timetable)
+Who uses the lane: cars and buses, people, trains and trams	Sino ang gumagamit ng lane: mga kotse at bus, mga tao, mga tren at tram
+The lane's middle, metres to the right of the spline's line	Gitna ng lane, sa metro sa kanan ng linya ng spline
+The lane's width	Lapad ng lane
+↑ along the spline	↑ kasabay ng spline
+↓ against it	↓ pasalungat
+↕ both ways	↕ magkabilang direksyon
+Which way the lane is driven or walked	Saang direksyon minamaneho o nilalakaran ang lane
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	Alisin ang lane (bababa ng isa ang numero ng mga lane pagkatapos nito: baka kailangang suriin ang mga mapang gumagamit nito)
+How high the lane runs above the spline's line	Gaano kataas ang takbo ng lane sa ibabaw ng linya ng spline
+Written as [path_2], with a sixth value some add-ons use	Isinusulat bilang [path_2], na may ikaanim na halaga na ginagamit ng ilang add-on
+[path_2]'s sixth value	Ikaanim na halaga ng [path_2]
+Show the height profiles in the views (dashed, light blue)	Ipakita ang mga height profile sa mga view (putol-putol, mapusyaw na asul)
+From the faces	Mula sa mga face
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	Gawing muli ang mga height profile mula sa tuktok ng mga face (hindi kasama ang mga pader): kung saan dumadaan ang mga sasakyan at naglalakad ang mga tao. Papalitan ang mga nandoon na
+A height profile under each selected face (or a flat one 3 m wide)	Isang height profile sa ilalim ng bawat napiling face (o isang patag na 3 m ang lapad)
+Select the height profile	Piliin ang height profile
+Where it starts across	Kung saan ito nagsisimula pahalang
+Where it ends across	Kung saan ito nagtatapos pahalang
+Its height at the start	Ang taas nito sa simula
+Its height at the end	Ang taas nito sa dulo
+Take it away	Alisin ito
+Half cant width	Half cant width
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: kalahati ng lapad na pinagsusukatan ng cant (superelevation); kalahati ng gauge ang gamit ng mga riles
+Only in the editor	Sa editor lang
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: hindi iginuguhit ang spline sa laro (isang AI path sa ilalim ng kalsada)
+[length] as the file gives it	[length] ayon sa ibinibigay ng file
+Rail values ([rail_enh], [third_rail])	Mga halaga ng rail ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	Isang halaga ng block, sa ayos na isinusulat ng file
+Terrain hole outlines	Mga outline ng terrain hole
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: pinananatili ayon sa dati (i-edit sa Text view)
+Split the face here	Hatiin ang face dito
+A new corner in the face where you clicked	Bagong corner sa face kung saan ka nag-click
+Select the whole strip	Piliin ang buong strip
+Every face of this [profile] (double-click does it too)	Bawat face ng [profile] na ito (ginagawa rin ito ng double-click)
+Give this texture to the selected faces	Ibigay ang texture na ito sa mga napiling face
+A copy beside it, to its right (Ctrl+D)	Kopya sa tabi nito, sa kanan (Ctrl+D)
+Mirror copy to the other side	Mirror na kopya sa kabilang panig
+A mirrored copy on the other side of the spline's line	Naka-mirror na kopya sa kabilang panig ng linya ng spline
+Mirror in place	I-mirror sa lugar
+Mirror about the selection's middle (M)	I-mirror sa paligid ng gitna ng napili (M)
+Take the selection away (Del)	Alisin ang napili (Del)
+Add a lane here	Magdagdag ng lane dito
+A new lane, 3.5 m wide, where you clicked, on the faces there	Bagong lane na 3.5 m ang lapad, kung saan ka nag-click, sa mga face doon
+No textures: add one	Walang texture: magdagdag ng isa
+TEXTURES	MGA TEXTURE
+Add new	Magdagdag ng bago
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Magdagdag ng texture: isa sa mga larawan sa texture folder ng spline, o anumang larawan (kokopyahin doon)
+Move the texture one place to the left (its faces keep their picture)	Ilipat ang texture nang isang pwesto pakaliwa (nananatili sa mga face nito ang larawan nila)
+Move the texture one place to the right (its faces keep their picture)	Ilipat ang texture nang isang pwesto pakanan (nananatili sa mga face nito ang larawan nila)
+Take the texture away: its faces take the texture before it	Alisin ang texture: kukunin ng mga face nito ang texture bago nito
+Take the texture away	Alisin ang texture
+The picture is not found	Hindi mahanap ang larawan
+Faces drawn with it:	Mga face na iginuhit gamit nito:
+Click: give it to the selected faces	Click: ibigay ito sa mga napiling face
+Click: show its properties. Double-click: select its faces	Click: ipakita ang mga katangian nito. Double-click: piliin ang mga face nito
+The spline's texture folder has no pictures	Walang larawan ang texture folder ng spline
+In the spline's texture folder:	Sa texture folder ng spline:
+Other picture…	Ibang larawan…
+Any picture: it is copied into the spline's texture folder	Anumang larawan: kokopyahin ito sa texture folder ng spline
+Turning (Ctrl: free)	Pag-ikot (Ctrl: malaya)
+Scaling (Ctrl: free)	Pag-scale (Ctrl: malaya)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	Pumili ng mga corner ng cross-section (1). Sa 3D, ang corner ay ang edge na iginuguhit nito sa kahabaan ng kalsada
+Pick faces: the strip between two corners along the road (2)	Pumili ng mga face: ang strip sa pagitan ng dalawang corner sa kahabaan ng kalsada (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Mga move handle (W): i-drag ang arrow para gumalaw sa direksyong iyon, ang bilog para gumalaw nang malaya
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Turn handle (E): i-drag ang singsing para paikutin ang napili sa paligid ng gitna nito (5° kada hakbang habang nag-snap)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Mga scale handle (R): i-drag ang square para i-stretch sa axis na iyon, ang bilog para sa pareho
+Show the whole cross-section (F)	Ipakita ang buong cross-section (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	Aling mga larawan ng mga texture ang ipapakita: kinukuha ng OMSI ang sa isang panahon mula sa mga folder na Winter, WinterSnow at WinterSnowfall sa tabi nila
+How long a stretch of the road the view shows (only the view)	Gaano kahabang bahagi ng kalsada ang ipinapakita ng view (view lang)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Ibaluktot ang bahagi sa radius na ito para makita ang cross-section sa kurba: positibo sa kanan, 0 tuwid (view lang)
+Front	Harap
+Look along the road from its start	Tumingin sa kahabaan ng kalsada mula sa simula nito

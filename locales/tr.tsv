@@ -3541,3 +3541,218 @@ Branch created; now on	Dal oluşturuldu; şimdi:
 Branch created:	Dal oluşturuldu:
 New branch from here	Buradan yeni dal
 A new branch that starts from this version	Bu sürümden başlayan yeni bir dal
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	Bu spline'ın .sli dosyasını düzenle: 2D ve 3D kesiti, yüzler, dokular ve kaplamaları, şeritler ve yükseklik profilleri
+Asphalt	Asfalt
+Concrete	Beton
+Cobblestones	Parke taşı
+Dirt	Toprak
+Grass	Çim
+Gravel	Çakıl
+Deep snow	Derin kar
+Snowfall	Kar yağışı
+Could not find the file	Dosya bulunamadı
+A new spline	Yeni spline
+Could not read the file	Dosya okunamadı
+Not written	Yazılmadı
+Save the spline	Spline'ı kaydet
+new spline	yeni spline
+Start a new spline: one face 3 m wide with a lane	Yeni spline başlat: şeritli, 3 m genişliğinde tek yüz
+Open…	Aç…
+Open a .sli file	.sli dosyası aç
+Selected road	Seçili yol
+Open the spline selected on the map:	Haritada seçili spline'ı aç:
+The other splines of this folder: pick one to open it	Bu klasörün diğer spline'ları: açmak için birini seç
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	.sli'yi kaydet (Ctrl+S). OMSI 2 kurulumundaki bir spline, içerik klasörüne aynı yola kaydedilir
+Save the .sli under another name	.sli'yi başka adla kaydet
+Save, then lay this road on the map with the Roads tool	Kaydet, sonra bu yolu Yollar aracıyla haritaya yerleştir
+Insert .sli…	.sli ekle…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Başka bir spline'ın yüzlerini, dokularını ve şeritlerini bunun sağına getir
+Undo (Ctrl+Z)	Geri al (Ctrl+Z)
+Redo (Ctrl+Y)	Yinele (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	Kesit ve yol yan yana 3D'de
+Only the cross-section	Yalnızca kesit
+Only the road in 3D	Yalnızca 3D yol
+The file's text, to read or edit by hand	Dosyanın metni, okumak veya elle düzenlemek için
+Back to a window	Pencereye dön
+Fill the screen	Tam ekran
+Read the text as the spline (one step of the history)	Metni spline olarak oku (geçmişte tek adım)
+The text has no [texture], [profile] or [path]	Metinde [texture], [profile] veya [path] yok
+Show the text as the spline is now	Spline'ın metnini şu anki haliyle göster
+Changes not saved	Değişiklikler kaydedilmedi
+This spline has changes that are not saved.	Bu spline'da kaydedilmemiş değişiklikler var.
+Save them, then go on	Kaydet ve devam et
+Discard	Kaydetme
+Drop the changes and go on	Değişiklikleri at ve devam et
+Stay with this spline	Bu spline'da kal
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	Tıklama kesitin köşelerini seçer (1); 3D'de köşe, yol boyunca çizdiği kenardır
+A click picks faces, the strips between two corners (2)	Tıklama yüzleri, yani iki köşe arasındaki bantları seçer (2)
+Move joined corners together	Bağlı köşeleri birlikte taşı
+Snap to grid	Izgaraya yapış
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	Sürüklenen köşeler ızgaraya oturur, döndürme 5° adımlarla, ölçek %5 adımlarla (sürüklerken Ctrl: tersi)
+The grid's step	Izgara adımı
+Nothing selected: click a corner or a face, or draw a box	Hiçbir şey seçili değil: bir köşeye veya yüze tıkla ya da kutu çiz
+corners	köşe
+lanes	şerit
+heights	yükseklik
+no name in the file	dosyada ad yok
+Strip	Bant
+The [profile] the selection is in, named by the comment the file has before it	Seçimin içinde olduğu [profile], dosyada öncesindeki yorumdan alınan adla
+Select every corner or face (Ctrl+A)	Tüm köşeleri veya yüzleri seç (Ctrl+A)
+Whole strips	Tüm bantlar
+Grow the selection to the whole strips ([profile]) it touches (L)	Seçimi dokunduğu tüm bantlara ([profile]) genişlet (L)
+Select nothing (Esc)	Seçimi kaldır (Esc)
+Across	Enine
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	Seçimin ortası, spline çizgisinin kaç metre sağında: yazılan değer seçimi oraya taşır
+The selection's middle above the spline's line	Seçimin ortası spline çizgisinin üstünde
+The face's width across: its right corner moves, and with "push" the road to its right goes along	Yüzün enine genişliği: sağ köşesi kayar, "itme" ile sağındaki yol da birlikte gider
+push	it
+A wider face pushes everything to its right along, a narrower one pulls it in	Daha geniş yüz sağındaki her şeyi iter, daha dar olan çeker
+How much higher the face's second corner is than its first (a kerb's height, a slope)	Yüzün ikinci köşesi birincisinden ne kadar yüksek (kaldırım yüksekliği, eğim)
+Length · slope	Uzunluk · eğim
+The angle the buttons turn by	Düğmelerin döndürdüğü açı
+Turn the selection anticlockwise about its middle	Seçimi ortası etrafında saat yönünün tersine döndür
+Turn the selection clockwise about its middle	Seçimi ortası etrafında saat yönünde döndür
+Up	Yukarı
+Scale the selection about its middle by these factors	Seçimi ortası etrafında bu çarpanlarla ölçekle
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	Seçimin yanında, sağında bir kopyası (Ctrl+D). Şeritler sona eklenir, böylece haritalar kendi şeritlerini korur
+Mirror the selection in place, about its middle (M)	Seçimi yerinde, ortasına göre yansıt (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	Spline çizgisinin öbür tarafında yansıma kopyası: sağdakinden soldaki yaya yolu. Şeritleri ters yöne gider
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Seçili her yüzü ortasına yeni bir köşe koyarak ikiye böl (yüze sağ tıklama onu tıkladığın yerden böler)
+Extend	Uzat
+A new face from the selected end corner of a strip, a metre on the way its last face goes	Bir bandın seçili uç köşesinden, son yüzünün gittiği yöne bir metre yeni yüz
+New face	Yeni yüz
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	Her şeyin sağında, aşağıda seçili dokuyla, tek yüzlü, 3 m yeni bant
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	Seçimi kaldır (Del): yüz bandını keser, köşe iki yandaki yüzleri birleştirir
+Faces UV mapping	Yüz UV kaplaması
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	Dokuyu seçili yüzlere uzunluklarına göre eşit yay, başından tüm genişliğe (gerilmiş kaplamayı düzeltir)
+The texture once across the selected faces, from 0 to 1	Doku seçili yüzler boyunca bir kez, 0'dan 1'e
+Slide the texture to the left by the step	Dokuyu adım kadar sola kaydır
+Slide the texture to the right by the step	Dokuyu adım kadar sağa kaydır
+The texture the other way round across the faces	Doku yüzler boyunca ters yönde
+U start	U başlangıcı
+Where across the texture the faces begin (0 its left edge, 1 its right)	Yüzlerin dokunun enine neresinden başladığı (0 sol kenar, 1 sağ kenar)
+U scale	U ölçeği
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	Dokunun ne kadarı yüzler boyunca uzanır (1: bir kez, 2: iki kez, negatif: yansıma)
+Keep U and V scale in step, so the texture keeps its proportions	Doku oranı korunsun diye U ve V ölçeğini birlikte değiştir
+V scale	V ölçeği
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Dokunun yol boyunca metrede kaç kez tekrarlandığı (OMSI'de [profilepnt]'in dördüncü değeri)
+How far the arrows slide the texture	Oklar dokuyu ne kadar kaydırır
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: doku, metrede V kez yerine, uzunluğu ne olursa olsun tüm spline boyunca bir kez geçer (sarkan teller). Dokunun özelliğidir, tüm yüzleri için
+Texture properties	Doku özellikleri
+No texture: add one in the strip below	Doku yok: aşağıdaki bantta ekle
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	Dokunun dosyası, .sli'nin adlandırdığı gibi: önce spline'ın texture klasöründe, sonra Texture içinde aranır
+Change main texture…	Ana dokuyu değiştir…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	Bu doku için (tüm yüzleri için) başka bir resim: spline'ın texture klasöründen veya herhangi biri (oraya kopyalanır)
+Alpha mode	Alfa kipi
+No alpha	Yok
+See-through	Saydam
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: resmin alfası yüzde delikler açar (çit) veya içinden görünmesini sağlar (cam); yok: dolu
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: doku, metre başına yerine, uzunluğu ne olursa olsun tüm spline boyunca bir kez geçer
+In the texture's .cfg (for everything using this picture)	Dokunun .cfg dosyasında (bu resmi kullanan her şey için)
+The picture is not found, so its .cfg cannot be set	Resim bulunamadı, .cfg'si ayarlanamaz
+Moisture	Nem
+[moisture]: the surface gets wet and dark in the rain	[moisture]: yüzey yağmurda ıslanır ve kararır
+Puddles	Su birikintileri
+[puddles]: water stands on it in puddles in the rain	[puddles]: yağmurda üzerinde su birikintileri oluşur
+Terrain mapping	Arazi gibi
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: doku yol boyunca değil, zemin gibi harita koordinatlarına göre döşenir
+with alpha	alfalı
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: arazi gibi, resmin alfası zeminle karışır
+Not set (asphalt)	Ayarlanmadı (asfalt)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: tekerleklerin üzerinde gittiği şey (sesleri ve tutuşu; betiklerdeki Axle_SurfaceID)
+Written with the next save	Sonraki kayıtta yazılır
+Season pictures (folders beside the texture)	Mevsim resimleri (dokunun yanındaki klasörler)
+summer's	yaz
+Choose the picture OMSI shows in this season: it is copied into	OMSI'nin bu mevsimde göstereceği resmi seç: şuraya kopyalanır
+PBR settings… (openOMSI only)	PBR ayarları… (yalnızca openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Bu spline'ın dokularından yapılan normal, pürüzlülük ve gölge haritaları. Yalnızca openOMSI çizer; OMSI 2 yok sayar
+Patchwork chain	Yama zinciri
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: resim boyuna parçalara kesilir, zincirin harfleri izin verdiği şekilde parçalar yol boyunca rastgele sırayla dizilir
+Part length	Parça uzunluğu
+About how many metres each part takes	Her parçanın yaklaşık kaç metre tuttuğu
+Chain	Zincir
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Harfler: i parçası i harfinden i+1 harfine gider; parçalar harfleri uyuştuğu yerde birleşir
+Weights	Ağırlıklar
+One digit per part: how often it is drawn	Parça başına bir rakam: ne sıklıkla seçildiği
+Reversible	Çevrilebilir
+One 0 or 1 per part: whether it may also be laid backwards	Parça başına bir 0 veya 1: tersine de döşenip döşenemeyeceği
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI bu zinciri atlar: parça başına bir ağırlık ve bir 0/1 gerekir (harflerden bir eksik)
+Lanes (paths)	Şeritler (yollar)
+Show the lanes in the views	Şeritleri görünümlerde göster
+Add lane	Şerit ekle
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Seçimin ortasında (veya spline çizgisinde), oradaki yüzlerin üzerinde duran, 3,5 m genişliğinde yeni şerit. Sona eklenir, böylece haritaların diğerlerini tanıdığı numaralar değişmez
+No lanes: nothing drives or walks on this spline	Şerit yok: bu spline üzerinde kimse gitmez
+Select the lane (its number is how maps and timetables know it)	Şeridi seç (haritalar ve tarifeler onu numarasıyla tanır)
+Who uses the lane: cars and buses, people, trains and trams	Şeridi kimler kullanır: araçlar ve otobüsler, insanlar, trenler ve tramvaylar
+The lane's middle, metres to the right of the spline's line	Şeridin ortası, spline çizgisinin kaç metre sağında
+The lane's width	Şeridin genişliği
+↑ along the spline	↑ spline boyunca
+↓ against it	↓ ters yönde
+↕ both ways	↕ iki yönde
+Which way the lane is driven or walked	Şeritte hangi yöne gidilir
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	Şeridi kaldır (sonrakilerin numarası bir azalır: onları kullanan haritaları kontrol etmek gerekebilir)
+How high the lane runs above the spline's line	Şeridin spline çizgisinin ne kadar üstünden geçtiği
+Written as [path_2], with a sixth value some add-ons use	[path_2] olarak yaz, bazı eklentilerin kullandığı altıncı değerle
+[path_2]'s sixth value	[path_2]'nin altıncı değeri
+Show the height profiles in the views (dashed, light blue)	Yükseklik profillerini görünümlerde göster (kesikli, açık mavi)
+From the faces	Yüzlerden
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	Yükseklik profillerini yüzlerin üstünden yeniden yap (duvarlar hariç): araçların gittiği, insanların yürüdüğü yerler. Mevcutlar değiştirilir
+A height profile under each selected face (or a flat one 3 m wide)	Seçili her yüzün altına bir yükseklik profili (veya 3 m genişliğinde düz bir tane)
+Select the height profile	Yükseklik profilini seç
+Where it starts across	Enine nerede başlar
+Where it ends across	Enine nerede biter
+Its height at the start	Başlangıçtaki yüksekliği
+Its height at the end	Sondaki yüksekliği
+Take it away	Kaldır
+Half cant width	Yarım yatış genişliği
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: yatışın (süperelevasyon) ölçüldüğü genişliğin yarısı; raylarda rayın yarısı
+Only in the editor	Yalnızca düzenleyicide
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: spline oyunda çizilmez (yolun altında bir YZ yolu)
+[length] as the file gives it	[length], dosyada verildiği gibi
+Rail values ([rail_enh], [third_rail])	Ray değerleri ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	Bloğun bir değeri, dosyanın yazdığı sırada
+Terrain hole outlines	Arazi deliği hatları
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: olduğu gibi korunur (Metin görünümünde düzenle)
+Split the face here	Yüzü burada böl
+A new corner in the face where you clicked	Yüzde tıkladığın yere yeni bir köşe
+Select the whole strip	Tüm bandı seç
+Every face of this [profile] (double-click does it too)	Bu [profile]'ın her yüzü (çift tıklama da aynısını yapar)
+Give this texture to the selected faces	Bu dokuyu seçili yüzlere ver
+A copy beside it, to its right (Ctrl+D)	Yanında, sağında bir kopya (Ctrl+D)
+Mirror copy to the other side	Öbür tarafa yansıma kopyası
+A mirrored copy on the other side of the spline's line	Spline çizgisinin öbür tarafında yansıma kopyası
+Mirror in place	Yerinde yansıt
+Mirror about the selection's middle (M)	Seçimin ortasına göre yansıt (M)
+Take the selection away (Del)	Seçimi kaldır (Del)
+Add a lane here	Buraya şerit ekle
+A new lane, 3.5 m wide, where you clicked, on the faces there	Tıkladığın yerde, oradaki yüzlerde, 3,5 m genişliğinde yeni şerit
+No textures: add one	Doku yok: ekle
+TEXTURES	DOKULAR
+Add new	Yeni ekle
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Doku ekle: spline'ın texture klasöründeki resimlerden biri veya herhangi bir resim (oraya kopyalanır)
+Move the texture one place to the left (its faces keep their picture)	Dokuyu bir yer sola kaydır (yüzleri resmini korur)
+Move the texture one place to the right (its faces keep their picture)	Dokuyu bir yer sağa kaydır (yüzleri resmini korur)
+Take the texture away: its faces take the texture before it	Dokuyu kaldır: yüzleri ondan önceki dokuyu alır
+Take the texture away	Dokuyu kaldır
+The picture is not found	Resim bulunamadı
+Faces drawn with it:	Onunla çizilen yüzler:
+Click: give it to the selected faces	Tıkla: seçili yüzlere ver
+Click: show its properties. Double-click: select its faces	Tıkla: özelliklerini göster. Çift tıkla: yüzlerini seç
+The spline's texture folder has no pictures	Spline'ın texture klasöründe resim yok
+In the spline's texture folder:	Spline'ın texture klasöründe:
+Other picture…	Başka resim…
+Any picture: it is copied into the spline's texture folder	Herhangi bir resim: spline'ın texture klasörüne kopyalanır
+Turning (Ctrl: free)	Döndürme (Ctrl: serbest)
+Scaling (Ctrl: free)	Ölçek (Ctrl: serbest)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	Kesitin köşelerini seç (1). 3D'de köşe, yol boyunca çizdiği kenardır
+Pick faces: the strip between two corners along the road (2)	Yüzleri seç: yol boyunca iki köşe arasındaki bant (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Taşıma tutamaçları (W): ok kendi boyunca, daire serbestçe taşır
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Döndürme tutamacı (E): seçimi ortası etrafında döndürmek için halkayı sürükle (yapışırken 5° adımlarla)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Ölçek tutamaçları (R): kare o eksen boyunca, daire ikisinde birden gerer
+Show the whole cross-section (F)	Tüm kesiti göster (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	Dokuların hangi resimleri gösterilsin: OMSI bir mevsimin resimlerini yanlarındaki Winter, WinterSnow ve WinterSnowfall klasörlerinden alır
+How long a stretch of the road the view shows (only the view)	Yolun ne kadar uzun bir kısmı gösterilir (yalnızca görünüm)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Kesiti virajda görmek için kısmı bu yarıçapla eğ: pozitif sağa, 0 düz (yalnızca görünüm)
+Front	Önden
+Look along the road from its start	Yola başından boyunca bak

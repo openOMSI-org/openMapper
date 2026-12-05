@@ -3541,3 +3541,218 @@ Branch created; now on	ब्रांच बनाई गई; अब इस प
 Branch created:	ब्रांच बनाई गई:
 New branch from here	यहाँ से नई ब्रांच
 A new branch that starts from this version	इस संस्करण से शुरू होने वाली नई ब्रांच
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	इस स्प्लाइन की .sli एडिट करें: 2D और 3D में उसका क्रॉस-सेक्शन, फ़ेस, टेक्सचर और उनकी मैपिंग, लेन और ऊँचाई प्रोफ़ाइल
+Asphalt	डामर
+Concrete	कंक्रीट
+Cobblestones	कोबलस्टोन
+Dirt	मिट्टी
+Grass	घास
+Gravel	बजरी
+Deep snow	गहरी बर्फ़
+Snowfall	हिमपात
+Could not find the file	फ़ाइल नहीं मिली
+A new spline	नया स्प्लाइन
+Could not read the file	फ़ाइल पढ़ी नहीं जा सकी
+Not written	लिखा नहीं गया
+Save the spline	स्प्लाइन सेव करें
+new spline	नया स्प्लाइन
+Start a new spline: one face 3 m wide with a lane	नया स्प्लाइन शुरू करें: 3 m चौड़ा एक फ़ेस और एक लेन
+Open…	खोलें…
+Open a .sli file	.sli फ़ाइल खोलें
+Selected road	चुनी हुई सड़क
+Open the spline selected on the map:	मैप पर चुना गया स्प्लाइन खोलें:
+The other splines of this folder: pick one to open it	इस फ़ोल्डर के अन्य स्प्लाइन: खोलने के लिए एक चुनें
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	.sli सेव करें (Ctrl+S)। OMSI 2 इंस्टॉलेशन का स्प्लाइन उसी जगह पर कंटेंट फ़ोल्डर में सेव होता है
+Save the .sli under another name	.sli को दूसरे नाम से सेव करें
+Save, then lay this road on the map with the Roads tool	सेव करें, फिर सड़क टूल से इस सड़क को मैप पर बिछाएँ
+Insert .sli…	.sli डालें…
+Bring another spline's faces, textures and lanes in, beside this one on the right	दूसरे स्प्लाइन के फ़ेस, टेक्सचर और लेन इसके दाईं ओर ले आएँ
+Undo (Ctrl+Z)	पूर्ववत करें (Ctrl+Z)
+Redo (Ctrl+Y)	फिर करें (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	क्रॉस-सेक्शन और 3D में सड़क, साथ-साथ
+Only the cross-section	सिर्फ़ क्रॉस-सेक्शन
+Only the road in 3D	सिर्फ़ 3D में सड़क
+The file's text, to read or edit by hand	फ़ाइल का टेक्स्ट, पढ़ने या हाथ से एडिट करने के लिए
+Back to a window	वापस विंडो में
+Fill the screen	पूरी स्क्रीन
+Read the text as the spline (one step of the history)	टेक्स्ट को स्प्लाइन की तरह पढ़ें (हिस्ट्री का एक कदम)
+The text has no [texture], [profile] or [path]	टेक्स्ट में [texture], [profile] या [path] नहीं है
+Show the text as the spline is now	टेक्स्ट को स्प्लाइन की मौजूदा हालत के अनुसार दिखाएँ
+Changes not saved	बदलाव सेव नहीं हुए
+This spline has changes that are not saved.	इस स्प्लाइन में बदलाव हैं जो सेव नहीं हुए।
+Save them, then go on	सेव करें, फिर आगे बढ़ें
+Discard	छोड़ें
+Drop the changes and go on	बदलाव छोड़कर आगे बढ़ें
+Stay with this spline	इसी स्प्लाइन पर रहें
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	क्लिक से क्रॉस-सेक्शन के कोने चुने जाते हैं (1); 3D में कोना वह किनारा है जो सड़क के साथ खिंचता है
+A click picks faces, the strips between two corners (2)	क्लिक से फ़ेस चुने जाते हैं, यानी दो कोनों के बीच की पट्टियाँ (2)
+Move joined corners together	जुड़े कोने साथ-साथ हिलाएँ
+Snap to grid	ग्रिड पर स्नैप करें
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	खींचे गए कोने ग्रिड पर बैठते हैं, घुमाव 5° के कदमों में, स्केल 5% में (खींचते समय Ctrl: उलटा)
+The grid's step	ग्रिड का कदम
+Nothing selected: click a corner or a face, or draw a box	कुछ चुना नहीं है: कोना या फ़ेस क्लिक करें, या बॉक्स खींचें
+corners	कोने
+lanes	लेन
+heights	ऊँचाइयाँ
+no name in the file	फ़ाइल में कोई नाम नहीं
+Strip	पट्टी
+The [profile] the selection is in, named by the comment the file has before it	चयन जिस [profile] में है, फ़ाइल में उससे पहले की टिप्पणी के नाम से
+Select every corner or face (Ctrl+A)	सभी कोने या फ़ेस चुनें (Ctrl+A)
+Whole strips	पूरी पट्टियाँ
+Grow the selection to the whole strips ([profile]) it touches (L)	चयन को उन पूरी पट्टियों ([profile]) तक बढ़ाएँ जिन्हें वह छूता है (L)
+Select nothing (Esc)	कुछ न चुनें (Esc)
+Across	आर-पार
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	चयन का बीच, स्प्लाइन की रेखा के दाईं ओर मीटर में: लिखने पर चयन वहाँ चला जाता है
+The selection's middle above the spline's line	स्प्लाइन की रेखा से ऊपर चयन का बीच
+The face's width across: its right corner moves, and with "push" the road to its right goes along	फ़ेस की आर-पार चौड़ाई: उसका दायाँ कोना हिलता है, और "धकेलें" के साथ उसके दाईं ओर की सड़क भी साथ चलती है
+push	धकेलें
+A wider face pushes everything to its right along, a narrower one pulls it in	चौड़ा फ़ेस दाईं ओर की सब चीज़ें साथ धकेलता है, संकरा उन्हें अंदर खींचता है
+How much higher the face's second corner is than its first (a kerb's height, a slope)	फ़ेस का दूसरा कोना पहले से कितना ऊँचा है (कर्ब की ऊँचाई, ढलान)
+Length · slope	लंबाई · ढलान
+The angle the buttons turn by	बटन जितने कोण से घुमाते हैं
+Turn the selection anticlockwise about its middle	चयन को उसके बीच के चारों ओर वामावर्त घुमाएँ
+Turn the selection clockwise about its middle	चयन को उसके बीच के चारों ओर दक्षिणावर्त घुमाएँ
+Up	ऊपर
+Scale the selection about its middle by these factors	चयन को उसके बीच के चारों ओर इन गुणकों से स्केल करें
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	चयन की एक कॉपी उसके दाईं ओर (Ctrl+D)। लेन अंत में जुड़ती हैं, ताकि मैप की लेन वैसी ही रहें
+Mirror the selection in place, about its middle (M)	चयन को उसके बीच के सापेक्ष वहीं मिरर करें (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	स्प्लाइन की रेखा के दूसरी ओर मिरर की हुई कॉपी: दाईं ओर के फुटपाथ से बाईं ओर का फुटपाथ। इसकी लेन उलटी दिशा में जाती हैं
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	हर चुने फ़ेस को बीच में नए कोने से आधा करें (फ़ेस पर राइट-क्लिक करें तो वहाँ बँटता है जहाँ क्लिक किया)
+Extend	बढ़ाएँ
+A new face from the selected end corner of a strip, a metre on the way its last face goes	पट्टी के चुने अंतिम कोने से नया फ़ेस, अंतिम फ़ेस की दिशा में एक मीटर
+New face	नया फ़ेस
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	एक फ़ेस की नई पट्टी, 3 m चौड़ी, सबसे दाईं ओर, नीचे चुने टेक्सचर के साथ
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	चयन हटाएँ (Del): फ़ेस हटाने से उसकी पट्टी कटती है, कोना हटाने से दोनों ओर के फ़ेस जुड़ते हैं
+Faces UV mapping	फ़ेस की UV मैपिंग
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	टेक्सचर को चुने फ़ेस पर उनकी लंबाई के हिसाब से बराबर बिछाएँ, शुरू से चौड़ाई तक (खिंची मैपिंग सीधी हो जाती है)
+The texture once across the selected faces, from 0 to 1	टेक्सचर चुने फ़ेस पर एक बार, 0 से 1 तक
+Slide the texture to the left by the step	टेक्सचर को कदम भर बाईं ओर खिसकाएँ
+Slide the texture to the right by the step	टेक्सचर को कदम भर दाईं ओर खिसकाएँ
+The texture the other way round across the faces	फ़ेस पर टेक्सचर को उलटी ओर से लगाएँ
+U start	U शुरुआत
+Where across the texture the faces begin (0 its left edge, 1 its right)	टेक्सचर के आर-पार फ़ेस कहाँ से शुरू होते हैं (0 बायाँ किनारा, 1 दायाँ)
+U scale	U स्केल
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	फ़ेस के आर-पार टेक्सचर का कितना हिस्सा आता है (1: एक बार, 2: दो बार, ऋणात्मक: मिरर)
+Keep U and V scale in step, so the texture keeps its proportions	U और V स्केल साथ रखें, ताकि टेक्सचर का अनुपात बना रहे
+V scale	V स्केल
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	सड़क के साथ प्रति मीटर टेक्सचर कितनी बार दोहराता है (OMSI का [profilepnt] का चौथा मान)
+How far the arrows slide the texture	तीर टेक्सचर को कितना खिसकाते हैं
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: टेक्सचर पूरे स्प्लाइन पर एक बार चलता है, चाहे वह कितना भी लंबा हो (झूलते तार), V स्केल गुना प्रति मीटर की जगह। यह टेक्सचर का गुण है, उसके सभी फ़ेस के लिए
+Texture properties	टेक्सचर के गुण
+No texture: add one in the strip below	कोई टेक्सचर नहीं: नीचे की पट्टी में जोड़ें
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	टेक्सचर की फ़ाइल जैसी .sli में नाम है: पहले स्प्लाइन के texture फ़ोल्डर में, फिर Texture में खोजी जाती है
+Change main texture…	मुख्य टेक्सचर बदलें…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	इस टेक्सचर (उसके सभी फ़ेस) के लिए दूसरी तस्वीर: स्प्लाइन के texture फ़ोल्डर से या कोई भी (वहाँ कॉपी होगी)
+Alpha mode	अल्फ़ा मोड
+No alpha	अल्फ़ा नहीं
+See-through	आर-पार दिखने वाला
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: तस्वीर का अल्फ़ा फ़ेस में छेद करता है (बाड़) या उसे पारदर्शी बनाता है (काँच); none: ठोस
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: टेक्सचर पूरे स्प्लाइन पर एक बार चलता है, चाहे वह कितना भी लंबा हो, प्रति मीटर की जगह
+In the texture's .cfg (for everything using this picture)	टेक्सचर की .cfg में (इस तस्वीर का उपयोग करने वाली हर चीज़ के लिए)
+The picture is not found, so its .cfg cannot be set	तस्वीर नहीं मिली, इसलिए उसकी .cfg सेट नहीं हो सकती
+Moisture	नमी
+[moisture]: the surface gets wet and dark in the rain	[moisture]: बारिश में सतह गीली और गहरी हो जाती है
+Puddles	पोखर
+[puddles]: water stands on it in puddles in the rain	[puddles]: बारिश में उस पर पानी पोखरों में ठहरता है
+Terrain mapping	टेरेन मैपिंग
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: टेक्सचर सड़क के साथ नहीं, मैप के निर्देशांकों से बिछता है, जैसे ज़मीन
+with alpha	अल्फ़ा के साथ
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: टेरेन मैपिंग, जिसमें तस्वीर का अल्फ़ा ज़मीन में घुल जाता है
+Not set (asphalt)	सेट नहीं (डामर)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: पहिए किस पर चलते हैं (उनकी आवाज़ और ग्रिप; स्क्रिप्ट का Axle_SurfaceID)
+Written with the next save	अगले सेव के साथ लिखा जाएगा
+Season pictures (folders beside the texture)	मौसम की तस्वीरें (टेक्सचर के पास के फ़ोल्डर)
+summer's	गर्मी की
+Choose the picture OMSI shows in this season: it is copied into	OMSI इस मौसम में जो तस्वीर दिखाता है उसे चुनें: वह इसमें कॉपी होती है
+PBR settings… (openOMSI only)	PBR सेटिंग… (सिर्फ़ openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	इस स्प्लाइन के टेक्सचर से बने नॉर्मल, रफ़नेस और शैडो मैप। सिर्फ़ openOMSI इन्हें दिखाता है; OMSI 2 इन्हें अनदेखा करता है
+Patchwork chain	पैचवर्क चेन
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: तस्वीर लंबाई में हिस्सों में कटती है, जो चेन के अक्षरों के हिसाब से सड़क पर यादृच्छिक क्रम में एक के बाद एक आते हैं
+Part length	हिस्से की लंबाई
+About how many metres each part takes	हर हिस्सा लगभग कितने मीटर लेता है
+Chain	चेन
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	अक्षर: हिस्सा i अक्षर i से अक्षर i+1 तक चलता है; हिस्से वहाँ मिलते हैं जहाँ अक्षर मेल खाते हैं
+Weights	वज़न
+One digit per part: how often it is drawn	हर हिस्से का एक अंक: वह कितनी बार चुना जाता है
+Reversible	उलटने योग्य
+One 0 or 1 per part: whether it may also be laid backwards	हर हिस्से का एक 0 या 1: क्या उसे उलटा भी बिछाया जा सकता है
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI इस चेन को छोड़ देता है: हर हिस्से के लिए एक वज़न और एक 0/1 चाहिए (अक्षरों से एक कम)
+Lanes (paths)	लेन (पाथ)
+Show the lanes in the views	व्यू में लेन दिखाएँ
+Add lane	लेन जोड़ें
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	चयन के बीच (या स्प्लाइन की रेखा) पर 3.5 m चौड़ी नई लेन, वहाँ के फ़ेस पर। यह अंत में जुड़ती है, इसलिए बाकी लेन के नंबर, जिनसे मैप उन्हें जानते हैं, वही रहते हैं
+No lanes: nothing drives or walks on this spline	कोई लेन नहीं: इस स्प्लाइन पर कुछ नहीं चलता
+Select the lane (its number is how maps and timetables know it)	लेन चुनें (मैप और टाइमटेबल उसे उसके नंबर से जानते हैं)
+Who uses the lane: cars and buses, people, trains and trams	लेन कौन इस्तेमाल करता है: कारें और बसें, लोग, ट्रेनें और ट्राम
+The lane's middle, metres to the right of the spline's line	लेन का बीच, स्प्लाइन की रेखा के दाईं ओर मीटर में
+The lane's width	लेन की चौड़ाई
+↑ along the spline	↑ स्प्लाइन के साथ
+↓ against it	↓ उसके उलट
+↕ both ways	↕ दोनों ओर
+Which way the lane is driven or walked	लेन में किस ओर गाड़ी या पैदल चला जाता है
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	लेन हटाएँ (उसके बाद की लेन के नंबर एक घट जाते हैं: उन्हें इस्तेमाल करने वाले मैप जाँचने पड़ सकते हैं)
+How high the lane runs above the spline's line	लेन स्प्लाइन की रेखा से कितनी ऊपर चलती है
+Written as [path_2], with a sixth value some add-ons use	[path_2] के रूप में लिखा जाता है, छठे मान के साथ जो कुछ ऐड-ऑन इस्तेमाल करते हैं
+[path_2]'s sixth value	[path_2] का छठा मान
+Show the height profiles in the views (dashed, light blue)	व्यू में ऊँचाई प्रोफ़ाइल दिखाएँ (धारीदार, हल्का नीला)
+From the faces	फ़ेस से
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	फ़ेस के ऊपरी भाग से ऊँचाई प्रोफ़ाइल फिर से बनाएँ (दीवारें छोड़कर): जहाँ गाड़ियाँ चलती हैं और लोग पैदल चलते हैं। मौजूदा बदल जाएँगी
+A height profile under each selected face (or a flat one 3 m wide)	हर चुने फ़ेस के नीचे एक ऊँचाई प्रोफ़ाइल (या 3 m चौड़ी सपाट)
+Select the height profile	ऊँचाई प्रोफ़ाइल चुनें
+Where it starts across	आर-पार कहाँ से शुरू होती है
+Where it ends across	आर-पार कहाँ खत्म होती है
+Its height at the start	शुरू में उसकी ऊँचाई
+Its height at the end	अंत में उसकी ऊँचाई
+Take it away	हटाएँ
+Half cant width	आधी कैंट चौड़ाई
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: आधी चौड़ाई जिस पर कैंट (सुपरएलिवेशन) नापा जाता है; रेल के लिए गेज का आधा
+Only in the editor	सिर्फ़ एडिटर में
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: स्प्लाइन गेम में नहीं दिखता (सड़क के नीचे AI पाथ)
+[length] as the file gives it	[length] जैसा फ़ाइल देती है
+Rail values ([rail_enh], [third_rail])	रेल मान ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	ब्लॉक का एक मान, उसी क्रम में जिसमें फ़ाइल उन्हें लिखती है
+Terrain hole outlines	टेरेन होल की रूपरेखाएँ
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: जैसी हैं वैसी रखी जाती हैं (उन्हें टेक्स्ट व्यू में एडिट करें)
+Split the face here	फ़ेस यहाँ बाँटें
+A new corner in the face where you clicked	जहाँ क्लिक किया वहाँ फ़ेस में नया कोना
+Select the whole strip	पूरी पट्टी चुनें
+Every face of this [profile] (double-click does it too)	इस [profile] के सभी फ़ेस (डबल-क्लिक भी यही करता है)
+Give this texture to the selected faces	यह टेक्सचर चुने फ़ेस को दें
+A copy beside it, to its right (Ctrl+D)	उसके दाईं ओर एक कॉपी (Ctrl+D)
+Mirror copy to the other side	दूसरी ओर मिरर कॉपी
+A mirrored copy on the other side of the spline's line	स्प्लाइन की रेखा के दूसरी ओर मिरर की हुई कॉपी
+Mirror in place	वहीं मिरर करें
+Mirror about the selection's middle (M)	चयन के बीच के सापेक्ष मिरर करें (M)
+Take the selection away (Del)	चयन हटाएँ (Del)
+Add a lane here	यहाँ लेन जोड़ें
+A new lane, 3.5 m wide, where you clicked, on the faces there	जहाँ क्लिक किया वहाँ 3.5 m चौड़ी नई लेन, वहाँ के फ़ेस पर
+No textures: add one	कोई टेक्सचर नहीं: जोड़ें
+TEXTURES	टेक्सचर
+Add new	नया जोड़ें
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	टेक्सचर जोड़ें: स्प्लाइन के texture फ़ोल्डर की कोई तस्वीर, या कोई भी तस्वीर (वहाँ कॉपी होगी)
+Move the texture one place to the left (its faces keep their picture)	टेक्सचर को एक जगह बाईं ओर खिसकाएँ (उसके फ़ेस अपनी तस्वीर रखते हैं)
+Move the texture one place to the right (its faces keep their picture)	टेक्सचर को एक जगह दाईं ओर खिसकाएँ (उसके फ़ेस अपनी तस्वीर रखते हैं)
+Take the texture away: its faces take the texture before it	टेक्सचर हटाएँ: उसके फ़ेस उससे पहले का टेक्सचर ले लेते हैं
+Take the texture away	टेक्सचर हटाएँ
+The picture is not found	तस्वीर नहीं मिली
+Faces drawn with it:	इससे बने फ़ेस:
+Click: give it to the selected faces	क्लिक: चुने फ़ेस को दें
+Click: show its properties. Double-click: select its faces	क्लिक: गुण दिखाएँ। डबल-क्लिक: उसके फ़ेस चुनें
+The spline's texture folder has no pictures	स्प्लाइन के texture फ़ोल्डर में कोई तस्वीर नहीं है
+In the spline's texture folder:	स्प्लाइन के texture फ़ोल्डर में:
+Other picture…	दूसरी तस्वीर…
+Any picture: it is copied into the spline's texture folder	कोई भी तस्वीर: वह स्प्लाइन के texture फ़ोल्डर में कॉपी होती है
+Turning (Ctrl: free)	घुमाव (Ctrl: मुक्त)
+Scaling (Ctrl: free)	स्केलिंग (Ctrl: मुक्त)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	क्रॉस-सेक्शन के कोने चुनें (1)। 3D में कोना वह किनारा है जो सड़क के साथ खिंचता है
+Pick faces: the strip between two corners along the road (2)	फ़ेस चुनें: सड़क के साथ दो कोनों के बीच की पट्टी (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	हैंडल हिलाएँ (W): किसी तीर को खींचकर उसकी दिशा में हिलाएँ, गोले से खुला हिलाएँ
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	घुमाव हैंडल (E): रिंग खींचकर चयन को उसके बीच के चारों ओर घुमाएँ (स्नैप में 5° के कदमों में)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	स्केल हैंडल (R): चौकोर खींचकर उस अक्ष पर खींचें, गोले से दोनों अक्ष पर
+Show the whole cross-section (F)	पूरा क्रॉस-सेक्शन दिखाएँ (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	टेक्सचर की कौन सी तस्वीरें दिखानी हैं: OMSI मौसम की तस्वीर उनके पास के Winter, WinterSnow और WinterSnowfall फ़ोल्डर से लेता है
+How long a stretch of the road the view shows (only the view)	सड़क का कितना हिस्सा व्यू में दिखे (सिर्फ़ व्यू)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	क्रॉस-सेक्शन को मोड़ में देखने के लिए हिस्से को इस त्रिज्या में मोड़ें: दाईं ओर धनात्मक, 0 सीधा (सिर्फ़ व्यू)
+Front	सामने
+Look along the road from its start	सड़क को उसकी शुरुआत से देखें

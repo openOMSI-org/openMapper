@@ -3542,3 +3542,218 @@ Branch created; now on	Vertakking gemaakt; nu op
 Branch created:	Vertakking gemaakt:
 New branch from here	Nieuwe vertakking vanaf hier
 A new branch that starts from this version	Een nieuwe vertakking die bij deze versie begint
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	De .sli van deze spline bewerken: de dwarsdoorsnede in 2D en 3D, vlakken, texturen met hun mapping, rijstroken en hoogteprofielen
+Asphalt	Asfalt
+Concrete	Beton
+Cobblestones	Kasseien
+Dirt	Aarde
+Grass	Gras
+Gravel	Grind
+Deep snow	Diepe sneeuw
+Snowfall	Sneeuwval
+Could not find the file	Bestand niet gevonden
+A new spline	Een nieuwe spline
+Could not read the file	Bestand kon niet worden gelezen
+Not written	Niet geschreven
+Save the spline	De spline opslaan
+new spline	nieuwe spline
+Start a new spline: one face 3 m wide with a lane	Een nieuwe spline beginnen: één vlak van 3 m breed met een rijstrook
+Open…	Openen…
+Open a .sli file	Een .sli-bestand openen
+Selected road	Geselecteerde weg
+Open the spline selected on the map:	De op de kaart geselecteerde spline openen:
+The other splines of this folder: pick one to open it	De andere splines in deze map: kies er een om te openen
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	De .sli opslaan (Ctrl+S). Een spline van de OMSI 2-installatie wordt op dezelfde plek in de contentmap opgeslagen
+Save the .sli under another name	De .sli onder een andere naam opslaan
+Save, then lay this road on the map with the Roads tool	Opslaan en deze weg daarna met het Wegen-gereedschap op de kaart leggen
+Insert .sli…	.sli invoegen…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Vlakken, texturen en rijstroken van een andere spline naast deze, rechts, binnenhalen
+Undo (Ctrl+Z)	Ongedaan maken (Ctrl+Z)
+Redo (Ctrl+Y)	Opnieuw (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	De dwarsdoorsnede en de weg in 3D naast elkaar
+Only the cross-section	Alleen de dwarsdoorsnede
+Only the road in 3D	Alleen de weg in 3D
+The file's text, to read or edit by hand	De tekst van het bestand, om te lezen of met de hand te bewerken
+Back to a window	Terug naar een venster
+Fill the screen	Scherm vullen
+Read the text as the spline (one step of the history)	De tekst als de spline lezen (één stap in de geschiedenis)
+The text has no [texture], [profile] or [path]	De tekst bevat geen [texture], [profile] of [path]
+Show the text as the spline is now	De tekst tonen zoals de spline nu is
+Changes not saved	Wijzigingen niet opgeslagen
+This spline has changes that are not saved.	Deze spline heeft niet-opgeslagen wijzigingen.
+Save them, then go on	Opslaan en doorgaan
+Discard	Weggooien
+Drop the changes and go on	De wijzigingen weggooien en doorgaan
+Stay with this spline	Bij deze spline blijven
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	Een klik kiest hoeken van de dwarsdoorsnede (1); in 3D is een hoek de rand die hij langs de weg trekt
+A click picks faces, the strips between two corners (2)	Een klik kiest vlakken, de stroken tussen twee hoeken (2)
+Move joined corners together	Verbonden hoeken samen verplaatsen
+Snap to grid	Vastklikken op raster
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	Versleepte hoeken landen op het raster, draaiingen gaan in stappen van 5°, schalen in 5% (Ctrl tijdens slepen: andersom)
+The grid's step	De rasterstap
+Nothing selected: click a corner or a face, or draw a box	Niets geselecteerd: klik op een hoek of vlak, of trek een kader
+corners	hoeken
+lanes	rijstroken
+heights	hoogtes
+no name in the file	geen naam in het bestand
+Strip	Strook
+The [profile] the selection is in, named by the comment the file has before it	Het [profile] waarin de selectie ligt, genoemd naar de opmerking ervoor in het bestand
+Select every corner or face (Ctrl+A)	Alle hoeken of vlakken selecteren (Ctrl+A)
+Whole strips	Hele stroken
+Grow the selection to the whole strips ([profile]) it touches (L)	De selectie uitbreiden tot de hele stroken ([profile]) die ze raakt (L)
+Select nothing (Esc)	Niets selecteren (Esc)
+Across	Dwars
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	Waar het midden van de selectie ligt, in meters rechts van de lijn van de spline: getypt verplaatst de selectie daarheen
+The selection's middle above the spline's line	Het midden van de selectie boven de lijn van de spline
+The face's width across: its right corner moves, and with "push" the road to its right goes along	De breedte van het vlak: de rechterhoek verschuift, en met "duwen" ook de weg rechts ervan
+push	duwen
+A wider face pushes everything to its right along, a narrower one pulls it in	Een breder vlak duwt alles rechts ervan op, een smaller vlak trekt het naar zich toe
+How much higher the face's second corner is than its first (a kerb's height, a slope)	Hoeveel hoger de tweede hoek van het vlak ligt dan de eerste (hoogte van een trottoirband, een helling)
+Length · slope	Lengte · helling
+The angle the buttons turn by	De hoek waarmee de knoppen draaien
+Turn the selection anticlockwise about its middle	De selectie linksom draaien om haar midden
+Turn the selection clockwise about its middle	De selectie rechtsom draaien om haar midden
+Up	Omhoog
+Scale the selection about its middle by these factors	De selectie schalen om haar midden met deze factoren
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	Een kopie van de selectie ernaast, rechts (Ctrl+D). Rijstroken komen achteraan, zodat kaarten de hunne houden
+Mirror the selection in place, about its middle (M)	De selectie ter plekke spiegelen om haar midden (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	Een gespiegelde kopie aan de andere kant van de lijn van de spline: van het rechter voetpad een linker. De rijstroken gaan de andere kant op
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Elk geselecteerd vlak halveren met een nieuwe hoek in het midden (rechtsklik op een vlak splitst het waar je klikt)
+Extend	Verlengen
+A new face from the selected end corner of a strip, a metre on the way its last face goes	Een nieuw vlak vanaf de geselecteerde eindhoek van een strook, een meter in de richting van het laatste vlak
+New face	Nieuw vlak
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	Een nieuwe strook van één vlak, 3 m breed, rechts van alles, met de hieronder gekozen textuur
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	De selectie weghalen (Del): een vlak snijdt zijn strook door, een hoek verbindt de vlakken aan weerszijden
+Faces UV mapping	UV-mapping van vlakken
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	De textuur gelijkmatig over de geselecteerde vlakken leggen op lengte, van het begin over de breedte (een uitgerekte mapping wordt rechtgetrokken)
+The texture once across the selected faces, from 0 to 1	De textuur één keer over de geselecteerde vlakken, van 0 tot 1
+Slide the texture to the left by the step	De textuur met de stap naar links schuiven
+Slide the texture to the right by the step	De textuur met de stap naar rechts schuiven
+The texture the other way round across the faces	De textuur andersom over de vlakken
+U start	U-start
+Where across the texture the faces begin (0 its left edge, 1 its right)	Waar in de textuur de vlakken beginnen (0 de linkerrand, 1 de rechter)
+U scale	U-schaal
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	Hoeveel van de textuur over de vlakken ligt (1: eenmaal, 2: tweemaal, negatief: gespiegeld)
+Keep U and V scale in step, so the texture keeps its proportions	U- en V-schaal gelijk houden, zodat de textuur zijn verhoudingen behoudt
+V scale	V-schaal
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Hoe vaak de textuur zich per meter langs de weg herhaalt (de vierde waarde van een [profilepnt] in OMSI)
+How far the arrows slide the texture	Hoe ver de pijlen de textuur schuiven
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: de textuur loopt één keer over de hele spline, hoe lang ook (doorhangende draden), in plaats van V-schaal keer per meter. Het geldt voor de textuur, voor al zijn vlakken
+Texture properties	Eigenschappen van de textuur
+No texture: add one in the strip below	Geen textuur: voeg er hieronder in de strook een toe
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	Het bestand van de textuur zoals de .sli het noemt: gezocht in de texturemap van de spline, daarna in Texture
+Change main texture…	Hoofdtextuur wijzigen…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	Een ander plaatje voor deze textuur (al zijn vlakken): een uit de texturemap van de spline of een willekeurig (wordt daarheen gekopieerd)
+Alpha mode	Alfamodus
+No alpha	Geen alfa
+See-through	Doorzichtig
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: de alfa van het plaatje snijdt gaten in het vlak (een hek) of laat het doorschijnen (glas); geen: massief
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: de textuur loopt één keer over de hele spline, hoe lang ook, in plaats van per meter
+In the texture's .cfg (for everything using this picture)	In de .cfg van de textuur (voor alles dat dit plaatje gebruikt)
+The picture is not found, so its .cfg cannot be set	Het plaatje is niet gevonden, dus de .cfg kan niet worden ingesteld
+Moisture	Vochtigheid
+[moisture]: the surface gets wet and dark in the rain	[moisture]: het oppervlak wordt nat en donker in de regen
+Puddles	Plassen
+[puddles]: water stands on it in puddles in the rain	[puddles]: water blijft er in de regen in plassen op staan
+Terrain mapping	Terreinmapping
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: de textuur wordt gelegd volgens de coördinaten van de kaart, zoals de grond, niet langs de weg
+with alpha	met alfa
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: terreinmapping waarbij de alfa van het plaatje in de grond overvloeit
+Not set (asphalt)	Niet ingesteld (asfalt)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: waarop de wielen rollen (hun geluid en grip; de Axle_SurfaceID van de scripts)
+Written with the next save	Wordt bij de volgende keer opslaan geschreven
+Season pictures (folders beside the texture)	Seizoensplaatjes (mappen naast de textuur)
+summer's	zomer
+Choose the picture OMSI shows in this season: it is copied into	Kies het plaatje dat OMSI in dit seizoen toont: het wordt gekopieerd naar
+PBR settings… (openOMSI only)	PBR-instellingen… (alleen openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Normal-, roughness- en schaduwmaps gemaakt van de texturen van deze spline. Alleen openOMSI tekent ze; OMSI 2 negeert ze
+Patchwork chain	Patchworkketen
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: het plaatje wordt in de lengte in delen gesneden die in willekeurige volgorde langs de weg op elkaar volgen, zoals de letters van de keten toelaten
+Part length	Deellengte
+About how many metres each part takes	Ongeveer hoeveel meter elk deel beslaat
+Chain	Keten
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Letters: deel i loopt van letter i naar letter i+1; delen sluiten aan waar hun letters gelijk zijn
+Weights	Gewichten
+One digit per part: how often it is drawn	Eén cijfer per deel: hoe vaak het wordt getrokken
+Reversible	Omkeerbaar
+One 0 or 1 per part: whether it may also be laid backwards	Eén 0 of 1 per deel: of het ook achterstevoren gelegd mag worden
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI laat deze keten weg: ze heeft één gewicht en één 0/1 per deel nodig (één minder dan letters)
+Lanes (paths)	Rijstroken (paden)
+Show the lanes in the views	De rijstroken in de weergaven tonen
+Add lane	Rijstrook toevoegen
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Een nieuwe rijstrook, 3,5 m breed, op het midden van de selectie (of de lijn van de spline), op de vlakken daar. Ze komt achteraan, zodat de nummers waaronder kaarten de andere kennen blijven
+No lanes: nothing drives or walks on this spline	Geen rijstroken: niets rijdt of loopt op deze spline
+Select the lane (its number is how maps and timetables know it)	De rijstrook selecteren (haar nummer is hoe kaarten en dienstregelingen haar kennen)
+Who uses the lane: cars and buses, people, trains and trams	Wie de rijstrook gebruikt: auto's en bussen, mensen, treinen en trams
+The lane's middle, metres to the right of the spline's line	Het midden van de rijstrook, in meters rechts van de lijn van de spline
+The lane's width	De breedte van de rijstrook
+↑ along the spline	↑ langs de spline
+↓ against it	↓ ertegenin
+↕ both ways	↕ beide kanten op
+Which way the lane is driven or walked	Welke kant de rijstrook wordt bereden of belopen
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	De rijstrook weghalen (de rijstroken erna krijgen een nummer lager: kaarten die ze gebruiken moeten misschien worden nagekeken)
+How high the lane runs above the spline's line	Hoe hoog de rijstrook boven de lijn van de spline loopt
+Written as [path_2], with a sixth value some add-ons use	Geschreven als [path_2], met een zesde waarde die sommige add-ons gebruiken
+[path_2]'s sixth value	De zesde waarde van [path_2]
+Show the height profiles in the views (dashed, light blue)	De hoogteprofielen in de weergaven tonen (gestippeld, lichtblauw)
+From the faces	Uit de vlakken
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	De hoogteprofielen opnieuw maken uit de bovenkant van de vlakken (muren weggelaten): waar voertuigen rijden en mensen lopen. De bestaande worden vervangen
+A height profile under each selected face (or a flat one 3 m wide)	Een hoogteprofiel onder elk geselecteerd vlak (of een vlak van 3 m breed)
+Select the height profile	Het hoogteprofiel selecteren
+Where it starts across	Waar het dwars begint
+Where it ends across	Waar het dwars eindigt
+Its height at the start	De hoogte aan het begin
+Its height at the end	De hoogte aan het einde
+Take it away	Weghalen
+Half cant width	Halve overhellingsbreedte
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: de helft van de breedte waarover een overhelling wordt gemeten; rails gebruiken de helft van de spoorwijdte
+Only in the editor	Alleen in de editor
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: de spline wordt niet in het spel getekend (een AI-pad onder een weg)
+[length] as the file gives it	[length] zoals het bestand het geeft
+Rail values ([rail_enh], [third_rail])	Railwaarden ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	Een waarde van het blok, in de volgorde waarin het bestand ze schrijft
+Terrain hole outlines	Contouren van terreingaten
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: blijven zoals ze zijn (bewerk ze in de Tekstweergave)
+Split the face here	Het vlak hier splitsen
+A new corner in the face where you clicked	Een nieuwe hoek in het vlak waar je klikte
+Select the whole strip	De hele strook selecteren
+Every face of this [profile] (double-click does it too)	Elk vlak van dit [profile] (dubbelklikken doet het ook)
+Give this texture to the selected faces	Deze textuur aan de geselecteerde vlakken geven
+A copy beside it, to its right (Ctrl+D)	Een kopie ernaast, rechts (Ctrl+D)
+Mirror copy to the other side	Spiegelkopie naar de andere kant
+A mirrored copy on the other side of the spline's line	Een gespiegelde kopie aan de andere kant van de lijn van de spline
+Mirror in place	Ter plekke spiegelen
+Mirror about the selection's middle (M)	Spiegelen om het midden van de selectie (M)
+Take the selection away (Del)	De selectie weghalen (Del)
+Add a lane here	Hier een rijstrook toevoegen
+A new lane, 3.5 m wide, where you clicked, on the faces there	Een nieuwe rijstrook, 3,5 m breed, waar je klikte, op de vlakken daar
+No textures: add one	Geen texturen: voeg er een toe
+TEXTURES	TEXTUREN
+Add new	Nieuwe toevoegen
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Een textuur toevoegen: een van de plaatjes in de texturemap van de spline, of een willekeurig plaatje (wordt daarheen gekopieerd)
+Move the texture one place to the left (its faces keep their picture)	De textuur één plek naar links verplaatsen (zijn vlakken houden hun plaatje)
+Move the texture one place to the right (its faces keep their picture)	De textuur één plek naar rechts verplaatsen (zijn vlakken houden hun plaatje)
+Take the texture away: its faces take the texture before it	De textuur weghalen: zijn vlakken nemen de textuur ervoor
+Take the texture away	De textuur weghalen
+The picture is not found	Het plaatje is niet gevonden
+Faces drawn with it:	Vlakken ermee getekend:
+Click: give it to the selected faces	Klik: aan de geselecteerde vlakken geven
+Click: show its properties. Double-click: select its faces	Klik: eigenschappen tonen. Dubbelklik: zijn vlakken selecteren
+The spline's texture folder has no pictures	De texturemap van de spline bevat geen plaatjes
+In the spline's texture folder:	In de texturemap van de spline:
+Other picture…	Ander plaatje…
+Any picture: it is copied into the spline's texture folder	Een willekeurig plaatje: het wordt naar de texturemap van de spline gekopieerd
+Turning (Ctrl: free)	Draaien (Ctrl: vrij)
+Scaling (Ctrl: free)	Schalen (Ctrl: vrij)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	Hoeken van de dwarsdoorsnede kiezen (1). In 3D is een hoek de rand die hij langs de weg trekt
+Pick faces: the strip between two corners along the road (2)	Vlakken kiezen: de strook tussen twee hoeken langs de weg (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Verplaatsgrepen (W): sleep een pijl om erlangs te verplaatsen, de cirkel om vrij te verplaatsen
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Draaigreep (E): sleep de ring om de selectie om haar midden te draaien (in stappen van 5° bij vastklikken)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Schaalgrepen (R): sleep een vierkant om langs die as uit te rekken, de cirkel voor beide
+Show the whole cross-section (F)	De hele dwarsdoorsnede tonen (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	Welke plaatjes van de texturen worden getoond: OMSI neemt dat van een seizoen uit de mappen Winter, WinterSnow en WinterSnowfall ernaast
+How long a stretch of the road the view shows (only the view)	Hoe lang een stuk weg de weergave toont (alleen de weergave)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Het stuk tot deze straal buigen om de dwarsdoorsnede in een bocht te zien: positief naar rechts, 0 recht (alleen de weergave)
+Front	Voor
+Look along the road from its start	Langs de weg kijken vanaf het begin

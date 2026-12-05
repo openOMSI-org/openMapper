@@ -3541,3 +3541,218 @@ Branch created; now on	Gren skapad; nu på
 Branch created:	Gren skapad:
 New branch from here	Ny gren härifrån
 A new branch that starts from this version	En ny gren som börjar vid den här versionen
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	Redigera den här splinens .sli: tvärsnittet i 2D och 3D, ytor, texturer och deras mappning, körfält och höjdprofiler
+Asphalt	Asfalt
+Concrete	Betong
+Cobblestones	Kullersten
+Dirt	Jord
+Grass	Gräs
+Gravel	Grus
+Deep snow	Djup snö
+Snowfall	Snöfall
+Could not find the file	Hittade inte filen
+A new spline	En ny spline
+Could not read the file	Kunde inte läsa filen
+Not written	Inte skriven
+Save the spline	Spara splinen
+new spline	ny spline
+Start a new spline: one face 3 m wide with a lane	Börja en ny spline: en yta, 3 m bred, med ett körfält
+Open…	Öppna…
+Open a .sli file	Öppna en .sli-fil
+Selected road	Vald väg
+Open the spline selected on the map:	Öppna splinen som är vald på kartan:
+The other splines of this folder: pick one to open it	Övriga splines i den här mappen: välj en för att öppna den
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	Spara .sli (Ctrl+S). En spline från OMSI 2-installationen sparas i innehållsmappen, på samma plats
+Save the .sli under another name	Spara .sli under ett annat namn
+Save, then lay this road on the map with the Roads tool	Spara och lägg sedan den här vägen på kartan med Väg-verktyget
+Insert .sli…	Infoga .sli…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Hämta in en annan splines ytor, texturer och körfält, bredvid den här till höger
+Undo (Ctrl+Z)	Ångra (Ctrl+Z)
+Redo (Ctrl+Y)	Gör om (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	Tvärsnittet och vägen i 3D sida vid sida
+Only the cross-section	Bara tvärsnittet
+Only the road in 3D	Bara vägen i 3D
+The file's text, to read or edit by hand	Filens text, att läsa eller redigera för hand
+Back to a window	Tillbaka till ett fönster
+Fill the screen	Fyll skärmen
+Read the text as the spline (one step of the history)	Läs texten som splinen (ett steg i historiken)
+The text has no [texture], [profile] or [path]	Texten har ingen [texture], [profile] eller [path]
+Show the text as the spline is now	Visa texten som splinen är nu
+Changes not saved	Ändringar inte sparade
+This spline has changes that are not saved.	Den här splinen har ändringar som inte är sparade.
+Save them, then go on	Spara dem och fortsätt
+Discard	Förkasta
+Drop the changes and go on	Släng ändringarna och fortsätt
+Stay with this spline	Stanna kvar vid den här splinen
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	Ett klick väljer hörn i tvärsnittet (1); i 3D är ett hörn kanten det drar längs vägen
+A click picks faces, the strips between two corners (2)	Ett klick väljer ytor, remsorna mellan två hörn (2)
+Move joined corners together	Flytta sammanfogade hörn tillsammans
+Snap to grid	Snäpp till rutnät
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	Dragna hörn hamnar på rutnätet, vridningar går i steg om 5°, skalning i 5 % (Ctrl vid dragning: tvärtom)
+The grid's step	Rutnätets steg
+Nothing selected: click a corner or a face, or draw a box	Inget valt: klicka på ett hörn eller en yta, eller dra en ruta
+corners	hörn
+lanes	körfält
+heights	höjder
+no name in the file	inget namn i filen
+Strip	Remsa
+The [profile] the selection is in, named by the comment the file has before it	[profile] som markeringen ligger i, med namnet från kommentaren före det i filen
+Select every corner or face (Ctrl+A)	Markera alla hörn eller ytor (Ctrl+A)
+Whole strips	Hela remsor
+Grow the selection to the whole strips ([profile]) it touches (L)	Utöka markeringen till hela remsor ([profile]) som den rör vid (L)
+Select nothing (Esc)	Markera ingenting (Esc)
+Across	Tvärs
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	Var markeringens mitt ligger, i meter till höger om splinens linje: skriv in värdet så flyttas markeringen dit
+The selection's middle above the spline's line	Markeringens mitt ovanför splinens linje
+The face's width across: its right corner moves, and with "push" the road to its right goes along	Ytans bredd tvärs: dess högra hörn flyttas, och med "skjut" följer vägen till höger med
+push	skjut
+A wider face pushes everything to its right along, a narrower one pulls it in	En bredare yta skjuter allt till höger framför sig, en smalare drar in det
+How much higher the face's second corner is than its first (a kerb's height, a slope)	Hur mycket högre ytans andra hörn ligger än det första (en trottoarkants höjd, en slänt)
+Length · slope	Längd · lutning
+The angle the buttons turn by	Vinkeln som knapparna vrider med
+Turn the selection anticlockwise about its middle	Vrid markeringen moturs runt dess mitt
+Turn the selection clockwise about its middle	Vrid markeringen medurs runt dess mitt
+Up	Upp
+Scale the selection about its middle by these factors	Skala markeringen runt dess mitt med de här faktorerna
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	En kopia av markeringen bredvid, till höger (Ctrl+D). Körfält läggs till sist, så kartor behåller sina
+Mirror the selection in place, about its middle (M)	Spegla markeringen på plats, runt dess mitt (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	En speglad kopia på andra sidan splinens linje: en gångbana till vänster av den till höger. Dess körfält går åt andra hållet
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Dela varje vald yta på mitten med ett nytt hörn (högerklicka på en yta för att dela den där du klickar)
+Extend	Förläng
+A new face from the selected end corner of a strip, a metre on the way its last face goes	En ny yta från det valda ändhörnet på en remsa, en meter åt det håll dess sista yta går
+New face	Ny yta
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	En ny remsa med en yta, 3 m bred, till höger om allt, med texturen som valts nedan
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	Ta bort markeringen (Del): en yta klyver sin remsa, ett hörn förenar ytorna på båda sidor
+Faces UV mapping	UV-mappning av ytor
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	Lägg texturen jämnt över de valda ytorna efter längd, från dess början över dess bredd (en sträckt mappning jämnas ut)
+The texture once across the selected faces, from 0 to 1	Texturen en gång över de valda ytorna, från 0 till 1
+Slide the texture to the left by the step	Skjut texturen åt vänster med steget
+Slide the texture to the right by the step	Skjut texturen åt höger med steget
+The texture the other way round across the faces	Texturen åt andra hållet över ytorna
+U start	U-start
+Where across the texture the faces begin (0 its left edge, 1 its right)	Var i texturen ytorna börjar (0 dess vänstra kant, 1 dess högra)
+U scale	U-skala
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	Hur mycket av texturen som ligger över ytorna (1: en gång, 2: två gånger, negativt: speglat)
+Keep U and V scale in step, so the texture keeps its proportions	Håll U- och V-skala i takt, så texturen behåller sina proportioner
+V scale	V-skala
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Hur många gånger texturen upprepas per meter längs vägen (OMSI:s fjärde värde i en [profilepnt])
+How far the arrows slide the texture	Hur långt pilarna skjuter texturen
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: texturen löper en gång över hela splinen, hur lång den än är (hängande ledningar), i stället för V-skala gånger per meter. Gäller texturen, för alla dess ytor
+Texture properties	Texturens egenskaper
+No texture: add one in the strip below	Ingen textur: lägg till en i remsan nedan
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	Texturens fil som .sli namnger den: söks i splinens texturmapp, sedan i Texture
+Change main texture…	Byt huvudtextur…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	En annan bild för den här texturen (alla dess ytor): en från splinens texturmapp eller valfri (kopieras dit)
+Alpha mode	Alfaläge
+No alpha	Inget alfa
+See-through	Genomskinlig
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: bildens alfa klipper hål i ytan (ett staket) eller låter den ses igenom (glas); inget: massiv
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: texturen löper en gång över hela splinen, hur lång den än är, i stället för per meter
+In the texture's .cfg (for everything using this picture)	I texturens .cfg (för allt som använder den här bilden)
+The picture is not found, so its .cfg cannot be set	Bilden hittas inte, så dess .cfg kan inte ställas in
+Moisture	Fukt
+[moisture]: the surface gets wet and dark in the rain	[moisture]: ytan blir våt och mörk i regn
+Puddles	Vattenpölar
+[puddles]: water stands on it in puddles in the rain	[puddles]: vatten blir stående i pölar på den i regn
+Terrain mapping	Terrängmappning
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: texturen läggs efter kartans koordinater, som marken, inte längs vägen
+with alpha	med alfa
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: terrängmappning där bildens alfa blandas ut i marken
+Not set (asphalt)	Inte inställd (asfalt)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: vad hjulen rullar på (ljud och grepp; skriptens Axle_SurfaceID)
+Written with the next save	Skrivs vid nästa sparning
+Season pictures (folders beside the texture)	Säsongsbilder (mappar bredvid texturen)
+summer's	sommarens
+Choose the picture OMSI shows in this season: it is copied into	Välj bilden som OMSI visar den här säsongen: den kopieras till
+PBR settings… (openOMSI only)	PBR-inställningar… (bara openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Normal-, roughness- och skuggkartor gjorda av den här splinens texturer. Bara openOMSI ritar dem; OMSI 2 ignorerar dem
+Patchwork chain	Lappverkskedja
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: bilden skärs på längden i delar som följer på varandra längs vägen i slumpad ordning, så som kedjans bokstäver tillåter
+Part length	Dellängd
+About how many metres each part takes	Ungefär hur många meter varje del tar
+Chain	Kedja
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Bokstäver: del i går från bokstav i till bokstav i+1; delar möts där deras bokstäver stämmer
+Weights	Vikter
+One digit per part: how often it is drawn	En siffra per del: hur ofta den dras
+Reversible	Vändbar
+One 0 or 1 per part: whether it may also be laid backwards	En 0 eller 1 per del: om den också får läggas baklänges
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI hoppar över den här kedjan: den behöver en vikt och en 0/1 per del (en färre än bokstäver)
+Lanes (paths)	Körfält (paths)
+Show the lanes in the views	Visa körfälten i vyerna
+Add lane	Lägg till körfält
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Ett nytt körfält, 3,5 m brett, på markeringens mitt (eller splinens linje), stående på ytorna där. Det läggs till sist, så numren som kartor känner de andra på består
+No lanes: nothing drives or walks on this spline	Inga körfält: ingenting kör eller går på den här splinen
+Select the lane (its number is how maps and timetables know it)	Välj körfältet (dess nummer är hur kartor och tidtabeller känner det)
+Who uses the lane: cars and buses, people, trains and trams	Vem som använder körfältet: bilar och bussar, människor, tåg och spårvagnar
+The lane's middle, metres to the right of the spline's line	Körfältets mitt, i meter till höger om splinens linje
+The lane's width	Körfältets bredd
+↑ along the spline	↑ längs splinen
+↓ against it	↓ mot den
+↕ both ways	↕ båda hållen
+Which way the lane is driven or walked	Åt vilket håll körfältet trafikeras eller går
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	Ta bort körfältet (körfälten efter det får ett nummer lägre: kartor som använder dem kan behöva kontrolleras)
+How high the lane runs above the spline's line	Hur högt körfältet ligger över splinens linje
+Written as [path_2], with a sixth value some add-ons use	Skrivs som [path_2], med ett sjätte värde som vissa tillägg använder
+[path_2]'s sixth value	[path_2]s sjätte värde
+Show the height profiles in the views (dashed, light blue)	Visa höjdprofilerna i vyerna (streckade, ljusblå)
+From the faces	Från ytorna
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	Gör höjdprofilerna på nytt från ytornas ovansida (väggar utelämnade): där fordon kör och människor går. De som finns ersätts
+A height profile under each selected face (or a flat one 3 m wide)	En höjdprofil under varje vald yta (eller en platt, 3 m bred)
+Select the height profile	Välj höjdprofilen
+Where it starts across	Var den börjar tvärs
+Where it ends across	Var den slutar tvärs
+Its height at the start	Dess höjd vid början
+Its height at the end	Dess höjd vid slutet
+Take it away	Ta bort
+Half cant width	Halv kantbredd
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: halva bredden som en kurvlutning (cant) mäts över; räls använder spårvidden halverad
+Only in the editor	Bara i editorn
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: splinen ritas inte i spelet (en AI-bana under en väg)
+[length] as the file gives it	[length] som filen anger den
+Rail values ([rail_enh], [third_rail])	Rälsvärden ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	Ett värde i blocket, i den ordning filen skriver dem
+Terrain hole outlines	Terränghålens konturer
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: behålls som de är (redigera dem i Textvyn)
+Split the face here	Dela ytan här
+A new corner in the face where you clicked	Ett nytt hörn i ytan där du klickade
+Select the whole strip	Markera hela remsan
+Every face of this [profile] (double-click does it too)	Varje yta i den här [profile] (dubbelklick gör det också)
+Give this texture to the selected faces	Ge den här texturen till de valda ytorna
+A copy beside it, to its right (Ctrl+D)	En kopia bredvid, till höger (Ctrl+D)
+Mirror copy to the other side	Spegelkopia till andra sidan
+A mirrored copy on the other side of the spline's line	En speglad kopia på andra sidan splinens linje
+Mirror in place	Spegla på plats
+Mirror about the selection's middle (M)	Spegla runt markeringens mitt (M)
+Take the selection away (Del)	Ta bort markeringen (Del)
+Add a lane here	Lägg till ett körfält här
+A new lane, 3.5 m wide, where you clicked, on the faces there	Ett nytt körfält, 3,5 m brett, där du klickade, på ytorna där
+No textures: add one	Inga texturer: lägg till en
+TEXTURES	TEXTURER
+Add new	Lägg till ny
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Lägg till en textur: en av bilderna i splinens texturmapp, eller valfri bild (kopieras dit)
+Move the texture one place to the left (its faces keep their picture)	Flytta texturen ett steg åt vänster (dess ytor behåller sin bild)
+Move the texture one place to the right (its faces keep their picture)	Flytta texturen ett steg åt höger (dess ytor behåller sin bild)
+Take the texture away: its faces take the texture before it	Ta bort texturen: dess ytor tar texturen före den
+Take the texture away	Ta bort texturen
+The picture is not found	Bilden hittas inte
+Faces drawn with it:	Ytor ritade med den:
+Click: give it to the selected faces	Klick: ge den till de valda ytorna
+Click: show its properties. Double-click: select its faces	Klick: visa dess egenskaper. Dubbelklick: markera dess ytor
+The spline's texture folder has no pictures	Splinens texturmapp har inga bilder
+In the spline's texture folder:	I splinens texturmapp:
+Other picture…	Annan bild…
+Any picture: it is copied into the spline's texture folder	Valfri bild: den kopieras till splinens texturmapp
+Turning (Ctrl: free)	Vridning (Ctrl: fritt)
+Scaling (Ctrl: free)	Skalning (Ctrl: fritt)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	Välj hörn i tvärsnittet (1). I 3D är ett hörn kanten det drar längs vägen
+Pick faces: the strip between two corners along the road (2)	Välj ytor: remsan mellan två hörn längs vägen (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Flytthandtag (W): dra en pil för att flytta längs den, cirkeln för att flytta fritt
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Vridhandtag (E): dra ringen för att vrida markeringen runt dess mitt (i steg om 5° vid snäpp)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Skalhandtag (R): dra en kvadrat för att sträcka längs den axeln, cirkeln för båda
+Show the whole cross-section (F)	Visa hela tvärsnittet (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	Vilka bilder av texturerna som visas: OMSI tar en säsongs från mapparna Winter, WinterSnow och WinterSnowfall bredvid dem
+How long a stretch of the road the view shows (only the view)	Hur långt vägstycke vyn visar (bara vyn)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Böj stycket till den här radien för att se tvärsnittet i en kurva: positivt åt höger, 0 rakt (bara vyn)
+Front	Framifrån
+Look along the road from its start	Titta längs vägen från dess början

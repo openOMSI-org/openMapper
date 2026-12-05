@@ -3541,3 +3541,218 @@ Branch created; now on	Branca creada; ara a
 Branch created:	Branca creada:
 New branch from here	Branca nova des d'aquí
 A new branch that starts from this version	Una branca nova que comença en aquesta versió
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	Edita el .sli d'aquest spline: la seva secció transversal en 2D i 3D, cares, textures i el seu mapatge, carrils i perfils d'alçada
+Asphalt	Asfalt
+Concrete	Formigó
+Cobblestones	Llambordes
+Dirt	Terra
+Grass	Herba
+Gravel	Grava
+Deep snow	Neu profunda
+Snowfall	Nevada
+Could not find the file	No s'ha trobat el fitxer
+A new spline	Un spline nou
+Could not read the file	No s'ha pogut llegir el fitxer
+Not written	No escrit
+Save the spline	Desa l'spline
+new spline	spline nou
+Start a new spline: one face 3 m wide with a lane	Comença un spline nou: una cara de 3 m d'ample amb un carril
+Open…	Obre…
+Open a .sli file	Obre un fitxer .sli
+Selected road	Carretera seleccionada
+Open the spline selected on the map:	Obre l'spline seleccionat al mapa:
+The other splines of this folder: pick one to open it	Els altres splines d'aquesta carpeta: tria'n un per obrir-lo
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	Desa el .sli (Ctrl+S). Un spline de la instal·lació d'OMSI 2 es desa a la carpeta de contingut, al mateix lloc
+Save the .sli under another name	Desa el .sli amb un altre nom
+Save, then lay this road on the map with the Roads tool	Desa i després col·loca aquesta carretera al mapa amb l'eina Carreteres
+Insert .sli…	Insereix .sli…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Porta les cares, textures i carrils d'un altre spline, al costat d'aquest, a la dreta
+Undo (Ctrl+Z)	Desfés (Ctrl+Z)
+Redo (Ctrl+Y)	Refés (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	La secció transversal i la carretera en 3D, una al costat de l'altra
+Only the cross-section	Només la secció transversal
+Only the road in 3D	Només la carretera en 3D
+The file's text, to read or edit by hand	El text del fitxer, per llegir o editar a mà
+Back to a window	Torna a una finestra
+Fill the screen	Omple la pantalla
+Read the text as the spline (one step of the history)	Llegeix el text com a spline (un pas de l'historial)
+The text has no [texture], [profile] or [path]	El text no té [texture], [profile] ni [path]
+Show the text as the spline is now	Mostra el text tal com és ara l'spline
+Changes not saved	Canvis sense desar
+This spline has changes that are not saved.	Aquest spline té canvis sense desar.
+Save them, then go on	Desa'ls i continua
+Discard	Descarta
+Drop the changes and go on	Descarta els canvis i continua
+Stay with this spline	Queda't amb aquest spline
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	Un clic tria vèrtexs de la secció transversal (1); en 3D un vèrtex és l'aresta que dibuixa al llarg de la carretera
+A click picks faces, the strips between two corners (2)	Un clic tria cares, les franges entre dos vèrtexs (2)
+Move joined corners together	Mou junts els vèrtexs units
+Snap to grid	Ajusta a la graella
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	Els vèrtexs arrossegats cauen a la graella, els girs van de 5° en 5° i les escales de 5 % en 5 % (Ctrl en arrossegar: al revés)
+The grid's step	El pas de la graella
+Nothing selected: click a corner or a face, or draw a box	Res seleccionat: fes clic en un vèrtex o una cara, o dibuixa un requadre
+corners	vèrtexs
+lanes	carrils
+heights	alçades
+no name in the file	sense nom al fitxer
+Strip	Franja
+The [profile] the selection is in, named by the comment the file has before it	El [profile] on és la selecció, amb el nom del comentari que té davant al fitxer
+Select every corner or face (Ctrl+A)	Selecciona tots els vèrtexs o cares (Ctrl+A)
+Whole strips	Franges senceres
+Grow the selection to the whole strips ([profile]) it touches (L)	Amplia la selecció a les franges senceres ([profile]) que toca (L)
+Select nothing (Esc)	No seleccionis res (Esc)
+Across	Transversal
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	On és el centre de la selecció, en metres a la dreta de la línia de l'spline: en escriure-ho, la selecció s'hi mou
+The selection's middle above the spline's line	El centre de la selecció per sobre de la línia de l'spline
+The face's width across: its right corner moves, and with "push" the road to its right goes along	L'ample de la cara: es mou el seu vèrtex dret i, amb «empeny», la carretera a la seva dreta l'acompanya
+push	empeny
+A wider face pushes everything to its right along, a narrower one pulls it in	Una cara més ampla empeny cap a fora tot el que té a la dreta, una de més estreta ho acosta
+How much higher the face's second corner is than its first (a kerb's height, a slope)	Quant més alt és el segon vèrtex de la cara que el primer (l'alçada d'una vorera, un pendent)
+Length · slope	Longitud · pendent
+The angle the buttons turn by	L'angle en què giren els botons
+Turn the selection anticlockwise about its middle	Gira la selecció en sentit antihorari entorn del seu centre
+Turn the selection clockwise about its middle	Gira la selecció en sentit horari entorn del seu centre
+Up	Amunt
+Scale the selection about its middle by these factors	Escala la selecció entorn del seu centre amb aquests factors
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	Una còpia de la selecció al seu costat, a la dreta (Ctrl+D). Els carrils s'afegeixen al final, perquè els mapes conservin els seus
+Mirror the selection in place, about its middle (M)	Emmiralla la selecció al seu lloc, entorn del seu centre (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	Una còpia emmirallada a l'altre costat de la línia de l'spline: una vorera a l'esquerra a partir de la de la dreta. Els seus carrils van en sentit contrari
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Divideix per la meitat cada cara seleccionada amb un vèrtex nou al mig (clic dret en una cara per dividir-la on fas clic)
+Extend	Allarga
+A new face from the selected end corner of a strip, a metre on the way its last face goes	Una cara nova des del vèrtex final seleccionat d'una franja, un metre en el sentit de la seva última cara
+New face	Cara nova
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	Una franja nova d'una cara, de 3 m d'ample, a la dreta de tot, amb la textura triada a sota
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	Treu la selecció (Del): una cara talla la seva franja, un vèrtex uneix les cares dels dos costats
+Faces UV mapping	Mapatge UV de les cares
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	Estén la textura uniformement sobre les cares seleccionades segons la seva longitud, des del seu inici a l'ample (corregeix un mapatge estirat)
+The texture once across the selected faces, from 0 to 1	La textura una vegada a l'ample de les cares seleccionades, de 0 a 1
+Slide the texture to the left by the step	Llisca la textura cap a l'esquerra segons el pas
+Slide the texture to the right by the step	Llisca la textura cap a la dreta segons el pas
+The texture the other way round across the faces	La textura del revés a l'ample de les cares
+U start	Inici U
+Where across the texture the faces begin (0 its left edge, 1 its right)	On comencen les cares a l'ample de la textura (0 la seva vora esquerra, 1 la dreta)
+U scale	Escala U
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	Quanta textura cobreix l'ample de les cares (1: una vegada, 2: dues vegades, negatiu: emmirallada)
+Keep U and V scale in step, so the texture keeps its proportions	Mantén les escales U i V a la par, perquè la textura conservi les proporcions
+V scale	Escala V
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Quantes vegades es repeteix la textura per metre al llarg de la carretera (el quart valor d'un [profilepnt] d'OMSI)
+How far the arrows slide the texture	Quant desplacen la textura les fletxes
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: la textura recorre una sola vegada tot l'spline, sigui quina sigui la seva longitud (cables penjats), en lloc de l'escala V vegades per metre. És de la textura, per a totes les seves cares
+Texture properties	Propietats de la textura
+No texture: add one in the strip below	Sense textura: afegeix-ne una a la franja de sota
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	El fitxer de la textura tal com el nomena el .sli: es busca a la carpeta de textures de l'spline i després a Texture
+Change main texture…	Canvia la textura principal…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	Una altra imatge per a aquesta textura (totes les seves cares): una de la carpeta de textures de l'spline o qualsevol (s'hi copia)
+Alpha mode	Mode alfa
+No alpha	Sense alfa
+See-through	Translúcid
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: l'alfa de la imatge fa forats a la cara (una tanca) o la deixa veure a través (vidre); cap: sòlid
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: la textura recorre una sola vegada tot l'spline, sigui quina sigui la seva longitud, en lloc de per metre
+In the texture's .cfg (for everything using this picture)	Al .cfg de la textura (per a tot el que usi aquesta imatge)
+The picture is not found, so its .cfg cannot be set	No es troba la imatge, així que no es pot configurar el seu .cfg
+Moisture	Humitat
+[moisture]: the surface gets wet and dark in the rain	[moisture]: la superfície es mulla i s'enfosqueix amb la pluja
+Puddles	Bassals
+[puddles]: water stands on it in puddles in the rain	[puddles]: amb la pluja s'hi formen bassals d'aigua
+Terrain mapping	Mapatge de terreny
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: la textura es col·loca segons les coordenades del mapa, com el terra, i no al llarg de la carretera
+with alpha	amb alfa
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: mapatge de terreny amb l'alfa de la imatge que es fon amb el terra
+Not set (asphalt)	Sense definir (asfalt)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: sobre què roden les rodes (el seu so i adherència; l'Axle_SurfaceID dels scripts)
+Written with the next save	S'escriu en desar de nou
+Season pictures (folders beside the texture)	Imatges d'estació (carpetes al costat de la textura)
+summer's	d'estiu
+Choose the picture OMSI shows in this season: it is copied into	Tria la imatge que OMSI mostra en aquesta estació: es copia a
+PBR settings… (openOMSI only)	Ajustos PBR… (només openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Mapes de normals, rugositat i ombra fets a partir de les textures d'aquest spline. Només openOMSI els dibuixa; OMSI 2 els ignora
+Patchwork chain	Cadena de patchwork
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: la imatge es talla al llarg en parts que se succeeixen per la carretera en ordre aleatori, segons permetin les lletres de la cadena
+Part length	Longitud de part
+About how many metres each part takes	Més o menys quants metres ocupa cada part
+Chain	Cadena
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Lletres: la part i va de la lletra i a la lletra i+1; les parts s'uneixen on coincideixen les seves lletres
+Weights	Pesos
+One digit per part: how often it is drawn	Un dígit per part: amb quina freqüència surt
+Reversible	Reversible
+One 0 or 1 per part: whether it may also be laid backwards	Un 0 o 1 per part: si també es pot col·locar del revés
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI omet aquesta cadena: necessita un pes i un 0/1 per part (un menys que lletres)
+Lanes (paths)	Carrils (paths)
+Show the lanes in the views	Mostra els carrils a les vistes
+Add lane	Afegeix un carril
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Un carril nou, de 3,5 m d'ample, al centre de la selecció (o de la línia de l'spline), sobre les cares d'allà. S'afegeix al final, perquè es conservin els números amb què els mapes coneixen els altres
+No lanes: nothing drives or walks on this spline	Sense carrils: res circula ni camina per aquest spline
+Select the lane (its number is how maps and timetables know it)	Selecciona el carril (el seu número és com el coneixen els mapes i els horaris)
+Who uses the lane: cars and buses, people, trains and trams	Qui usa el carril: cotxes i autobusos, persones, trens i tramvies
+The lane's middle, metres to the right of the spline's line	El centre del carril, en metres a la dreta de la línia de l'spline
+The lane's width	L'ample del carril
+↑ along the spline	↑ al llarg de l'spline
+↓ against it	↓ en contra
+↕ both ways	↕ en tots dos sentits
+Which way the lane is driven or walked	En quin sentit es circula o es camina pel carril
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	Treu el carril (els següents baixen un número: potser cal revisar els mapes que els usen)
+How high the lane runs above the spline's line	A quina alçada passa el carril sobre la línia de l'spline
+Written as [path_2], with a sixth value some add-ons use	S'escriu com a [path_2], amb un sisè valor que usen alguns add-ons
+[path_2]'s sixth value	Sisè valor de [path_2]
+Show the height profiles in the views (dashed, light blue)	Mostra els perfils d'alçada a les vistes (discontinu, blau clar)
+From the faces	Des de les cares
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	Refés els perfils d'alçada a partir de la part superior de les cares (sense murs): per on circulen els vehicles i caminen les persones. Els que hi ha se substitueixen
+A height profile under each selected face (or a flat one 3 m wide)	Un perfil d'alçada sota cada cara seleccionada (o un de pla de 3 m d'ample)
+Select the height profile	Selecciona el perfil d'alçada
+Where it starts across	On comença a l'ample
+Where it ends across	On acaba a l'ample
+Its height at the start	La seva alçada a l'inici
+Its height at the end	La seva alçada al final
+Take it away	Treu-lo
+Half cant width	Mig ample de peralt
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: la meitat de l'ample sobre el qual es mesura un peralt; els rails usen la meitat de l'ample de via
+Only in the editor	Només a l'editor
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: l'spline no es dibuixa al joc (un camí d'IA sota una carretera)
+[length] as the file gives it	[length] tal com el dona el fitxer
+Rail values ([rail_enh], [third_rail])	Valors de rail ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	Un valor del bloc, en l'ordre en què els escriu el fitxer
+Terrain hole outlines	Contorns de forats del terreny
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: es conserven tal qual (edita'ls a la vista de Text)
+Split the face here	Divideix la cara aquí
+A new corner in the face where you clicked	Un vèrtex nou a la cara on has fet clic
+Select the whole strip	Selecciona tota la franja
+Every face of this [profile] (double-click does it too)	Totes les cares d'aquest [profile] (el doble clic també ho fa)
+Give this texture to the selected faces	Dona aquesta textura a les cares seleccionades
+A copy beside it, to its right (Ctrl+D)	Una còpia al seu costat, a la dreta (Ctrl+D)
+Mirror copy to the other side	Còpia emmirallada a l'altre costat
+A mirrored copy on the other side of the spline's line	Una còpia emmirallada a l'altre costat de la línia de l'spline
+Mirror in place	Emmiralla al seu lloc
+Mirror about the selection's middle (M)	Emmiralla entorn del centre de la selecció (M)
+Take the selection away (Del)	Treu la selecció (Del)
+Add a lane here	Afegeix un carril aquí
+A new lane, 3.5 m wide, where you clicked, on the faces there	Un carril nou, de 3,5 m d'ample, on has fet clic, sobre les cares d'allà
+No textures: add one	Sense textures: afegeix-ne una
+TEXTURES	TEXTURES
+Add new	Afegeix-ne una
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Afegeix una textura: una de les imatges de la carpeta de textures de l'spline, o qualsevol imatge (s'hi copia)
+Move the texture one place to the left (its faces keep their picture)	Mou la textura un lloc a l'esquerra (les seves cares conserven la seva imatge)
+Move the texture one place to the right (its faces keep their picture)	Mou la textura un lloc a la dreta (les seves cares conserven la seva imatge)
+Take the texture away: its faces take the texture before it	Treu la textura: les seves cares prenen la textura anterior
+Take the texture away	Treu la textura
+The picture is not found	No es troba la imatge
+Faces drawn with it:	Cares dibuixades amb ella:
+Click: give it to the selected faces	Clic: dona-la a les cares seleccionades
+Click: show its properties. Double-click: select its faces	Clic: mostra'n les propietats. Doble clic: selecciona'n les cares
+The spline's texture folder has no pictures	La carpeta de textures de l'spline no té imatges
+In the spline's texture folder:	A la carpeta de textures de l'spline:
+Other picture…	Una altra imatge…
+Any picture: it is copied into the spline's texture folder	Qualsevol imatge: es copia a la carpeta de textures de l'spline
+Turning (Ctrl: free)	Gir (Ctrl: lliure)
+Scaling (Ctrl: free)	Escalat (Ctrl: lliure)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	Tria vèrtexs de la secció transversal (1). En 3D un vèrtex és l'aresta que dibuixa al llarg de la carretera
+Pick faces: the strip between two corners along the road (2)	Tria cares: la franja entre dos vèrtexs al llarg de la carretera (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Nanses de moviment (W): arrossega una fletxa per moure al llarg seu, el cercle per moure lliurement
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Nansa de gir (E): arrossega l'anell per girar la selecció entorn del seu centre (de 5° en 5° amb l'ajust)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Nanses d'escala (R): arrossega un quadrat per estirar en aquest eix, el cercle per tots dos
+Show the whole cross-section (F)	Mostra tota la secció transversal (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	Quines imatges de les textures mostrar: OMSI pren les d'una estació de les carpetes Winter, WinterSnow i WinterSnowfall al costat d'elles
+How long a stretch of the road the view shows (only the view)	Quin tram de la carretera mostra la vista (només la vista)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Corba el tram amb aquest radi per veure la secció transversal en un revolt: positiu a la dreta, 0 recte (només la vista)
+Front	Frontal
+Look along the road from its start	Mira al llarg de la carretera des del seu inici

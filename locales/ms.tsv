@@ -3541,3 +3541,218 @@ Branch created; now on	Cabang dicipta; kini di
 Branch created:	Cabang dicipta:
 New branch from here	Cabang baharu dari sini
 A new branch that starts from this version	Cabang baharu yang bermula dari versi ini
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	Edit .sli splin ini: keratan rentasnya dalam 2D dan 3D, muka, tekstur dan pemetaannya, lorong dan profil ketinggian
+Asphalt	Asfalt
+Concrete	Konkrit
+Cobblestones	Batu bulat
+Dirt	Tanah
+Grass	Rumput
+Gravel	Kerikil
+Deep snow	Salji tebal
+Snowfall	Salji turun
+Could not find the file	Fail tidak ditemui
+A new spline	Splin baharu
+Could not read the file	Fail tidak dapat dibaca
+Not written	Tidak ditulis
+Save the spline	Simpan splin
+new spline	splin baharu
+Start a new spline: one face 3 m wide with a lane	Mulakan splin baharu: satu muka selebar 3 m dengan satu lorong
+Open…	Buka…
+Open a .sli file	Buka fail .sli
+Selected road	Jalan dipilih
+Open the spline selected on the map:	Buka splin yang dipilih pada peta:
+The other splines of this folder: pick one to open it	Splin lain dalam folder ini: pilih satu untuk dibuka
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	Simpan .sli (Ctrl+S). Splin pemasangan OMSI 2 disimpan ke folder kandungan, di tempat yang sama
+Save the .sli under another name	Simpan .sli dengan nama lain
+Save, then lay this road on the map with the Roads tool	Simpan, kemudian letakkan jalan ini pada peta dengan alat Jalan
+Insert .sli…	Sisip .sli…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Bawa muka, tekstur dan lorong splin lain ke sini, di sebelah kanan splin ini
+Undo (Ctrl+Z)	Buat asal (Ctrl+Z)
+Redo (Ctrl+Y)	Buat semula (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	Keratan rentas dan jalan dalam 3D bersebelahan
+Only the cross-section	Keratan rentas sahaja
+Only the road in 3D	Jalan dalam 3D sahaja
+The file's text, to read or edit by hand	Teks fail, untuk dibaca atau disunting dengan tangan
+Back to a window	Kembali ke tetingkap
+Fill the screen	Penuhi skrin
+Read the text as the spline (one step of the history)	Baca teks sebagai splin (satu langkah sejarah)
+The text has no [texture], [profile] or [path]	Teks tiada [texture], [profile] atau [path]
+Show the text as the spline is now	Tunjukkan teks seperti splin sekarang
+Changes not saved	Perubahan belum disimpan
+This spline has changes that are not saved.	Splin ini ada perubahan yang belum disimpan.
+Save them, then go on	Simpan, kemudian teruskan
+Discard	Buang
+Drop the changes and go on	Buang perubahan dan teruskan
+Stay with this spline	Kekal pada splin ini
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	Klik untuk memilih bucu keratan rentas (1); dalam 3D, bucu ialah tepi yang dilukis sepanjang jalan
+A click picks faces, the strips between two corners (2)	Klik untuk memilih muka, jalur di antara dua bucu (2)
+Move joined corners together	Gerakkan bucu yang bercantum bersama
+Snap to grid	Lekap pada grid
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	Bucu yang diseret jatuh pada grid, putaran dengan langkah 5°, skala 5% (Ctrl semasa menyeret: sebaliknya)
+The grid's step	Langkah grid
+Nothing selected: click a corner or a face, or draw a box	Tiada yang dipilih: klik bucu atau muka, atau lukis kotak
+corners	bucu
+lanes	lorong
+heights	ketinggian
+no name in the file	tiada nama dalam fail
+Strip	Jalur
+The [profile] the selection is in, named by the comment the file has before it	[profile] tempat pilihan berada, dinamakan mengikut komen yang ada sebelumnya dalam fail
+Select every corner or face (Ctrl+A)	Pilih semua bucu atau muka (Ctrl+A)
+Whole strips	Jalur penuh
+Grow the selection to the whole strips ([profile]) it touches (L)	Kembangkan pilihan kepada seluruh jalur ([profile]) yang disentuhnya (L)
+Select nothing (Esc)	Nyahpilih semua (Esc)
+Across	Merentas
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	Tengah pilihan, dalam meter di kanan garisan splin: jika ditaip, pilihan berpindah ke situ
+The selection's middle above the spline's line	Tengah pilihan di atas garisan splin
+The face's width across: its right corner moves, and with "push" the road to its right goes along	Lebar muka merentas: bucu kanannya bergerak, dan dengan "tolak" jalan di kanannya turut bergerak
+push	tolak
+A wider face pushes everything to its right along, a narrower one pulls it in	Muka yang lebih lebar menolak segala-galanya di kanan, yang lebih sempit menariknya
+How much higher the face's second corner is than its first (a kerb's height, a slope)	Seberapa tinggi bucu kedua muka berbanding yang pertama (ketinggian tebing jalan, cerun)
+Length · slope	Panjang · cerun
+The angle the buttons turn by	Sudut putaran setiap butang
+Turn the selection anticlockwise about its middle	Putar pilihan lawan jam pada tengahnya
+Turn the selection clockwise about its middle	Putar pilihan ikut jam pada tengahnya
+Up	Atas
+Scale the selection about its middle by these factors	Skala pilihan pada tengahnya dengan faktor ini
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	Salinan pilihan di sebelah kanannya (Ctrl+D). Lorong ditambah di hujung, jadi peta mengekalkan lorongnya
+Mirror the selection in place, about its middle (M)	Cerminkan pilihan di tempat, pada tengahnya (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	Salinan cermin di sebelah lagi garisan splin: laluan pejalan kaki kiri daripada yang kanan. Lorongnya pergi ke arah bertentangan
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Bahagi dua setiap muka dipilih dengan bucu baharu di tengah (klik kanan muka untuk membahagikannya di tempat anda klik)
+Extend	Panjangkan
+A new face from the selected end corner of a strip, a metre on the way its last face goes	Muka baharu dari bucu hujung jalur yang dipilih, sepanjang satu meter ke arah muka terakhirnya
+New face	Muka baharu
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	Jalur baharu satu muka, lebar 3 m, di kanan segala-galanya, dengan tekstur yang dipilih di bawah
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	Buang pilihan (Del): muka memotong jalurnya, bucu menyambung muka di kedua-dua sisi
+Faces UV mapping	Pemetaan UV muka
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	Hamparkan tekstur sekata pada muka dipilih mengikut panjangnya, dari awal merentas lebarnya (pemetaan terenggang diratakan)
+The texture once across the selected faces, from 0 to 1	Tekstur sekali merentas muka dipilih, dari 0 hingga 1
+Slide the texture to the left by the step	Gelongsorkan tekstur ke kiri mengikut langkah
+Slide the texture to the right by the step	Gelongsorkan tekstur ke kanan mengikut langkah
+The texture the other way round across the faces	Tekstur secara terbalik merentas muka
+U start	U mula
+Where across the texture the faces begin (0 its left edge, 1 its right)	Di mana pada tekstur muka bermula (0 tepi kirinya, 1 tepi kanannya)
+U scale	Skala U
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	Seberapa banyak tekstur terletak merentas muka (1: sekali, 2: dua kali, negatif: dicerminkan)
+Keep U and V scale in step, so the texture keeps its proportions	Pastikan skala U dan V seiring, supaya tekstur mengekalkan nisbahnya
+V scale	Skala V
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Berapa kali tekstur berulang setiap meter sepanjang jalan (nilai keempat [profilepnt] OMSI)
+How far the arrows slide the texture	Sejauh mana anak panah menggelongsorkan tekstur
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: tekstur berjalan sekali sepanjang splin, walau sepanjang mana (wayar berjuntai), bukannya skala V kali setiap meter. Ia milik tekstur, untuk semua mukanya
+Texture properties	Sifat tekstur
+No texture: add one in the strip below	Tiada tekstur: tambah satu dalam jalur di bawah
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	Fail tekstur seperti yang dinamakan .sli: dicari dalam folder texture splin, kemudian dalam Texture
+Change main texture…	Tukar tekstur utama…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	Gambar lain untuk tekstur ini (semua mukanya): satu daripada folder texture splin atau mana-mana (disalin ke sana)
+Alpha mode	Mod alfa
+No alpha	Tiada alfa
+See-through	Lut sinar
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: alfa gambar melubangi muka (pagar) atau membolehkannya ditembusi pandangan (kaca); none: padat
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: tekstur berjalan sekali sepanjang splin, walau sepanjang mana, bukannya setiap meter
+In the texture's .cfg (for everything using this picture)	Dalam .cfg tekstur (untuk semua yang menggunakan gambar ini)
+The picture is not found, so its .cfg cannot be set	Gambar tidak ditemui, jadi .cfg-nya tidak dapat ditetapkan
+Moisture	Kelembapan
+[moisture]: the surface gets wet and dark in the rain	[moisture]: permukaan menjadi basah dan gelap ketika hujan
+Puddles	Lopak
+[puddles]: water stands on it in puddles in the rain	[puddles]: air bertakung di atasnya sebagai lopak ketika hujan
+Terrain mapping	Pemetaan rupa bumi
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: tekstur dihampar mengikut koordinat peta, seperti tanah, bukan sepanjang jalan
+with alpha	dengan alfa
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: pemetaan rupa bumi dengan alfa gambar menyebati ke dalam tanah
+Not set (asphalt)	Belum ditetapkan (asfalt)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: apa yang dilalui roda (bunyi dan cengkamannya; Axle_SurfaceID skrip)
+Written with the next save	Ditulis pada simpanan seterusnya
+Season pictures (folders beside the texture)	Gambar musim (folder di sebelah tekstur)
+summer's	musim panas
+Choose the picture OMSI shows in this season: it is copied into	Pilih gambar yang OMSI tunjukkan pada musim ini: ia disalin ke dalam
+PBR settings… (openOMSI only)	Tetapan PBR… (openOMSI sahaja)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Peta normal, kekasaran dan bayang yang dibuat daripada tekstur splin ini. Hanya openOMSI melukisnya; OMSI 2 mengabaikannya
+Patchwork chain	Rantai patchwork
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: gambar dipotong memanjang kepada bahagian yang bersambung sepanjang jalan dalam susunan rawak, seperti yang dibenarkan huruf rantai
+Part length	Panjang bahagian
+About how many metres each part takes	Kira-kira berapa meter setiap bahagian
+Chain	Rantai
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Huruf: bahagian i berjalan dari huruf i ke huruf i+1; bahagian bertemu di mana hurufnya sepadan
+Weights	Pemberat
+One digit per part: how often it is drawn	Satu digit setiap bahagian: seberapa kerap ia dipilih
+Reversible	Boleh diterbalikkan
+One 0 or 1 per part: whether it may also be laid backwards	Satu 0 atau 1 setiap bahagian: sama ada ia boleh juga diletakkan ke belakang
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI melangkau rantai ini: ia perlukan satu pemberat dan satu 0/1 setiap bahagian (satu kurang daripada huruf)
+Lanes (paths)	Lorong (laluan)
+Show the lanes in the views	Tunjukkan lorong dalam paparan
+Add lane	Tambah lorong
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Lorong baharu selebar 3.5 m, di tengah pilihan (atau garisan splin), di atas muka di situ. Ia ditambah di hujung, jadi nombor yang peta kenal bagi yang lain kekal
+No lanes: nothing drives or walks on this spline	Tiada lorong: tiada apa yang dipandu atau dilalui pejalan kaki di splin ini
+Select the lane (its number is how maps and timetables know it)	Pilih lorong (nombornya cara peta dan jadual waktu mengenalinya)
+Who uses the lane: cars and buses, people, trains and trams	Siapa yang menggunakan lorong: kereta dan bas, orang, kereta api dan trem
+The lane's middle, metres to the right of the spline's line	Tengah lorong, dalam meter di kanan garisan splin
+The lane's width	Lebar lorong
+↑ along the spline	↑ sepanjang splin
+↓ against it	↓ bertentangan
+↕ both ways	↕ kedua-dua arah
+Which way the lane is driven or walked	Ke arah mana lorong dipandu atau dilalui
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	Buang lorong (lorong selepasnya turun satu nombor: peta yang menggunakannya mungkin perlu disemak)
+How high the lane runs above the spline's line	Seberapa tinggi lorong berada di atas garisan splin
+Written as [path_2], with a sixth value some add-ons use	Ditulis sebagai [path_2], dengan nilai keenam yang digunakan sesetengah add-on
+[path_2]'s sixth value	Nilai keenam [path_2]
+Show the height profiles in the views (dashed, light blue)	Tunjukkan profil ketinggian dalam paparan (putus-putus, biru muda)
+From the faces	Daripada muka
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	Buat semula profil ketinggian daripada bahagian atas muka (dinding ditinggalkan): tempat kenderaan memandu dan orang berjalan. Yang sedia ada diganti
+A height profile under each selected face (or a flat one 3 m wide)	Satu profil ketinggian di bawah setiap muka dipilih (atau satu rata selebar 3 m)
+Select the height profile	Pilih profil ketinggian
+Where it starts across	Di mana ia bermula merentas
+Where it ends across	Di mana ia berakhir merentas
+Its height at the start	Ketinggiannya di permulaan
+Its height at the end	Ketinggiannya di penghujung
+Take it away	Buang
+Half cant width	Separuh lebar cant
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: separuh lebar tempat cant (superelevasi) diukur; rel menggunakan separuh tolok
+Only in the editor	Dalam editor sahaja
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: splin tidak dilukis dalam permainan (laluan AI di bawah jalan)
+[length] as the file gives it	[length] seperti yang diberikan fail
+Rail values ([rail_enh], [third_rail])	Nilai rel ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	Satu nilai blok, mengikut susunan fail menulisnya
+Terrain hole outlines	Garis luar lubang rupa bumi
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: dikekalkan seperti sedia ada (sunting dalam paparan Teks)
+Split the face here	Bahagi muka di sini
+A new corner in the face where you clicked	Bucu baharu pada muka di tempat anda klik
+Select the whole strip	Pilih seluruh jalur
+Every face of this [profile] (double-click does it too)	Setiap muka [profile] ini (klik dua kali pun boleh)
+Give this texture to the selected faces	Beri tekstur ini kepada muka dipilih
+A copy beside it, to its right (Ctrl+D)	Salinan di sebelahnya, di kanan (Ctrl+D)
+Mirror copy to the other side	Salinan cermin ke sebelah lagi
+A mirrored copy on the other side of the spline's line	Salinan cermin di sebelah lagi garisan splin
+Mirror in place	Cermin di tempat
+Mirror about the selection's middle (M)	Cermin pada tengah pilihan (M)
+Take the selection away (Del)	Buang pilihan (Del)
+Add a lane here	Tambah lorong di sini
+A new lane, 3.5 m wide, where you clicked, on the faces there	Lorong baharu selebar 3.5 m, di tempat anda klik, di atas muka di situ
+No textures: add one	Tiada tekstur: tambah satu
+TEXTURES	TEKSTUR
+Add new	Tambah baharu
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Tambah tekstur: satu gambar dalam folder texture splin, atau mana-mana gambar (disalin ke sana)
+Move the texture one place to the left (its faces keep their picture)	Alihkan tekstur satu tempat ke kiri (mukanya mengekalkan gambarnya)
+Move the texture one place to the right (its faces keep their picture)	Alihkan tekstur satu tempat ke kanan (mukanya mengekalkan gambarnya)
+Take the texture away: its faces take the texture before it	Buang tekstur: mukanya menggunakan tekstur sebelumnya
+Take the texture away	Buang tekstur
+The picture is not found	Gambar tidak ditemui
+Faces drawn with it:	Muka yang dilukis dengannya:
+Click: give it to the selected faces	Klik: berikan kepada muka dipilih
+Click: show its properties. Double-click: select its faces	Klik: tunjukkan sifatnya. Klik dua kali: pilih mukanya
+The spline's texture folder has no pictures	Folder texture splin tiada gambar
+In the spline's texture folder:	Dalam folder texture splin:
+Other picture…	Gambar lain…
+Any picture: it is copied into the spline's texture folder	Mana-mana gambar: ia disalin ke folder texture splin
+Turning (Ctrl: free)	Memutar (Ctrl: bebas)
+Scaling (Ctrl: free)	Menskala (Ctrl: bebas)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	Pilih bucu keratan rentas (1). Dalam 3D, bucu ialah tepi yang dilukis sepanjang jalan
+Pick faces: the strip between two corners along the road (2)	Pilih muka: jalur di antara dua bucu sepanjang jalan (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Pemegang gerak (W): seret anak panah untuk bergerak sepanjang arahnya, bulatan untuk bergerak bebas
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Pemegang putar (E): seret gelang untuk memutar pilihan pada tengahnya (langkah 5° semasa melekap)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Pemegang skala (R): seret petak untuk meregang pada paksi itu, bulatan untuk kedua-duanya
+Show the whole cross-section (F)	Tunjukkan keseluruhan keratan rentas (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	Gambar tekstur yang mana ditunjukkan: OMSI mengambil gambar sesuatu musim daripada folder Winter, WinterSnow dan WinterSnowfall di sebelahnya
+How long a stretch of the road the view shows (only the view)	Sepanjang mana bahagian jalan yang ditunjukkan paparan (paparan sahaja)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Bengkokkan bahagian ini kepada jejari ini untuk melihat keratan rentas dalam lengkung: positif ke kanan, 0 lurus (paparan sahaja)
+Front	Hadapan
+Look along the road from its start	Lihat sepanjang jalan dari permulaannya

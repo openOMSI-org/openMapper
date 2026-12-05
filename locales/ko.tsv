@@ -3541,3 +3541,218 @@ Branch created; now on	브랜치 생성됨; 현재:
 Branch created:	브랜치 생성됨:
 New branch from here	여기서 새 브랜치
 A new branch that starts from this version	이 버전에서 시작하는 새 브랜치
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	이 스플라인의 .sli 편집: 2D와 3D의 단면, 면, 텍스처와 매핑, 차선, 높이 프로필
+Asphalt	아스팔트
+Concrete	포석
+Cobblestones	자갈길
+Dirt	흙
+Grass	풀
+Gravel	자갈
+Deep snow	깊은 눈
+Snowfall	강설
+Could not find the file	파일을 찾을 수 없습니다
+A new spline	새 스플라인
+Could not read the file	파일을 읽을 수 없습니다
+Not written	기록되지 않음
+Save the spline	스플라인 저장
+new spline	새 스플라인
+Start a new spline: one face 3 m wide with a lane	새 스플라인 시작: 차선이 있는 폭 3 m의 면 하나
+Open…	열기…
+Open a .sli file	.sli 파일 열기
+Selected road	선택한 도로
+Open the spline selected on the map:	지도에서 선택한 스플라인 열기:
+The other splines of this folder: pick one to open it	이 폴더의 다른 스플라인: 선택하여 열기
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	.sli 저장 (Ctrl+S). OMSI 2 설치 폴더의 스플라인은 같은 위치의 콘텐츠 폴더에 저장됩니다
+Save the .sli under another name	.sli를 다른 이름으로 저장
+Save, then lay this road on the map with the Roads tool	저장한 뒤 도로 도구로 이 도로를 지도에 배치
+Insert .sli…	.sli 삽입…
+Bring another spline's faces, textures and lanes in, beside this one on the right	다른 스플라인의 면, 텍스처, 차선을 이 스플라인 오른쪽에 가져오기
+Undo (Ctrl+Z)	실행 취소 (Ctrl+Z)
+Redo (Ctrl+Y)	다시 실행 (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	단면과 3D 도로를 나란히 표시
+Only the cross-section	단면만
+Only the road in 3D	3D 도로만
+The file's text, to read or edit by hand	파일의 텍스트: 읽거나 직접 편집
+Back to a window	창으로 되돌리기
+Fill the screen	전체 화면
+Read the text as the spline (one step of the history)	텍스트를 스플라인으로 읽기 (기록의 한 단계)
+The text has no [texture], [profile] or [path]	텍스트에 [texture], [profile], [path]가 없습니다
+Show the text as the spline is now	텍스트를 현재 스플라인 상태로 표시
+Changes not saved	변경 사항이 저장되지 않음
+This spline has changes that are not saved.	이 스플라인에 저장되지 않은 변경 사항이 있습니다.
+Save them, then go on	저장하고 계속
+Discard	버리기
+Drop the changes and go on	변경 사항을 버리고 계속
+Stay with this spline	이 스플라인에 머물기
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	클릭하여 단면의 모서리 선택 (1). 3D에서 모서리는 도로를 따라 그려지는 가장자리입니다
+A click picks faces, the strips between two corners (2)	클릭하여 면, 즉 두 모서리 사이의 스트립 선택 (2)
+Move joined corners together	연결된 모서리를 함께 이동
+Snap to grid	격자에 스냅
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	끌어온 모서리는 격자에, 회전은 5° 단위, 크기는 5% 단위로 맞춥니다 (끄는 동안 Ctrl: 반대로)
+The grid's step	격자 간격
+Nothing selected: click a corner or a face, or draw a box	선택 없음: 모서리나 면을 클릭하거나 상자를 그리세요
+corners	모서리
+lanes	차선
+heights	높이
+no name in the file	파일에 이름 없음
+Strip	스트립
+The [profile] the selection is in, named by the comment the file has before it	선택이 속한 [profile]. 파일에서 그 앞에 있는 주석이 이름이 됩니다
+Select every corner or face (Ctrl+A)	모든 모서리 또는 면 선택 (Ctrl+A)
+Whole strips	스트립 전체
+Grow the selection to the whole strips ([profile]) it touches (L)	선택을 닿아 있는 스트립 ([profile]) 전체로 확장 (L)
+Select nothing (Esc)	선택 해제 (Esc)
+Across	가로 위치
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	선택 중심의 위치: 스플라인 선에서 오른쪽으로 몇 미터. 입력하면 선택이 그곳으로 이동합니다
+The selection's middle above the spline's line	스플라인 선 위로 선택 중심의 높이
+The face's width across: its right corner moves, and with "push" the road to its right goes along	면의 가로 폭: 오른쪽 모서리가 움직이고, "밀기"를 켜면 오른쪽 도로도 함께 움직입니다
+push	밀기
+A wider face pushes everything to its right along, a narrower one pulls it in	면을 넓히면 오른쪽의 모든 것이 밀리고, 좁히면 당겨집니다
+How much higher the face's second corner is than its first (a kerb's height, a slope)	면의 두 번째 모서리가 첫 번째보다 얼마나 높은지 (연석 높이, 경사)
+Length · slope	길이 · 경사
+The angle the buttons turn by	버튼으로 회전하는 각도
+Turn the selection anticlockwise about its middle	선택을 중심을 기준으로 반시계 방향으로 회전
+Turn the selection clockwise about its middle	선택을 중심을 기준으로 시계 방향으로 회전
+Up	위
+Scale the selection about its middle by these factors	선택을 중심을 기준으로 이 배율로 크기 조절
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	선택의 복사본을 오른쪽 옆에 만들기 (Ctrl+D). 차선은 끝에 추가되므로 지도의 참조는 유지됩니다
+Mirror the selection in place, about its middle (M)	선택을 중심을 기준으로 제자리에서 대칭
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	스플라인 선 반대편에 대칭 복사본 만들기: 오른쪽 보도로 왼쪽 보도를 만듭니다. 차선 방향은 반대가 됩니다
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	선택한 각 면을 가운데에 새 모서리를 넣어 반으로 나누기 (면을 우클릭하면 클릭한 곳에서 분할)
+Extend	연장
+A new face from the selected end corner of a strip, a metre on the way its last face goes	스트립의 선택한 끝 모서리에서 마지막 면이 향하는 방향으로 1 m의 새 면
+New face	새 면
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	선택한 아래 텍스처로, 모든 것의 오른쪽에 폭 3 m의 면 하나로 된 새 스트립
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	선택 삭제 (Del): 면은 스트립을 자르고, 모서리는 양쪽 면을 잇습니다
+Faces UV mapping	면 UV 매핑
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	텍스처를 선택한 면의 길이에 맞춰 시작점부터 폭 방향으로 고르게 입히기 (늘어난 매핑 보정)
+The texture once across the selected faces, from 0 to 1	텍스처를 선택한 면에 0에서 1까지 한 번 입히기
+Slide the texture to the left by the step	텍스처를 단계만큼 왼쪽으로 밀기
+Slide the texture to the right by the step	텍스처를 단계만큼 오른쪽으로 밀기
+The texture the other way round across the faces	면에서 텍스처를 반대 방향으로
+U start	U 시작
+Where across the texture the faces begin (0 its left edge, 1 its right)	면이 텍스처의 어디서 시작하는지 (0은 왼쪽 끝, 1은 오른쪽 끝)
+U scale	U 배율
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	면에 텍스처가 얼마나 들어가는지 (1: 한 번, 2: 두 번, 음수: 반전)
+Keep U and V scale in step, so the texture keeps its proportions	U와 V 배율을 함께 조절하여 텍스처 비율 유지
+V scale	V 배율
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	도로를 따라 텍스처가 미터당 몇 번 반복되는지 (OMSI의 [profilepnt] 네 번째 값)
+How far the arrows slide the texture	화살표로 텍스처를 미는 양
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: 길이와 관계없이 텍스처가 스플라인 전체에 한 번 입혀집니다 (늘어진 전선 등). V 배율 × 미터당이 아닙니다. 텍스처에 속하며 모든 면에 적용됩니다
+Texture properties	텍스처 속성
+No texture: add one in the strip below	텍스처 없음: 아래 스트립에서 추가하세요
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	.sli에 적힌 텍스처 파일: 스플라인의 texture 폴더에서 먼저, 그다음 Texture에서 찾습니다
+Change main texture…	메인 텍스처 변경…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	이 텍스처(모든 면)의 다른 그림: 스플라인의 texture 폴더에 있는 것 또는 임의의 그림 (그곳에 복사됨)
+Alpha mode	알파 모드
+No alpha	알파 없음
+See-through	투명
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: 그림의 알파로 면에 구멍을 내거나 (울타리) 비쳐 보이게 합니다 (유리). 없음: 불투명
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: 길이와 관계없이 텍스처가 스플라인 전체에 한 번 입혀집니다. 미터당이 아닙니다
+In the texture's .cfg (for everything using this picture)	텍스처의 .cfg (이 그림을 사용하는 모든 곳에 적용)
+The picture is not found, so its .cfg cannot be set	그림을 찾을 수 없어 .cfg를 설정할 수 없습니다
+Moisture	습기
+[moisture]: the surface gets wet and dark in the rain	[moisture]: 비가 오면 표면이 젖어 어두워집니다
+Puddles	물웅덩이
+[puddles]: water stands on it in puddles in the rain	[puddles]: 비가 오면 물웅덩이가 생깁니다
+Terrain mapping	지형 매핑
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: 텍스처를 도로를 따르지 않고 지면처럼 지도 좌표로 입힙니다
+with alpha	알파 포함
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: 그림의 알파가 지면과 섞이는 지형 매핑
+Not set (asphalt)	설정 안 됨 (아스팔트)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: 바퀴가 구르는 노면 (소리와 접지력, 스크립트의 Axle_SurfaceID)
+Written with the next save	다음 저장 때 기록됨
+Season pictures (folders beside the texture)	계절 그림 (텍스처 옆 폴더)
+summer's	여름용
+Choose the picture OMSI shows in this season: it is copied into	OMSI가 이 계절에 보여 줄 그림을 선택: 복사되는 위치
+PBR settings… (openOMSI only)	PBR 설정… (openOMSI 전용)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	이 스플라인의 텍스처로 만든 노멀, 거칠기, 그림자 맵. openOMSI만 그리며 OMSI 2는 무시합니다
+Patchwork chain	패치워크 체인
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: 그림을 세로로 잘라 체인의 글자가 허용하는 대로 무작위 순서로 도로를 따라 이어 붙입니다
+Part length	조각 길이
+About how many metres each part takes	각 조각이 차지하는 대략의 미터 수
+Chain	체인
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	글자: 조각 i는 글자 i에서 글자 i+1까지. 글자가 같은 곳에서 조각이 이어집니다
+Weights	가중치
+One digit per part: how often it is drawn	조각당 숫자 하나: 뽑히는 빈도
+Reversible	뒤집기 가능
+One 0 or 1 per part: whether it may also be laid backwards	조각당 0 또는 1 하나: 거꾸로도 깔 수 있는지
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI는 이 체인을 무시합니다: 조각마다 가중치 하나와 0/1 하나 (글자보다 하나 적게)가 필요합니다
+Lanes (paths)	차선 (경로)
+Show the lanes in the views	뷰에 차선 표시
+Add lane	차선 추가
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	선택 영역 (또는 스플라인 선)의 가운데, 그 아래 면 위에 폭 3.5 m의 새 차선. 끝에 추가되므로 지도가 다른 차선을 부르는 번호는 유지됩니다
+No lanes: nothing drives or walks on this spline	차선 없음: 이 스플라인 위로 다니는 것이 없습니다
+Select the lane (its number is how maps and timetables know it)	차선 선택 (지도와 시간표는 그 번호로 차선을 알아봅니다)
+Who uses the lane: cars and buses, people, trains and trams	차선 이용자: 자동차와 버스, 사람, 열차와 트램
+The lane's middle, metres to the right of the spline's line	차선의 가운데: 스플라인 선에서 오른쪽으로 몇 미터
+The lane's width	차선 폭
+↑ along the spline	↑ 스플라인 방향
+↓ against it	↓ 반대 방향
+↕ both ways	↕ 양방향
+Which way the lane is driven or walked	차선을 어느 방향으로 다니는지
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	차선 제거 (뒤의 차선 번호가 하나씩 줄어듭니다. 이를 쓰는 지도는 확인이 필요할 수 있습니다)
+How high the lane runs above the spline's line	스플라인 선 위로 차선의 높이
+Written as [path_2], with a sixth value some add-ons use	[path_2]로 기록하며, 일부 애드온이 쓰는 여섯 번째 값 포함
+[path_2]'s sixth value	[path_2]의 여섯 번째 값
+Show the height profiles in the views (dashed, light blue)	뷰에 높이 프로필 표시 (파선, 하늘색)
+From the faces	면에서
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	면의 윗면 (벽 제외)에서 높이 프로필을 다시 만들기: 차량이 달리고 사람이 걷는 곳. 기존 것은 교체됩니다
+A height profile under each selected face (or a flat one 3 m wide)	선택한 각 면 아래에 높이 프로필 (또는 폭 3 m의 평평한 것)
+Select the height profile	높이 프로필 선택
+Where it starts across	가로 시작 위치
+Where it ends across	가로 끝 위치
+Its height at the start	시작점의 높이
+Its height at the end	끝점의 높이
+Take it away	제거
+Half cant width	캔트 폭의 절반
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: 캔트(편경사)를 재는 폭의 절반. 레일은 궤간의 절반을 사용합니다
+Only in the editor	에디터 전용
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: 스플라인이 게임에서 그려지지 않음 (도로 아래의 AI 경로 등)
+[length] as the file gives it	파일에 적힌 그대로의 [length]
+Rail values ([rail_enh], [third_rail])	레일 값 ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	파일이 적는 순서대로의 블록 값
+Terrain hole outlines	지형 구멍 윤곽
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: 그대로 유지됨 (텍스트 보기에서 편집)
+Split the face here	여기서 면 분할
+A new corner in the face where you clicked	클릭한 면에 새 모서리 추가
+Select the whole strip	스트립 전체 선택
+Every face of this [profile] (double-click does it too)	이 [profile]의 모든 면 (더블클릭도 동일)
+Give this texture to the selected faces	이 텍스처를 선택한 면에 적용
+A copy beside it, to its right (Ctrl+D)	오른쪽 옆에 복사본 (Ctrl+D)
+Mirror copy to the other side	반대편에 대칭 복사
+A mirrored copy on the other side of the spline's line	스플라인 선 반대편에 대칭 복사본
+Mirror in place	제자리 대칭
+Mirror about the selection's middle (M)	선택의 중심을 기준으로 대칭 (M)
+Take the selection away (Del)	선택 삭제 (Del)
+Add a lane here	여기에 차선 추가
+A new lane, 3.5 m wide, where you clicked, on the faces there	클릭한 곳, 그 아래 면 위에 폭 3.5 m의 새 차선
+No textures: add one	텍스처 없음: 추가하세요
+TEXTURES	텍스처
+Add new	새로 추가
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	텍스처 추가: 스플라인의 texture 폴더에 있는 그림 또는 임의의 그림 (그곳에 복사됨)
+Move the texture one place to the left (its faces keep their picture)	텍스처를 한 칸 왼쪽으로 이동 (면은 그림 유지)
+Move the texture one place to the right (its faces keep their picture)	텍스처를 한 칸 오른쪽으로 이동 (면은 그림 유지)
+Take the texture away: its faces take the texture before it	텍스처 제거: 해당 면은 앞의 텍스처를 사용합니다
+Take the texture away	텍스처 제거
+The picture is not found	그림을 찾을 수 없습니다
+Faces drawn with it:	이 텍스처로 그려진 면:
+Click: give it to the selected faces	클릭: 선택한 면에 적용
+Click: show its properties. Double-click: select its faces	클릭: 속성 표시. 더블클릭: 해당 면 선택
+The spline's texture folder has no pictures	스플라인의 texture 폴더에 그림이 없습니다
+In the spline's texture folder:	스플라인의 texture 폴더 안:
+Other picture…	다른 그림…
+Any picture: it is copied into the spline's texture folder	임의의 그림: 스플라인의 texture 폴더로 복사됩니다
+Turning (Ctrl: free)	회전 (Ctrl: 자유)
+Scaling (Ctrl: free)	크기 조절 (Ctrl: 자유)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	단면의 모서리 선택 (1). 3D에서 모서리는 도로를 따라 그려지는 가장자리입니다
+Pick faces: the strip between two corners along the road (2)	면 선택: 도로를 따라 두 모서리 사이의 스트립 (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	이동 핸들 (W): 화살표를 끌면 그 방향으로, 원을 끌면 자유롭게 이동
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	회전 핸들 (E): 링을 끌어 선택을 중심 기준으로 회전 (스냅 중에는 5° 단위)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	크기 핸들 (R): 사각형을 끌면 그 축으로 늘이고, 원은 양쪽 모두
+Show the whole cross-section (F)	단면 전체 보기 (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	텍스처의 어떤 그림을 표시할지: OMSI는 계절 그림을 옆의 Winter, WinterSnow, WinterSnowfall 폴더에서 가져옵니다
+How long a stretch of the road the view shows (only the view)	뷰에 보이는 도로 구간의 길이 (뷰에만 적용)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	이 반지름으로 구간을 휘어 곡선에서의 단면 보기: 오른쪽이 양수, 0은 직선 (뷰에만 적용)
+Front	정면
+Look along the road from its start	도로를 시작점에서 따라 보기
