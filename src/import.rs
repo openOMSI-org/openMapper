@@ -3,12 +3,13 @@
 //! * a mod (a folder or a `.zip` laid out like OMSI 2: `Sceneryobjects`, `Splines`,
 //!   `Texture`, ...) is merged into openOMSI's content folder;
 //! * a folder of `.sco` or `.sli` files becomes a folder of `Sceneryobjects` / `Splines`;
-//! * a 3D model (`.obj`, `.gltf` / `.glb`, `.fbx`, `.x`, `.o3d`) becomes a new scenery object: the model goes into
+//! * a 3D model (`.obj`, `.gltf` / `.glb`, `.fbx`, `.stl`, `.ply`), a picture or an `.svg`
+//!   drawing becomes a new scenery object (`import3d`, with the options last used for its
+//!   kind; the import dialog asks for them when a single file is brought in);
+//! * OMSI's own meshes (`.x`, `.o3d`) become an object as they are: the model goes into
 //!   `model\`, its textures and their PBR maps (`_nn`, `_orm`, ...) into `texture\`, and a
-//!   `.sco` is written for it. A Wavefront `.obj` (what Blender and most tools export) is
-//!   turned into a DirectX `.x` that OMSI 2 and openOMSI both read.
+//!   `.sco` is written for it.
 
-use std::collections::HashMap;
 use std::io::Read;
 use std::path::{Path, PathBuf};
 
@@ -30,13 +31,13 @@ pub fn import(path: &Path, content: &Path) -> anyhow::Result<Report> {
     if path.is_file() {
         return match ext.as_str() {
             "zip" => import_zip(path, content),
-            "obj" | "x" | "o3d" | "gltf" | "glb" | "fbx" => import_model(path, content),
-            e if crate::import_image::EXTENSIONS.contains(&e) => crate::import_image::import_image(path, content),
+            "x" | "o3d" => import_model(path, content),
+            _ if crate::import3d::takes(path) => crate::import3d::import_remembered(path, content),
             "sco" | "sli" => {
                 let dir = path.parent().ok_or_else(|| anyhow::anyhow!("no folder"))?;
                 import_folder(dir, content)
             }
-            _ => anyhow::bail!("{}", tr("openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .x, .o3d or a picture)", "Этот тип файла не импортируется (подходят папка, .zip, .obj, .gltf, .glb, .fbx, .x, .o3d, картинка)")),
+            _ => anyhow::bail!("{}", tr("openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)", "Этот тип файла не импортируется (подходят папка, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg, картинка)")),
         };
     }
     import_folder(path, content)
@@ -120,7 +121,7 @@ fn import_folder(dir: &Path, content: &Path) -> anyhow::Result<Report> {
     Ok(Report { copied, objects, message: notes.join("; ") })
 }
 
-const MODEL_EXTENSIONS: [&str; 6] = ["obj", "x", "o3d", "gltf", "glb", "fbx"];
+const MODEL_EXTENSIONS: [&str; 8] = ["obj", "x", "o3d", "gltf", "glb", "fbx", "stl", "ply"];
 
 /// Every file below `dir`, the textures' folders left out.
 fn walk_files(dir: &Path, f: &mut dyn FnMut(&Path)) {
@@ -153,7 +154,7 @@ fn walk_has(dir: &Path, ext: &str) -> bool {
     false
 }
 
-fn existing_child(dir: &Path, name: &str) -> Option<PathBuf> {
+pub(crate) fn existing_child(dir: &Path, name: &str) -> Option<PathBuf> {
     std::fs::read_dir(dir).ok()?.flatten().map(|e| e.path()).find(|p| p.is_dir() && p.file_name().map(|f| f.to_string_lossy().eq_ignore_ascii_case(name)).unwrap_or(false))
 }
 
@@ -215,7 +216,7 @@ fn import_zip(path: &Path, content: &Path) -> anyhow::Result<Report> {
 }
 
 /// The PBR maps beside a texture (`bus.png` > `bus_nn.png`, `bus_orm.png`, ...).
-fn pbr_siblings(tex: &Path) -> Vec<PathBuf> {
+pub(crate) fn pbr_siblings(tex: &Path) -> Vec<PathBuf> {
     let Some(dir) = tex.parent() else { return Vec::new() };
     let Some(stem) = tex.file_stem().map(|s| s.to_string_lossy().to_lowercase()) else { return Vec::new() };
     const SUFFIXES: [&str; 20] = ["_nn", "_normal", "_nrm", "_nn_gl", "_normal_gl", "_nrm_gl", "_rr", "_rough", "_roughness", "_gg", "_gloss", "_glossiness", "_mm", "_metal", "_metallic", "_metalness", "_aa", "_ao", "_orm", "_mra"];
@@ -230,96 +231,40 @@ fn pbr_siblings(tex: &Path) -> Vec<PathBuf> {
 }
 
 /// A model file becomes an openMapper object of its own folder in
-/// `Sceneryobjects\openMapper\Imported`: a part for each piece the file has (they can be
-/// edited, separated into objects of their own or joined later), its materials with their
-/// colours, textures and transparency. It stands on the ground: a model whose origin is in its
-/// middle would otherwise sink half into it.
+/// `Sceneryobjects\openMapper\Imported`. Other tools' models go through `import3d`; OMSI's own
+/// `.x` and `.o3d` come in as they are: one part, its materials with their colours, textures
+/// and transparency. It stands on the ground: a model whose origin is in its middle would
+/// otherwise sink half into it.
 fn import_model(path: &Path, content: &Path) -> anyhow::Result<Report> {
+    let ext = path.extension().map(|e| e.to_string_lossy().to_lowercase()).unwrap_or_default();
+    if !matches!(ext.as_str(), "x" | "o3d") {
+        return crate::import3d::import_remembered(path, content);
+    }
     let stem = path.file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_else(|| "model".into());
     let safe = crate::editable::safe_name(&stem);
     let roots = crate::install::Roots { omsi: PathBuf::new(), content: content.to_path_buf() };
     let rel = crate::editable::new_rel(&roots, "Imported", &safe);
-    let (dir, own) = crate::editable::folder_of(&roots, &rel);
+    let (dir, _) = crate::editable::folder_of(&roots, &rel);
     let tex_dir = dir.join("texture");
     std::fs::create_dir_all(&tex_dir)?;
     let src_dir = path.parent().unwrap_or(Path::new("."));
-    let ext = path.extension().map(|e| e.to_string_lossy().to_lowercase()).unwrap_or_default();
     let mut src = crate::editable::Source { name: stem.clone(), ..Default::default() };
     let mut copied = 1;
-    if matches!(ext.as_str(), "obj" | "gltf" | "glb" | "fbx") {
-        let (mut m, mut tex_names) = if ext == "obj" {
-            obj_to_model(path)?
-        } else {
-            let m = if ext == "fbx" { crate::models::load_fbx(path)? } else { crate::models::load_gltf(path)? };
-            // (its textures, read out of the file or from beside it, go in as pngs)
-            let names = crate::models::save_textures(&m, &own, &tex_dir)?;
-            (m, names)
-        };
-        if ext == "obj" {
-            // (a texture in a format OMSI does not read goes in as a png; the others are copied
-            // whole, with their maps)
-            let mut textures: Vec<String> = Vec::new();
-            for t in tex_names.iter_mut().flatten() {
-                let name = Path::new(&t.replace('\\', "/")).file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_default();
-                let e = Path::new(&name).extension().map(|e| e.to_string_lossy().to_lowercase()).unwrap_or_default();
-                let found = [src_dir.join(t.replace('\\', "/")), src_dir.join(&name)].into_iter().find(|p| p.is_file());
-                if !name.is_empty() && !omsi_texture::EXTENSIONS.contains(&e.as_str()) {
-                    if let Some(img) = crate::models::picture(None, found.as_deref()) {
-                        let png = format!("{}.png", Path::new(&name).file_stem().unwrap().to_string_lossy());
-                        img.save(tex_dir.join(&png))?;
-                        *t = png;
-                        continue;
-                    }
-                }
-                *t = name.clone();
-                textures.push(name);
-            }
-            copy_textures(&textures, src_dir, &tex_dir, &mut copied)?;
-            for (mat, name) in m.mats.iter_mut().zip(&tex_names) {
-                if let (0, Some(n)) = (mat.alpha, name) {
-                    mat.alpha = crate::models::picture(None, Some(&tex_dir.join(n))).map(|i| crate::models::alpha_of(&i)).unwrap_or(0);
-                }
-            }
-        }
-        src.model.materials = m
-            .mats
-            .iter()
-            .enumerate()
-            .map(|(i, mat)| {
-                let tex = tex_names.get(i).cloned().flatten();
-                // (a textured material shows its texture as it is: the game applies only its
-                // transparency, and a glTF's colour factor is already in the picture)
-                let color = if tex.is_some() { [1.0, 1.0, 1.0, mat.color[3]] } else { mat.color };
-                openmapper_mesh::Material { name: tex.clone().unwrap_or_else(|| format!("Material{i}")), color, texture: tex, alpha: mat.alpha, ..Default::default() }
-            })
-            .collect();
-        for (i, part) in m.parts.iter().enumerate().filter(|(_, p)| !p.faces.is_empty()) {
-            let o3d = omsi_o3d::Mesh {
-                vertices: part.verts.iter().map(|(p, n, uv)| omsi_o3d::Vertex { position: glam::Vec3::from(*p), normal: glam::Vec3::from(*n), uv: glam::Vec2::from(*uv) }).collect(),
-                triangles: part.faces.iter().map(|(f, mat)| omsi_o3d::Triangle { indices: *f, material: *mat as u16 }).collect(),
-                ..Default::default()
-            };
-            let base = if part.name.trim().is_empty() { format!("Part{i}") } else { part.name.trim().to_string() };
-            let name = src.model.free_name(&base);
-            src.model.parts.push(crate::editable::part_from_mesh(&o3d, &name, 0));
-        }
-    } else {
-        let m = omsi_o3d::load_mesh(path)?;
-        let tex: Vec<String> = m.materials.iter().map(|m| m.texture.clone()).filter(|t| !t.is_empty()).collect();
-        copy_textures(&tex, src_dir, &tex_dir, &mut copied)?;
-        src.model.materials = m
-            .materials
-            .iter()
-            .enumerate()
-            .map(|(i, mat)| {
-                let file = Path::new(&mat.texture.replace('\\', "/")).file_name().map(|f| f.to_string_lossy().to_string()).filter(|f| !f.is_empty());
-                // (a texture with transparency gets alpha testing: leaves, fences, windows)
-                let alpha = file.as_ref().and_then(|f| crate::models::picture(None, Some(&tex_dir.join(f)))).map(|i| crate::models::alpha_of(&i)).unwrap_or(0);
-                openmapper_mesh::Material { name: file.clone().unwrap_or_else(|| format!("Material{i}")), color: mat.diffuse, texture: file, alpha, emissive: mat.emissive, specular: mat.specular, power: mat.specular_power, ..Default::default() }
-            })
-            .collect();
-        src.model.parts.push(crate::editable::part_from_mesh(&m, &safe, 0));
-    }
+    let m = omsi_o3d::load_mesh(path)?;
+    let tex: Vec<String> = m.materials.iter().map(|m| m.texture.clone()).filter(|t| !t.is_empty()).collect();
+    copy_textures(&tex, src_dir, &tex_dir, &mut copied)?;
+    src.model.materials = m
+        .materials
+        .iter()
+        .enumerate()
+        .map(|(i, mat)| {
+            let file = Path::new(&mat.texture.replace('\\', "/")).file_name().map(|f| f.to_string_lossy().to_string()).filter(|f| !f.is_empty());
+            // (a texture with transparency gets alpha testing: leaves, fences, windows)
+            let alpha = file.as_ref().and_then(|f| crate::models::picture(None, Some(&tex_dir.join(f)))).map(|i| crate::models::alpha_of(&i)).unwrap_or(0);
+            openmapper_mesh::Material { name: file.clone().unwrap_or_else(|| format!("Material{i}")), color: mat.diffuse, texture: file, alpha, emissive: mat.emissive, specular: mat.specular, power: mat.specular_power, ..Default::default() }
+        })
+        .collect();
+    src.model.parts.push(crate::editable::part_from_mesh(&m, &safe, 0));
     if src.model.parts.iter().all(|p| p.mesh.is_empty()) {
         anyhow::bail!("{}", tr("The model has no triangles", "В модели нет треугольников"));
     }
@@ -425,192 +370,6 @@ fn copy_textures(names: &[String], src_dir: &Path, tex_dir: &Path, copied: &mut 
     Ok(())
 }
 
-/// A Wavefront `.obj` in OMSI's frame (x right, y up, z forward, left-handed; the `.obj` is
-/// right-handed with y up), a piece for each of its objects and groups, and each material's
-/// texture as the `.mtl` names it.
-pub fn obj_to_model(path: &Path) -> anyhow::Result<(crate::models::Model, Vec<Option<String>>)> {
-    use crate::models::{Mat, Model, Part};
-    let text = std::fs::read_to_string(path)?;
-    let dir = path.parent().unwrap_or(Path::new("."));
-    let mut v: Vec<[f32; 3]> = Vec::new();
-    let mut vt: Vec<[f32; 2]> = Vec::new();
-    let mut vn: Vec<[f32; 3]> = Vec::new();
-    let mut mtl: HashMap<String, MtlMat> = HashMap::new();
-    let mut mat_order: Vec<String> = Vec::new();
-    let mut current = String::from("default");
-    let mut model = Model::default();
-    // (each piece has its own vertices: the first of a name takes the name, a second of the
-    // same name goes on in the first)
-    let mut index: HashMap<(i64, i64, i64), u32> = HashMap::new();
-    let mut part: Option<usize> = None;
-    let new_piece = |model: &mut Model, name: &str, index: &mut HashMap<(i64, i64, i64), u32>| -> usize {
-        index.clear();
-        model.parts.push(Part { name: name.to_string(), ..Default::default() });
-        model.parts.len() - 1
-    };
-    let fix = |i: i64, n: usize| -> i64 { if i < 0 { n as i64 + i } else { i - 1 } };
-    for line in text.lines() {
-        let mut it = line.split_whitespace();
-        match it.next() {
-            Some("v") => {
-                let p: Vec<f32> = it.take(3).filter_map(|x| x.parse().ok()).collect();
-                if p.len() == 3 {
-                    v.push([p[0], p[1], p[2]]);
-                }
-            }
-            Some("vt") => {
-                let p: Vec<f32> = it.take(2).filter_map(|x| x.parse().ok()).collect();
-                vt.push([p.first().copied().unwrap_or(0.0), p.get(1).copied().unwrap_or(0.0)]);
-            }
-            Some("vn") => {
-                let p: Vec<f32> = it.take(3).filter_map(|x| x.parse().ok()).collect();
-                if p.len() == 3 {
-                    vn.push([p[0], p[1], p[2]]);
-                }
-            }
-            Some("o") | Some("g") => {
-                // (a group with no faces yet is reused for the next name)
-                let name = it.collect::<Vec<_>>().join(" ");
-                match part {
-                    Some(i) if model.parts[i].faces.is_empty() => model.parts[i].name = name,
-                    _ => part = Some(new_piece(&mut model, &name, &mut index)),
-                }
-            }
-            Some("mtllib") => {
-                let name = line.trim_start()[6..].trim();
-                if let Ok(t) = std::fs::read_to_string(dir.join(name)) {
-                    parse_mtl(&t, &mut mtl);
-                }
-            }
-            Some("usemtl") => {
-                current = it.collect::<Vec<_>>().join(" ");
-            }
-            Some("f") => {
-                let mat = match mat_order.iter().position(|m| *m == current) {
-                    Some(i) => i,
-                    None => {
-                        mat_order.push(current.clone());
-                        mat_order.len() - 1
-                    }
-                };
-                let pi = match part {
-                    Some(i) => i,
-                    None => {
-                        let i = new_piece(&mut model, "model", &mut index);
-                        part = Some(i);
-                        i
-                    }
-                };
-                let mut poly: Vec<u32> = Vec::new();
-                for c in it {
-                    let mut parts = c.split('/');
-                    let vi = parts.next().and_then(|x| x.parse::<i64>().ok()).map(|i| fix(i, v.len())).unwrap_or(-1);
-                    let ti = parts.next().and_then(|x| x.parse::<i64>().ok()).map(|i| fix(i, vt.len())).unwrap_or(-1);
-                    let ni = parts.next().and_then(|x| x.parse::<i64>().ok()).map(|i| fix(i, vn.len())).unwrap_or(-1);
-                    if vi < 0 || vi as usize >= v.len() {
-                        continue;
-                    }
-                    let verts = &mut model.parts[pi].verts;
-                    let id = *index.entry((vi, ti, ni)).or_insert_with(|| {
-                        let p = v[vi as usize];
-                        let n = if ni >= 0 { vn.get(ni as usize).copied().unwrap_or([0.0, 1.0, 0.0]) } else { [0.0, 1.0, 0.0] };
-                        let t = if ti >= 0 { vt.get(ti as usize).copied().unwrap_or([0.0, 0.0]) } else { [0.0, 0.0] };
-                        // right-handed y-up > OMSI: z turns round; v runs down
-                        verts.push(([p[0], p[1], -p[2]], [n[0], n[1], -n[2]], [t[0], 1.0 - t[1]]));
-                        (verts.len() - 1) as u32
-                    });
-                    poly.push(id);
-                }
-                for k in 1..poly.len().saturating_sub(1) {
-                    // (the mirrored axis turns the winding round)
-                    model.parts[pi].faces.push(([poly[0], poly[k + 1], poly[k]], mat));
-                }
-            }
-            _ => {}
-        }
-    }
-    model.parts.retain(|p| !p.faces.is_empty());
-    if model.parts.is_empty() {
-        anyhow::bail!("{}", tr("The .obj file has no faces", "В файле .obj нет полигонов"));
-    }
-    if mat_order.is_empty() {
-        mat_order.push("default".into());
-    }
-    // flat normals where the file had none
-    if vn.is_empty() {
-        for p in &mut model.parts {
-            let mut acc = vec![glam::Vec3::ZERO; p.verts.len()];
-            for (f, _) in &p.faces {
-                let a = glam::Vec3::from(p.verts[f[0] as usize].0);
-                let b = glam::Vec3::from(p.verts[f[1] as usize].0);
-                let c = glam::Vec3::from(p.verts[f[2] as usize].0);
-                let n = (b - a).cross(c - a);
-                for i in f {
-                    acc[*i as usize] -= n;
-                }
-            }
-            for (v, n) in p.verts.iter_mut().zip(acc) {
-                v.1 = n.normalize_or_zero().to_array();
-            }
-        }
-    }
-    let mut textures = Vec::new();
-    for m in &mat_order {
-        let e = mtl.get(m).cloned().unwrap_or(MtlMat { kd: [0.8, 0.8, 0.8], tex: None, opacity: 1.0, mask: None });
-        // (a map_d picture gives the transparency of the colour picture)
-        let alpha = if e.opacity < 0.98 { 2 } else { 0 };
-        model.mats.push(Mat { color: [e.kd[0], e.kd[1], e.kd[2], e.opacity.clamp(0.0, 1.0)], alpha, ..Default::default() });
-        textures.push(e.tex.or(e.mask));
-    }
-    Ok((model, textures))
-}
-
-#[derive(Clone)]
-struct MtlMat {
-    kd: [f32; 3],
-    tex: Option<String>,
-    opacity: f32,
-    /// `map_d`: used for the texture where no `map_Kd` is.
-    mask: Option<String>,
-}
-
-fn parse_mtl(text: &str, out: &mut HashMap<String, MtlMat>) {
-    let mut cur: Option<String> = None;
-    for line in text.lines() {
-        let l = line.trim();
-        let mut it = l.split_whitespace();
-        let word = it.next();
-        // (options like -bm come before the file name, which is last)
-        let last = l.split_whitespace().last().unwrap_or("").to_string();
-        let Some(e) = cur.as_ref().and_then(|c| out.get_mut(c)) else {
-            if word == Some("newmtl") {
-                let n = it.collect::<Vec<_>>().join(" ");
-                out.insert(n.clone(), MtlMat { kd: [0.8; 3], tex: None, opacity: 1.0, mask: None });
-                cur = Some(n);
-            }
-            continue;
-        };
-        match word {
-            Some("newmtl") => {
-                let n = it.collect::<Vec<_>>().join(" ");
-                out.insert(n.clone(), MtlMat { kd: [0.8; 3], tex: None, opacity: 1.0, mask: None });
-                cur = Some(n);
-            }
-            Some("Kd") => {
-                let p: Vec<f32> = it.take(3).filter_map(|x| x.parse().ok()).collect();
-                if p.len() == 3 {
-                    e.kd = [p[0], p[1], p[2]];
-                }
-            }
-            Some("d") => e.opacity = it.next().and_then(|x| x.parse().ok()).unwrap_or(1.0),
-            Some("Tr") => e.opacity = 1.0 - it.next().and_then(|x| x.parse::<f32>().ok()).unwrap_or(0.0),
-            Some("map_Kd") => e.tex = Some(last),
-            Some("map_d") => e.mask = Some(last),
-            _ => {}
-        }
-    }
-}
-
 /// Materials from other tools' files, their pictures brought into `tex_dir` (named after
 /// `stem`): every material of a Wavefront `.mtl` (or the `.mtl` an `.obj` names), of a glTF /
 /// GLB / FBX, and one PBR material of the pictures chosen (by their names' endings: base
@@ -633,21 +392,17 @@ pub fn materials_from(files: &[PathBuf], tex_dir: &Path, stem: &str) -> anyhow::
                 } else {
                     f.clone()
                 };
-                let mut mtl = HashMap::new();
-                parse_mtl(&std::fs::read_to_string(&mtl_path)?, &mut mtl);
                 let dir = mtl_path.parent().unwrap_or(Path::new("."));
-                let mut names: Vec<&String> = mtl.keys().collect();
-                names.sort();
-                for name in names {
-                    let m = &mtl[name];
-                    let mut mat = openmapper_mesh::Material { name: name.clone(), color: [m.kd[0], m.kd[1], m.kd[2], m.opacity], ..Default::default() };
-                    if let Some(t) = m.tex.as_ref().or(m.mask.as_ref()) {
-                        let src = dir.join(t.replace('\\', "/"));
-                        if let Ok(n) = crate::app::bring_picture(&src, tex_dir, &format!("{stem}_{}", crate::editable::safe_name(name))) {
-                            mat.alpha = crate::models::picture(None, Some(&tex_dir.join(&n))).map(|i| crate::models::alpha_of(&i)).unwrap_or(0);
-                            mat.texture = Some(n);
-                            mat.color = [1.0, 1.0, 1.0, m.opacity];
-                        }
+                let mut mtl = crate::import3d::from_obj::parse_mtl(&String::from_utf8_lossy(&std::fs::read(&mtl_path)?));
+                mtl.sort_by(|a, b| a.name.cmp(&b.name));
+                for m in &mtl {
+                    let mut mat = openmapper_mesh::Material { name: m.name.clone(), color: [m.kd[0], m.kd[1], m.kd[2], m.opacity], specular: m.ks, power: m.ns.clamp(1.0, 200.0), ..Default::default() };
+                    if let Some(src) = m.map_kd.as_ref().or(m.map_d.as_ref()).and_then(|t| crate::import3d::from_obj::find_file(t, &[dir]))
+                        && let Ok(n) = crate::app::bring_picture(&src, tex_dir, &format!("{stem}_{}", crate::editable::safe_name(&m.name)))
+                    {
+                        mat.alpha = crate::models::picture(None, Some(&tex_dir.join(&n))).map(|i| crate::models::alpha_of(&i)).unwrap_or(0);
+                        mat.texture = Some(n);
+                        mat.color = [1.0, 1.0, 1.0, m.opacity];
                     }
                     if m.opacity < 0.99 && mat.alpha == 0 {
                         mat.alpha = 2;
@@ -656,11 +411,28 @@ pub fn materials_from(files: &[PathBuf], tex_dir: &Path, stem: &str) -> anyhow::
                 }
             }
             "gltf" | "glb" | "fbx" => {
-                let m = if ext == "fbx" { crate::models::load_fbx(f)? } else { crate::models::load_gltf(f)? };
-                let names = crate::models::save_textures(&m, &format!("{stem}_{}", crate::editable::safe_name(&f.file_stem().unwrap_or_default().to_string_lossy())), tex_dir)?;
-                for (i, mat) in m.mats.iter().enumerate() {
-                    let tex = names.get(i).cloned().flatten();
-                    out.push(openmapper_mesh::Material { name: tex.clone().unwrap_or_else(|| format!("Material{i}")), color: if tex.is_some() { [1.0, 1.0, 1.0, mat.color[3]] } else { mat.color }, texture: tex, alpha: mat.alpha, ..Default::default() });
+                let s = crate::import3d::load(f, &crate::import3d::Progress::default())?;
+                let prefix = format!("{stem}_{}", crate::editable::safe_name(&f.file_stem().unwrap_or_default().to_string_lossy()));
+                for (i, m) in s.mats.iter().enumerate() {
+                    let mut mat = openmapper_mesh::Material { name: m.name.clone(), color: m.color, alpha: m.alpha.unwrap_or(0), emissive: m.emissive, ..Default::default() };
+                    if let Some(b) = &m.base {
+                        let name = format!("{prefix}_{i}");
+                        b.img.save(tex_dir.join(format!("{name}.png")))?;
+                        if let Some((n, gl)) = &m.normal {
+                            let file = format!("{name}_nn{}.png", if *gl { "_gl" } else { "" });
+                            n.img.save(tex_dir.join(&file))?;
+                            mat.normal_map = Some(file);
+                        }
+                        if let Some(orm) = &m.orm {
+                            let file = format!("{name}_orm.png");
+                            orm.img.save(tex_dir.join(&file))?;
+                            mat.orm_map = Some(file);
+                        }
+                        mat.texture = Some(format!("{name}.png"));
+                        mat.color = [1.0, 1.0, 1.0, m.color[3]];
+                        mat.alpha = m.alpha.unwrap_or(b.alpha);
+                    }
+                    out.push(mat);
                 }
             }
             _ => pictures.push(f.clone()),
@@ -760,17 +532,15 @@ mod tests {
         let dir = std::env::temp_dir().join(format!("om-obj-{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();
         std::fs::write(dir.join("box.mtl"), "newmtl red\nKd 1 0 0\nmap_Kd wall.png\n").unwrap();
+        image::RgbaImage::from_pixel(2, 2, image::Rgba([90, 90, 90, 255])).save(dir.join("wall.png")).unwrap();
         std::fs::write(dir.join("box.obj"), "mtllib box.mtl\no a\nv 0 0 0\nv 1 0 0\nv 1 1 0\nv 0 1 0\nvt 0 0\nvt 1 0\nvt 1 1\nvt 0 1\nusemtl red\nf 1/1 2/2 3/3 4/4\no b\nf 1/1 2/2 3/3\n").unwrap();
-        let (m, tex) = super::obj_to_model(&dir.join("box.obj")).unwrap();
-        assert_eq!(tex, vec![Some("wall.png".to_string())]);
-        assert_eq!(m.parts.len(), 2);
-        assert_eq!(m.parts[0].name, "a");
+        let s = crate::import3d::from_obj::load(&dir.join("box.obj"), &Default::default()).unwrap();
+        assert_eq!(s.pieces.len(), 2);
+        assert_eq!(s.pieces[0].name, "a");
+        let b = crate::import3d::build::build(&s, &Default::default(), &[]);
+        assert_eq!(b.model.materials[0].texture.as_deref(), Some("wall.png"));
         // (written as openMapper writes an imported part, and read back as openOMSI reads it)
-        let p = &m.parts[0];
-        let o3d = omsi_o3d::Mesh { vertices: p.verts.iter().map(|(a, n, uv)| omsi_o3d::Vertex { position: glam::Vec3::from(*a), normal: glam::Vec3::from(*n), uv: glam::Vec2::from(*uv) }).collect(), triangles: p.faces.iter().map(|(f, mat)| omsi_o3d::Triangle { indices: *f, material: *mat as u16 }).collect(), ..Default::default() };
-        let part = crate::editable::part_from_mesh(&o3d, "a", 0);
-        let mat = openmapper_mesh::Material { texture: tex[0].clone(), ..Default::default() };
-        let (x, used) = openmapper_mesh::export::to_x(&part.mesh, &[mat]);
+        let (x, used) = openmapper_mesh::export::to_x(&b.model.parts[0].mesh, &b.model.materials);
         assert_eq!(used, vec![0]);
         std::fs::write(dir.join("box.x"), &x).unwrap();
         let back = omsi_o3d::load_mesh(&dir.join("box.x")).unwrap();

@@ -344,9 +344,28 @@ The complete list. A short overview is in the [README](../README.md).
     becomes a folder under `Sceneryobjects`, its objects ready to place; one of `.sli` files a
     folder under `Splines`; models anywhere in a folder or `.zip` (not only at its top) become
     objects each, and a folder with only a `texture` folder beside its models is not taken for a mod;
-  * a 3D model (`.obj`, `.gltf` / `.glb`, `.fbx` from Blender, 3ds Max, Maya and asset stores, `.x`, `.o3d`) becomes a new object, with every node's transform, its materials' colours and textures (embedded ones too; any picture format is turned into one OMSI reads), and their normal and roughness / metalness / occlusion maps as `_nn` / `_orm`: a `.sco` is
-    written for it, the textures are copied, and so are their **PBR maps** (`_nn`, `_orm`,
-    `_rr`, `_mm`, `_aa` …, the way openOMSI finds them).
+  * a 3D model (`.obj`, `.gltf` / `.glb`, `.fbx` from Blender, 3ds Max, Maya and asset stores,
+    `.stl` binary or ASCII, `.ply` from scans, `.x`, `.o3d`) becomes a new object, with its materials'
+    colours and textures (embedded ones too; looked for beside the `.mtl` and in texture folders, in
+    any case of letters), and their normal and roughness / metalness / occlusion maps as `_nn` /
+    `_orm`: a `.sco` is written for it, the textures are copied, and so are their **PBR maps**
+    (`_nn`, `_orm`, `_rr`, `_mm`, `_aa` …, the way openOMSI finds them);
+  * a **picture** (`.png .jpg .bmp .tga .dds .webp .tif`) becomes an upright sign or billboard, a
+    decal lying on the ground, or a standee cut to its outline, its size in metres;
+  * an **`.svg` drawing** becomes its shapes filled (holes kept) and its lines, a material for each
+    colour, flat or extruded to a thickness, standing up or lying on the ground;
+  * the **import dialog** shows it as it will come out (a preview to turn and zoom, its size in
+    metres, back faces left out as in the game) with its options: unit (m, cm, mm, inch, foot) and
+    scale, up axis (Y or Z) and the way its front looks, origin (bottom centre, centre or as in the
+    file), node transforms applied or dropped, a mesh for each piece, one mesh or one for each
+    material, normals from the file or recomputed, faces turned inside out or drawn from both
+    sides, the UV set where there are several, vertex colours made into a small colour texture,
+    each material's transparency (opaque, cut out, see-through); textures copied as they are where
+    OMSI 2 reads them, or written as PNG or compressed DDS with mipmaps, brought to power-of-two
+    sides and a largest size; collision on or off, the target folder and the name. The options are
+    remembered for each kind of file; large models are read and written on threads of their own
+    with a progress bar. Several files dropped at once are shown one after another, or the rest
+    imported the same way at once.
 * **Meshes** (openMapper's own objects, kept as `<name>.openmapper.json` beside the `.sco`
   and `.x` files written from it, so OMSI 2 and openOMSI read them as any other object):
   * **Shapes** (Objects tool > Shapes and lamps, the Assets panel's Shapes…): cube, plane,

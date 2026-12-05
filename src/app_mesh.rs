@@ -1168,12 +1168,12 @@ fn copy_missing(from: &Path, to: &Path) {
     }
 }
 
-/// A picture copied into `dir` under `stem` (as PNG when OMSI does not read its format); the
+/// A picture copied into `dir` under `stem` (as PNG when OMSI 2 does not read its format); the
 /// file name it has there.
 pub fn bring_picture(file: &Path, dir: &Path, stem: &str) -> anyhow::Result<String> {
     std::fs::create_dir_all(dir)?;
     let ext = file.extension().map(|e| e.to_string_lossy().to_lowercase()).unwrap_or_default();
-    if omsi_texture::EXTENSIONS.contains(&ext.as_str()) {
+    if crate::import3d::textures::OMSI2.contains(&ext.as_str()) {
         let name = format!("{stem}.{ext}");
         std::fs::copy(file, dir.join(&name))?;
         return Ok(name);

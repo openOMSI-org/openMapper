@@ -7,6 +7,10 @@ impl App {
 
     pub(super) fn frame(&mut self, el: &ActiveEventLoop) {
         self.poll_save();
+        let imported = self.importer.take_finished();
+        if !imported.is_empty() {
+            self.imported(imported);
+        }
         let now = Instant::now();
         let gap = (now - self.last).as_secs_f64();
         // (a frame that took far longer than a frame: the first ones build the map's picture
@@ -388,6 +392,7 @@ impl App {
             self.spline_ed.window(&ctx, self.roots.as_ref(), selected_spline_rel.as_deref(), &mut actions);
             crate::ui_uv::window(&ctx, &mut self.ui.uv, &mut self.ui.uv_open, &mut self.ed, self.roots.as_ref());
             crate::ui_collab::window(&ctx, &mut self.collab, &mut self.ed);
+            self.importer.window(&ctx, self.roots.as_ref());
             crate::ui_newmap::dialog(&ctx, &mut self.ui.new_map, self.roots.as_ref(), &self.texture_files, &self.swatches, &mut wanted_swatches, &mut actions);
             ui::confirm_unsaved(&ctx, &mut self.ui, &mut actions);
             if let Some(m) = &self.recover {

@@ -41,6 +41,7 @@ mod i18n;
 mod icons;
 mod import;
 mod import_image;
+mod import3d;
 mod install;
 mod junction;
 mod join;
