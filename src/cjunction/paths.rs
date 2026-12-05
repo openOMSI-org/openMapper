@@ -1,15 +1,17 @@
-//! The ways through the junction, as OMSI's AI and pedestrians follow them: every lane coming
-//! in joined to the lanes going out of the other arms (turns toward the kerb from the lane by
-//! the kerb, turns across from the lane by the middle, straight on lane by lane), footways
-//! round every corner from one arm's footway to the next, and across each zebra crossing.
-//! A path's ends lie exactly on the lanes of the roads at the arms' ends, which is how OMSI
-//! links them.
+//! The ways through the junction, as OMSI's AI and pedestrians follow them: from each road
+//! lane at an arm's end in to its lanes at the stop line (widening into turn lanes over the
+//! taper), from there along every way through (as the lanes' arrows give them, less those
+//! taken away, and those added; bent as drawn) to the lanes going out, and out to the roads'
+//! lanes again; round a slip lane from where it leaves to where it joins. Footways run round
+//! every corner from one arm's footway to the next, over every zebra crossing, and across
+//! the islands crossings land on. A path's ends lie exactly on the lanes of the roads at the
+//! arms' ends, which is how OMSI links them.
 
 use std::fmt::Write as _;
 
 use glam::{DVec2, DVec3};
 
-use super::geom::Plan;
+use super::geom::{bez_pts, inside, Plan, PlanLink};
 use super::{Arm, Junction, Lane, Way};
 use crate::roads::{self, Seg};
 
@@ -40,6 +42,101 @@ impl PathRec {
     }
 }
 
+/// A place on a lane by the stop line: (arm, gate lane, how far out).
+type LaneAt = (usize, usize, f64);
+
+/// Two arcs from `p` (heading `hp`) to `q` arriving with heading `hq`, however tight.
+fn biarc_any(p: DVec2, hp: f64, q: DVec2, hq: f64) -> Option<Vec<Seg>> {
+    let (t1, t2) = (roads::dir(hp), roads::dir(hq));
+    let v = q - p;
+    if v.length() < 0.05 {
+        return None;
+    }
+    let t = t1 + t2;
+    let denom = 2.0 * (1.0 - t1.dot(t2));
+    let vt = v.dot(t);
+    let d = if denom.abs() < 1e-9 {
+        let k = v.dot(t2);
+        if k.abs() < 1e-9 {
+            return None;
+        }
+        v.dot(v) / (4.0 * k)
+    } else {
+        (-vt + (vt * vt + denom * v.dot(v)).sqrt()) / denom
+    };
+    if d.is_nan() || d <= 0.0 || !d.is_finite() {
+        return None;
+    }
+    let joint = (p + t1 * d + q - t2 * d) * 0.5;
+    let a = arc(p, hp, joint)?;
+    let b = arc(joint, a.end_heading(), q)?;
+    (roads::signed_deg(b.end_heading() - hq).abs() < 2.0).then_some(vec![a, b])
+}
+
+/// The arc from `p` heading `h` to `q` (a straight when `q` lies ahead).
+fn arc(p: DVec2, h: f64, q: DVec2) -> Option<Seg> {
+    let d = q - p;
+    let (fwd, side) = (d.dot(roads::dir(h)), d.dot(roads::right(h)));
+    if d.length() < 0.02 {
+        return None;
+    }
+    if side.abs() < 1e-5 * d.length() {
+        return (fwd > 0.0).then_some(Seg { start: p, heading: h, length: fwd, radius: 0.0 });
+    }
+    let r = (fwd * fwd + side * side) / (2.0 * side);
+    let length = r * 2.0 * side.atan2(fwd);
+    (r.is_finite() && length.is_finite() && length > 0.0).then_some(Seg { start: p, heading: h, length, radius: r })
+}
+
+/// A smooth way through `pts`, leaving heading `h0` and arriving heading `h1`, as arcs: each
+/// from where the last one ended to a point about every 2.5 m, the last two landing on the end
+/// with its heading.
+pub fn smooth(pts: &[DVec2], h0: f64, h1: f64) -> Vec<Seg> {
+    let (Some(&first), Some(&last)) = (pts.first(), pts.last()) else { return Vec::new() };
+    let mut keep = vec![first];
+    let mut acc = 0.0;
+    for w in pts.windows(2) {
+        acc += (w[1] - w[0]).length();
+        if acc >= 2.5 {
+            keep.push(w[1]);
+            acc = 0.0;
+        }
+    }
+    if (*keep.last().unwrap() - last).length() < 1.2 && keep.len() > 1 {
+        keep.pop();
+    }
+    keep.push(last);
+    let mut out: Vec<Seg> = Vec::new();
+    let mut h = h0;
+    for k in 1..keep.len() {
+        let (p, q) = (out.last().map(|s| s.end()).unwrap_or(keep[0]), keep[k]);
+        if k == keep.len() - 1 {
+            match biarc_any(p, h, q, h1) {
+                Some(v) => out.extend(v),
+                None => out.extend(arc(p, h, q)),
+            }
+        } else if let Some(s) = arc(p, h, q) {
+            h = s.end_heading();
+            out.push(s);
+        }
+    }
+    out.retain(|s| s.length > 0.001);
+    out
+}
+
+/// Car paths along `segs`, heights from `z0` to `z1` evenly by length.
+fn car(segs: Vec<Seg>, z0: f64, z1: f64, width: f64, blinker: i32) -> Vec<PathRec> {
+    let total: f64 = segs.iter().map(|s| s.length).sum::<f64>().max(1e-6);
+    let mut acc = 0.0;
+    segs.into_iter()
+        .map(|s| {
+            let a = z0 + (z1 - z0) * acc / total;
+            acc += s.length;
+            PathRec { seg: s, z0: a, z1: z0 + (z1 - z0) * acc / total, kind: 0, width, direction: 0, blinker }
+        })
+        .collect()
+}
+
 impl Junction {
     /// The roadway's height (over its surface at the centre) at `p`.
     pub fn rise(&self, p: DVec2) -> f64 {
@@ -47,7 +144,8 @@ impl Junction {
     }
 
     /// Where a lane of arm `i` ends (its height over the surface at the centre).
-    pub fn lane_end(&self, plan: &Plan, i: usize, lane: &Lane) -> DVec3 {
+    #[cfg(test)]
+    pub fn lane_end(&self, plan: &super::geom::Plan, i: usize, lane: &Lane) -> DVec3 {
         let a = &self.arms[i];
         let p = a.at(plan.arms[i].reach, lane.x);
         p.extend(self.rise(p) + lane.z - a.profile.road_z)
@@ -60,43 +158,98 @@ impl Junction {
         out
     }
 
+    /// Where a slip lane's way leaves its lane in (arm, gate lane, t) and joins its lane out.
+    fn slip_ends(&self, plan: &Plan, l: &PlanLink) -> Option<(LaneAt, LaneAt)> {
+        let c = l.slip?;
+        let corner = &plan.corners[c];
+        // (the corner runs from arm c's kerb to the next one's)
+        let t_of = |arm: usize| if arm == c { corner.ta } else { corner.tb };
+        Some(((l.from.0, l.from.1, t_of(l.from.0)), (l.to.0, l.to.1, t_of(l.to.0))))
+    }
+
     fn car_paths(&self, plan: &Plan) -> Vec<PathRec> {
         let n = self.arms.len();
         let mut out = Vec::new();
         if plan.arms.len() != n {
             return out;
         }
-        // (the kerb is on the right where traffic keeps right)
-        let kerb = if self.left_hand { -1.0 } else { 1.0 };
-        for i in 0..n {
-            // lanes coming in, the one by the kerb first (coming in, the arm's left is the
-            // driver's right)
-            let mut ins: Vec<&Lane> = self.arms[i].profile.cars(Way::In).collect();
-            ins.sort_by(|a, b| (a.x * kerb).total_cmp(&(b.x * kerb)));
-            for j in (0..n).filter(|j| *j != i) {
-                let mut outs: Vec<&Lane> = self.arms[j].profile.cars(Way::Out).collect();
-                outs.sort_by(|a, b| (b.x * kerb).total_cmp(&(a.x * kerb)));
-                if ins.is_empty() || outs.is_empty() {
+        let z_of = |a: &Arm, m: Option<&Lane>, p: DVec2| self.rise(p) + m.map(|l| l.z - a.profile.road_z).unwrap_or(0.0);
+        // where slip lanes leave and join: (arm, gate lane) → t
+        let mut splits: Vec<(usize, usize, f64)> = Vec::new();
+        for l in &plan.links {
+            if let Some((s, e)) = self.slip_ends(plan, l) {
+                splits.push(s);
+                splits.push(e);
+            }
+        }
+        for (i, a) in self.arms.iter().enumerate() {
+            let ap = &plan.arms[i];
+            let (inward, outward) = (roads::norm_deg(a.heading + 180.0), a.heading);
+            let far = ap.zone + ap.taper;
+            for (m, ml) in ap.mouth.iter().enumerate() {
+                let gates: Vec<usize> = ap.pairs.iter().filter(|p| p.1 == m).map(|p| p.0).collect();
+                if gates.is_empty() {
                     continue;
                 }
-                let turn = roads::signed_deg(self.arms[j].heading - self.arms[i].heading - 180.0);
-                if turn.abs() > 150.0 {
-                    continue;
+                let way_in = ap.gate[gates[0]].way == Way::In;
+                let pt = |t: f64, x: f64| a.at(t, x);
+                // the road lane's straight part, once
+                let (mouth_p, far_p) = (pt(ap.reach, ml.x), pt(far, ml.x));
+                let z = |p: DVec2| z_of(a, Some(ml), p);
+                if (mouth_p - far_p).length() > 0.02 {
+                    let (p, q, h) = if way_in { (mouth_p, far_p, inward) } else { (far_p, mouth_p, outward) };
+                    out.extend(car(vec![Seg { start: p, heading: h, length: (q - p).length(), radius: 0.0 }], z(p), z(q), ml.width.max(2.5), 0));
                 }
-                let blinker = if turn > 30.0 { 3 } else if turn < -30.0 { 2 } else { 0 };
-                let towards_kerb = blinker != 0 && (turn > 0.0) == (kerb > 0.0);
-                let pairs: Vec<(&Lane, &Lane)> = if blinker == 0 {
-                    (0..ins.len().max(outs.len())).map(|k| (ins[k.min(ins.len() - 1)], outs[k.min(outs.len() - 1)])).collect()
-                } else if towards_kerb {
-                    vec![(ins[0], outs[0])]
-                } else {
-                    vec![(ins[ins.len() - 1], outs[outs.len() - 1])]
-                };
-                for (a, b) in pairs {
-                    let (pa, pb) = (self.lane_end(plan, i, a), self.lane_end(plan, j, b));
-                    out.extend(way(pa, roads::norm_deg(self.arms[i].heading + 180.0), pb, self.arms[j].heading, a.width.min(b.width).max(2.5), blinker));
+                for g in gates {
+                    let gl = &ap.gate[g];
+                    let zone_p = pt(ap.zone, gl.x);
+                    // over the taper: from the road lane to the stop line's lane
+                    if (far_p - zone_p).length() > 0.02 {
+                        let segs = if way_in { biarc_any(far_p, inward, zone_p, inward) } else { biarc_any(zone_p, outward, far_p, outward) };
+                        let segs = segs.unwrap_or_else(|| if way_in { arc(far_p, inward, zone_p).into_iter().collect() } else { arc(zone_p, outward, far_p).into_iter().collect() });
+                        let (p, q) = if way_in { (far_p, zone_p) } else { (zone_p, far_p) };
+                        out.extend(car(segs, z(p), z(q), gl.width.max(2.5), 0));
+                    }
+                    // by the stop line's layout, cut where slip lanes leave or join
+                    let has_gate_way = plan.links.iter().any(|l| l.slip.is_none() && if way_in { l.from == (i, g) } else { l.to == (i, g) });
+                    let raw: Vec<f64> = splits.iter().filter(|s| s.0 == i && s.1 == g).map(|s| s.2).collect();
+                    let stop = if has_gate_way || raw.is_empty() { ap.gate_t } else { raw.iter().copied().fold(ap.zone, f64::min).max(ap.gate_t) };
+                    let mut ts: Vec<f64> = raw.into_iter().filter(|t| *t < ap.zone - 0.05 && *t > stop + 0.05).collect();
+                    ts.push(ap.zone);
+                    ts.push(stop);
+                    ts.sort_by(|p, q| q.total_cmp(p));
+                    ts.dedup_by(|p, q| (*p - *q).abs() < 0.05);
+                    for w in ts.windows(2) {
+                        let (p, q) = (pt(w[0], gl.x), pt(w[1], gl.x));
+                        if (p - q).length() < 0.02 {
+                            continue;
+                        }
+                        let (p, q, h) = if way_in { (p, q, inward) } else { (q, p, outward) };
+                        out.extend(car(vec![Seg { start: p, heading: h, length: (q - p).length(), radius: 0.0 }], z(p), z(q), gl.width.max(2.5), 0));
+                    }
                 }
             }
+        }
+        // the ways through
+        for l in &plan.links {
+            let (a, b) = (&self.arms[l.from.0], &self.arms[l.to.0]);
+            let (pa, pb) = (&plan.arms[l.from.0], &plan.arms[l.to.0]);
+            let za = pa.mouth_of(l.from.1).map(|m| pa.mouth[m].z - a.profile.road_z).unwrap_or(0.0);
+            let zb = pb.mouth_of(l.to.1).map(|m| pb.mouth[m].z - b.profile.road_z).unwrap_or(0.0);
+            let (h0, h1) = (roads::norm_deg(a.heading + 180.0), b.heading);
+            let mut pts = if l.slip.is_some() { l.pts.clone() } else { bez_pts(&l.ctrl, 0.5) };
+            if let Some(((_, ga, ta), (_, gb, tb))) = self.slip_ends(plan, l) {
+                // (leaving before the stop line, or joining past it: on along the lane to there)
+                let (xa, xb) = (pa.gate[ga].x, pb.gate[gb].x);
+                if ta < pa.gate_t - 0.05 {
+                    pts.insert(0, a.at(pa.gate_t, xa));
+                }
+                if tb < pb.gate_t - 0.05 {
+                    pts.push(b.at(pb.gate_t, xb));
+                }
+            }
+            let (p0, p1) = (pts[0], *pts.last().unwrap());
+            out.extend(car(smooth(&pts, h0, h1), self.rise(p0) + za, self.rise(p1) + zb, l.width, l.blinker));
         }
         out
     }
@@ -115,43 +268,118 @@ impl Junction {
         }
     }
 
+    /// How high a raised island stands over the roadway.
+    pub fn island_h(&self) -> f64 {
+        self.arms.iter().map(|a| a.profile.kerb).fold(0.0, f64::max).max(0.12)
+    }
+
     fn walk_paths(&self, plan: &Plan) -> Vec<PathRec> {
         let n = self.arms.len();
         let mut out = Vec::new();
         if plan.arms.len() != n || plan.corners.len() != n {
             return out;
         }
-        // each corner's footway as points, and where it is met by the crossings at its ends
-        let mut nodes: Vec<[Option<DVec3>; 2]> = vec![[None, None]; n];
+        // each corner's footway as points
+        let mut lines: Vec<Option<Vec<DVec3>>> = Vec::with_capacity(n);
         for k in 0..n {
             let j = (k + 1) % n;
             let (a, b) = (&self.arms[k], &self.arms[j]);
             let c = &plan.corners[k];
-            let (Some((fa, za)), Some((fb, zb))) = (Self::walk_at(a, true), Self::walk_at(b, false)) else { continue };
+            let fa = Self::walk_at(a, true).or_else(|| (c.walk.0 > 0.3).then_some((0.5, a.profile.road_z + a.profile.kerb)));
+            let fb = Self::walk_at(b, false).or_else(|| (c.walk.1 > 0.3).then_some((0.5, b.profile.road_z + b.profile.kerb)));
+            let (Some((fa, za)), Some((fb, zb))) = (fa, fb) else {
+                lines.push(None);
+                continue;
+            };
+            if !c.has_walk() {
+                lines.push(None);
+                continue;
+            }
             let m = c.kerb.len();
             let base = |arm: &Arm, z: f64| z - arm.profile.road_z;
-            let pts: Vec<DVec3> = (0..m)
-                .map(|q| {
-                    let f = q as f64 / (m - 1).max(1) as f64;
-                    let p = c.kerb[q] + (c.outer[q] - c.kerb[q]) * (fa + (fb - fa) * f);
-                    p.extend(self.rise(p) + base(a, za) + (base(b, zb) - base(a, za)) * f)
-                })
-                .collect();
-            // (cut where the crossings meet it)
-            let mut cuts: Vec<(usize, DVec3)> = Vec::new();
-            if let Some((q, p)) = plan.arms[k].crosswalk.and_then(|(c0, c1)| point_at(&pts, a, (c0 + c1) / 2.0, false)) {
-                cuts.push((q, p));
-                nodes[k][1] = Some(p);
+            lines.push(Some(
+                (0..m)
+                    .map(|q| {
+                        let f = q as f64 / (m - 1).max(1) as f64;
+                        let p = c.kerb[q] + (c.outer[q] - c.kerb[q]) * (fa + (fb - fa) * f);
+                        p.extend(self.rise(p) + base(a, za) + (base(b, zb) - base(a, za)) * f)
+                    })
+                    .collect(),
+            ));
+        }
+        // the cuts in them where crossings meet them: (corner, point index after, point)
+        let mut cuts: Vec<(usize, usize, DVec3)> = Vec::new();
+        let raised: Vec<&[DVec2]> = plan.islands.iter().filter(|i| i.raised).map(|i| i.pts.as_slice()).collect();
+        let top = self.island_h();
+        // walkers' ends on islands: (island, point)
+        let mut on_islands: Vec<(usize, DVec3)> = Vec::new();
+        let island_of = |p: DVec2| raised.iter().position(|r| inside(r, p));
+        let mut crossings: Vec<Vec<DVec3>> = Vec::new();
+        // the arms' crossings
+        for (i, arm) in self.arms.iter().enumerate() {
+            let ap = &plan.arms[i];
+            let Some((c0, c1)) = ap.crosswalk else { continue };
+            let t = (c0 + c1) / 2.0;
+            let (lk, rk) = ap.gate_kerb;
+            let road = |x: f64| {
+                let q = arm.at(t, x);
+                q.extend(self.rise(q))
+            };
+            let mut ends: [Option<DVec3>; 2] = [None, None];
+            for (side, corner, kerb_x, from_end) in [(0usize, (i + n - 1) % n, lk - 1.0, true), (1, i, rk + 1.0, false)] {
+                let probe = arm.at(t, kerb_x);
+                if let Some(isl) = island_of(probe) {
+                    let p = probe.extend(self.rise(probe) + top);
+                    on_islands.push((isl, p));
+                    ends[side] = Some(p);
+                } else if let Some(line) = &lines[corner]
+                    && let Some((q, p)) = point_at(line, arm, t, from_end)
+                {
+                    cuts.push((corner, q, p));
+                    ends[side] = Some(p);
+                }
             }
-            if let Some((q, p)) = plan.arms[j].crosswalk.and_then(|(c0, c1)| point_at(&pts, b, (c0 + c1) / 2.0, true)) {
-                cuts.push((q, p));
-                nodes[j][0] = Some(p);
+            // (only between footways: a crossing to nowhere would leave its walkers in the road)
+            let (Some(l), Some(r)) = (ends[0], ends[1]) else { continue };
+            crossings.push(vec![l, road(lk + 0.3), road(rk - 0.3), r]);
+        }
+        // crossings put anywhere, and over slip lanes
+        let roadway = &plan.roadway;
+        for c in &plan.crossings {
+            let mut ends: [Option<DVec3>; 2] = [None, None];
+            for (side, p) in [(0usize, c.a), (1, c.b)] {
+                if let Some(isl) = island_of(p) {
+                    let q = p.extend(self.rise(p) + top);
+                    on_islands.push((isl, q));
+                    ends[side] = Some(q);
+                } else if let Some((k, q, at)) = nearest_on(&lines, p, 3.0) {
+                    cuts.push((k, q, at));
+                    ends[side] = Some(at);
+                }
             }
-            cuts.sort_by_key(|c| c.0);
-            // the pieces between the cuts
+            let (Some(a), Some(b)) = (ends[0], ends[1]) else { continue };
+            // (down onto the road where it leaves the kerb, up where it reaches the other)
+            let on_road = |p: DVec2| inside(roadway, p) && island_of(p).is_none();
+            let steps = (((c.b - c.a).length() / 0.1).ceil() as usize).max(2);
+            let along: Vec<f64> = (0..=steps).map(|s| s as f64 / steps as f64).filter(|f| on_road(c.a + (c.b - c.a) * *f)).collect();
+            let mut way = vec![a];
+            if let (Some(f0), Some(f1)) = (along.first(), along.last()) {
+                for f in [f0 + 0.03, f1 - 0.03] {
+                    let p = c.a + (c.b - c.a) * f.clamp(0.0, 1.0);
+                    way.push(p.extend(self.rise(p)));
+                }
+            }
+            way.push(b);
+            crossings.push(way);
+        }
+        // the corners' footways in pieces between the cuts
+        for (k, line) in lines.iter().enumerate() {
+            let Some(pts) = line else { continue };
+            let mut mine: Vec<(usize, DVec3)> = cuts.iter().filter(|c| c.0 == k).map(|c| (c.1, c.2)).collect();
+            mine.sort_by(|a, b| a.0.cmp(&b.0).then_with(|| (a.1.truncate() - pts[a.0.saturating_sub(1)].truncate()).length().total_cmp(&(b.1.truncate() - pts[b.0.saturating_sub(1)].truncate()).length())));
             let mut piece = vec![pts[0]];
             let mut next = 1;
-            for (q, p) in cuts {
+            for (q, p) in mine {
                 while next < q {
                     piece.push(pts[next]);
                     next += 1;
@@ -163,23 +391,20 @@ impl Junction {
             piece.extend(pts[next..].iter().copied());
             out.extend(footpath(&piece));
         }
-        // the crossings: from the footway on the arm's left to the one on its right, down
-        // over the kerb and up again
-        for (i, arm) in self.arms.iter().enumerate() {
-            let Some((c0, c1)) = plan.arms[i].crosswalk else { continue };
-            // (only between footways: a crossing to nowhere would leave its walkers in the road)
-            if nodes[i][0].is_none() || nodes[i][1].is_none() {
+        for way in crossings {
+            out.extend(footpath(&way));
+        }
+        // across each island: every walkers' end on it to its middle
+        for (isl, ring) in raised.iter().enumerate() {
+            let ends: Vec<DVec3> = on_islands.iter().filter(|e| e.0 == isl).map(|e| e.1).collect();
+            if ends.len() < 2 {
                 continue;
             }
-            let t = (c0 + c1) / 2.0;
-            let p = &arm.profile;
-            let road = |x: f64| { let q = arm.at(t, x); q.extend(self.rise(q)) };
-            let mut way = Vec::new();
-            way.extend(nodes[i][0]);
-            way.push(road(p.left + 0.3));
-            way.push(road(p.right - 0.3));
-            way.extend(nodes[i][1]);
-            out.extend(footpath(&way));
+            let mid = middle_of(ring);
+            let m = mid.extend(self.rise(mid) + top);
+            for e in ends {
+                out.extend(footpath(&[e, m]));
+            }
         }
         out
     }
@@ -194,6 +419,48 @@ impl Junction {
         }
         s
     }
+}
+
+/// A point well inside a polygon: its centre of area, or (where that falls outside) the
+/// middle of its widest cut across.
+fn middle_of(ring: &[DVec2]) -> DVec2 {
+    let n = ring.len();
+    let (mut a, mut c) = (0.0, DVec2::ZERO);
+    for i in 0..n {
+        let (p, q) = (ring[i], ring[(i + 1) % n]);
+        let k = p.perp_dot(q);
+        a += k;
+        c += (p + q) * k;
+    }
+    let centre = if a.abs() > 1e-9 { c / (3.0 * a) } else { ring.iter().copied().sum::<DVec2>() / n.max(1) as f64 };
+    if inside(ring, centre) {
+        return centre;
+    }
+    // (a horizontal line through the vertices' mean height: the middle of its longest run inside)
+    let y = ring.iter().map(|p| p.y).sum::<f64>() / n.max(1) as f64;
+    let mut xs: Vec<f64> = (0..n).filter_map(|i| { let (p, q) = (ring[i], ring[(i + 1) % n]); ((p.y > y) != (q.y > y)).then(|| p.x + (q.x - p.x) * (y - p.y) / (q.y - p.y)) }).collect();
+    xs.sort_by(|a, b| a.total_cmp(b));
+    xs.chunks(2).filter(|w| w.len() == 2).max_by(|a, b| (a[1] - a[0]).total_cmp(&(b[1] - b[0]))).map(|w| DVec2::new((w[0] + w[1]) / 2.0, y)).unwrap_or(centre)
+}
+
+/// The nearest point to `p` on any of the footways `lines`, no further than `max`: (the
+/// footway, the index of the point after it, the point).
+fn nearest_on(lines: &[Option<Vec<DVec3>>], p: DVec2, max: f64) -> Option<(usize, usize, DVec3)> {
+    let mut best: Option<(f64, usize, usize, DVec3)> = None;
+    for (k, line) in lines.iter().enumerate() {
+        let Some(pts) = line else { continue };
+        for q in 1..pts.len() {
+            let (a, b) = (pts[q - 1], pts[q]);
+            let ab = (b - a).truncate();
+            let f = if ab.length_squared() < 1e-12 { 0.0 } else { ((p - a.truncate()).dot(ab) / ab.length_squared()).clamp(0.0, 1.0) };
+            let at = a + (b - a) * f;
+            let d = (at.truncate() - p).length();
+            if d <= max && best.as_ref().map(|b| d < b.0).unwrap_or(true) {
+                best = Some((d, k, q, at));
+            }
+        }
+    }
+    best.map(|b| (b.1, b.2, b.3))
 }
 
 pub fn num(v: f64) -> String {
@@ -220,22 +487,6 @@ fn point_at(pts: &[DVec3], arm: &Arm, t: f64, from_end: bool) -> Option<(usize, 
     None
 }
 
-/// The pieces of one way from `a` (heading `ha`) to `b` (heading `hb`): a biarc, its height
-/// evened out between its ends.
-fn way(a: DVec3, ha: f64, b: DVec3, hb: f64, width: f64, blinker: i32) -> Vec<PathRec> {
-    let Some(segs) = roads::biarc(a.truncate(), ha, b.truncate(), hb).or_else(|| roads::straight(a.truncate(), b.truncate()).map(|s| vec![s])) else { return Vec::new() };
-    let total: f64 = segs.iter().map(|s| s.length).sum::<f64>().max(0.01);
-    let mut acc = 0.0;
-    segs.into_iter()
-        .filter(|s| s.length > 0.001)
-        .map(|s| {
-            let z0 = a.z + (b.z - a.z) * acc / total;
-            acc += s.length;
-            PathRec { seg: s, z0, z1: a.z + (b.z - a.z) * acc / total, kind: 0, width, direction: 0, blinker }
-        })
-        .collect()
-}
-
 /// A footway through `points`, in straight pieces about a metre long (both ways): its ends stay
 /// where they were asked to be, so the paths they meet link up.
 fn footpath(points: &[DVec3]) -> Vec<PathRec> {
@@ -246,7 +497,7 @@ fn footpath(points: &[DVec3]) -> Vec<PathRec> {
         }
     }
     let total: f64 = line.windows(2).map(|w| (w[1].truncate() - w[0].truncate()).length()).sum();
-    if line.len() < 2 || total < 0.6 {
+    if line.len() < 2 || total < 0.1 {
         return Vec::new();
     }
     // (evenly about a metre apart along it, the corners kept within a few centimetres)
@@ -273,7 +524,7 @@ fn footpath(points: &[DVec3]) -> Vec<PathRec> {
 }
 
 #[cfg(test)]
-mod tests {
+pub(crate) mod tests {
     use super::super::{Arm, Junction};
     use super::*;
 
@@ -289,7 +540,7 @@ mod tests {
 
     /// Every way joins: each car path starts at a lane coming in or at another path's end,
     /// and ends at a lane going out or at another path's start; pieces of a way are tangent.
-    fn check_joined(j: &Junction, plan: &Plan, paths: &[PathRec]) {
+    pub(crate) fn check_joined(j: &Junction, plan: &Plan, paths: &[PathRec]) {
         let mut ins = Vec::new();
         let mut outs = Vec::new();
         let mut walks = Vec::new();
@@ -353,9 +604,11 @@ mod tests {
             a.profile.left = -7.0;
             a.profile.right = 7.0;
         }
+        // (a turn leaves the lane at the stop line)
+        let gate = |j: &Junction, plan: &Plan, x: f64| { let p = j.arms[2].at(plan.arms[2].gate_t, x); p.extend(j.rise(p)) };
         let plan = j.plan();
         let paths = j.paths(&plan);
-        let starts_at = |x: f64, blinker: i32| paths.iter().filter(|p| p.blinker == blinker && near(p.start(), j.lane_end(&plan, 2, &Lane { x, z: 0.1, width: 3.0, kind: 0, way: Way::In }))).count();
+        let starts_at = |x: f64, blinker: i32| paths.iter().filter(|p| p.blinker == blinker && near(p.start(), gate(&j, &plan, x))).count();
         // from the south arm (heading 180): its kerb lane coming in lies at x = -5.25
         assert_eq!(starts_at(-5.25, 3), 1, "right turn from the kerb lane");
         assert_eq!(starts_at(-1.75, 3), 0);
@@ -363,8 +616,9 @@ mod tests {
         assert_eq!(starts_at(-5.25, 2), 0);
         // left-hand traffic the other way round
         j.left_hand = true;
+        let plan = j.plan();
         let paths = j.paths(&plan);
-        let starts_at = |x: f64, blinker: i32| paths.iter().filter(|p| p.blinker == blinker && near(p.start(), j.lane_end(&plan, 2, &Lane { x, z: 0.1, width: 3.0, kind: 0, way: Way::In }))).count();
+        let starts_at = |x: f64, blinker: i32| paths.iter().filter(|p| p.blinker == blinker && near(p.start(), gate(&j, &plan, x))).count();
         // (the kerb lane is now the one nearer the arm's right: the left turn leaves from it)
         assert_eq!(starts_at(-1.75, 2), 1);
         assert_eq!(starts_at(-5.25, 3), 1);

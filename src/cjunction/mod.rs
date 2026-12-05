@@ -212,10 +212,129 @@ impl Profile {
     }
 }
 
+/// A lane at an arm's stop line, as the person lays it out: where it lies across the arm (m,
+/// right of its middle looking out), how wide it is, which way it goes, and the arrows painted
+/// on it (which ways traffic may turn from it). Turn lanes are lanes more here than the road
+/// has: the roadway widens to them over the arm's taper.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct GateLane {
+    /// Its name within its arm (paths are kept by it).
+    pub id: u32,
+    pub x: f64,
+    pub width: f64,
+    pub way: Way,
+    /// [`arrow`] bits; None: as the lane's place and the arms round give.
+    pub arrows: Option<u8>,
+}
+
+impl Default for GateLane {
+    fn default() -> Self {
+        GateLane { id: 0, x: 0.0, width: 3.0, way: Way::In, arrows: None }
+    }
+}
+
+/// The ways an arrow on a lane points.
+pub mod arrow {
+    pub const LEFT: u8 = 1;
+    pub const STRAIGHT: u8 = 2;
+    pub const RIGHT: u8 = 4;
+    /// Back the way it came.
+    pub const BACK: u8 = 8;
+}
+
+/// A corner's kerb drawn freely: a curve leaving this arm's kerb `ta` m out from the centre and
+/// meeting the next arm's kerb `tb` m out, its pull along each kerb `la` and `lb` (a cubic
+/// Bézier's handles).
+#[derive(Debug, Clone, Copy, PartialEq, Serialize, Deserialize)]
+pub struct Free {
+    pub ta: f64,
+    pub la: f64,
+    pub tb: f64,
+    pub lb: f64,
+}
+
+/// An island in the roadway the person draws: raised with a kerb (a refuge, a splitter, a
+/// traffic island), or only painted (hatched).
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct Island {
+    pub id: u32,
+    /// Its outline (the junction's frame), either way round.
+    #[serde(with = "pts")]
+    pub pts: Vec<DVec2>,
+    pub raised: bool,
+    /// Its corners rounded this much (m).
+    pub round: f64,
+}
+
+impl Default for Island {
+    fn default() -> Self {
+        Island { id: 0, pts: Vec::new(), raised: true, round: 0.5 }
+    }
+}
+
+/// A zebra crossing put anywhere: from `a` to `b` (where walkers step on and off), `width`
+/// along the road.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct Crossing {
+    pub id: u32,
+    #[serde(with = "pt")]
+    pub a: DVec2,
+    #[serde(with = "pt")]
+    pub b: DVec2,
+    pub width: f64,
+}
+
+impl Default for Crossing {
+    fn default() -> Self {
+        Crossing { id: 0, a: DVec2::ZERO, b: DVec2::X * 6.0, width: 3.0 }
+    }
+}
+
+/// A point kept as `[x, y]`.
+mod pt {
+    use glam::DVec2;
+    use serde::{Deserialize, Deserializer, Serialize, Serializer};
+
+    pub fn serialize<S: Serializer>(p: &DVec2, s: S) -> Result<S::Ok, S::Error> {
+        [p.x, p.y].serialize(s)
+    }
+
+    pub fn deserialize<'de, D: Deserializer<'de>>(d: D) -> Result<DVec2, D::Error> {
+        let [x, y] = <[f64; 2]>::deserialize(d)?;
+        Ok(DVec2::new(x, y))
+    }
+}
+
+/// Points kept as `[[x, y], …]`.
+mod pts {
+    use glam::DVec2;
+    use serde::{Deserialize, Deserializer, Serialize, Serializer};
+
+    pub fn serialize<S: Serializer>(p: &[DVec2], s: S) -> Result<S::Ok, S::Error> {
+        p.iter().map(|q| [q.x, q.y]).collect::<Vec<_>>().serialize(s)
+    }
+
+    pub fn deserialize<'de, D: Deserializer<'de>>(d: D) -> Result<Vec<DVec2>, D::Error> {
+        Ok(<Vec<[f64; 2]>>::deserialize(d)?.into_iter().map(|[x, y]| DVec2::new(x, y)).collect())
+    }
+}
+
+/// A way through the junction from a lane coming in to a lane going out: (arm, lane) ids.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
+pub struct LinkKey {
+    pub from: (u32, u32),
+    pub to: (u32, u32),
+}
+
 /// One road running out of the junction.
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(default)]
 pub struct Arm {
+    /// Its name in the junction (paths are kept by it).
+    pub id: u32,
     /// The way it leaves the junction.
     pub heading: f64,
     /// Its middle line runs this far right of the centre (m): roads that do not all meet at
@@ -228,13 +347,50 @@ pub struct Arm {
     pub profile: Profile,
     /// The kerb's radius round the corner to the next arm clockwise (m).
     pub corner: f64,
+    /// That corner drawn freely instead (see [`Free`]).
+    pub corner_free: Option<Free>,
+    /// A slip lane of this width (m) cut off by an island round that corner.
+    pub slip: Option<f64>,
+    /// The footway round that corner this wide (m) rather than the roads' own.
+    pub corner_walk: Option<f64>,
     pub crosswalk: bool,
+    /// Where the crossing's near edge lies, m out from the centre; None: by the corners.
+    pub crosswalk_at: Option<f64>,
+    /// How wide the crossing is along the road; None: the junction's.
+    pub crosswalk_w: Option<f64>,
     pub stop_line: bool,
+    /// Where the stop line lies, m out from the centre; None: after the crossing.
+    pub stop_at: Option<f64>,
+    /// The lanes at the stop line; empty: the road's own.
+    pub lanes: Vec<GateLane>,
+    /// How long the stop line's layout holds before it turns into the road's (m); and how
+    /// long that change takes. None: as the lanes need (none when they are the road's).
+    pub hold: Option<f64>,
+    pub taper: Option<f64>,
 }
 
 impl Default for Arm {
     fn default() -> Self {
-        Arm { heading: 0.0, shift: 0.0, length: None, road: String::new(), profile: Profile::default(), corner: 6.0, crosswalk: true, stop_line: true }
+        Arm {
+            id: 0,
+            heading: 0.0,
+            shift: 0.0,
+            length: None,
+            road: String::new(),
+            profile: Profile::default(),
+            corner: 6.0,
+            corner_free: None,
+            slip: None,
+            corner_walk: None,
+            crosswalk: true,
+            crosswalk_at: None,
+            crosswalk_w: None,
+            stop_line: true,
+            stop_at: None,
+            lanes: Vec::new(),
+            hold: None,
+            taper: None,
+        }
     }
 }
 
@@ -251,6 +407,40 @@ impl Arm {
     pub fn at(&self, t: f64, x: f64) -> DVec2 {
         self.dir() * t + self.right_v() * (self.shift + x)
     }
+
+    /// Where a point lies along the arm and across it: (t, x).
+    pub fn local(&self, p: DVec2) -> (f64, f64) {
+        (p.dot(self.dir()), p.dot(self.right_v()) - self.shift)
+    }
+
+    /// The lanes at the stop line: the person's, or the road's own (named 1, 2, … from the
+    /// left).
+    pub fn gate_lanes(&self) -> Vec<GateLane> {
+        if !self.lanes.is_empty() {
+            return self.lanes.clone();
+        }
+        let mut cars: Vec<&Lane> = self.profile.lanes.iter().filter(|l| l.kind == 0).collect();
+        cars.sort_by(|a, b| a.x.total_cmp(&b.x));
+        cars.iter().enumerate().map(|(i, l)| GateLane { id: i as u32 + 1, x: l.x, width: l.width, way: if l.way == Way::Out { Way::Out } else { Way::In }, arrows: None }).collect()
+    }
+
+    /// The lanes made the person's own, to be changed (the road's own taken as they are).
+    pub fn own_lanes(&mut self) -> &mut Vec<GateLane> {
+        if self.lanes.is_empty() {
+            self.lanes = self.gate_lanes();
+        }
+        &mut self.lanes
+    }
+
+    /// A name for a new lane of this arm.
+    pub fn new_lane_id(&self) -> u32 {
+        self.gate_lanes().iter().map(|l| l.id).max().unwrap_or(0) + 1
+    }
+
+    /// The crossing's width along the road.
+    pub fn crosswalk_width(&self, j: &Junction) -> f64 {
+        self.crosswalk_w.unwrap_or(j.crosswalk_width)
+    }
 }
 
 /// The whole junction: what the creator edits and what is kept beside the object.
@@ -266,11 +456,20 @@ pub struct Junction {
     pub slope: [f64; 2],
     /// Traffic keeps left (the map's).
     pub left_hand: bool,
+    pub islands: Vec<Island>,
+    pub crossings: Vec<Crossing>,
+    /// Ways through the junction taken away from those the lanes' arrows give, and added.
+    pub cut: Vec<LinkKey>,
+    pub added: Vec<LinkKey>,
+    /// Ways drawn bent: the pull of their curve at the start and the end (m).
+    pub bends: Vec<(LinkKey, [f64; 2])>,
+    /// The last name given to an arm, island or crossing.
+    pub last_id: u32,
 }
 
 impl Default for Junction {
     fn default() -> Self {
-        Junction { version: 1, arms: Vec::new(), crosswalk_width: 3.0, slope: [0.0, 0.0], left_hand: false }
+        Junction { version: 2, arms: Vec::new(), crosswalk_width: 3.0, slope: [0.0, 0.0], left_hand: false, islands: Vec::new(), crossings: Vec::new(), cut: Vec::new(), added: Vec::new(), bends: Vec::new(), last_id: 0 }
     }
 }
 
@@ -287,6 +486,7 @@ pub const MIN_GAP: f64 = 20.0;
 impl Junction {
     /// The arms in order round the centre clockwise from north; gives back where each one went.
     pub fn sort(&mut self) -> Vec<usize> {
+        self.name_all();
         for a in &mut self.arms {
             a.heading = roads::norm_deg(a.heading);
         }
@@ -300,6 +500,46 @@ impl Junction {
             slots[old] = new;
         }
         slots
+    }
+
+    /// A new name for an arm, island or crossing.
+    pub fn new_id(&mut self) -> u32 {
+        let top = self.arms.iter().map(|a| a.id).chain(self.islands.iter().map(|i| i.id)).chain(self.crossings.iter().map(|c| c.id)).max().unwrap_or(0);
+        self.last_id = self.last_id.max(top) + 1;
+        self.last_id
+    }
+
+    /// Everything without a name (or with one another has) given one.
+    pub fn name_all(&mut self) {
+        let mut seen = std::collections::HashSet::new();
+        for k in 0..self.arms.len() {
+            if self.arms[k].id == 0 || !seen.insert(self.arms[k].id) {
+                let id = self.new_id();
+                self.arms[k].id = id;
+                seen.insert(id);
+            }
+        }
+        let mut seen = std::collections::HashSet::new();
+        for k in 0..self.islands.len() {
+            if self.islands[k].id == 0 || !seen.insert(self.islands[k].id) {
+                let id = self.new_id();
+                self.islands[k].id = id;
+                seen.insert(id);
+            }
+        }
+        let mut seen = std::collections::HashSet::new();
+        for k in 0..self.crossings.len() {
+            if self.crossings[k].id == 0 || !seen.insert(self.crossings[k].id) {
+                let id = self.new_id();
+                self.crossings[k].id = id;
+                seen.insert(id);
+            }
+        }
+    }
+
+    /// The arm of a name, by its place in the order round.
+    pub fn arm_at(&self, id: u32) -> Option<usize> {
+        self.arms.iter().position(|a| a.id == id)
     }
 
     /// A junction of `n` arms of one road type evenly round, the first heading `first`.

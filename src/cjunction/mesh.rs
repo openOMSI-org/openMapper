@@ -8,7 +8,7 @@ use std::path::{Path, PathBuf};
 
 use glam::{DVec2, DVec3, Vec2, Vec3};
 
-use super::geom::{triangulate, Plan};
+use super::geom::{inside, triangulate, Plan};
 use super::{FootTex, Junction, Way};
 
 /// Metres of roadway one repeat of the asphalt picture covers.
@@ -105,32 +105,128 @@ impl Junction {
                 }
             }
         }
+        // the islands: a top at the kerb's height with a kerb round it, or hatching
+        let top = self.island_h();
+        let tex = self.arms.iter().find_map(|a| a.profile.foot_tex.clone());
+        let (walk, kerb) = (Stuff::Walk(tex.clone()), Stuff::Kerb(tex.clone()));
+        let (u_t, u_f, v_m) = tex.as_ref().map(|t| (t.u_top, t.u_foot, t.v_per_m)).unwrap_or((0.0, 0.0, 0.5));
+        for isl in &plan.islands {
+            let ring = &isl.pts;
+            if !isl.raised {
+                hatch(&mut out, ring, &|p| lift(p, PAINT_LIFT));
+                continue;
+            }
+            if let Some(tris) = triangulate(ring) {
+                for t in tris {
+                    let p = t.map(|i| ring[i]);
+                    out.extend(facing(p.map(|q| lift(q, top)), p.map(|q| q * v_m), up, &walk));
+                }
+            }
+            // (the kerb faces outward: away from the island's inside)
+            let ccw = super::geom::area2(ring) > 0.0;
+            let m = ring.len();
+            let mut v = 0.0;
+            for q in 0..m {
+                let (a, b) = (ring[q], ring[(q + 1) % m]);
+                let d = b - a;
+                if d.length() < 1e-6 {
+                    continue;
+                }
+                let away = if ccw { DVec2::new(d.y, -d.x) } else { DVec2::new(-d.y, d.x) }.normalize().extend(0.0);
+                let v1 = v + d.length() * v_m;
+                quad(&mut out, [lift(a, 0.0), lift(a, top), lift(b, top), lift(b, 0.0)], [DVec2::new(u_f, v), DVec2::new(u_t, v), DVec2::new(u_t, v1), DVec2::new(u_f, v1)], away, &kerb);
+                v = v1;
+            }
+        }
         // the markings
         let paint = Stuff::Paint;
-        let mut strip = |a: &super::Arm, t0: f64, t1: f64, x0: f64, x1: f64| {
+        let raised: Vec<&[DVec2]> = plan.islands.iter().filter(|i| i.raised).map(|i| i.pts.as_slice()).collect();
+        let on_island = |p: DVec2| raised.iter().any(|r| inside(r, p));
+        let strip = |out: &mut Vec<Tri>, a: &super::Arm, t0: f64, t1: f64, x0: f64, x1: f64| {
             let p = [a.at(t0, x0), a.at(t1, x0), a.at(t1, x1), a.at(t0, x1)];
-            quad(&mut out, p.map(|q| lift(q, PAINT_LIFT)), [DVec2::new(0.0, 0.0), DVec2::new(0.0, 1.0), DVec2::new(1.0, 1.0), DVec2::new(1.0, 0.0)], up, &paint);
+            quad(out, p.map(|q| lift(q, PAINT_LIFT)), [DVec2::new(0.0, 0.0), DVec2::new(0.0, 1.0), DVec2::new(1.0, 1.0), DVec2::new(1.0, 0.0)], up, &paint);
         };
         for (i, a) in self.arms.iter().enumerate() {
             let Some(ap) = plan.arms.get(i) else { continue };
-            let pr = &a.profile;
-            if let Some((t0, t1)) = ap.stop {
-                let ins: Vec<_> = pr.cars(Way::In).collect();
-                if !ins.is_empty() {
-                    let lo = ins.iter().map(|l| l.x - l.width / 2.0).fold(f64::INFINITY, f64::min).max(pr.left + 0.2);
-                    let hi = ins.iter().map(|l| l.x + l.width / 2.0).fold(f64::NEG_INFINITY, f64::max).min(pr.right - 0.2);
-                    if hi > lo {
-                        strip(a, t0, t1, lo, hi);
-                    }
+            let ins: Vec<&super::GateLane> = ap.gate.iter().filter(|l| l.way == Way::In).collect();
+            if let Some((t0, t1)) = ap.stop
+                && !ins.is_empty()
+            {
+                let lo = ins.iter().map(|l| l.x - l.width / 2.0).fold(f64::INFINITY, f64::min).max(ap.gate_kerb.0 + 0.2);
+                let hi = ins.iter().map(|l| l.x + l.width / 2.0).fold(f64::NEG_INFINITY, f64::max).min(ap.gate_kerb.1 - 0.2);
+                if hi > lo {
+                    strip(&mut out, a, t0, t1, lo, hi);
                 }
             }
             if let Some((t0, t1)) = ap.crosswalk {
-                // bars half a metre wide, a metre apart, along the road
-                let mut x = pr.left + 0.3;
-                while x + 0.5 <= pr.right - 0.3 + 1e-9 {
-                    strip(a, t0, t1, x, x + 0.5);
+                // bars half a metre wide, a metre apart, along the road (not over an island)
+                let tm = (t0 + t1) / 2.0;
+                let mut x = ap.gate_kerb.0 + 0.3;
+                while x + 0.5 <= ap.gate_kerb.1 - 0.3 + 1e-9 {
+                    if !on_island(a.at(tm, x + 0.25)) {
+                        strip(&mut out, a, t0, t1, x, x + 0.5);
+                    }
                     x += 1.0;
                 }
+            }
+            // lines between the lanes: the middle line all along, lines between lanes the same
+            // way solid by the stop line and broken past it
+            let start = ap.stop.map(|s| s.1).unwrap_or(ap.gate_t);
+            let mut gate: Vec<usize> = (0..ap.gate.len()).collect();
+            gate.sort_by(|p, q| ap.gate[*p].x.total_cmp(&ap.gate[*q].x));
+            for w in gate.windows(2) {
+                let (l, r) = (&ap.gate[w[0]], &ap.gate[w[1]]);
+                let (Some(ml), Some(mr)) = (ap.mouth_of(w[0]), ap.mouth_of(w[1])) else { continue };
+                let middle = l.way != r.way;
+                let gap = (r.x - r.width / 2.0) - (l.x + l.width / 2.0);
+                if gap > 0.6 {
+                    continue;
+                }
+                let ts = ap.ts(start, ap.reach);
+                for wt in ts.windows(2) {
+                    let (t0, t1) = (wt[0], wt[1]);
+                    let solid = middle || t1 <= ap.zone + 1e-6;
+                    // (broken: three metres painted, six not)
+                    if !solid && ((t0 - ap.zone).rem_euclid(9.0) > 3.0) {
+                        continue;
+                    }
+                    let xm = |t: f64| (ap.lane_x(w[0], ml, t) + ap.lane_x(w[1], mr, t)) / 2.0;
+                    let (x0, x1) = (xm(t0), xm(t1));
+                    let p = [a.at(t0, x0 - 0.06), a.at(t1, x1 - 0.06), a.at(t1, x1 + 0.06), a.at(t0, x0 + 0.06)];
+                    if p.iter().any(|q| on_island(*q)) {
+                        continue;
+                    }
+                    quad(&mut out, p.map(|q| lift(q, PAINT_LIFT)), [DVec2::ZERO; 4], up, &paint);
+                }
+            }
+            // arrows on lanes coming in, where there are more than one
+            if ins.len() >= 2 || ap.gate.iter().any(|l| l.arrows.is_some()) {
+                for (g, l) in ap.gate.iter().enumerate() {
+                    let bits = ap.arrows.get(g).copied().unwrap_or(0);
+                    if l.way != Way::In || bits == 0 {
+                        continue;
+                    }
+                    let base = start + 3.0;
+                    if base + 5.5 > ap.zone + ap.taper.max(6.0) {
+                        continue;
+                    }
+                    arrow_marks(&mut out, a, base, l.x, bits, self.left_hand, &|p| lift(p, PAINT_LIFT));
+                }
+            }
+        }
+        // crossings put anywhere, and over slip lanes
+        for c in &plan.crossings {
+            let u = (c.b - c.a).normalize_or_zero();
+            let v = DVec2::new(-u.y, u.x);
+            let len = (c.b - c.a).length();
+            let mut s = 0.3;
+            while s + 0.5 <= len - 0.3 + 1e-9 {
+                let mid = c.a + u * (s + 0.25);
+                if !on_island(mid) && inside(&plan.roadway, mid) {
+                    let p = [c.a + u * s - v * c.width / 2.0, c.a + u * (s + 0.5) - v * c.width / 2.0, c.a + u * (s + 0.5) + v * c.width / 2.0, c.a + u * s + v * c.width / 2.0];
+                    quad(&mut out, p.map(|q| lift(q, PAINT_LIFT)), [DVec2::ZERO; 4], up, &paint);
+                }
+                s += 1.0;
             }
         }
         out
@@ -148,6 +244,82 @@ impl Junction {
             s.push_str(&format!("[splinehelper]\n{}\n{}\n{}\n{}\n{}\n0.1\n0\n\n", a.road, num(p.x), num(z), num(p.y), num(crate::roads::norm_deg(a.heading + 180.0))));
         }
         s
+    }
+}
+
+/// A painted island: its outline and stripes across it.
+fn hatch(out: &mut Vec<Tri>, ring: &[DVec2], lift: &dyn Fn(DVec2) -> DVec3) {
+    let m = ring.len();
+    let up = DVec3::Z;
+    let line = |out: &mut Vec<Tri>, a: DVec2, b: DVec2, w: f64| {
+        let d = (b - a).normalize_or_zero();
+        let n = DVec2::new(-d.y, d.x) * (w / 2.0);
+        quad(out, [lift(a - n), lift(b - n), lift(b + n), lift(a + n)], [DVec2::ZERO; 4], up, &Stuff::Paint);
+    };
+    for q in 0..m {
+        line(out, ring[q], ring[(q + 1) % m], 0.15);
+    }
+    // (stripes at 45°, two metres apart, inside the outline)
+    let dir = DVec2::new(1.0, 1.0).normalize();
+    let across = DVec2::new(-dir.y, dir.x);
+    let (lo, hi) = ring.iter().fold((f64::INFINITY, f64::NEG_INFINITY), |(l, h), p| (l.min(p.dot(across)), h.max(p.dot(across))));
+    let mut c = (lo / 2.0).ceil() * 2.0;
+    while c < hi {
+        // where the line `p·across = c` crosses the outline
+        let mut hits: Vec<f64> = Vec::new();
+        for q in 0..m {
+            let (a, b) = (ring[q], ring[(q + 1) % m]);
+            let (da, db) = (a.dot(across) - c, b.dot(across) - c);
+            if (da > 0.0) != (db > 0.0) {
+                let p = a + (b - a) * (da / (da - db));
+                hits.push(p.dot(dir));
+            }
+        }
+        hits.sort_by(|a, b| a.total_cmp(b));
+        for w in hits.chunks(2) {
+            if let [s0, s1] = w {
+                line(out, across * c + dir * *s0, across * c + dir * *s1, 0.3);
+            }
+        }
+        c += 2.0;
+    }
+}
+
+/// The arrows painted on a lane: their foot `t` out along arm `a`, the lane's middle `x`.
+fn arrow_marks(out: &mut Vec<Tri>, a: &super::Arm, t: f64, x: f64, bits: u8, left_hand: bool, lift: &dyn Fn(DVec2) -> DVec3) {
+    use super::arrow;
+    let up = DVec3::Z;
+    // (the arrow's own frame: `f` forward toward the centre, `s` to the driver's right)
+    let at = |f: f64, s: f64| a.at(t + 5.0 - f, x - s);
+    let bar = |out: &mut Vec<Tri>, p: (f64, f64), q: (f64, f64), w: f64| {
+        let (pa, pb) = (at(p.0, p.1), at(q.0, q.1));
+        let d = (pb - pa).normalize_or_zero();
+        let n = DVec2::new(-d.y, d.x) * (w / 2.0);
+        quad(out, [lift(pa - n), lift(pb - n), lift(pb + n), lift(pa + n)], [DVec2::ZERO; 4], up, &Stuff::Paint);
+    };
+    let head = |out: &mut Vec<Tri>, tip: (f64, f64), back: (f64, f64)| {
+        let (pt, pb) = (at(tip.0, tip.1), at(back.0, back.1));
+        let d = (pt - pb).normalize_or_zero();
+        let n = DVec2::new(-d.y, d.x) * 0.35;
+        out.extend(facing([lift(pt), lift(pb + n), lift(pb - n)], [DVec2::ZERO; 3], up, &Stuff::Paint));
+    };
+    let _ = left_hand;
+    bar(out, (0.0, 0.0), (2.6, 0.0), 0.15);
+    if bits & arrow::STRAIGHT != 0 {
+        bar(out, (2.6, 0.0), (4.2, 0.0), 0.15);
+        head(out, (5.0, 0.0), (4.1, 0.0));
+    }
+    for (bit, side) in [(arrow::RIGHT, 1.0), (arrow::LEFT, -1.0)] {
+        if bits & bit != 0 {
+            bar(out, (2.0, 0.0), (2.9, side * 0.7), 0.15);
+            head(out, (3.3, side * 1.4), (2.85, side * 0.65));
+        }
+    }
+    if bits & arrow::BACK != 0 {
+        let side = if left_hand { 1.0 } else { -1.0 };
+        bar(out, (2.6, 0.0), (3.2, side * 0.5), 0.15);
+        bar(out, (3.2, side * 0.5), (2.6, side * 1.0), 0.15);
+        head(out, (1.6, side * 1.0), (2.5, side * 1.0));
     }
 }
 

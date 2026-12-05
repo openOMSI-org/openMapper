@@ -26,7 +26,7 @@ pub enum Link {
 }
 
 /// A junction being made, placed on the map.
-#[derive(Debug, Clone, Default)]
+#[derive(Debug, Clone, Default, PartialEq)]
 pub struct Draft {
     pub junction: Junction,
     /// Its centre on the map, and the height of its roadway's surface there.
@@ -284,6 +284,82 @@ impl Draft {
         d
     }
 
+    /// A junction drawn in the editor put down at `at`: each arm joins the free road end that
+    /// lies near its end and runs its way (taking that road's way out, place and type, so they
+    /// meet), an openMapper junction there is taken the place of, and the roadway's height and
+    /// slope come from the roads joined (else the ground). Gives back how many roads it joined.
+    pub fn attach(&mut self, doc: &Document, assets: &mut Assets, at: DVec2) -> usize {
+        self.centre = at;
+        self.links = vec![None; self.junction.arms.len()];
+        self.replaces.clear();
+        for k in tiles_near(doc, at, 30.0) {
+            for o in &doc.tiles[&k].tile.objects {
+                let p = doc.object_world(k, o, true);
+                let lower = o.file.to_lowercase();
+                let stem = lower.rsplit('\\').next().unwrap_or("");
+                if (p.truncate() - at).length() < 15.0 && lower.contains("\\openmapper\\") && (stem.starts_with("junction_") || super::is_creator_object(&lower)) {
+                    self.replaces.push((k, o.id));
+                }
+            }
+        }
+        let plan = self.junction.plan();
+        let mut taken: Vec<(TileKey, i64, bool)> = Vec::new();
+        let mut surface = Vec::new();
+        for i in 0..self.junction.arms.len() {
+            // (a free road end on the arm's line, running its way: from the centre out to a
+            // little past the arm's end)
+            let (heading, shift, reach) = {
+                let a = &self.junction.arms[i];
+                (a.heading, a.shift, plan.arms.get(i).map(|p| p.reach).unwrap_or(10.0))
+            };
+            let mut best: Option<(f64, TileKey, i64, bool, DVec3, f64)> = None;
+            for k in tiles_near(doc, at + roads::dir(heading) * (reach / 2.0), reach / 2.0 + 20.0) {
+                for s in &doc.tiles[&k].tile.splines {
+                    for at_end in [false, true] {
+                        let free = if at_end { s.next_id == 0 } else { s.prev_id == 0 };
+                        let Some((p, out)) = end_of(doc, k, s.id, at_end).filter(|_| free) else { continue };
+                        let v = p.truncate() - at;
+                        let (t, side) = (v.dot(roads::dir(heading)), v.dot(roads::right(heading)) - shift);
+                        if t < 2.0 || t > reach + 15.0 || side.abs() > 8.0 || roads::signed_deg(out - heading).abs() > 35.0 || taken.contains(&(k, s.id, at_end)) {
+                            continue;
+                        }
+                        let score = side.abs() + 0.1 * (t - reach).abs();
+                        if best.as_ref().map(|b| score < b.0).unwrap_or(true) {
+                            best = Some((score, k, s.id, at_end, p, out));
+                        }
+                    }
+                }
+            }
+            let Some((_, k, id, at_end, p, out)) = best else { continue };
+            let Some(s) = doc.spline(k, id) else { continue };
+            let Some(m) = assets.spline_wait(&s.file, 2000).filter(|m| is_road(m)) else { continue };
+            taken.push((k, id, at_end));
+            let profile = Profile::read(&m, at_end, s.mirror);
+            let v = p.truncate() - at;
+            surface.push(p.truncate().extend(p.z + profile.road_z));
+            let a = &mut self.junction.arms[i];
+            a.heading = out;
+            a.shift = v.dot(roads::right(out));
+            a.length = Some(v.dot(roads::dir(out)));
+            if !a.road.eq_ignore_ascii_case(&s.file) {
+                a.road = s.file.clone();
+                // (lanes laid out for another road go back to this one's)
+                if a.profile.lanes != profile.lanes {
+                    a.lanes.clear();
+                }
+            }
+            a.profile = profile;
+            self.links[i] = Some(Link::End { key: k, id, at_end });
+        }
+        let joined = surface.len();
+        let (slope, z0) = slope_through(at, &surface);
+        self.junction.slope = if joined >= 2 { slope } else { [0.0, 0.0] };
+        self.z = if z0.is_finite() && joined > 0 { if joined >= 2 { z0 } else { surface[0].z } } else { doc.ground(at) + self.junction.arms.first().map(|a| a.profile.road_z).unwrap_or(0.1) };
+        self.junction.left_hand = doc.global.left_hand_traffic;
+        self.sort();
+        joined
+    }
+
     /// The arms put in order round (their links with them); gives back where each one went.
     pub fn sort(&mut self) -> Vec<usize> {
         self.links.resize(self.junction.arms.len(), None);
@@ -306,7 +382,7 @@ impl Draft {
             let (g, i) = gaps.into_iter().fold((0.0, 0), |a, b| if b.0 > a.0 { b } else { a });
             (roads::norm_deg(self.junction.arms[i].heading + g / 2.0), self.junction.arms[i].clone())
         };
-        self.junction.arms.push(Arm { heading, shift: 0.0, length: None, ..like });
+        self.junction.arms.push(Arm { id: 0, heading, shift: 0.0, length: None, corner_free: None, slip: None, ..like });
         self.links.push(None);
         self.sort();
         self.junction.arms.iter().position(|a| a.heading == heading).unwrap_or(0)
@@ -705,6 +781,60 @@ mod tests {
         assert!(doc.tiles[&(0, 0)].tile.objects.iter().any(|o| o.file == old));
         let reopened = Draft::open(doc, &roots, k, id).unwrap();
         assert!(reopened.links.iter().all(|l| l.is_some()));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+    #[test]
+    fn a_junction_drawn_in_the_editor_put_down_joins_the_roads_it_reaches() {
+        let (mut assets, roots, rel, dir) = fixture("attach");
+        let mut doc = crate::selection::tests::flat_map(1);
+        doc.dir = roots.content.join("maps").join("CJ3");
+        let c = DVec2::new(150.0, 150.0);
+        // a road running out north from 16 m off, one coming in from the east to 18 m off and a
+        // metre south of the place
+        road(&mut doc, &rel, 1, c + DVec2::new(0.0, 16.0), c + DVec2::new(0.0, 90.0));
+        road(&mut doc, &rel, 2, c + DVec2::new(90.0, -1.0), c + DVec2::new(18.0, -1.0));
+        let mut ed = Editor::default();
+        ed.content_dir = Some(roots.content.clone());
+        ed.open(doc);
+        // drawn in the editor: three arms (north a little off true, east, south-west), a turn
+        // lane on the north arm, an island in the middle
+        let profile = Profile::read(&assets.spline_wait(&rel, 2000).unwrap(), false, false);
+        let mut j = Junction::default();
+        for h in [8.0, 95.0, 220.0] {
+            j.arms.push(Arm { heading: h, road: rel.clone(), profile: profile.clone(), ..Default::default() });
+        }
+        j.sort();
+        let north = j.arms[0].id;
+        let lanes = j.arms[0].own_lanes();
+        let w = lanes[0].width;
+        for l in lanes.iter_mut().filter(|l| l.way == super::super::Way::In) {
+            l.x -= w;
+        }
+        lanes.push(super::super::GateLane { id: 9, x: -w / 2.0, width: w, way: super::super::Way::In, arrows: Some(super::super::arrow::LEFT) });
+        let mut d = Draft { junction: j, links: vec![None; 3], ..Default::default() };
+        let joined = d.attach(ed.doc.as_ref().unwrap(), &mut assets, c);
+        assert_eq!(joined, 2);
+        let i = d.junction.arm_at(north).unwrap();
+        assert!((d.junction.arms[i].heading - 0.0).abs() < 1e-6, "the arm takes the road's way: {}", d.junction.arms[i].heading);
+        assert_eq!(d.junction.arms[i].lanes.len(), 3, "its lanes stay");
+        let east = d.junction.arms.iter().position(|a| (a.heading - 90.0).abs() < 1e-6).expect("the east arm on its road");
+        assert!((d.junction.arms[east].shift - 1.0).abs() < 1e-6, "{}", d.junction.arms[east].shift);
+        assert_eq!(d.links.iter().filter(|l| l.is_some()).count(), 2);
+        let (k, id) = ed.build_complex_junction(&roots, &d).unwrap();
+        let doc = ed.doc.as_ref().unwrap();
+        let plan = d.junction.plan();
+        assert!(plan.problems.is_empty(), "{:?}", plan.problems);
+        for (i, a) in d.junction.arms.iter().enumerate() {
+            let e = c + a.at(plan.arms[i].reach, 0.0);
+            let hit = doc.tiles.iter().flat_map(|(k, t)| t.tile.splines.iter().map(move |s| (*k, s.id))).any(|(k, id)| {
+                [false, true].iter().any(|&at_end| end_of(doc, k, id, at_end).map(|(p, out)| (p.truncate() - e).length() < 0.02 && roads::signed_deg(out - a.heading).abs() < 0.5).unwrap_or(false))
+            });
+            assert!(hit, "arm {i} at {e:?} has its road");
+        }
+        // opened again in the editor: the same junction, lanes and all
+        let again = Draft::open(doc, &roots, k, id).unwrap();
+        assert_eq!(again.junction.arms, d.junction.arms);
+        assert!(again.links.iter().all(|l| l.is_some()));
         let _ = std::fs::remove_dir_all(&dir);
     }
 }
