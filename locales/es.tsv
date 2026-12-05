@@ -3541,3 +3541,88 @@ Branch created; now on	Rama creada; ahora en
 Branch created:	Rama creada:
 New branch from here	Rama nueva desde aquí
 A new branch that starts from this version	Una rama nueva que empieza en esta versión
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Dos accesos vecinos son casi paralelos: sus bordillos se unen en línea recta
+A junction needs at least two arms	Un cruce necesita al menos dos accesos
+Two arms are too close together: spread them out	Dos accesos están demasiado juntos: sepáralos
+The roadway's outline crosses itself: make the corners smaller or the arms longer	El contorno de la calzada se cruza consigo mismo: reduce los radios de las esquinas o alarga los accesos
+A road is too short to reach its arm: make the arm longer or the corner smaller	Una carretera es demasiado corta para llegar a su acceso: alarga el acceso o reduce la esquina
+the junction's shape does not close	la forma del cruce no se cierra
+Open a map first	Primero abre un mapa
+Every arm needs a road type	Cada acceso necesita un tipo de carretera
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Un cruce a medida donde se encuentran las carreteras: sus accesos, esquinas redondeadas, pasos de cebra y líneas de detención, con todos los carriles unidos
+1. Where	1. Dónde
+Click the place in the view… (Esc: stop)	Haz clic en el lugar en la vista… (Esc: detener)
+Pick another place	Elegir otro lugar
+Click the place on the map	Hacer clic en el lugar del mapa
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Haz clic donde se encuentran las carreteras. Los extremos de carretera cercanos se convierten en los accesos del cruce, una carretera que pasa por allí se corta en dos y un cruce de openMapper en ese lugar se reemplaza (uno hecho aquí se abre para modificarlo)
+At the middle of the view	En el centro de la vista
+Start at the point the view looks at, from the roads there	Empezar en el punto al que mira la vista, a partir de las carreteras de allí
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Elige el lugar del cruce. Sus carreteras se encuentran allí; luego ajusta cada acceso y constrúyelo.
+joined to roads on the map	unidos a carreteras del mapa
+with a new road	con una carretera nueva
+Takes the place of the junction that is there now	Reemplaza el cruce que hay allí ahora
+2. Arms	2. Accesos
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Cada carretera que sale del cruce. Elige uno para ajustarlo; se marca en naranja en la vista
+no road type	sin tipo de carretera
+· road on the map	· carretera del mapa
+· new road	· carretera nueva
+Pick this arm to set it	Elegir este acceso para ajustarlo
+Add an arm	Añadir un acceso
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Un acceso nuevo en mitad del mayor hueco, con una carretera nueva del tipo de su vecino
+Spread the new arms evenly	Repartir los accesos nuevos por igual
+The arms with a new road spread evenly over the room the roads on the map leave	Los accesos con carretera nueva se reparten por igual en el espacio que dejan las carreteras del mapa
+3. The whole junction	3. El cruce entero
+How wide the zebra crossings are along the road	Ancho de los pasos de cebra a lo largo de la carretera
+All on	Todos
+A zebra crossing on every arm	Un paso de cebra en cada acceso
+All off	Ninguno
+No zebra crossings	Sin pasos de cebra
+Every corner	Todas las esquinas
+Set the kerb's radius of every corner at once	Ajustar a la vez el radio del bordillo de todas las esquinas
+Take back the last change made in the creator	Deshacer el último cambio hecho en el creador
+Do again what was taken back	Rehacer lo deshecho
+4. Build	4. Construir
+Apply the changes	Aplicar los cambios
+Build the junction	Construir el cruce
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Pone el cruce en el mapa como un solo objeto con sus carriles y aceras: las carreteras del mapa se recortan o se prolongan hasta sus accesos, los accesos sin carretera reciben una carretera de 20 m para seguir, el terreno se ajusta a él. Un solo paso: Ctrl+Z lo deshace
+Put right what is marked red first (every arm needs a road type)	Primero corrige lo marcado en rojo (cada acceso necesita un tipo de carretera)
+Discard	Descartar
+Forget this junction without building it (the map stays as it is)	Olvidar este cruce sin construirlo (el mapa queda como está)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	En la vista: las líneas amarillas son los carriles de circulación, las azules las aceras, los puntos los extremos de los accesos.
+This arm goes; a road of the map it joined stays as it is	Este acceso se quita; la carretera del mapa a la que estaba unido queda como está
+The way the arm leaves the junction, in degrees clockwise from north	Dirección en la que el acceso sale del cruce, en grados en sentido horario desde el norte
+Turning an arm joined to a road bends the road's end onto it with a short piece	Girar un acceso unido a una carretera dobla el extremo de la carretera hacia él con un tramo corto
+Drag or type the direction	Arrastra o escribe la dirección
+Turn it 15° anticlockwise	Girar 15° en sentido antihorario
+Turn it 15° clockwise	Girar 15° en sentido horario
+Corner to arm	Esquina hacia el acceso
+The kerb's radius round the corner between this arm and the next one clockwise	Radio del bordillo en la esquina entre este acceso y el siguiente en sentido horario
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Mayor: un giro más ancho y suave y accesos más largos; 0: una esquina en ángulo vivo
+From the junction's centre to the arm's end, where its road joins	Del centro del cruce al extremo del acceso, donde se une su carretera
+Shortest	Mínima
+As short as its corners, crossing and stop line allow	Tan corto como lo permiten sus esquinas, su paso de cebra y su línea de detención
+It is never shorter than its corners and markings need	Nunca es más corto de lo que necesitan sus esquinas y marcas viales
+Markings	Marcas viales
+Zebra crossing	Paso de cebra
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Un paso de cebra sobre este acceso, con una acera que une las aceras de las esquinas
+A stop line across the lanes coming in	Una línea de detención a través de los carriles de entrada
+footways	aceras
+kerb	bordillo
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Unido a la carretera del mapa: sus carriles y anchos son los de esa carretera, para que coincidan. Para otro tipo de carretera: construye el cruce y luego cambia el tipo de la carretera.
+Road type (sets the lanes, widths and footways)	Tipo de carretera (define los carriles, anchos y aceras)
+Lanes in	Carriles de entrada
+Search road types	Buscar tipos de carretera
+Words of the road type's name or folder	Palabras del nombre o la carpeta del tipo de carretera
+No road type loaded so far fits: wait a moment, search, or make one	Ningún tipo de carretera cargado hasta ahora encaja: espera un momento, busca o crea uno
+Make a road type…	Crear un tipo de carretera…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Abre la ventana de tipos de carretera, donde se crea una carretera con cualquier número de carriles y anchos; luego aparece en esta lista
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Construido: un solo paso, Ctrl+Z lo deshace. Cámbialo aquí y aplica de nuevo, o cierra esta ventana.
+Complex junction built	Cruce complejo construido
+No road ends there: a new crossing of four arms to begin with	Aquí no termina ninguna carretera: para empezar, un cruce nuevo de cuatro accesos
+A road runs past there: it is cut in two, two arms. Add the others	Aquí pasa una carretera: se corta en dos, dos accesos. Añade los demás
+road ends found: each is an arm	extremos de carretera encontrados: cada uno es un acceso
+Show only road types with so many lanes	Mostrar solo tipos de carretera con este número de carriles
+Change in the junction creator…	Cambiar en el creador de cruces…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Abre este cruce en el creador de cruces complejos: sus accesos, esquinas, pasos de cebra y tipos de carretera
+Make it a complex junction…	Convertir en cruce complejo…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Abre el creador de cruces complejos sobre las carreteras de este cruce automático: esquinas, pasos de cebra y marcas a tu gusto

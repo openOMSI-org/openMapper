@@ -3541,3 +3541,88 @@ Branch created; now on	Větev vytvořena; nyní na
 Branch created:	Větev vytvořena:
 New branch from here	Nová větev odsud
 A new branch that starts from this version	Nová větev začínající touto verzí
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Dvě sousední ramena jsou téměř rovnoběžná: jejich obrubníky jsou spojeny rovně
+A junction needs at least two arms	Křižovatka potřebuje alespoň dvě ramena
+Two arms are too close together: spread them out	Dvě ramena jsou příliš blízko: oddalte je od sebe
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Obrys vozovky protíná sám sebe: zmenšete rohy nebo prodlužte ramena
+A road is too short to reach its arm: make the arm longer or the corner smaller	Silnice je příliš krátká, aby dosáhla ke svému rameni: prodlužte rameno nebo zmenšete roh
+the junction's shape does not close	tvar křižovatky se neuzavírá
+Open a map first	Nejprve otevřete mapu
+Every arm needs a road type	Každé rameno potřebuje typ silnice
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Křižovatka na míru tam, kde se silnice potkávají: ramena, zaoblené rohy, přechody pro chodce a zastavovací čáry, všechny pruhy propojené
+1. Where	1. Kde
+Click the place in the view… (Esc: stop)	Klikněte na místo v pohledu… (Esc: zrušit)
+Pick another place	Vybrat jiné místo
+Click the place on the map	Kliknout na místo na mapě
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Klikněte tam, kde se silnice potkávají. Blízké konce silnic se stanou rameny křižovatky, silnice vedoucí kolem se rozdělí na dvě a křižovatka openMapper na tom místě bude převzata (vytvořená zde se otevře k úpravě)
+At the middle of the view	Uprostřed pohledu
+Start at the point the view looks at, from the roads there	Začít v bodě, na který se pohled dívá, od silnic tam
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Vyberte místo pro křižovatku. Její silnice se tam najdou; pak nastavte každé rameno a postavte ji.
+joined to roads on the map	napojeno na silnice na mapě
+with a new road	s novou silnicí
+Takes the place of the junction that is there now	Nahradí křižovatku, která tam teď je
+2. Arms	2. Ramena
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Každá silnice vycházející z křižovatky. Vyberte jednu a nastavte ji; v pohledu je označena oranžově
+no road type	bez typu silnice
+· road on the map	· silnice na mapě
+· new road	· nová silnice
+Pick this arm to set it	Vybrat toto rameno k nastavení
+Add an arm	Přidat rameno
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Nové rameno uprostřed nejširší mezery, s novou silnicí typu souseda
+Spread the new arms evenly	Rozmístit nová ramena rovnoměrně
+The arms with a new road spread evenly over the room the roads on the map leave	Ramena s novou silnicí se rovnoměrně rozmístí v prostoru, který nechávají silnice na mapě
+3. The whole junction	3. Celá křižovatka
+How wide the zebra crossings are along the road	Jak široké jsou přechody pro chodce podél silnice
+All on	Všechny
+A zebra crossing on every arm	Přechod pro chodce na každém rameni
+All off	Žádné
+No zebra crossings	Bez přechodů pro chodce
+Every corner	Všechny rohy
+Set the kerb's radius of every corner at once	Nastavit poloměr obrubníku všech rohů najednou
+Take back the last change made in the creator	Vrátit poslední změnu v editoru křižovatek
+Do again what was taken back	Znovu provést vrácené
+4. Build	4. Postavit
+Apply the changes	Použít změny
+Build the junction	Postavit křižovatku
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Umístí křižovatku na mapu jako jeden objekt s pruhy a chodníky: silnice na mapě se zkrátí nebo prodlouží k jejím ramenům, ramena bez silnice dostanou 20 m silnice, terén se přizpůsobí. Jeden krok: Ctrl+Z ho vrátí
+Put right what is marked red first (every arm needs a road type)	Nejprve opravte, co je označeno červeně (každé rameno potřebuje typ silnice)
+Discard	Zahodit
+Forget this junction without building it (the map stays as it is)	Zahodit tuto křižovatku bez postavení (mapa zůstane, jak je)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	V pohledu: žluté čáry jsou jízdní pruhy, modré chodníky, tečky konce ramen.
+This arm goes; a road of the map it joined stays as it is	Toto rameno zmizí; silnice na mapě, na kterou bylo napojeno, zůstane, jak je
+The way the arm leaves the junction, in degrees clockwise from north	Směr, kterým rameno opouští křižovatku, ve stupních po směru hodinových ručiček od severu
+Turning an arm joined to a road bends the road's end onto it with a short piece	Otočení ramene napojeného na silnici k němu ohne konec silnice krátkým úsekem
+Drag or type the direction	Přetáhněte nebo zadejte směr
+Turn it 15° anticlockwise	Otočit o 15° proti směru hodinových ručiček
+Turn it 15° clockwise	Otočit o 15° po směru hodinových ručiček
+Corner to arm	Roh k rameni
+The kerb's radius round the corner between this arm and the next one clockwise	Poloměr obrubníku v rohu mezi tímto ramenem a dalším po směru hodinových ručiček
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Větší: širší, plynulejší zatáčka a delší ramena; 0: ostrý roh
+From the junction's centre to the arm's end, where its road joins	Od středu křižovatky ke konci ramene, kde se napojuje jeho silnice
+Shortest	Nejkratší
+As short as its corners, crossing and stop line allow	Tak krátké, jak dovolí rohy, přechod a zastavovací čára
+It is never shorter than its corners and markings need	Nikdy kratší, než potřebují rohy a značení
+Markings	Značení
+Zebra crossing	Přechod pro chodce
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Přechod pro chodce přes toto rameno, s chodníkem, který spojuje chodníky rohů
+A stop line across the lanes coming in	Zastavovací čára napříč přijíždějícími pruhy
+footways	chodníky
+kerb	obrubník
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Napojeno na silnici na mapě: pruhy a šířky jsou z té silnice, aby navazovaly. Jiný typ silnice: postavte křižovatku, pak změňte typ silnice.
+Road type (sets the lanes, widths and footways)	Typ silnice (určuje pruhy, šířky a chodníky)
+Lanes in	Pruhy: vjezd
+Search road types	Hledat typy silnic
+Words of the road type's name or folder	Slova z názvu nebo složky typu silnice
+No road type loaded so far fits: wait a moment, search, or make one	Zatím žádný načtený typ silnice nevyhovuje: chvíli počkejte, vyhledejte nebo vytvořte vlastní
+Make a road type…	Vytvořit typ silnice…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Otevře okno typů silnic, kde se vytvoří silnice s libovolnými pruhy a šířkami; pak se objeví v tomto seznamu
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Postaveno: jeden krok, Ctrl+Z ho vrátí. Změňte zde a použijte znovu, nebo zavřete toto okno.
+Complex junction built	Složitá křižovatka postavena
+No road ends there: a new crossing of four arms to begin with	Žádné konce silnic tam nejsou: pro začátek nová křižovatka se čtyřmi rameny
+A road runs past there: it is cut in two, two arms. Add the others	Vede tam silnice: rozdělí se na dvě, to jsou dvě ramena. Přidejte ostatní
+road ends found: each is an arm	nalezených konců silnic: každý je ramenem
+Show only road types with so many lanes	Zobrazit jen typy silnic s tolika pruhy
+Change in the junction creator…	Změnit v editoru křižovatek…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Otevře tuto křižovatku v editoru složitých křižovatek: ramena, rohy, přechody a typy silnic
+Make it a complex junction…	Udělat z ní složitou křižovatku…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Otevře editor složitých křižovatek na silnicích této automatické křižovatky: vlastní rohy, přechody a značení

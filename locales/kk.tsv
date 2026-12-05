@@ -3541,3 +3541,88 @@ Branch created; now on	Тармақ жасалды; енді мында:
 Branch created:	Тармақ жасалды:
 New branch from here	Осы жерден жаңа тармақ
 A new branch that starts from this version	Осы нұсқадан басталатын жаңа тармақ
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Екі көрші кіреберіс дерлік параллель: олардың жиектері түзу қосылады
+A junction needs at least two arms	Қиылысқа кемінде екі кіреберіс керек
+Two arms are too close together: spread them out	Екі кіреберіс тым жақын: оларды алшақтатыңыз
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Жүріс бөлігінің контуры өзін-өзі қиып өтеді: бұрыштарды кішірейтіңіз немесе кіреберістерді ұзартыңыз
+A road is too short to reach its arm: make the arm longer or the corner smaller	Жол өз кіреберісіне жету үшін тым қысқа: кіреберісті ұзартыңыз немесе бұрышты кішірейтіңіз
+the junction's shape does not close	қиылыстың пішіні тұйықталмайды
+Open a map first	Алдымен картаны ашыңыз
+Every arm needs a road type	Әр кіреберіске жол түрі керек
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Жолдар тоғысатын жерге өлшеммен жасалған қиылыс: кіреберістер, дөңгеленген бұрыштар, жаяу жүргіншілер өткелдері мен тоқтау сызықтары, барлық жолақтар жалғанған
+1. Where	1. Қай жерде
+Click the place in the view… (Esc: stop)	Көріністегі орынды басыңыз… (Esc: тоқтату)
+Pick another place	Басқа орын таңдау
+Click the place on the map	Картадағы орынды көрсету
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Жолдар тоғысатын жерді басыңыз. Жақындағы жол ұштары қиылыстың кіреберістеріне айналады, жанынан өтетін жол екіге бөлінеді, ал ол жердегі openMapper қиылысы алмастырылады (осында жасалғаны өзгерту үшін ашылады)
+At the middle of the view	Көріністің ортасында
+Start at the point the view looks at, from the roads there	Көрініс қарап тұрған нүктеден, ондағы жолдардан бастау
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Қиылыс болатын орынды көрсетіңіз. Ондағы жолдар өздігінен табылады; содан кейін әр кіреберісті баптап, қиылысты салыңыз.
+joined to roads on the map	картадағы жолдарға жалғанған
+with a new road	жаңа жолмен
+Takes the place of the junction that is there now	Қазір сонда тұрған қиылыстың орнын басады
+2. Arms	2. Кіреберістер
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Қиылыстан шығатын әр жол. Баптау үшін біреуін таңдаңыз; көріністе ол қызғылт сарымен белгіленеді
+no road type	жол түрі жоқ
+· road on the map	· картадағы жол
+· new road	· жаңа жол
+Pick this arm to set it	Баптау үшін осы кіреберісті таңдау
+Add an arm	Кіреберіс қосу
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Ең кең аралықтың ортасында, көршісінің түріндегі жаңа жолы бар жаңа кіреберіс
+Spread the new arms evenly	Жаңа кіреберістерді біркелкі тарату
+The arms with a new road spread evenly over the room the roads on the map leave	Жаңа жолы бар кіреберістер картадағы жолдар қалдырған орынға біркелкі таралады
+3. The whole junction	3. Бүкіл қиылыс
+How wide the zebra crossings are along the road	Жаяу жүргіншілер өткелдерінің жол бойымен ені
+All on	Барлығы
+A zebra crossing on every arm	Әр кіреберісте жаяу жүргіншілер өткелі
+All off	Ешқайсысы
+No zebra crossings	Жаяу жүргіншілер өткелдерінсіз
+Every corner	Барлық бұрыштар
+Set the kerb's radius of every corner at once	Барлық бұрыштың жиек радиусын бірден орнату
+Take back the last change made in the creator	Қиылыс редакторындағы соңғы өзгерісті болдырмау
+Do again what was taken back	Болдырылмағанды қайталау
+4. Build	4. Салу
+Apply the changes	Өзгерістерді қолдану
+Build the junction	Қиылысты салу
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Қиылысты жолақтары мен жаяу жолдары бар бір нысан ретінде картаға қояды: картадағы жолдар оның кіреберістеріне дейін қысқартылады немесе ұзартылады, жолы жоқ кіреберістер 20 м жол алады, жер беті оған келтіріледі. Бір қадам: Ctrl+Z болдырмайды
+Put right what is marked red first (every arm needs a road type)	Алдымен қызылмен белгіленгенді түзетіңіз (әр кіреберіске жол түрі керек)
+Discard	Тастау
+Forget this junction without building it (the map stays as it is)	Бұл қиылысты салмай тастау (карта өзгермейді)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	Көріністе: сары сызықтар: қозғалыс жолақтары, көктер: жаяу жолдар, нүктелер: кіреберістердің ұштары.
+This arm goes; a road of the map it joined stays as it is	Бұл кіреберіс алынады; ол жалғанған картадағы жол сол күйінде қалады
+The way the arm leaves the junction, in degrees clockwise from north	Кіреберістің қиылыстан шығатын бағыты, солтүстіктен сағат тілімен градуспен
+Turning an arm joined to a road bends the road's end onto it with a short piece	Жолға жалғанған кіреберісті бұру жолдың ұшын қысқа бөлікпен оған қарай майыстырады
+Drag or type the direction	Бағытты сүйреңіз немесе енгізіңіз
+Turn it 15° anticlockwise	Сағат тіліне қарсы 15° бұру
+Turn it 15° clockwise	Сағат тілімен 15° бұру
+Corner to arm	Бұрыш, кіреберіс
+The kerb's radius round the corner between this arm and the next one clockwise	Осы кіреберіс пен сағат тілі бойынша келесісінің арасындағы бұрыштағы жиек радиусы
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Үлкенірек: кеңірек, тегісірек бұрылыс және ұзынырақ кіреберістер; 0: үшкір бұрыш
+From the junction's centre to the arm's end, where its road joins	Қиылыс ортасынан кіреберістің жолы жалғанатын ұшына дейін
+Shortest	Ең қысқа
+As short as its corners, crossing and stop line allow	Бұрыштары, өткел мен тоқтау сызығы мүмкіндік бергенше қысқа
+It is never shorter than its corners and markings need	Бұрыштары мен таңбалауға қажеттіден ешқашан қысқа емес
+Markings	Таңбалау
+Zebra crossing	Жаяу жүргіншілер өткелі
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Осы кіреберіс арқылы өтетін жаяу жүргіншілер өткелі, бұрыштардың жаяу жолдарын жалғайтын жаяу жолмен
+A stop line across the lanes coming in	Кіретін жолақтарға көлденең тоқтау сызығы
+footways	жаяу жолдар
+kerb	жиек
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Картадағы жолға жалғанған: жолақтары мен ендері сол жолдікі, сәйкес келуі үшін. Басқа жол түрі керек болса: қиылысты салыңыз, содан кейін жолдың түрін өзгертіңіз.
+Road type (sets the lanes, widths and footways)	Жол түрі (жолақтарды, ендерді және жаяу жолдарды анықтайды)
+Lanes in	Жолақтар: кіру
+Search road types	Жол түрлерін іздеу
+Words of the road type's name or folder	Жол түрінің атауы не қалтасынан сөздер
+No road type loaded so far fits: wait a moment, search, or make one	Әзірге жүктелген жол түрлерінің ешқайсысы сәйкес келмейді: аздап күтіңіз, іздеңіз немесе өзіңіз жасаңыз
+Make a road type…	Жол түрін жасау…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Жол түрлері терезесін ашады, онда кез келген жолақ пен ені бар жол жасалады; содан кейін ол осы тізімде шығады
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Салынды: бір қадам, Ctrl+Z болдырмайды. Осында өзгертіп, қайта қолданыңыз немесе терезені жабыңыз.
+Complex junction built	Күрделі қиылыс салынды
+No road ends there: a new crossing of four arms to begin with	Онда жол ұштары жоқ: бастау үшін төрт кіреберісті жаңа қиылыс
+A road runs past there: it is cut in two, two arms. Add the others	Онда жол өтеді: ол екіге бөлінеді, бұл екі кіреберіс. Қалғандарын қосыңыз
+road ends found: each is an arm	жол ұшы табылды: әрқайсысы кіреберіс болды
+Show only road types with so many lanes	Тек осынша жолағы бар жол түрлерін көрсету
+Change in the junction creator…	Қиылыс редакторында өзгерту…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Бұл қиылысты күрделі қиылыстар редакторында ашады: кіреберістер, бұрыштар, өткелдер және жол түрлері
+Make it a complex junction…	Күрделі қиылысқа айналдыру…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Осы автоматты қиылыстың жолдарында күрделі қиылыстар редакторын ашады: өз бұрыштарыңыз, өткелдеріңіз бен таңбалауыңыз

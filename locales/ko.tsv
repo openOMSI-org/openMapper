@@ -3541,3 +3541,88 @@ Branch created; now on	브랜치 생성됨; 현재:
 Branch created:	브랜치 생성됨:
 New branch from here	여기서 새 브랜치
 A new branch that starts from this version	이 버전에서 시작하는 새 브랜치
+Two neighbouring arms are almost parallel: their kerbs are joined straight	이웃한 두 접속부가 거의 평행합니다: 연석을 직선으로 잇습니다
+A junction needs at least two arms	교차로에는 접속부가 최소 두 개 필요합니다
+Two arms are too close together: spread them out	두 접속부가 너무 가깝습니다: 간격을 벌리세요
+The roadway's outline crosses itself: make the corners smaller or the arms longer	차도 윤곽선이 스스로 교차합니다: 모서리를 줄이거나 접속부를 늘리세요
+A road is too short to reach its arm: make the arm longer or the corner smaller	도로가 너무 짧아 접속부에 닿지 않습니다: 접속부를 늘리거나 모서리를 줄이세요
+the junction's shape does not close	교차로 형태가 닫히지 않습니다
+Open a map first	먼저 지도를 여세요
+Every arm needs a road type	모든 접속부에 도로 유형이 필요합니다
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	도로가 만나는 곳에 맞춘 교차로: 접속부, 둥근 모서리, 횡단보도, 정지선을 갖추고 모든 차선을 잇습니다
+1. Where	1. 위치
+Click the place in the view… (Esc: stop)	뷰에서 위치를 클릭하세요… (Esc: 중지)
+Pick another place	다른 위치 고르기
+Click the place on the map	지도에서 위치 클릭
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	도로가 만나는 곳을 클릭하세요. 근처의 도로 끝은 교차로의 접속부가 되고, 그곳을 지나는 도로는 둘로 잘리며, 그곳의 openMapper 교차로는 넘겨받습니다(여기서 만든 교차로는 편집용으로 열립니다)
+At the middle of the view	뷰 중앙에서
+Start at the point the view looks at, from the roads there	뷰가 바라보는 지점에서, 그곳의 도로로 시작합니다
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	교차로를 놓을 위치를 고르세요. 그곳의 도로는 자동으로 찾아집니다. 그런 다음 각 접속부를 설정하고 만드세요.
+joined to roads on the map	지도의 도로에 연결됨
+with a new road	새 도로 포함
+Takes the place of the junction that is there now	지금 그곳에 있는 교차로를 대체합니다
+2. Arms	2. 접속부
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	교차로에서 뻗어 나가는 각 도로입니다. 하나를 골라 설정하세요. 뷰에 주황색으로 표시됩니다
+no road type	도로 유형 없음
+· road on the map	· 지도의 도로
+· new road	· 새 도로
+Pick this arm to set it	이 접속부를 골라 설정
+Add an arm	접속부 추가
+A new arm halfway round the widest gap, with a new road of its neighbour's type	가장 넓은 틈의 가운데에 새 접속부를 추가하고, 이웃과 같은 유형의 새 도로를 붙입니다
+Spread the new arms evenly	새 접속부를 고르게 배치
+The arms with a new road spread evenly over the room the roads on the map leave	새 도로가 있는 접속부를 지도의 도로가 남긴 공간에 고르게 배치합니다
+3. The whole junction	3. 교차로 전체
+How wide the zebra crossings are along the road	도로 방향으로 본 횡단보도 폭
+All on	모두 켜기
+A zebra crossing on every arm	모든 접속부에 횡단보도
+All off	모두 끄기
+No zebra crossings	횡단보도 없음
+Every corner	모든 모서리
+Set the kerb's radius of every corner at once	모든 모서리의 연석 반지름을 한 번에 설정
+Take back the last change made in the creator	교차로 편집기의 마지막 변경 취소
+Do again what was taken back	취소한 작업 다시 실행
+4. Build	4. 만들기
+Apply the changes	변경 적용
+Build the junction	교차로 만들기
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	교차로를 차선과 보도를 포함한 하나의 오브젝트로 지도에 놓습니다: 지도의 도로는 접속부까지 잘리거나 이어지고, 도로가 없는 접속부에는 이어갈 20 m 도로가 생기며, 지면이 교차로에 맞춰집니다. 한 단계이므로 Ctrl+Z로 되돌립니다
+Put right what is marked red first (every arm needs a road type)	먼저 빨간색으로 표시된 곳을 고치세요(모든 접속부에 도로 유형이 필요합니다)
+Discard	버리기
+Forget this junction without building it (the map stays as it is)	이 교차로를 만들지 않고 버립니다(지도는 그대로입니다)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	뷰에서: 노란 선은 차선, 파란 선은 보도, 점은 접속부의 끝입니다.
+This arm goes; a road of the map it joined stays as it is	이 접속부는 사라집니다. 연결된 지도의 도로는 그대로 남습니다
+The way the arm leaves the junction, in degrees clockwise from north	접속부가 교차로를 떠나는 방향, 북쪽에서 시계 방향 각도
+Turning an arm joined to a road bends the road's end onto it with a short piece	도로에 연결된 접속부를 돌리면 도로 끝이 짧은 구간으로 꺾여 이어집니다
+Drag or type the direction	드래그하거나 방향을 입력하세요
+Turn it 15° anticlockwise	반시계 방향으로 15° 회전
+Turn it 15° clockwise	시계 방향으로 15° 회전
+Corner to arm	모서리: 접속부
+The kerb's radius round the corner between this arm and the next one clockwise	이 접속부와 시계 방향으로 다음 접속부 사이 모서리의 연석 반지름
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	크게: 더 넓고 부드러운 회전, 더 긴 접속부. 0: 날카로운 모서리
+From the junction's centre to the arm's end, where its road joins	교차로 중심에서 도로가 이어지는 접속부 끝까지
+Shortest	최단
+As short as its corners, crossing and stop line allow	모서리, 횡단보도, 정지선이 허용하는 만큼 짧게
+It is never shorter than its corners and markings need	모서리와 노면표시에 필요한 길이보다 짧아지지 않습니다
+Markings	노면표시
+Zebra crossing	횡단보도
+A zebra crossing over this arm, with a footway over it joining the corners' footways	이 접속부를 가로지르는 횡단보도, 모서리의 보도를 잇는 보도 포함
+A stop line across the lanes coming in	들어오는 차선을 가로지르는 정지선
+footways	보도
+kerb	연석
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	지도의 도로에 연결됨: 차선과 폭은 그 도로의 것이라 맞물립니다. 다른 도로 유형으로 하려면 교차로를 만든 뒤 도로의 유형을 바꾸세요.
+Road type (sets the lanes, widths and footways)	도로 유형(차선, 폭, 보도를 정함)
+Lanes in	진입 차선
+Search road types	도로 유형 검색
+Words of the road type's name or folder	도로 유형 이름이나 폴더의 단어
+No road type loaded so far fits: wait a moment, search, or make one	아직 맞는 도로 유형이 로드되지 않았습니다: 잠시 기다리거나, 검색하거나, 새로 만드세요
+Make a road type…	도로 유형 만들기…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	도로 유형 창을 엽니다. 원하는 차선과 폭의 도로를 만들면 이 목록에 나타납니다
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	만들었습니다: 한 단계, Ctrl+Z로 되돌립니다. 여기서 바꾸고 다시 적용하거나 이 창을 닫으세요.
+Complex junction built	복합 교차로를 만들었습니다
+No road ends there: a new crossing of four arms to begin with	그곳에 도로 끝이 없습니다: 우선 접속부 네 개의 새 교차로로 시작합니다
+A road runs past there: it is cut in two, two arms. Add the others	그곳을 도로가 지나갑니다: 둘로 잘려 접속부 두 개가 됩니다. 나머지를 추가하세요
+road ends found: each is an arm	개의 도로 끝을 찾음: 각각 접속부가 됩니다
+Show only road types with so many lanes	이 차선 수의 도로 유형만 표시
+Change in the junction creator…	교차로 편집기에서 변경…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	이 교차로를 복합 교차로 편집기에서 엽니다: 접속부, 모서리, 횡단보도, 도로 유형
+Make it a complex junction…	복합 교차로로 만들기…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	이 자동 교차로의 도로로 복합 교차로 편집기를 엽니다: 직접 정하는 모서리, 횡단보도, 노면표시

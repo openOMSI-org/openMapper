@@ -3541,3 +3541,88 @@ Branch created; now on	Галіна створана; цяпер на
 Branch created:	Галіна створана:
 New branch from here	Новая галіна адсюль
 A new branch that starts from this version	Новая галіна, што пачынаецца з гэтай версіі
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Два суседнія ўезды амаль паралельныя: іх бардзюры злучаны прама
+A junction needs at least two arms	Скрыжаванню патрэбныя хаця б два ўезды
+Two arms are too close together: spread them out	Два ўезды занадта блізка: развядзіце іх
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Контур праезнай часткі перасякае сам сябе: паменшыце радыусы кутоў або падоўжыце ўезды
+A road is too short to reach its arm: make the arm longer or the corner smaller	Дарога занадта кароткая, каб дайсці да свайго ўезда: падоўжыце ўезд або паменшыце кут
+the junction's shape does not close	форма скрыжавання не замыкаецца
+Open a map first	Спачатку адкрыйце карту
+Every arm needs a road type	Кожнаму ўезду патрэбны тып дарогі
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Скрыжаванне па мерцы там, дзе сыходзяцца дарогі: уезды, скругленыя вуглы, зебры і стоп-лініі, усе палосы злучаныя
+1. Where	1. Дзе
+Click the place in the view… (Esc: stop)	Пстрыкніце месца ў акне выгляду… (Esc: адмена)
+Pick another place	Выбраць іншае месца
+Click the place on the map	Указаць месца на карце
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Пстрыкніце там, дзе сыходзяцца дарогі. Канцы дарог побач стануць уездамі скрыжавання, дарога, што ідзе міма, будзе разрэзана напалам, а скрыжаванне openMapper на гэтым месцы будзе заменена (зробленае тут адкрыецца для праўкі)
+At the middle of the view	У цэнтры выгляду
+Start at the point the view looks at, from the roads there	Пачаць у пункце, на які глядзіць выгляд, ад дарог там
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Укажыце месца, дзе будзе скрыжаванне. Дарогі там знойдуцца самі; потым наладзьце кожны ўезд і пабудуйце яго.
+joined to roads on the map	далучаны да дарог карты
+with a new road	з новай дарогай
+Takes the place of the junction that is there now	Заменіць скрыжаванне, якое там цяпер
+2. Arms	2. Уезды
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Кожная дарога, што выходзіць са скрыжавання. Выберыце ўезд, каб наладзіць яго; у акне выгляду ён пазначаны аранжавым
+no road type	няма тыпу дарогі
+· road on the map	· дарога на карце
+· new road	· новая дарога
+Pick this arm to set it	Выбраць гэты ўезд для налады
+Add an arm	Дадаць уезд
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Новы ўезд пасярэдзіне самага шырокага прамежку, з новай дарогай тыпу суседа
+Spread the new arms evenly	Развесці новыя ўезды раўнамерна
+The arms with a new road spread evenly over the room the roads on the map leave	Уезды з новай дарогай раўнамерна размяркоўваюцца па месцы, якое пакідаюць дарогі карты
+3. The whole junction	3. Усё скрыжаванне
+How wide the zebra crossings are along the road	Шырыня пешаходных пераходаў уздоўж дарогі
+All on	Усе
+A zebra crossing on every arm	Пешаходны пераход на кожным уездзе
+All off	Ніводнага
+No zebra crossings	Без пешаходных пераходаў
+Every corner	Усе вуглы
+Set the kerb's radius of every corner at once	Задаць радыус бардзюра адразу для ўсіх кутоў
+Take back the last change made in the creator	Адрабіць апошнюю змену ў рэдактары скрыжавання
+Do again what was taken back	Паўтарыць адробленае
+4. Build	4. Пабудаваць
+Apply the changes	Ужыць змены
+Build the junction	Пабудаваць скрыжаванне
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Ставіць скрыжаванне на карту адным аб'ектам з палосамі і тратуарамі: дарогі карты абразаюцца або падаўжаюцца да ўездаў, уезды без дарогі атрымліваюць дарогу 20 м, грунт падганяецца. Адзін крок: Ctrl+Z адрабляе
+Put right what is marked red first (every arm needs a road type)	Спачатку выпраўце пазначанае чырвоным (кожнаму ўезду патрэбны тып дарогі)
+Discard	Адкінуць
+Forget this junction without building it (the map stays as it is)	Адкінуць гэтае скрыжаванне, не будуючы яго (карта не мяняецца)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	У акне выгляду: жоўтыя лініі: палосы руху, блакітныя: тратуары, кропкі: канцы ўездаў.
+This arm goes; a road of the map it joined stays as it is	Гэты ўезд прыбіраецца; дарога карты, да якой ён далучаны, застаецца як ёсць
+The way the arm leaves the junction, in degrees clockwise from north	Напрамак, у якім уезд выходзіць са скрыжавання, у градусах па гадзіннікавай стрэлцы ад поўначы
+Turning an arm joined to a road bends the road's end onto it with a short piece	Паварот уезда, далучанага да дарогі, загінае канец дарогі на яго кароткім участкам
+Drag or type the direction	Перацягніце або ўвядзіце напрамак
+Turn it 15° anticlockwise	Павярнуць на 15° супраць гадзіннікавай стрэлкі
+Turn it 15° clockwise	Павярнуць на 15° па гадзіннікавай стрэлцы
+Corner to arm	Кут да ўезда
+The kerb's radius round the corner between this arm and the next one clockwise	Радыус бардзюра на куце паміж гэтым уездам і наступным па гадзіннікавай стрэлцы
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Больш: шырэйшы і плаўнейшы паварот, даўжэйшыя ўезды; 0: востры кут
+From the junction's centre to the arm's end, where its road joins	Ад цэнтра скрыжавання да канца ўезда, дзе далучаецца яго дарога
+Shortest	Найкарацейшая
+As short as its corners, crossing and stop line allow	Настолькі кароткі, наколькі дазваляюць вуглы, пераход і стоп-лінія
+It is never shorter than its corners and markings need	Ніколі не карацейшы, чым трэба вуглам і разметцы
+Markings	Разметка
+Zebra crossing	Зебра
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Пешаходны пераход праз гэты ўезд, з пешаходнай дарожкай, што злучае тратуары кутоў
+A stop line across the lanes coming in	Стоп-лінія папярок уваходных палос
+footways	тратуары
+kerb	бардзюр
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Далучаны да дарогі карты: палосы і шырыні бяруцца ў яе, каб супадаць. Іншы тып дарогі: пабудуйце скрыжаванне, потым змяніце тып дарогі.
+Road type (sets the lanes, widths and footways)	Тып дарогі (задае палосы, шырыні і тратуары)
+Lanes in	Палос на ўваходзе
+Search road types	Пошук тыпаў дарог
+Words of the road type's name or folder	Словы з назвы або папкі тыпу дарогі
+No road type loaded so far fits: wait a moment, search, or make one	Пакуль ніводзін загружаны тып дарогі не падыходзіць: пачакайце, пашукайце або стварыце свой
+Make a road type…	Стварыць тып дарогі…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Адкрывае акно тыпаў дарог, дзе робіцца дарога з любымі палосамі і шырынямі; потым яна з'явіцца ў гэтым спісе
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Пабудавана: адзін крок, Ctrl+Z адрабляе. Мяняйце тут і ўжывайце зноў або закрыйце акно.
+Complex junction built	Складанае скрыжаванне пабудавана
+No road ends there: a new crossing of four arms to begin with	Там няма канцоў дарог: для пачатку новае скрыжаванне з чатырох уездаў
+A road runs past there: it is cut in two, two arms. Add the others	Там праходзіць дарога: яна разразаецца напалам, гэта два ўезды. Дадайце астатнія
+road ends found: each is an arm	канцоў дарог знойдзена: кожны стаў уездам
+Show only road types with so many lanes	Паказваць толькі тыпы дарог з такой колькасцю палос
+Change in the junction creator…	Змяніць у рэдактары скрыжаванняў…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Адкрывае гэтае скрыжаванне ў рэдактары складаных скрыжаванняў: уезды, вуглы, пераходы і тыпы дарог
+Make it a complex junction…	Зрабіць складаным скрыжаваннем…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Адкрывае рэдактар складаных скрыжаванняў на дарогах гэтага аўтаматычнага скрыжавання: свае вуглы, пераходы і разметка

@@ -3541,3 +3541,88 @@ Branch created; now on	Ág létrehozva; most ezen:
 Branch created:	Ág létrehozva:
 New branch from here	Új ág innen
 A new branch that starts from this version	Új ág, amely ebből a verzióból indul
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Két szomszédos ág majdnem párhuzamos: szegélyeik egyenesen kapcsolódnak
+A junction needs at least two arms	Egy csomópontnak legalább két ág kell
+Two arms are too close together: spread them out	Két ág túl közel van egymáshoz: told szét őket
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Az úttest körvonala önmagát metszi: kisebbítsd a sarkokat vagy hosszabbítsd az ágakat
+A road is too short to reach its arm: make the arm longer or the corner smaller	Egy út túl rövid ahhoz, hogy elérje az ágát: hosszabbítsd az ágat vagy kisebbítsd a sarkot
+the junction's shape does not close	a csomópont alakja nem zárul
+Open a map first	Előbb nyiss meg egy térképet
+Every arm needs a road type	Minden ágnak úttípus kell
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Méretre szabott csomópont ott, ahol utak találkoznak: ágak, lekerekített sarkok, gyalogátkelők és megállóvonalak, minden sáv összekötve
+1. Where	1. Hol
+Click the place in the view… (Esc: stop)	Kattints a helyre a nézetben… (Esc: leállítás)
+Pick another place	Másik hely választása
+Click the place on the map	Hely kijelölése a térképen
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Kattints oda, ahol az utak találkoznak. A közeli útvégek a csomópont ágai lesznek, a mellette elhaladó út kettéválik, az ott lévő openMapper csomópontot pedig átveszi (az itt készült szerkesztésre nyílik meg)
+At the middle of the view	A nézet közepén
+Start at the point the view looks at, from the roads there	Kezdés abban a pontban, ahová a nézet néz, az ott lévő utakból
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Válaszd ki a csomópont helyét. Az utak ott megtalálhatók; aztán állítsd be az ágakat, és építsd meg.
+joined to roads on the map	a térkép útjaihoz kapcsolva
+with a new road	új úttal
+Takes the place of the junction that is there now	Az ott lévő csomópont helyére kerül
+2. Arms	2. Ágak
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Minden út, amely kifut a csomópontból. Válassz egyet a beállításához; a nézetben narancssárga jelöli
+no road type	nincs úttípus
+· road on the map	· út a térképen
+· new road	· új út
+Pick this arm to set it	Ág kiválasztása beállításhoz
+Add an arm	Ág hozzáadása
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Új ág a legszélesebb rés felénél, a szomszédja típusú új úttal
+Spread the new arms evenly	Új ágak egyenletes elosztása
+The arms with a new road spread evenly over the room the roads on the map leave	Az új úttal rendelkező ágak egyenletesen oszlanak el a térkép útjai által hagyott helyen
+3. The whole junction	3. Az egész csomópont
+How wide the zebra crossings are along the road	Milyen szélesek a gyalogátkelők az út mentén
+All on	Mind be
+A zebra crossing on every arm	Gyalogátkelő minden ágon
+All off	Mind ki
+No zebra crossings	Nincs gyalogátkelő
+Every corner	Minden sarok
+Set the kerb's radius of every corner at once	Minden sarok szegélysugarának beállítása egyszerre
+Take back the last change made in the creator	Az utolsó módosítás visszavonása a csomópont-szerkesztőben
+Do again what was taken back	A visszavont újra
+4. Build	4. Építés
+Apply the changes	Módosítások alkalmazása
+Build the junction	Csomópont építése
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Egyetlen objektumként, sávokkal és járdákkal teszi a térképre a csomópontot: a térkép útjai az ágakig rövidülnek vagy hosszabbodnak, az út nélküli ágak 20 m-es utat kapnak, a terep hozzáigazodik. Egy lépés: a Ctrl+Z visszavonja
+Put right what is marked red first (every arm needs a road type)	Előbb javítsd ki a pirossal jelöltet (minden ágnak úttípus kell)
+Discard	Elvetés
+Forget this junction without building it (the map stays as it is)	A csomópont elvetése megépítés nélkül (a térkép nem változik)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	A nézetben: a sárga vonalak a forgalmi sávok, a kékek a járdák, a pontok az ágak végei.
+This arm goes; a road of the map it joined stays as it is	Ez az ág megszűnik; a térkép útja, amelyhez kapcsolódott, változatlan marad
+The way the arm leaves the junction, in degrees clockwise from north	Az irány, amerre az ág kilép a csomópontból, fokban, északtól az óramutató járásával
+Turning an arm joined to a road bends the road's end onto it with a short piece	Egy úthoz kapcsolt ág elforgatása rövid szakasszal hozzá hajlítja az út végét
+Drag or type the direction	Húzd vagy írd be az irányt
+Turn it 15° anticlockwise	Forgatás 15°-kal az óramutatóval ellentétesen
+Turn it 15° clockwise	Forgatás 15°-kal az óramutató járásával
+Corner to arm	Sarok az ághoz
+The kerb's radius round the corner between this arm and the next one clockwise	A szegély sugara a sarokban ezen ág és a következő ág között, az óramutató járásával
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Nagyobb: szélesebb, simább kanyar és hosszabb ágak; 0: éles sarok
+From the junction's centre to the arm's end, where its road joins	A csomópont közepétől az ág végéig, ahol az útja csatlakozik
+Shortest	Legrövidebb
+As short as its corners, crossing and stop line allow	Olyan rövid, amennyire a sarkai, az átkelő és a megállóvonal engedik
+It is never shorter than its corners and markings need	Sosem rövidebb, mint amennyit a sarkai és a jelek igényelnek
+Markings	Útburkolati jelek
+Zebra crossing	Gyalogátkelő
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Gyalogátkelő ezen az ágon át, rajta járdával, amely összeköti a sarkok járdáit
+A stop line across the lanes coming in	Megállóvonal keresztben a bejövő sávokon
+footways	járdák
+kerb	szegély
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	A térkép útjához kapcsolva: sávjai és szélességei azé az úté, hogy illeszkedjenek. Más úttípus: építsd meg a csomópontot, majd módosítsd az út típusát.
+Road type (sets the lanes, widths and footways)	Úttípus (megadja a sávokat, szélességeket és járdákat)
+Lanes in	Sávok be
+Search road types	Úttípusok keresése
+Words of the road type's name or folder	Szavak az úttípus nevéből vagy mappájából
+No road type loaded so far fits: wait a moment, search, or make one	Egyik eddig betöltött úttípus sem illik: várj egy kicsit, keress, vagy készíts egyet
+Make a road type…	Úttípus létrehozása…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Megnyitja az úttípusok ablakát, ahol bármilyen sávú és szélességű út készíthető; utána megjelenik ebben a listában
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Megépítve: egy lépés, a Ctrl+Z visszavonja. Módosítsd itt és alkalmazd újra, vagy zárd be ezt az ablakot.
+Complex junction built	Összetett csomópont megépítve
+No road ends there: a new crossing of four arms to begin with	Ott nincs útvég: kezdetnek egy új, négyágú csomópont
+A road runs past there: it is cut in two, two arms. Add the others	Ott elhalad egy út: kettéválik, ez két ág. Add hozzá a többit
+road ends found: each is an arm	útvég található: mindegyik egy ág
+Show only road types with so many lanes	Csak ennyi sávos úttípusok mutatása
+Change in the junction creator…	Módosítás a csomópont-szerkesztőben…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Megnyitja ezt a csomópontot az összetett csomópont szerkesztőjében: ágak, sarkok, átkelők és úttípusok
+Make it a complex junction…	Összetett csomóponttá alakítás…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Megnyitja az összetett csomópont szerkesztőjét ennek az automatikus csomópontnak az útjain: saját sarkok, átkelők és jelek

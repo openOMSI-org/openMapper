@@ -3541,3 +3541,88 @@ Branch created; now on	สร้างสาขาแล้ว ตอนนี�
 Branch created:	สร้างสาขาแล้ว:
 New branch from here	สาขาใหม่จากตรงนี้
 A new branch that starts from this version	สาขาใหม่ที่เริ่มจากเวอร์ชันนี้
+Two neighbouring arms are almost parallel: their kerbs are joined straight	แขนสองแขนที่อยู่ติดกันเกือบขนานกัน: ขอบทางจะต่อกันเป็นเส้นตรง
+A junction needs at least two arms	ทางแยกต้องมีแขนอย่างน้อยสองแขน
+Two arms are too close together: spread them out	แขนสองแขนอยู่ใกล้กันเกินไป: กระจายให้ห่างกัน
+The roadway's outline crosses itself: make the corners smaller or the arms longer	เส้นขอบผิวถนนตัดกันเอง: ลดขนาดมุมหรือทำให้แขนยาวขึ้น
+A road is too short to reach its arm: make the arm longer or the corner smaller	ถนนสั้นเกินไปจนไปไม่ถึงแขนของมัน: ทำให้แขนยาวขึ้นหรือลดขนาดมุม
+the junction's shape does not close	รูปร่างทางแยกไม่ปิด
+Open a map first	เปิดแผนที่ก่อน
+Every arm needs a road type	ทุกแขนต้องมีชนิดถนน
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	ทางแยกที่สร้างให้พอดีกับจุดที่ถนนมาบรรจบ: แขน มุมโค้งมน ทางม้าลาย และเส้นหยุด โดยทุกเลนเชื่อมกัน
+1. Where	1. ตำแหน่ง
+Click the place in the view… (Esc: stop)	คลิกตำแหน่งในมุมมอง… (Esc: หยุด)
+Pick another place	เลือกตำแหน่งอื่น
+Click the place on the map	คลิกตำแหน่งบนแผนที่
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	คลิกตรงที่ถนนมาบรรจบกัน ปลายถนนที่อยู่ใกล้จะกลายเป็นแขนของทางแยก ถนนที่ผ่านตรงนั้นจะถูกตัดเป็นสองส่วน และทางแยก openMapper ที่อยู่ตรงนั้นจะถูกรับมาแทน (ทางแยกที่สร้างที่นี่จะเปิดขึ้นเพื่อแก้ไข)
+At the middle of the view	ที่กึ่งกลางมุมมอง
+Start at the point the view looks at, from the roads there	เริ่มที่จุดที่มุมมองมองอยู่ จากถนนตรงนั้น
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	เลือกตำแหน่งที่จะวางทางแยก ระบบจะหาถนนตรงนั้นเอง จากนั้นตั้งค่าแต่ละแขนแล้วสร้าง
+joined to roads on the map	เชื่อมกับถนนบนแผนที่
+with a new road	พร้อมถนนใหม่
+Takes the place of the junction that is there now	แทนที่ทางแยกที่อยู่ตรงนั้นตอนนี้
+2. Arms	2. แขน
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	ถนนแต่ละสายที่ออกจากทางแยก เลือกแขนหนึ่งเพื่อตั้งค่า แขนนั้นจะเป็นสีส้มในมุมมอง
+no road type	ไม่มีชนิดถนน
+· road on the map	· ถนนบนแผนที่
+· new road	· ถนนใหม่
+Pick this arm to set it	เลือกแขนนี้เพื่อตั้งค่า
+Add an arm	เพิ่มแขน
+A new arm halfway round the widest gap, with a new road of its neighbour's type	แขนใหม่ตรงกลางช่องว่างที่กว้างที่สุด พร้อมถนนใหม่ชนิดเดียวกับแขนข้างเคียง
+Spread the new arms evenly	กระจายแขนใหม่ให้เท่ากัน
+The arms with a new road spread evenly over the room the roads on the map leave	แขนที่มีถนนใหม่จะกระจายเท่าๆ กันในพื้นที่ที่ถนนบนแผนที่เหลือไว้
+3. The whole junction	3. ทั้งทางแยก
+How wide the zebra crossings are along the road	ความกว้างของทางม้าลายตามแนวถนน
+All on	เปิดทั้งหมด
+A zebra crossing on every arm	ทางม้าลายบนทุกแขน
+All off	ปิดทั้งหมด
+No zebra crossings	ไม่มีทางม้าลาย
+Every corner	ทุกมุม
+Set the kerb's radius of every corner at once	ตั้งรัศมีขอบทางของทุกมุมพร้อมกัน
+Take back the last change made in the creator	เลิกทำการเปลี่ยนแปลงล่าสุดในตัวสร้าง
+Do again what was taken back	ทำซ้ำสิ่งที่เลิกทำไป
+4. Build	4. สร้าง
+Apply the changes	ใช้การเปลี่ยนแปลง
+Build the junction	สร้างทางแยก
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	วางทางแยกบนแผนที่เป็นวัตถุเดียวพร้อมเลนและทางเท้า: ถนนบนแผนที่จะถูกตัดสั้นหรือต่อยาวไปถึงแขน แขนที่ไม่มีถนนจะได้ถนนยาว 20 m ไว้ต่อ และพื้นดินจะถูกปรับให้เข้ากับทางแยก เป็นขั้นเดียว: Ctrl+Z เลิกทำได้
+Put right what is marked red first (every arm needs a road type)	แก้ส่วนที่ทำเครื่องหมายสีแดงก่อน (ทุกแขนต้องมีชนิดถนน)
+Discard	ละทิ้ง
+Forget this junction without building it (the map stays as it is)	ละทิ้งทางแยกนี้โดยไม่สร้าง (แผนที่คงเดิม)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	ในมุมมอง: เส้นสีเหลืองคือเลนจราจร เส้นสีฟ้าคือทางเท้า จุดคือปลายแขน
+This arm goes; a road of the map it joined stays as it is	แขนนี้จะถูกลบ ถนนบนแผนที่ที่เชื่อมอยู่ยังคงเดิม
+The way the arm leaves the junction, in degrees clockwise from north	ทิศที่แขนออกจากทางแยก เป็นองศาตามเข็มนาฬิกาจากทิศเหนือ
+Turning an arm joined to a road bends the road's end onto it with a short piece	การหมุนแขนที่เชื่อมกับถนนจะดัดปลายถนนเข้าหาแขนด้วยช่วงสั้นๆ
+Drag or type the direction	ลากหรือพิมพ์ทิศทาง
+Turn it 15° anticlockwise	หมุน 15° ทวนเข็มนาฬิกา
+Turn it 15° clockwise	หมุน 15° ตามเข็มนาฬิกา
+Corner to arm	มุมถึงแขน
+The kerb's radius round the corner between this arm and the next one clockwise	รัศมีขอบทางที่มุมระหว่างแขนนี้กับแขนถัดไปตามเข็มนาฬิกา
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	มากขึ้น: เลี้ยวกว้างและนุ่มนวลขึ้น แขนยาวขึ้น; 0: มุมแหลม
+From the junction's centre to the arm's end, where its road joins	จากกึ่งกลางทางแยกถึงปลายแขน ที่ถนนของแขนเชื่อมต่อ
+Shortest	สั้นที่สุด
+As short as its corners, crossing and stop line allow	สั้นเท่าที่มุม ทางม้าลาย และเส้นหยุดจะยอมให้
+It is never shorter than its corners and markings need	จะไม่สั้นกว่าที่มุมและเส้นจราจรต้องการ
+Markings	เส้นจราจร
+Zebra crossing	ทางม้าลาย
+A zebra crossing over this arm, with a footway over it joining the corners' footways	ทางม้าลายข้ามแขนนี้ พร้อมทางเท้าที่เชื่อมทางเท้าของมุมทั้งสอง
+A stop line across the lanes coming in	เส้นหยุดขวางเลนขาเข้า
+footways	ทางเท้า
+kerb	ขอบทาง
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	เชื่อมกับถนนบนแผนที่: เลนและความกว้างเป็นของถนนนั้น จึงตรงกัน หากต้องการชนิดถนนอื่น: สร้างทางแยกก่อน แล้วเปลี่ยนชนิดของถนน
+Road type (sets the lanes, widths and footways)	ชนิดถนน (กำหนดเลน ความกว้าง และทางเท้า)
+Lanes in	เลนเข้า
+Search road types	ค้นหาชนิดถนน
+Words of the road type's name or folder	คำในชื่อหรือโฟลเดอร์ของชนิดถนน
+No road type loaded so far fits: wait a moment, search, or make one	ยังไม่มีชนิดถนนที่โหลดแล้วที่เหมาะ: รอสักครู่ ค้นหา หรือสร้างขึ้นเอง
+Make a road type…	สร้างชนิดถนน…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	เปิดหน้าต่างชนิดถนน ซึ่งสร้างถนนที่มีเลนและความกว้างใดก็ได้ จากนั้นจะปรากฏในรายการนี้
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	สร้างแล้ว: เป็นขั้นเดียว Ctrl+Z เลิกทำได้ เปลี่ยนที่นี่แล้วใช้อีกครั้ง หรือปิดหน้าต่างนี้
+Complex junction built	สร้างทางแยกซับซ้อนแล้ว
+No road ends there: a new crossing of four arms to begin with	ตรงนั้นไม่มีปลายถนน: เริ่มด้วยทางแยกใหม่สี่แขน
+A road runs past there: it is cut in two, two arms. Add the others	มีถนนผ่านตรงนั้น: จะถูกตัดเป็นสองส่วน เป็นสองแขน เพิ่มแขนที่เหลือ
+road ends found: each is an arm	จุดปลายถนนที่พบ: แต่ละจุดเป็นหนึ่งแขน
+Show only road types with so many lanes	แสดงเฉพาะชนิดถนนที่มีจำนวนเลนเท่านี้
+Change in the junction creator…	แก้ไขในตัวสร้างทางแยก…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	เปิดทางแยกนี้ในตัวสร้างทางแยกซับซ้อน: แขน มุม ทางม้าลาย และชนิดถนน
+Make it a complex junction…	ทำเป็นทางแยกซับซ้อน…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	เปิดตัวสร้างทางแยกซับซ้อนบนถนนของทางแยกอัตโนมัตินี้: มุม ทางม้าลาย และเส้นจราจรของคุณเอง

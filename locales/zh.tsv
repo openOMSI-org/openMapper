@@ -3537,3 +3537,88 @@ Branch created; now on	分支已创建；现在位于
 Branch created:	分支已创建：
 New branch from here	从这里新建分支
 A new branch that starts from this version	从此版本开始的新分支
+Two neighbouring arms are almost parallel: their kerbs are joined straight	两个相邻入口几乎平行：其路缘以直线相连
+A junction needs at least two arms	路口至少需要两个入口
+Two arms are too close together: spread them out	两个入口离得太近：请把它们分开
+The roadway's outline crosses itself: make the corners smaller or the arms longer	路面轮廓自相交：请减小拐角或加长入口
+A road is too short to reach its arm: make the arm longer or the corner smaller	道路太短，无法到达其入口：请加长入口或减小拐角
+the junction's shape does not close	路口形状无法闭合
+Open a map first	请先打开地图
+Every arm needs a road type	每个入口都需要道路类型
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	在道路交汇处量身定制的路口：入口、圆角、斑马线和停止线，所有车道都相连
+1. Where	1. 位置
+Click the place in the view… (Esc: stop)	在视图中点击位置…（Esc：停止）
+Pick another place	另选位置
+Click the place on the map	在地图上点击位置
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	点击道路交汇处。附近的道路端点成为路口的入口，从旁经过的道路被一分为二，那里的 openMapper 路口将被接管（在此创建的路口会打开以供修改）
+At the middle of the view	在视图中心
+Start at the point the view looks at, from the roads there	从视图所对的点开始，使用那里的道路
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	选择路口所在的位置。那里的道路会被自动找到；然后设置每个入口并建造。
+joined to roads on the map	连接到地图上的道路
+with a new road	带新道路
+Takes the place of the junction that is there now	替换目前在那里的路口
+2. Arms	2. 入口
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	从路口延伸出去的每条道路。选择一个进行设置；它在视图中标为橙色
+no road type	无道路类型
+· road on the map	· 地图上的道路
+· new road	· 新道路
+Pick this arm to set it	选择此入口进行设置
+Add an arm	添加入口
+A new arm halfway round the widest gap, with a new road of its neighbour's type	在最宽空隙的中间新建一个入口，并带一条与相邻入口同类型的新道路
+Spread the new arms evenly	均匀分布新入口
+The arms with a new road spread evenly over the room the roads on the map leave	把带新道路的入口均匀分布在地图道路留出的空间中
+3. The whole junction	3. 整个路口
+How wide the zebra crossings are along the road	斑马线沿道路方向的宽度
+All on	全部开启
+A zebra crossing on every arm	每个入口都有斑马线
+All off	全部关闭
+No zebra crossings	无斑马线
+Every corner	所有拐角
+Set the kerb's radius of every corner at once	一次设置所有拐角的路缘半径
+Take back the last change made in the creator	撤销在创建器中的最后一次更改
+Do again what was taken back	重做已撤销的操作
+4. Build	4. 建造
+Apply the changes	应用更改
+Build the junction	建造路口
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	将路口作为一个带车道和人行道的物体放到地图上：地图上的道路被截短或延长到其入口，没有道路的入口会获得一段 20 m 的道路以便接续，地面会贴合路口。只算一步：Ctrl+Z 可撤销
+Put right what is marked red first (every arm needs a road type)	请先修正标红的部分（每个入口都需要道路类型）
+Discard	放弃
+Forget this junction without building it (the map stays as it is)	不建造，放弃此路口（地图保持不变）
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	视图中：黄线为车道，蓝线为人行道，圆点为入口端点。
+This arm goes; a road of the map it joined stays as it is	此入口将被删除；它所连接的地图道路保持不变
+The way the arm leaves the junction, in degrees clockwise from north	入口离开路口的方向，以正北起顺时针的度数表示
+Turning an arm joined to a road bends the road's end onto it with a short piece	旋转连接到道路的入口时，道路末端会用一小段弯过来接上
+Drag or type the direction	拖动或输入方向
+Turn it 15° anticlockwise	逆时针旋转 15°
+Turn it 15° clockwise	顺时针旋转 15°
+Corner to arm	拐角至入口
+The kerb's radius round the corner between this arm and the next one clockwise	此入口与顺时针下一个入口之间拐角的路缘半径
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	越大：转弯越宽越平顺，入口越长；0：尖角
+From the junction's centre to the arm's end, where its road joins	从路口中心到入口末端（其道路连接处）
+Shortest	最短
+As short as its corners, crossing and stop line allow	在拐角、斑马线和停止线允许的范围内尽量短
+It is never shorter than its corners and markings need	绝不会短于拐角和标线所需的长度
+Markings	标线
+Zebra crossing	斑马线
+A zebra crossing over this arm, with a footway over it joining the corners' footways	横跨此入口的斑马线，带一条连接各拐角人行道的人行道
+A stop line across the lanes coming in	横跨驶入车道的停止线
+footways	人行道
+kerb	路缘
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	已连接到地图上的道路：车道和宽度取自该道路，以便对齐。要换道路类型：先建造路口，再更改道路的类型。
+Road type (sets the lanes, widths and footways)	道路类型（决定车道、宽度和人行道）
+Lanes in	驶入车道
+Search road types	搜索道路类型
+Words of the road type's name or folder	道路类型名称或文件夹中的词
+No road type loaded so far fits: wait a moment, search, or make one	目前已加载的道路类型都不合适：请稍候、搜索或新建一个
+Make a road type…	新建道路类型…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	打开道路类型窗口，可在其中制作任意车道和宽度的道路；之后它会出现在此列表中
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	已建造：只算一步，Ctrl+Z 可撤销。可在此修改后再次应用，或关闭此窗口。
+Complex junction built	复杂交叉口已建造
+No road ends there: a new crossing of four arms to begin with	那里没有道路端点：先从一个四入口的新路口开始
+A road runs past there: it is cut in two, two arms. Add the others	那里有道路经过：它被一分为二，成为两个入口。请添加其他入口
+road ends found: each is an arm	个道路端点已找到：每个都成为一个入口
+Show only road types with so many lanes	仅显示具有此车道数的道路类型
+Change in the junction creator…	在路口创建器中修改…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	在复杂交叉口创建器中打开此路口：入口、拐角、斑马线和道路类型
+Make it a complex junction…	改为复杂交叉口…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	在此自动路口的道路上打开复杂交叉口创建器：自定拐角、斑马线和标线

@@ -3541,3 +3541,88 @@ Branch created; now on	ブランチを作成しました。現在:
 Branch created:	ブランチを作成しました:
 New branch from here	ここから新しいブランチ
 A new branch that starts from this version	このバージョンから始まる新しいブランチ
+Two neighbouring arms are almost parallel: their kerbs are joined straight	隣り合う2本のアームがほぼ平行です：縁石は直線でつながります
+A junction needs at least two arms	交差点には少なくとも2本のアームが必要です
+Two arms are too close together: spread them out	2本のアームが近すぎます：間隔を広げてください
+The roadway's outline crosses itself: make the corners smaller or the arms longer	車道の輪郭が自己交差しています：角を小さくするかアームを長くしてください
+A road is too short to reach its arm: make the arm longer or the corner smaller	道路が短すぎてアームに届きません：アームを長くするか角を小さくしてください
+the junction's shape does not close	交差点の形状が閉じていません
+Open a map first	先にマップを開いてください
+Every arm needs a road type	各アームに道路タイプが必要です
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	道路が出会う場所に合わせて作る交差点：アーム、丸めた角、横断歩道、停止線を備え、すべての車線をつなぎます
+1. Where	1. 場所
+Click the place in the view… (Esc: stop)	ビューで場所をクリック…（Esc：中止）
+Pick another place	別の場所を選ぶ
+Click the place on the map	マップ上で場所をクリック
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	道路が出会う場所をクリックします。近くの道路端は交差点のアームになり、そこを通り抜ける道路は2つに分割され、そこにあるopenMapperの交差点は引き継がれます（ここで作ったものは編集用に開きます）
+At the middle of the view	ビューの中心で
+Start at the point the view looks at, from the roads there	ビューが見ている地点から、そこにある道路で始めます
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	交差点を置く場所を選んでください。そこにある道路は自動で見つかります。次に各アームを設定して作成します。
+joined to roads on the map	マップの道路に接続
+with a new road	新しい道路付き
+Takes the place of the junction that is there now	現在そこにある交差点と置き換えます
+2. Arms	2. アーム
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	交差点から延びる各道路です。選ぶと設定でき、ビューではオレンジで表示されます
+no road type	道路タイプなし
+· road on the map	· マップ上の道路
+· new road	· 新しい道路
+Pick this arm to set it	このアームを選んで設定
+Add an arm	アームを追加
+A new arm halfway round the widest gap, with a new road of its neighbour's type	最も広い隙間の中央に新しいアームを追加し、隣と同じタイプの新しい道路を付けます
+Spread the new arms evenly	新しいアームを均等に配置
+The arms with a new road spread evenly over the room the roads on the map leave	新しい道路付きのアームを、マップの道路が残す空間に均等に配置します
+3. The whole junction	3. 交差点全体
+How wide the zebra crossings are along the road	道路方向の横断歩道の幅
+All on	すべてオン
+A zebra crossing on every arm	すべてのアームに横断歩道
+All off	すべてオフ
+No zebra crossings	横断歩道なし
+Every corner	すべての角
+Set the kerb's radius of every corner at once	すべての角の縁石半径を一度に設定
+Take back the last change made in the creator	作成ツールでの最後の変更を元に戻す
+Do again what was taken back	元に戻した操作をやり直す
+4. Build	4. 作成
+Apply the changes	変更を適用
+Build the junction	交差点を作成
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	交差点を車線と歩道を含む1つのオブジェクトとしてマップに配置します：マップの道路はアームまで切り詰めるか延長され、道路のないアームには続きとなる20 mの道路が付き、地面は交差点に合わせられます。1ステップなので Ctrl+Z で元に戻せます
+Put right what is marked red first (every arm needs a road type)	先に赤く表示された箇所を直してください（各アームに道路タイプが必要です）
+Discard	破棄
+Forget this junction without building it (the map stays as it is)	この交差点を作成せずに破棄します（マップはそのまま）
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	ビューでは：黄色の線は車線、青い線は歩道、点はアームの端です。
+This arm goes; a road of the map it joined stays as it is	このアームは削除されます。接続していたマップの道路はそのまま残ります
+The way the arm leaves the junction, in degrees clockwise from north	アームが交差点から出ていく方向（北から時計回りの度数）
+Turning an arm joined to a road bends the road's end onto it with a short piece	道路に接続したアームを回すと、道路の端が短い区間で曲がってつながります
+Drag or type the direction	ドラッグまたは入力で方向を指定
+Turn it 15° anticlockwise	反時計回りに15°回転
+Turn it 15° clockwise	時計回りに15°回転
+Corner to arm	角：アーム
+The kerb's radius round the corner between this arm and the next one clockwise	このアームと時計回りで次のアームの間の角の縁石半径
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	大きく：より広く滑らかな曲がりで、アームが長くなります。0：鋭い角
+From the junction's centre to the arm's end, where its road joins	交差点の中心から、道路がつながるアームの端まで
+Shortest	最短
+As short as its corners, crossing and stop line allow	角、横断歩道、停止線が許す限り短く
+It is never shorter than its corners and markings need	角と道路標示に必要な長さより短くはなりません
+Markings	道路標示
+Zebra crossing	横断歩道
+A zebra crossing over this arm, with a footway over it joining the corners' footways	このアームを横切る横断歩道。角の歩道同士をつなぐ歩道付き
+A stop line across the lanes coming in	進入車線を横切る停止線
+footways	歩道
+kerb	縁石
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	マップの道路に接続：車線と幅はその道路のものなので揃います。別の道路タイプにするには、交差点を作成してから道路のタイプを変更してください。
+Road type (sets the lanes, widths and footways)	道路タイプ（車線、幅、歩道を決めます）
+Lanes in	流入車線
+Search road types	道路タイプを検索
+Words of the road type's name or folder	道路タイプの名前やフォルダーの単語
+No road type loaded so far fits: wait a moment, search, or make one	読み込み済みの道路タイプで合うものはまだありません：少し待つか、検索するか、作成してください
+Make a road type…	道路タイプを作成…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	道路タイプのウィンドウを開きます。任意の車線と幅の道路を作ると、この一覧に表示されます
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	作成しました：1ステップ、Ctrl+Z で元に戻せます。ここで変更して再度適用するか、このウィンドウを閉じてください。
+Complex junction built	複合交差点を作成しました
+No road ends there: a new crossing of four arms to begin with	そこに道路端はありません：まずは4本のアームの新しい交差点から
+A road runs past there: it is cut in two, two arms. Add the others	そこを道路が通っています：2つに分割され、2本のアームになります。残りを追加してください
+road ends found: each is an arm	個の道路端が見つかりました：それぞれがアームになります
+Show only road types with so many lanes	この車線数の道路タイプだけを表示
+Change in the junction creator…	交差点作成ツールで変更…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	この交差点を複合交差点作成ツールで開きます：アーム、角、横断歩道、道路タイプ
+Make it a complex junction…	複合交差点にする…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	この自動交差点の道路で複合交差点作成ツールを開きます：独自の角、横断歩道、道路標示

@@ -3541,3 +3541,88 @@ Branch created; now on	Gałąź utworzona; teraz na
 Branch created:	Gałąź utworzona:
 New branch from here	Nowa gałąź stąd
 A new branch that starts from this version	Nowa gałąź zaczynająca się od tej wersji
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Dwa sąsiednie wloty są prawie równoległe: ich krawężniki są łączone prosto
+A junction needs at least two arms	Skrzyżowanie potrzebuje co najmniej dwóch wlotów
+Two arms are too close together: spread them out	Dwa wloty są zbyt blisko siebie: rozsuń je
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Obrys jezdni przecina sam siebie: zmniejsz narożniki lub wydłuż wloty
+A road is too short to reach its arm: make the arm longer or the corner smaller	Droga jest za krótka, by sięgnąć swojego wlotu: wydłuż wlot lub zmniejsz narożnik
+the junction's shape does not close	kształt skrzyżowania się nie zamyka
+Open a map first	Najpierw otwórz mapę
+Every arm needs a road type	Każdy wlot potrzebuje typu drogi
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Skrzyżowanie na miarę tam, gdzie spotykają się drogi: wloty, zaokrąglone narożniki, przejścia dla pieszych i linie zatrzymania, wszystkie pasy połączone
+1. Where	1. Gdzie
+Click the place in the view… (Esc: stop)	Kliknij miejsce w widoku… (Esc: przerwij)
+Pick another place	Wybierz inne miejsce
+Click the place on the map	Kliknij miejsce na mapie
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Kliknij tam, gdzie spotykają się drogi. Pobliskie końce dróg staną się wlotami skrzyżowania, droga biegnąca obok zostanie przecięta na dwie, a skrzyżowanie openMapper w tym miejscu zostanie przejęte (zrobione tutaj otworzy się do zmiany)
+At the middle of the view	Na środku widoku
+Start at the point the view looks at, from the roads there	Zacznij w punkcie, na który patrzy widok, od tamtejszych dróg
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Wybierz miejsce na skrzyżowanie. Jego drogi zostaną tam znalezione; potem ustaw każdy wlot i zbuduj je.
+joined to roads on the map	połączone z drogami na mapie
+with a new road	z nową drogą
+Takes the place of the junction that is there now	Zastąpi skrzyżowanie, które jest tam teraz
+2. Arms	2. Wloty
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Każda droga wychodząca ze skrzyżowania. Wybierz wlot, aby go ustawić; w widoku jest zaznaczony na pomarańczowo
+no road type	brak typu drogi
+· road on the map	· droga na mapie
+· new road	· nowa droga
+Pick this arm to set it	Wybierz ten wlot, aby go ustawić
+Add an arm	Dodaj wlot
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Nowy wlot w połowie najszerszej przerwy, z nową drogą typu sąsiada
+Spread the new arms evenly	Rozłóż nowe wloty równomiernie
+The arms with a new road spread evenly over the room the roads on the map leave	Wloty z nową drogą rozkładają się równomiernie w miejscu, które zostawiają drogi na mapie
+3. The whole junction	3. Całe skrzyżowanie
+How wide the zebra crossings are along the road	Szerokość przejść dla pieszych wzdłuż drogi
+All on	Wszystkie
+A zebra crossing on every arm	Przejście dla pieszych na każdym wlocie
+All off	Żadne
+No zebra crossings	Bez przejść dla pieszych
+Every corner	Wszystkie narożniki
+Set the kerb's radius of every corner at once	Ustaw promień krawężnika wszystkich narożników naraz
+Take back the last change made in the creator	Cofnij ostatnią zmianę w edytorze skrzyżowań
+Do again what was taken back	Ponów cofnięte
+4. Build	4. Zbuduj
+Apply the changes	Zastosuj zmiany
+Build the junction	Zbuduj skrzyżowanie
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Umieszcza skrzyżowanie na mapie jako jeden obiekt z pasami i chodnikami: drogi na mapie są skracane lub przedłużane do jego wlotów, wloty bez drogi dostają drogę 20 m, teren zostaje dopasowany. Jeden krok: Ctrl+Z go cofa
+Put right what is marked red first (every arm needs a road type)	Najpierw popraw to, co zaznaczone na czerwono (każdy wlot potrzebuje typu drogi)
+Discard	Odrzuć
+Forget this junction without building it (the map stays as it is)	Porzuć to skrzyżowanie bez budowania (mapa się nie zmienia)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	W widoku: żółte linie to pasy ruchu, niebieskie to chodniki, kropki to końce wlotów.
+This arm goes; a road of the map it joined stays as it is	Ten wlot zostanie usunięty; droga na mapie, z którą był połączony, pozostaje bez zmian
+The way the arm leaves the junction, in degrees clockwise from north	Kierunek, w którym wlot wychodzi ze skrzyżowania, w stopniach zgodnie z ruchem wskazówek zegara od północy
+Turning an arm joined to a road bends the road's end onto it with a short piece	Obrót wlotu połączonego z drogą dogina do niego koniec drogi krótkim odcinkiem
+Drag or type the direction	Przeciągnij lub wpisz kierunek
+Turn it 15° anticlockwise	Obróć o 15° przeciwnie do ruchu wskazówek zegara
+Turn it 15° clockwise	Obróć o 15° zgodnie z ruchem wskazówek zegara
+Corner to arm	Narożnik do wlotu
+The kerb's radius round the corner between this arm and the next one clockwise	Promień krawężnika na narożniku między tym wlotem a następnym zgodnie z ruchem wskazówek zegara
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Większy: szerszy, łagodniejszy zakręt i dłuższe wloty; 0: ostry narożnik
+From the junction's centre to the arm's end, where its road joins	Od środka skrzyżowania do końca wlotu, gdzie dochodzi jego droga
+Shortest	Najkrótsza
+As short as its corners, crossing and stop line allow	Tak krótki, jak pozwalają narożniki, przejście i linia zatrzymania
+It is never shorter than its corners and markings need	Nigdy nie krótszy, niż potrzebują narożniki i oznakowanie
+Markings	Oznakowanie
+Zebra crossing	Przejście dla pieszych
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Przejście dla pieszych przez ten wlot, z chodnikiem łączącym chodniki narożników
+A stop line across the lanes coming in	Linia zatrzymania w poprzek wjeżdżających pasów
+footways	chodniki
+kerb	krawężnik
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Połączony z drogą na mapie: pasy i szerokości są wzięte z tej drogi, aby się zgadzały. Inny typ drogi: zbuduj skrzyżowanie, potem zmień typ drogi.
+Road type (sets the lanes, widths and footways)	Typ drogi (ustala pasy, szerokości i chodniki)
+Lanes in	Pasy: wejście
+Search road types	Szukaj typów dróg
+Words of the road type's name or folder	Słowa z nazwy lub folderu typu drogi
+No road type loaded so far fits: wait a moment, search, or make one	Żaden dotąd wczytany typ drogi nie pasuje: poczekaj chwilę, wyszukaj lub utwórz własny
+Make a road type…	Utwórz typ drogi…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Otwiera okno typów dróg, w którym powstaje droga o dowolnych pasach i szerokościach; potem pojawi się na tej liście
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Zbudowano: jeden krok, Ctrl+Z go cofa. Zmień tutaj i zastosuj ponownie albo zamknij to okno.
+Complex junction built	Zbudowano skrzyżowanie złożone
+No road ends there: a new crossing of four arms to begin with	Nie ma tam końców dróg: na początek nowe skrzyżowanie z czterema wlotami
+A road runs past there: it is cut in two, two arms. Add the others	Tam biegnie droga: zostaje przecięta na dwie, to dwa wloty. Dodaj pozostałe
+road ends found: each is an arm	końców dróg znaleziono: każdy jest wlotem
+Show only road types with so many lanes	Pokaż tylko typy dróg z taką liczbą pasów
+Change in the junction creator…	Zmień w edytorze skrzyżowań…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Otwiera to skrzyżowanie w edytorze skrzyżowań złożonych: wloty, narożniki, przejścia i typy dróg
+Make it a complex junction…	Zrób z niego skrzyżowanie złożone…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Otwiera edytor skrzyżowań złożonych na drogach tego automatycznego skrzyżowania: własne narożniki, przejścia i oznakowanie

@@ -3539,3 +3539,88 @@ Branch created; now on	Zweig angelegt; jetzt auf
 Branch created:	Zweig angelegt:
 New branch from here	Neuer Zweig von hier
 A new branch that starts from this version	Ein neuer Zweig, der bei dieser Version beginnt
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Zwei benachbarte Zufahrten sind fast parallel: ihre Bordsteine werden gerade verbunden
+A junction needs at least two arms	Eine Kreuzung braucht mindestens zwei Zufahrten
+Two arms are too close together: spread them out	Zwei Zufahrten liegen zu nah beieinander: weiter auseinanderlegen
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Der Umriss der Fahrbahn schneidet sich selbst: Ecken kleiner oder Zufahrten länger machen
+A road is too short to reach its arm: make the arm longer or the corner smaller	Eine Straße ist zu kurz, um ihre Zufahrt zu erreichen: Zufahrt länger oder Ecke kleiner machen
+the junction's shape does not close	die Form der Kreuzung schließt sich nicht
+Open a map first	Zuerst eine Karte öffnen
+Every arm needs a road type	Jede Zufahrt braucht einen Straßentyp
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Eine maßgeschneiderte Kreuzung, wo Straßen sich treffen: Zufahrten, abgerundete Ecken, Fußgängerüberwege und Haltelinien, alle Spuren verbunden
+1. Where	1. Wo
+Click the place in the view… (Esc: stop)	Den Ort in der Ansicht anklicken… (Esc: abbrechen)
+Pick another place	Anderen Ort wählen
+Click the place on the map	Ort auf der Karte anklicken
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Dort klicken, wo die Straßen sich treffen. Straßenenden in der Nähe werden zu Zufahrten der Kreuzung, eine durchlaufende Straße wird zweigeteilt, und eine openMapper-Kreuzung dort wird übernommen (eine hier erstellte öffnet sich zum Ändern)
+At the middle of the view	In der Mitte der Ansicht
+Start at the point the view looks at, from the roads there	Am Punkt beginnen, auf den die Ansicht blickt, mit den Straßen dort
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Den Ort für die Kreuzung wählen. Ihre Straßen werden dort gefunden; dann jede Zufahrt einstellen und bauen.
+joined to roads on the map	mit Straßen der Karte verbunden
+with a new road	mit neuer Straße
+Takes the place of the junction that is there now	Ersetzt die Kreuzung, die jetzt dort ist
+2. Arms	2. Zufahrten
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Jede Straße, die aus der Kreuzung führt. Eine wählen, um sie einzustellen; sie ist in der Ansicht orange markiert
+no road type	kein Straßentyp
+· road on the map	· Straße auf der Karte
+· new road	· neue Straße
+Pick this arm to set it	Diese Zufahrt zum Einstellen wählen
+Add an arm	Zufahrt hinzufügen
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Eine neue Zufahrt in der Mitte der breitesten Lücke, mit einer neuen Straße vom Typ der Nachbarin
+Spread the new arms evenly	Neue Zufahrten gleichmäßig verteilen
+The arms with a new road spread evenly over the room the roads on the map leave	Die Zufahrten mit neuer Straße werden gleichmäßig über den Platz verteilt, den die Straßen der Karte lassen
+3. The whole junction	3. Die ganze Kreuzung
+How wide the zebra crossings are along the road	Wie breit die Fußgängerüberwege entlang der Straße sind
+All on	Alle an
+A zebra crossing on every arm	Ein Fußgängerüberweg an jeder Zufahrt
+All off	Alle aus
+No zebra crossings	Keine Fußgängerüberwege
+Every corner	Alle Ecken
+Set the kerb's radius of every corner at once	Den Bordsteinradius aller Ecken auf einmal setzen
+Take back the last change made in the creator	Die letzte Änderung im Kreuzungseditor rückgängig machen
+Do again what was taken back	Das Rückgängiggemachte wiederholen
+4. Build	4. Bauen
+Apply the changes	Änderungen anwenden
+Build the junction	Kreuzung bauen
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Setzt die Kreuzung als ein Objekt mit Spuren und Gehwegen auf die Karte: die Straßen der Karte werden bis zu ihren Zufahrten gekürzt oder verlängert, Zufahrten ohne Straße bekommen eine 20 m lange Straße, das Gelände wird angepasst. Ein Schritt: Ctrl+Z macht ihn rückgängig
+Put right what is marked red first (every arm needs a road type)	Zuerst das rot Markierte beheben (jede Zufahrt braucht einen Straßentyp)
+Discard	Verwerfen
+Forget this junction without building it (the map stays as it is)	Diese Kreuzung verwerfen, ohne sie zu bauen (die Karte bleibt unverändert)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	In der Ansicht: gelbe Linien sind die Fahrspuren, blaue die Gehwege, die Punkte die Enden der Zufahrten.
+This arm goes; a road of the map it joined stays as it is	Diese Zufahrt wird entfernt; eine verbundene Straße der Karte bleibt, wie sie ist
+The way the arm leaves the junction, in degrees clockwise from north	Die Richtung, in der die Zufahrt die Kreuzung verlässt, in Grad im Uhrzeigersinn ab Norden
+Turning an arm joined to a road bends the road's end onto it with a short piece	Das Drehen einer mit einer Straße verbundenen Zufahrt biegt das Straßenende mit einem kurzen Stück zu ihr hin
+Drag or type the direction	Richtung ziehen oder eingeben
+Turn it 15° anticlockwise	15° gegen den Uhrzeigersinn drehen
+Turn it 15° clockwise	15° im Uhrzeigersinn drehen
+Corner to arm	Ecke zur Zufahrt
+The kerb's radius round the corner between this arm and the next one clockwise	Der Bordsteinradius der Ecke zwischen dieser Zufahrt und der nächsten im Uhrzeigersinn
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Größer: eine weitere, sanftere Kurve und längere Zufahrten; 0: eine scharfe Ecke
+From the junction's centre to the arm's end, where its road joins	Vom Mittelpunkt der Kreuzung bis zum Ende der Zufahrt, wo ihre Straße anschließt
+Shortest	Kürzeste
+As short as its corners, crossing and stop line allow	So kurz, wie Ecken, Überweg und Haltelinie es erlauben
+It is never shorter than its corners and markings need	Nie kürzer, als Ecken und Markierungen brauchen
+Markings	Markierungen
+Zebra crossing	Fußgängerüberweg
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Ein Fußgängerüberweg über diese Zufahrt, mit einem Gehweg darüber, der die Gehwege der Ecken verbindet
+A stop line across the lanes coming in	Eine Haltelinie quer über die einfahrenden Spuren
+footways	Gehwege
+kerb	Bordstein
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Mit der Straße der Karte verbunden: Spuren und Breiten stammen von dieser Straße, damit sie zusammenpassen. Ein anderer Straßentyp: die Kreuzung bauen, dann den Typ der Straße ändern.
+Road type (sets the lanes, widths and footways)	Straßentyp (legt Spuren, Breiten und Gehwege fest)
+Lanes in	Spuren ein
+Search road types	Straßentypen suchen
+Words of the road type's name or folder	Wörter aus Name oder Ordner des Straßentyps
+No road type loaded so far fits: wait a moment, search, or make one	Noch passt kein geladener Straßentyp: kurz warten, suchen oder einen erstellen
+Make a road type…	Straßentyp erstellen…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Öffnet das Fenster der Straßentypen, in dem eine Straße mit beliebigen Spuren und Breiten entsteht; sie erscheint dann in dieser Liste
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Gebaut: ein Schritt, Ctrl+Z macht ihn rückgängig. Hier ändern und erneut anwenden oder dieses Fenster schließen.
+Complex junction built	Komplexe Kreuzung gebaut
+No road ends there: a new crossing of four arms to begin with	Dort enden keine Straßen: zu Beginn eine neue Kreuzung mit vier Zufahrten
+A road runs past there: it is cut in two, two arms. Add the others	Dort verläuft eine Straße: sie wird zweigeteilt, zwei Zufahrten. Die anderen hinzufügen
+road ends found: each is an arm	Straßenenden gefunden: jedes ist eine Zufahrt
+Show only road types with so many lanes	Nur Straßentypen mit so vielen Spuren zeigen
+Change in the junction creator…	Im Kreuzungseditor ändern…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Öffnet diese Kreuzung im Editor für komplexe Kreuzungen: Zufahrten, Ecken, Überwege und Straßentypen
+Make it a complex junction…	Zur komplexen Kreuzung machen…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Öffnet den Editor für komplexe Kreuzungen auf den Straßen dieser automatischen Kreuzung: eigene Ecken, Überwege und Markierungen

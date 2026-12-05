@@ -3539,3 +3539,88 @@ Branch created; now on	Branche créée ; maintenant sur
 Branch created:	Branche créée :
 New branch from here	Nouvelle branche à partir d'ici
 A new branch that starts from this version	Une nouvelle branche qui part de cette version
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Deux branches voisines sont presque parallèles : leurs bordures sont reliées en ligne droite
+A junction needs at least two arms	Un carrefour doit avoir au moins deux branches
+Two arms are too close together: spread them out	Deux branches sont trop proches : écartez-les
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Le contour de la chaussée se croise lui-même : réduisez les rayons des angles ou allongez les branches
+A road is too short to reach its arm: make the arm longer or the corner smaller	Une route est trop courte pour atteindre sa branche : allongez la branche ou réduisez l'angle
+the junction's shape does not close	la forme du carrefour ne se ferme pas
+Open a map first	Ouvrez d'abord une carte
+Every arm needs a road type	Chaque branche a besoin d'un type de route
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Un carrefour sur mesure là où les routes se rejoignent : ses branches, ses angles arrondis, ses passages piétons et ses lignes d'arrêt, avec toutes les voies reliées
+1. Where	1. Où
+Click the place in the view… (Esc: stop)	Cliquez l'endroit dans la vue… (Esc : arrêter)
+Pick another place	Choisir un autre endroit
+Click the place on the map	Cliquer l'endroit sur la carte
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Cliquez là où les routes se rejoignent. Les extrémités de routes proches deviennent les branches du carrefour, une route qui passe à côté est coupée en deux, et un carrefour openMapper à cet endroit est remplacé (un carrefour créé ici s'ouvre pour être modifié)
+At the middle of the view	Au centre de la vue
+Start at the point the view looks at, from the roads there	Commencer au point que regarde la vue, à partir des routes qui s'y trouvent
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Choisissez l'endroit du carrefour. Ses routes y sont trouvées ; réglez ensuite chaque branche et construisez-le.
+joined to roads on the map	reliées aux routes de la carte
+with a new road	avec une nouvelle route
+Takes the place of the junction that is there now	Remplace le carrefour qui s'y trouve actuellement
+2. Arms	2. Branches
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Chaque route qui part du carrefour. Choisissez-en une pour la régler ; elle est marquée en orange dans la vue
+no road type	aucun type de route
+· road on the map	· route de la carte
+· new road	· nouvelle route
+Pick this arm to set it	Choisir cette branche pour la régler
+Add an arm	Ajouter une branche
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Une nouvelle branche au milieu du plus grand écart, avec une nouvelle route du type de sa voisine
+Spread the new arms evenly	Répartir les nouvelles branches régulièrement
+The arms with a new road spread evenly over the room the roads on the map leave	Les branches avec une nouvelle route se répartissent régulièrement dans l'espace que laissent les routes de la carte
+3. The whole junction	3. Le carrefour entier
+How wide the zebra crossings are along the road	Largeur des passages piétons le long de la route
+All on	Tous
+A zebra crossing on every arm	Un passage piéton sur chaque branche
+All off	Aucun
+No zebra crossings	Pas de passages piétons
+Every corner	Tous les angles
+Set the kerb's radius of every corner at once	Régler d'un coup le rayon de bordure de tous les angles
+Take back the last change made in the creator	Annuler la dernière modification faite dans le créateur
+Do again what was taken back	Refaire ce qui a été annulé
+4. Build	4. Construire
+Apply the changes	Appliquer les modifications
+Build the junction	Construire le carrefour
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Place le carrefour sur la carte comme un seul objet avec ses voies et ses trottoirs : les routes de la carte sont raccourcies ou prolongées jusqu'à ses branches, les branches sans route reçoivent une route de 20 m pour continuer, le terrain est ajusté. Une seule étape : Ctrl+Z l'annule
+Put right what is marked red first (every arm needs a road type)	Corrigez d'abord ce qui est marqué en rouge (chaque branche a besoin d'un type de route)
+Discard	Abandonner
+Forget this junction without building it (the map stays as it is)	Oublier ce carrefour sans le construire (la carte reste telle quelle)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	Dans la vue : les lignes jaunes sont les voies de circulation, les bleues les trottoirs, les points les extrémités des branches.
+This arm goes; a road of the map it joined stays as it is	Cette branche est retirée ; la route de la carte à laquelle elle était reliée reste telle quelle
+The way the arm leaves the junction, in degrees clockwise from north	Direction dans laquelle la branche quitte le carrefour, en degrés dans le sens horaire depuis le nord
+Turning an arm joined to a road bends the road's end onto it with a short piece	Tourner une branche reliée à une route courbe l'extrémité de la route vers elle avec un court tronçon
+Drag or type the direction	Faites glisser ou saisissez la direction
+Turn it 15° anticlockwise	Tourner de 15° dans le sens antihoraire
+Turn it 15° clockwise	Tourner de 15° dans le sens horaire
+Corner to arm	Angle vers la branche
+The kerb's radius round the corner between this arm and the next one clockwise	Rayon de bordure à l'angle entre cette branche et la suivante dans le sens horaire
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Plus grand : un virage plus large et plus doux, des branches plus longues ; 0 : un angle vif
+From the junction's centre to the arm's end, where its road joins	Du centre du carrefour à l'extrémité de la branche, où sa route se raccorde
+Shortest	Minimale
+As short as its corners, crossing and stop line allow	Aussi courte que ses angles, son passage piéton et sa ligne d'arrêt le permettent
+It is never shorter than its corners and markings need	Elle n'est jamais plus courte que ne l'exigent ses angles et ses marquages
+Markings	Marquages
+Zebra crossing	Passage piéton
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Un passage piéton sur cette branche, avec un trottoir qui relie les trottoirs des angles
+A stop line across the lanes coming in	Une ligne d'arrêt en travers des voies entrantes
+footways	trottoirs
+kerb	bordure
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Reliée à la route de la carte : ses voies et ses largeurs sont celles de cette route, pour qu'elles s'alignent. Pour un autre type de route : construisez le carrefour, puis changez le type de la route.
+Road type (sets the lanes, widths and footways)	Type de route (définit les voies, les largeurs et les trottoirs)
+Lanes in	Voies entrantes
+Search road types	Rechercher des types de route
+Words of the road type's name or folder	Mots du nom ou du dossier du type de route
+No road type loaded so far fits: wait a moment, search, or make one	Aucun type de route chargé jusqu'ici ne convient : patientez, cherchez ou créez-en un
+Make a road type…	Créer un type de route…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Ouvre la fenêtre des types de route, où l'on crée une route avec n'importe quelles voies et largeurs ; elle apparaît ensuite dans cette liste
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Construit : une seule étape, Ctrl+Z l'annule. Modifiez-le ici et appliquez à nouveau, ou fermez cette fenêtre.
+Complex junction built	Carrefour complexe construit
+No road ends there: a new crossing of four arms to begin with	Aucune extrémité de route ici : un nouveau carrefour à quatre branches pour commencer
+A road runs past there: it is cut in two, two arms. Add the others	Une route passe ici : elle est coupée en deux, soit deux branches. Ajoutez les autres
+road ends found: each is an arm	extrémités de route trouvées : chacune devient une branche
+Show only road types with so many lanes	N'afficher que les types de route avec ce nombre de voies
+Change in the junction creator…	Modifier dans le créateur de carrefours…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Ouvre ce carrefour dans le créateur de carrefours complexes : ses branches, ses angles, ses passages piétons et ses types de route
+Make it a complex junction…	En faire un carrefour complexe…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Ouvre le créateur de carrefours complexes sur les routes de ce carrefour automatique : angles, passages piétons et marquages à votre goût

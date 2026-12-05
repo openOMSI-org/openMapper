@@ -3541,3 +3541,88 @@ Branch created; now on	Branca creada; ara a
 Branch created:	Branca creada:
 New branch from here	Branca nova des d'aquí
 A new branch that starts from this version	Una branca nova que comença en aquesta versió
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Dos braços veïns són gairebé paral·lels: les seves vorades s'uneixen en línia recta
+A junction needs at least two arms	Un encreuament necessita almenys dos braços
+Two arms are too close together: spread them out	Dos braços són massa a prop: separa'ls
+The roadway's outline crosses itself: make the corners smaller or the arms longer	El contorn de la calçada es creua amb si mateix: redueix els radis de les cantonades o allarga els braços
+A road is too short to reach its arm: make the arm longer or the corner smaller	Una carretera és massa curta per arribar al seu braç: allarga el braç o redueix la cantonada
+the junction's shape does not close	la forma de l'encreuament no es tanca
+Open a map first	Primer obre un mapa
+Every arm needs a road type	Cada braç necessita un tipus de carretera
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Un encreuament a mida on es troben les carreteres: els seus braços, cantonades arrodonides, passos de vianants i línies de detenció, amb tots els carrils units
+1. Where	1. On
+Click the place in the view… (Esc: stop)	Fes clic al lloc a la vista… (Esc: atura)
+Pick another place	Tria un altre lloc
+Click the place on the map	Fes clic al lloc del mapa
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Fes clic on es troben les carreteres. Els extrems de carretera propers esdevenen els braços de l'encreuament, una carretera que hi passa pel costat es talla en dos, i un encreuament d'openMapper en aquell lloc se substitueix (un de fet aquí s'obre per modificar-lo)
+At the middle of the view	Al centre de la vista
+Start at the point the view looks at, from the roads there	Comença al punt on mira la vista, a partir de les carreteres que hi ha
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Tria el lloc de l'encreuament. S'hi troben les seves carreteres; després ajusta cada braç i construeix-lo.
+joined to roads on the map	units a carreteres del mapa
+with a new road	amb una carretera nova
+Takes the place of the junction that is there now	Substitueix l'encreuament que hi ha ara
+2. Arms	2. Braços
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Cada carretera que surt de l'encreuament. Tria'n un per ajustar-lo; es marca en taronja a la vista
+no road type	sense tipus de carretera
+· road on the map	· carretera del mapa
+· new road	· carretera nova
+Pick this arm to set it	Tria aquest braç per ajustar-lo
+Add an arm	Afegeix un braç
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Un braç nou a la meitat del buit més ample, amb una carretera nova del tipus del seu veí
+Spread the new arms evenly	Reparteix els braços nous per igual
+The arms with a new road spread evenly over the room the roads on the map leave	Els braços amb una carretera nova es reparteixen per igual en l'espai que deixen les carreteres del mapa
+3. The whole junction	3. Tot l'encreuament
+How wide the zebra crossings are along the road	Amplada dels passos de vianants al llarg de la carretera
+All on	Tots
+A zebra crossing on every arm	Un pas de vianants a cada braç
+All off	Cap
+No zebra crossings	Sense passos de vianants
+Every corner	Totes les cantonades
+Set the kerb's radius of every corner at once	Ajusta alhora el radi de la vorada de totes les cantonades
+Take back the last change made in the creator	Desfés l'últim canvi fet al creador
+Do again what was taken back	Refés el que s'ha desfet
+4. Build	4. Construeix
+Apply the changes	Aplica els canvis
+Build the junction	Construeix l'encreuament
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Posa l'encreuament al mapa com un sol objecte amb els seus carrils i voreres: les carreteres del mapa es retallen o es perllonguen fins als seus braços, els braços sense carretera reben una carretera de 20 m per continuar, el terreny s'hi ajusta. Un sol pas: Ctrl+Z el desfà
+Put right what is marked red first (every arm needs a road type)	Primer corregeix el que està marcat en vermell (cada braç necessita un tipus de carretera)
+Discard	Descarta
+Forget this junction without building it (the map stays as it is)	Oblida aquest encreuament sense construir-lo (el mapa es queda com està)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	A la vista: les línies grogues són els carrils del trànsit, les blaves les voreres, els punts els extrems dels braços.
+This arm goes; a road of the map it joined stays as it is	Aquest braç es treu; la carretera del mapa a què estava unit es queda com està
+The way the arm leaves the junction, in degrees clockwise from north	Direcció en què el braç surt de l'encreuament, en graus en sentit horari des del nord
+Turning an arm joined to a road bends the road's end onto it with a short piece	Girar un braç unit a una carretera doblega l'extrem de la carretera cap a ell amb un tram curt
+Drag or type the direction	Arrossega o escriu la direcció
+Turn it 15° anticlockwise	Gira 15° en sentit antihorari
+Turn it 15° clockwise	Gira 15° en sentit horari
+Corner to arm	Cantonada cap al braç
+The kerb's radius round the corner between this arm and the next one clockwise	Radi de la vorada a la cantonada entre aquest braç i el següent en sentit horari
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Més gran: un gir més ample i suau i braços més llargs; 0: una cantonada viva
+From the junction's centre to the arm's end, where its road joins	Del centre de l'encreuament a l'extrem del braç, on s'uneix la seva carretera
+Shortest	Mínima
+As short as its corners, crossing and stop line allow	Tan curt com ho permeten les seves cantonades, el pas de vianants i la línia de detenció
+It is never shorter than its corners and markings need	Mai no és més curt del que necessiten les seves cantonades i marques
+Markings	Marques viàries
+Zebra crossing	Pas de vianants
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Un pas de vianants sobre aquest braç, amb una vorera que uneix les voreres de les cantonades
+A stop line across the lanes coming in	Una línia de detenció a través dels carrils d'entrada
+footways	voreres
+kerb	vorada
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Unit a la carretera del mapa: els seus carrils i amplades són els d'aquesta carretera, perquè coincideixin. Per a un altre tipus de carretera: construeix l'encreuament i després canvia el tipus de la carretera.
+Road type (sets the lanes, widths and footways)	Tipus de carretera (defineix els carrils, les amplades i les voreres)
+Lanes in	Carrils d'entrada
+Search road types	Cerca tipus de carretera
+Words of the road type's name or folder	Paraules del nom o la carpeta del tipus de carretera
+No road type loaded so far fits: wait a moment, search, or make one	Cap tipus de carretera carregat fins ara no encaixa: espera un moment, cerca o crea'n un
+Make a road type…	Crea un tipus de carretera…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Obre la finestra de tipus de carretera, on es fa una carretera amb qualsevol nombre de carrils i amplades; després apareix en aquesta llista
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Construït: un sol pas, Ctrl+Z el desfà. Canvia'l aquí i torna a aplicar, o tanca aquesta finestra.
+Complex junction built	Encreuament complex construït
+No road ends there: a new crossing of four arms to begin with	Aquí no acaba cap carretera: per començar, un encreuament nou de quatre braços
+A road runs past there: it is cut in two, two arms. Add the others	Aquí hi passa una carretera: es talla en dos, dos braços. Afegeix els altres
+road ends found: each is an arm	extrems de carretera trobats: cadascun és un braç
+Show only road types with so many lanes	Mostra només tipus de carretera amb aquest nombre de carrils
+Change in the junction creator…	Canvia al creador d'encreuaments…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Obre aquest encreuament al creador d'encreuaments complexos: els seus braços, cantonades, passos de vianants i tipus de carretera
+Make it a complex junction…	Converteix-lo en encreuament complex…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Obre el creador d'encreuaments complexos sobre les carreteres d'aquest encreuament automàtic: cantonades, passos de vianants i marques a mida

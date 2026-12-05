@@ -3541,3 +3541,88 @@ Branch created; now on	Gren skapad; nu på
 Branch created:	Gren skapad:
 New branch from here	Ny gren härifrån
 A new branch that starts from this version	En ny gren som börjar vid den här versionen
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Två grannarmar är nästan parallella: deras trottoarkanter förbinds rakt
+A junction needs at least two arms	En korsning behöver minst två armar
+Two arms are too close together: spread them out	Två armar ligger för nära varandra: sprid ut dem
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Körbanans kontur korsar sig själv: minska hörnradierna eller förläng armarna
+A road is too short to reach its arm: make the arm longer or the corner smaller	En väg är för kort för att nå sin arm: förläng armen eller minska hörnet
+the junction's shape does not close	korsningens form sluter sig inte
+Open a map first	Öppna en karta först
+Every arm needs a road type	Varje arm behöver en vägtyp
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	En måttbeställd korsning där vägar möts: armar, rundade hörn, övergångsställen och stopplinjer, med alla körfält anslutna
+1. Where	1. Var
+Click the place in the view… (Esc: stop)	Klicka på platsen i vyn… (Esc: avbryt)
+Pick another place	Välj en annan plats
+Click the place on the map	Klicka på platsen på kartan
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Klicka där vägarna möts. Vägändar i närheten blir korsningens armar, en väg som går förbi delas i två, och en openMapper-korsning där ersätts (en som gjorts här öppnas för ändring)
+At the middle of the view	Mitt i vyn
+Start at the point the view looks at, from the roads there	Börja i punkten vyn tittar på, från vägarna där
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Välj platsen där korsningen ska ligga. Dess vägar hittas där; ställ sedan in varje arm och bygg den.
+joined to roads on the map	anslutna till vägar på kartan
+with a new road	med en ny väg
+Takes the place of the junction that is there now	Ersätter korsningen som finns där nu
+2. Arms	2. Armar
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Varje väg som går ut från korsningen. Välj en för att ställa in den; den markeras orange i vyn
+no road type	ingen vägtyp
+· road on the map	· väg på kartan
+· new road	· ny väg
+Pick this arm to set it	Välj den här armen för att ställa in den
+Add an arm	Lägg till en arm
+A new arm halfway round the widest gap, with a new road of its neighbour's type	En ny arm mitt i den bredaste luckan, med en ny väg av grannens typ
+Spread the new arms evenly	Sprid ut de nya armarna jämnt
+The arms with a new road spread evenly over the room the roads on the map leave	Armarna med ny väg sprids jämnt över utrymmet som vägarna på kartan lämnar
+3. The whole junction	3. Hela korsningen
+How wide the zebra crossings are along the road	Hur breda övergångsställena är längs vägen
+All on	Alla på
+A zebra crossing on every arm	Ett övergångsställe på varje arm
+All off	Alla av
+No zebra crossings	Inga övergångsställen
+Every corner	Alla hörn
+Set the kerb's radius of every corner at once	Ställ in trottoarkantens radie för alla hörn på en gång
+Take back the last change made in the creator	Ångra den senaste ändringen i skaparen
+Do again what was taken back	Gör om det som ångrades
+4. Build	4. Bygg
+Apply the changes	Verkställ ändringarna
+Build the junction	Bygg korsningen
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Lägger korsningen på kartan som ett objekt med körfält och gångbanor: vägarna på kartan kortas eller förlängs till armarna, armar utan väg får en 20 m lång väg att fortsätta från, marken anpassas efter den. Ett steg: Ctrl+Z ångrar det
+Put right what is marked red first (every arm needs a road type)	Rätta först det som är rödmarkerat (varje arm behöver en vägtyp)
+Discard	Förkasta
+Forget this junction without building it (the map stays as it is)	Glöm den här korsningen utan att bygga den (kartan förblir som den är)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	I vyn: gula linjer är trafikens körfält, blå gångbanorna, prickarna armarnas ändar.
+This arm goes; a road of the map it joined stays as it is	Den här armen tas bort; en väg på kartan som den var ansluten till förblir som den är
+The way the arm leaves the junction, in degrees clockwise from north	Riktningen armen lämnar korsningen åt, i grader medurs från norr
+Turning an arm joined to a road bends the road's end onto it with a short piece	Att vrida en arm som är ansluten till en väg böjer vägens ände mot den med en kort bit
+Drag or type the direction	Dra eller skriv in riktningen
+Turn it 15° anticlockwise	Vrid 15° moturs
+Turn it 15° clockwise	Vrid 15° medurs
+Corner to arm	Hörn till arm
+The kerb's radius round the corner between this arm and the next one clockwise	Trottoarkantens radie i hörnet mellan den här armen och nästa medurs
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Större: en bredare, mjukare sväng och längre armar; 0: ett skarpt hörn
+From the junction's centre to the arm's end, where its road joins	Från korsningens mitt till armens ände, där dess väg ansluter
+Shortest	Kortast
+As short as its corners, crossing and stop line allow	Så kort som hörnen, övergångsstället och stopplinjen tillåter
+It is never shorter than its corners and markings need	Den blir aldrig kortare än hörnen och vägmarkeringarna kräver
+Markings	Vägmarkeringar
+Zebra crossing	Övergångsställe
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Ett övergångsställe över den här armen, med en gångbana som förbinder hörnens gångbanor
+A stop line across the lanes coming in	En stopplinje tvärs över de inkommande körfälten
+footways	gångbanor
+kerb	trottoarkant
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Ansluten till vägen på kartan: dess körfält och bredder är den vägens, så att de passar ihop. En annan vägtyp: bygg korsningen och byt sedan vägens typ.
+Road type (sets the lanes, widths and footways)	Vägtyp (bestämmer körfält, bredder och gångbanor)
+Lanes in	Körfält in
+Search road types	Sök vägtyper
+Words of the road type's name or folder	Ord ur vägtypens namn eller mapp
+No road type loaded so far fits: wait a moment, search, or make one	Ingen vägtyp som laddats hittills passar: vänta en stund, sök eller skapa en
+Make a road type…	Skapa en vägtyp…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Öppnar vägtypsfönstret, där en väg med valfria körfält och bredder skapas; den visas sedan i den här listan
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Byggd: ett steg, Ctrl+Z ångrar det. Ändra här och verkställ igen, eller stäng fönstret.
+Complex junction built	Komplex korsning byggd
+No road ends there: a new crossing of four arms to begin with	Inga vägändar där: en ny korsning med fyra armar till att börja med
+A road runs past there: it is cut in two, two arms. Add the others	En väg går förbi där: den delas i två, två armar. Lägg till de andra
+road ends found: each is an arm	vägändar hittade: var och en är en arm
+Show only road types with so many lanes	Visa bara vägtyper med så många körfält
+Change in the junction creator…	Ändra i korsningsskaparen…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Öppnar den här korsningen i skaparen för komplexa korsningar: armar, hörn, övergångsställen och vägtyper
+Make it a complex junction…	Gör om till komplex korsning…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Öppnar skaparen för komplexa korsningar på vägarna i den här automatiska korsningen: egna hörn, övergångsställen och vägmarkeringar

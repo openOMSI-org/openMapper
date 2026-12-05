@@ -3541,3 +3541,88 @@ Branch created; now on	Ramo criado; agora em
 Branch created:	Ramo criado:
 New branch from here	Novo ramo a partir daqui
 A new branch that starts from this version	Um novo ramo que começa nesta versão
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Dois braços vizinhos são quase paralelos: seus meios-fios são ligados em linha reta
+A junction needs at least two arms	Um cruzamento precisa de pelo menos dois braços
+Two arms are too close together: spread them out	Dois braços estão perto demais: afaste-os
+The roadway's outline crosses itself: make the corners smaller or the arms longer	O contorno da pista cruza a si mesmo: diminua os raios dos cantos ou alongue os braços
+A road is too short to reach its arm: make the arm longer or the corner smaller	Uma estrada é curta demais para chegar ao seu braço: alongue o braço ou diminua o canto
+the junction's shape does not close	a forma do cruzamento não se fecha
+Open a map first	Abra um mapa primeiro
+Every arm needs a road type	Todo braço precisa de um tipo de estrada
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Um cruzamento sob medida onde as estradas se encontram: seus braços, cantos arredondados, faixas de pedestres e linhas de retenção, com todas as faixas ligadas
+1. Where	1. Onde
+Click the place in the view… (Esc: stop)	Clique no lugar na vista… (Esc: parar)
+Pick another place	Escolher outro lugar
+Click the place on the map	Clicar no lugar no mapa
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Clique onde as estradas se encontram. As pontas de estrada próximas viram os braços do cruzamento, uma estrada que passa ali é cortada em duas e um cruzamento do openMapper nesse lugar é substituído (um feito aqui abre para ser alterado)
+At the middle of the view	No centro da vista
+Start at the point the view looks at, from the roads there	Começar no ponto para onde a vista olha, a partir das estradas ali
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Escolha o lugar do cruzamento. As estradas dele são encontradas ali; depois ajuste cada braço e construa-o.
+joined to roads on the map	ligados a estradas do mapa
+with a new road	com uma estrada nova
+Takes the place of the junction that is there now	Substitui o cruzamento que está lá agora
+2. Arms	2. Braços
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Cada estrada que sai do cruzamento. Escolha um para ajustá-lo; ele fica marcado em laranja na vista
+no road type	sem tipo de estrada
+· road on the map	· estrada do mapa
+· new road	· estrada nova
+Pick this arm to set it	Escolher este braço para ajustá-lo
+Add an arm	Adicionar um braço
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Um braço novo no meio do maior vão, com uma estrada nova do tipo do vizinho
+Spread the new arms evenly	Distribuir os braços novos por igual
+The arms with a new road spread evenly over the room the roads on the map leave	Os braços com estrada nova se distribuem por igual no espaço que as estradas do mapa deixam
+3. The whole junction	3. O cruzamento inteiro
+How wide the zebra crossings are along the road	Largura das faixas de pedestres ao longo da estrada
+All on	Todas
+A zebra crossing on every arm	Uma faixa de pedestres em cada braço
+All off	Nenhuma
+No zebra crossings	Sem faixas de pedestres
+Every corner	Todos os cantos
+Set the kerb's radius of every corner at once	Definir de uma vez o raio do meio-fio de todos os cantos
+Take back the last change made in the creator	Desfazer a última alteração feita no criador
+Do again what was taken back	Refazer o que foi desfeito
+4. Build	4. Construir
+Apply the changes	Aplicar as alterações
+Build the junction	Construir o cruzamento
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Coloca o cruzamento no mapa como um único objeto com suas faixas e calçadas: as estradas do mapa são cortadas ou prolongadas até os braços, braços sem estrada ganham uma estrada de 20 m para continuar, o terreno é ajustado a ele. Um só passo: Ctrl+Z desfaz
+Put right what is marked red first (every arm needs a road type)	Corrija primeiro o que está marcado em vermelho (todo braço precisa de um tipo de estrada)
+Discard	Descartar
+Forget this junction without building it (the map stays as it is)	Esquecer este cruzamento sem construí-lo (o mapa fica como está)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	Na vista: as linhas amarelas são as faixas do trânsito, as azuis as calçadas, os pontos as pontas dos braços.
+This arm goes; a road of the map it joined stays as it is	Este braço sai; a estrada do mapa a que ele estava ligado fica como está
+The way the arm leaves the junction, in degrees clockwise from north	A direção em que o braço sai do cruzamento, em graus no sentido horário a partir do norte
+Turning an arm joined to a road bends the road's end onto it with a short piece	Girar um braço ligado a uma estrada curva a ponta da estrada até ele com um trecho curto
+Drag or type the direction	Arraste ou digite a direção
+Turn it 15° anticlockwise	Girar 15° no sentido anti-horário
+Turn it 15° clockwise	Girar 15° no sentido horário
+Corner to arm	Canto até o braço
+The kerb's radius round the corner between this arm and the next one clockwise	O raio do meio-fio no canto entre este braço e o próximo no sentido horário
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Maior: uma curva mais larga e suave e braços mais longos; 0: um canto vivo
+From the junction's centre to the arm's end, where its road joins	Do centro do cruzamento até a ponta do braço, onde sua estrada se liga
+Shortest	Mínimo
+As short as its corners, crossing and stop line allow	Tão curto quanto seus cantos, a faixa de pedestres e a linha de retenção permitem
+It is never shorter than its corners and markings need	Nunca é mais curto do que seus cantos e marcações precisam
+Markings	Marcações
+Zebra crossing	Faixa de pedestres
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Uma faixa de pedestres sobre este braço, com uma calçada que liga as calçadas dos cantos
+A stop line across the lanes coming in	Uma linha de retenção atravessando as faixas de entrada
+footways	calçadas
+kerb	meio-fio
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Ligado à estrada do mapa: as faixas e larguras são as dessa estrada, para que coincidam. Outro tipo de estrada: construa o cruzamento e depois mude o tipo da estrada.
+Road type (sets the lanes, widths and footways)	Tipo de estrada (define as faixas, larguras e calçadas)
+Lanes in	Faixas de entrada
+Search road types	Buscar tipos de estrada
+Words of the road type's name or folder	Palavras do nome ou da pasta do tipo de estrada
+No road type loaded so far fits: wait a moment, search, or make one	Nenhum tipo de estrada carregado até agora serve: aguarde um momento, busque ou crie um
+Make a road type…	Criar um tipo de estrada…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Abre a janela de tipos de estrada, onde se faz uma estrada com quaisquer faixas e larguras; depois ela aparece nesta lista
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Construído: um só passo, Ctrl+Z desfaz. Altere aqui e aplique de novo, ou feche esta janela.
+Complex junction built	Cruzamento complexo construído
+No road ends there: a new crossing of four arms to begin with	Nenhuma estrada termina ali: um cruzamento novo de quatro braços para começar
+A road runs past there: it is cut in two, two arms. Add the others	Uma estrada passa ali: ela é cortada em duas, dois braços. Adicione os outros
+road ends found: each is an arm	pontas de estrada encontradas: cada uma é um braço
+Show only road types with so many lanes	Mostrar só tipos de estrada com esse número de faixas
+Change in the junction creator…	Alterar no criador de cruzamentos…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Abre este cruzamento no criador de cruzamentos complexos: braços, cantos, faixas de pedestres e tipos de estrada
+Make it a complex junction…	Tornar um cruzamento complexo…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Abre o criador de cruzamentos complexos nas estradas deste cruzamento automático: cantos, faixas de pedestres e marcações do seu jeito

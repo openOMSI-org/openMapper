@@ -3541,3 +3541,88 @@ Branch created; now on	Nagawa ang branch; nasa ngayon
 Branch created:	Nagawa ang branch:
 New branch from here	Bagong branch mula rito
 A new branch that starts from this version	Bagong branch na nagsisimula sa bersyong ito
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Halos magkaagapay ang dalawang magkatabing arm: tuwid na pinagdudugtong ang mga kerb nila
+A junction needs at least two arms	Kailangan ng junction ng hindi bababa sa dalawang arm
+Two arms are too close together: spread them out	Masyadong magkalapit ang dalawang arm: paglayuin sila
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Tumatawid sa sarili ang balangkas ng daanan: paliitin ang mga sulok o pahabain ang mga arm
+A road is too short to reach its arm: make the arm longer or the corner smaller	Masyadong maikli ang kalsada para maabot ang arm nito: pahabain ang arm o paliitin ang sulok
+the junction's shape does not close	hindi nagsasara ang hugis ng junction
+Open a map first	Magbukas muna ng mapa
+Every arm needs a road type	Kailangan ng bawat arm ng uri ng kalsada
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Junction na sinukat sa lugar kung saan nagtatagpo ang mga kalsada: ang mga arm nito, bilugang sulok, tawiran at linya ng paghinto, at magkakadugtong ang bawat lane
+1. Where	1. Saan
+Click the place in the view… (Esc: stop)	I-click ang lugar sa view… (Esc: ihinto)
+Pick another place	Pumili ng ibang lugar
+Click the place on the map	I-click ang lugar sa mapa
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	I-click kung saan nagtatagpo ang mga kalsada. Ang mga dulo ng kalsada malapit dito ay magiging mga arm ng junction, hahatiin sa dalawa ang kalsadang dumadaan dito, at kukunin ang openMapper junction na naroon (ang ginawa rito ay bubuksan para baguhin)
+At the middle of the view	Sa gitna ng view
+Start at the point the view looks at, from the roads there	Magsimula sa puntong tinitingnan ng view, mula sa mga kalsada roon
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Piliin ang lugar ng junction. Kusang mahahanap ang mga kalsada roon; pagkatapos ay itakda ang bawat arm at itayo ito.
+joined to roads on the map	nakadugtong sa mga kalsada sa mapa
+with a new road	may bagong kalsada
+Takes the place of the junction that is there now	Papalitan ang junction na naroon ngayon
+2. Arms	2. Mga arm
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Bawat kalsadang lumalabas sa junction. Pumili ng isa para itakda ito; minamarkahan ito ng kahel sa view
+no road type	walang uri ng kalsada
+· road on the map	· kalsada sa mapa
+· new road	· bagong kalsada
+Pick this arm to set it	Piliin ang arm na ito para itakda
+Add an arm	Magdagdag ng arm
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Bagong arm sa gitna ng pinakamalawak na puwang, na may bagong kalsadang kauri ng katabi nito
+Spread the new arms evenly	Pantay na ikalat ang mga bagong arm
+The arms with a new road spread evenly over the room the roads on the map leave	Pantay na ikinakalat ang mga arm na may bagong kalsada sa espasyong iniiwan ng mga kalsada sa mapa
+3. The whole junction	3. Ang buong junction
+How wide the zebra crossings are along the road	Gaano kalapad ang mga tawiran sa haba ng kalsada
+All on	Lahat naka-on
+A zebra crossing on every arm	Tawiran sa bawat arm
+All off	Lahat naka-off
+No zebra crossings	Walang tawiran
+Every corner	Bawat sulok
+Set the kerb's radius of every corner at once	Itakda nang sabay ang radius ng kerb ng bawat sulok
+Take back the last change made in the creator	I-undo ang huling pagbabago sa creator
+Do again what was taken back	I-redo ang na-undo
+4. Build	4. Itayo
+Apply the changes	Ilapat ang mga pagbabago
+Build the junction	Itayo ang junction
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Inilalagay ang junction sa mapa bilang isang object kasama ang mga lane at footway nito: pinaiikli o pinahahaba ang mga kalsada sa mapa hanggang sa mga arm nito, ang mga arm na walang kalsada ay binibigyan ng 20 m na kalsadang madudugtungan, at iniaayon ang lupa rito. Isang hakbang: binabawi ito ng Ctrl+Z
+Put right what is marked red first (every arm needs a road type)	Ayusin muna ang may pulang marka (kailangan ng bawat arm ng uri ng kalsada)
+Discard	Itapon
+Forget this junction without building it (the map stays as it is)	Kalimutan ang junction na ito nang hindi itinatayo (walang magbabago sa mapa)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	Sa view: ang mga dilaw na linya ay mga lane ng trapiko, ang mga asul ay mga footway, ang mga tuldok ay mga dulo ng arm.
+This arm goes; a road of the map it joined stays as it is	Mawawala ang arm na ito; mananatili ang kalsada sa mapa na dinudugtungan nito
+The way the arm leaves the junction, in degrees clockwise from north	Ang direksyon ng paglabas ng arm sa junction, sa degree pakanan mula sa hilaga
+Turning an arm joined to a road bends the road's end onto it with a short piece	Kapag pinihit ang arm na nakadugtong sa kalsada, ibinabaluktot dito ang dulo ng kalsada gamit ang maikling piraso
+Drag or type the direction	I-drag o i-type ang direksyon
+Turn it 15° anticlockwise	Ipihit nang 15° pakaliwa
+Turn it 15° clockwise	Ipihit nang 15° pakanan
+Corner to arm	Sulok papunta sa arm
+The kerb's radius round the corner between this arm and the next one clockwise	Ang radius ng kerb sa sulok sa pagitan ng arm na ito at ng kasunod nito pakanan
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Mas malaki: mas malapad at mas makinis na liko at mas mahahabang arm; 0: matulis na sulok
+From the junction's centre to the arm's end, where its road joins	Mula sa gitna ng junction hanggang sa dulo ng arm, kung saan dumudugtong ang kalsada nito
+Shortest	Pinakamaikli
+As short as its corners, crossing and stop line allow	Kasing-ikli ng pinapayagan ng mga sulok, tawiran at linya ng paghinto nito
+It is never shorter than its corners and markings need	Hindi ito kailanman mas maikli sa kailangan ng mga sulok at marka nito
+Markings	Mga marka
+Zebra crossing	Tawiran
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Tawiran sa arm na ito, na may footway na nagdudugtong sa mga footway ng mga sulok
+A stop line across the lanes coming in	Linya ng paghinto sa mga lane na papasok
+footways	mga footway
+kerb	kerb
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Nakadugtong sa kalsada sa mapa: ang mga lane at lapad nito ay sa kalsadang iyon, kaya magkatugma. Ibang uri ng kalsada: itayo ang junction, saka palitan ang uri ng kalsada.
+Road type (sets the lanes, widths and footways)	Uri ng kalsada (nagtatakda ng mga lane, lapad at footway)
+Lanes in	Mga lane papasok
+Search road types	Maghanap ng uri ng kalsada
+Words of the road type's name or folder	Mga salita sa pangalan o folder ng uri ng kalsada
+No road type loaded so far fits: wait a moment, search, or make one	Wala pang na-load na uri ng kalsada ang tugma: maghintay sandali, maghanap, o gumawa ng isa
+Make a road type…	Gumawa ng uri ng kalsada…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Binubuksan ang window ng mga uri ng kalsada, kung saan ginagawa ang kalsada na may anumang lane at lapad; lalabas ito pagkatapos sa listahang ito
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Naitayo: isang hakbang, binabawi ito ng Ctrl+Z. Baguhin ito rito at ilapat muli, o isara ang window na ito.
+Complex junction built	Naitayo ang kumplikadong junction
+No road ends there: a new crossing of four arms to begin with	Walang dulo ng kalsada roon: bagong junction na may apat na arm bilang simula
+A road runs past there: it is cut in two, two arms. Add the others	May kalsadang dumadaan doon: hinahati ito sa dalawa, dalawang arm. Idagdag ang iba
+road ends found: each is an arm	dulo ng kalsada ang nahanap: bawat isa ay arm
+Show only road types with so many lanes	Ipakita lang ang mga uri ng kalsada na may ganitong dami ng lane
+Change in the junction creator…	Baguhin sa junction creator…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Binubuksan ang junction na ito sa kumplikadong junction creator: mga arm, sulok, tawiran at uri ng kalsada nito
+Make it a complex junction…	Gawing kumplikadong junction…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Binubuksan ang kumplikadong junction creator sa mga kalsada ng awtomatikong junction na ito: sariling sulok, tawiran at marka

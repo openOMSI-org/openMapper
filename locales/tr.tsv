@@ -3541,3 +3541,88 @@ Branch created; now on	Dal oluşturuldu; şimdi:
 Branch created:	Dal oluşturuldu:
 New branch from here	Buradan yeni dal
 A new branch that starts from this version	Bu sürümden başlayan yeni bir dal
+Two neighbouring arms are almost parallel: their kerbs are joined straight	İki komşu kol neredeyse paralel: kaldırım kenarları düz birleştirilir
+A junction needs at least two arms	Bir kavşağın en az iki kolu olmalı
+Two arms are too close together: spread them out	İki kol birbirine çok yakın: aralarını açın
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Yol yüzeyinin dış hattı kendini kesiyor: köşeleri küçültün veya kolları uzatın
+A road is too short to reach its arm: make the arm longer or the corner smaller	Bir yol, koluna ulaşmak için çok kısa: kolu uzatın veya köşeyi küçültün
+the junction's shape does not close	kavşağın şekli kapanmıyor
+Open a map first	Önce bir harita açın
+Every arm needs a road type	Her kolun bir yol türü olmalı
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Yolların buluştuğu yere ölçüsüne göre bir kavşak: kollar, yuvarlatılmış köşeler, yaya geçitleri ve dur çizgileri, tüm şeritler birleştirilmiş
+1. Where	1. Nerede
+Click the place in the view… (Esc: stop)	Görünümde yere tıklayın… (Esc: durdur)
+Pick another place	Başka bir yer seç
+Click the place on the map	Haritada yere tıkla
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Yolların buluştuğu yere tıklayın. Yakındaki yol uçları kavşağın kolları olur, yanından geçen bir yol ikiye kesilir ve oradaki bir openMapper kavşağı devralınır (burada yapılmış olan değiştirilmek üzere açılır)
+At the middle of the view	Görünümün ortasında
+Start at the point the view looks at, from the roads there	Görünümün baktığı noktada, oradaki yollardan başla
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Kavşağın yerini seçin. Yolları orada bulunur; sonra her kolu ayarlayıp kavşağı yapın.
+joined to roads on the map	haritadaki yollara bağlı
+with a new road	yeni yollu
+Takes the place of the junction that is there now	Şu anda oradaki kavşağın yerini alır
+2. Arms	2. Kollar
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Kavşaktan çıkan her yol. Ayarlamak için birini seçin; görünümde turuncu işaretlenir
+no road type	yol türü yok
+· road on the map	· haritadaki yol
+· new road	· yeni yol
+Pick this arm to set it	Ayarlamak için bu kolu seç
+Add an arm	Kol ekle
+A new arm halfway round the widest gap, with a new road of its neighbour's type	En geniş boşluğun ortasında, komşusunun türünde yeni yolu olan yeni bir kol
+Spread the new arms evenly	Yeni kolları eşit dağıt
+The arms with a new road spread evenly over the room the roads on the map leave	Yeni yollu kollar, haritadaki yolların bıraktığı alana eşit dağıtılır
+3. The whole junction	3. Tüm kavşak
+How wide the zebra crossings are along the road	Yaya geçitlerinin yol boyunca genişliği
+All on	Hepsi açık
+A zebra crossing on every arm	Her kolda bir yaya geçidi
+All off	Hepsi kapalı
+No zebra crossings	Yaya geçidi yok
+Every corner	Tüm köşeler
+Set the kerb's radius of every corner at once	Tüm köşelerin kaldırım kenarı yarıçapını bir kerede ayarla
+Take back the last change made in the creator	Kavşak düzenleyicideki son değişikliği geri al
+Do again what was taken back	Geri alınanı yinele
+4. Build	4. Yap
+Apply the changes	Değişiklikleri uygula
+Build the junction	Kavşağı yap
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Kavşağı şeritleri ve kaldırımlarıyla tek bir nesne olarak haritaya koyar: haritadaki yollar kollarına kadar kısaltılır veya uzatılır, yolu olmayan kollar 20 m'lik bir yol alır, zemin ona uydurulur. Tek adım: Ctrl+Z geri alır
+Put right what is marked red first (every arm needs a road type)	Önce kırmızı işaretli olanı düzeltin (her kolun bir yol türü olmalı)
+Discard	Vazgeç
+Forget this junction without building it (the map stays as it is)	Bu kavşağı yapmadan bırak (harita olduğu gibi kalır)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	Görünümde: sarı çizgiler trafik şeritleri, maviler kaldırımlar, noktalar kolların uçlarıdır.
+This arm goes; a road of the map it joined stays as it is	Bu kol kaldırılır; bağlı olduğu haritadaki yol olduğu gibi kalır
+The way the arm leaves the junction, in degrees clockwise from north	Kolun kavşaktan çıktığı yön, kuzeyden saat yönünde derece olarak
+Turning an arm joined to a road bends the road's end onto it with a short piece	Bir yola bağlı kolu döndürmek, yolun ucunu kısa bir parçayla ona doğru büker
+Drag or type the direction	Yönü sürükleyin veya yazın
+Turn it 15° anticlockwise	15° saat yönünün tersine döndür
+Turn it 15° clockwise	15° saat yönünde döndür
+Corner to arm	Köşe – kol
+The kerb's radius round the corner between this arm and the next one clockwise	Bu kol ile saat yönündeki sonraki kol arasındaki köşede kaldırım kenarının yarıçapı
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Daha büyük: daha geniş, daha yumuşak dönüş ve daha uzun kollar; 0: keskin köşe
+From the junction's centre to the arm's end, where its road joins	Kavşağın merkezinden kolun, yolunun bağlandığı ucuna kadar
+Shortest	En kısa
+As short as its corners, crossing and stop line allow	Köşelerinin, geçidin ve dur çizgisinin izin verdiği kadar kısa
+It is never shorter than its corners and markings need	Köşelerinin ve işaretlerinin gerektirdiğinden asla kısa olmaz
+Markings	Yol işaretleri
+Zebra crossing	Yaya geçidi
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Bu kolun üzerinden, köşelerin kaldırımlarını birleştiren bir kaldırımla yaya geçidi
+A stop line across the lanes coming in	Gelen şeritlerin önünde enine bir dur çizgisi
+footways	kaldırımlar
+kerb	kaldırım kenarı
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Haritadaki yola bağlı: şeritleri ve genişlikleri o yolunkidir, böylece hizalanırlar. Başka bir yol türü için: kavşağı yapın, sonra yolun türünü değiştirin.
+Road type (sets the lanes, widths and footways)	Yol türü (şeritleri, genişlikleri ve kaldırımları belirler)
+Lanes in	Şeritler: giriş
+Search road types	Yol türlerinde ara
+Words of the road type's name or folder	Yol türünün adından veya klasöründen kelimeler
+No road type loaded so far fits: wait a moment, search, or make one	Şimdiye kadar yüklenen hiçbir yol türü uymuyor: biraz bekleyin, arayın veya bir tane oluşturun
+Make a road type…	Yol türü oluştur…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Yol türleri penceresini açar; orada istenen şerit ve genişlikte bir yol yapılır, sonra bu listede görünür
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Yapıldı: tek adım, Ctrl+Z geri alır. Burada değiştirip yeniden uygulayın veya bu pencereyi kapatın.
+Complex junction built	Karmaşık kavşak yapıldı
+No road ends there: a new crossing of four arms to begin with	Orada yol ucu yok: başlangıç için dört kollu yeni bir kavşak
+A road runs past there: it is cut in two, two arms. Add the others	Oradan bir yol geçiyor: ikiye kesilir, iki kol. Diğerlerini ekleyin
+road ends found: each is an arm	yol ucu bulundu: her biri bir kol
+Show only road types with so many lanes	Yalnızca bu kadar şeritli yol türlerini göster
+Change in the junction creator…	Kavşak düzenleyicide değiştir…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Bu kavşağı karmaşık kavşak düzenleyicide açar: kollar, köşeler, geçitler ve yol türleri
+Make it a complex junction…	Karmaşık kavşağa dönüştür…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Karmaşık kavşak düzenleyiciyi bu otomatik kavşağın yollarında açar: kendi köşeleriniz, geçitleriniz ve işaretleriniz

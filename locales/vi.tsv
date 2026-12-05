@@ -3541,3 +3541,88 @@ Branch created; now on	Đã tạo nhánh; giờ đang ở
 Branch created:	Đã tạo nhánh:
 New branch from here	Nhánh mới từ đây
 A new branch that starts from this version	Một nhánh mới bắt đầu từ phiên bản này
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Hai nhánh kề nhau gần như song song: lề đường của chúng được nối thẳng
+A junction needs at least two arms	Nút giao cần ít nhất hai nhánh
+Two arms are too close together: spread them out	Hai nhánh quá gần nhau: hãy giãn chúng ra
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Đường viền lòng đường tự cắt nhau: hãy thu nhỏ góc hoặc kéo dài nhánh
+A road is too short to reach its arm: make the arm longer or the corner smaller	Đường quá ngắn để tới nhánh của nó: hãy kéo dài nhánh hoặc thu nhỏ góc
+the junction's shape does not close	hình dạng nút giao không khép kín
+Open a map first	Hãy mở bản đồ trước
+Every arm needs a road type	Mỗi nhánh cần một loại đường
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Nút giao làm vừa vặn nơi các đường gặp nhau: các nhánh, góc bo tròn, vạch qua đường và vạch dừng, mọi làn đều được nối
+1. Where	1. Vị trí
+Click the place in the view… (Esc: stop)	Nhấp vị trí trong khung nhìn… (Esc: dừng)
+Pick another place	Chọn vị trí khác
+Click the place on the map	Nhấp vị trí trên bản đồ
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Nhấp nơi các đường gặp nhau. Các đầu đường gần đó thành nhánh của nút giao, đường chạy ngang qua bị cắt làm hai, và nút giao openMapper ở đó được tiếp quản (nút giao làm ở đây sẽ mở ra để sửa)
+At the middle of the view	Ở giữa khung nhìn
+Start at the point the view looks at, from the roads there	Bắt đầu tại điểm khung nhìn đang hướng tới, từ các đường ở đó
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Chọn nơi đặt nút giao. Các đường ở đó tự được tìm thấy; sau đó thiết lập từng nhánh và xây nó.
+joined to roads on the map	nối với đường trên bản đồ
+with a new road	có đường mới
+Takes the place of the junction that is there now	Thay cho nút giao hiện có ở đó
+2. Arms	2. Nhánh
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Mỗi con đường chạy ra từ nút giao. Chọn một nhánh để thiết lập; nó được tô cam trong khung nhìn
+no road type	chưa có loại đường
+· road on the map	· đường trên bản đồ
+· new road	· đường mới
+Pick this arm to set it	Chọn nhánh này để thiết lập
+Add an arm	Thêm nhánh
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Nhánh mới ở giữa khoảng trống rộng nhất, với đường mới cùng loại với nhánh bên cạnh
+Spread the new arms evenly	Dàn đều các nhánh mới
+The arms with a new road spread evenly over the room the roads on the map leave	Các nhánh có đường mới được dàn đều trong khoảng trống mà các đường trên bản đồ để lại
+3. The whole junction	3. Toàn nút giao
+How wide the zebra crossings are along the road	Bề rộng vạch qua đường theo chiều dọc đường
+All on	Bật tất cả
+A zebra crossing on every arm	Vạch qua đường trên mọi nhánh
+All off	Tắt tất cả
+No zebra crossings	Không có vạch qua đường
+Every corner	Mọi góc
+Set the kerb's radius of every corner at once	Đặt bán kính lề đường của mọi góc cùng lúc
+Take back the last change made in the creator	Hoàn tác thay đổi cuối cùng trong trình tạo
+Do again what was taken back	Làm lại thao tác đã hoàn tác
+4. Build	4. Xây
+Apply the changes	Áp dụng thay đổi
+Build the junction	Xây nút giao
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Đặt nút giao lên bản đồ thành một đối tượng cùng các làn và vỉa hè: đường trên bản đồ được cắt ngắn hoặc kéo dài tới nhánh, nhánh không có đường được thêm một đoạn đường 20 m để nối tiếp, mặt đất được san cho khớp. Một bước: Ctrl+Z hoàn tác
+Put right what is marked red first (every arm needs a road type)	Hãy sửa phần tô đỏ trước (mỗi nhánh cần một loại đường)
+Discard	Bỏ
+Forget this junction without building it (the map stays as it is)	Bỏ nút giao này mà không xây (bản đồ giữ nguyên)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	Trong khung nhìn: đường vàng là làn xe, đường xanh là vỉa hè, các chấm là đầu nhánh.
+This arm goes; a road of the map it joined stays as it is	Nhánh này bị bỏ; đường trên bản đồ mà nó nối vẫn giữ nguyên
+The way the arm leaves the junction, in degrees clockwise from north	Hướng nhánh rời nút giao, tính bằng độ theo chiều kim đồng hồ từ hướng bắc
+Turning an arm joined to a road bends the road's end onto it with a short piece	Xoay nhánh đã nối với đường sẽ uốn đầu đường vào nhánh bằng một đoạn ngắn
+Drag or type the direction	Kéo hoặc nhập hướng
+Turn it 15° anticlockwise	Xoay 15° ngược chiều kim đồng hồ
+Turn it 15° clockwise	Xoay 15° theo chiều kim đồng hồ
+Corner to arm	Góc tới nhánh
+The kerb's radius round the corner between this arm and the next one clockwise	Bán kính lề đường ở góc giữa nhánh này và nhánh kế tiếp theo chiều kim đồng hồ
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Lớn hơn: rẽ rộng và êm hơn, nhánh dài hơn; 0: góc nhọn
+From the junction's centre to the arm's end, where its road joins	Từ tâm nút giao tới đầu nhánh, nơi đường của nó nối vào
+Shortest	Ngắn nhất
+As short as its corners, crossing and stop line allow	Ngắn nhất mà các góc, vạch qua đường và vạch dừng cho phép
+It is never shorter than its corners and markings need	Không bao giờ ngắn hơn mức các góc và vạch kẻ đường cần
+Markings	Vạch kẻ đường
+Zebra crossing	Vạch qua đường
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Vạch qua đường cắt ngang nhánh này, kèm lối đi bộ nối vỉa hè của các góc
+A stop line across the lanes coming in	Vạch dừng cắt ngang các làn đi vào
+footways	vỉa hè
+kerb	lề đường
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Nối với đường trên bản đồ: làn và bề rộng lấy theo đường đó để khớp nhau. Muốn loại đường khác: xây nút giao, rồi đổi loại của đường.
+Road type (sets the lanes, widths and footways)	Loại đường (quyết định làn, bề rộng và vỉa hè)
+Lanes in	Làn vào
+Search road types	Tìm loại đường
+Words of the road type's name or folder	Từ trong tên hoặc thư mục của loại đường
+No road type loaded so far fits: wait a moment, search, or make one	Chưa có loại đường đã tải nào phù hợp: hãy đợi một chút, tìm kiếm, hoặc tạo mới
+Make a road type…	Tạo loại đường…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Mở cửa sổ loại đường, nơi làm đường với số làn và bề rộng tùy ý; sau đó nó hiện trong danh sách này
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Đã xây: một bước, Ctrl+Z hoàn tác. Đổi ở đây rồi áp dụng lại, hoặc đóng cửa sổ này.
+Complex junction built	Đã xây ngã tư phức hợp
+No road ends there: a new crossing of four arms to begin with	Không có đầu đường ở đó: bắt đầu bằng một nút giao mới bốn nhánh
+A road runs past there: it is cut in two, two arms. Add the others	Có đường chạy qua đó: nó bị cắt làm hai, thành hai nhánh. Hãy thêm các nhánh còn lại
+road ends found: each is an arm	đầu đường được tìm thấy: mỗi đầu là một nhánh
+Show only road types with so many lanes	Chỉ hiện loại đường có số làn này
+Change in the junction creator…	Sửa trong trình tạo nút giao…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Mở nút giao này trong trình tạo ngã tư phức hợp: nhánh, góc, vạch qua đường và loại đường
+Make it a complex junction…	Chuyển thành ngã tư phức hợp…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Mở trình tạo ngã tư phức hợp trên các đường của nút giao tự động này: góc, vạch qua đường và vạch kẻ đường theo ý bạn

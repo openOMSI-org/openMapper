@@ -3541,3 +3541,88 @@ Branch created; now on	Cabang dicipta; kini di
 Branch created:	Cabang dicipta:
 New branch from here	Cabang baharu dari sini
 A new branch that starts from this version	Cabang baharu yang bermula dari versi ini
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Dua lengan bersebelahan hampir selari: kerbnya disambung lurus
+A junction needs at least two arms	Persimpangan memerlukan sekurang-kurangnya dua lengan
+Two arms are too close together: spread them out	Dua lengan terlalu rapat: jarakkan
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Garis luar jalan raya bersilang dengan dirinya: kecilkan jejari sudut atau panjangkan lengan
+A road is too short to reach its arm: make the arm longer or the corner smaller	Sebatang jalan terlalu pendek untuk sampai ke lengannya: panjangkan lengan atau kecilkan sudut
+the junction's shape does not close	bentuk persimpangan tidak tertutup
+Open a map first	Buka peta dahulu
+Every arm needs a road type	Setiap lengan memerlukan jenis jalan
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Persimpangan yang dibuat mengikut ukuran di tempat jalan bertemu: lengan, sudut membulat, lintasan pejalan kaki dan garisan henti, dengan semua lorong bercantum
+1. Where	1. Lokasi
+Click the place in the view… (Esc: stop)	Klik tempat itu dalam paparan… (Esc: henti)
+Pick another place	Pilih tempat lain
+Click the place on the map	Klik tempat itu pada peta
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Klik tempat jalan bertemu. Hujung jalan berdekatan menjadi lengan persimpangan, jalan yang melalui situ dipotong dua, dan persimpangan openMapper di situ diganti (yang dibuat di sini dibuka untuk diubah)
+At the middle of the view	Di tengah paparan
+Start at the point the view looks at, from the roads there	Mula di titik yang dilihat oleh paparan, daripada jalan di situ
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Pilih tempat persimpangan. Jalannya ditemui di situ; kemudian tetapkan setiap lengan dan binanya.
+joined to roads on the map	bercantum dengan jalan pada peta
+with a new road	dengan jalan baharu
+Takes the place of the junction that is there now	Menggantikan persimpangan yang ada di situ sekarang
+2. Arms	2. Lengan
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Setiap jalan yang keluar dari persimpangan. Pilih satu untuk menetapkannya; ia ditanda oren dalam paparan
+no road type	tiada jenis jalan
+· road on the map	· jalan pada peta
+· new road	· jalan baharu
+Pick this arm to set it	Pilih lengan ini untuk menetapkannya
+Add an arm	Tambah lengan
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Lengan baharu di tengah-tengah ruang paling lebar, dengan jalan baharu sejenis jirannya
+Spread the new arms evenly	Sebarkan lengan baharu sama rata
+The arms with a new road spread evenly over the room the roads on the map leave	Lengan dengan jalan baharu disebarkan sama rata dalam ruang yang ditinggalkan oleh jalan pada peta
+3. The whole junction	3. Seluruh persimpangan
+How wide the zebra crossings are along the road	Lebar lintasan pejalan kaki di sepanjang jalan
+All on	Semua hidup
+A zebra crossing on every arm	Lintasan pejalan kaki pada setiap lengan
+All off	Semua mati
+No zebra crossings	Tiada lintasan pejalan kaki
+Every corner	Semua sudut
+Set the kerb's radius of every corner at once	Tetapkan jejari kerb semua sudut sekali gus
+Take back the last change made in the creator	Buat asal perubahan terakhir dalam pencipta
+Do again what was taken back	Buat semula yang telah dibuat asal
+4. Build	4. Bina
+Apply the changes	Guna perubahan
+Build the junction	Bina persimpangan
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Meletakkan persimpangan pada peta sebagai satu objek dengan lorong dan kaki limanya: jalan pada peta dipotong atau disambung hingga ke lengannya, lengan tanpa jalan mendapat jalan 20 m untuk diteruskan, tanah diselaraskan dengannya. Satu langkah: Ctrl+Z membuat asal
+Put right what is marked red first (every arm needs a road type)	Betulkan dahulu yang ditanda merah (setiap lengan memerlukan jenis jalan)
+Discard	Buang
+Forget this junction without building it (the map stays as it is)	Lupakan persimpangan ini tanpa membinanya (peta kekal seperti asal)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	Dalam paparan: garisan kuning ialah lorong lalu lintas, biru kaki lima, titik hujung lengan.
+This arm goes; a road of the map it joined stays as it is	Lengan ini dibuang; jalan pada peta yang bercantum dengannya kekal seperti asal
+The way the arm leaves the junction, in degrees clockwise from north	Arah lengan meninggalkan persimpangan, dalam darjah ikut arah jam dari utara
+Turning an arm joined to a road bends the road's end onto it with a short piece	Memusingkan lengan yang bercantum dengan jalan membengkokkan hujung jalan ke arahnya dengan bahagian pendek
+Drag or type the direction	Seret atau taip arahnya
+Turn it 15° anticlockwise	Pusing 15° lawan arah jam
+Turn it 15° clockwise	Pusing 15° ikut arah jam
+Corner to arm	Sudut ke lengan
+The kerb's radius round the corner between this arm and the next one clockwise	Jejari kerb di sudut antara lengan ini dan lengan seterusnya ikut arah jam
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Lebih besar: belokan lebih lebar dan licin serta lengan lebih panjang; 0: sudut tajam
+From the junction's centre to the arm's end, where its road joins	Dari pusat persimpangan ke hujung lengan, tempat jalannya bercantum
+Shortest	Terpendek
+As short as its corners, crossing and stop line allow	Sependek yang dibenarkan oleh sudut, lintasan dan garisan hentinya
+It is never shorter than its corners and markings need	Ia tidak pernah lebih pendek daripada yang diperlukan oleh sudut dan tandaannya
+Markings	Tandaan jalan
+Zebra crossing	Lintasan pejalan kaki
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Lintasan pejalan kaki merentasi lengan ini, dengan kaki lima di atasnya yang mencantumkan kaki lima sudut
+A stop line across the lanes coming in	Garisan henti merentasi lorong masuk
+footways	kaki lima
+kerb	kerb
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Bercantum dengan jalan pada peta: lorong dan lebarnya diambil daripada jalan itu supaya sejajar. Jenis jalan lain: bina persimpangan, kemudian tukar jenis jalan itu.
+Road type (sets the lanes, widths and footways)	Jenis jalan (menetapkan lorong, lebar dan kaki lima)
+Lanes in	Lorong masuk
+Search road types	Cari jenis jalan
+Words of the road type's name or folder	Perkataan daripada nama atau folder jenis jalan
+No road type loaded so far fits: wait a moment, search, or make one	Belum ada jenis jalan yang dimuatkan sesuai: tunggu sebentar, cari atau buat satu
+Make a road type…	Buat jenis jalan…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Membuka tetingkap jenis jalan, tempat jalan dengan sebarang lorong dan lebar dibuat; kemudian ia dipaparkan dalam senarai ini
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Dibina: satu langkah, Ctrl+Z membuat asal. Ubah di sini dan guna semula, atau tutup tetingkap ini.
+Complex junction built	Persimpangan kompleks dibina
+No road ends there: a new crossing of four arms to begin with	Tiada hujung jalan di situ: persimpangan baharu empat lengan sebagai permulaan
+A road runs past there: it is cut in two, two arms. Add the others	Ada jalan melalui situ: ia dipotong dua, jadi dua lengan. Tambah yang lain
+road ends found: each is an arm	hujung jalan ditemui: setiap satu menjadi lengan
+Show only road types with so many lanes	Tunjuk hanya jenis jalan dengan bilangan lorong ini
+Change in the junction creator…	Ubah dalam pencipta persimpangan…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Membuka persimpangan ini dalam pencipta persimpangan kompleks: lengan, sudut, lintasan dan jenis jalannya
+Make it a complex junction…	Jadikan persimpangan kompleks…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Membuka pencipta persimpangan kompleks pada jalan persimpangan automatik ini: sudut, lintasan dan tandaan sendiri

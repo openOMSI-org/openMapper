@@ -3541,3 +3541,88 @@ Branch created; now on	ब्रांच बनाई गई; अब इस प
 Branch created:	ब्रांच बनाई गई:
 New branch from here	यहाँ से नई ब्रांच
 A new branch that starts from this version	इस संस्करण से शुरू होने वाली नई ब्रांच
+Two neighbouring arms are almost parallel: their kerbs are joined straight	दो पड़ोसी आर्म लगभग समानांतर हैं: उनके कर्ब सीधे जोड़े जाते हैं
+A junction needs at least two arms	जंक्शन में कम से कम दो आर्म चाहिए
+Two arms are too close together: spread them out	दो आर्म बहुत पास हैं: उन्हें दूर-दूर करें
+The roadway's outline crosses itself: make the corners smaller or the arms longer	सड़क के तल की रूपरेखा खुद को काटती है: कोने छोटे करें या आर्म लंबे करें
+A road is too short to reach its arm: make the arm longer or the corner smaller	सड़क अपने आर्म तक पहुँचने के लिए बहुत छोटी है: आर्म लंबा करें या कोना छोटा करें
+the junction's shape does not close	जंक्शन का आकार बंद नहीं होता
+Open a map first	पहले नक्शा खोलें
+Every arm needs a road type	हर आर्म को सड़क प्रकार चाहिए
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	जहाँ सड़कें मिलती हैं वहाँ नाप से बना जंक्शन: उसके आर्म, गोल कोने, ज़ेब्रा क्रॉसिंग और स्टॉप लाइन, हर लेन जुड़ी हुई
+1. Where	1. कहाँ
+Click the place in the view… (Esc: stop)	व्यू में जगह पर क्लिक करें… (Esc: रोकें)
+Pick another place	दूसरी जगह चुनें
+Click the place on the map	नक्शे पर जगह पर क्लिक करें
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	जहाँ सड़कें मिलती हैं वहाँ क्लिक करें। पास के सड़क-सिरे जंक्शन के आर्म बन जाते हैं, पास से गुज़रती सड़क दो हिस्सों में कट जाती है, और वहाँ का openMapper जंक्शन ले लिया जाता है (यहाँ बना जंक्शन बदलने के लिए खुलता है)
+At the middle of the view	व्यू के बीच में
+Start at the point the view looks at, from the roads there	उस बिंदु से शुरू करें जिसे व्यू देख रहा है, वहाँ की सड़कों से
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	वह जगह चुनें जहाँ जंक्शन बनेगा। वहाँ की सड़कें अपने आप मिल जाती हैं; फिर हर आर्म सेट करें और उसे बनाएँ।
+joined to roads on the map	नक्शे की सड़कों से जुड़े
+with a new road	नई सड़क के साथ
+Takes the place of the junction that is there now	अभी वहाँ मौजूद जंक्शन की जगह लेता है
+2. Arms	2. आर्म
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	जंक्शन से निकलने वाली हर सड़क। सेट करने के लिए एक चुनें; व्यू में वह नारंगी दिखता है
+no road type	सड़क प्रकार नहीं
+· road on the map	· नक्शे की सड़क
+· new road	· नई सड़क
+Pick this arm to set it	सेट करने के लिए यह आर्म चुनें
+Add an arm	आर्म जोड़ें
+A new arm halfway round the widest gap, with a new road of its neighbour's type	सबसे चौड़े खाली हिस्से के बीच में नया आर्म, पड़ोसी के प्रकार की नई सड़क के साथ
+Spread the new arms evenly	नए आर्म बराबर फैलाएँ
+The arms with a new road spread evenly over the room the roads on the map leave	नई सड़क वाले आर्म नक्शे की सड़कों द्वारा छोड़ी जगह में बराबर फैलते हैं
+3. The whole junction	3. पूरा जंक्शन
+How wide the zebra crossings are along the road	सड़क की दिशा में ज़ेब्रा क्रॉसिंग की चौड़ाई
+All on	सब चालू
+A zebra crossing on every arm	हर आर्म पर ज़ेब्रा क्रॉसिंग
+All off	सब बंद
+No zebra crossings	कोई ज़ेब्रा क्रॉसिंग नहीं
+Every corner	हर कोना
+Set the kerb's radius of every corner at once	सभी कोनों के कर्ब की त्रिज्या एक साथ सेट करें
+Take back the last change made in the creator	क्रिएटर में किया आख़िरी बदलाव पूर्ववत करें
+Do again what was taken back	जो पूर्ववत किया उसे फिर करें
+4. Build	4. बनाएँ
+Apply the changes	बदलाव लागू करें
+Build the junction	जंक्शन बनाएँ
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	जंक्शन को उसकी लेनों और फ़ुटपाथों के साथ एक ऑब्जेक्ट के रूप में नक्शे पर रखता है: नक्शे की सड़कें उसके आर्म तक काटी या बढ़ाई जाती हैं, बिना सड़क वाले आर्म को आगे जुड़ने के लिए 20 m की सड़क मिलती है, ज़मीन उसके अनुसार की जाती है। एक कदम: Ctrl+Z इसे पूर्ववत करता है
+Put right what is marked red first (every arm needs a road type)	पहले लाल चिह्नित चीज़ें ठीक करें (हर आर्म को सड़क प्रकार चाहिए)
+Discard	छोड़ें
+Forget this junction without building it (the map stays as it is)	इस जंक्शन को बनाए बिना भूल जाएँ (नक्शा जैसा है वैसा रहता है)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	व्यू में: पीली रेखाएँ ट्रैफ़िक की लेन हैं, नीली फ़ुटपाथ, बिंदु आर्म के सिरे।
+This arm goes; a road of the map it joined stays as it is	यह आर्म हटता है; जिस नक्शे की सड़क से यह जुड़ा था वह जैसी है वैसी रहती है
+The way the arm leaves the junction, in degrees clockwise from north	आर्म जंक्शन से किस दिशा में निकलता है, उत्तर से घड़ी की दिशा में डिग्री में
+Turning an arm joined to a road bends the road's end onto it with a short piece	सड़क से जुड़े आर्म को घुमाने पर सड़क का सिरा एक छोटे टुकड़े से उस पर मुड़ जाता है
+Drag or type the direction	दिशा खींचें या टाइप करें
+Turn it 15° anticlockwise	15° घड़ी की उलटी दिशा में घुमाएँ
+Turn it 15° clockwise	15° घड़ी की दिशा में घुमाएँ
+Corner to arm	कोना: आर्म
+The kerb's radius round the corner between this arm and the next one clockwise	इस आर्म और घड़ी की दिशा में अगले आर्म के बीच के कोने पर कर्ब की त्रिज्या
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	बड़ा: चौड़ा, ज़्यादा सहज मोड़ और लंबे आर्म; 0: नुकीला कोना
+From the junction's centre to the arm's end, where its road joins	जंक्शन के केंद्र से आर्म के सिरे तक, जहाँ उसकी सड़क जुड़ती है
+Shortest	सबसे छोटी
+As short as its corners, crossing and stop line allow	जितना छोटा उसके कोने, क्रॉसिंग और स्टॉप लाइन अनुमति दें
+It is never shorter than its corners and markings need	यह कभी भी कोनों और मार्किंग की ज़रूरत से छोटा नहीं होता
+Markings	मार्किंग
+Zebra crossing	ज़ेब्रा क्रॉसिंग
+A zebra crossing over this arm, with a footway over it joining the corners' footways	इस आर्म के आर-पार ज़ेब्रा क्रॉसिंग, कोनों के फ़ुटपाथ जोड़ते फ़ुटपाथ के साथ
+A stop line across the lanes coming in	आने वाली लेनों के आर-पार स्टॉप लाइन
+footways	फ़ुटपाथ
+kerb	कर्ब
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	नक्शे की सड़क से जुड़ा: इसकी लेनें और चौड़ाइयाँ उसी सड़क की हैं, ताकि मेल खाएँ। दूसरा सड़क प्रकार: जंक्शन बनाएँ, फिर सड़क का प्रकार बदलें।
+Road type (sets the lanes, widths and footways)	सड़क प्रकार (लेन, चौड़ाई और फ़ुटपाथ तय करता है)
+Lanes in	आने वाली लेन
+Search road types	सड़क प्रकार खोजें
+Words of the road type's name or folder	सड़क प्रकार के नाम या फ़ोल्डर के शब्द
+No road type loaded so far fits: wait a moment, search, or make one	अब तक लोड हुआ कोई सड़क प्रकार फ़िट नहीं: थोड़ा रुकें, खोजें, या एक बनाएँ
+Make a road type…	सड़क प्रकार बनाएँ…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	सड़क प्रकार विंडो खोलता है, जहाँ कितनी भी लेन और चौड़ाई की सड़क बनती है; फिर वह इस सूची में दिखती है
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	बन गया: एक कदम, Ctrl+Z इसे पूर्ववत करता है। यहाँ बदलें और फिर से लागू करें, या यह विंडो बंद करें।
+Complex junction built	जटिल जंक्शन बन गया
+No road ends there: a new crossing of four arms to begin with	वहाँ कोई सड़क-सिरा नहीं: शुरुआत के लिए चार आर्म का नया जंक्शन
+A road runs past there: it is cut in two, two arms. Add the others	वहाँ से एक सड़क गुज़रती है: वह दो हिस्सों में कटती है, दो आर्म। बाकी जोड़ें
+road ends found: each is an arm	सड़क-सिरे मिले: हर एक आर्म है
+Show only road types with so many lanes	केवल इतनी लेनों वाले सड़क प्रकार दिखाएँ
+Change in the junction creator…	जंक्शन क्रिएटर में बदलें…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	इस जंक्शन को जटिल जंक्शन क्रिएटर में खोलता है: इसके आर्म, कोने, क्रॉसिंग और सड़क प्रकार
+Make it a complex junction…	इसे जटिल जंक्शन बनाएँ…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	इस स्वचालित जंक्शन की सड़कों पर जटिल जंक्शन क्रिएटर खोलता है: अपने कोने, क्रॉसिंग और मार्किंग
