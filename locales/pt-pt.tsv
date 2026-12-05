@@ -3944,3 +3944,218 @@ No vertex picked	Nenhum vértice selecionado
 Vertex (world, m)	Vértice (mundo, m)
 Middle of the picked vertices (world, m)	Meio dos vértices selecionados (mundo, m)
 Type a place to move the picked vertices there	Escreva uma posição para mover para lá os vértices selecionados
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	Edite o .sli deste spline: a sua secção transversal em 2D e 3D, faces, texturas e o seu mapeamento, faixas e perfis de altura
+Asphalt	Asfalto
+Concrete	Betão
+Cobblestones	Calçada
+Dirt	Terra
+Grass	Relva
+Gravel	Cascalho
+Deep snow	Neve profunda
+Snowfall	Nevão
+Could not find the file	Ficheiro não encontrado
+A new spline	Um novo spline
+Could not read the file	Não foi possível ler o ficheiro
+Not written	Não escrito
+Save the spline	Guardar o spline
+new spline	novo spline
+Start a new spline: one face 3 m wide with a lane	Comece um novo spline: uma face de 3 m de largura com uma faixa
+Open…	Abrir…
+Open a .sli file	Abrir um ficheiro .sli
+Selected road	Estrada selecionada
+Open the spline selected on the map:	Abrir o spline selecionado no mapa:
+The other splines of this folder: pick one to open it	Os outros splines desta pasta: escolha um para o abrir
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	Guarde o .sli (Ctrl+S). Um spline da instalação do OMSI 2 é guardado na pasta de conteúdo, no mesmo local
+Save the .sli under another name	Guardar o .sli com outro nome
+Save, then lay this road on the map with the Roads tool	Guarde e depois coloque esta estrada no mapa com a ferramenta Estradas
+Insert .sli…	Inserir .sli…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Traga faces, texturas e faixas de outro spline, ao lado deste, à direita
+Undo (Ctrl+Z)	Anular (Ctrl+Z)
+Redo (Ctrl+Y)	Refazer (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	A secção transversal e a estrada em 3D lado a lado
+Only the cross-section	Só a secção transversal
+Only the road in 3D	Só a estrada em 3D
+The file's text, to read or edit by hand	O texto do ficheiro, para ler ou editar à mão
+Back to a window	Voltar a uma janela
+Fill the screen	Preencher o ecrã
+Read the text as the spline (one step of the history)	Ler o texto como o spline (um passo do histórico)
+The text has no [texture], [profile] or [path]	O texto não tem [texture], [profile] nem [path]
+Show the text as the spline is now	Mostrar o texto como o spline está agora
+Changes not saved	Alterações não guardadas
+This spline has changes that are not saved.	Este spline tem alterações não guardadas.
+Save them, then go on	Guarde-as e continue
+Discard	Descartar
+Drop the changes and go on	Descartar as alterações e continuar
+Stay with this spline	Ficar neste spline
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	Um clique escolhe vértices da secção transversal (1); em 3D um vértice é a aresta que traça ao longo da estrada
+A click picks faces, the strips between two corners (2)	Um clique escolhe faces, as tiras entre dois vértices (2)
+Move joined corners together	Mover juntos os vértices unidos
+Snap to grid	Ajustar à grelha
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	Os vértices arrastados caem na grelha, as rotações fazem-se em passos de 5° e as escalas de 5% (Ctrl ao arrastar: o contrário)
+The grid's step	O passo da grelha
+Nothing selected: click a corner or a face, or draw a box	Nada selecionado: clique num vértice ou numa face, ou desenhe uma caixa
+corners	vértices
+lanes	faixas
+heights	alturas
+no name in the file	sem nome no ficheiro
+Strip	Tira
+The [profile] the selection is in, named by the comment the file has before it	O [profile] em que a seleção está, com o nome do comentário que tem antes no ficheiro
+Select every corner or face (Ctrl+A)	Selecionar todos os vértices ou faces (Ctrl+A)
+Whole strips	Tiras inteiras
+Grow the selection to the whole strips ([profile]) it touches (L)	Alargar a seleção às tiras inteiras ([profile]) que toca (L)
+Select nothing (Esc)	Não selecionar nada (Esc)
+Across	Transversal
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	Onde fica o meio da seleção, em metros à direita da linha do spline: ao escrever, a seleção move-se para lá
+The selection's middle above the spline's line	O meio da seleção acima da linha do spline
+The face's width across: its right corner moves, and with "push" the road to its right goes along	A largura da face: o seu vértice direito move-se e, com «empurrar», a estrada à sua direita vai junto
+push	empurrar
+A wider face pushes everything to its right along, a narrower one pulls it in	Uma face mais larga empurra tudo o que está à sua direita, uma mais estreita puxa-o para perto
+How much higher the face's second corner is than its first (a kerb's height, a slope)	Quanto o segundo vértice da face é mais alto do que o primeiro (a altura de um lancil, uma rampa)
+Length · slope	Comprimento · inclinação
+The angle the buttons turn by	O ângulo em que os botões rodam
+Turn the selection anticlockwise about its middle	Rodar a seleção no sentido anti-horário em torno do seu meio
+Turn the selection clockwise about its middle	Rodar a seleção no sentido horário em torno do seu meio
+Up	Cima
+Scale the selection about its middle by these factors	Escalar a seleção em torno do seu meio por estes fatores
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	Uma cópia da seleção ao lado, à sua direita (Ctrl+D). As faixas são adicionadas no fim, para os mapas manterem as suas
+Mirror the selection in place, about its middle (M)	Espelhar a seleção no mesmo sítio, em torno do seu meio (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	Uma cópia espelhada do outro lado da linha do spline: um passeio à esquerda a partir do da direita. As suas faixas vão no outro sentido
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Dividir ao meio cada face selecionada com um novo vértice no meio (clique direito numa face para a dividir onde clicar)
+Extend	Prolongar
+A new face from the selected end corner of a strip, a metre on the way its last face goes	Uma nova face a partir do vértice final selecionado de uma tira, um metro no sentido da sua última face
+New face	Nova face
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	Uma nova tira de uma face, com 3 m de largura, à direita de tudo, com a textura escolhida abaixo
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	Remover a seleção (Del): uma face corta a sua tira, um vértice une as faces dos dois lados
+Faces UV mapping	Mapeamento UV das faces
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	Espalhar a textura por igual nas faces selecionadas pelo comprimento, do início na largura (corrige um mapeamento esticado)
+The texture once across the selected faces, from 0 to 1	A textura uma vez na largura das faces selecionadas, de 0 a 1
+Slide the texture to the left by the step	Deslizar a textura para a esquerda pelo passo
+Slide the texture to the right by the step	Deslizar a textura para a direita pelo passo
+The texture the other way round across the faces	A textura do avesso na largura das faces
+U start	Início U
+Where across the texture the faces begin (0 its left edge, 1 its right)	Onde as faces começam na largura da textura (0 a margem esquerda, 1 a direita)
+U scale	Escala U
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	Quanto da textura cobre a largura das faces (1: uma vez, 2: duas vezes, negativo: espelhada)
+Keep U and V scale in step, so the texture keeps its proportions	Manter as escalas U e V a par, para a textura manter as proporções
+V scale	Escala V
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Quantas vezes a textura se repete por metro ao longo da estrada (o quarto valor de um [profilepnt] do OMSI)
+How far the arrows slide the texture	Quanto as setas deslizam a textura
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: a textura corre uma só vez por todo o spline, seja qual for o comprimento (fios caídos), em vez da escala V vezes por metro. É da textura, para todas as suas faces
+Texture properties	Propriedades da textura
+No texture: add one in the strip below	Sem textura: adicione uma na tira abaixo
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	O ficheiro da textura como o .sli o nomeia: procurado na pasta de texturas do spline, depois em Texture
+Change main texture…	Trocar a textura principal…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	Outra imagem para esta textura (todas as suas faces): uma da pasta de texturas do spline ou qualquer uma (copiada para lá)
+Alpha mode	Modo alfa
+No alpha	Sem alfa
+See-through	Transparente
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: o alfa da imagem faz buracos na face (uma vedação) ou deixa-a ver através (vidro); nenhum: sólida
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: a textura corre uma só vez por todo o spline, seja qual for o comprimento, em vez de por metro
+In the texture's .cfg (for everything using this picture)	No .cfg da textura (para tudo o que usa esta imagem)
+The picture is not found, so its .cfg cannot be set	A imagem não foi encontrada, por isso o seu .cfg não pode ser definido
+Moisture	Humidade
+[moisture]: the surface gets wet and dark in the rain	[moisture]: a superfície fica molhada e escura à chuva
+Puddles	Poças
+[puddles]: water stands on it in puddles in the rain	[puddles]: a água acumula-se em poças sobre ela à chuva
+Terrain mapping	Mapeamento de terreno
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: a textura é colocada pelas coordenadas do mapa, como o terreno, e não ao longo da estrada
+with alpha	com alfa
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: mapeamento de terreno com o alfa da imagem a misturar-se com o terreno
+Not set (asphalt)	Não definido (asfalto)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: sobre o que as rodas rolam (som e aderência; o Axle_SurfaceID dos scripts)
+Written with the next save	Escrito na próxima gravação
+Season pictures (folders beside the texture)	Imagens de estação (pastas ao lado da textura)
+summer's	de verão
+Choose the picture OMSI shows in this season: it is copied into	Escolha a imagem que o OMSI mostra nesta estação: é copiada para
+PBR settings… (openOMSI only)	Definições PBR… (só openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Mapas de normais, rugosidade e sombra feitos a partir das texturas deste spline. Só o openOMSI os desenha; o OMSI 2 ignora-os
+Patchwork chain	Cadeia de patchwork
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: a imagem é cortada no comprimento em partes que se seguem ao longo da estrada em ordem aleatória, conforme as letras da cadeia permitem
+Part length	Comprimento da parte
+About how many metres each part takes	Quantos metros, mais ou menos, ocupa cada parte
+Chain	Cadeia
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Letras: a parte i vai da letra i à letra i+1; as partes encontram-se onde as suas letras coincidem
+Weights	Pesos
+One digit per part: how often it is drawn	Um dígito por parte: com que frequência é sorteada
+Reversible	Reversível
+One 0 or 1 per part: whether it may also be laid backwards	Um 0 ou 1 por parte: se também pode ser colocada ao contrário
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	O OMSI ignora esta cadeia: precisa de um peso e um 0/1 por parte (um a menos do que letras)
+Lanes (paths)	Faixas (paths)
+Show the lanes in the views	Mostrar as faixas nas vistas
+Add lane	Adicionar faixa
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Uma nova faixa, com 3,5 m de largura, no meio da seleção (ou da linha do spline), apoiada nas faces dali. É adicionada no fim, para os números pelos quais os mapas conhecem as outras ficarem
+No lanes: nothing drives or walks on this spline	Sem faixas: nada circula nem anda neste spline
+Select the lane (its number is how maps and timetables know it)	Selecionar a faixa (o seu número é como os mapas e horários a conhecem)
+Who uses the lane: cars and buses, people, trains and trams	Quem usa a faixa: carros e autocarros, pessoas, comboios e elétricos
+The lane's middle, metres to the right of the spline's line	O meio da faixa, em metros à direita da linha do spline
+The lane's width	A largura da faixa
+↑ along the spline	↑ ao longo do spline
+↓ against it	↓ contra ele
+↕ both ways	↕ nos dois sentidos
+Which way the lane is driven or walked	Em que sentido a faixa é percorrida de carro ou a pé
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	Remover a faixa (as seguintes ficam com um número a menos: os mapas que as usam podem precisar de verificação)
+How high the lane runs above the spline's line	A que altura a faixa passa acima da linha do spline
+Written as [path_2], with a sixth value some add-ons use	Escrita como [path_2], com um sexto valor que alguns add-ons usam
+[path_2]'s sixth value	Sexto valor de [path_2]
+Show the height profiles in the views (dashed, light blue)	Mostrar os perfis de altura nas vistas (tracejados, azul-claro)
+From the faces	A partir das faces
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	Refazer os perfis de altura a partir do topo das faces (sem paredes): por onde os veículos circulam e as pessoas andam. Os que existem são substituídos
+A height profile under each selected face (or a flat one 3 m wide)	Um perfil de altura sob cada face selecionada (ou um plano de 3 m de largura)
+Select the height profile	Selecionar o perfil de altura
+Where it starts across	Onde começa na largura
+Where it ends across	Onde termina na largura
+Its height at the start	A sua altura no início
+Its height at the end	A sua altura no fim
+Take it away	Removê-lo
+Half cant width	Meia largura de escala
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: metade da largura sobre a qual se mede uma escala (sobrelevação); os carris usam metade da bitola
+Only in the editor	Só no editor
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: o spline não é desenhado no jogo (um caminho de IA sob uma estrada)
+[length] as the file gives it	[length] como o ficheiro o dá
+Rail values ([rail_enh], [third_rail])	Valores de carril ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	Um valor do bloco, pela ordem em que o ficheiro os escreve
+Terrain hole outlines	Contornos de buracos no terreno
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: mantidos como estão (edite-os na vista Texto)
+Split the face here	Dividir a face aqui
+A new corner in the face where you clicked	Um novo vértice na face onde clicou
+Select the whole strip	Selecionar a tira inteira
+Every face of this [profile] (double-click does it too)	Todas as faces deste [profile] (o duplo clique também o faz)
+Give this texture to the selected faces	Dar esta textura às faces selecionadas
+A copy beside it, to its right (Ctrl+D)	Uma cópia ao lado, à sua direita (Ctrl+D)
+Mirror copy to the other side	Cópia espelhada para o outro lado
+A mirrored copy on the other side of the spline's line	Uma cópia espelhada do outro lado da linha do spline
+Mirror in place	Espelhar no mesmo sítio
+Mirror about the selection's middle (M)	Espelhar em torno do meio da seleção (M)
+Take the selection away (Del)	Remover a seleção (Del)
+Add a lane here	Adicionar uma faixa aqui
+A new lane, 3.5 m wide, where you clicked, on the faces there	Uma nova faixa, com 3,5 m de largura, onde clicou, nas faces dali
+No textures: add one	Sem texturas: adicione uma
+TEXTURES	TEXTURAS
+Add new	Adicionar nova
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Adicionar uma textura: uma das imagens da pasta de texturas do spline, ou qualquer imagem (copiada para lá)
+Move the texture one place to the left (its faces keep their picture)	Mover a textura um lugar para a esquerda (as suas faces mantêm a imagem)
+Move the texture one place to the right (its faces keep their picture)	Mover a textura um lugar para a direita (as suas faces mantêm a imagem)
+Take the texture away: its faces take the texture before it	Remover a textura: as suas faces ficam com a textura anterior
+Take the texture away	Remover a textura
+The picture is not found	A imagem não foi encontrada
+Faces drawn with it:	Faces desenhadas com ela:
+Click: give it to the selected faces	Clique: dar às faces selecionadas
+Click: show its properties. Double-click: select its faces	Clique: mostrar as propriedades. Duplo clique: selecionar as suas faces
+The spline's texture folder has no pictures	A pasta de texturas do spline não tem imagens
+In the spline's texture folder:	Na pasta de texturas do spline:
+Other picture…	Outra imagem…
+Any picture: it is copied into the spline's texture folder	Qualquer imagem: é copiada para a pasta de texturas do spline
+Turning (Ctrl: free)	Rotação (Ctrl: livre)
+Scaling (Ctrl: free)	Escala (Ctrl: livre)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	Escolha vértices da secção transversal (1). Em 3D um vértice é a aresta que traça ao longo da estrada
+Pick faces: the strip between two corners along the road (2)	Escolha faces: a tira entre dois vértices ao longo da estrada (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Alças de movimento (W): arraste uma seta para mover ao longo dela, o círculo para mover livremente
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Alça de rotação (E): arraste o anel para rodar a seleção em torno do seu meio (em passos de 5° com o ajuste)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Alças de escala (R): arraste um quadrado para esticar nesse eixo, o círculo para ambos
+Show the whole cross-section (F)	Mostrar a secção transversal inteira (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	Que imagens das texturas mostrar: o OMSI vai buscar as de uma estação às pastas Winter, WinterSnow e WinterSnowfall ao lado delas
+How long a stretch of the road the view shows (only the view)	Que troço da estrada a vista mostra (só a vista)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Curve o troço com este raio para ver a secção transversal numa curva: positivo para a direita, 0 reto (só a vista)
+Front	Frontal
+Look along the road from its start	Olhe ao longo da estrada desde o início

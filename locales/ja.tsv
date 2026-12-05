@@ -3944,3 +3944,218 @@ No vertex picked	頂点が選択されていません
 Vertex (world, m)	頂点（ワールド、m）
 Middle of the picked vertices (world, m)	選択した頂点の中心（ワールド、m）
 Type a place to move the picked vertices there	座標を入力すると、選択した頂点をそこへ移動します
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	このスプラインの .sli を編集：断面を2Dと3Dで、面、テクスチャとそのマッピング、車線、高さプロファイル
+Asphalt	アスファルト
+Concrete	コンクリート
+Cobblestones	石畳
+Dirt	土
+Grass	草
+Gravel	砂利
+Deep snow	深い雪
+Snowfall	降雪
+Could not find the file	ファイルが見つかりません
+A new spline	新しいスプライン
+Could not read the file	ファイルを読み込めません
+Not written	書き込まれていません
+Save the spline	スプラインを保存
+new spline	新しいスプライン
+Start a new spline: one face 3 m wide with a lane	新しいスプラインを開始：車線付きの幅3 mの面1つ
+Open…	開く…
+Open a .sli file	.sli ファイルを開く
+Selected road	選択した道路
+Open the spline selected on the map:	マップで選択したスプラインを開く：
+The other splines of this folder: pick one to open it	このフォルダーの他のスプライン：選んで開く
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	.sli を保存 (Ctrl+S)。OMSI 2 インストール内のスプラインは、同じ場所のコンテンツフォルダーに保存されます
+Save the .sli under another name	.sli を別名で保存
+Save, then lay this road on the map with the Roads tool	保存してから、道路ツールでこの道路をマップに配置
+Insert .sli…	.sli を挿入…
+Bring another spline's faces, textures and lanes in, beside this one on the right	別のスプラインの面、テクスチャ、車線を、このスプラインの右側に取り込む
+Undo (Ctrl+Z)	元に戻す (Ctrl+Z)
+Redo (Ctrl+Y)	やり直し (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	断面と3Dの道路を並べて表示
+Only the cross-section	断面のみ
+Only the road in 3D	3Dの道路のみ
+The file's text, to read or edit by hand	ファイルのテキスト：読むことも手で編集することもできます
+Back to a window	ウィンドウに戻す
+Fill the screen	全画面表示
+Read the text as the spline (one step of the history)	テキストをスプラインとして読み込む (履歴の1ステップ)
+The text has no [texture], [profile] or [path]	テキストに [texture]、[profile]、[path] がありません
+Show the text as the spline is now	現在のスプラインをテキストで表示
+Changes not saved	変更が保存されていません
+This spline has changes that are not saved.	このスプラインには保存されていない変更があります。
+Save them, then go on	保存して続行
+Discard	破棄
+Drop the changes and go on	変更を破棄して続行
+Stay with this spline	このスプラインに留まる
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	クリックで断面の角を選択 (1)。3Dでは、角は道路に沿って描かれる辺です
+A click picks faces, the strips between two corners (2)	クリックで面、つまり2つの角の間のストリップを選択 (2)
+Move joined corners together	つながった角を一緒に動かす
+Snap to grid	グリッドにスナップ
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	ドラッグした角はグリッドに、回転は5°刻み、拡大縮小は5%刻みで合わせます (ドラッグ中に Ctrl：逆の動作)
+The grid's step	グリッドの間隔
+Nothing selected: click a corner or a face, or draw a box	未選択：角か面をクリックするか、範囲をドラッグしてください
+corners	角
+lanes	車線
+heights	高さ
+no name in the file	ファイルに名前なし
+Strip	ストリップ
+The [profile] the selection is in, named by the comment the file has before it	選択が含まれる [profile]。ファイルでその前にあるコメントが名前になります
+Select every corner or face (Ctrl+A)	すべての角または面を選択 (Ctrl+A)
+Whole strips	ストリップ全体
+Grow the selection to the whole strips ([profile]) it touches (L)	選択をそれが触れているストリップ ([profile]) 全体に広げる (L)
+Select nothing (Esc)	選択を解除 (Esc)
+Across	横位置
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	選択の中心の位置：スプラインの線から右へのメートル数。入力すると選択が移動します
+The selection's middle above the spline's line	スプラインの線に対する選択の中心の高さ
+The face's width across: its right corner moves, and with "push" the road to its right goes along	面の横幅：右側の角が動き、「押す」を使うと右隣の道路も一緒に動きます
+push	押す
+A wider face pushes everything to its right along, a narrower one pulls it in	面を広げると右側のものすべてが押され、狭めると引き寄せられます
+How much higher the face's second corner is than its first (a kerb's height, a slope)	面の2つ目の角が1つ目よりどれだけ高いか (縁石の高さ、斜面)
+Length · slope	長さ · 勾配
+The angle the buttons turn by	ボタンで回転させる角度
+Turn the selection anticlockwise about its middle	選択をその中心を軸に反時計回りに回転
+Turn the selection clockwise about its middle	選択をその中心を軸に時計回りに回転
+Up	上
+Scale the selection about its middle by these factors	選択をその中心を基準にこの倍率で拡大縮小
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	選択の複製を右隣に作成 (Ctrl+D)。車線は末尾に追加されるので、マップの参照は変わりません
+Mirror the selection in place, about its middle (M)	選択をその中心を軸にその場でミラー (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	スプラインの線の反対側にミラーした複製：右側の歩道から左側の歩道を作ります。車線の向きは逆になります
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	選択した各面を中央の新しい角で二分割 (面を右クリックすると、クリックした位置で分割)
+Extend	延長
+A new face from the selected end corner of a strip, a metre on the way its last face goes	ストリップの選択した端の角から、最後の面の向きに1 m進む新しい面
+New face	新しい面
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	下で選んだテクスチャで、すべての右側に幅3 mの面1つの新しいストリップ
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	選択を削除 (Del)：面はストリップを分断し、角は両側の面をつなぎます
+Faces UV mapping	面のUVマッピング
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	テクスチャを選択した面の長さに合わせて、始点から幅方向に均等に敷く (伸びたマッピングを補正)
+The texture once across the selected faces, from 0 to 1	選択した面にテクスチャを0から1まで1回敷く
+Slide the texture to the left by the step	テクスチャをステップ分だけ左へずらす
+Slide the texture to the right by the step	テクスチャをステップ分だけ右へずらす
+The texture the other way round across the faces	面にテクスチャを逆向きに敷く
+U start	U 開始
+Where across the texture the faces begin (0 its left edge, 1 its right)	面がテクスチャのどこから始まるか (0は左端、1は右端)
+U scale	U スケール
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	面にテクスチャがどれだけ入るか (1：1回、2：2回、負の値：反転)
+Keep U and V scale in step, so the texture keeps its proportions	U と V のスケールを連動させ、テクスチャの縦横比を保つ
+V scale	V スケール
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	道路に沿ってテクスチャが1メートルあたり何回繰り返されるか (OMSI の [profilepnt] の4番目の値)
+How far the arrows slide the texture	矢印でテクスチャをずらす量
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]：テクスチャは、長さにかかわらずスプライン全体に1回敷かれます (垂れ下がる電線など)。V スケール回/メートルではありません。テクスチャの設定で、そのすべての面に適用されます
+Texture properties	テクスチャのプロパティ
+No texture: add one in the strip below	テクスチャなし：下のストリップで追加してください
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	.sli に書かれたテクスチャのファイル：スプラインの texture フォルダー、次に Texture で探します
+Change main texture…	メインテクスチャを変更…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	このテクスチャ (すべての面) の別の画像：スプラインの texture フォルダー内か任意の画像 (そこにコピーされます)
+Alpha mode	アルファモード
+No alpha	アルファなし
+See-through	透過
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]：画像のアルファで面に穴を開ける (フェンス) か透かして見せる (ガラス)。なし：不透明
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]：テクスチャは、長さにかかわらずスプライン全体に1回敷かれます。メートルあたりではありません
+In the texture's .cfg (for everything using this picture)	テクスチャの .cfg (この画像を使うすべてに適用)
+The picture is not found, so its .cfg cannot be set	画像が見つからないため、.cfg を設定できません
+Moisture	湿気
+[moisture]: the surface gets wet and dark in the rain	[moisture]：雨で表面が濡れて暗くなります
+Puddles	水たまり
+[puddles]: water stands on it in puddles in the rain	[puddles]：雨で水たまりができます
+Terrain mapping	地形マッピング
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]：テクスチャを道路に沿わず、地面と同じくマップの座標で敷きます
+with alpha	アルファ付き
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]：画像のアルファが地面に溶け込む地形マッピング
+Not set (asphalt)	未設定 (アスファルト)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]：車輪が走る路面 (音とグリップ。スクリプトの Axle_SurfaceID)
+Written with the next save	次の保存時に書き込まれます
+Season pictures (folders beside the texture)	季節の画像 (テクスチャの隣のフォルダー)
+summer's	夏用
+Choose the picture OMSI shows in this season: it is copied into	この季節に OMSI が表示する画像を選択：コピー先
+PBR settings… (openOMSI only)	PBR 設定… (openOMSI のみ)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	このスプラインのテクスチャから作った法線、ラフネス、シャドウのマップ。openOMSI のみが描画し、OMSI 2 は無視します
+Patchwork chain	パッチワークチェーン
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]：画像は縦方向に分割され、チェーンの文字が許す範囲でランダムな順に道路に沿って並びます
+Part length	パーツの長さ
+About how many metres each part takes	各パーツがおおよそ何メートルか
+Chain	チェーン
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	文字：パーツ i は文字 i から文字 i+1 まで。文字が一致する所でパーツが接続されます
+Weights	重み
+One digit per part: how often it is drawn	パーツごとに1桁：選ばれやすさ
+Reversible	可逆
+One 0 or 1 per part: whether it may also be laid backwards	パーツごとに0か1：逆向きに敷いてもよいか
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI はこのチェーンを無視します：パーツごとに重み1つと0/1を1つ (文字より1つ少ない数) 必要です
+Lanes (paths)	車線 (パス)
+Show the lanes in the views	ビューに車線を表示
+Add lane	車線を追加
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	選択範囲 (またはスプラインの線) の中央に、その下の面の上に幅3.5 mの新しい車線。末尾に追加されるので、マップが参照する他の番号は変わりません
+No lanes: nothing drives or walks on this spline	車線なし：このスプラインを走行・歩行するものはありません
+Select the lane (its number is how maps and timetables know it)	車線を選択 (その番号でマップや時刻表が参照します)
+Who uses the lane: cars and buses, people, trains and trams	車線の利用者：車とバス、人、列車と路面電車
+The lane's middle, metres to the right of the spline's line	車線の中央：スプラインの線から右へのメートル数
+The lane's width	車線の幅
+↑ along the spline	↑ スプラインに沿って
+↓ against it	↓ 逆向き
+↕ both ways	↕ 両方向
+Which way the lane is driven or walked	車線を走行・歩行する向き
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	車線を削除 (後ろの車線の番号が1つ減ります。それを使うマップは確認が必要かもしれません)
+How high the lane runs above the spline's line	スプラインの線から車線までの高さ
+Written as [path_2], with a sixth value some add-ons use	[path_2] として書き込み、一部のアドオンが使う6番目の値を付けます
+[path_2]'s sixth value	[path_2] の6番目の値
+Show the height profiles in the views (dashed, light blue)	ビューに高さプロファイルを表示 (破線、水色)
+From the faces	面から
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	面の上面 (壁を除く) から高さプロファイルを作り直す：車両が走り人が歩く場所。既存のものは置き換えられます
+A height profile under each selected face (or a flat one 3 m wide)	選択した各面の下に高さプロファイル (または幅3 mの平坦なもの)
+Select the height profile	高さプロファイルを選択
+Where it starts across	横方向の始点
+Where it ends across	横方向の終点
+Its height at the start	始点の高さ
+Its height at the end	終点の高さ
+Take it away	削除
+Half cant width	カント幅の半分
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]：カント (片勾配) を測る幅の半分。レールは軌間の半分を使います
+Only in the editor	エディターのみ
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]：スプラインはゲームで描画されません (道路の下の AI パスなど)
+[length] as the file gives it	ファイルにある [length] のまま
+Rail values ([rail_enh], [third_rail])	レールの値 ([rail_enh]、[third_rail])
+A value of the block, in the order the file writes them	ファイルが書く順序でのブロックの値
+Terrain hole outlines	地形の穴の輪郭
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]：そのまま保持されます (テキストビューで編集)
+Split the face here	ここで面を分割
+A new corner in the face where you clicked	クリックした位置の面に新しい角を追加
+Select the whole strip	ストリップ全体を選択
+Every face of this [profile] (double-click does it too)	この [profile] のすべての面 (ダブルクリックでも可)
+Give this texture to the selected faces	このテクスチャを選択した面に適用
+A copy beside it, to its right (Ctrl+D)	右隣に複製 (Ctrl+D)
+Mirror copy to the other side	反対側にミラー複製
+A mirrored copy on the other side of the spline's line	スプラインの線の反対側にミラーした複製
+Mirror in place	その場でミラー
+Mirror about the selection's middle (M)	選択の中心を軸にミラー (M)
+Take the selection away (Del)	選択を削除 (Del)
+Add a lane here	ここに車線を追加
+A new lane, 3.5 m wide, where you clicked, on the faces there	クリックした位置の面の上に幅3.5 mの新しい車線
+No textures: add one	テクスチャなし：追加してください
+TEXTURES	テクスチャ
+Add new	新規追加
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	テクスチャを追加：スプラインの texture フォルダー内の画像か任意の画像 (そこにコピーされます)
+Move the texture one place to the left (its faces keep their picture)	テクスチャを1つ左へ移動 (面は画像を保持)
+Move the texture one place to the right (its faces keep their picture)	テクスチャを1つ右へ移動 (面は画像を保持)
+Take the texture away: its faces take the texture before it	テクスチャを削除：その面は1つ前のテクスチャになります
+Take the texture away	テクスチャを削除
+The picture is not found	画像が見つかりません
+Faces drawn with it:	これを使う面：
+Click: give it to the selected faces	クリック：選択した面に適用
+Click: show its properties. Double-click: select its faces	クリック：プロパティを表示。ダブルクリック：その面を選択
+The spline's texture folder has no pictures	スプラインの texture フォルダーに画像がありません
+In the spline's texture folder:	スプラインの texture フォルダー内：
+Other picture…	その他の画像…
+Any picture: it is copied into the spline's texture folder	任意の画像：スプラインの texture フォルダーにコピーされます
+Turning (Ctrl: free)	回転 (Ctrl：自由)
+Scaling (Ctrl: free)	拡大縮小 (Ctrl：自由)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	断面の角を選択 (1)。3Dでは、角は道路に沿って描かれる辺です
+Pick faces: the strip between two corners along the road (2)	面を選択：道路に沿った2つの角の間のストリップ (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	移動ハンドル (W)：矢印をドラッグでその方向に、円で自由に移動
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	回転ハンドル (E)：リングをドラッグして選択を中心で回転 (スナップ中は5°刻み)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	拡大縮小ハンドル (R)：四角をドラッグでその軸方向に伸縮、円で両方
+Show the whole cross-section (F)	断面全体を表示 (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	テクスチャのどの画像を表示するか：OMSI は季節の画像を隣の Winter、WinterSnow、WinterSnowfall フォルダーから取ります
+How long a stretch of the road the view shows (only the view)	ビューに表示する道路の長さ (表示のみ)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	この半径に曲げて、カーブでの断面を確認：右が正、0は直線 (表示のみ)
+Front	前面
+Look along the road from its start	道路を始点から見る

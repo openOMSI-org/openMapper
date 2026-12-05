@@ -3944,3 +3944,218 @@ No vertex picked	ไม่ได้เลือกจุดยอด
 Vertex (world, m)	จุดยอด (โลก, m)
 Middle of the picked vertices (world, m)	กึ่งกลางของจุดยอดที่เลือก (โลก, m)
 Type a place to move the picked vertices there	พิมพ์ตำแหน่งเพื่อย้ายจุดยอดที่เลือกไปที่นั่น
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	แก้ไข .sli ของสไปลน์นี้: หน้าตัดแบบ 2D และ 3D, หน้า, พื้นผิวและการแมป, เลน และโปรไฟล์ความสูง
+Asphalt	แอสฟัลต์
+Concrete	คอนกรีต
+Cobblestones	หินปู
+Dirt	ดิน
+Grass	หญ้า
+Gravel	กรวด
+Deep snow	หิมะหนา
+Snowfall	หิมะตก
+Could not find the file	ไม่พบไฟล์
+A new spline	สไปลน์ใหม่
+Could not read the file	อ่านไฟล์ไม่ได้
+Not written	ยังไม่ได้เขียน
+Save the spline	บันทึกสไปลน์
+new spline	สไปลน์ใหม่
+Start a new spline: one face 3 m wide with a lane	เริ่มสไปลน์ใหม่: หนึ่งหน้ากว้าง 3 m พร้อมหนึ่งเลน
+Open…	เปิด…
+Open a .sli file	เปิดไฟล์ .sli
+Selected road	ถนนที่เลือก
+Open the spline selected on the map:	เปิดสไปลน์ที่เลือกบนแผนที่:
+The other splines of this folder: pick one to open it	สไปลน์อื่นในโฟลเดอร์นี้: เลือกหนึ่งอันเพื่อเปิด
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	บันทึก .sli (Ctrl+S) สไปลน์ของการติดตั้ง OMSI 2 จะถูกบันทึกลงโฟลเดอร์เนื้อหา ในตำแหน่งเดียวกัน
+Save the .sli under another name	บันทึก .sli ในชื่ออื่น
+Save, then lay this road on the map with the Roads tool	บันทึก แล้ววางถนนนี้บนแผนที่ด้วยเครื่องมือถนน
+Insert .sli…	แทรก .sli…
+Bring another spline's faces, textures and lanes in, beside this one on the right	นำหน้า พื้นผิว และเลนของสไปลน์อื่นมาไว้ทางขวาของอันนี้
+Undo (Ctrl+Z)	เลิกทำ (Ctrl+Z)
+Redo (Ctrl+Y)	ทำซ้ำ (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	หน้าตัดและถนนแบบ 3D เคียงข้างกัน
+Only the cross-section	เฉพาะหน้าตัด
+Only the road in 3D	เฉพาะถนนแบบ 3D
+The file's text, to read or edit by hand	ข้อความของไฟล์ สำหรับอ่านหรือแก้ไขด้วยมือ
+Back to a window	กลับเป็นหน้าต่าง
+Fill the screen	เต็มหน้าจอ
+Read the text as the spline (one step of the history)	อ่านข้อความเป็นสไปลน์ (หนึ่งขั้นในประวัติ)
+The text has no [texture], [profile] or [path]	ข้อความไม่มี [texture], [profile] หรือ [path]
+Show the text as the spline is now	แสดงข้อความตามสไปลน์ในตอนนี้
+Changes not saved	ยังไม่ได้บันทึกการเปลี่ยนแปลง
+This spline has changes that are not saved.	สไปลน์นี้มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก
+Save them, then go on	บันทึก แล้วไปต่อ
+Discard	ทิ้ง
+Drop the changes and go on	ทิ้งการเปลี่ยนแปลงแล้วไปต่อ
+Stay with this spline	อยู่กับสไปลน์นี้ต่อ
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	คลิกเพื่อเลือกจุดมุมของหน้าตัด (1); ใน 3D จุดมุมคือขอบที่ลากไปตามถนน
+A click picks faces, the strips between two corners (2)	คลิกเพื่อเลือกหน้า คือแถบระหว่างสองจุดมุม (2)
+Move joined corners together	ย้ายจุดมุมที่เชื่อมกันไปด้วยกัน
+Snap to grid	สแนปเข้ากริด
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	จุดมุมที่ลากจะวางบนกริด หมุนทีละ 5° ปรับขนาดทีละ 5% (กด Ctrl ขณะลาก: ตรงข้าม)
+The grid's step	ระยะก้าวของกริด
+Nothing selected: click a corner or a face, or draw a box	ไม่ได้เลือกอะไร: คลิกจุดมุมหรือหน้า หรือลากกรอบ
+corners	จุดมุม
+lanes	เลน
+heights	ความสูง
+no name in the file	ไม่มีชื่อในไฟล์
+Strip	แถบ
+The [profile] the selection is in, named by the comment the file has before it	[profile] ที่ส่วนที่เลือกอยู่ ตั้งชื่อตามคอมเมนต์ที่ไฟล์เขียนไว้ก่อนหน้า
+Select every corner or face (Ctrl+A)	เลือกจุดมุมหรือหน้าทั้งหมด (Ctrl+A)
+Whole strips	ทั้งแถบ
+Grow the selection to the whole strips ([profile]) it touches (L)	ขยายส่วนที่เลือกให้เป็นทั้งแถบ ([profile]) ที่แตะอยู่ (L)
+Select nothing (Esc)	ไม่เลือกอะไร (Esc)
+Across	ตามขวาง
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	ตำแหน่งกลางของส่วนที่เลือก เป็นเมตรไปทางขวาของเส้นสไปลน์: พิมพ์แล้วส่วนที่เลือกจะย้ายไปที่นั่น
+The selection's middle above the spline's line	กลางของส่วนที่เลือกเหนือเส้นสไปลน์
+The face's width across: its right corner moves, and with "push" the road to its right goes along	ความกว้างของหน้าตามขวาง: จุดมุมขวาจะขยับ และถ้าเปิด "ดัน" ถนนทางขวาจะขยับไปด้วย
+push	ดัน
+A wider face pushes everything to its right along, a narrower one pulls it in	หน้าที่กว้างขึ้นจะดันทุกอย่างทางขวาไปด้วย หน้าที่แคบลงจะดึงเข้ามา
+How much higher the face's second corner is than its first (a kerb's height, a slope)	จุดมุมที่สองของหน้าสูงกว่าจุดแรกเท่าไร (ความสูงของขอบทาง, ทางลาด)
+Length · slope	ความยาว · ความลาด
+The angle the buttons turn by	มุมที่ปุ่มหมุนต่อครั้ง
+Turn the selection anticlockwise about its middle	หมุนส่วนที่เลือกทวนเข็มนาฬิการอบจุดกลาง
+Turn the selection clockwise about its middle	หมุนส่วนที่เลือกตามเข็มนาฬิการอบจุดกลาง
+Up	ขึ้น
+Scale the selection about its middle by these factors	ปรับขนาดส่วนที่เลือกรอบจุดกลางด้วยตัวคูณเหล่านี้
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	สำเนาของส่วนที่เลือกไว้ข้างๆ ทางขวา (Ctrl+D) เลนจะเพิ่มต่อท้าย แผนที่จึงยังใช้เลนเดิมได้
+Mirror the selection in place, about its middle (M)	สะท้อนส่วนที่เลือกอยู่กับที่ รอบจุดกลาง (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	สำเนาสะท้อนอีกด้านของเส้นสไปลน์: ทางเท้าซ้ายจากทางเท้าขวา เลนของมันไปทางกลับกัน
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	แบ่งหน้าที่เลือกครึ่งหนึ่งด้วยจุดมุมใหม่ตรงกลาง (คลิกขวาที่หน้าเพื่อแบ่งตรงที่คลิก)
+Extend	ต่อ
+A new face from the selected end corner of a strip, a metre on the way its last face goes	หน้าใหม่จากจุดมุมปลายของแถบที่เลือก ยาวหนึ่งเมตรไปตามทิศของหน้าสุดท้าย
+New face	หน้าใหม่
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	แถบใหม่หนึ่งหน้า กว้าง 3 m ทางขวาสุด ใช้พื้นผิวที่เลือกด้านล่าง
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	เอาส่วนที่เลือกออก (Del): หน้าจะตัดแถบของมัน จุดมุมจะเชื่อมหน้าสองข้าง
+Faces UV mapping	การแมป UV ของหน้า
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	ปูพื้นผิวบนหน้าที่เลือกให้สม่ำเสมอตามความยาว จากจุดเริ่มต้นตลอดความกว้าง (แก้การแมปที่ยืด)
+The texture once across the selected faces, from 0 to 1	พื้นผิวหนึ่งครั้งข้ามหน้าที่เลือก จาก 0 ถึง 1
+Slide the texture to the left by the step	เลื่อนพื้นผิวไปทางซ้ายตามระยะก้าว
+Slide the texture to the right by the step	เลื่อนพื้นผิวไปทางขวาตามระยะก้าว
+The texture the other way round across the faces	พื้นผิวกลับด้านข้ามหน้า
+U start	U เริ่มต้น
+Where across the texture the faces begin (0 its left edge, 1 its right)	หน้าเริ่มตรงไหนของพื้นผิว (0 ขอบซ้าย 1 ขอบขวา)
+U scale	U สเกล
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	พื้นผิวกินพื้นที่ข้ามหน้าเท่าไร (1: ครั้งเดียว 2: สองครั้ง ค่าลบ: สะท้อน)
+Keep U and V scale in step, so the texture keeps its proportions	รักษาสเกล U และ V ให้เท่ากัน พื้นผิวจะได้ไม่เพี้ยนสัดส่วน
+V scale	V สเกล
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	พื้นผิวซ้ำกี่ครั้งต่อเมตรตามถนน (ค่าที่สี่ของ [profilepnt] ใน OMSI)
+How far the arrows slide the texture	ลูกศรเลื่อนพื้นผิวเท่าไร
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: พื้นผิววิ่งครั้งเดียวตลอดสไปลน์ ยาวเท่าไรก็ตาม (สายห้อย) แทนที่จะ V สเกลครั้งต่อเมตร เป็นของพื้นผิว สำหรับทุกหน้าของมัน
+Texture properties	คุณสมบัติพื้นผิว
+No texture: add one in the strip below	ไม่มีพื้นผิว: เพิ่มในแถบด้านล่าง
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	ไฟล์ของพื้นผิวตามที่ .sli ระบุ: หาในโฟลเดอร์ texture ของสไปลน์ แล้วจึงใน Texture
+Change main texture…	เปลี่ยนพื้นผิวหลัก…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	ภาพอื่นสำหรับพื้นผิวนี้ (ทุกหน้าของมัน): จากโฟลเดอร์ texture ของสไปลน์ หรือภาพใดก็ได้ (คัดลอกไปที่นั่น)
+Alpha mode	โหมดอัลฟา
+No alpha	ไม่มีอัลฟา
+See-through	โปร่งใส
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: อัลฟาของภาพเจาะรูบนหน้า (รั้ว) หรือให้มองทะลุได้ (กระจก); none: ทึบ
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: พื้นผิววิ่งครั้งเดียวตลอดสไปลน์ ยาวเท่าไรก็ตาม แทนที่จะต่อเมตร
+In the texture's .cfg (for everything using this picture)	ใน .cfg ของพื้นผิว (สำหรับทุกอย่างที่ใช้ภาพนี้)
+The picture is not found, so its .cfg cannot be set	ไม่พบภาพ จึงตั้งค่า .cfg ไม่ได้
+Moisture	ความชื้น
+[moisture]: the surface gets wet and dark in the rain	[moisture]: พื้นผิวเปียกและเข้มขึ้นเมื่อฝนตก
+Puddles	แอ่งน้ำ
+[puddles]: water stands on it in puddles in the rain	[puddles]: น้ำขังเป็นแอ่งบนพื้นผิวเมื่อฝนตก
+Terrain mapping	การแมปภูมิประเทศ
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: พื้นผิววางตามพิกัดของแผนที่ เหมือนพื้นดิน ไม่ใช่ตามถนน
+with alpha	พร้อมอัลฟา
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: การแมปภูมิประเทศที่อัลฟาของภาพผสานเข้ากับพื้นดิน
+Not set (asphalt)	ไม่ได้ตั้ง (แอสฟัลต์)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: สิ่งที่ล้อวิ่งบน (เสียงและการยึดเกาะ; Axle_SurfaceID ของสคริปต์)
+Written with the next save	จะเขียนเมื่อบันทึกครั้งถัดไป
+Season pictures (folders beside the texture)	ภาพตามฤดู (โฟลเดอร์ข้างพื้นผิว)
+summer's	ฤดูร้อน
+Choose the picture OMSI shows in this season: it is copied into	เลือกภาพที่ OMSI แสดงในฤดูนี้: จะถูกคัดลอกไปไว้ใน
+PBR settings… (openOMSI only)	การตั้งค่า PBR… (เฉพาะ openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	นอร์มอลแมป รัฟเนส และเงา ที่สร้างจากพื้นผิวของสไปลน์นี้ มีเพียง openOMSI ที่วาด OMSI 2 ไม่สนใจ
+Patchwork chain	โซ่แพตช์เวิร์ก
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: ภาพถูกตัดตามยาวเป็นส่วนๆ ที่ต่อกันไปตามถนนแบบสุ่ม ตามที่ตัวอักษรของโซ่อนุญาต
+Part length	ความยาวส่วน
+About how many metres each part takes	แต่ละส่วนยาวประมาณกี่เมตร
+Chain	โซ่
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	ตัวอักษร: ส่วน i วิ่งจากตัวอักษร i ไปตัวอักษร i+1 ส่วนต่อกันที่ตัวอักษรตรงกัน
+Weights	น้ำหนัก
+One digit per part: how often it is drawn	หนึ่งหลักต่อส่วน: สุ่มบ่อยแค่ไหน
+Reversible	กลับด้านได้
+One 0 or 1 per part: whether it may also be laid backwards	0 หรือ 1 หนึ่งตัวต่อส่วน: วางย้อนกลับได้ด้วยไหม
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI ข้ามโซ่นี้: ต้องมีน้ำหนักหนึ่งค่าและ 0/1 หนึ่งตัวต่อส่วน (น้อยกว่าตัวอักษรหนึ่ง)
+Lanes (paths)	เลน (path)
+Show the lanes in the views	แสดงเลนในมุมมอง
+Add lane	เพิ่มเลน
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	เลนใหม่ กว้าง 3.5 m ตรงกลางส่วนที่เลือก (หรือเส้นสไปลน์) บนหน้าตรงนั้น เพิ่มต่อท้าย เลขที่แผนที่ใช้เรียกเลนอื่นจึงคงเดิม
+No lanes: nothing drives or walks on this spline	ไม่มีเลน: ไม่มีอะไรวิ่งหรือเดินบนสไปลน์นี้
+Select the lane (its number is how maps and timetables know it)	เลือกเลน (เลขของมันคือสิ่งที่แผนที่และตารางเวลาใช้เรียก)
+Who uses the lane: cars and buses, people, trains and trams	ใครใช้เลน: รถยนต์และรถบัส ผู้คน รถไฟและรถราง
+The lane's middle, metres to the right of the spline's line	กลางของเลน เป็นเมตรไปทางขวาของเส้นสไปลน์
+The lane's width	ความกว้างของเลน
+↑ along the spline	↑ ไปตามสไปลน์
+↓ against it	↓ สวนทาง
+↕ both ways	↕ สองทาง
+Which way the lane is driven or walked	เลนนี้ขับหรือเดินไปทางไหน
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	เอาเลนออก (เลนหลังจากนั้นเลขลดลงหนึ่ง: แผนที่ที่ใช้อาจต้องตรวจสอบ)
+How high the lane runs above the spline's line	เลนอยู่สูงจากเส้นสไปลน์เท่าไร
+Written as [path_2], with a sixth value some add-ons use	เขียนเป็น [path_2] พร้อมค่าที่หกที่แอดออนบางตัวใช้
+[path_2]'s sixth value	ค่าที่หกของ [path_2]
+Show the height profiles in the views (dashed, light blue)	แสดงโปรไฟล์ความสูงในมุมมอง (เส้นประ ฟ้าอ่อน)
+From the faces	จากหน้า
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	สร้างโปรไฟล์ความสูงใหม่จากด้านบนของหน้า (ไม่รวมผนัง): ที่ที่ยานพาหนะวิ่งและคนเดิน อันที่มีอยู่จะถูกแทนที่
+A height profile under each selected face (or a flat one 3 m wide)	โปรไฟล์ความสูงใต้แต่ละหน้าที่เลือก (หรืออันเรียบกว้าง 3 m)
+Select the height profile	เลือกโปรไฟล์ความสูง
+Where it starts across	เริ่มตรงไหนตามขวาง
+Where it ends across	สิ้นสุดตรงไหนตามขวาง
+Its height at the start	ความสูงตอนเริ่ม
+Its height at the end	ความสูงตอนสิ้นสุด
+Take it away	เอาออก
+Half cant width	ครึ่งความกว้างแคนต์
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: ครึ่งหนึ่งของความกว้างที่ใช้วัดแคนต์ (superelevation); ราง ใช้ครึ่งหนึ่งของเกจ
+Only in the editor	เฉพาะในตัวแก้ไข
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: ไม่วาดสไปลน์ในเกม (เส้นทาง AI ใต้ถนน)
+[length] as the file gives it	[length] ตามที่ไฟล์ระบุ
+Rail values ([rail_enh], [third_rail])	ค่าราง ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	ค่าหนึ่งของบล็อก ตามลำดับที่ไฟล์เขียน
+Terrain hole outlines	เส้นขอบรูเจาะภูมิประเทศ
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: คงไว้ตามเดิม (แก้ไขในมุมมองข้อความ)
+Split the face here	แบ่งหน้าตรงนี้
+A new corner in the face where you clicked	จุดมุมใหม่ในหน้าตรงที่คลิก
+Select the whole strip	เลือกทั้งแถบ
+Every face of this [profile] (double-click does it too)	ทุกหน้าของ [profile] นี้ (ดับเบิลคลิกก็ได้)
+Give this texture to the selected faces	ให้พื้นผิวนี้แก่หน้าที่เลือก
+A copy beside it, to its right (Ctrl+D)	สำเนาข้างๆ ทางขวา (Ctrl+D)
+Mirror copy to the other side	สำเนาสะท้อนไปอีกด้าน
+A mirrored copy on the other side of the spline's line	สำเนาสะท้อนอีกด้านของเส้นสไปลน์
+Mirror in place	สะท้อนอยู่กับที่
+Mirror about the selection's middle (M)	สะท้อนรอบจุดกลางของส่วนที่เลือก (M)
+Take the selection away (Del)	เอาส่วนที่เลือกออก (Del)
+Add a lane here	เพิ่มเลนตรงนี้
+A new lane, 3.5 m wide, where you clicked, on the faces there	เลนใหม่ กว้าง 3.5 m ตรงที่คลิก บนหน้าตรงนั้น
+No textures: add one	ไม่มีพื้นผิว: เพิ่ม
+TEXTURES	พื้นผิว
+Add new	เพิ่มใหม่
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	เพิ่มพื้นผิว: ภาพหนึ่งในโฟลเดอร์ texture ของสไปลน์ หรือภาพใดก็ได้ (คัดลอกไปที่นั่น)
+Move the texture one place to the left (its faces keep their picture)	ย้ายพื้นผิวไปทางซ้ายหนึ่งที่ (หน้าของมันยังใช้ภาพเดิม)
+Move the texture one place to the right (its faces keep their picture)	ย้ายพื้นผิวไปทางขวาหนึ่งที่ (หน้าของมันยังใช้ภาพเดิม)
+Take the texture away: its faces take the texture before it	เอาพื้นผิวออก: หน้าของมันจะใช้พื้นผิวก่อนหน้า
+Take the texture away	เอาพื้นผิวออก
+The picture is not found	ไม่พบภาพ
+Faces drawn with it:	หน้าที่ใช้พื้นผิวนี้:
+Click: give it to the selected faces	คลิก: ให้แก่หน้าที่เลือก
+Click: show its properties. Double-click: select its faces	คลิก: ดูคุณสมบัติ ดับเบิลคลิก: เลือกหน้าของมัน
+The spline's texture folder has no pictures	โฟลเดอร์ texture ของสไปลน์ไม่มีภาพ
+In the spline's texture folder:	ในโฟลเดอร์ texture ของสไปลน์:
+Other picture…	ภาพอื่น…
+Any picture: it is copied into the spline's texture folder	ภาพใดก็ได้: จะถูกคัดลอกไปยังโฟลเดอร์ texture ของสไปลน์
+Turning (Ctrl: free)	หมุน (Ctrl: อิสระ)
+Scaling (Ctrl: free)	ปรับขนาด (Ctrl: อิสระ)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	เลือกจุดมุมของหน้าตัด (1) ใน 3D จุดมุมคือขอบที่ลากไปตามถนน
+Pick faces: the strip between two corners along the road (2)	เลือกหน้า: แถบระหว่างสองจุดมุมตามถนน (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	แฮนเดิลย้าย (W): ลากลูกศรเพื่อย้ายตามทิศนั้น ลากวงกลมเพื่อย้ายอิสระ
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	แฮนเดิลหมุน (E): ลากวงแหวนเพื่อหมุนส่วนที่เลือกรอบจุดกลาง (ทีละ 5° เมื่อสแนป)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	แฮนเดิลปรับขนาด (R): ลากสี่เหลี่ยมเพื่อยืดตามแกนนั้น วงกลมสำหรับทั้งสองแกน
+Show the whole cross-section (F)	แสดงหน้าตัดทั้งหมด (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	จะแสดงภาพไหนของพื้นผิว: OMSI เอาภาพของฤดูจากโฟลเดอร์ Winter, WinterSnow และ WinterSnowfall ข้างๆ
+How long a stretch of the road the view shows (only the view)	ช่วงถนนที่มุมมองแสดงยาวเท่าไร (เฉพาะมุมมอง)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	ดัดช่วงนี้ให้มีรัศมีนี้เพื่อดูหน้าตัดในทางโค้ง: บวกไปทางขวา 0 คือตรง (เฉพาะมุมมอง)
+Front	ด้านหน้า
+Look along the road from its start	มองตามถนนจากจุดเริ่มต้น

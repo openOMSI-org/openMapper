@@ -12,6 +12,10 @@ impl App {
                 self.capture_key(code);
                 return;
             }
+            // (the spline editor's window under the pointer takes its own keys)
+            if self.spline_ed.takes_keys {
+                return;
+            }
             // (the edit mode of a mesh takes its keys first, Blender's where it can)
             if pressed && (self.shape_key(code) || self.mesh_key(code)) {
                 return;

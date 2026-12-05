@@ -3944,3 +3944,218 @@ No vertex picked	Nincs kijelölt csúcs
 Vertex (world, m)	Csúcs (világ, m)
 Middle of the picked vertices (world, m)	A kijelölt csúcsok közepe (világ, m)
 Type a place to move the picked vertices there	Írj be egy helyet, ahová a kijelölt csúcsok kerüljenek
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	A spline .sli fájljának szerkesztése: keresztmetszet 2D-ben és 3D-ben, lapok, textúrák és leképezésük, sávok és magasságprofilok
+Asphalt	Aszfalt
+Concrete	Beton
+Cobblestones	Kockakő
+Dirt	Föld
+Grass	Fű
+Gravel	Kavics
+Deep snow	Mély hó
+Snowfall	Havazás
+Could not find the file	A fájl nem található
+A new spline	Új spline
+Could not read the file	A fájl nem olvasható
+Not written	Nincs kiírva
+Save the spline	A spline mentése
+new spline	új spline
+Start a new spline: one face 3 m wide with a lane	Új spline indítása: egy 3 m széles lap egy sávval
+Open…	Megnyitás…
+Open a .sli file	.sli fájl megnyitása
+Selected road	Kijelölt út
+Open the spline selected on the map:	A térképen kijelölt spline megnyitása:
+The other splines of this folder: pick one to open it	A mappa többi splinja: válassz egyet a megnyitáshoz
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	A .sli mentése (Ctrl+S). Az OMSI 2 telepítésének splinja ugyanarra a helyre kerül a tartalommappában
+Save the .sli under another name	A .sli mentése másik néven
+Save, then lay this road on the map with the Roads tool	Mentés, majd ennek az útnak a lerakása a térképre az Utak eszközzel
+Insert .sli…	.sli beszúrása…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Másik spline lapjainak, textúráinak és sávjainak behozása ez mellé, jobbra
+Undo (Ctrl+Z)	Visszavonás (Ctrl+Z)
+Redo (Ctrl+Y)	Újra (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	A keresztmetszet és az út 3D-ben egymás mellett
+Only the cross-section	Csak a keresztmetszet
+Only the road in 3D	Csak az út 3D-ben
+The file's text, to read or edit by hand	A fájl szövege, olvasásra vagy kézi szerkesztésre
+Back to a window	Vissza ablakba
+Fill the screen	Teljes képernyő
+Read the text as the spline (one step of the history)	A szöveg beolvasása splineként (egy lépés az előzményekben)
+The text has no [texture], [profile] or [path]	A szövegben nincs [texture], [profile] vagy [path]
+Show the text as the spline is now	A szöveg megjelenítése a spline mostani állapotában
+Changes not saved	A módosítások nincsenek mentve
+This spline has changes that are not saved.	Ebben a splineban mentetlen módosítások vannak.
+Save them, then go on	Mentés, majd tovább
+Discard	Elvetés
+Drop the changes and go on	A módosítások eldobása és tovább
+Stay with this spline	Maradás ebben a splineban
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	A kattintás a keresztmetszet csúcsait jelöli ki (1); 3D-ben a csúcs az út mentén húzódó él
+A click picks faces, the strips between two corners (2)	A kattintás lapokat, a két csúcs közti csíkokat jelöli ki (2)
+Move joined corners together	Az összekötött csúcsok együtt mozogjanak
+Snap to grid	Rácshoz illesztés
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	A húzott csúcsok a rácsra kerülnek, a forgatás 5°-os, a méretezés 5%-os lépésekben megy (húzás közben Ctrl: fordítva)
+The grid's step	A rács lépése
+Nothing selected: click a corner or a face, or draw a box	Nincs kijelölés: kattints egy csúcsra vagy lapra, vagy húzz keretet
+corners	csúcs
+lanes	sáv
+heights	magasság
+no name in the file	nincs név a fájlban
+Strip	Csík
+The [profile] the selection is in, named by the comment the file has before it	A [profile], amelyben a kijelölés van, a fájlban előtte álló megjegyzés nevével
+Select every corner or face (Ctrl+A)	Minden csúcs vagy lap kijelölése (Ctrl+A)
+Whole strips	Egész csíkok
+Grow the selection to the whole strips ([profile]) it touches (L)	A kijelölés kiterjesztése az általa érintett egész csíkokra ([profile]) (L)
+Select nothing (Esc)	Kijelölés megszüntetése (Esc)
+Across	Keresztben
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	A kijelölés közepe a spline vonalától jobbra hány méterre van: a beírt érték oda viszi a kijelölést
+The selection's middle above the spline's line	A kijelölés közepe a spline vonala felett
+The face's width across: its right corner moves, and with "push" the road to its right goes along	A lap keresztirányú szélessége: a jobb csúcsa mozog, „tolással” pedig a tőle jobbra lévő út is vele megy
+push	tolás
+A wider face pushes everything to its right along, a narrower one pulls it in	A szélesebb lap mindent maga előtt tol jobbra, a keskenyebb behúzza
+How much higher the face's second corner is than its first (a kerb's height, a slope)	Mennyivel magasabb a lap második csúcsa az elsőnél (szegélymagasság, lejtés)
+Length · slope	Hossz · lejtés
+The angle the buttons turn by	A gombok forgatási szöge
+Turn the selection anticlockwise about its middle	A kijelölés forgatása a közepe körül az óramutató járásával ellentétesen
+Turn the selection clockwise about its middle	A kijelölés forgatása a közepe körül az óramutató járásával megegyezően
+Up	Fel
+Scale the selection about its middle by these factors	A kijelölés méretezése a közepe körül ezekkel a szorzókkal
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	A kijelölés másolata mellette, jobbra (Ctrl+D). A sávok a végére kerülnek, így a térképek megtartják a sajátjaikat
+Mirror the selection in place, about its middle (M)	A kijelölés tükrözése a helyén, a közepéhez képest (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	Tükrözött másolat a spline vonalának túloldalán: a jobb oldali járdából bal oldali. A sávjai az ellenkező irányba mennek
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Minden kijelölt lap kettéosztása egy új csúccsal a közepén (a lapra jobb gombbal kattintva ott oszlik, ahová kattintasz)
+Extend	Meghosszabbítás
+A new face from the selected end corner of a strip, a metre on the way its last face goes	Új lap a csík kijelölt végcsúcsától, egy méterre az utolsó lapja irányában
+New face	Új lap
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	Új, egy lapból álló csík, 3 m széles, mindentől jobbra, az alul kiválasztott textúrával
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	A kijelölés törlése (Del): a lap elvágja a csíkját, a csúcs összeköti a két oldali lapot
+Faces UV mapping	Lapok UV-leképezése
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	A textúra egyenletes ráterítése a kijelölt lapokra a hosszuk szerint, az elejétől a teljes szélességen (kiegyenlíti a megnyúlt leképezést)
+The texture once across the selected faces, from 0 to 1	A textúra egyszer a kijelölt lapokon át, 0-tól 1-ig
+Slide the texture to the left by the step	A textúra eltolása balra a lépésnyivel
+Slide the texture to the right by the step	A textúra eltolása jobbra a lépésnyivel
+The texture the other way round across the faces	A textúra fordítva a lapokon át
+U start	U kezdete
+Where across the texture the faces begin (0 its left edge, 1 its right)	A textúra melyik pontján kezdődnek a lapok keresztben (0 a bal széle, 1 a jobb)
+U scale	U skála
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	A textúra mekkora része fekszik a lapokon át (1: egyszer, 2: kétszer, negatív: tükrözve)
+Keep U and V scale in step, so the texture keeps its proportions	Az U és V skála együtt változzon, hogy a textúra megtartsa az arányait
+V scale	V skála
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Hányszor ismétlődik a textúra méterenként az út mentén (a [profilepnt] negyedik értéke az OMSI-ban)
+How far the arrows slide the texture	Mennyivel tolják el a nyilak a textúrát
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: a textúra egyszer fut végig az egész splinon, bármilyen hosszú (megereszkedő vezetékek), nem V-szer méterenként. A textúra tulajdonsága, az összes lapjára
+Texture properties	Textúra tulajdonságai
+No texture: add one in the strip below	Nincs textúra: adj hozzá az alsó csíkban
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	A textúra fájlja, ahogy a .sli nevezi: a spline texture mappájában keresi, aztán a Texture-ben
+Change main texture…	Fő textúra cseréje…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	Másik kép ehhez a textúrához (az összes lapjához): a spline texture mappájából vagy bármelyik (odamásolódik)
+Alpha mode	Alfa mód
+No alpha	Nincs
+See-through	Átlátszó
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: a kép alfája lyukakat vág a lapba (kerítés) vagy átlátszóvá teszi (üveg); nincs: tömör
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: a textúra egyszer fut végig az egész splinon, bármilyen hosszú, nem méterenként
+In the texture's .cfg (for everything using this picture)	A textúra .cfg fájljában (mindenre, ami ezt a képet használja)
+The picture is not found, so its .cfg cannot be set	A kép nem található, így a .cfg-je nem állítható
+Moisture	Nedvesség
+[moisture]: the surface gets wet and dark in the rain	[moisture]: a felület esőben nedves és sötét lesz
+Puddles	Tócsák
+[puddles]: water stands on it in puddles in the rain	[puddles]: esőben tócsákban áll rajta a víz
+Terrain mapping	Mint a terep
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: a textúra a térkép koordinátái szerint fekszik, mint a talaj, nem az út mentén
+with alpha	alfával
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: mint a terep, a kép alfája belevegyül a talajba
+Not set (asphalt)	Nincs megadva (aszfalt)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: min gurulnak a kerekek (hangjuk és tapadásuk; a szkriptek Axle_SurfaceID-je)
+Written with the next save	A következő mentéskor íródik ki
+Season pictures (folders beside the texture)	Évszakképek (a textúra melletti mappák)
+summer's	nyári
+Choose the picture OMSI shows in this season: it is copied into	Az OMSI által ebben az évszakban mutatott kép kiválasztása: ide másolódik
+PBR settings… (openOMSI only)	PBR-beállítások… (csak openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Normál-, érdesség- és árnyéktérképek e spline textúráiból. Csak az openOMSI rajzolja őket; az OMSI 2 figyelmen kívül hagyja
+Patchwork chain	Foltlánc
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: a kép hosszában részekre vágódik, amelyek véletlen sorrendben követik egymást az út mentén, ahogy a lánc betűi engedik
+Part length	Rész hossza
+About how many metres each part takes	Nagyjából hány métert foglal egy rész
+Chain	Lánc
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Betűk: az i. rész az i. betűtől az i+1. betűig tart; a részek ott illeszkednek, ahol a betűi egyeznek
+Weights	Súlyok
+One digit per part: how often it is drawn	Részenként egy számjegy: milyen gyakran kerül elő
+Reversible	Megfordíthatók
+One 0 or 1 per part: whether it may also be laid backwards	Részenként egy 0 vagy 1: lerakható-e fordítva is
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	Az OMSI kihagyja ezt a láncot: részenként egy súly és egy 0/1 kell (eggyel kevesebb, mint ahány betű)
+Lanes (paths)	Sávok (útvonalak)
+Show the lanes in the views	A sávok megjelenítése a nézetekben
+Add lane	Sáv hozzáadása
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Új, 3,5 m széles sáv a kijelölés közepén (vagy a spline vonalán), az ottani lapokon áll. A végére kerül, így a számok, amelyek alapján a térképek a többit ismerik, nem változnak
+No lanes: nothing drives or walks on this spline	Nincs sáv: ezen a splinon senki nem közlekedik
+Select the lane (its number is how maps and timetables know it)	Sáv kijelölése (a számáról ismerik a térképek és a menetrendek)
+Who uses the lane: cars and buses, people, trains and trams	Ki használja a sávot: autók és buszok, gyalogosok, vonatok és villamosok
+The lane's middle, metres to the right of the spline's line	A sáv közepe, a spline vonalától jobbra hány méterre
+The lane's width	A sáv szélessége
+↑ along the spline	↑ a spline mentén
+↓ against it	↓ ellene
+↕ both ways	↕ mindkét irányban
+Which way the lane is driven or walked	Merre közlekednek vagy járnak a sávon
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	A sáv eltávolítása (a következők száma eggyel csökken: az őket használó térképeket érdemes ellenőrizni)
+How high the lane runs above the spline's line	Milyen magasan fut a sáv a spline vonala felett
+Written as [path_2], with a sixth value some add-ons use	Kiírás [path_2]-ként, egy hatodik értékkel, amelyet néhány kiegészítő használ
+[path_2]'s sixth value	A [path_2] hatodik értéke
+Show the height profiles in the views (dashed, light blue)	A magasságprofilok megjelenítése a nézetekben (szaggatott, világoskék)
+From the faces	A lapokból
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	A magasságprofilok újragenerálása a lapok teteje alapján (a falak nélkül): ahol a járművek közlekednek és az emberek járnak. A meglévők lecserélődnek
+A height profile under each selected face (or a flat one 3 m wide)	Magasságprofil minden kijelölt lap alatt (vagy egy 3 m széles lapos)
+Select the height profile	Magasságprofil kijelölése
+Where it starts across	Hol kezdődik keresztben
+Where it ends across	Hol végződik keresztben
+Its height at the start	Magassága az elején
+Its height at the end	Magassága a végén
+Take it away	Eltávolítás
+Half cant width	Fél dőlésszélesség
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: a szélesség fele, amelyen a dőlést (túlemelést) mérik; síneknél a nyomtáv fele
+Only in the editor	Csak a szerkesztőben
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: a spline nem jelenik meg a játékban (MI-útvonal út alatt)
+[length] as the file gives it	A [length], ahogy a fájl megadja
+Rail values ([rail_enh], [third_rail])	Sínértékek ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	A blokk egy értéke, a fájl írta sorrendben
+Terrain hole outlines	Terepluk körvonalai
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: úgy maradnak, ahogy vannak (szerkeszd a Szöveg nézetben)
+Split the face here	Lap kettéosztása itt
+A new corner in the face where you clicked	Új csúcs a lapon, ahová kattintottál
+Select the whole strip	Az egész csík kijelölése
+Every face of this [profile] (double-click does it too)	A [profile] minden lapja (a dupla kattintás is ezt teszi)
+Give this texture to the selected faces	E textúra megadása a kijelölt lapoknak
+A copy beside it, to its right (Ctrl+D)	Másolat mellette, jobbra (Ctrl+D)
+Mirror copy to the other side	Tükörmásolat a másik oldalra
+A mirrored copy on the other side of the spline's line	Tükrözött másolat a spline vonalának túloldalán
+Mirror in place	Tükrözés a helyén
+Mirror about the selection's middle (M)	Tükrözés a kijelölés közepéhez képest (M)
+Take the selection away (Del)	A kijelölés törlése (Del)
+Add a lane here	Sáv hozzáadása itt
+A new lane, 3.5 m wide, where you clicked, on the faces there	Új, 3,5 m széles sáv, ahová kattintottál, az ottani lapokon
+No textures: add one	Nincs textúra: adj hozzá
+TEXTURES	TEXTÚRÁK
+Add new	Új hozzáadása
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Textúra hozzáadása: a spline texture mappájának egyik képe vagy bármelyik kép (odamásolódik)
+Move the texture one place to the left (its faces keep their picture)	A textúra eggyel balra (a lapjai megtartják a képüket)
+Move the texture one place to the right (its faces keep their picture)	A textúra eggyel jobbra (a lapjai megtartják a képüket)
+Take the texture away: its faces take the texture before it	A textúra eltávolítása: a lapjai az előtte lévő textúrát kapják
+Take the texture away	A textúra eltávolítása
+The picture is not found	A kép nem található
+Faces drawn with it:	Vele rajzolt lapok:
+Click: give it to the selected faces	Kattintás: megadása a kijelölt lapoknak
+Click: show its properties. Double-click: select its faces	Kattintás: tulajdonságainak mutatása. Dupla kattintás: a lapjai kijelölése
+The spline's texture folder has no pictures	A spline texture mappájában nincs kép
+In the spline's texture folder:	A spline texture mappájában:
+Other picture…	Másik kép…
+Any picture: it is copied into the spline's texture folder	Bármilyen kép: a spline texture mappájába másolódik
+Turning (Ctrl: free)	Forgatás (Ctrl: szabadon)
+Scaling (Ctrl: free)	Méretezés (Ctrl: szabadon)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	A keresztmetszet csúcsainak kijelölése (1). 3D-ben a csúcs az út mentén húzódó él
+Pick faces: the strip between two corners along the road (2)	Lapok kijelölése: az út mentén a két csúcs közti csík (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Mozgatófogantyúk (W): a nyíl mentén mozgat, a kör szabadon
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Forgatófogantyú (E): húzd a gyűrűt, hogy a kijelölést a közepe körül forgasd (illesztéskor 5°-os lépésekben)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Méretezőfogantyúk (R): a négyzet az adott tengely mentén nyújt, a kör mindkettőn
+Show the whole cross-section (F)	A teljes keresztmetszet mutatása (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	A textúrák mely képei látszanak: az OMSI az évszak képeit a mellettük lévő Winter, WinterSnow és WinterSnowfall mappákból veszi
+How long a stretch of the road the view shows (only the view)	Az út milyen hosszú szakasza látszik (csak a nézet)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	A szakasz ívbe hajlítása ezzel a sugárral, hogy a keresztmetszet kanyarban látszódjon: pozitív jobbra, 0 egyenes (csak a nézet)
+Front	Elölről
+Look along the road from its start	Nézés az út mentén az elejétől

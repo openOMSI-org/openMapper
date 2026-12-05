@@ -3944,3 +3944,218 @@ No vertex picked	Төбе таңдалмаған
 Vertex (world, m)	Төбе (әлем, м)
 Middle of the picked vertices (world, m)	Таңдалған төбелердің ортасы (әлем, м)
 Type a place to move the picked vertices there	Таңдалған төбелерді сол жерге жылжыту үшін орынды енгізіңіз
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	Осы сплайнның .sli файлын өңдеу: 2D және 3D қимасы, жақтар, текстуралар мен олардың жазбасы, жолақтар және биіктік профильдері
+Asphalt	Асфальт
+Concrete	Бетон
+Cobblestones	Тас төсеніш
+Dirt	Топырақ
+Grass	Шөп
+Gravel	Қиыршық тас
+Deep snow	Терең қар
+Snowfall	Қар жауу
+Could not find the file	Файл табылмады
+A new spline	Жаңа сплайн
+Could not read the file	Файлды оқу мүмкін болмады
+Not written	Жазылмады
+Save the spline	Сплайнды сақтау
+new spline	жаңа сплайн
+Start a new spline: one face 3 m wide with a lane	Жаңа сплайн бастау: жолағы бар, ені 3 м бір жақ
+Open…	Ашу…
+Open a .sli file	.sli файлын ашу
+Selected road	Таңдалған жол
+Open the spline selected on the map:	Картада таңдалған сплайнды ашу:
+The other splines of this folder: pick one to open it	Осы қалтадағы басқа сплайндар: ашу үшін таңдаңыз
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	.sli сақтау (Ctrl+S). OMSI 2 орнатуындағы сплайн мазмұн қалтасына сол жолмен сақталады
+Save the .sli under another name	.sli файлын басқа атпен сақтау
+Save, then lay this road on the map with the Roads tool	Сақтап, осы жолды «Жолдар» құралымен картаға салу
+Insert .sli…	.sli қою…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Басқа сплайнның жақтарын, текстураларын және жолақтарын осыныкінің оң жағына қосу
+Undo (Ctrl+Z)	Болдырмау (Ctrl+Z)
+Redo (Ctrl+Y)	Қайталау (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	Қима мен жол 3D-де қатар
+Only the cross-section	Тек қима
+Only the road in 3D	Тек 3D-дегі жол
+The file's text, to read or edit by hand	Файл мәтіні, оқу немесе қолмен өңдеу үшін
+Back to a window	Терезеге қайтару
+Fill the screen	Толық экран
+Read the text as the spline (one step of the history)	Мәтінді сплайн ретінде оқу (тарихтың бір қадамы)
+The text has no [texture], [profile] or [path]	Мәтінде [texture], [profile] немесе [path] жоқ
+Show the text as the spline is now	Сплайн мәтінін қазіргі күйінде көрсету
+Changes not saved	Өзгерістер сақталмады
+This spline has changes that are not saved.	Бұл сплайнда сақталмаған өзгерістер бар.
+Save them, then go on	Оларды сақтап, жалғастыру
+Discard	Сақтамау
+Drop the changes and go on	Өзгерістерді тастап, жалғастыру
+Stay with this spline	Осы сплайнда қалу
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	Басу қиманың төбелерін таңдайды (1); 3D-де төбе — жол бойымен созылған қыр
+A click picks faces, the strips between two corners (2)	Басу жақтарды, екі төбенің арасындағы таспаларды таңдайды (2)
+Move joined corners together	Жалғасқан төбелерді бірге жылжыту
+Snap to grid	Торға байлау
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	Сүйрелген төбелер торға түседі, бұру 5° қадаммен, масштаб 5%-бен (сүйрегенде Ctrl: керісінше)
+The grid's step	Тор қадамы
+Nothing selected: click a corner or a face, or draw a box	Ештеңе таңдалмады: төбені немесе жақты басыңыз не жақтауша сызыңыз
+corners	төбе
+lanes	жолақ
+heights	биіктік
+no name in the file	файлда атауы жоқ
+Strip	Таспа
+The [profile] the selection is in, named by the comment the file has before it	Таңдау кіретін [profile], атауы файлда оның алдындағы түсініктемеден алынады
+Select every corner or face (Ctrl+A)	Барлық төбелерді немесе жақтарды таңдау (Ctrl+A)
+Whole strips	Толық таспалар
+Grow the selection to the whole strips ([profile]) it touches (L)	Таңдауды ол тиетін толық таспаларға ([profile]) дейін кеңейту (L)
+Select nothing (Esc)	Таңдауды алу (Esc)
+Across	Көлденең
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	Таңдаудың ортасы сплайн сызығынан оңға қанша метр: енгізілгені таңдауды сонда жылжытады
+The selection's middle above the spline's line	Таңдаудың ортасы сплайн сызығынан жоғары
+The face's width across: its right corner moves, and with "push" the road to its right goes along	Жақтың көлденең ені: оның оң төбесі жылжиды, ал «итерумен» оның оң жағындағы жол да ілеседі
+push	итеру
+A wider face pushes everything to its right along, a narrower one pulls it in	Енді жақ оң жағындағының бәрін итереді, тарлау жақ тартады
+How much higher the face's second corner is than its first (a kerb's height, a slope)	Жақтың екінші төбесі біріншісінен қаншаға жоғары (жиектас биіктігі, еңіс)
+Length · slope	Ұзындық · еңіс
+The angle the buttons turn by	Батырмалар бұратын бұрыш
+Turn the selection anticlockwise about its middle	Таңдауды ортасынан сағат тіліне қарсы бұру
+Turn the selection clockwise about its middle	Таңдауды ортасынан сағат тілімен бұру
+Up	Жоғары
+Scale the selection about its middle by these factors	Таңдауды ортасынан осы көбейткіштерге масштабтау
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	Таңдаудың жанындағы, оң жағындағы көшірмесі (Ctrl+D). Жолақтар соңына қосылады, сондықтан карталар өзінікін сақтайды
+Mirror the selection in place, about its middle (M)	Таңдауды орнында, ортасына қатысты шағылыстыру (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	Сплайн сызығының екінші жағындағы айна көшірмесі: оң жақтағыдан сол жақтағы жаяу жол. Оның жолақтары қарсы бағытта жүреді
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Әр таңдалған жақты ортасынан жаңа төбемен бөлу (жақты тінтуірдің оң түймесімен басу оны басқан жерінде бөледі)
+Extend	Ұзарту
+A new face from the selected end corner of a strip, a metre on the way its last face goes	Таспаның таңдалған шеткі төбесінен жаңа жақ, соңғы жағының бағытымен бір метр
+New face	Жаңа жақ
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	Бір жақтан тұратын жаңа таспа, 3 м, барлығының оң жағында, төменде таңдалған текстурамен
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	Таңдауды жою (Del): жақ өз таспасын кеседі, төбе екі жағындағы жақтарды қосады
+Faces UV mapping	Жақтар жазбасы
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	Текстураны таңдалған жақтарға ұзындығы бойынша тегіс жаю, басынан бүкіл енінше (созылған жазбаны түзетеді)
+The texture once across the selected faces, from 0 to 1	Текстура таңдалған жақтар бойымен бір рет, 0-ден 1-ге дейін
+Slide the texture to the left by the step	Текстураны қадамға солға жылжыту
+Slide the texture to the right by the step	Текстураны қадамға оңға жылжыту
+The texture the other way round across the faces	Текстура жақтар бойымен кері бағытта
+U start	U басы
+Where across the texture the faces begin (0 its left edge, 1 its right)	Жақтар текстураның көлденеңінен қай жерден басталады (0 сол жиегі, 1 оң жиегі)
+U scale	U масштабы
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	Текстураның қаншасы жақтар бойымен жатады (1: бір рет, 2: екі рет, теріс: айна)
+Keep U and V scale in step, so the texture keeps its proportions	Текстура пропорциясын сақтау үшін U және V масштабын бірге өзгерту
+V scale	V масштабы
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Текстура жол бойымен метріне неше рет қайталанады (OMSI-дегі [profilepnt] төртінші мәні)
+How far the arrows slide the texture	Көрсеткілер текстураны қаншаға жылжытады
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: текстура кез келген ұзындықтағы бүкіл сплайн бойымен бір рет өтеді (салбыраған сымдар), метріне V рет емес. Бұл текстураның қасиеті, оның барлық жақтары үшін
+Texture properties	Текстура қасиеттері
+No texture: add one in the strip below	Текстура жоқ: төмендегі таспаға қосыңыз
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	Текстура файлы, .sli атағандай: сплайнның texture қалтасынан, содан Texture ішінен ізделеді
+Change main texture…	Негізгі текстураны ауыстыру…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	Осы текстураға (оның барлық жақтарына) басқа сурет: сплайнның texture қалтасынан немесе кез келгені (сонда көшіріледі)
+Alpha mode	Мөлдірлік
+No alpha	Жоқ
+See-through	Көрінетін
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: суреттің альфасы жақта тесіктер кеседі (қоршау) немесе оны мөлдір етеді (әйнек); жоқ: тұтас
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: текстура кез келген ұзындықтағы бүкіл сплайн бойымен бір рет өтеді, метр бойынша емес
+In the texture's .cfg (for everything using this picture)	Текстураның .cfg ішінде (осы суретті қолданатын барлығы үшін)
+The picture is not found, so its .cfg cannot be set	Сурет табылмады, оның .cfg-ін орнату мүмкін емес
+Moisture	Ылғалдылық
+[moisture]: the surface gets wet and dark in the rain	[moisture]: жаңбырда бет суланып, қараяды
+Puddles	Шалшықтар
+[puddles]: water stands on it in puddles in the rain	[puddles]: жаңбырда оның үстінде шалшықтар тұрады
+Terrain mapping	Жер сияқты
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: текстура жол бойымен емес, жер сияқты картаның координаттарымен салынады
+with alpha	альфамен
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: жер сияқты, суреттің альфасы жермен араласады
+Not set (asphalt)	Орнатылмаған (асфальт)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: доңғалақтар неге жүреді (дыбыс пен ілініс; скрипттердегі Axle_SurfaceID)
+Written with the next save	Келесі сақтауда жазылады
+Season pictures (folders beside the texture)	Маусым суреттері (текстураның жанындағы қалталар)
+summer's	жазғы
+Choose the picture OMSI shows in this season: it is copied into	Осы маусымда OMSI көрсететін суретті таңдау: ол мынаған көшіріледі
+PBR settings… (openOMSI only)	PBR параметрлері… (тек openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Осы сплайн текстураларынан жасалған нормаль, кедір-бұдыр және көлеңке карталары. Оларды тек openOMSI салады; OMSI 2 оларды көрмейді
+Patchwork chain	Жамау тізбегі
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: сурет ұзына бойына бөліктерге кесіледі, олар жол бойымен тізбек әріптері рұқсат еткендей кездейсоқ ретпен жүреді
+Part length	Бөлік ұзындығы
+About how many metres each part takes	Әр бөлік шамамен неше метр алады
+Chain	Тізбек
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Әріптер: i бөлігі i әрпінен i+1 әрпіне дейін жүреді; бөліктер әріптері сәйкес жерде түйіседі
+Weights	Салмақтар
+One digit per part: how often it is drawn	Бөлікке бір цифр: ол қаншалықты жиі түседі
+Reversible	Қайтымды
+One 0 or 1 per part: whether it may also be laid backwards	Бөлікке бір 0 немесе 1: оны артқа қарай да салуға бола ма
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI бұл тізбекті өткізіп жібереді: әр бөлікке бір салмақ және бір 0/1 керек (әріптерден біреуге аз)
+Lanes (paths)	Қозғалыс жолақтары (жолдар)
+Show the lanes in the views	Жолақтарды көріністерде көрсету
+Add lane	Жолақ қосу
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Таңдау ортасындағы (немесе сплайн сызығындағы) жаңа, ені 3,5 м жолақ, сондағы жақтарда тұрады. Соңына қосылады, сондықтан карталар басқаларын білетін нөмірлер өзгермейді
+No lanes: nothing drives or walks on this spline	Жолақ жоқ: бұл сплайнмен ешкім жүрмейді
+Select the lane (its number is how maps and timetables know it)	Жолақты таңдау (оны карталар мен кестелер нөмірімен біледі)
+Who uses the lane: cars and buses, people, trains and trams	Жолақты кім пайдаланады: көліктер мен автобустар, адамдар, пойыздар мен трамвайлар
+The lane's middle, metres to the right of the spline's line	Жолақ ортасы, сплайн сызығынан оңға қанша метр
+The lane's width	Жолақ ені
+↑ along the spline	↑ сплайн бойымен
+↓ against it	↓ оған қарсы
+↕ both ways	↕ екі бағытта
+Which way the lane is driven or walked	Жолақпен қай бағытта жүреді
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	Жолақты алып тастау (одан кейінгілердің нөмірі бірге азаяды: оларды қолданатын карталарды тексеру керек шығар)
+How high the lane runs above the spline's line	Жолақ сплайн сызығынан қандай биіктікте жүреді
+Written as [path_2], with a sixth value some add-ons use	Кейбір қосымшалар қолданатын алтыншы мәнімен [path_2] ретінде жазу
+[path_2]'s sixth value	[path_2] алтыншы мәні
+Show the height profiles in the views (dashed, light blue)	Биіктік профильдерін көріністерде көрсету (үзік сызық, көгілдір)
+From the faces	Жақтардан
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	Биіктік профильдерін жақтардың жоғарғы жағы бойынша қайта жасау (қабырғалар есепсіз): көліктер жүретін, адамдар жүретін жер. Бар профильдер ауыстырылады
+A height profile under each selected face (or a flat one 3 m wide)	Әр таңдалған жақтың астындағы биіктік профилі (немесе ені 3 м жазық)
+Select the height profile	Биіктік профилін таңдау
+Where it starts across	Көлденеңінен қай жерден басталады
+Where it ends across	Көлденеңінен қай жерде аяқталады
+Its height at the start	Оның басындағы биіктігі
+Its height at the end	Оның соңындағы биіктігі
+Take it away	Алып тастау
+Half cant width	Еңкею жарты ені
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: көтерілу есептелетін енінің жартысы; рельстерде табан жартысы
+Only in the editor	Тек редакторда
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: сплайн ойында салынбайды (жол астындағы ЖИ жолы)
+[length] as the file gives it	[length], файлда берілгендей
+Rail values ([rail_enh], [third_rail])	Рельс мәндері ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	Блоктың мәні, файл жазатын ретпен
+Terrain hole outlines	Жердегі тесік контурлары
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: сол күйінде сақталады («Мәтін» көрінісінде өңдеңіз)
+Split the face here	Жақты осы жерден бөлу
+A new corner in the face where you clicked	Жақтың басқан жеріндегі жаңа төбесі
+Select the whole strip	Бүкіл таспаны таңдау
+Every face of this [profile] (double-click does it too)	Осы [profile] барлық жақтары (екі рет басу да сондай)
+Give this texture to the selected faces	Бұл текстураны таңдалған жақтарға беру
+A copy beside it, to its right (Ctrl+D)	Жанындағы, оң жағындағы көшірме (Ctrl+D)
+Mirror copy to the other side	Екінші жаққа айна көшірмесі
+A mirrored copy on the other side of the spline's line	Сплайн сызығының екінші жағындағы айна көшірмесі
+Mirror in place	Орнында шағылыстыру
+Mirror about the selection's middle (M)	Таңдау ортасына қатысты шағылыстыру (M)
+Take the selection away (Del)	Таңдауды жою (Del)
+Add a lane here	Осы жерге жолақ қосу
+A new lane, 3.5 m wide, where you clicked, on the faces there	Басқан жердегі жаңа, ені 3,5 м жолақ, сондағы жақтарда
+No textures: add one	Текстуралар жоқ: қосыңыз
+TEXTURES	ТЕКСТУРАЛАР
+Add new	Жаңа қосу
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Текстура қосу: сплайнның texture қалтасындағы суреттердің бірін немесе кез келгенін (сонда көшіріледі)
+Move the texture one place to the left (its faces keep their picture)	Текстураны бір орын солға жылжыту (оның жақтары суретін сақтайды)
+Move the texture one place to the right (its faces keep their picture)	Текстураны бір орын оңға жылжыту (оның жақтары суретін сақтайды)
+Take the texture away: its faces take the texture before it	Текстураны алып тастау: оның жақтары алдындағы текстураны алады
+Take the texture away	Текстураны алып тастау
+The picture is not found	Сурет табылмады
+Faces drawn with it:	Онымен салынған жақтар:
+Click: give it to the selected faces	Басу: оны таңдалған жақтарға беру
+Click: show its properties. Double-click: select its faces	Басу: қасиеттерін көрсету. Екі рет басу: жақтарын таңдау
+The spline's texture folder has no pictures	Сплайнның texture қалтасында суреттер жоқ
+In the spline's texture folder:	Сплайнның texture қалтасында:
+Other picture…	Басқа сурет…
+Any picture: it is copied into the spline's texture folder	Кез келген сурет: ол сплайнның texture қалтасына көшіріледі
+Turning (Ctrl: free)	Бұру (Ctrl: еркін)
+Scaling (Ctrl: free)	Масштаб (Ctrl: еркін)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	Қиманың төбелерін таңдау (1). 3D-де төбе — жол бойымен созылған қыр
+Pick faces: the strip between two corners along the road (2)	Жақтарды таңдау: жол бойымен екі төбенің арасындағы таспа (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Жылжыту тұтқалары (W): көрсеткі өзі бойымен, шеңбер еркін жылжытады
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Бұру тұтқасы (E): таңдауды ортасынан бұру үшін сақинаны сүйреңіз (байлау кезінде 5° қадаммен)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Масштаб тұтқалары (R): шаршы осы ось бойымен созады, шеңбер екеуімен
+Show the whole cross-section (F)	Бүкіл қиманы көрсету (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	Текстуралардың қай суреттерін көрсету: OMSI маусым суреттерін олардың жанындағы Winter, WinterSnow және WinterSnowfall қалталарынан алады
+How long a stretch of the road the view shows (only the view)	Жолдың қанша ұзындықтағы бөлігі көрінеді (тек көрініс)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Қиманы бұрылыста көру үшін бөлікті осы радиуспен имілту: оң — оңға, 0 — түзу (тек көрініс)
+Front	Алдынан
+Look along the road from its start	Жолға оның басынан қарау

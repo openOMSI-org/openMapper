@@ -317,6 +317,11 @@ impl App {
                 app.ui.time_flows = true;
             }
         }
+        // OPENMAPPER_SPLINE=<file.sli>: the spline editor open on it (checks without a person
+        // at the screen)
+        if let Some(p) = std::env::var_os("OPENMAPPER_SPLINE") {
+            app.spline_ed.open_path(std::path::Path::new(&p));
+        }
         // OPENMAPPER_MULTIPLAYER: File > Multiplayer open at the start
         app.ed.apply_snap_settings(app.prefs.snap);
         app.ed.apply_plant_settings(&app.prefs.plant);
@@ -357,9 +362,9 @@ impl App {
         self.ed.content_dir = Some(roots.content.clone());
         self.ed.road_styles = crate::road_maker::Styles::load(&roots.content);
         self.ed.asphalt = crate::junction::asphalt_texture(&roots.omsi);
-        // (a picture taken by a script offers no autosave: it would cover the view, and is
-        // left for the person to answer next time)
-        self.recover = if std::env::var_os("OPENMAPPER_SHOT").is_some() { None } else { crate::doc::autosave::pending(&roots.content) };
+        // (a picture taken by a script, or a check of the spline editor, offers no autosave: it
+        // would cover the view, and is left for the person to answer next time)
+        self.recover = if std::env::var_os("OPENMAPPER_SHOT").is_some() || std::env::var_os("OPENMAPPER_SPLINE").is_some() { None } else { crate::doc::autosave::pending(&roots.content) };
         if let Some(g) = &mut self.gfx {
             g.renderer.roots = vec![roots.content.clone(), roots.omsi.clone()];
         }

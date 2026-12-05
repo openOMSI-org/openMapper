@@ -3944,3 +3944,218 @@ No vertex picked	Вяршыні не вылучаны
 Vertex (world, m)	Вяршыня (свет, м)
 Middle of the picked vertices (world, m)	Сярэдзіна вылучаных вяршынь (свет, м)
 Type a place to move the picked vertices there	Увядзіце каардынату, каб перамясціць туды вылучаныя вяршыні
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	Рэдагаваць .sli гэтага сплайна: сячэнне ў 2D і 3D, грані, тэкстуры і іх разгортку, паласы і профілі вышынь
+Asphalt	Асфальт
+Concrete	Бетон
+Cobblestones	Брукаванка
+Dirt	Грунт
+Grass	Трава
+Gravel	Жвір
+Deep snow	Глыбокі снег
+Snowfall	Снегапад
+Could not find the file	Файл не знойдзены
+A new spline	Новы сплайн
+Could not read the file	Не ўдалося прачытаць файл
+Not written	Не запісана
+Save the spline	Захаваць сплайн
+new spline	новы сплайн
+Start a new spline: one face 3 m wide with a lane	Пачаць новы сплайн: адна грань шырынёй 3 м з паласой
+Open…	Адкрыць…
+Open a .sli file	Адкрыць файл .sli
+Selected road	Выбраная дарога
+Open the spline selected on the map:	Адкрыць сплайн, выбраны на карце:
+The other splines of this folder: pick one to open it	Іншыя сплайны гэтай папкі: выберыце, каб адкрыць
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	Захаваць .sli (Ctrl+S). Сплайн з установкі OMSI 2 захоўваецца ў папку кантэнту, па тым жа шляху
+Save the .sli under another name	Захаваць .sli пад іншай назвай
+Save, then lay this road on the map with the Roads tool	Захаваць і пракладаць гэту дарогу інструментам «Дарогі»
+Insert .sli…	Уставіць .sli…
+Bring another spline's faces, textures and lanes in, beside this one on the right	Дадаць грані, тэкстуры і паласы іншага сплайна справа ад гэтага
+Undo (Ctrl+Z)	Адрабіць (Ctrl+Z)
+Redo (Ctrl+Y)	Паўтарыць (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	Сячэнне і дарога ў 3D побач
+Only the cross-section	Толькі сячэнне
+Only the road in 3D	Толькі дарога ў 3D
+The file's text, to read or edit by hand	Тэкст файла, каб чытаць або правіць уручную
+Back to a window	Вярнуць акно
+Fill the screen	На ўвесь экран
+Read the text as the spline (one step of the history)	Прачытаць тэкст як сплайн (адзін крок гісторыі)
+The text has no [texture], [profile] or [path]	У тэксце няма [texture], [profile] або [path]
+Show the text as the spline is now	Паказаць тэкст сплайна такім, як ён цяпер
+Changes not saved	Змены не захаваны
+This spline has changes that are not saved.	У гэтым сплайне ёсць незахаваныя змены.
+Save them, then go on	Захаваць іх і працягнуць
+Discard	Не захоўваць
+Drop the changes and go on	Адкінуць змены і працягнуць
+Stay with this spline	Застацца ў гэтым сплайне
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	Клік выбірае вяршыні сячэння (1); у 3D вяршыня — гэта рабро ўздоўж дарогі
+A click picks faces, the strips between two corners (2)	Клік выбірае грані, палосы паміж дзвюма вяршынямі (2)
+Move joined corners together	Рухаць злучаныя вяршыні разам
+Snap to grid	Прывязка да сеткі
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	Вяршыні, якія цягнуць, становяцца на сетку, паварот крокамі па 5°, маштаб па 5% (Ctrl пры цягненні: наадварот)
+The grid's step	Крок сеткі
+Nothing selected: click a corner or a face, or draw a box	Нічога не выбрана: пстрыкніце вяршыню або грань ці абвядзіце рамкай
+corners	вяршынь
+lanes	палос
+heights	вышынь
+no name in the file	без назвы ў файле
+Strip	Стужка
+The [profile] the selection is in, named by the comment the file has before it	[profile], у якім выдзяленне, з назвай з каментарыя перад ім у файле
+Select every corner or face (Ctrl+A)	Выбраць усе вяршыні або грані (Ctrl+A)
+Whole strips	Стужкі цалкам
+Grow the selection to the whole strips ([profile]) it touches (L)	Пашырыць выдзяленне да цэлых стужак ([profile]), якіх яно кранаецца (L)
+Select nothing (Esc)	Зняць выдзяленне (Esc)
+Across	Упоперак
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	Дзе сярэдзіна выдзялення, метраў управа ад лініі сплайна: уведзенае рухае выдзяленне туды
+The selection's middle above the spline's line	Сярэдзіна выдзялення над лініяй сплайна
+The face's width across: its right corner moves, and with "push" the road to its right goes along	Шырыня грані ўпоперак: рухаецца яе правая вяршыня, а са «зрухам» і дарога справа ад яе
+push	зруш
+A wider face pushes everything to its right along, a narrower one pulls it in	Шырэйшая грань зрушвае ўсё справа ад яе, вузейшая падцягвае
+How much higher the face's second corner is than its first (a kerb's height, a slope)	Наколькі другая вяршыня грані вышэй за першую (вышыня бардзюра, ухіл)
+Length · slope	Даўжыня · ухіл
+The angle the buttons turn by	Вугал, на які паварочваюць кнопкі
+Turn the selection anticlockwise about its middle	Павярнуць выдзяленне супраць гадзіннікавай стрэлкі вакол сярэдзіны
+Turn the selection clockwise about its middle	Павярнуць выдзяленне па гадзіннікавай стрэлцы вакол сярэдзіны
+Up	Уверх
+Scale the selection about its middle by these factors	Маштабаваць выдзяленне вакол сярэдзіны на гэтыя множнікі
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	Копія выдзялення побач, справа (Ctrl+D). Паласы дадаюцца ў канец, таму карты захоўваюць свае
+Mirror the selection in place, about its middle (M)	Адлюстраваць выдзяленне на месцы, адносна яго сярэдзіны (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	Люстраная копія па другі бок ад лініі сплайна: тратуар злева з правага. Яе паласы ідуць у адваротны бок
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	Падзяліць кожную выбраную грань новай вяршыняй пасярэдзіне (правы клік па грані дзеліць яе ў месцы кліку)
+Extend	Падоўжыць
+A new face from the selected end corner of a strip, a metre on the way its last face goes	Новая грань ад выбранай крайняй вяршыні стужкі, на метр у бок яе апошняй грані
+New face	Новая грань
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	Новая стужка з адной грані, 3 м, справа ад усяго, з тэкстурай, выбранай ніжэй
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	Выдаліць выдзяленне (Del): грань рэжа сваю стужку, вяршыня злучае грані па баках
+Faces UV mapping	Разгортка граняў
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	Накласці тэкстуру на выбраныя грані роўна па іх даўжыні, ад пачатку на ўсю шырыню (выраўноўвае расцягнутую разгортку)
+The texture once across the selected faces, from 0 to 1	Тэкстура адзін раз упоперак выбраных граняў, ад 0 да 1
+Slide the texture to the left by the step	Зрушыць тэкстуру ўлева на крок
+Slide the texture to the right by the step	Зрушыць тэкстуру ўправа на крок
+The texture the other way round across the faces	Тэкстура ў адваротны бок упоперак граняў
+U start	Пачатак U
+Where across the texture the faces begin (0 its left edge, 1 its right)	З якога месца тэкстуры ўпоперак пачынаюцца грані (0 левы край, 1 правы)
+U scale	Маштаб U
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	Колькі тэкстуры ляжыць упоперак граняў (1: адзін раз, 2: двойчы, адмоўнае: люстрана)
+Keep U and V scale in step, so the texture keeps its proportions	Мяняць маштабы U і V разам, каб тэкстура захоўвала прапорцыі
+V scale	Маштаб V
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	Колькі разоў тэкстура паўтараецца на метр уздоўж дарогі (чацвёртае значэнне [profilepnt] у OMSI)
+How far the arrows slide the texture	На колькі стрэлкі зрушваюць тэкстуру
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]: тэкстура праходзіць адзін раз па ўсім сплайне любой даўжыні (правіслыя правады), а не V разоў на метр. Гэта ўласцівасць тэкстуры, для ўсіх яе граняў
+Texture properties	Уласцівасці тэкстуры
+No texture: add one in the strip below	Няма тэкстуры: дадайце ў стужцы ўнізе
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	Файл тэкстуры, як яго называе .sli: шукаецца ў папцы texture сплайна, потым у Texture
+Change main texture…	Змяніць асноўную тэкстуру…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	Іншая карцінка для гэтай тэкстуры (усіх яе граняў): з папкі texture сплайна або любая (капіюецца туды)
+Alpha mode	Празрыстасць
+No alpha	Няма
+See-through	Прасвечваць
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]: альфа карцінкі выразае дзіркі ў грані (плот) або робіць яе прасвечвальнай (шкло); няма: суцэльная
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]: тэкстура праходзіць адзін раз па ўсім сплайне любой даўжыні, а не па метрах
+In the texture's .cfg (for everything using this picture)	У .cfg тэкстуры (для ўсяго, што выкарыстоўвае гэту карцінку)
+The picture is not found, so its .cfg cannot be set	Карцінка не знойдзена, яе .cfg не задаць
+Moisture	Вільготнасць
+[moisture]: the surface gets wet and dark in the rain	[moisture]: паверхня мокне і цямнее пад дажджом
+Puddles	Лужыны
+[puddles]: water stands on it in puddles in the rain	[puddles]: пад дажджом на ёй стаяць лужыны
+Terrain mapping	Як зямля
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]: тэкстура кладзецца па каардынатах карты, як зямля, а не ўздоўж дарогі
+with alpha	з альфай
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]: як зямля, альфа карцінкі змешваецца з зямлёй
+Not set (asphalt)	Не задана (асфальт)
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]: па чым коцяцца колы (гук і счапленне; Axle_SurfaceID у скрыптах)
+Written with the next save	Будзе запісана пры захаванні
+Season pictures (folders beside the texture)	Карцінкі сезонаў (папкі побач з тэкстурай)
+summer's	летняя
+Choose the picture OMSI shows in this season: it is copied into	Выбраць карцінку, якую OMSI паказвае ў гэты сезон: яна капіюецца ў
+PBR settings… (openOMSI only)	Налады PBR… (толькі openOMSI)
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	Карты нармаляў, шурпатасці і ценяў з тэкстур гэтага сплайна. Іх малюе толькі openOMSI; OMSI 2 іх не бачыць
+Patchwork chain	Ланцужок лапікаў
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]: карцінка рэжацца ўздоўж на часткі, якія ідуць уздоўж дарогі ў выпадковым парадку, як дазваляюць літары ланцужка
+Part length	Даўжыня часткі
+About how many metres each part takes	Прыкладна колькі метраў займае кожная частка
+Chain	Ланцужок
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	Літары: частка i ідзе ад літары i да літары i+1; часткі стыкуюцца, дзе літары супадаюць
+Weights	Вагі
+One digit per part: how often it is drawn	Адна лічба на частку: як часта яна выпадае
+Reversible	Адваротныя
+One 0 or 1 per part: whether it may also be laid backwards	Па 0 або 1 на частку: ці можна класці яе наперад задам
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI прапусціць гэты ланцужок: патрэбна адна вага і адзін 0/1 на частку (на адну менш, чым літар)
+Lanes (paths)	Паласы руху (шляхі)
+Show the lanes in the views	Паказваць паласы ў відах
+Add lane	Дадаць паласу
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	Новая паласа 3,5 м на сярэдзіне выдзялення (або на лініі сплайна), якая стаіць на гранях там. Дадаецца ў канец, і нумары іншых, па якіх іх ведаюць карты, не мяняюцца
+No lanes: nothing drives or walks on this spline	Няма палос: па гэтым сплайне ніхто не ездзіць і не ходзіць
+Select the lane (its number is how maps and timetables know it)	Выбраць паласу (па нумары яе ведаюць карты і расклады)
+Who uses the lane: cars and buses, people, trains and trams	Хто карыстаецца паласой: машыны і аўтобусы, людзі, цягнікі і трамваі
+The lane's middle, metres to the right of the spline's line	Сярэдзіна паласы, метраў управа ад лініі сплайна
+The lane's width	Шырыня паласы
+↑ along the spline	↑ па сплайне
+↓ against it	↓ супраць
+↕ both ways	↕ у абодва бакі
+Which way the lane is driven or walked	У які бок па паласе едуць або ідуць
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	Прыбраць паласу (у наступных нумары паменшацца на адзін: карты, дзе яны выкарыстоўваюцца, варта праверыць)
+How high the lane runs above the spline's line	На якой вышыні над лініяй сплайна ідзе паласа
+Written as [path_2], with a sixth value some add-ons use	Запісаць як [path_2], з шостым значэннем, якое выкарыстоўваюць некаторыя дапаўненні
+[path_2]'s sixth value	Шостае значэнне [path_2]
+Show the height profiles in the views (dashed, light blue)	Паказваць профілі вышынь у відах (пункцір, блакітны)
+From the faces	Па гранях
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	Нанава зрабіць профілі вышынь па версе граняў (сцены не ў лік): дзе ездзяць машыны і ходзяць людзі. Існуючыя замяняюцца
+A height profile under each selected face (or a flat one 3 m wide)	Профіль вышыні пад кожнай выбранай гранню (або плоскі шырынёй 3 м)
+Select the height profile	Выбраць профіль вышыні
+Where it starts across	Дзе пачынаецца ўпоперак
+Where it ends across	Дзе заканчваецца ўпоперак
+Its height at the start	Яго вышыня ў пачатку
+Its height at the end	Яго вышыня ў канцы
+Take it away	Прыбраць
+Half cant width	Паўшырыня нахілу
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]: палова шырыні, па якой лічыцца пад'ём; у рэек палова каляіны
+Only in the editor	Толькі ў рэдактары
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]: сплайн не малюецца ў гульні (шлях ШІ пад дарогай)
+[length] as the file gives it	[length], як пазначана ў файле
+Rail values ([rail_enh], [third_rail])	Значэнні рэек ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	Значэнне блока, у парадку файла
+Terrain hole outlines	Контуры выразу ў зямлі
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]: захоўваюцца як ёсць (правце ў выглядзе «Тэкст»)
+Split the face here	Падзяліць грань тут
+A new corner in the face where you clicked	Новая вяршыня ў грані там, дзе пстрыкнулі
+Select the whole strip	Выбраць усю стужку
+Every face of this [profile] (double-click does it too)	Усе грані гэтага [profile] (тое ж робіць двайны клік)
+Give this texture to the selected faces	Даць гэту тэкстуру выбраным гранях
+A copy beside it, to its right (Ctrl+D)	Копія побач, справа (Ctrl+D)
+Mirror copy to the other side	Люстраная копія на другі бок
+A mirrored copy on the other side of the spline's line	Люстраная копія па другі бок ад лініі сплайна
+Mirror in place	Адлюстраваць на месцы
+Mirror about the selection's middle (M)	Адлюстраваць адносна сярэдзіны выдзялення (M)
+Take the selection away (Del)	Выдаліць выдзяленне (Del)
+Add a lane here	Дадаць паласу тут
+A new lane, 3.5 m wide, where you clicked, on the faces there	Новая паласа 3,5 м там, дзе пстрыкнулі, на гранях там
+No textures: add one	Няма тэкстур: дадайце
+TEXTURES	ТЭКСТУРЫ
+Add new	Дадаць
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	Дадаць тэкстуру: адну з карцінак папкі texture сплайна або любую (будзе скапіявана туды)
+Move the texture one place to the left (its faces keep their picture)	Зрушыць тэкстуру на месца ўлева (яе грані захоўваюць карцінку)
+Move the texture one place to the right (its faces keep their picture)	Зрушыць тэкстуру на месца ўправа (яе грані захоўваюць карцінку)
+Take the texture away: its faces take the texture before it	Прыбраць тэкстуру: яе грані атрымаюць тэкстуру перад ёй
+Take the texture away	Прыбраць тэкстуру
+The picture is not found	Карцінка не знойдзена
+Faces drawn with it:	Граняў з ёй:
+Click: give it to the selected faces	Клік: даць яе выбраным гранях
+Click: show its properties. Double-click: select its faces	Клік: паказаць яе ўласцівасці. Двайны клік: выбраць яе грані
+The spline's texture folder has no pictures	У папцы texture сплайна няма карцінак
+In the spline's texture folder:	У папцы texture сплайна:
+Other picture…	Іншая карцінка…
+Any picture: it is copied into the spline's texture folder	Любая карцінка: яна капіюецца ў папку texture сплайна
+Turning (Ctrl: free)	Паварот (Ctrl: свабодна)
+Scaling (Ctrl: free)	Маштаб (Ctrl: свабодна)
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	Выбіраць вяршыні сячэння (1). У 3D вяршыня — гэта рабро ўздоўж дарогі
+Pick faces: the strip between two corners along the road (2)	Выбіраць грані: стужку паміж дзвюма вяршынямі ўздоўж дарогі (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	Ручкі перамяшчэння (W): стрэлка рухае ўздоўж сябе, круг — свабодна
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	Ручка павароту (E): цягніце кальцо, каб павярнуць выдзяленне вакол яго сярэдзіны (крокамі па 5° пры прывязцы)
+Scale handles (R): drag a square to stretch along that axis, the circle for both	Ручкі маштабу (R): квадрат расцягвае ўздоўж восі, круг — па абедзвюх
+Show the whole cross-section (F)	Паказаць усё сячэнне (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	Якія карцінкі тэкстур паказваць: OMSI бярэ карцінкі сезона з папак Winter, WinterSnow і WinterSnowfall побач з імі
+How long a stretch of the road the view shows (only the view)	Якой даўжыні ўчастак дарогі паказаны (толькі від)
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Выгнуць участак з гэтым радыусам, каб убачыць сячэнне ў павароце: станоўчы ўправа, 0 прама (толькі від)
+Front	Спераду
+Look along the road from its start	Глядзець уздоўж дарогі з яе пачатку

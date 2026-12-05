@@ -89,7 +89,7 @@ mod shape;
 mod shape_edit;
 mod shape_fit;
 mod signals;
-mod spline_edit;
+mod sli;
 mod stops;
 mod street_model;
 mod road_ends;

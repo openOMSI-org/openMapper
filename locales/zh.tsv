@@ -3940,3 +3940,218 @@ No vertex picked	未选中顶点
 Vertex (world, m)	顶点（世界，m）
 Middle of the picked vertices (world, m)	选中顶点的中心（世界，m）
 Type a place to move the picked vertices there	输入坐标，将选中的顶点移到该处
+Edit this spline's .sli: its cross-section in 2D and 3D, faces, textures and their mapping, lanes and height profiles	编辑此样条的 .sli：2D 和 3D 的横截面、面、纹理及其映射、车道和高度剖面
+Asphalt	沥青
+Concrete	混凝土
+Cobblestones	鹅卵石路
+Dirt	泥土
+Grass	草地
+Gravel	碎石
+Deep snow	深雪
+Snowfall	降雪
+Could not find the file	找不到文件
+A new spline	新样条
+Could not read the file	无法读取文件
+Not written	未写入
+Save the spline	保存样条
+new spline	新样条
+Start a new spline: one face 3 m wide with a lane	开始新样条：一个宽 3 m、带车道的面
+Open…	打开…
+Open a .sli file	打开 .sli 文件
+Selected road	所选道路
+Open the spline selected on the map:	打开地图上选中的样条：
+The other splines of this folder: pick one to open it	此文件夹中的其他样条：选择一个打开
+Save the .sli (Ctrl+S). A spline of the OMSI 2 installation is saved into the content folder, at the same place	保存 .sli (Ctrl+S)。OMSI 2 安装目录中的样条会保存到同一位置的内容文件夹
+Save the .sli under another name	将 .sli 另存为其他名称
+Save, then lay this road on the map with the Roads tool	先保存，再用“道路”工具把这条道路铺到地图上
+Insert .sli…	插入 .sli…
+Bring another spline's faces, textures and lanes in, beside this one on the right	把另一条样条的面、纹理和车道带入，放在此样条右侧
+Undo (Ctrl+Z)	撤销 (Ctrl+Z)
+Redo (Ctrl+Y)	重做 (Ctrl+Y)
+2D + 3D	2D + 3D
+The cross-section and the road in 3D side by side	横截面与 3D 道路并排显示
+Only the cross-section	仅横截面
+Only the road in 3D	仅 3D 道路
+The file's text, to read or edit by hand	文件的文本：可阅读或手动编辑
+Back to a window	恢复为窗口
+Fill the screen	全屏
+Read the text as the spline (one step of the history)	将文本读取为样条（历史记录的一步）
+The text has no [texture], [profile] or [path]	文本中没有 [texture]、[profile] 或 [path]
+Show the text as the spline is now	按样条当前状态显示文本
+Changes not saved	更改未保存
+This spline has changes that are not saved.	此样条有未保存的更改。
+Save them, then go on	保存后继续
+Discard	放弃
+Drop the changes and go on	放弃更改并继续
+Stay with this spline	留在此样条
+A click picks corners of the cross-section (1); in 3D a corner is the edge it draws along the road	点击选取横截面的拐角 (1)；在 3D 中，拐角是沿道路绘出的边
+A click picks faces, the strips between two corners (2)	点击选取面，即两个拐角之间的条带 (2)
+Move joined corners together	连接的拐角一起移动
+Snap to grid	吸附到网格
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	拖动的拐角落在网格上，旋转以 5° 为步长，缩放以 5% 为步长（拖动时按 Ctrl：相反）
+The grid's step	网格步长
+Nothing selected: click a corner or a face, or draw a box	未选择任何内容：点击拐角或面，或拉出一个框
+corners	拐角
+lanes	车道
+heights	高度
+no name in the file	文件中无名称
+Strip	条带
+The [profile] the selection is in, named by the comment the file has before it	所选内容所在的 [profile]，以文件中它前面的注释命名
+Select every corner or face (Ctrl+A)	全选拐角或面 (Ctrl+A)
+Whole strips	整条条带
+Grow the selection to the whole strips ([profile]) it touches (L)	将所选内容扩展到其接触的整条条带 ([profile]) (L)
+Select nothing (Esc)	取消选择 (Esc)
+Across	横向位置
+Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	所选内容中心的位置：在样条线右侧多少米。输入后所选内容会移到该处
+The selection's middle above the spline's line	所选内容中心高出样条线的高度
+The face's width across: its right corner moves, and with "push" the road to its right goes along	面的横向宽度：其右侧拐角移动，勾选“推动”时其右侧的道路一起移动
+push	推动
+A wider face pushes everything to its right along, a narrower one pulls it in	面变宽会把右侧所有内容一起推走，变窄则拉近
+How much higher the face's second corner is than its first (a kerb's height, a slope)	面的第二个拐角比第一个高多少（路缘高度、坡度）
+Length · slope	长度 · 坡度
+The angle the buttons turn by	按钮每次旋转的角度
+Turn the selection anticlockwise about its middle	将所选内容绕其中心逆时针旋转
+Turn the selection clockwise about its middle	将所选内容绕其中心顺时针旋转
+Up	上
+Scale the selection about its middle by these factors	按这些系数绕中心缩放所选内容
+A copy of the selection beside it, to its right (Ctrl+D). Lanes are added at the end, so maps keep theirs	在所选内容右侧复制一份 (Ctrl+D)。车道添加在末尾，所以地图中的引用不变
+Mirror the selection in place, about its middle (M)	将所选内容绕其中心就地镜像 (M)
+A mirrored copy on the other side of the spline's line: a footway on the left from the one on the right. Its lanes go the other way	在样条线另一侧生成镜像副本：由右侧人行道得到左侧人行道。其车道方向相反
+Halve each selected face with a new corner in its middle (right-click a face to split it where you click)	在每个选中面的中间加一个新拐角，将其一分为二（右键点击面可在点击处拆分）
+Extend	延伸
+A new face from the selected end corner of a strip, a metre on the way its last face goes	从条带选中的末端拐角起，沿最后一个面的走向新增 1 m 的面
+New face	新建面
+A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	在所有内容右侧新建一条含一个宽 3 m 面的条带，使用下方选中的纹理
+Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	删除所选内容 (Del)：删除面会截断条带，删除拐角会连接两侧的面
+Faces UV mapping	面的 UV 映射
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	按所选面的长度，从起点沿宽度方向均匀铺上纹理（拉伸的映射被拉匀）
+The texture once across the selected faces, from 0 to 1	在所选面上将纹理铺一次，从 0 到 1
+Slide the texture to the left by the step	将纹理向左滑动一个步长
+Slide the texture to the right by the step	将纹理向右滑动一个步长
+The texture the other way round across the faces	纹理在面上反向
+U start	U 起点
+Where across the texture the faces begin (0 its left edge, 1 its right)	面从纹理的哪个位置开始（0 为左边缘，1 为右边缘）
+U scale	U 缩放
+How much of the texture lies across the faces (1: once, 2: twice, negative: mirrored)	面上有多少纹理（1：一次，2：两次，负值：镜像）
+Keep U and V scale in step, so the texture keeps its proportions	同步 U 和 V 缩放，使纹理保持比例
+V scale	V 缩放
+How many times the texture repeats per metre along the road (OMSI's fourth value of a [profilepnt])	纹理沿道路每米重复多少次（OMSI 的 [profilepnt] 第四个值）
+How far the arrows slide the texture	箭头滑动纹理的距离
+[scaleTexByLength]: the texture runs once over the whole spline, however long (sagging wires), instead of V scale times per metre. It is the texture's, for all its faces	[scaleTexByLength]：无论多长，纹理在整条样条上只铺一次（下垂的电线），而不是每米 V 缩放次。它属于纹理，对其所有面生效
+Texture properties	纹理属性
+No texture: add one in the strip below	没有纹理：请在下方条带中添加
+The texture's file as the .sli names it: looked for in the spline's texture folder, then in Texture	.sli 中写的纹理文件：先在样条的 texture 文件夹中查找，再到 Texture 中查找
+Change main texture…	更改主纹理…
+Another picture for this texture (all its faces): one from the spline's texture folder or any (copied there)	此纹理（其所有面）的另一张图片：样条 texture 文件夹中的一张或任意图片（会复制到那里）
+Alpha mode	Alpha 模式
+No alpha	无 Alpha
+See-through	透明
+[matl_alpha]: the picture's alpha cuts holes in the face (a fence) or lets it be seen through (glass); none: solid	[matl_alpha]：图片的 Alpha 在面上挖出孔洞（围栏）或使其透明（玻璃）；无：不透明
+[scaleTexByLength]: the texture runs once over the whole spline, however long, instead of per metre	[scaleTexByLength]：无论多长，纹理在整条样条上只铺一次，而不是每米一次
+In the texture's .cfg (for everything using this picture)	在纹理的 .cfg 中（对所有使用此图片的内容生效）
+The picture is not found, so its .cfg cannot be set	找不到图片，因此无法设置其 .cfg
+Moisture	湿度
+[moisture]: the surface gets wet and dark in the rain	[moisture]：下雨时表面会变湿变暗
+Puddles	水坑
+[puddles]: water stands on it in puddles in the rain	[puddles]：下雨时会积水成坑
+Terrain mapping	地形映射
+[terrainmapping]: the texture is laid by the map's coordinates, as the ground is, not along the road	[terrainmapping]：纹理按地图坐标铺设，像地面一样，而不是沿道路
+with alpha	带 Alpha
+[terrainmapping_alpha]: terrain mapping with the picture's alpha blending into the ground	[terrainmapping_alpha]：地形映射，图片的 Alpha 与地面混合
+Not set (asphalt)	未设置（沥青）
+[surface]: what the wheels roll on (their sound and grip; the scripts' Axle_SurfaceID)	[surface]：车轮行驶的路面（声音和抓地力；脚本的 Axle_SurfaceID）
+Written with the next save	下次保存时写入
+Season pictures (folders beside the texture)	季节图片（纹理旁的文件夹）
+summer's	夏季的
+Choose the picture OMSI shows in this season: it is copied into	选择 OMSI 在此季节显示的图片：它会被复制到
+PBR settings… (openOMSI only)	PBR 设置…（仅 openOMSI）
+Normal, roughness and shadow maps made from this spline's textures. Only openOMSI draws them; OMSI 2 ignores them	由此样条的纹理生成的法线、粗糙度和阴影贴图。只有 openOMSI 会绘制，OMSI 2 会忽略
+Patchwork chain	拼接链
+[patchwork_chain]: the picture is cut lengthwise into parts that follow each other along the road in a random order, as the chain's letters allow	[patchwork_chain]：图片被纵向切成若干部分，按链的字母允许的方式以随机顺序沿道路依次排列
+Part length	部分长度
+About how many metres each part takes	每个部分大约多少米
+Chain	链
+Letters: part i runs from letter i to letter i+1; parts meet where their letters match	字母：第 i 部分从字母 i 到字母 i+1；字母相同处部分相接
+Weights	权重
+One digit per part: how often it is drawn	每个部分一个数字：被抽中的频率
+Reversible	可反向
+One 0 or 1 per part: whether it may also be laid backwards	每个部分一个 0 或 1：是否也可以反向铺设
+OMSI leaves this chain out: it needs one weight and one 0/1 per part (one fewer than letters)	OMSI 会忽略此链：每个部分需要一个权重和一个 0/1（比字母少一个）
+Lanes (paths)	车道（路径）
+Show the lanes in the views	在视图中显示车道
+Add lane	添加车道
+A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	在所选内容（或样条线）的中间新建一条宽 3.5 m 的车道，位于那里的面上。添加在末尾，所以地图用来识别其他车道的编号不变
+No lanes: nothing drives or walks on this spline	没有车道：没有车辆或行人会在此样条上通行
+Select the lane (its number is how maps and timetables know it)	选择车道（地图和时刻表靠其编号识别它）
+Who uses the lane: cars and buses, people, trains and trams	谁使用车道：汽车和巴士、行人、列车和电车
+The lane's middle, metres to the right of the spline's line	车道的中心，在样条线右侧多少米
+The lane's width	车道的宽度
+↑ along the spline	↑ 沿样条方向
+↓ against it	↓ 逆样条方向
+↕ both ways	↕ 双向
+Which way the lane is driven or walked	车道通行的方向
+Take the lane away (the lanes after it get numbers one lower: maps that use them may need checking)	删除车道（其后的车道编号减一：使用它们的地图可能需要检查）
+How high the lane runs above the spline's line	车道高出样条线的高度
+Written as [path_2], with a sixth value some add-ons use	写为 [path_2]，带有某些附加组件使用的第六个值
+[path_2]'s sixth value	[path_2] 的第六个值
+Show the height profiles in the views (dashed, light blue)	在视图中显示高度剖面（虚线，浅蓝色）
+From the faces	来自面
+Make the height profiles anew from the top of the faces (walls left out): where vehicles drive and people walk. The ones there are replaced	由面的顶部（不含墙）重新生成高度剖面：车辆行驶和行人行走的地方。现有的会被替换
+A height profile under each selected face (or a flat one 3 m wide)	在每个选中的面下生成一个高度剖面（或一个宽 3 m 的平坦剖面）
+Select the height profile	选择高度剖面
+Where it starts across	横向起点
+Where it ends across	横向终点
+Its height at the start	起点处的高度
+Its height at the end	终点处的高度
+Take it away	删除
+Half cant width	半超高宽度
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]：测量超高 (cant) 所用宽度的一半；铁路使用轨距的一半
+Only in the editor	仅编辑器
+[onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]：此样条不在游戏中绘制（道路下的 AI 路径）
+[length] as the file gives it	文件中给出的 [length]
+Rail values ([rail_enh], [third_rail])	铁路值 ([rail_enh], [third_rail])
+A value of the block, in the order the file writes them	该块的一个值，按文件写入的顺序
+Terrain hole outlines	地形孔轮廓
+[terrainholeprofile]: kept as they are (edit them in the Text view)	[terrainholeprofile]：保持原样（在文本视图中编辑）
+Split the face here	在此拆分面
+A new corner in the face where you clicked	在点击处的面上新增一个拐角
+Select the whole strip	选择整条条带
+Every face of this [profile] (double-click does it too)	此 [profile] 的每个面（双击也可）
+Give this texture to the selected faces	将此纹理赋予所选面
+A copy beside it, to its right (Ctrl+D)	在右侧复制一份 (Ctrl+D)
+Mirror copy to the other side	镜像复制到另一侧
+A mirrored copy on the other side of the spline's line	在样条线另一侧生成镜像副本
+Mirror in place	就地镜像
+Mirror about the selection's middle (M)	绕所选内容的中心镜像 (M)
+Take the selection away (Del)	删除所选内容 (Del)
+Add a lane here	在此添加车道
+A new lane, 3.5 m wide, where you clicked, on the faces there	在点击处的面上新建一条宽 3.5 m 的车道
+No textures: add one	没有纹理：请添加
+TEXTURES	纹理
+Add new	新增
+Add a texture: one of the pictures in the spline's texture folder, or any picture (copied there)	添加纹理：样条 texture 文件夹中的一张图片或任意图片（会复制到那里）
+Move the texture one place to the left (its faces keep their picture)	将纹理左移一位（其面保留其图片）
+Move the texture one place to the right (its faces keep their picture)	将纹理右移一位（其面保留其图片）
+Take the texture away: its faces take the texture before it	删除纹理：其面改用前一个纹理
+Take the texture away	删除纹理
+The picture is not found	找不到图片
+Faces drawn with it:	使用它绘制的面：
+Click: give it to the selected faces	点击：赋予所选面
+Click: show its properties. Double-click: select its faces	点击：显示其属性。双击：选择其面
+The spline's texture folder has no pictures	样条的 texture 文件夹中没有图片
+In the spline's texture folder:	在样条的 texture 文件夹中：
+Other picture…	其他图片…
+Any picture: it is copied into the spline's texture folder	任意图片：会复制到样条的 texture 文件夹
+Turning (Ctrl: free)	旋转（Ctrl：自由）
+Scaling (Ctrl: free)	缩放（Ctrl：自由）
+Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	选取横截面的拐角 (1)。在 3D 中，拐角是沿道路绘出的边
+Pick faces: the strip between two corners along the road (2)	选取面：沿道路两个拐角之间的条带 (2)
+Move handles (W): drag an arrow to move along it, the circle to move freely	移动手柄 (W)：拖动箭头沿其方向移动，拖动圆圈自由移动
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	旋转手柄 (E)：拖动圆环使所选内容绕中心旋转（吸附时以 5° 为步长）
+Scale handles (R): drag a square to stretch along that axis, the circle for both	缩放手柄 (R)：拖动方块沿该轴拉伸，圆圈则两轴同时
+Show the whole cross-section (F)	显示整个横截面 (F)
+Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	显示纹理的哪些图片：OMSI 从其旁的 Winter、WinterSnow 和 WinterSnowfall 文件夹取季节图片
+How long a stretch of the road the view shows (only the view)	视图显示多长一段道路（仅视图）
+Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	将该段弯成此半径，以在弯道中查看横截面：向右为正，0 为直（仅视图）
+Front	正面
+Look along the road from its start	从起点沿道路向前看
