@@ -3537,32 +3537,32 @@ Branch created; now on	分支已建立；現在位於
 Branch created:	分支已建立：
 New branch from here	從這裡新增分支
 A new branch that starts from this version	從此版本開始的新分支
-There is no content folder to write the bay's road types into	沒有內容資料夾可寫入公車停靠灣的道路類型
-This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	道路這一側沒有可外移的路緣和行人路：公車停靠灣要做在路緣後面
-A road type of the bay could not be read	無法讀取公車停靠灣的一個道路類型
-There is a bay here already	這裡已經有公車停靠灣
-The road changes its type where the bay would be: put the bay where the road is all one type	公車停靠灣所在位置道路類型發生變化：請把公車停靠灣放在道路類型一致的地方
-The road bends too tightly here for a bay of that size	這裡的道路彎得太急，容不下這種大小的公車停靠灣
-The bay would reach off the map's tiles	公車停靠灣會超出地圖的圖塊
-Point at a road, on the side the bay is to be	請指向一條道路，位於要放公車停靠灣的那一側
-Bus bay	公車停靠灣
-No bus stop in the catalogue: the bay is laid without one	目錄中沒有站牌：公車停靠灣不帶站牌建立
-Bus bay laid on the right of the road	已在道路右側建立公車停靠灣
-Bus bay laid on the left of the road	已在道路左側建立公車停靠灣
-The road could not be cut where the bay starts and ends	無法在公車停靠灣起訖處切開道路
-Bus Bay Tool	公車停靠灣工具
-Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	勾選後指向一條道路：公車停靠灣顯示在游標所在的道路一側，其站牌位於游標沿道路的位置；點擊即可建立。路緣向外移動，絕不會移進車道；旁邊的道路保持原有類型，一次復原即可移除整個公車停靠灣。它會一直開啟，一個接一個地建立，直到你取消勾選
+There is no content folder to write the bay's road types into	沒有內容資料夾可寫入巴士停車灣的道路類型
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	道路這一側沒有可外移的路緣和行人路：巴士停車灣要做在路緣後面
+A road type of the bay could not be read	無法讀取巴士停車灣的一個道路類型
+There is a bay here already	這裡已經有巴士停車灣
+The road changes its type where the bay would be: put the bay where the road is all one type	巴士停車灣所在位置道路類型發生變化：請把巴士停車灣放在道路類型一致的地方
+The road bends too tightly here for a bay of that size	這裡的道路彎得太急，容不下這種大小的巴士停車灣
+The bay would reach off the map's tiles	巴士停車灣會超出地圖的圖塊
+Point at a road, on the side the bay is to be	請指向一條道路，位於要放巴士停車灣的那一側
+Bus bay	巴士停車灣
+No bus stop in the catalogue: the bay is laid without one	目錄中沒有站牌：巴士停車灣不帶站牌建立
+Bus bay laid on the right of the road	已在道路右側建立巴士停車灣
+Bus bay laid on the left of the road	已在道路左側建立巴士停車灣
+The road could not be cut where the bay starts and ends	無法在巴士停車灣起訖處切開道路
+Bus Bay Tool	巴士停車灣工具
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	勾選後指向一條道路：巴士停車灣顯示在游標所在的道路一側，其站牌位於游標沿道路的位置；點擊即可建立。路緣向外移動，絕不會移進行車線；旁邊的道路保持原有類型，一次復原即可移除整個巴士停車灣。它會一直開啟，一個接一個地建立，直到你取消勾選
 Stop length	站牌長度
-How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	停靠灣全深度路段（公車停靠處）的長度（鉸接公車需要 20 m）
-How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	路緣和行人路從道路邊緣外移多遠；車道本身保持不變
-How long along the road the kerb takes to move out to the bay's depth, where buses come in	沿道路方向，路緣外移到停靠灣深度需要多長，即公車駛入處
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	停靠灣全深度路段（巴士停靠處）的長度（鉸接巴士需要 20 m）
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	路緣和行人路從道路邊緣外移多遠；行車線本身保持不變
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	沿道路方向，路緣外移到停靠灣深度需要多長，即巴士駛入處
 Taper out	出口錐化
-How long along the road the kerb takes to come back, where buses leave	沿道路方向，路緣折回需要多長，即公車駛出處
+How long along the road the kerb takes to come back, where buses leave	沿道路方向，路緣折回需要多長，即巴士駛出處
 Untick "Both tapers alike" to give it its own length	取消勾選「兩端錐化相同」可單獨設定其長度
 Both tapers alike	兩端錐化相同
 The taper out is as long as the taper in	出口錐化與入口錐化一樣長
 Lay markings	鋪設標線
-A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	沿道路邊緣、在行車線與公車停靠灣之間的一條虛線，作為標線 Spline 鋪設在瀝青之上（不勾選則沒有）
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	沿道路邊緣、在行車線與巴士停車灣之間的一條虛線，作為標線 Spline 鋪設在瀝青之上（不勾選則沒有）
 Put a bus stop at it	放置站牌
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	停靠灣中部旁行人路上的一個站牌，長度與站牌相同，朝向停靠灣內的車流（目錄中選定的站牌，否則取其中第一個）
 not saved yet: its files are made when it is saved	尚未儲存：其檔案會在儲存時產生
@@ -3570,11 +3570,11 @@ the crossing piece	交叉件
 Lay the wire again with its wire set	依其套件重新鋪設架空線
 Straight	直線
 A two-way street wired both ways, a section insulator in one wire	雙向都架線的雙向街道，其中一條線上有一個分段絕緣器
-A right-angle bend: the supports stand closer, so the wire keeps over the lane	直角轉彎：支柱排得更密，使架空線保持在車道上方
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	直角轉彎：支柱排得更密，使架空線保持在行車線上方
 A branch leaving the line: a frog where the wire splits	從線路分出的支線：架空線分開處設一個分線器
 Two wired streets crossing: a crossing piece where the wires cross	兩條有架空線的街道相交：兩線交叉處設一個交叉件
 A T junction: right turns in and out, a frog at each	T 形路口：右轉進出，各設一個分線器
-Drag: turn · scroll: nearer · double-click: back	拖曳：旋轉 · 滾輪：拉近 · 按兩下：還原
+Drag: turn · scroll: nearer · double-click: back	拖動：旋轉 · 滾輪：拉近 · 按兩下：還原
 Masts with arms	附懸臂的立柱
 Span wires	橫跨線
 Wires only	僅架空線
@@ -3590,13 +3590,13 @@ A green steel mast at the kerb, its arm over the wires; wide or quiet streets	�
 Concrete masts	混凝土立柱
 Grey square concrete posts with arms, a little higher wire; suburbs and depots	附懸臂的灰色方形混凝土柱，架空線稍高；適用於郊區和車庫
 The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	附分線器和絕緣器、沒有任何支撐的架空線：用於橋下，或地圖上已有立柱的位置
-The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	無軌電車行駛其下的架空線。openMapper 在地圖上鋪設架空線樣條、立柱和分線器（OMSI 2 會顯示），並在地圖旁寫入 trolley.txt（openOMSI 的無軌電車據此運行）。
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	無軌電車行駛其下的架空線。openMapper 在地圖上鋪設架空線Spline、立柱和分線器（OMSI 2 會顯示），並在地圖旁寫入 trolley.txt（openOMSI 的無軌電車據此運行）。
 Make the map's wire with its first section; then lay it over roads	建立地圖的架空線網及其第一個分區；然後將它鋪設到道路上方
-A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	為 OMSI 2 製作、已用樣條（一對細線）繪出架空線的地圖：沿每條樣條產生一條線段，與 openOMSI 的讀取方式一致
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	為 OMSI 2 製作、已用Spline（一對細線）繪出架空線的地圖：沿每條Spline產生一條線段，與 openOMSI 的讀取方式一致
 The wire set and laying the wire	套件與鋪設架空線
 Stretches fed by one substation, and the insulators between them	由同一變電站供電的區段，以及它們之間的絕緣器
 The pieces of wire laid: picked in the view or in the list	已鋪設的架空線部件：在檢視中或清單中選取
-How each frog is set: by current, indicator, radio or fixed	每個分線器如何轉換：電流、方向燈、無線電或固定
+How each frog is set: by current, indicator, radio or fixed	每個分線器如何轉換：電流、指揮燈、無線電或固定
 Pick	選取
 Wire set	架空線套件
 The chosen set on a straight street, as it will be laid	所選套件在直線街道上的樣子，即鋪設後的效果
@@ -3609,34 +3609,34 @@ New set	新增套件
 Make a wire set from a template, seen as it will be laid	從範本製作套件，並看到它鋪設後的樣子
 Change this set: its height, supports, pieces; then lay the map's wire again with it	修改此套件：高度、支撐、部件；然後用它重新鋪設地圖的架空線
 Choose a set first	請先選擇一個套件
-its wire splines	其架空線樣條
-Lay the set's wire spline along the new wire (OMSI 2 draws it)	沿新架空線鋪設套件的架空線樣條（由 OMSI 2 繪製）
+its wire splines	其架空線Spline
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	沿新架空線鋪設套件的架空線Spline（由 OMSI 2 繪製）
 its supports	其支撐
 Put the set's masts or span wires along roads	沿道路放置套件的立柱或橫跨線
 The set has no supports	此套件沒有支撐
 Along roads	沿道路
-Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	鋪設在道路最外側車道上方並隨道路彎曲：在檢視中點擊道路，或鋪設到目前選取的道路上方
-Over the lanes of a junction you tick: turns that leave or join the line get frogs	鋪設在你勾選的路口車道上方：離開或匯入線路的轉彎處會設分線器
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	鋪設在道路最外側行車線上方並隨道路彎曲：在檢視中點擊道路，或鋪設到目前選取的道路上方
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	鋪設在你勾選的路口行車線上方：離開或匯入線路的轉彎處會設分線器
 By hand	手動
 Draw a span point by point; started or ended on a span's middle it branches off with a frog	逐點繪製線段；從線段中間開始或結束時，會帶分線器分出支線
 Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	分線器、分段絕緣器和交叉件會在架空線上有這些部件的位置自動放置。
 The wire set's height: change it in the set	套件的高度：在套件中修改
-Which lanes of a road get the wire: both ways, or one	道路的哪些車道架線：雙向，或單向
+Which lanes of a road get the wire: both ways, or one	道路的哪些行車線架線：雙向，或單向
 Click roads in the view	在檢視中點擊道路
 While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	開啟時，游標下的道路會以淺藍色顯示它將得到的架空線；點擊即鋪設到整條道路，直至路口
 Lay the wire over the roads selected now (shown light blue in the view)	把架空線鋪設到目前選取的道路上方（檢視中以淺藍色顯示）
-Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	勾選架空線經過的所選路口的車道。三條線段相交處會形成分線器。
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	勾選架空線經過的所選路口的行車線。三條線段相交處會形成分線器。
 Shown white in the view	檢視中以白色顯示
-Lay the wire over the lanes ticked	把架空線鋪設到已勾選的車道上方
-Tick lanes first	請先勾選車道
-Select one junction in the view to lay the wire over its lanes.	在檢視中選擇一個路口，以便在其車道上方鋪設架空線。
+Lay the wire over the lanes ticked	把架空線鋪設到已勾選的行車線上方
+Tick lanes first	請先勾選行車線
+Select one junction in the view to lay the wire over its lanes.	在檢視中選擇一個路口，以便在其行車線上方鋪設架空線。
 Draw a span	繪製線段
 Lay the span drawn	鋪設已繪製的線段
 A span needs two points	線段需要兩個點
 Leave the span undrawn	放棄繪製線段
 The line's nominal voltage (600 V in most cities)	線路的標稱電壓（多數城市為 600 V）
 The distance between the two wires the game's poles run on	遊戲中集電桿所在的兩條線之間的距離
-Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	所有已鋪設的內容都會被清除；trolley.txt 將在下次儲存時刪除，遊戲會重新讀取地圖的架空線樣條（復原可還原）
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	所有已鋪設的內容都會被清除；trolley.txt 將在下次儲存時刪除，遊戲會重新讀取地圖的架空線Spline（復原可還原）
 The section's name (its substation, say)	分區的名稱（例如其變電站）
 A substation feeds it; off: a dead section	由變電站供電；關閉：無電分區
 Delete the section (no span is in it)	刪除該分區（其中沒有線段）
@@ -3646,7 +3646,7 @@ pieces laid with	個部件，鋪設所用套件：
 Change the wire set it is laid with	變更鋪設它所用的套件
 This span's own distance between the wires, not the network's	此線段自己的兩線間距，而非線網的間距
 The view goes to the span	檢視跳到該線段
-The span goes, with the wire splines and supports laid for it	刪除該線段，連同為它鋪設的架空線樣條和支撐
+The span goes, with the wire splines and supports laid for it	刪除該線段，連同為它鋪設的架空線Spline和支撐
 Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	在檢視中選取線段（「選取」），選取為它鋪設的立柱或架空線，或在清單中選擇。
 Pick it and go there	選取並跳到那裡
 The view goes to the switch	檢視跳到該轉轍器
@@ -3657,7 +3657,7 @@ A switch display on the map shows the switch of its name	地圖上的轉轍器�
 What sets the switch as a bus comes	無軌電車駛來時由什麼來轉換轉轍器
 Where the contact plate that reads the bus is	讀取無軌電車的接觸板在哪裡
 The current that counts as power on: the bus takes the branch	視為有電的電流：無軌電車駛入支線
-Power on (or the indicator) goes straight, coasting takes the branch	有電（或開方向燈）直行，滑行駛入支線
+Power on (or the indicator) goes straight, coasting takes the branch	有電（或開指揮燈）直行，滑行駛入支線
 Only buses sending on this channel set it	只有在此頻道上發送的無軌電車才能轉換它
 How far from the frog a bus's request is heard	離分線器多遠能聽到無軌電車的請求
 A route code a bus sends	無軌電車發送的路線代碼
@@ -3668,9 +3668,9 @@ The name is the set's file: make a copy to rename it	名稱即套件的檔名：
 Kept in the map's folder: only this map lists it	儲存在地圖資料夾中：僅此地圖的清單中可見
 Kept in the content folder: every map can use it	儲存在內容資料夾中：所有地圖都可以使用
 The set's .cfg file as text, to change it by hand	套件的 .cfg 檔案（文字形式），可手動修改
-openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper 根據下面的數值，為 OMSI 2 和 openOMSI 產生架空線樣條、立柱、分線器、絕緣器和交叉件
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper 根據下面的數值，為 OMSI 2 和 openOMSI 產生架空線Spline、立柱、分線器、絕緣器和交叉件
 My own models	我自己的模型
-Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	指定你自己的架空線樣條和物件，在 Blender 或其他軟體中製作並放入內容資料夾
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	指定你自己的架空線Spline和物件，在 Blender 或其他軟體中製作並放入內容資料夾
 The wire	架空線
 The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	道路上方的架空線（取其中間）；無軌電車架空線懸掛高度為 5.5 至 6 m
 Between the wires	兩線之間
@@ -3680,7 +3680,7 @@ The wire's colour: copper brown, or grey for old wire	架空線的顏色：銅�
 What holds it	由什麼支撐
 Metres between supports on a straight road	直線道路上相鄰支撐之間的距離，單位為公尺
 On bends	彎道處
-On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	在彎道處支撐排得很密，使兩支撐之間的直線架空線偏離車道不超過此距離（彎越急越密）
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	在彎道處支撐排得很密，使兩支撐之間的直線架空線偏離行車線不超過此距離（彎越急越密）
 within	不超過
 Poles	電桿
 What the poles are made of	電桿的材質
@@ -3688,7 +3688,7 @@ The poles' kind	電桿的類型
 Pole height	電桿高度
 From the road to the pole's top; it stands at least a little over the arm or span wire	從路面到電桿頂端；它至少比懸臂或橫跨線稍高
 From the wires	距架空線
-From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	從電桿根部橫越道路到最近一對架空線的中間（電桿立在人行道上）
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	從電桿根部橫越道路到最近一對架空線的中間（電桿立在行人路上）
 Pole colour	電桿顏色
 The poles' and arms' colour	電桿和懸臂的顏色
 Insulators on the hangers and arms	吊線和懸臂上的絕緣器
@@ -3707,8 +3707,8 @@ section insulator	分段絕緣器
 section insulators	分段絕緣器
 crossing piece	交叉件
 crossing pieces	交叉件
-Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	此處不繪製你自己的模型：灰色柱子表示你的立柱將立在何處，線表示你的架空線樣條所在的位置。
-Write the set and make its files (the wire spline, the masts and pieces) in the content folder	寫入套件，並在內容資料夾中產生其檔案（架空線樣條、立柱和部件）
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	此處不繪製你自己的模型：灰色柱子表示你的立柱將立在何處，線表示你的架空線Spline所在的位置。
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	寫入套件，並在內容資料夾中產生其檔案（架空線Spline、立柱和部件）
 Write the set's file	寫入套件檔案
 Nothing changed	沒有任何變更
 Save and lay the map's wire again	儲存並重新鋪設地圖的架空線
@@ -3734,9 +3734,9 @@ Go on with the next file	繼續下一個檔案
 Close the import	關閉匯入
 Reading the file	正在讀取檔案
 Stop and close the import	停止並關閉匯入
-Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	拖曳可旋轉，捲動可拉近，按兩下回到正面視角。與遊戲中相同，從背面看到的面不會繪製。
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	拖動可旋轉，捲動可拉近，按兩下回到正面視角。與遊戲中相同，從背面看到的面不會繪製。
 m	m
-Width (east), depth (north) and height of the object as it will come out	匯入後物件的寬度（東）、深度（北）與高度
+Width (east), depth (north) and height of the object as it will come out	匯入後物件的闊度（東）、深度（北）與高度
 Triangles:	三角形：
 meshes:	網格：
 materials:	材質：
@@ -3829,10 +3829,10 @@ a sign standing upright	直立標牌
 a decal on the ground	地面貼花
 a standee cut to its outline	依輪廓裁切的立牌
 A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	標牌或廣告看板直立；貼花平鋪於地面（標線、人孔蓋）；立牌依圖片的透明輪廓裁切並具有厚度
-Its width in metres	寬度（公尺）
+Its width in metres	闊度（公尺）
 Its height in metres (its depth for a decal)	高度（公尺；貼花為深度）
 keep the picture's proportions	保持圖片比例
-The height follows the width as the picture is:	高度依圖片比例隨寬度變化：
+The height follows the width as the picture is:	高度依圖片比例隨闊度變化：
 How thick the standee is	立牌的厚度
 Sides	顯示面
 seen from both sides	雙面可見
@@ -3843,7 +3843,7 @@ Lies	擺放
 standing up, as a sign	像標牌一樣直立
 flat on the ground	平鋪於地面
 Standing up faces south; on the ground its top looks north	直立時面朝南；平鋪於地面時圖形頂部朝北
-The drawing's width in metres: its height follows	圖形寬度（公尺）：高度隨之變化
+The drawing's width in metres: its height follows	圖形闊度（公尺）：高度隨之變化
 Extruded this thick, holes kept, with walls round each shape; 0: flat	依此厚度擠出，保留孔洞，每個形狀周圍產生側壁；0：平面
 the outlines too	包括描邊
 The drawing's lines (strokes) as well as its filled shapes	除填色形狀外，也包括圖形的線條（描邊）
@@ -3911,18 +3911,18 @@ Insert after	在後面插入
 Height; with Fit To Mesh on it is laid on the surface again	高度；開啟貼合網格時會重新鋪到表面上
 The outline keeps three vertices at least	輪廓至少保留三個頂點
 The shape lies outside the map	形狀位於地圖之外
-Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	已建立自訂形狀：拖曳其頂點，按住 Ctrl 點選可新增頂點，完成後按 Tab
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	已建立自訂形狀：拖動其頂點，按住 Ctrl 點選可新增頂點，完成後按 Tab
 Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	在地面或道路上點選頂點；再次點選第一個頂點或按 Enter 封閉輪廓，按右鍵或 Esc 收回最後一個頂點
 A shape needs three vertices	形狀需要三個頂點
-Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	像描湖岸一樣，在地面或道路上點選它的頂點；再次點選第一個頂點或按 Enter 封閉。之後可移動、新增和刪除頂點，並旋轉、縮放、移動和鏡射貼圖。開啟貼合網格後，拖曳時它會貼合在下方的道路和地面上，包括彎道和超高
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	像描湖岸一樣，在地面或道路上點選它的頂點；再次點選第一個頂點或按 Enter 封閉。之後可移動、新增和刪除頂點，並旋轉、縮放、移動和鏡射貼圖。開啟貼合網格後，拖動時它會貼合在下方的道路和地面上，包括彎道和超高
 Done with the vertices (Tab)	完成頂點編輯 (Tab)
 Edit the vertices (Tab)	編輯頂點 (Tab)
 Move, add and delete the shape's vertices in the view, cut holes in it	在檢視中移動、新增和刪除形狀的頂點，並在其中挖洞
 holes	個洞
 Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	放開形狀的頂點：物件保留目前的網格，並像其他物件一樣編輯（Tab、修改器、UV）。之後就無法再當作形狀編輯
-While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	開啟時，形狀會貼合在其下方的東西上：道路和 Spline（其高度、斜度和超高）、物件，否則為地面。拖曳形狀或其頂點時會重新貼合
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	開啟時，形狀會貼合在其下方的東西上：道路和 Spline（其高度、斜度和超高）、物件，否則為地面。拖動形狀或其頂點時會重新貼合
 How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	為貼合頂點之間彎曲或傾斜的表面而細分的程度：越小越精確，但三角形越多
-Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	點選頂點可選取，拖曳可移動；Shift+點選加入選取，按兩下選取其整個輪廓或洞，點選邊選取其兩端，在地面上拖曳可框選。按住 Ctrl 點選邊可在該處插入頂點，在形狀內部點選新增起伏頂點，在外部點選新增輪廓頂點。Delete 刪除，Tab 或 Esc 完成
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	點選頂點可選取，拖動可移動；Shift+點選加入選取，按兩下選取其整個輪廓或洞，點選邊選取其兩端，在地面上拖動可框選。按住 Ctrl 點選邊可在該處插入頂點，在形狀內部點選新增起伏頂點，在外部點選新增輪廓頂點。Delete 刪除，Tab 或 Esc 完成
 Leave the vertex mode	離開頂點模式
 A vertex after each picked one of the outline or a hole, halfway to the next (I)	在輪廓或洞中每個選取的頂點之後、到下一個頂點的中點處新增頂點 (I)
 Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	刪除選取的頂點；輪廓至少保留三個，少於三個的洞會被移除 (Delete)
@@ -3988,7 +3988,7 @@ A click picks corners of the cross-section (1); in 3D a corner is the edge it dr
 A click picks faces, the strips between two corners (2)	點擊選取面，即兩個轉角之間的條帶 (2)
 Move joined corners together	相連的轉角一起移動
 Snap to grid	吸附到格線
-Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	拖曳的轉角落在格線上，旋轉以 5° 為單位，縮放以 5% 為單位（拖曳時按 Ctrl：相反）
+Dragged corners land on the grid, turns go in 5° steps, scales in 5% (Ctrl while dragging: the other way)	拖動的轉角落在格線上，旋轉以 5° 為單位，縮放以 5% 為單位（拖動時按 Ctrl：相反）
 The grid's step	格線間距
 Nothing selected: click a corner or a face, or draw a box	未選取任何項目：點擊轉角或面，或拉出一個方框
 corners	轉角
@@ -4004,11 +4004,11 @@ Select nothing (Esc)	取消選取 (Esc)
 Across	橫向位置
 Where the selection's middle is, metres to the right of the spline's line: typed, the selection moves there	所選項目中心的位置：在 Spline 線右側多少公尺。輸入後所選項目會移到該處
 The selection's middle above the spline's line	所選項目中心高出 Spline 線的高度
-The face's width across: its right corner moves, and with "push" the road to its right goes along	面的橫向寬度：其右側轉角移動，勾選「推動」時其右側的道路一起移動
+The face's width across: its right corner moves, and with "push" the road to its right goes along	面的橫向闊度：其右側轉角移動，勾選「推動」時其右側的道路一起移動
 push	推動
 A wider face pushes everything to its right along, a narrower one pulls it in	面變寬會把右側所有項目一起推走，變窄則拉近
-How much higher the face's second corner is than its first (a kerb's height, a slope)	面的第二個轉角比第一個高多少（路緣高度、坡度）
-Length · slope	長度 · 坡度
+How much higher the face's second corner is than its first (a kerb's height, a slope)	面的第二個轉角比第一個高多少（路緣高度、斜度）
+Length · slope	長度 · 斜度
 The angle the buttons turn by	按鈕每次旋轉的角度
 Turn the selection anticlockwise about its middle	將所選項目繞其中心逆時針旋轉
 Turn the selection clockwise about its middle	將所選項目繞其中心順時針旋轉
@@ -4024,7 +4024,7 @@ New face	新增面
 A new strip of one face, 3 m wide, to the right of everything, with the texture chosen below	在所有項目右側新增一條含一個寬 3 m 面的條帶，使用下方選取的貼圖
 Take the selection away (Del): a face cuts its strip, a corner joins the faces either side	刪除所選項目 (Del)：刪除面會截斷條帶，刪除轉角會連接兩側的面
 Faces UV mapping	面的 UV 對應
-Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	依所選面的長度，從起點沿寬度方向均勻鋪上貼圖（拉伸的對應被拉勻）
+Lay the texture evenly over the selected faces by their length, from its start over its width (a stretched mapping evened out)	依所選面的長度，從起點沿闊度方向均勻鋪上貼圖（拉伸的對應被拉勻）
 The texture once across the selected faces, from 0 to 1	在所選面上將貼圖鋪一次，從 0 到 1
 Slide the texture to the left by the step	將貼圖向左滑動一個間距
 Slide the texture to the right by the step	將貼圖向右滑動一個間距
@@ -4083,9 +4083,9 @@ Add lane	新增行車線
 A new lane, 3.5 m wide, on the middle of the selection (or the spline's line), standing on the faces there. It is added at the end, so the numbers maps know the others by stay	在所選項目（或 Spline 線）的中間新增一條寬 3.5 m 的行車線，位於該處的面上。加在最後，所以地圖用來識別其他行車線的編號不變
 No lanes: nothing drives or walks on this spline	沒有行車線：沒有車輛或行人會在此 Spline 上通行
 Select the lane (its number is how maps and timetables know it)	選取行車線（地圖和時刻表靠其編號識別它）
-Who uses the lane: cars and buses, people, trains and trams	誰使用行車線：汽車和公車、行人、列車和電車
+Who uses the lane: cars and buses, people, trains and trams	誰使用行車線：汽車和巴士、行人、列車和電車
 The lane's middle, metres to the right of the spline's line	行車線的中心，在 Spline 線右側多少公尺
-The lane's width	行車線的寬度
+The lane's width	行車線的闊度
 ↑ along the spline	↑ 沿 Spline 方向
 ↓ against it	↓ 逆 Spline 方向
 ↕ both ways	↕ 雙向
@@ -4104,8 +4104,8 @@ Where it ends across	橫向終點
 Its height at the start	起點的高度
 Its height at the end	終點的高度
 Take it away	移除
-Half cant width	半超高寬度
-[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]：測量超高 (cant) 所用寬度的一半；鐵路使用軌距的一半
+Half cant width	半超高闊度
+[halfcantwidth]: half the width a cant (superelevation) is measured over; rails use the gauge's half	[halfcantwidth]：測量超高 (cant) 所用闊度的一半；鐵路使用軌距的一半
 Only in the editor	僅編輯器
 [onlyeditor]: the spline is not drawn in the game (an AI path under a road)	[onlyeditor]：此 Spline 不在遊戲中繪製（道路下的 AI 路徑）
 [length] as the file gives it	檔案中給出的 [length]
@@ -4146,9 +4146,9 @@ Turning (Ctrl: free)	旋轉（Ctrl：自由）
 Scaling (Ctrl: free)	縮放（Ctrl：自由）
 Pick corners of the cross-section (1). In 3D a corner is the edge it draws along the road	選取橫斷面的轉角 (1)。在 3D 中，轉角是沿道路繪出的邊
 Pick faces: the strip between two corners along the road (2)	選取面：沿道路兩個轉角之間的條帶 (2)
-Move handles (W): drag an arrow to move along it, the circle to move freely	移動控制點 (W)：拖曳箭頭沿其方向移動，拖曳圓圈自由移動
-Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	旋轉控制點 (E)：拖曳圓環使所選項目繞中心旋轉（吸附時以 5° 為單位）
-Scale handles (R): drag a square to stretch along that axis, the circle for both	縮放控制點 (R)：拖曳方塊沿該軸拉伸，圓圈則兩軸同時
+Move handles (W): drag an arrow to move along it, the circle to move freely	移動控制點 (W)：拖動箭頭沿其方向移動，拖動圓圈自由移動
+Turn handle (E): drag the ring to turn the selection about its middle (in 5° steps while snapping)	旋轉控制點 (E)：拖動圓環使所選項目繞中心旋轉（吸附時以 5° 為單位）
+Scale handles (R): drag a square to stretch along that axis, the circle for both	縮放控制點 (R)：拖動方塊沿該軸拉伸，圓圈則兩軸同時
 Show the whole cross-section (F)	顯示整個橫斷面 (F)
 Which pictures of the textures to show: OMSI takes a season's from the Winter, WinterSnow and WinterSnowfall folders beside them	顯示貼圖的哪些圖片：OMSI 從其旁的 Winter、WinterSnow 和 WinterSnowfall 資料夾取季節圖片
 How long a stretch of the road the view shows (only the view)	檢視顯示多長一段道路（僅檢視）

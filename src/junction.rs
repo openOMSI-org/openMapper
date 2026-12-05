@@ -2048,16 +2048,6 @@ pub fn make_with(doc: &mut Document, assets: &mut Assets, content: &Path, asphal
     Ok(id)
 }
 
-/// The folder a map's junction objects are written in (`Sceneryobjects\openMapper\<folder>`
-/// in the content folder), made with its `model` and `texture` folders.
-pub fn object_dir(content: &Path, folder: &str) -> std::io::Result<PathBuf> {
-    let sco_root = std::fs::read_dir(content)?.flatten().map(|e| e.path()).find(|p| p.is_dir() && p.file_name().map(|f| f.to_string_lossy().eq_ignore_ascii_case("sceneryobjects")).unwrap_or(false)).unwrap_or_else(|| content.join("Sceneryobjects"));
-    let dir = sco_root.join("openMapper").join(folder);
-    std::fs::create_dir_all(dir.join("model"))?;
-    std::fs::create_dir_all(dir.join("texture"))?;
-    Ok(dir)
-}
-
 /// The name of a map's folder as its junction objects' folder is named.
 pub fn folder_name(doc: &Document) -> String {
     crate::editable::safe_name(&doc.dir.file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_else(|| "map".into()))
@@ -2065,6 +2055,7 @@ pub fn folder_name(doc: &Document) -> String {
 
 /// A road coming into a drawn junction: its road type, where it ends (in the drawing's frame)
 /// and the heading out along it.
+#[cfg(test)]
 #[derive(Debug, Clone, PartialEq)]
 pub struct PlateArm {
     pub file: String,
@@ -2078,12 +2069,15 @@ pub struct PlateArm {
 
 /// The plate of a junction drawn in the complex junction editor: the roadway, the kerbs round
 /// each corner and the footways, as the Roads tool makes them, and the lanes through it.
+#[cfg(test)]
 pub struct Plate {
     mesh: Mesh,
     /// Its `[path]` records (drawing's frame).
+    #[allow(dead_code)]
     pub paths: String,
     /// The same lanes as lines (drawing's frame): the way along it, the path's kind and its
     /// direction (0 along the line, 1 against, 2 both).
+    #[allow(dead_code)]
     pub lanes: Vec<(Seg, i32, i32)>,
     /// The paint on it (drawing's frame).
     #[allow(dead_code)]
@@ -2093,6 +2087,7 @@ pub struct Plate {
 /// The plate between `arms` (the roads end at their points, which the plate meets). `tex_dir`
 /// is where the roadway's own asphalt is written (None: nothing is written, the roadway has no
 /// texture: for a drawing on screen). None when fewer than two arms, or a road type is not loaded.
+#[cfg(test)]
 pub fn layout_plate(assets: &mut Assets, arms: &[PlateArm], tex_dir: Option<&Path>, asphalt: Option<&Path>) -> Option<Plate> {
     if arms.len() < 2 {
         return None;
@@ -2138,86 +2133,6 @@ pub fn layout_plate(assets: &mut Assets, arms: &[PlateArm], tex_dir: Option<&Pat
     }
     let lanes = recs.iter().map(|p| (Seg { start: p.seg.start + mid, ..p.seg }, p.kind, p.direction)).collect();
     Some(Plate { mesh, paths, lanes, marks })
-}
-
-impl Plate {
-    /// The plate's triangles seen from above for drawing them with their pictures: each with
-    /// its texture (None: the roadway, which the drawing paints flat), and the uv at its corners.
-    pub fn flat_textured(&self) -> Vec<([DVec2; 3], Option<PathBuf>, [[f32; 2]; 3])> {
-        self.mesh
-            .tris
-            .iter()
-            .map(|(t, mat)| {
-                let v = |i: usize| &self.mesh.verts[t[i]];
-                let tex = self.mesh.textures.get(*mat).cloned().flatten();
-                ([0, 1, 2].map(|i| DVec2::new(v(i).0[0], v(i).0[1])), tex, [0, 1, 2].map(|i| [v(i).2[0] as f32, v(i).2[1] as f32]))
-            })
-            .collect()
-    }
-
-    /// The plate as a mesh of an editable object: its materials added to `materials`, its
-    /// textures (name to file) to `textures`.
-    pub fn model_mesh(&self, materials: &mut Vec<openmapper_mesh::Material>, textures: &mut std::collections::HashMap<String, PathBuf>) -> openmapper_mesh::Mesh {
-        let slot: Vec<u32> = self
-            .mesh
-            .textures
-            .iter()
-            .map(|t| {
-                let name = t.as_ref().and_then(|p| p.file_name()).map(|f| f.to_string_lossy().to_string());
-                if let (Some(n), Some(p)) = (&name, t) {
-                    textures.entry(n.clone()).or_insert_with(|| p.clone());
-                }
-                let mat = openmapper_mesh::Material { name: name.clone().unwrap_or_else(|| "Plate".into()), color: [1.0, 1.0, 1.0, 1.0], texture: name, ..Default::default() };
-                let i = materials.iter().position(|x| x.texture == mat.texture && x.color == mat.color && x.alpha == mat.alpha).unwrap_or_else(|| {
-                    materials.push(mat);
-                    materials.len() - 1
-                });
-                i as u32
-            })
-            .collect();
-        let mut out = openmapper_mesh::Mesh::default();
-        for (t, mat) in &self.mesh.tris {
-            let ids: Vec<u32> = t.iter().map(|&i| out.add_vertex(glam::Vec3::new(self.mesh.verts[i].0[0] as f32, self.mesh.verts[i].0[1] as f32, self.mesh.verts[i].0[2] as f32))).collect();
-            let uvs: Vec<glam::Vec2> = t.iter().map(|&i| glam::Vec2::new(self.mesh.verts[i].2[0] as f32, self.mesh.verts[i].2[1] as f32)).collect();
-            out.add_face(ids, uvs, slot.get(*mat).copied().unwrap_or(0));
-        }
-        out.weld(1e-5);
-        out
-    }
-
-    /// Written as a scenery object of its own (`Sceneryobjects\openMapper\<folder>\junction_<hash>.sco`)
-    /// for a drawing put on the map: its relative path.
-    pub fn write_object(&self, content: &Path, folder: &str) -> anyhow::Result<String> {
-        let dir = object_dir(content, folder)?;
-        let tex_dir = dir.join("texture");
-        let mut names = Vec::new();
-        for t in &self.mesh.textures {
-            let Some(p) = t else {
-                names.push(String::new());
-                continue;
-            };
-            if p.parent() != Some(tex_dir.as_path()) {
-                copy_texture(p, &tex_dir);
-            }
-            names.push(p.file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_default());
-        }
-        let x_text = mesh_x(&self.mesh, &names);
-        let hash = {
-            use std::hash::{Hash, Hasher};
-            let mut h = std::collections::hash_map::DefaultHasher::new();
-            (&x_text, &self.paths).hash(&mut h);
-            h.finish()
-        };
-        let name = format!("junction_{hash:016x}");
-        let (model_path, sco_path) = (dir.join("model").join(format!("{name}.x")), dir.join(format!("{name}.sco")));
-        if !(model_path.is_file() && sco_path.is_file()) {
-            std::fs::write(&model_path, &x_text)?;
-            let sco = format!("{}\n\n[friendlyname]\nJunction {}\n\n[groups]\n1\nopenMapper\n\n[surface]\n\n[absheight]\n\n[mesh]\n{name}.x\n\n{}", Options::default().line(), &format!("{hash:016x}")[..6], self.paths);
-            std::fs::write(&sco_path, omsi_cfg::encode_text(&sco.replace('\n', "\r\n")))?;
-        }
-        crate::hot::own_change();
-        Ok(format!("Sceneryobjects\\openMapper\\{folder}\\{name}.sco"))
-    }
 }
 
 /// Delete the junction files (`junction_<id>.sco` and its `.x`) in `dir` whose object file
