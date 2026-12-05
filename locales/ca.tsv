@@ -3541,3 +3541,77 @@ Branch created; now on	Branca creada; ara a
 Branch created:	Branca creada:
 New branch from here	Branca nova des d'aquí
 A new branch that starts from this version	Una branca nova que comença en aquesta versió
+Could not write the shape	No s'ha pogut escriure la forma
+Now a plain mesh: Tab edits it	Ara és una malla normal: Tab l'edita
+Custom shape	Forma lliure
+Edit custom shape	Edita la forma lliure
+New custom shape	Nova forma lliure
+Back to moving the whole shape	Torna a moure tota la forma
+Undo the last change of the shape	Desfés l'últim canvi de la forma
+Redo the change of the shape	Refés el canvi de la forma
+The name the object has in the catalogue	El nom de l'objecte al catàleg
+Turn into a plain mesh	Converteix en una malla normal
+UV check (stripes)	Comprovació UV (ratlles)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Tria una imatge o una textura per posar a la forma (es copia al costat de l'objecte)
+No texture: red, green and blue stripes that show how a texture would run	Sense textura: ratlles vermelles, verdes i blaves que mostren com aniria una textura
+Scale U, V (m)	Escala U, V (m)
+Metres one repeat of the texture covers along U	Metres que cobreix una repetició de la textura al llarg d'U
+Scale U and V together, keeping their ratio	Escala U i V alhora, mantenint-ne la proporció
+Metres one repeat of the texture covers along V	Metres que cobreix una repetició de la textura al llarg de V
+Offset U, V	Desplaçament U, V
+Moves the texture along U (1 is one repeat)	Mou la textura al llarg d'U (1 és una repetició)
+Moves the texture along V (1 is one repeat)	Mou la textura al llarg de V (1 és una repetició)
+Turns the texture on the shape	Gira la textura sobre la forma
+Turn the texture 90° to the left	Gira la textura 90° a l'esquerra
+Turn the texture 90° to the right	Gira la textura 90° a la dreta
+Mirror the texture along U	Emmiralla la textura en U
+Mirror the texture along V	Emmiralla la textura en V
+Fit once	Ajusta una vegada
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Escala i mou la textura perquè cobreixi la forma exactament una vegada (se'n conserven el gir i l'emmirallament)
+The texture back to 2 m a repeat, unturned and unmirrored	La textura torna a 2 m per repetició, sense gir ni emmirallament
+Part of the road	Part de la carretera
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Una superfície com la placa d'un creuament ([surface]): els autobusos hi circulen, i es dibuixa damunt la carretera on reposa en lloc de parpellejar amb ella. Desactiva-ho per a una forma dreta (una paret, un senyal)
+Two-sided	De dues cares
+Seen from below as well (OMSI draws only the front of a face)	Visible també des de sota (OMSI només dibuixa el davant d'una cara)
+Fit To Mesh	Ajust a la malla
+Above it (m)	Per sobre (m)
+How far above the surface it lies, so the two do not flicker through each other	Quant queda per sobre de la superfície, perquè totes dues no parpellegin l'una a través de l'altra
+Detail (m)	Detall (m)
+Lay it now	Col·loca-la ara
+Lay the shape on what is under it again (after the road under it has changed)	Torna a col·locar la forma sobre el que té a sota (després que hagi canviat la carretera de sota)
+Done (Tab)	Fet (Tab)
+Undo (Ctrl+Z)	Desfés (Ctrl+Z)
+Redo (Ctrl+Y)	Refés (Ctrl+Y)
+Insert after	Insereix després
+Height; with Fit To Mesh on it is laid on the surface again	Alçada; amb «Ajust a la malla» activat es torna a col·locar sobre la superfície
+The outline keeps three vertices at least	El contorn conserva almenys tres vèrtexs
+The shape lies outside the map	La forma és fora del mapa
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Forma lliure creada: arrossega'n els vèrtexs, Ctrl+clic n'afegeix un, Tab per acabar
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Fes clic als vèrtexs sobre el terra o la carretera; el primer de nou o Retorn tanca el contorn, un clic dret o Esc treu l'últim
+A shape needs three vertices	Una forma necessita tres vèrtexs
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Fes clic als seus vèrtexs sobre el terra o la carretera, com a la riba d'un llac; el primer de nou o Retorn la tanca. Després els vèrtexs es poden moure, afegir i treure, i la textura girar, escalar, desplaçar i reflectir. Amb «Ajust a la malla» s'estén sobre les carreteres i el terra de sota mentre l'arrossegues, corbes i inclinació incloses
+Done with the vertices (Tab)	Acaba amb els vèrtexs (Tab)
+Edit the vertices (Tab)	Edita els vèrtexs (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Mou, afegeix i suprimeix els vèrtexs de la forma a la vista, retalla-hi forats
+holes	forats
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Allibera els vèrtexs de la forma: l'objecte conserva la malla tal com és ara i s'edita com qualsevol altre (Tab, modificadors, UV). Després ja no es pot editar com a forma
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Mentre està activat, la forma reposa sobre el que té a sota: carreteres i splines (la seva alçada, pendent i inclinació transversal), objectes o, si no, el terra. Es torna a col·locar quan l'arrossegues a ella o els seus vèrtexs
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Com de fina es talla per seguir una superfície corbada o inclinada entre els seus vèrtexs: més petit és més precís, però dona més triangles
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Fes clic en un vèrtex per triar-lo i arrossega'l; Maj+clic n'afegeix, un doble clic tria tot el seu contorn o forat, un clic en una aresta els seus dos extrems, arrossegar sobre el terra un rectangle. Ctrl+clic en una aresta hi insereix un vèrtex, dins la forma un vèrtex de relleu, fora un vèrtex del contorn. Supr suprimeix, Tab o Esc: fet
+Leave the vertex mode	Surt del mode de vèrtexs
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Un vèrtex després de cada vèrtex triat del contorn o d'un forat, a mig camí del següent (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Treu els vèrtexs triats; el contorn en conserva tres, un forat que es queda amb menys desapareix (Supr)
+Pick every vertex, or none if all are picked (A)	Tria tots els vèrtexs, o cap si ja estan tots triats (A)
+Outline and holes	Contorn i forats
+Outline	Contorn
+Hole	Forat
+Pick its vertices	Tria'n els vèrtexs
+Fill the hole again	Torna a omplir el forat
+Relief vertices inside	Vèrtexs de relleu a dins
+Pick the vertices inside the shape	Tria els vèrtexs de dins de la forma
+Cut a hole…	Retalla un forat…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Fes clic als vèrtexs del forat dins la forma; el primer de nou o Retorn el tanca
+No vertex picked	Cap vèrtex triat
+Vertex (world, m)	Vèrtex (món, m)
+Middle of the picked vertices (world, m)	Centre dels vèrtexs triats (món, m)
+Type a place to move the picked vertices there	Escriu una posició per moure-hi els vèrtexs triats

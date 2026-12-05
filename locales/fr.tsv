@@ -3539,3 +3539,77 @@ Branch created; now on	Branche créée ; maintenant sur
 Branch created:	Branche créée :
 New branch from here	Nouvelle branche à partir d'ici
 A new branch that starts from this version	Une nouvelle branche qui part de cette version
+Could not write the shape	Impossible d'écrire la forme
+Now a plain mesh: Tab edits it	Désormais un maillage simple : Tab le modifie
+Custom shape	Forme libre
+Edit custom shape	Modifier la forme libre
+New custom shape	Nouvelle forme libre
+Back to moving the whole shape	Revenir au déplacement de toute la forme
+Undo the last change of the shape	Annuler la dernière modification de la forme
+Redo the change of the shape	Rétablir la modification de la forme
+The name the object has in the catalogue	Le nom de l'objet dans le catalogue
+Turn into a plain mesh	Transformer en maillage simple
+UV check (stripes)	Contrôle UV (rayures)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Choisissez une image ou une texture à poser sur la forme (elle est copiée à côté de l'objet)
+No texture: red, green and blue stripes that show how a texture would run	Sans texture : des rayures rouges, vertes et bleues montrent comment une texture s'étendrait
+Scale U, V (m)	Échelle U, V (m)
+Metres one repeat of the texture covers along U	Mètres couverts par une répétition de la texture le long de U
+Scale U and V together, keeping their ratio	Mettre U et V à l'échelle ensemble, en gardant leur rapport
+Metres one repeat of the texture covers along V	Mètres couverts par une répétition de la texture le long de V
+Offset U, V	Décalage U, V
+Moves the texture along U (1 is one repeat)	Déplace la texture le long de U (1 correspond à une répétition)
+Moves the texture along V (1 is one repeat)	Déplace la texture le long de V (1 correspond à une répétition)
+Turns the texture on the shape	Tourne la texture sur la forme
+Turn the texture 90° to the left	Tourner la texture de 90° vers la gauche
+Turn the texture 90° to the right	Tourner la texture de 90° vers la droite
+Mirror the texture along U	Mettre la texture en miroir selon U
+Mirror the texture along V	Mettre la texture en miroir selon V
+Fit once	Ajuster une fois
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Mettre à l'échelle et déplacer la texture pour qu'elle couvre la forme exactement une fois (rotation et miroir conservés)
+The texture back to 2 m a repeat, unturned and unmirrored	La texture revient à 2 m par répétition, sans rotation ni miroir
+Part of the road	Partie de la route
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Une surface comme la dalle d'un carrefour ([surface]) : les bus roulent dessus, et elle est dessinée par-dessus la route sur laquelle elle repose au lieu de scintiller avec elle. Désactivé pour une forme dressée (un mur, un panneau)
+Two-sided	Double face
+Seen from below as well (OMSI draws only the front of a face)	Visible aussi par-dessous (OMSI ne dessine que l'avant d'une face)
+Fit To Mesh	Épouser le maillage
+Above it (m)	Au-dessus (m)
+How far above the surface it lies, so the two do not flicker through each other	Hauteur au-dessus de la surface, pour que les deux ne scintillent pas l'une à travers l'autre
+Detail (m)	Détail (m)
+Lay it now	Poser maintenant
+Lay the shape on what is under it again (after the road under it has changed)	Reposer la forme sur ce qui se trouve dessous (après une modification de la route en dessous)
+Done (Tab)	Terminé (Tab)
+Undo (Ctrl+Z)	Annuler (Ctrl+Z)
+Redo (Ctrl+Y)	Rétablir (Ctrl+Y)
+Insert after	Insérer après
+Height; with Fit To Mesh on it is laid on the surface again	Hauteur ; avec « Épouser le maillage » activé, elle est reposée sur la surface
+The outline keeps three vertices at least	Le contour garde au moins trois sommets
+The shape lies outside the map	La forme est en dehors de la carte
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Forme libre créée : faites glisser ses sommets, Ctrl+clic en ajoute un, Tab pour terminer
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Cliquez les sommets sur le sol ou la route ; le premier à nouveau ou Enter ferme le contour, un clic droit ou Esc retire le dernier
+A shape needs three vertices	Une forme demande trois sommets
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Cliquez ses sommets sur le sol ou la route, comme la rive d'un lac ; le premier à nouveau ou Enter la ferme. Ses sommets peuvent ensuite être déplacés, ajoutés et retirés, et sa texture tournée, mise à l'échelle, déplacée et mise en miroir. Avec « Épouser le maillage », elle se pose sur les routes et le sol en dessous pendant que vous la faites glisser, courbes et inclinaison comprises
+Done with the vertices (Tab)	Terminer avec les sommets (Tab)
+Edit the vertices (Tab)	Modifier les sommets (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Déplacer, ajouter et supprimer les sommets de la forme dans la vue, y découper des trous
+holes	trous
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Libérer les sommets de la forme : l'objet garde son maillage tel qu'il est et se modifie comme n'importe quel autre (Tab, modificateurs, UV). Il ne peut plus être modifié en tant que forme ensuite
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Tant que c'est activé, la forme repose sur ce qui se trouve dessous : routes et splines (leur hauteur, pente et inclinaison transversale), objets, sinon le sol. Elle est reposée quand vous la faites glisser, elle ou ses sommets
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Finesse du découpage pour suivre une surface courbe ou inclinée entre ses sommets : plus petit est plus fidèle, mais donne plus de triangles
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Cliquez un sommet pour le choisir et faites-le glisser ; Maj+clic ajoute, un double clic choisit tout son contour ou son trou, un clic sur une arête ses deux extrémités, un glissement sur le sol un rectangle. Ctrl+clic sur une arête y insère un sommet, à l'intérieur de la forme un sommet de relief, à l'extérieur un sommet du contour. Suppr retire, Tab ou Esc : terminé
+Leave the vertex mode	Quitter le mode sommets
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Un sommet après chaque sommet choisi du contour ou d'un trou, à mi-chemin du suivant (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Retirer les sommets choisis ; le contour en garde trois, un trou qui en a moins disparaît (Suppr)
+Pick every vertex, or none if all are picked (A)	Choisir tous les sommets, ou aucun s'ils sont tous choisis (A)
+Outline and holes	Contour et trous
+Outline	Contour
+Hole	Trou
+Pick its vertices	Choisir ses sommets
+Fill the hole again	Reboucher le trou
+Relief vertices inside	Sommets de relief à l'intérieur
+Pick the vertices inside the shape	Choisir les sommets à l'intérieur de la forme
+Cut a hole…	Découper un trou…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Cliquez les sommets du trou à l'intérieur de la forme ; le premier à nouveau ou Enter le ferme
+No vertex picked	Aucun sommet choisi
+Vertex (world, m)	Sommet (monde, m)
+Middle of the picked vertices (world, m)	Milieu des sommets choisis (monde, m)
+Type a place to move the picked vertices there	Saisissez une position pour y déplacer les sommets choisis

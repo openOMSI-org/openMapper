@@ -3541,3 +3541,77 @@ Branch created; now on	ब्रांच बनाई गई; अब इस प
 Branch created:	ब्रांच बनाई गई:
 New branch from here	यहाँ से नई ब्रांच
 A new branch that starts from this version	इस संस्करण से शुरू होने वाली नई ब्रांच
+Could not write the shape	आकृति लिखी नहीं जा सकी
+Now a plain mesh: Tab edits it	अब साधारण मेश: Tab से इसे बदलें
+Custom shape	कस्टम आकृति
+Edit custom shape	कस्टम आकृति बदलें
+New custom shape	नई कस्टम आकृति
+Back to moving the whole shape	पूरी आकृति को हिलाने पर वापस
+Undo the last change of the shape	आकृति का पिछला बदलाव पूर्ववत करें
+Redo the change of the shape	आकृति का बदलाव फिर करें
+The name the object has in the catalogue	कैटलॉग में ऑब्जेक्ट का नाम
+Turn into a plain mesh	साधारण मेश में बदलें
+UV check (stripes)	UV जाँच (धारियाँ)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	आकृति पर बिछाने के लिए तस्वीर या टेक्सचर चुनें (यह ऑब्जेक्ट के बगल में कॉपी होता है)
+No texture: red, green and blue stripes that show how a texture would run	बिना टेक्सचर: लाल, हरी और नीली धारियाँ जो दिखाती हैं कि टेक्सचर कैसे चलेगा
+Scale U, V (m)	स्केल U, V (m)
+Metres one repeat of the texture covers along U	टेक्सचर का एक दोहराव U के साथ कितने मीटर ढकता है
+Scale U and V together, keeping their ratio	U और V को साथ में स्केल करें, उनका अनुपात बनाए रखते हुए
+Metres one repeat of the texture covers along V	टेक्सचर का एक दोहराव V के साथ कितने मीटर ढकता है
+Offset U, V	ऑफ़सेट U, V
+Moves the texture along U (1 is one repeat)	टेक्सचर को U के साथ खिसकाता है (1 एक दोहराव है)
+Moves the texture along V (1 is one repeat)	टेक्सचर को V के साथ खिसकाता है (1 एक दोहराव है)
+Turns the texture on the shape	आकृति पर टेक्सचर घुमाता है
+Turn the texture 90° to the left	टेक्सचर को 90° बाएँ घुमाएँ
+Turn the texture 90° to the right	टेक्सचर को 90° दाएँ घुमाएँ
+Mirror the texture along U	टेक्सचर को U के साथ पलटें
+Mirror the texture along V	टेक्सचर को V के साथ पलटें
+Fit once	एक बार फ़िट करें
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	टेक्सचर को स्केल करें और खिसकाएँ ताकि वह आकृति को ठीक एक बार ढके (उसका घुमाव और पलटना बना रहता है)
+The texture back to 2 m a repeat, unturned and unmirrored	टेक्सचर फिर से 2 m प्रति दोहराव, बिना घुमाव और बिना पलटे
+Part of the road	सड़क का हिस्सा
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	जंक्शन की प्लेट जैसी सतह ([surface]): बसें इस पर चलती हैं, और यह जिस सड़क पर पड़ी है उसके साथ झिलमिलाने के बजाय उसके ऊपर बनती है। खड़ी आकृति (दीवार, साइन) के लिए बंद रखें
+Two-sided	दो-तरफ़ा
+Seen from below as well (OMSI draws only the front of a face)	नीचे से भी दिखती है (OMSI फ़ेस का सिर्फ़ सामने वाला हिस्सा बनाता है)
+Fit To Mesh	मेश पर फ़िट
+Above it (m)	उसके ऊपर (m)
+How far above the surface it lies, so the two do not flicker through each other	यह सतह से कितना ऊपर रहती है, ताकि दोनों एक-दूसरे के आर-पार न झिलमिलाएँ
+Detail (m)	विवरण (m)
+Lay it now	अभी बिछाएँ
+Lay the shape on what is under it again (after the road under it has changed)	आकृति को फिर से उसके नीचे की चीज़ पर बिछाएँ (नीचे की सड़क बदलने के बाद)
+Done (Tab)	हो गया (Tab)
+Undo (Ctrl+Z)	पूर्ववत करें (Ctrl+Z)
+Redo (Ctrl+Y)	फिर करें (Ctrl+Y)
+Insert after	बाद में डालें
+Height; with Fit To Mesh on it is laid on the surface again	ऊँचाई; मेश पर फ़िट चालू हो तो नोड फिर से सतह पर बिछाया जाता है
+The outline keeps three vertices at least	रूपरेखा में कम से कम तीन वर्टेक्स रहते हैं
+The shape lies outside the map	आकृति मैप के बाहर है
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	कस्टम आकृति बन गई: इसके वर्टेक्स खींचें, Ctrl+क्लिक एक जोड़ता है, पूरा होने पर Tab
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	ज़मीन या सड़क पर वर्टेक्स पर क्लिक करें; फिर से पहला या Enter रूपरेखा बंद करता है, राइट-क्लिक या Esc आख़िरी वाला वापस लेता है
+A shape needs three vertices	आकृति के लिए तीन वर्टेक्स चाहिए
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	ज़मीन या सड़क पर इसके वर्टेक्स पर क्लिक करें, जैसे किसी झील के किनारे पर; फिर से पहला या Enter इसे बंद करता है। फिर इसके वर्टेक्स हिलाए, जोड़े और हटाए जा सकते हैं, और इसका टेक्सचर घुमाया, स्केल किया, खिसकाया और पलटा जा सकता है। मेश पर फ़िट के साथ, खींचते समय यह अपने नीचे की सड़कों और ज़मीन पर बिछ जाती है, मोड़ और झुकाव समेत
+Done with the vertices (Tab)	वर्टेक्स का काम पूरा (Tab)
+Edit the vertices (Tab)	वर्टेक्स बदलें (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	व्यू में आकृति के वर्टेक्स हिलाएँ, जोड़ें और हटाएँ, उसमें छेद काटें
+holes	छेद
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	आकृति के वर्टेक्स छोड़ें: ऑब्जेक्ट अपना मेश अभी जैसा है वैसा रखता है और किसी भी दूसरे की तरह बदला जाता है (Tab, मॉडिफ़ायर, UV)। इसके बाद आकृति को आकृति की तरह नहीं बदला जा सकता
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	चालू रहने पर आकृति अपने नीचे की चीज़ पर बिछती है: सड़कें और स्प्लाइन (उनकी ऊँचाई, ढलान और झुकाव), ऑब्जेक्ट, नहीं तो ज़मीन। इसे या इसके वर्टेक्स को खींचने पर यह फिर से बिछाई जाती है
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	वर्टेक्स के बीच मुड़ी या झुकी सतह के साथ चलने के लिए इसे कितना बारीक काटा जाता है: छोटा ज़्यादा सटीक, पर ज़्यादा त्रिभुज
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	वर्टेक्स चुनने के लिए उस पर क्लिक करें और खींचकर हिलाएँ; Shift+क्लिक और जोड़ता है, डबल-क्लिक उसकी पूरी रूपरेखा या छेद चुनता है, एज पर क्लिक उसके दोनों सिरे, ज़मीन पर खींचना एक आयत। एज पर Ctrl+क्लिक वहाँ एक वर्टेक्स डालता है, आकृति के अंदर उभार का वर्टेक्स, बाहर रूपरेखा का वर्टेक्स। Delete हटाता है, Tab या Esc: हो गया
+Leave the vertex mode	वर्टेक्स मोड से बाहर
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	रूपरेखा या छेद के हर चुने वर्टेक्स के बाद, अगले तक आधे रास्ते पर एक वर्टेक्स (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	चुने वर्टेक्स हटाएँ; रूपरेखा में तीन रहते हैं, जिस छेद में इससे कम बचें वह हट जाता है (Delete)
+Pick every vertex, or none if all are picked (A)	सभी वर्टेक्स चुनें, या सब चुने हों तो कोई नहीं (A)
+Outline and holes	रूपरेखा और छेद
+Outline	रूपरेखा
+Hole	छेद
+Pick its vertices	इसके वर्टेक्स चुनें
+Fill the hole again	छेद फिर से भरें
+Relief vertices inside	अंदर उभार के वर्टेक्स
+Pick the vertices inside the shape	आकृति के अंदर के वर्टेक्स चुनें
+Cut a hole…	छेद काटें…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	आकृति के अंदर छेद के वर्टेक्स पर क्लिक करें; फिर से पहला या Enter इसे बंद करता है
+No vertex picked	कोई वर्टेक्स नहीं चुना
+Vertex (world, m)	वर्टेक्स (वर्ल्ड, m)
+Middle of the picked vertices (world, m)	चुने वर्टेक्स का बीच (वर्ल्ड, m)
+Type a place to move the picked vertices there	चुने वर्टेक्स वहाँ ले जाने के लिए कोई जगह लिखें

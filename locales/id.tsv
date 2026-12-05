@@ -3541,3 +3541,77 @@ Branch created; now on	Cabang dibuat; sekarang di
 Branch created:	Cabang dibuat:
 New branch from here	Cabang baru dari sini
 A new branch that starts from this version	Cabang baru yang dimulai dari versi ini
+Could not write the shape	Tidak dapat menulis bentuk
+Now a plain mesh: Tab edits it	Kini mesh biasa: Tab mengeditnya
+Custom shape	Bentuk kustom
+Edit custom shape	Edit bentuk kustom
+New custom shape	Bentuk kustom baru
+Back to moving the whole shape	Kembali memindahkan seluruh bentuk
+Undo the last change of the shape	Urungkan perubahan terakhir pada bentuk
+Redo the change of the shape	Ulangi perubahan pada bentuk
+The name the object has in the catalogue	Nama objek di katalog
+Turn into a plain mesh	Jadikan mesh biasa
+UV check (stripes)	Cek UV (garis-garis)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Pilih gambar atau tekstur untuk dipasang pada bentuk (disalin ke samping objek)
+No texture: red, green and blue stripes that show how a texture would run	Tanpa tekstur: garis merah, hijau, dan biru yang menunjukkan arah jalannya tekstur
+Scale U, V (m)	Skala U, V (m)
+Metres one repeat of the texture covers along U	Meter yang ditutup satu ulangan tekstur sepanjang U
+Scale U and V together, keeping their ratio	Skalakan U dan V bersama, dengan rasio tetap
+Metres one repeat of the texture covers along V	Meter yang ditutup satu ulangan tekstur sepanjang V
+Offset U, V	Offset U, V
+Moves the texture along U (1 is one repeat)	Menggeser tekstur sepanjang U (1 adalah satu ulangan)
+Moves the texture along V (1 is one repeat)	Menggeser tekstur sepanjang V (1 adalah satu ulangan)
+Turns the texture on the shape	Memutar tekstur pada bentuk
+Turn the texture 90° to the left	Putar tekstur 90° ke kiri
+Turn the texture 90° to the right	Putar tekstur 90° ke kanan
+Mirror the texture along U	Cerminkan tekstur sepanjang U
+Mirror the texture along V	Cerminkan tekstur sepanjang V
+Fit once	Pas sekali
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Skalakan dan geser tekstur agar menutup bentuk tepat satu kali (putaran dan pencerminannya tetap)
+The texture back to 2 m a repeat, unturned and unmirrored	Tekstur kembali ke 2 m per ulangan, tanpa putaran dan tanpa cermin
+Part of the road	Bagian dari jalan
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Permukaan seperti pelat persimpangan ([surface]): bus berjalan di atasnya, dan ia digambar di atas jalan tempatnya berada alih-alih berkedip bersamanya. Matikan untuk bentuk yang berdiri (dinding, rambu)
+Two-sided	Dua sisi
+Seen from below as well (OMSI draws only the front of a face)	Terlihat juga dari bawah (OMSI hanya menggambar sisi depan sebuah permukaan)
+Fit To Mesh	Ikuti mesh
+Above it (m)	Di atasnya (m)
+How far above the surface it lies, so the two do not flicker through each other	Seberapa tinggi ia berada di atas permukaan, agar keduanya tidak saling berkedip menembus
+Detail (m)	Detail (m)
+Lay it now	Pasang sekarang
+Lay the shape on what is under it again (after the road under it has changed)	Pasang lagi bentuk pada apa yang ada di bawahnya (setelah jalan di bawahnya berubah)
+Done (Tab)	Selesai (Tab)
+Undo (Ctrl+Z)	Urungkan (Ctrl+Z)
+Redo (Ctrl+Y)	Ulangi (Ctrl+Y)
+Insert after	Sisipkan setelah
+Height; with Fit To Mesh on it is laid on the surface again	Ketinggian; dengan Ikuti mesh aktif, simpul dipasang lagi di permukaan
+The outline keeps three vertices at least	Garis tepi tetap punya paling sedikit tiga titik
+The shape lies outside the map	Bentuk berada di luar peta
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Bentuk kustom dibuat: seret titiknya, Ctrl+klik menambah satu, Tab jika selesai
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Klik titik-titik di tanah atau jalan; titik pertama lagi atau Enter menutup garis tepi, klik kanan atau Esc membatalkan titik terakhir
+A shape needs three vertices	Bentuk memerlukan tiga titik
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Klik titik-titiknya di tanah atau jalan, seperti tepi danau; titik pertama lagi atau Enter menutupnya. Setelah itu titiknya bisa dipindah, ditambah, dan dihapus, dan teksturnya diputar, diskalakan, digeser, dan dicerminkan. Dengan Ikuti mesh, bentuk mengikuti jalan dan tanah di bawahnya saat diseret, termasuk tikungan dan kemiringan melintang
+Done with the vertices (Tab)	Selesai dengan titik (Tab)
+Edit the vertices (Tab)	Edit titik (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Pindah, tambah, dan hapus titik bentuk di tampilan, buat lubang di dalamnya
+holes	lubang
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Lepaskan titik bentuk: objek menyimpan mesh seperti sekarang dan diedit seperti objek lain (Tab, modifier, UV). Setelah itu bentuk tidak bisa diedit lagi sebagai bentuk
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Saat aktif, bentuk mengikuti apa yang ada di bawahnya: jalan dan spline (ketinggian, kemiringan, dan kemiringan melintangnya), objek, atau tanah. Bentuk dipasang ulang saat Anda menyeretnya atau titiknya
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Seberapa halus bentuk dipotong untuk mengikuti permukaan yang melengkung atau miring di antara titiknya: lebih kecil lebih akurat, tetapi lebih banyak segitiga
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Klik titik untuk memilihnya dan seret untuk memindahkannya; Shift+klik menambah, klik dua kali memilih seluruh garis tepi atau lubangnya, klik pada tepi memilih kedua ujungnya, seret di tanah memilih dengan kotak. Ctrl+klik pada tepi menyisipkan titik di sana, di dalam bentuk titik relief, di luarnya titik garis tepi. Delete menghapus, Tab atau Esc: selesai
+Leave the vertex mode	Keluar dari mode titik
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Titik setelah setiap titik terpilih pada garis tepi atau lubang, di tengah jalan ke titik berikutnya (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Hapus titik terpilih; garis tepi tetap punya tiga, lubang yang tersisa kurang dari itu dihapus (Delete)
+Pick every vertex, or none if all are picked (A)	Pilih semua titik, atau tidak ada jika semua sudah terpilih (A)
+Outline and holes	Garis tepi dan lubang
+Outline	Garis tepi
+Hole	Lubang
+Pick its vertices	Pilih titiknya
+Fill the hole again	Isi lubang kembali
+Relief vertices inside	Titik relief di dalam
+Pick the vertices inside the shape	Pilih titik di dalam bentuk
+Cut a hole…	Buat lubang…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Klik titik-titik lubang di dalam bentuk; titik pertama lagi atau Enter menutupnya
+No vertex picked	Tidak ada titik terpilih
+Vertex (world, m)	Titik (dunia, m)
+Middle of the picked vertices (world, m)	Tengah titik terpilih (dunia, m)
+Type a place to move the picked vertices there	Ketik posisi untuk memindahkan titik terpilih ke sana

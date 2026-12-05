@@ -3541,3 +3541,77 @@ Branch created; now on	สร้างสาขาแล้ว ตอนนี�
 Branch created:	สร้างสาขาแล้ว:
 New branch from here	สาขาใหม่จากตรงนี้
 A new branch that starts from this version	สาขาใหม่ที่เริ่มจากเวอร์ชันนี้
+Could not write the shape	เขียนรูปทรงไม่ได้
+Now a plain mesh: Tab edits it	ตอนนี้เป็นเมชธรรมดาแล้ว: กด Tab เพื่อแก้ไข
+Custom shape	รูปทรงกำหนดเอง
+Edit custom shape	แก้ไขรูปทรงกำหนดเอง
+New custom shape	รูปทรงกำหนดเองใหม่
+Back to moving the whole shape	กลับไปย้ายทั้งรูปทรง
+Undo the last change of the shape	เลิกทำการเปลี่ยนแปลงล่าสุดของรูปทรง
+Redo the change of the shape	ทำซ้ำการเปลี่ยนแปลงของรูปทรง
+The name the object has in the catalogue	ชื่อของวัตถุในแค็ตตาล็อก
+Turn into a plain mesh	แปลงเป็นเมชธรรมดา
+UV check (stripes)	ตรวจ UV (ลายแถบ)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	เลือกรูปภาพหรือพื้นผิวที่จะปูบนรูปทรง (จะถูกคัดลอกไว้ข้างวัตถุ)
+No texture: red, green and blue stripes that show how a texture would run	ไม่มีพื้นผิว: ลายแถบสีแดง เขียว และน้ำเงินแสดงว่าพื้นผิวจะวางไปทางไหน
+Scale U, V (m)	ปรับขนาด U, V (m)
+Metres one repeat of the texture covers along U	ระยะเป็นเมตรที่พื้นผิวหนึ่งรอบครอบคลุมตาม U
+Scale U and V together, keeping their ratio	ปรับขนาด U และ V พร้อมกันโดยรักษาสัดส่วน
+Metres one repeat of the texture covers along V	ระยะเป็นเมตรที่พื้นผิวหนึ่งรอบครอบคลุมตาม V
+Offset U, V	ออฟเซ็ต U, V
+Moves the texture along U (1 is one repeat)	เลื่อนพื้นผิวตาม U (1 คือหนึ่งรอบ)
+Moves the texture along V (1 is one repeat)	เลื่อนพื้นผิวตาม V (1 คือหนึ่งรอบ)
+Turns the texture on the shape	หมุนพื้นผิวบนรูปทรง
+Turn the texture 90° to the left	หมุนพื้นผิวไปทางซ้าย 90°
+Turn the texture 90° to the right	หมุนพื้นผิวไปทางขวา 90°
+Mirror the texture along U	สะท้อนพื้นผิวตาม U
+Mirror the texture along V	สะท้อนพื้นผิวตาม V
+Fit once	พอดีหนึ่งรอบ
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	ปรับขนาดและเลื่อนพื้นผิวให้ครอบคลุมรูปทรงพอดีหนึ่งรอบ (คงการหมุนและการสะท้อนไว้)
+The texture back to 2 m a repeat, unturned and unmirrored	คืนพื้นผิวเป็น 2 m ต่อรอบ ไม่หมุนและไม่สะท้อน
+Part of the road	ส่วนหนึ่งของถนน
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	ผิวแบบแผ่นพื้นทางแยก ([surface]): รถบัสวิ่งบนนั้นได้ และวาดทับถนนที่วางอยู่แทนที่จะกะพริบไปกับถนน ปิดไว้สำหรับรูปทรงที่ตั้งขึ้น (กำแพง ป้าย)
+Two-sided	สองด้าน
+Seen from below as well (OMSI draws only the front of a face)	มองเห็นจากด้านล่างด้วย (OMSI วาดเฉพาะด้านหน้าของแต่ละหน้า)
+Fit To Mesh	แนบกับเมช
+Above it (m)	สูงเหนือผิว (m)
+How far above the surface it lies, so the two do not flicker through each other	อยู่สูงกว่าผิวเท่าไร เพื่อไม่ให้ทั้งสองกะพริบทะลุกัน
+Detail (m)	ความละเอียด (m)
+Lay it now	แนบตอนนี้
+Lay the shape on what is under it again (after the road under it has changed)	แนบรูปทรงกับสิ่งที่อยู่ข้างใต้อีกครั้ง (หลังจากถนนข้างใต้เปลี่ยน)
+Done (Tab)	เสร็จ (Tab)
+Undo (Ctrl+Z)	เลิกทำ (Ctrl+Z)
+Redo (Ctrl+Y)	ทำซ้ำ (Ctrl+Y)
+Insert after	แทรกถัดไป
+Height; with Fit To Mesh on it is laid on the surface again	ความสูง; เมื่อเปิด แนบกับเมช จะวางลงบนผิวอีกครั้ง
+The outline keeps three vertices at least	เส้นขอบต้องเหลือจุดยอดอย่างน้อยสามจุด
+The shape lies outside the map	รูปทรงอยู่นอกแผนที่
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	สร้างรูปทรงกำหนดเองแล้ว: ลากจุดยอด Ctrl+คลิกเพื่อเพิ่มจุดยอด กด Tab เมื่อเสร็จ
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	คลิกจุดยอดบนพื้นหรือถนน; คลิกจุดแรกอีกครั้งหรือกด Enter เพื่อปิดเส้นขอบ คลิกขวาหรือ Esc เพื่อเอาจุดสุดท้ายออก
+A shape needs three vertices	รูปทรงต้องมีจุดยอดสามจุด
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	คลิกจุดยอดของมันบนพื้นหรือถนน เหมือนไล่ตามชายฝั่งทะเลสาบ; คลิกจุดแรกอีกครั้งหรือกด Enter เพื่อปิด จากนั้นย้าย เพิ่ม และลบจุดยอดได้ และหมุน ปรับขนาด เลื่อน และสะท้อนพื้นผิวได้ เมื่อเปิด แนบกับเมช รูปทรงจะวางแนบกับถนนและพื้นข้างใต้ขณะที่คุณลาก รวมถึงทางโค้งและความเอียงโค้ง
+Done with the vertices (Tab)	เสร็จสิ้นการแก้จุดยอด (Tab)
+Edit the vertices (Tab)	แก้ไขจุดยอด (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	ย้าย เพิ่ม และลบจุดยอดของรูปทรงในมุมมอง และเจาะรูในรูปทรง
+holes	รู
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	ปล่อยจุดยอดของรูปทรง: วัตถุจะเก็บเมชไว้ตามที่เป็นอยู่ตอนนี้ และแก้ไขได้เหมือนวัตถุอื่น (Tab, โมดิฟายเออร์, UV) หลังจากนั้นจะแก้ไขเป็นรูปทรงไม่ได้อีก
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	ขณะเปิด รูปทรงจะวางอยู่บนสิ่งที่อยู่ข้างใต้: ถนนและสไปลน์ (ความสูง ความลาด และความเอียงโค้ง) วัตถุ หรือไม่เช่นนั้นก็พื้น รูปทรงจะถูกวางใหม่เมื่อคุณลากมันหรือจุดยอดของมัน
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	ตัดละเอียดแค่ไหนเพื่อให้ตามผิวที่โค้งหรือเอียงระหว่างจุดยอด: ยิ่งเล็กยิ่งแม่น แต่สามเหลี่ยมยิ่งมาก
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	คลิกจุดยอดเพื่อเลือก ลากเพื่อย้าย; Shift+คลิกเพื่อเพิ่ม ดับเบิลคลิกเพื่อเลือกทั้งเส้นขอบหรือรูของมัน คลิกที่ขอบเพื่อเลือกปลายทั้งสอง ลากบนพื้นเพื่อเลือกแบบกรอบ Ctrl+คลิกที่ขอบเพื่อแทรกจุดยอดตรงนั้น ภายในรูปทรงเพื่อเพิ่มจุดยอดความสูงต่ำ ภายนอกเพื่อเพิ่มจุดยอดของเส้นขอบ Delete ลบ, Tab หรือ Esc: เสร็จ
+Leave the vertex mode	ออกจากโหมดจุดยอด
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	เพิ่มจุดยอดหลังจุดยอดที่เลือกแต่ละจุดของเส้นขอบหรือรู ตรงกึ่งกลางไปยังจุดถัดไป (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	ลบจุดยอดที่เลือก; เส้นขอบจะเหลือสามจุด รูที่เหลือน้อยกว่านั้นจะหายไป (Delete)
+Pick every vertex, or none if all are picked (A)	เลือกจุดยอดทั้งหมด หรือไม่เลือกเลยถ้าเลือกไว้ทั้งหมดแล้ว (A)
+Outline and holes	เส้นขอบและรู
+Outline	เส้นขอบ
+Hole	รู
+Pick its vertices	เลือกจุดยอดของมัน
+Fill the hole again	เติมรูกลับคืน
+Relief vertices inside	จุดยอดความสูงต่ำภายใน
+Pick the vertices inside the shape	เลือกจุดยอดภายในรูปทรง
+Cut a hole…	เจาะรู…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	คลิกจุดยอดของรูภายในรูปทรง; คลิกจุดแรกอีกครั้งหรือกด Enter เพื่อปิด
+No vertex picked	ไม่ได้เลือกจุดยอด
+Vertex (world, m)	จุดยอด (โลก, m)
+Middle of the picked vertices (world, m)	กึ่งกลางของจุดยอดที่เลือก (โลก, m)
+Type a place to move the picked vertices there	พิมพ์ตำแหน่งเพื่อย้ายจุดยอดที่เลือกไปที่นั่น

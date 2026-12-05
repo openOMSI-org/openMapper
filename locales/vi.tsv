@@ -3541,3 +3541,77 @@ Branch created; now on	Đã tạo nhánh; giờ đang ở
 Branch created:	Đã tạo nhánh:
 New branch from here	Nhánh mới từ đây
 A new branch that starts from this version	Một nhánh mới bắt đầu từ phiên bản này
+Could not write the shape	Không ghi được hình
+Now a plain mesh: Tab edits it	Giờ là lưới thường: Tab để sửa
+Custom shape	Hình tùy chỉnh
+Edit custom shape	Sửa hình tùy chỉnh
+New custom shape	Hình tùy chỉnh mới
+Back to moving the whole shape	Quay lại di chuyển cả hình
+Undo the last change of the shape	Hoàn tác thay đổi cuối của hình
+Redo the change of the shape	Làm lại thay đổi của hình
+The name the object has in the catalogue	Tên của đối tượng trong danh mục
+Turn into a plain mesh	Chuyển thành lưới thường
+UV check (stripes)	Kiểm tra UV (sọc)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Chọn ảnh hoặc texture để trải lên hình (được chép cạnh đối tượng)
+No texture: red, green and blue stripes that show how a texture would run	Không có texture: sọc đỏ, xanh lá và xanh dương cho thấy texture sẽ chạy thế nào
+Scale U, V (m)	Tỉ lệ U, V (m)
+Metres one repeat of the texture covers along U	Số mét một lần lặp texture phủ theo U
+Scale U and V together, keeping their ratio	Đổi tỉ lệ U và V cùng nhau, giữ nguyên tỉ số
+Metres one repeat of the texture covers along V	Số mét một lần lặp texture phủ theo V
+Offset U, V	Độ lệch U, V
+Moves the texture along U (1 is one repeat)	Dịch texture theo U (1 là một lần lặp)
+Moves the texture along V (1 is one repeat)	Dịch texture theo V (1 là một lần lặp)
+Turns the texture on the shape	Xoay texture trên hình
+Turn the texture 90° to the left	Xoay texture 90° sang trái
+Turn the texture 90° to the right	Xoay texture 90° sang phải
+Mirror the texture along U	Lật texture theo U
+Mirror the texture along V	Lật texture theo V
+Fit once	Khớp một lần
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Đổi tỉ lệ và dịch texture để nó phủ hình đúng một lần (giữ nguyên xoay và lật)
+The texture back to 2 m a repeat, unturned and unmirrored	Texture trở về 2 m mỗi lần lặp, không xoay và không lật
+Part of the road	Một phần của đường
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Bề mặt như tấm nút giao ([surface]): xe buýt chạy trên nó, và nó được vẽ đè lên con đường bên dưới thay vì nhấp nháy cùng đường. Tắt với hình đứng thẳng (tường, biển báo)
+Two-sided	Hai mặt
+Seen from below as well (OMSI draws only the front of a face)	Nhìn thấy cả từ bên dưới (OMSI chỉ vẽ phía trước của một mặt lưới)
+Fit To Mesh	Bám theo lưới
+Above it (m)	Cao hơn (m)
+How far above the surface it lies, so the two do not flicker through each other	Nằm cao hơn bề mặt bao nhiêu, để hai lớp không nhấp nháy xuyên qua nhau
+Detail (m)	Chi tiết (m)
+Lay it now	Trải ngay
+Lay the shape on what is under it again (after the road under it has changed)	Trải lại hình lên thứ bên dưới nó (sau khi đường bên dưới thay đổi)
+Done (Tab)	Xong (Tab)
+Undo (Ctrl+Z)	Hoàn tác (Ctrl+Z)
+Redo (Ctrl+Y)	Làm lại (Ctrl+Y)
+Insert after	Chèn sau
+Height; with Fit To Mesh on it is laid on the surface again	Độ cao; khi bật Bám theo lưới, nút lại được trải lên bề mặt
+The outline keeps three vertices at least	Đường viền giữ ít nhất ba đỉnh
+The shape lies outside the map	Hình nằm ngoài bản đồ
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Đã tạo hình tùy chỉnh: kéo các đỉnh, Ctrl+nhấp để thêm một đỉnh, Tab khi xong
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Nhấp vào các đỉnh trên mặt đất hoặc trên đường; nhấp lại đỉnh đầu tiên hoặc Enter để khép đường viền, nhấp chuột phải hoặc Esc bỏ đỉnh cuối
+A shape needs three vertices	Một hình cần ba đỉnh
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Nhấp vào các đỉnh của nó trên mặt đất hoặc trên đường, như bờ một cái hồ; nhấp lại đỉnh đầu tiên hoặc Enter để khép lại. Sau đó có thể di chuyển, thêm và xóa đỉnh, còn texture thì xoay, đổi tỉ lệ, dịch và lật. Với Bám theo lưới, hình nằm trên đường và mặt đất bên dưới khi bạn kéo nó, kể cả khúc cua và độ nghiêng ngang
+Done with the vertices (Tab)	Xong với các đỉnh (Tab)
+Edit the vertices (Tab)	Sửa các đỉnh (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Di chuyển, thêm và xóa đỉnh của hình trong khung nhìn, khoét lỗ trên hình
+holes	lỗ
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Thả các đỉnh của hình: đối tượng giữ lưới như hiện tại và được sửa như mọi đối tượng khác (Tab, bộ biến đổi, UV). Sau đó không thể sửa nó như một hình nữa
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Khi bật, hình nằm trên thứ bên dưới nó: đường và spline (độ cao, độ dốc và độ nghiêng ngang của chúng), đối tượng, nếu không thì mặt đất. Hình được trải lại khi bạn kéo nó hoặc các đỉnh của nó
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Mức chia nhỏ để bám theo bề mặt cong hoặc nghiêng giữa các đỉnh: nhỏ hơn thì sát hơn nhưng nhiều tam giác hơn
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Nhấp vào một đỉnh để chọn và kéo nó; Shift+nhấp để thêm, nhấp đúp chọn cả đường viền hoặc lỗ chứa nó, nhấp vào một cạnh chọn hai đầu của cạnh, kéo trên mặt đất chọn bằng khung. Ctrl+nhấp vào một cạnh chèn một đỉnh vào đó, bên trong hình là đỉnh địa hình, bên ngoài là đỉnh của đường viền. Delete để xóa, Tab hoặc Esc: xong
+Leave the vertex mode	Thoát chế độ đỉnh
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Một đỉnh sau mỗi đỉnh được chọn của đường viền hoặc của lỗ, ở giữa đường tới đỉnh kế tiếp (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Xóa các đỉnh được chọn; đường viền giữ lại ba đỉnh, lỗ nào còn ít hơn sẽ bị bỏ (Delete)
+Pick every vertex, or none if all are picked (A)	Chọn mọi đỉnh, hoặc bỏ chọn hết nếu tất cả đã được chọn (A)
+Outline and holes	Đường viền và lỗ
+Outline	Đường viền
+Hole	Lỗ
+Pick its vertices	Chọn các đỉnh của nó
+Fill the hole again	Lấp lại lỗ
+Relief vertices inside	Đỉnh địa hình bên trong
+Pick the vertices inside the shape	Chọn các đỉnh bên trong hình
+Cut a hole…	Khoét lỗ…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Nhấp vào các đỉnh của lỗ bên trong hình; nhấp lại đỉnh đầu tiên hoặc Enter để khép lại
+No vertex picked	Chưa chọn đỉnh nào
+Vertex (world, m)	Đỉnh (thế giới, m)
+Middle of the picked vertices (world, m)	Điểm giữa các đỉnh được chọn (thế giới, m)
+Type a place to move the picked vertices there	Nhập một vị trí để di chuyển các đỉnh được chọn tới đó

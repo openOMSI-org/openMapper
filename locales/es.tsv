@@ -3541,3 +3541,77 @@ Branch created; now on	Rama creada; ahora en
 Branch created:	Rama creada:
 New branch from here	Rama nueva desde aquí
 A new branch that starts from this version	Una rama nueva que empieza en esta versión
+Could not write the shape	No se pudo escribir la forma
+Now a plain mesh: Tab edits it	Ahora una malla normal: Tab la edita
+Custom shape	Forma libre
+Edit custom shape	Editar forma libre
+New custom shape	Nueva forma libre
+Back to moving the whole shape	Volver a mover la forma entera
+Undo the last change of the shape	Deshacer el último cambio de la forma
+Redo the change of the shape	Rehacer el cambio de la forma
+The name the object has in the catalogue	El nombre del objeto en el catálogo
+Turn into a plain mesh	Convertir en malla normal
+UV check (stripes)	Comprobación UV (rayas)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Elige una imagen o una textura para poner sobre la forma (se copia junto al objeto)
+No texture: red, green and blue stripes that show how a texture would run	Sin textura: rayas rojas, verdes y azules que muestran cómo iría una textura
+Scale U, V (m)	Escala U, V (m)
+Metres one repeat of the texture covers along U	Metros que cubre una repetición de la textura a lo largo de U
+Scale U and V together, keeping their ratio	Escalar U y V juntos, manteniendo su proporción
+Metres one repeat of the texture covers along V	Metros que cubre una repetición de la textura a lo largo de V
+Offset U, V	Desplazamiento U, V
+Moves the texture along U (1 is one repeat)	Mueve la textura a lo largo de U (1 es una repetición)
+Moves the texture along V (1 is one repeat)	Mueve la textura a lo largo de V (1 es una repetición)
+Turns the texture on the shape	Gira la textura sobre la forma
+Turn the texture 90° to the left	Girar la textura 90° a la izquierda
+Turn the texture 90° to the right	Girar la textura 90° a la derecha
+Mirror the texture along U	Reflejar la textura en U
+Mirror the texture along V	Reflejar la textura en V
+Fit once	Ajustar una vez
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Escalar y mover la textura para que cubra la forma exactamente una vez (se conservan su giro y su reflejo)
+The texture back to 2 m a repeat, unturned and unmirrored	La textura vuelve a 2 m por repetición, sin giro ni reflejo
+Part of the road	Parte de la carretera
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Una superficie como la placa de un cruce ([surface]): los autobuses ruedan sobre ella, y se dibuja encima de la carretera en la que está en vez de parpadear con ella. Desactívalo para una forma vertical (un muro, una señal)
+Two-sided	De dos caras
+Seen from below as well (OMSI draws only the front of a face)	Visible también desde abajo (OMSI solo dibuja el frente de una cara)
+Fit To Mesh	Ajustar a la malla
+Above it (m)	Por encima (m)
+How far above the surface it lies, so the two do not flicker through each other	Cuánto queda por encima de la superficie, para que las dos no parpadeen una a través de la otra
+Detail (m)	Detalle (m)
+Lay it now	Colocar ahora
+Lay the shape on what is under it again (after the road under it has changed)	Volver a colocar la forma sobre lo que hay debajo (después de cambiar la carretera de debajo)
+Done (Tab)	Hecho (Tab)
+Undo (Ctrl+Z)	Deshacer (Ctrl+Z)
+Redo (Ctrl+Y)	Rehacer (Ctrl+Y)
+Insert after	Insertar después
+Height; with Fit To Mesh on it is laid on the surface again	Altura; con «Ajustar a la malla» activado se vuelve a colocar sobre la superficie
+The outline keeps three vertices at least	El contorno conserva al menos tres vértices
+The shape lies outside the map	La forma queda fuera del mapa
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Forma libre creada: arrastra sus vértices, Ctrl+clic añade uno, Tab al terminar
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Haz clic en los vértices sobre el suelo o la carretera; de nuevo el primero o Enter cierra el contorno, un clic derecho o Esc quita el último
+A shape needs three vertices	Una forma necesita tres vértices
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Haz clic en sus vértices sobre el suelo o la carretera, como en la orilla de un lago; de nuevo el primero o Enter la cierra. Después sus vértices se pueden mover, añadir y quitar, y su textura girar, escalar, desplazar y reflejar. Con «Ajustar a la malla» se apoya sobre las carreteras y el suelo de debajo mientras la arrastras, curvas e inclinación incluidas
+Done with the vertices (Tab)	Terminar con los vértices (Tab)
+Edit the vertices (Tab)	Editar los vértices (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Mover, añadir y borrar los vértices de la forma en la vista, recortar agujeros en ella
+holes	agujeros
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Soltar los vértices de la forma: el objeto conserva su malla tal como está y se edita como cualquier otro (Tab, modificadores, UV). Después ya no se puede editar como forma
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Mientras está activado, la forma se apoya en lo que tiene debajo: carreteras y splines (su altura, pendiente e inclinación transversal), objetos o, si no, el suelo. Se vuelve a colocar cuando la arrastras a ella o a sus vértices
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Lo fino que se corta para seguir una superficie curva o inclinada entre sus vértices: más pequeño es más preciso, pero da más triángulos
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Haz clic en un vértice para elegirlo y arrástralo; Mayús+clic añade, un doble clic elige todo su contorno o agujero, un clic en una arista sus dos extremos, arrastrar sobre el suelo un rectángulo. Ctrl+clic en una arista inserta ahí un vértice, dentro de la forma un vértice de relieve, fuera de ella un vértice del contorno. Supr borra, Tab o Esc: hecho
+Leave the vertex mode	Salir del modo de vértices
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Un vértice tras cada vértice elegido del contorno o de un agujero, a mitad de camino del siguiente (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Quitar los vértices elegidos; el contorno conserva tres, un agujero que se queda con menos desaparece (Supr)
+Pick every vertex, or none if all are picked (A)	Elegir todos los vértices, o ninguno si ya están todos elegidos (A)
+Outline and holes	Contorno y agujeros
+Outline	Contorno
+Hole	Agujero
+Pick its vertices	Elegir sus vértices
+Fill the hole again	Volver a rellenar el agujero
+Relief vertices inside	Vértices de relieve en el interior
+Pick the vertices inside the shape	Elegir los vértices dentro de la forma
+Cut a hole…	Recortar un agujero…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Haz clic en los vértices del agujero dentro de la forma; de nuevo el primero o Enter lo cierra
+No vertex picked	Ningún vértice elegido
+Vertex (world, m)	Vértice (mundo, m)
+Middle of the picked vertices (world, m)	Centro de los vértices elegidos (mundo, m)
+Type a place to move the picked vertices there	Escribe una posición para mover allí los vértices elegidos

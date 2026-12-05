@@ -3541,3 +3541,77 @@ Branch created; now on	Gałąź utworzona; teraz na
 Branch created:	Gałąź utworzona:
 New branch from here	Nowa gałąź stąd
 A new branch that starts from this version	Nowa gałąź zaczynająca się od tej wersji
+Could not write the shape	Nie można zapisać kształtu
+Now a plain mesh: Tab edits it	Teraz zwykła siatka: Tab ją edytuje
+Custom shape	Własny kształt
+Edit custom shape	Edycja kształtu
+New custom shape	Nowy własny kształt
+Back to moving the whole shape	Wróć do przesuwania całego kształtu
+Undo the last change of the shape	Cofnij ostatnią zmianę kształtu
+Redo the change of the shape	Ponów zmianę kształtu
+The name the object has in the catalogue	Nazwa obiektu w katalogu
+Turn into a plain mesh	Zamień na zwykłą siatkę
+UV check (stripes)	Kontrola UV (paski)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Wybierz obraz lub teksturę do nałożenia na kształt (zostanie skopiowana obok obiektu)
+No texture: red, green and blue stripes that show how a texture would run	Bez tekstury: czerwone, zielone i niebieskie paski pokazują, jak biegłaby tekstura
+Scale U, V (m)	Skala U, V (m)
+Metres one repeat of the texture covers along U	Ile metrów zajmuje jedno powtórzenie tekstury wzdłuż U
+Scale U and V together, keeping their ratio	Skaluj U i V razem, zachowując ich proporcje
+Metres one repeat of the texture covers along V	Ile metrów zajmuje jedno powtórzenie tekstury wzdłuż V
+Offset U, V	Przesunięcie U, V
+Moves the texture along U (1 is one repeat)	Przesuwa teksturę wzdłuż U (1 to jedno powtórzenie)
+Moves the texture along V (1 is one repeat)	Przesuwa teksturę wzdłuż V (1 to jedno powtórzenie)
+Turns the texture on the shape	Obraca teksturę na kształcie
+Turn the texture 90° to the left	Obróć teksturę o 90° w lewo
+Turn the texture 90° to the right	Obróć teksturę o 90° w prawo
+Mirror the texture along U	Odbij teksturę wzdłuż U
+Mirror the texture along V	Odbij teksturę wzdłuż V
+Fit once	Dopasuj raz
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Przeskaluj i przesuń teksturę tak, by pokryła kształt dokładnie raz (obrót i odbicie zostają)
+The texture back to 2 m a repeat, unturned and unmirrored	Tekstura z powrotem 2 m na powtórzenie, bez obrotu i odbicia
+Part of the road	Część drogi
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Powierzchnia jak płyta skrzyżowania ([surface]): autobusy po niej jeżdżą, a rysuje się ona nad drogą, na której leży, zamiast migotać razem z nią. Wyłącz dla kształtu, który stoi (ściana, znak)
+Two-sided	Dwustronny
+Seen from below as well (OMSI draws only the front of a face)	Widoczny także od spodu (OMSI rysuje tylko przód ściany)
+Fit To Mesh	Dopasowanie do siatki
+Above it (m)	Nad nią (m)
+How far above the surface it lies, so the two do not flicker through each other	Jak wysoko nad powierzchnią leży, by nie migotały przez siebie nawzajem
+Detail (m)	Szczegółowość (m)
+Lay it now	Ułóż teraz
+Lay the shape on what is under it again (after the road under it has changed)	Ułóż kształt ponownie na tym, co pod nim (po zmianie drogi pod nim)
+Done (Tab)	Gotowe (Tab)
+Undo (Ctrl+Z)	Cofnij (Ctrl+Z)
+Redo (Ctrl+Y)	Ponów (Ctrl+Y)
+Insert after	Wstaw po
+Height; with Fit To Mesh on it is laid on the surface again	Wysokość; przy włączonym „Dopasowaniu do siatki” jest znów kładziona na powierzchnię
+The outline keeps three vertices at least	Obrys zachowuje co najmniej trzy wierzchołki
+The shape lies outside the map	Kształt leży poza mapą
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Utworzono własny kształt: przeciągaj wierzchołki, Ctrl+klik dodaje wierzchołek, Tab kończy
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Klikaj wierzchołki na ziemi lub drodze; ponownie pierwszy albo Enter zamyka obrys, prawy klik lub Esc cofa ostatni
+A shape needs three vertices	Kształt potrzebuje trzech wierzchołków
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Klikaj jego wierzchołki na ziemi lub drodze, jak brzeg jeziora; ponownie pierwszy albo Enter zamyka obrys. Potem wierzchołki można przesuwać, dodawać i usuwać, a teksturę obracać, skalować, przesuwać i odbijać. Z „Dopasowaniem do siatki” podczas przeciągania kładzie się na drogach i ziemi pod sobą, łącznie z łukami i przechyłkami
+Done with the vertices (Tab)	Zakończ edycję wierzchołków (Tab)
+Edit the vertices (Tab)	Edytuj wierzchołki (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Przesuwaj, dodawaj i usuwaj wierzchołki kształtu w widoku, wycinaj w nim otwory
+holes	otworów
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Puść wierzchołki kształtu: obiekt zachowa siatkę taką, jaka jest teraz, i będzie edytowany jak każdy inny (Tab, modyfikatory, UV). Potem nie da się go już edytować jako kształtu
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Gdy włączone, kształt leży na tym, co pod nim: drogach i spline'ach (ich wysokości, nachyleniu i przechyłce), obiektach, a gdzie indziej na ziemi. Układa się na nowo, gdy przeciągasz go lub jego wierzchołki
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Jak drobno jest cięty, by podążać za zakrzywioną lub przechyloną powierzchnią między wierzchołkami: mniej to dokładniej, ale więcej trójkątów
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Kliknięcie wierzchołka go zaznacza, przeciągnięcie przesuwa; Shift+klik dodaje, dwuklik zaznacza cały obrys lub otwór, klik na krawędzi oba jej końce, przeciągnięcie po ziemi zaznacza ramką. Ctrl+klik na krawędzi wstawia tam wierzchołek, wewnątrz kształtu wierzchołek rzeźby terenu, poza nim wierzchołek obrysu. Delete usuwa, Tab lub Esc kończy
+Leave the vertex mode	Wyjdź z trybu wierzchołków
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Wierzchołek po każdym zaznaczonym wierzchołku obrysu lub otworu, w połowie drogi do następnego (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Usuń zaznaczone wierzchołki; obrys zachowuje trzy, otwór, któremu zostanie mniej, znika (Delete)
+Pick every vertex, or none if all are picked (A)	Zaznacz wszystkie wierzchołki albo żaden, jeśli wszystkie są zaznaczone (A)
+Outline and holes	Obrys i otwory
+Outline	Obrys
+Hole	Otwór
+Pick its vertices	Zaznacz jego wierzchołki
+Fill the hole again	Wypełnij otwór z powrotem
+Relief vertices inside	Wierzchołki rzeźby terenu wewnątrz
+Pick the vertices inside the shape	Zaznacz wierzchołki wewnątrz kształtu
+Cut a hole…	Wytnij otwór…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Klikaj wierzchołki otworu wewnątrz kształtu; ponownie pierwszy albo Enter go zamyka
+No vertex picked	Nie zaznaczono wierzchołka
+Vertex (world, m)	Wierzchołek (świat, m)
+Middle of the picked vertices (world, m)	Środek zaznaczonych wierzchołków (świat, m)
+Type a place to move the picked vertices there	Wpisz położenie, aby przenieść tam zaznaczone wierzchołki

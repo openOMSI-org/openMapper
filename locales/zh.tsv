@@ -3537,3 +3537,77 @@ Branch created; now on	分支已创建；现在位于
 Branch created:	分支已创建：
 New branch from here	从这里新建分支
 A new branch that starts from this version	从此版本开始的新分支
+Could not write the shape	无法写入形状
+Now a plain mesh: Tab edits it	现已是普通网格：按 Tab 编辑
+Custom shape	自定义形状
+Edit custom shape	编辑自定义形状
+New custom shape	新建自定义形状
+Back to moving the whole shape	返回移动整个形状
+Undo the last change of the shape	撤销形状的上一次更改
+Redo the change of the shape	重做形状的更改
+The name the object has in the catalogue	物体在目录中的名称
+Turn into a plain mesh	转为普通网格
+UV check (stripes)	UV 检查（条纹）
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	选择要铺在形状上的图片或纹理（会复制到物体旁边）
+No texture: red, green and blue stripes that show how a texture would run	无纹理：红、绿、蓝条纹显示纹理的走向
+Scale U, V (m)	缩放 U, V (m)
+Metres one repeat of the texture covers along U	纹理重复一次在 U 方向覆盖的米数
+Scale U and V together, keeping their ratio	同时缩放 U 和 V，保持比例
+Metres one repeat of the texture covers along V	纹理重复一次在 V 方向覆盖的米数
+Offset U, V	偏移 U, V
+Moves the texture along U (1 is one repeat)	沿 U 移动纹理（1 为一次重复）
+Moves the texture along V (1 is one repeat)	沿 V 移动纹理（1 为一次重复）
+Turns the texture on the shape	在形状上旋转纹理
+Turn the texture 90° to the left	将纹理向左旋转 90°
+Turn the texture 90° to the right	将纹理向右旋转 90°
+Mirror the texture along U	沿 U 镜像纹理
+Mirror the texture along V	沿 V 镜像纹理
+Fit once	铺满一次
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	缩放并移动纹理，使其恰好覆盖形状一次（保留旋转和镜像）
+The texture back to 2 m a repeat, unturned and unmirrored	将纹理恢复为每次重复 2 m，不旋转、不镜像
+Part of the road	道路的一部分
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	像路口铺面一样的表面（[surface]）：巴士可在其上行驶，并绘制在所在道路之上，而不会与道路一起闪烁。竖立的形状（墙、标牌）请关闭
+Two-sided	双面
+Seen from below as well (OMSI draws only the front of a face)	从下方也可见（OMSI 只绘制面的正面）
+Fit To Mesh	贴合网格
+Above it (m)	高出表面 (m)
+How far above the surface it lies, so the two do not flicker through each other	高出表面多少，使两者不会相互穿插闪烁
+Detail (m)	细分 (m)
+Lay it now	立即贴合
+Lay the shape on what is under it again (after the road under it has changed)	将形状重新贴合到其下方的表面（在下方道路更改之后）
+Done (Tab)	完成 (Tab)
+Undo (Ctrl+Z)	撤销 (Ctrl+Z)
+Redo (Ctrl+Y)	重做 (Ctrl+Y)
+Insert after	在后面插入
+Height; with Fit To Mesh on it is laid on the surface again	高度；开启贴合网格时会重新铺到表面上
+The outline keeps three vertices at least	轮廓至少保留三个顶点
+The shape lies outside the map	形状位于地图之外
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	已创建自定义形状：拖动其顶点，按住 Ctrl 点击可添加顶点，完成后按 Tab
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	在地面或道路上点击顶点；再次点击第一个顶点或按 Enter 闭合轮廓，右键或 Esc 撤回最后一个顶点
+A shape needs three vertices	形状需要三个顶点
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	像描湖岸一样，在地面或道路上点击它的顶点；再次点击第一个顶点或按 Enter 闭合。之后可移动、添加和删除顶点，并旋转、缩放、移动和镜像纹理。开启贴合网格后，拖动时它会贴合在下方的道路和地面上，包括弯道和超高
+Done with the vertices (Tab)	完成顶点编辑 (Tab)
+Edit the vertices (Tab)	编辑顶点 (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	在视图中移动、添加和删除形状的顶点，并在其中开洞
+holes	个洞
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	放开形状的顶点：物体保留当前的网格，并像其他物体一样编辑（Tab、修改器、UV）。之后将无法再作为形状编辑
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	开启时，形状贴合在其下方的东西上：道路和 Spline 线（其高度、坡度和超高）、物体，否则为地面。拖动形状或其顶点时会重新贴合
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	为贴合顶点之间弯曲或倾斜的表面而细分的程度：越小越精确，但三角形越多
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	点击顶点可选中，拖动可移动；Shift+点击添加选择，双击选中其整个轮廓或洞，点击边选中其两端，在地面上拖动可框选。按住 Ctrl 点击边可在该处插入顶点，在形状内部点击添加起伏顶点，在外部点击添加轮廓顶点。Delete 删除，Tab 或 Esc 完成
+Leave the vertex mode	退出顶点模式
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	在轮廓或洞中每个选中顶点之后、到下一个顶点的中点处添加顶点 (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	删除选中的顶点；轮廓至少保留三个，少于三个的洞会被移除 (Delete)
+Pick every vertex, or none if all are picked (A)	选中所有顶点，若已全部选中则取消选择 (A)
+Outline and holes	轮廓和洞
+Outline	轮廓
+Hole	洞
+Pick its vertices	选中其顶点
+Fill the hole again	重新填上该洞
+Relief vertices inside	内部的起伏顶点
+Pick the vertices inside the shape	选中形状内部的顶点
+Cut a hole…	开洞…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	在形状内部点击洞的顶点；再次点击第一个顶点或按 Enter 闭合
+No vertex picked	未选中顶点
+Vertex (world, m)	顶点（世界，m）
+Middle of the picked vertices (world, m)	选中顶点的中心（世界，m）
+Type a place to move the picked vertices there	输入坐标，将选中的顶点移到该处

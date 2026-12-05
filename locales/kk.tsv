@@ -3541,3 +3541,77 @@ Branch created; now on	Тармақ жасалды; енді мында:
 Branch created:	Тармақ жасалды:
 New branch from here	Осы жерден жаңа тармақ
 A new branch that starts from this version	Осы нұсқадан басталатын жаңа тармақ
+Could not write the shape	Пішінді жазу мүмкін болмады
+Now a plain mesh: Tab edits it	Енді кәдімгі меш: Tab оны өңдейді
+Custom shape	Еркін пішін
+Edit custom shape	Пішінді өңдеу
+New custom shape	Жаңа еркін пішін
+Back to moving the whole shape	Бүкіл пішінді жылжытуға оралу
+Undo the last change of the shape	Пішіннің соңғы өзгерісін болдырмау
+Redo the change of the shape	Пішіннің өзгерісін қайталау
+The name the object has in the catalogue	Нысанның каталогтағы аты
+Turn into a plain mesh	Кәдімгі мешке айналдыру
+UV check (stripes)	UV тексеру (жолақтар)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Пішінге жабатын сурет немесе текстура таңдаңыз (ол нысанның жанына көшіріледі)
+No texture: red, green and blue stripes that show how a texture would run	Текстурасыз: қызыл, жасыл және көк жолақтар текстураның қалай жататынын көрсетеді
+Scale U, V (m)	U, V масштабы (м)
+Metres one repeat of the texture covers along U	Текстураның бір қайталауы U бойымен неше метр алады
+Scale U and V together, keeping their ratio	U мен V-ны қатынасын сақтап бірге масштабтау
+Metres one repeat of the texture covers along V	Текстураның бір қайталауы V бойымен неше метр алады
+Offset U, V	U, V ығысуы
+Moves the texture along U (1 is one repeat)	Текстураны U бойымен жылжытады (1 — бір қайталау)
+Moves the texture along V (1 is one repeat)	Текстураны V бойымен жылжытады (1 — бір қайталау)
+Turns the texture on the shape	Текстураны пішінде бұрады
+Turn the texture 90° to the left	Текстураны солға 90° бұру
+Turn the texture 90° to the right	Текстураны оңға 90° бұру
+Mirror the texture along U	Текстураны U бойымен шағылыстыру
+Mirror the texture along V	Текстураны V бойымен шағылыстыру
+Fit once	Бір рет сыйғызу
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Текстура пішінді дәл бір рет жабатындай етіп масштабтау және жылжыту (бұрылуы мен шағылысы сақталады)
+The texture back to 2 m a repeat, unturned and unmirrored	Текстура қайтадан бір қайталауға 2 м, бұрылмаған және шағылыспаған
+Part of the road	Жолдың бөлігі
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Қиылыс тақтасы сияқты бет ([surface]): автобустар оның үстімен жүреді, ол астындағы жолмен бірге жыпылықтамай, жолдың үстінен сызылады. Тік тұрған пішін үшін (қабырға, белгі) өшіріңіз
+Two-sided	Екі жақты
+Seen from below as well (OMSI draws only the front of a face)	Астынан да көрінеді (OMSI жақтың тек алдыңғы бетін сызады)
+Fit To Mesh	Мешке жабысу
+Above it (m)	Үстінде (м)
+How far above the surface it lies, so the two do not flicker through each other	Бір-бірінен жыпылықтап көрінбеуі үшін беттен қаншалықты жоғары жатады
+Detail (m)	Детализация (м)
+Lay it now	Қазір төсеу
+Lay the shape on what is under it again (after the road under it has changed)	Пішінді астындағыға қайта төсеу (астындағы жол өзгергеннен кейін)
+Done (Tab)	Дайын (Tab)
+Undo (Ctrl+Z)	Болдырмау (Ctrl+Z)
+Redo (Ctrl+Y)	Қайталау (Ctrl+Y)
+Insert after	Кейін кірістіру
+Height; with Fit To Mesh on it is laid on the surface again	Биіктік; «Мешке жабысу» қосулы болса, ол қайтадан бетке төселеді
+The outline keeps three vertices at least	Контурда кемінде үш төбе қалады
+The shape lies outside the map	Пішін картадан тыс жатыр
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Еркін пішін жасалды: төбелерін сүйреңіз, Ctrl+басу төбе қосады, Tab — дайын
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Жердегі немесе жолдағы төбелерді басыңыз; біріншісін қайта басу немесе Enter контурды тұйықтайды, оң жақ басу немесе Esc соңғысын алып тастайды
+A shape needs three vertices	Пішінге үш төбе керек
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Оның төбелерін жерде немесе жолда көлдің жағасы сияқты басып шығыңыз; біріншісін қайта басу немесе Enter контурды тұйықтайды. Содан кейін төбелерді жылжытуға, қосуға және өшіруге, ал текстураны бұруға, масштабтауға, жылжытуға және шағылыстыруға болады. «Мешке жабысу» қосулы болса, сүйреген кезде ол астындағы жолдар мен жерге иілістері мен еңкіштерін қоса жатады
+Done with the vertices (Tab)	Төбелермен аяқтау (Tab)
+Edit the vertices (Tab)	Төбелерді өңдеу (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Пішін төбелерін көріністе жылжыту, қосу және өшіру, оның ішінен тесіктер ою
+holes	тесік
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Пішін төбелерін босату: нысан мешін қазіргідей сақтайды және кез келген басқа нысан сияқты өңделеді (Tab, модификаторлар, UV). Осыдан кейін оны пішін ретінде өңдеу мүмкін болмайды
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Қосулы тұрғанда пішін астындағы нәрсеге жатады: жолдар мен сплайндарға (олардың биіктігіне, еңісіне және еңкіштігіне), нысандарға, әйтпесе жерге. Оны немесе оның төбелерін сүйрегенде ол қайта төселеді
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Төбелер арасындағы иілген немесе еңкіш бетке ілесу үшін қаншалықты ұсақ кесіледі: кішірек — дәлірек, бірақ үшбұрыш көбірек
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Төбені басу оны таңдайды, сүйреу жылжытады; Shift+басу қосады, екі рет басу бүкіл контурды немесе тесікті таңдайды, қырды басу — оның екі ұшын, жерде сүйреу — жақтаумен. Қырға Ctrl+басу сол жерге төбе қояды, пішін ішінде — бедер төбесін, сыртында — контур төбесін. Delete өшіреді, Tab немесе Esc — дайын
+Leave the vertex mode	Төбе режимінен шығу
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Контурдың немесе тесіктің әр таңдалған төбесінен кейін, келесісіне дейінгі жолдың жартысында төбе (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Таңдалған төбелерді өшіру; контурда үшеуі қалады, төбесі одан аз қалған тесік жойылады (Delete)
+Pick every vertex, or none if all are picked (A)	Барлық төбені таңдау, ал бәрі таңдалған болса, ешқайсысын (A)
+Outline and holes	Контур мен тесіктер
+Outline	Контур
+Hole	Тесік
+Pick its vertices	Оның төбелерін таңдау
+Fill the hole again	Тесікті қайта толтыру
+Relief vertices inside	Ішіндегі бедер төбелері
+Pick the vertices inside the shape	Пішін ішіндегі төбелерді таңдау
+Cut a hole…	Тесік ою…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Пішін ішінде тесіктің төбелерін басыңыз; біріншісін қайта басу немесе Enter оны тұйықтайды
+No vertex picked	Төбе таңдалмаған
+Vertex (world, m)	Төбе (әлем, м)
+Middle of the picked vertices (world, m)	Таңдалған төбелердің ортасы (әлем, м)
+Type a place to move the picked vertices there	Таңдалған төбелерді сол жерге жылжыту үшін орынды енгізіңіз

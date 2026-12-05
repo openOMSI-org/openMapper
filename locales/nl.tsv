@@ -3542,3 +3542,77 @@ Branch created; now on	Vertakking gemaakt; nu op
 Branch created:	Vertakking gemaakt:
 New branch from here	Nieuwe vertakking vanaf hier
 A new branch that starts from this version	Een nieuwe vertakking die bij deze versie begint
+Could not write the shape	De vorm kon niet worden geschreven
+Now a plain mesh: Tab edits it	Nu een gewone mesh: Tab bewerkt hem
+Custom shape	Eigen vorm
+Edit custom shape	Eigen vorm bewerken
+New custom shape	Nieuwe eigen vorm
+Back to moving the whole shape	Terug naar het verplaatsen van de hele vorm
+Undo the last change of the shape	De laatste wijziging van de vorm ongedaan maken
+Redo the change of the shape	De wijziging van de vorm opnieuw doen
+The name the object has in the catalogue	De naam van het object in de catalogus
+Turn into a plain mesh	Omzetten in een gewone mesh
+UV check (stripes)	UV-controle (strepen)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Kies een afbeelding of textuur om op de vorm te leggen (die wordt naast het object gekopieerd)
+No texture: red, green and blue stripes that show how a texture would run	Geen textuur: rode, groene en blauwe strepen laten zien hoe een textuur zou lopen
+Scale U, V (m)	Schaal U, V (m)
+Metres one repeat of the texture covers along U	Meters die één herhaling van de textuur langs U beslaat
+Scale U and V together, keeping their ratio	U en V samen schalen, met behoud van hun verhouding
+Metres one repeat of the texture covers along V	Meters die één herhaling van de textuur langs V beslaat
+Offset U, V	Verschuiving U, V
+Moves the texture along U (1 is one repeat)	Verschuift de textuur langs U (1 is één herhaling)
+Moves the texture along V (1 is one repeat)	Verschuift de textuur langs V (1 is één herhaling)
+Turns the texture on the shape	Draait de textuur op de vorm
+Turn the texture 90° to the left	De textuur 90° naar links draaien
+Turn the texture 90° to the right	De textuur 90° naar rechts draaien
+Mirror the texture along U	De textuur langs U spiegelen
+Mirror the texture along V	De textuur langs V spiegelen
+Fit once	Eén keer inpassen
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	De textuur zo schalen en verschuiven dat ze de vorm precies één keer bedekt (draaiing en spiegeling blijven behouden)
+The texture back to 2 m a repeat, unturned and unmirrored	De textuur terug naar 2 m per herhaling, niet gedraaid en niet gespiegeld
+Part of the road	Deel van de weg
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Een oppervlak zoals de plaat van een kruispunt ([surface]): bussen rijden erover, en het wordt boven de weg getekend waarop het ligt in plaats van ermee te flikkeren. Uit voor een staande vorm (een muur, een bord)
+Two-sided	Dubbelzijdig
+Seen from below as well (OMSI draws only the front of a face)	Ook van onderen zichtbaar (OMSI tekent alleen de voorkant van een vlak)
+Fit To Mesh	Aan mesh aanpassen
+Above it (m)	Erboven (m)
+How far above the surface it lies, so the two do not flicker through each other	Hoe ver hij boven het oppervlak ligt, zodat de twee niet door elkaar heen flikkeren
+Detail (m)	Detail (m)
+Lay it now	Nu neerleggen
+Lay the shape on what is under it again (after the road under it has changed)	De vorm opnieuw neerleggen op wat eronder ligt (nadat de weg eronder is veranderd)
+Done (Tab)	Gereed (Tab)
+Undo (Ctrl+Z)	Ongedaan maken (Ctrl+Z)
+Redo (Ctrl+Y)	Opnieuw (Ctrl+Y)
+Insert after	Erna invoegen
+Height; with Fit To Mesh on it is laid on the surface again	Hoogte; met "Aan mesh aanpassen" aan wordt hij weer op het oppervlak gelegd
+The outline keeps three vertices at least	De omtrek houdt minstens drie hoekpunten
+The shape lies outside the map	De vorm ligt buiten de kaart
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Eigen vorm gemaakt: sleep de hoekpunten, Ctrl+klik voegt er een toe, Tab als je klaar bent
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Klik de hoekpunten aan op de grond of de weg; opnieuw het eerste of Enter sluit de omtrek, een rechtsklik of Esc neemt het laatste terug
+A shape needs three vertices	Een vorm heeft drie hoekpunten nodig
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Klik de hoekpunten aan op de grond of de weg, als de oever van een meer; opnieuw het eerste of Enter sluit hem. Daarna kunnen de hoekpunten worden verplaatst, toegevoegd en verwijderd, en de textuur gedraaid, geschaald, verschoven en gespiegeld. Met "Aan mesh aanpassen" ligt hij tijdens het slepen op de wegen en de grond eronder, met bochten en zijwaartse helling
+Done with the vertices (Tab)	Klaar met de hoekpunten (Tab)
+Edit the vertices (Tab)	Hoekpunten bewerken (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Hoekpunten van de vorm in de weergave verplaatsen, toevoegen en verwijderen, er gaten in snijden
+holes	gaten
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	De hoekpunten van de vorm loslaten: het object houdt zijn mesh zoals die nu is en wordt bewerkt als elk ander (Tab, modifiers, UV). Als vorm kan het daarna niet meer worden bewerkt
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Zolang dit aan staat, ligt de vorm op wat eronder is: wegen en splines (hun hoogte, helling en zijwaartse helling), objecten, anders de grond. Hij wordt opnieuw neergelegd als je hem of zijn hoekpunten sleept
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Hoe fijn hij wordt verdeeld om een gebogen of hellend oppervlak tussen zijn hoekpunten te volgen: kleiner is nauwkeuriger, maar geeft meer driehoeken
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Klik op een hoekpunt om het te kiezen en sleep het; Shift+klik voegt toe, een dubbelklik kiest zijn hele omtrek of gat, een klik op een rand beide uiteinden, slepen over de grond een kader. Ctrl+klik op een rand zet daar een hoekpunt, binnen de vorm een hoekpunt voor reliëf, erbuiten een hoekpunt van de omtrek. Delete verwijdert, Tab of Esc: klaar
+Leave the vertex mode	Hoekpuntmodus verlaten
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Een hoekpunt na elk gekozen hoekpunt van de omtrek of een gat, halverwege naar het volgende (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	De gekozen hoekpunten verwijderen; de omtrek houdt er drie, een gat met minder verdwijnt (Delete)
+Pick every vertex, or none if all are picked (A)	Alle hoekpunten kiezen, of geen als alle gekozen zijn (A)
+Outline and holes	Omtrek en gaten
+Outline	Omtrek
+Hole	Gat
+Pick its vertices	Zijn hoekpunten kiezen
+Fill the hole again	Het gat weer vullen
+Relief vertices inside	Reliëfhoekpunten binnenin
+Pick the vertices inside the shape	De hoekpunten binnen de vorm kiezen
+Cut a hole…	Een gat snijden…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Klik de hoekpunten van het gat aan binnen de vorm; opnieuw het eerste of Enter sluit het
+No vertex picked	Geen hoekpunt gekozen
+Vertex (world, m)	Hoekpunt (wereld, m)
+Middle of the picked vertices (world, m)	Midden van de gekozen hoekpunten (wereld, m)
+Type a place to move the picked vertices there	Typ een plaats om de gekozen hoekpunten daarheen te verplaatsen

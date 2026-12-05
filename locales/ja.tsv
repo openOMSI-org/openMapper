@@ -3541,3 +3541,77 @@ Branch created; now on	ブランチを作成しました。現在:
 Branch created:	ブランチを作成しました:
 New branch from here	ここから新しいブランチ
 A new branch that starts from this version	このバージョンから始まる新しいブランチ
+Could not write the shape	シェイプを書き出せませんでした
+Now a plain mesh: Tab edits it	通常のメッシュになりました：Tabで編集
+Custom shape	カスタムシェイプ
+Edit custom shape	カスタムシェイプを編集
+New custom shape	新しいカスタムシェイプ
+Back to moving the whole shape	シェイプ全体の移動に戻る
+Undo the last change of the shape	シェイプの最後の変更を元に戻す
+Redo the change of the shape	シェイプの変更をやり直す
+The name the object has in the catalogue	カタログでのオブジェクトの名前
+Turn into a plain mesh	通常のメッシュに変換
+UV check (stripes)	UVチェック（縞模様）
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	シェイプに貼る画像またはテクスチャを選択（オブジェクトの横にコピーされます）
+No texture: red, green and blue stripes that show how a texture would run	テクスチャなし：赤・緑・青の縞模様で、テクスチャがどう貼られるかを示します
+Scale U, V (m)	拡大縮小 U, V（m）
+Metres one repeat of the texture covers along U	テクスチャ1回分がU方向に占めるメートル数
+Scale U and V together, keeping their ratio	比率を保ってUとVを一緒に拡大縮小
+Metres one repeat of the texture covers along V	テクスチャ1回分がV方向に占めるメートル数
+Offset U, V	オフセット U, V
+Moves the texture along U (1 is one repeat)	テクスチャをU方向にずらします（1で1回分）
+Moves the texture along V (1 is one repeat)	テクスチャをV方向にずらします（1で1回分）
+Turns the texture on the shape	シェイプ上でテクスチャを回転します
+Turn the texture 90° to the left	テクスチャを左に90°回転
+Turn the texture 90° to the right	テクスチャを右に90°回転
+Mirror the texture along U	テクスチャをU方向にミラー
+Mirror the texture along V	テクスチャをV方向にミラー
+Fit once	1回分に合わせる
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	テクスチャがシェイプをちょうど1回分で覆うように拡大縮小・移動します（回転とミラーは維持）
+The texture back to 2 m a repeat, unturned and unmirrored	テクスチャを1回分2 m、回転・ミラーなしに戻します
+Part of the road	道路の一部
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	交差点のプレートのような面（[surface]）：バスがその上を走り、下の道路とちらつかずにその上に描画されます。立っているシェイプ（壁、標識）ではオフにします
+Two-sided	両面
+Seen from below as well (OMSI draws only the front of a face)	下からも見えます（OMSIは面の表側しか描画しません）
+Fit To Mesh	メッシュに沿わせる
+Above it (m)	面からの高さ（m）
+How far above the surface it lies, so the two do not flicker through each other	面からどれだけ上に置くか。両者が互いに透けてちらつかないようにします
+Detail (m)	細かさ（m）
+Lay it now	今すぐ沿わせる
+Lay the shape on what is under it again (after the road under it has changed)	シェイプを下にあるものに改めて沿わせます（下の道路が変わった後に）
+Done (Tab)	完了（Tab）
+Undo (Ctrl+Z)	元に戻す（Ctrl+Z）
+Redo (Ctrl+Y)	やり直し（Ctrl+Y）
+Insert after	後ろに挿入
+Height; with Fit To Mesh on it is laid on the surface again	高さ。「メッシュに沿わせる」がオンなら再び面の上に置かれます
+The outline keeps three vertices at least	輪郭には少なくとも3つの頂点が残ります
+The shape lies outside the map	シェイプがマップの外にあります
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	カスタムシェイプを作成しました：頂点をドラッグ、Ctrl+クリックで頂点を追加、終わったらTab
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	地面または道路上で頂点をクリックします。最初の頂点をもう一度クリックするかEnterで輪郭を閉じ、右クリックまたはEscで最後の頂点を取り消します
+A shape needs three vertices	シェイプには3つの頂点が必要です
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	湖の岸をなぞるように、地面または道路上で頂点をクリックします。最初の頂点をもう一度クリックするかEnterで閉じます。その後は頂点を移動・追加・削除でき、テクスチャを回転・拡大縮小・移動・ミラーできます。「メッシュに沿わせる」がオンなら、ドラッグに合わせて下の道路や地面に沿って置かれます（カーブやカントも含む）
+Done with the vertices (Tab)	頂点の編集を終了（Tab）
+Edit the vertices (Tab)	頂点を編集（Tab）
+Move, add and delete the shape's vertices in the view, cut holes in it	ビューでシェイプの頂点を移動・追加・削除し、穴を開けます
+holes	穴
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	シェイプの頂点を手放します：オブジェクトは現在のメッシュをそのまま保ち、他のオブジェクトと同じように編集されます（Tab、モディファイアー、UV）。以後はシェイプとして編集できません
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	オンの間、シェイプは下にあるものの上に置かれます：道路とスプライン（その高さ、勾配、カント）、オブジェクト、それ以外は地面。シェイプやその頂点をドラッグすると置き直されます
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	頂点の間の曲がった面や傾いた面に沿うためにどれだけ細かく分割するか：小さいほど正確ですが三角形が増えます
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	頂点をクリックで選択、ドラッグで移動。Shift+クリックで追加、ダブルクリックでその輪郭または穴全体を選択、辺をクリックでその両端を選択、地面をドラッグで矩形選択。辺をCtrl+クリックするとそこに頂点を挿入、シェイプの内側では起伏の頂点、外側では輪郭の頂点を追加します。Deleteで削除、TabまたはEscで完了
+Leave the vertex mode	頂点モードを終了
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	輪郭または穴の選択した各頂点の後ろ、次の頂点との中間に頂点を追加（I）
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	選択した頂点を削除。輪郭には3つ残り、それより少なくなった穴は消えます（Delete）
+Pick every vertex, or none if all are picked (A)	すべての頂点を選択、すべて選択済みなら選択を解除（A）
+Outline and holes	輪郭と穴
+Outline	輪郭
+Hole	穴
+Pick its vertices	その頂点を選択
+Fill the hole again	穴を埋め戻す
+Relief vertices inside	内側の起伏の頂点
+Pick the vertices inside the shape	シェイプ内側の頂点を選択
+Cut a hole…	穴を開ける…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	シェイプの内側で穴の頂点をクリックします。最初の頂点をもう一度クリックするかEnterで閉じます
+No vertex picked	頂点が選択されていません
+Vertex (world, m)	頂点（ワールド、m）
+Middle of the picked vertices (world, m)	選択した頂点の中心（ワールド、m）
+Type a place to move the picked vertices there	座標を入力すると、選択した頂点をそこへ移動します
