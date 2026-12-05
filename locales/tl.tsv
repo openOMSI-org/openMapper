@@ -4435,3 +4435,34 @@ stop line at	stop line sa
 moved by	inilipat ng
 Show the whole junction (F)	Ipakita ang buong junction (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Mag-drag (o right drag): ikot ng view, middle drag: pan, wheel: zoom
+Span wire	Span wire
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Isang .sco sa kabila ng kalsada: ang pinagmulan nito ay nasa gitna ng kalsada, ang y ay kasama ng kalsada; inilalagay kapalit ng mga poste, isa para sa lahat ng wire sa ibabaw ng kalsada
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Walang wire spline: walang bahagi ng wire na ipinapakita sa mapa (tumatakbo pa rin ang openOMSI sa trolley.txt)
+No mast and no span wire: nothing holds the wire	Walang poste at walang span wire: walang humahawak sa wire
+No frog: nothing is hung where the wire branches	Walang frog: walang nakasabit kung saan sumasanga ang wire
+No insulator: nothing is hung where two sections meet	Walang insulator: walang nakasabit kung saan nagtatagpo ang dalawang section
+No crossing piece: nothing is hung where two wires cross	Walang crossing piece: walang nakasabit kung saan nagkrus ang dalawang wire
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Ang wire sa mapa ay ipinapakita ng sarili mong mga model (ginawa sa Blender o saanman, inilagay sa content folder). Pumili ng file para sa bawat bahagi; ang bahaging iniwang walang laman ay hindi inilalagay.
+The set's files	Mga file ng kit
+Not in the set yet	Wala pa sa kit
+Parts left empty are simply not put on the map	Ang mga bahaging iniwang walang laman ay hindi lang inilalagay sa mapa
+Where supports stand	Kung saan nakatayo ang mga suporta
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Paano nakatayo ang poste mo: gaano kalayo sa wire nito ito nakahawak, at saang direksyon umaabot ang braso ng model nito
+A span wire stands in the road's middle: masts are not put	Nakatayo ang span wire sa gitna ng kalsada: hindi inilalagay ang mga poste
+none: not put	wala: hindi inilalagay
+chosen	napili
+not there	wala roon
+choose…	pumili…
+Leave this part out of the set	Alisin ang bahaging ito sa kit
+search the catalogue	maghanap sa catalogue
+The content's spline types: type part of a name or a folder	Mga uri ng spline ng content: mag-type ng bahagi ng pangalan o folder
+The content's objects: type part of a name or a folder	Mga object ng content: mag-type ng bahagi ng pangalan o folder
+Close the catalogue	Isara ang catalogue
+The catalogue is still being read…	Binabasa pa ang catalogue…
+Reading the models… the grey posts stand where they will be	Binabasa ang mga model… nakatayo ang mga kulay-abong poste kung saan sila ilalagay
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	I-save, saka ilatag muli sa mapa ang lahat ng inilatag ng kit na ito gamit ang mga file nito ngayon (ang wire spline, mga suporta at mga piraso), sa isang undo step
+no wire spline	walang wire spline
+the wire spline is no pair of wires	ang wire spline ay hindi pares ng wire
+masts	mga poste
+span wires	mga span wire
+nothing holds it	walang humahawak dito

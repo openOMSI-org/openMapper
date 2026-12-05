@@ -4435,3 +4435,34 @@ stop line at	เส้นหยุดที่
 moved by	ย้ายไป
 Show the whole junction (F)	แสดงทางแยกทั้งหมด (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	ลาก (หรือลากด้วยปุ่มขวา): หมุนมุมมอง, ลากปุ่มกลาง: เลื่อน, ลูกกลิ้ง: ซูม
+Span wire	สายขึงขวางถนน
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	.sco ที่พาดข้ามถนน: จุดกำเนิดอยู่กลางถนน แกน y ไปตามถนน; วางแทนเสา หนึ่งชิ้นสำหรับสายทั้งหมดเหนือถนน
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	ไม่มีสไปลน์สายไฟ: ตัวสายไฟไม่แสดงบนแผนที่ (openOMSI ยังวิ่งตาม trolley.txt)
+No mast and no span wire: nothing holds the wire	ไม่มีทั้งเสาและสายขึงขวางถนน: ไม่มีอะไรรองรับสายไฟ
+No frog: nothing is hung where the wire branches	ไม่มีจุดแยกสาย: ตรงที่สายไฟแยกไม่มีอะไรแขวนอยู่
+No insulator: nothing is hung where two sections meet	ไม่มีฉนวน: ตรงรอยต่อของสองเซกชันไม่มีอะไรแขวนอยู่
+No crossing piece: nothing is hung where two wires cross	ไม่มีชิ้นส่วนไขว้: ตรงที่สายไฟตัดกันไม่มีอะไรแขวนอยู่
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	สายไฟบนแผนที่แสดงด้วยโมเดลของคุณเอง (สร้างใน Blender หรือที่ใดก็ได้ แล้ววางในโฟลเดอร์เนื้อหา) เลือกไฟล์สำหรับแต่ละส่วน ส่วนที่เว้นว่างจะไม่ถูกวาง
+The set's files	ไฟล์ของชุด
+Not in the set yet	ยังไม่อยู่ในชุด
+Parts left empty are simply not put on the map	ส่วนที่เว้นว่างจะไม่ถูกวางบนแผนที่เท่านั้น
+Where supports stand	ตำแหน่งที่ตั้งของตัวรองรับ
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	เสาของคุณตั้งอย่างไร: อยู่ห่างจากสายไฟของมันแค่ไหน และแขนของโมเดลยื่นไปทางไหน
+A span wire stands in the road's middle: masts are not put	สายขึงขวางถนนอยู่กลางถนน: จะไม่วางเสา
+none: not put	ไม่มี: ไม่วาง
+chosen	เลือกแล้ว
+not there	ไม่พบ
+choose…	เลือก…
+Leave this part out of the set	เอาส่วนนี้ออกจากชุด
+search the catalogue	ค้นหาในแค็ตตาล็อก
+The content's spline types: type part of a name or a folder	ชนิดสไปลน์ของเนื้อหา: พิมพ์บางส่วนของชื่อหรือโฟลเดอร์
+The content's objects: type part of a name or a folder	วัตถุของเนื้อหา: พิมพ์บางส่วนของชื่อหรือโฟลเดอร์
+Close the catalogue	ปิดแค็ตตาล็อก
+The catalogue is still being read…	กำลังอ่านแค็ตตาล็อกอยู่…
+Reading the models… the grey posts stand where they will be	กำลังอ่านโมเดล… เสาสีเทาตั้งอยู่ตรงที่มันจะอยู่
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	บันทึก แล้ววางทุกอย่างที่ชุดนี้เคยวางบนแผนที่ใหม่ด้วยไฟล์ปัจจุบัน (สไปลน์สายไฟ ตัวรองรับ และชิ้นส่วน) ในขั้นตอนเลิกทำเดียว
+no wire spline	ไม่มีสไปลน์สายไฟ
+the wire spline is no pair of wires	สไปลน์สายไฟไม่ใช่สายคู่
+masts	เสา
+span wires	สายขึงขวางถนน
+nothing holds it	ไม่มีอะไรรองรับ

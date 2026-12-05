@@ -4435,3 +4435,34 @@ stop line at	停止線位置
 moved by	移動量
 Show the whole junction (F)	交差点全体を表示 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	ドラッグ（または右ドラッグ）：視点を回転、中ボタンドラッグ：移動、ホイール：ズーム
+Span wire	横断吊り線
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	道路を横切る .sco：原点は道路の中央、y は道路に沿う方向。支柱の代わりに置き、道路上のすべての架線に対して1つ
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	架線スプラインなし：架線自体はマップに表示されません（openOMSI は引き続き trolley.txt で走行します）
+No mast and no span wire: nothing holds the wire	支柱も横断吊り線もなし：架線を支えるものがありません
+No frog: nothing is hung where the wire branches	分岐金具なし：架線が分岐する場所に何も吊られません
+No insulator: nothing is hung where two sections meet	絶縁器なし：2つのセクションの継ぎ目に何も吊られません
+No crossing piece: nothing is hung where two wires cross	クロッシング金具なし：架線が交差する場所に何も吊られません
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	マップ上の架線は、独自のモデル（Blender などで作成してコンテンツフォルダに置いたもの）で表示されます。各部品のファイルを選んでください。空のままの部品は置かれません。
+The set's files	キットのファイル
+Not in the set yet	キットにまだありません
+Parts left empty are simply not put on the map	空の部品はマップに置かれないだけです
+Where supports stand	支持物の立つ場所
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	支柱の立ち方：架線からどれだけ離れて支えるか、モデルのアームがどちらへ伸びるか
+A span wire stands in the road's middle: masts are not put	横断吊り線は道路の中央に立ちます：支柱は置かれません
+none: not put	なし：置かない
+chosen	選択済み
+not there	見つかりません
+choose…	選択…
+Leave this part out of the set	この部品をキットから外す
+search the catalogue	カタログを検索
+The content's spline types: type part of a name or a folder	コンテンツのスプラインタイプ：名前またはフォルダの一部を入力
+The content's objects: type part of a name or a folder	コンテンツのオブジェクト：名前またはフォルダの一部を入力
+Close the catalogue	カタログを閉じる
+The catalogue is still being read…	カタログを読み込み中…
+Reading the models… the grey posts stand where they will be	モデルを読み込み中… 灰色の柱は実際に立つ位置にあります
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	保存してから、このキットで敷設したものをすべて、現在のファイル（架線スプライン、支持物、部品）で敷き直します（元に戻すは1回分）
+no wire spline	架線スプラインなし
+the wire spline is no pair of wires	架線スプラインが2本の架線ではありません
+masts	支柱
+span wires	横断吊り線
+nothing holds it	支えるものがありません

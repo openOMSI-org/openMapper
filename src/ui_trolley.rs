@@ -17,8 +17,8 @@ use crate::icons::{self, Icon};
 use crate::theme::pal;
 use crate::trolley::{self, Initial, Lay, Mode, Section};
 use crate::trolley_kit::{KitDef, KitRef, Scope};
-use crate::trolley_preview::{Scene, Thumbs};
-use crate::trolley_style::{Style, Suspension};
+use crate::trolley_preview::{Models, Scene, Thumbs};
+use crate::trolley_style::Suspension;
 use crate::ui::{check, prop_row, Action};
 use crate::ui_trolley_set::{Done, SetEditor};
 
@@ -72,9 +72,11 @@ pub struct TrolleyWindow {
     edit: Option<SetEditor>,
     /// A set to open in its window once the map is there (OPENMAPPER_SETTINGS=kit:<id>).
     pending_kit: Option<String>,
-    /// The chosen set's pictures, and how it looks (its wire spline read once).
+    /// The chosen set's models, and its pictures.
+    models: Models,
     thumbs: Thumbs,
-    look: Option<(Option<String>, Style, Option<f64>)>,
+    /// The set the map's wire is laid with was taken as the one to lay with.
+    took_wire_kit: bool,
     /// What the ghost in the view was made for (made again when that changes).
     ghost_for: String,
     /// The object or spline selected last: a piece laid for a span picks the span.
@@ -94,33 +96,20 @@ fn way_name(w: &str) -> &'static str {
     }
 }
 
-/// The style a set is seen with, and the wire's height it fixes (None: the set fixes none).
-fn look_of(k: Option<&KitDef>, roots: Option<&crate::install::Roots>) -> (Style, Option<f64>) {
-    match (k, roots) {
-        (Some(k), _) if k.style.is_some() => {
-            let st = k.style.clone().unwrap();
-            let h = st.height;
-            (st, Some(h))
-        }
-        (Some(k), Some(r)) => (crate::ui_trolley_set::own_style(k, r), k.profile(r).map(|p| p.2)),
-        _ => (Style { suspension: Suspension::Wires, frog: false, section: false, crossing: false, ..Style::default() }, None),
-    }
-}
-
 impl TrolleyWindow {
     /// Open the window, and a set's window on the set `id` (`map:<name>`, `shared:<name>`;
     /// `new`: a new set).
     pub fn edit_kit(&mut self, id: &str) {
         self.open = true;
         if id == "new" {
-            self.edit = Some(SetEditor::made(tr("My wire", "Мой провод")));
+            self.edit = Some(SetEditor::fresh(tr("My wire", "Мой провод")));
             return;
         }
         self.kit = Some(id.to_string());
         self.pending_kit = Some(id.to_string());
     }
 
-    pub fn window(&mut self, ctx: &egui::Context, ed: &mut Editor, roots: Option<&crate::install::Roots>, mut assets: Option<&mut crate::assets::Assets>, actions: &mut Vec<Action>) {
+    pub fn window(&mut self, ctx: &egui::Context, ed: &mut Editor, lib: &crate::library::Library, roots: Option<&crate::install::Roots>, mut assets: Option<&mut crate::assets::Assets>, actions: &mut Vec<Action>) {
         ed.wire.show = self.open;
         if !self.open {
             ed.wire.picking = false;
@@ -137,30 +126,24 @@ impl TrolleyWindow {
                 self.edit = Some(SetEditor::new(Some(r.clone()), r.scope, k));
             }
         }
-        let kits = self.kits.get_or_insert_with(|| roots.map(|r| crate::trolley_kit::list(r, &doc.dir)).unwrap_or_default()).clone();
+        self.kits.get_or_insert_with(|| roots.map(|r| crate::trolley_kit::list(r, &doc.dir)).unwrap_or_default());
         // (a set the map's wire is laid with is the one new wire gets, unless another is chosen)
-        if self.kit.is_none() && self.look.is_none() {
+        if !std::mem::replace(&mut self.took_wire_kit, true) && self.kit.is_none() {
             self.kit = doc.traffic.trolley.as_ref().and_then(|w| w.kit.clone());
         }
-        let kit_def = self.kit.as_ref().and_then(|i| kits.iter().find(|k| &k.0.id() == i)).map(|k| k.1.clone());
-        if self.look.as_ref().is_none_or(|l| l.0 != self.kit) {
-            let (st, h) = look_of(kit_def.as_ref(), roots);
-            self.look = Some((self.kit.clone(), st, h));
-        }
         let lay = self.lay.get_or_insert_with(|| Lay { left_hand: doc.global.left_hand_traffic, ..Default::default() });
-        if let Some(h) = self.look.as_ref().and_then(|l| l.2) {
-            lay.height = h;
-        }
         let before = doc.traffic.trolley.clone();
         let mut wire = before.clone().unwrap_or_default();
         let mut exists = before.is_some();
         let mut lay_req: Option<Lay2> = None;
-        // OPENMAPPER_TROLLEY=start[,set:<template>][,roads][,click][,close]: a wire started, a new
-        // wire set of that template saved and chosen, laid over every road, roads clicked in the
-        // view, the window closed after (checks without a person at the screen; done once the
-        // map has roads)
+        // OPENMAPPER_TROLLEY=start[,wire:<sli>][,mast:<sco>]...[,roads][,click][,edit][,close]: a
+        // wire started, a set of those files saved and chosen (its window open), laid over every
+        // road, roads clicked in the view, the window closed after (checks without a person at
+        // the screen; done once the map has roads)
         if !self.env_done && doc.tiles.values().any(|t| !t.tile.splines.is_empty()) {
             self.env_done = true;
+            let mut check_set = KitDef::default();
+            let mut open_set = false;
             for w in std::env::var("OPENMAPPER_TROLLEY").unwrap_or_default().split(',') {
                 match w.trim() {
                     "start" if !exists => {
@@ -170,38 +153,43 @@ impl TrolleyWindow {
                     "roads" => lay_req = Some(Lay2::Roads(doc.tiles.iter().flat_map(|(k, t)| t.tile.splines.iter().filter(|s| !s.deleted).map(move |s| Sel::Spline(*k, s.id))).collect())),
                     // (the window closed after: the map as the game shows it)
                     "close" => self.close_after = true,
+                    // (the set's window open on it)
+                    "edit" => open_set = true,
                     "click" => {
                         ed.wire.on_click_roads = true;
                         ed.wire.picking = true;
                     }
-                    w if w.starts_with("set:") => {
-                        let n: usize = w[4..].parse().unwrap_or(0);
-                        let mut presets = crate::trolley_style::presets();
-                        let st = presets.swap_remove(n.min(presets.len() - 1)).2;
-                        let def = KitDef { name: "Check set".into(), style: Some(st), ..KitDef::default() };
-                        let r = KitRef { scope: Scope::Map, stem: "Check_set".into() };
-                        if let Some(roots) = roots {
-                            match crate::trolley_kit::save(roots, &doc.dir, &r, &def) {
-                                Ok(k) => {
-                                    self.kit = Some(r.id());
-                                    self.kits = Some(vec![(r, k.clone())]);
-                                    let (st, h) = look_of(Some(&k), Some(roots));
-                                    self.look = Some((self.kit.clone(), st, h));
-                                    if let Some(h) = h {
-                                        lay.height = h;
-                                    }
-                                }
-                                Err(e) => log::warn!("trolley check set: {e}"),
-                            }
+                    // (`wire:<sli>`, `mast:<sco>`, `span:<sco>`...: a set of those files saved and chosen)
+                    w => {
+                        if let Some(role) = w.split_once(':').and_then(|(k, _)| crate::trolley_kit::Role::ALL.into_iter().find(|r| format!("{r:?}").eq_ignore_ascii_case(k))) {
+                            *check_set.file_mut(role) = w.split_once(':').unwrap().1.to_string();
                         }
                     }
-                    _ => {}
+                }
+            }
+            if let (Some(roots), true) = (roots, check_set != KitDef::default()) {
+                let r = KitRef { scope: Scope::Map, stem: "Check_set".into() };
+                check_set.name = "Check set".into();
+                match crate::trolley_kit::save(roots, &doc.dir, &r, &check_set) {
+                    Ok(k) => {
+                        self.kit = Some(r.id());
+                        if open_set {
+                            self.edit = Some(SetEditor::new(Some(r.clone()), Scope::Map, k.clone()));
+                        }
+                        self.kits = Some(vec![(r, k)]);
+                    }
+                    Err(e) => log::warn!("trolley check set: {e}"),
                 }
             }
         }
         let kits = self.kits.clone().unwrap_or_default();
         let kit_def = self.kit.as_ref().and_then(|i| kits.iter().find(|k| &k.0.id() == i)).map(|k| k.1.clone());
-        let (style, fixed_height) = self.look.as_ref().map(|l| (l.1.clone(), l.2)).unwrap();
+        // (the set's own models, read as they come; none chosen: the game's wire alone)
+        let parts = self.models.get(&kit_def.clone().unwrap_or_default(), roots, assets.as_deref_mut()).clone();
+        let fixed_height = parts.profile.map(|p| p.2);
+        if let Some(h) = fixed_height {
+            lay.height = h;
+        }
         // a click in the view: lays over the road clicked, adds a point to the span being
         // drawn (on a span's end if it is near one), or picks a switch (at a frog) or a span
         let lift = |c: DVec3| end_or(&wire, c, lay.height);
@@ -309,7 +297,7 @@ impl TrolleyWindow {
                     egui::Frame::group(ui.style()).inner_margin(6.0).show(ui, |ui| {
                         ui.set_width(ui.available_width());
                         ui.horizontal(|ui| {
-                            self.thumbs.picture(ui, &style, Scene::Straight, Vec2::new(120.0, 76.0), false).on_hover_text(tr("The chosen set on a straight street, as it will be laid", "Выбранный комплект на прямой улице, как он будет проложен"));
+                            self.thumbs.picture(ui, &parts, Scene::Straight, Vec2::new(120.0, 76.0), false).on_hover_text(tr("The chosen set on a straight street, as it will be laid", "Выбранный комплект на прямой улице, как он будет проложен"));
                             ui.vertical(|ui| {
                                 let name = |id: &Option<String>| match id.as_ref().and_then(|i| kits.iter().find(|k| &k.0.id() == i)) {
                                     Some((r, k)) => format!("{}{}", k.name, if r.scope == Scope::Shared { tr(" (every map)", " (все карты)") } else { "" }),
@@ -325,10 +313,7 @@ impl TrolleyWindow {
                                 .on_hover_text(tr("The wire set new wire is laid with", "Комплект, которым прокладывается новый провод"));
                                 match &kit_def {
                                     Some(k) => {
-                                        ui.label(RichText::new(style.summary()).small());
-                                        if k.style.is_none() {
-                                            ui.label(RichText::new(tr("Your own models", "Ваши модели")).small().color(pal().text_dim));
-                                        }
+                                        ui.label(RichText::new(crate::ui_trolley_set::summary(k, parts.profile)).small());
                                     }
                                     None => {
                                         ui.label(RichText::new(tr("Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.", "Провод на карте ничем не показан. Сделайте комплект: openMapper сам сделает провод, опоры и стрелки для OMSI 2 и openOMSI.")).small().color(pal().text_dim));
@@ -348,9 +333,9 @@ impl TrolleyWindow {
                         if let Some(k) = &kit_def {
                             ui.horizontal(|ui| {
                                 let mut wires = !self.no_wires;
-                                ui.add_enabled_ui(!k.wire.trim().is_empty() || k.style.is_some(), |ui| check(ui, &mut wires, tr("its wire splines", "его сплайны провода")).on_hover_text(tr("Lay the set's wire spline along the new wire (OMSI 2 draws it)", "Класть сплайн провода комплекта вдоль нового провода (его рисует OMSI 2)")));
+                                ui.add_enabled_ui(!k.wire.trim().is_empty(), |ui| check(ui, &mut wires, tr("its wire splines", "его сплайны провода")).on_hover_text(tr("Lay the set's wire spline along the new wire (OMSI 2 draws it)", "Класть сплайн провода комплекта вдоль нового провода (его рисует OMSI 2)")));
                                 self.no_wires = !wires;
-                                let holds = style.suspension != Suspension::Wires;
+                                let holds = parts.style.suspension != Suspension::Wires;
                                 let mut masts = !self.no_masts && holds;
                                 ui.add_enabled_ui(holds, |ui| check(ui, &mut masts, tr("its supports", "его опоры")).on_hover_text(tr("Put the set's masts or span wires along roads", "Ставить опоры или поперечины комплекта вдоль дорог"))).response.on_disabled_hover_text(tr("The set has no supports", "В комплекте нет опор"));
                                 if holds {
@@ -373,7 +358,7 @@ impl TrolleyWindow {
                         ] {
                             ui.vertical(|ui| {
                                 ui.set_width(104.0);
-                                let r = self.thumbs.picture(ui, &style, scene, Vec2::new(104.0, 66.0), self.how == h).on_hover_text(tip);
+                                let r = self.thumbs.picture(ui, &parts, scene, Vec2::new(104.0, 66.0), self.how == h).on_hover_text(tip);
                                 let l = ui.selectable_label(self.how == h, name).on_hover_text(tip);
                                 if (r.clicked() || l.clicked()) && self.how != h {
                                     self.how = h;
@@ -650,7 +635,7 @@ impl TrolleyWindow {
             ed.wire.drawing = None;
         }
         if new_set {
-            self.edit = Some(SetEditor::made(tr("My wire", "Мой провод")));
+            self.edit = Some(SetEditor::fresh(tr("My wire", "Мой провод")));
         }
         if let Some((r, k)) = edit_set {
             self.edit = Some(SetEditor::new(Some(r.clone()), r.scope, k));
@@ -670,7 +655,7 @@ impl TrolleyWindow {
                 }
                 *lanes = Some(trolley::object_lanes(doc, a, *o));
             }
-            self.ghost(ed, a, kit_def.as_ref(), &roads, lay);
+            self.ghost(ed, a, kit_def.as_ref(), parts.style.spacing, &roads, lay);
             let doc = ed.doc.as_ref().unwrap();
             if let Some(req) = lay_req {
                 let new = match req {
@@ -705,7 +690,7 @@ impl TrolleyWindow {
             crate::trolley_kit::apply(ed, roots, after, added, u);
         }
         if let Some(roots) = roots {
-            self.set_window(ctx, ed, roots, actions);
+            self.set_window(ctx, ed, roots, lib, assets);
         }
         if std::mem::take(&mut self.close_after) {
             self.open = false;
@@ -715,7 +700,7 @@ impl TrolleyWindow {
     /// What a click (or the button) would lay, shown in the view before it is laid: over the
     /// road under the cursor while roads are clicked, else over the roads selected or the
     /// lanes ticked.
-    fn ghost(&mut self, ed: &mut Editor, a: &mut crate::assets::Assets, kit: Option<&KitDef>, roads: &[Sel], lay: Lay) {
+    fn ghost(&mut self, ed: &mut Editor, a: &mut crate::assets::Assets, kit: Option<&KitDef>, spacing: f64, roads: &[Sel], lay: Lay) {
         let Some(doc) = ed.doc.as_ref() else { return };
         let target: Vec<Sel> = match self.how {
             // (only while laying is what is shown)
@@ -740,7 +725,6 @@ impl TrolleyWindow {
             How::Lanes if self.tab == Tab::Lay => self.lanes.as_ref().and_then(|l| l.1.as_ref()).map(|l| trolley::over_lanes(l, &self.chosen, lay)).unwrap_or_default(),
             How::Lanes | How::Hand => Vec::new(),
         };
-        let spacing = kit.and_then(|k| k.style.as_ref().map(|s| s.spacing)).unwrap_or(0.6);
         ed.wire.ghost = spans.iter().map(|s| (s.0.points.clone(), spacing)).collect();
         ed.wire.ghost_supports = match kit {
             Some(k) if !self.no_masts => crate::trolley_kit::ghost_supports(doc, k, &spans),
@@ -750,7 +734,7 @@ impl TrolleyWindow {
     }
 
     /// The window of the wire set being made or changed, and what it asks for.
-    fn set_window(&mut self, ctx: &egui::Context, ed: &mut Editor, roots: &crate::install::Roots, actions: &mut Vec<Action>) {
+    fn set_window(&mut self, ctx: &egui::Context, ed: &mut Editor, roots: &crate::install::Roots, lib: &crate::library::Library, assets: Option<&mut crate::assets::Assets>) {
         let Some(map_dir) = ed.doc.as_ref().map(|d| d.dir.clone()) else { return };
         let selected: Option<(String, bool)> = match ed.selected {
             Some(Sel::Object(k, id)) => ed.doc.as_ref().and_then(|d| crate::selection::any_object(d, k, id)).map(|o| (o.file.clone(), false)),
@@ -761,7 +745,7 @@ impl TrolleyWindow {
         let Some(e) = self.edit.as_mut() else { return };
         let uses = e.r.as_ref().is_some_and(|r| wire_kit.as_deref() == Some(r.id().as_str()));
         let mut message: Option<String> = None;
-        let (done, open) = e.window(ctx, roots, selected, uses, &mut message);
+        let (done, open) = e.window(ctx, roots, lib, assets, selected, uses, &mut message);
         match done {
             Some(Done::Save) | Some(Done::Renew) => {
                 let r = match &e.r {
@@ -791,12 +775,7 @@ impl TrolleyWindow {
                                 let n = crate::trolley_kit::renew(ed, roots, &e.saved, &saved);
                                 ed.toast(format!("{} {n}", tr("Spans laid again:", "Пролётов переложено:")));
                             }
-                            // (its files were made anew: the map reads them again)
-                            if saved.style.is_some() {
-                                actions.push(Action::ReloadContent(format!("{} {}", tr("Wire set saved:", "Комплект сохранён:"), saved.name)));
-                            } else {
-                                ed.toast(format!("{} {}", tr("Wire set saved:", "Комплект сохранён:"), saved.name));
-                            }
+                            ed.toast(format!("{} {}", tr("Wire set saved:", "Комплект сохранён:"), saved.name));
                             e.def = saved.clone();
                             e.saved = saved;
                             e.r = Some(r.clone());
@@ -805,7 +784,6 @@ impl TrolleyWindow {
                             }
                             self.kit = Some(r.id());
                             self.kits = None;
-                            self.look = None;
                             self.ghost_for.clear();
                         }
                         Err(x) => message = Some(x.to_string()),
@@ -950,7 +928,7 @@ mod tests {
         let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(1400.0, 900.0))), time: Some(time), ..Default::default() };
         let _ = ctx.run_ui(input, |ui| {
             let ctx = ui.ctx().clone();
-            w.window(&ctx, ed, Some(roots), Some(&mut *a), &mut actions);
+            w.window(&ctx, ed, &crate::library::Library::default(), Some(roots), Some(&mut *a), &mut actions);
         });
     }
 
@@ -970,7 +948,7 @@ mod tests {
         t.splines.push(MapSpline { file: "Splines\\street.sli".into(), id: 502, prev_id: 501, pos: [80.0, 150.0, 0.0], heading: 90.0, length: 60.0, ..Default::default() });
         doc.traffic.trolley = Some(trolley::or_new(None));
         let r = KitRef { scope: Scope::Map, stem: "Ui_click_set".into() };
-        crate::trolley_kit::save(&roots, &doc.dir, &r, &KitDef { name: "Ui click set".into(), style: Some(Style::default()), ..KitDef::default() }).unwrap();
+        crate::trolley_kit::save(&roots, &doc.dir, &r, &KitDef { name: "Ui click set".into(), wire: "Splines\\Net\\wire.sli".into(), span: "Sceneryobjects\\Net\\span.sco".into(), ..KitDef::default() }).unwrap();
         ed.doc = Some(doc);
         let mut w = TrolleyWindow { open: true, kit: Some(r.id()), ..Default::default() };
         ed.wire.on_click_roads = true;

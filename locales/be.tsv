@@ -4435,3 +4435,34 @@ stop line at	стоп-лінія на
 moved by	зрушана на
 Show the whole junction (F)	Паказаць усё скрыжаванне (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Цягнуць (або правай кнопкай): круціць выгляд, сярэдняй: зрух, колца: маштаб
+Span wire	Папярочына
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	.sco упоперак дарогі: пачатак каардынат пасярэдзіне дарогі, y уздоўж яе; ставіцца замест мачт, адна на ўсе правады над дарогай
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Няма сплайна провада: сам провад на карце не відаць (openOMSI усё роўна ездзіць па trolley.txt)
+No mast and no span wire: nothing holds the wire	Няма ні мачты, ні папярочыны: провад нічым не трымаецца
+No frog: nothing is hung where the wire branches	Няма развілкі: там, дзе провад разгаліноўваецца, нічога не вісіць
+No insulator: nothing is hung where two sections meet	Няма ізалятара: на стыку секцый нічога не вісіць
+No crossing piece: nothing is hung where two wires cross	Няма крыжавіны: там, дзе правады перасякаюцца, нічога не вісіць
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Провад на карце паказваюць вашы мадэлі (зробленыя ў Blender або дзе заўгодна і пакладзеныя ў папку кантэнту). Абярыце файл для кожнай часткі; пустая частка не ставіцца.
+The set's files	Файлы камплекта
+Not in the set yet	Пакуль няма ў камплекце
+Parts left empty are simply not put on the map	Пустыя часткі проста не ставяцца на карту
+Where supports stand	Дзе стаяць апоры
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Як стаіць ваша мачта: як далёка ад свайго провада яна трымаецца і куды накіраваны кранштэйн яе мадэлі
+A span wire stands in the road's middle: masts are not put	Папярочына стаіць пасярэдзіне дарогі: мачты не ставяцца
+none: not put	няма: не ставіцца
+chosen	абрана
+not there	не знойдзена
+choose…	абраць…
+Leave this part out of the set	Прыбраць гэтую частку з камплекта
+search the catalogue	пошук у каталогу
+The content's spline types: type part of a name or a folder	Тыпы сплайнаў кантэнту: уведзіце частку назвы або папкі
+The content's objects: type part of a name or a folder	Аб'екты кантэнту: уведзіце частку назвы або папкі
+Close the catalogue	Закрыць каталог
+The catalogue is still being read…	Каталог яшчэ чытаецца…
+Reading the models… the grey posts stand where they will be	Мадэлі чытаюцца… шэрыя слупы стаяць там, дзе яны будуць
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Захаваць, потым перакласці на карце ўсё, што пракладзена гэтым камплектам, з яго цяперашнімі файламі (сплайн провада, апоры, вузлы), адным крокам адмены
+no wire spline	няма сплайна провада
+the wire spline is no pair of wires	сплайн провада: не пара правадоў
+masts	мачты
+span wires	папярочыны
+nothing holds it	нічым не трымаецца

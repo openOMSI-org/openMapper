@@ -4435,3 +4435,34 @@ stop line at	stopplinje vid
 moved by	flyttad med
 Show the whole junction (F)	Visa hela korsningen (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Dra (eller högerdra): vrid vyn, mittendrag: panorera, hjul: zooma
+Span wire	Tvärlina
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	En .sco tvärs över vägen: origo mitt på vägen, y längs vägen; sätts i stället för stolpar, en för alla ledningar över vägen
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Ingen ledningsspline: inget av ledningen visas på kartan (openOMSI kör ändå efter trolley.txt)
+No mast and no span wire: nothing holds the wire	Varken stolpe eller tvärlina: ingenting håller ledningen
+No frog: nothing is hung where the wire branches	Ingen luftväxel: ingenting hänger där ledningen grenar sig
+No insulator: nothing is hung where two sections meet	Ingen isolator: ingenting hänger där två sektioner möts
+No crossing piece: nothing is hung where two wires cross	Ingen korsningsdel: ingenting hänger där två ledningar korsar varandra
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Dina egna modeller (gjorda i Blender eller var som helst och lagda i innehållsmappen) visar ledningen på kartan. Välj en fil för varje del; en del som lämnas tom sätts inte.
+The set's files	Satsens filer
+Not in the set yet	Inte med i satsen än
+Parts left empty are simply not put on the map	Tomma delar sätts helt enkelt inte på kartan
+Where supports stand	Där stöden står
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Hur din stolpe står: hur långt från sin ledning den håller den och åt vilket håll armen på dess modell pekar
+A span wire stands in the road's middle: masts are not put	En tvärlina står mitt på vägen: stolpar sätts inte
+none: not put	ingen: sätts inte
+chosen	vald
+not there	hittades inte
+choose…	välj…
+Leave this part out of the set	Ta bort den här delen ur satsen
+search the catalogue	sök i katalogen
+The content's spline types: type part of a name or a folder	Innehållets splinetyper: skriv en del av ett namn eller en mapp
+The content's objects: type part of a name or a folder	Innehållets objekt: skriv en del av ett namn eller en mapp
+Close the catalogue	Stäng katalogen
+The catalogue is still being read…	Katalogen läses fortfarande…
+Reading the models… the grey posts stand where they will be	Modellerna läses… de grå stolparna står där de kommer att stå
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Spara och lägg sedan om allt som den här satsen har lagt på kartan med dess nuvarande filer (ledningsspline, stöd och delar), i ett enda ångra-steg
+no wire spline	ingen ledningsspline
+the wire spline is no pair of wires	ledningssplinen är inget trådpar
+masts	stolpar
+span wires	tvärlinor
+nothing holds it	ingenting håller den

@@ -4435,3 +4435,34 @@ stop line at	garisan henti pada
 moved by	dialih sebanyak
 Show the whole junction (F)	Tunjuk seluruh simpang (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Seret (atau seret kanan): putar pandangan, seret tengah: anjak, roda: zum
+Span wire	Wayar rentang
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	.sco melintang jalan: asalnya di tengah jalan, y sepanjang jalan; diletakkan sebagai ganti tiang, satu untuk semua wayar di atas jalan
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Tiada splin wayar: wayar itu sendiri tidak ditunjukkan pada peta (openOMSI tetap berjalan dengan trolley.txt)
+No mast and no span wire: nothing holds the wire	Tiada tiang dan tiada wayar rentang: tiada apa yang menahan wayar
+No frog: nothing is hung where the wire branches	Tiada simpang wayar: tiada apa digantung di tempat wayar bercabang
+No insulator: nothing is hung where two sections meet	Tiada penebat: tiada apa digantung di tempat dua seksyen bertemu
+No crossing piece: nothing is hung where two wires cross	Tiada kepingan silang: tiada apa digantung di tempat dua wayar bersilang
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Wayar pada peta ditunjukkan oleh model anda sendiri (dibuat dalam Blender atau di mana-mana, diletakkan dalam folder kandungan). Pilih fail untuk setiap bahagian; bahagian yang dibiarkan kosong tidak diletakkan.
+The set's files	Fail kit
+Not in the set yet	Belum ada dalam kit
+Parts left empty are simply not put on the map	Bahagian yang dibiarkan kosong tidak diletakkan pada peta
+Where supports stand	Tempat penyokong berdiri
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Cara tiang anda berdiri: sejauh mana ia menahan dari wayarnya, dan ke arah mana lengan modelnya menjulur
+A span wire stands in the road's middle: masts are not put	Wayar rentang berdiri di tengah jalan: tiang tidak diletakkan
+none: not put	tiada: tidak diletakkan
+chosen	dipilih
+not there	tidak dijumpai
+choose…	pilih…
+Leave this part out of the set	Keluarkan bahagian ini daripada kit
+search the catalogue	cari dalam katalog
+The content's spline types: type part of a name or a folder	Jenis splin kandungan: taip sebahagian nama atau folder
+The content's objects: type part of a name or a folder	Objek kandungan: taip sebahagian nama atau folder
+Close the catalogue	Tutup katalog
+The catalogue is still being read…	Katalog masih dibaca…
+Reading the models… the grey posts stand where they will be	Membaca model… tiang kelabu berdiri di tempat ia akan berada
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Simpan, kemudian letakkan semula semua yang diletakkan kit ini pada peta dengan failnya yang sekarang (splin wayar, penyokong dan kepingan), dalam satu langkah buat asal
+no wire spline	tiada splin wayar
+the wire spline is no pair of wires	splin wayar bukan sepasang wayar
+masts	tiang
+span wires	wayar rentang
+nothing holds it	tiada apa yang menahannya

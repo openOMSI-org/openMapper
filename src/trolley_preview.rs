@@ -1,23 +1,29 @@
 //! A wire set seen before it is laid: a few pieces of street (a straight, a bend, a frog, a
-//! crossing, a junction) wired with it as the map would be, from the same geometry: the wires
-//! where its wire spline has them, the supports where `trolley_style::supports` puts them, the
-//! frogs, section insulators and crossings where `trolley_kit::marks` finds them, each of them
-//! the very shape whose object is written. Drawn here on the CPU, in an egui painter: a view
-//! turned with the mouse, and small pictures for the picker.
+//! crossing, a junction) wired with it as the map would be: the set's own wire spline built
+//! along the wire as the map lays it (`render::build_spline`), its own mast or span wire where
+//! `trolley_style::supports` puts them, its frog, insulator and crossing piece where
+//! `trolley_kit::marks` finds their places, each drawn from its model's meshes, coloured by
+//! their pictures. Drawn here on the CPU, in an egui painter: a view turned with the mouse,
+//! and small pictures for the picker. Models still being read are posts until they come.
 
 use std::collections::HashMap;
+use std::path::PathBuf;
+use std::sync::Arc;
 
 use egui::epaint::{Mesh as EMesh, Vertex};
 use egui::{Color32, Pos2, Rect, Sense, Stroke, Vec2};
 use glam::{DVec2, DVec3, Mat4, Vec3};
+use omsi_geometry::MeshData;
 use omsi_map::MapSpline;
 
+use crate::assets::{Assets, ObjectModel, SplineModel};
 use crate::i18n::tr;
 use crate::icons::Icon;
+use crate::install::Roots;
 use crate::theme::pal;
 use crate::trolley::{Span, Wire};
-use crate::trolley_kit::KitDef;
-use crate::trolley_style::{Piece, Shape, Style};
+use crate::trolley_kit::{KitDef, Role};
+use crate::trolley_style::{Piece, Style};
 
 /// A piece of street to see the wire set on.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Default)]
@@ -97,6 +103,9 @@ const ASPHALT: Color32 = Color32::from_rgb(74, 76, 80);
 const KERB: Color32 = Color32::from_rgb(170, 170, 162);
 const PAINT: Color32 = Color32::from_rgb(225, 225, 215);
 const GRASS: Color32 = Color32::from_rgb(96, 122, 78);
+/// A model still being read, and the game's own wire where no wire spline shows it.
+const WAITING: Color32 = Color32::from_rgb(150, 150, 150);
+const GAME_WIRE: Color32 = Color32::from_rgb(90, 200, 235);
 /// Half the width of a two-lane street (m), and where its lanes' middles are.
 const HALF: f64 = 3.5;
 const LANE: f64 = 1.75;
@@ -121,17 +130,37 @@ fn along(p: &MapSpline, x: f64, height: f64, a: f64, b: f64) -> Vec<DVec3> {
     (0..=n).map(|i| c.offset_point(a + (b - a) * i as f64 / n as f64, x, height)).collect()
 }
 
-/// The streets of a scene (pieces and the pairs of wires over each, across its way) and the
-/// spans of its wire.
-fn layout(st: &Style, scene: Scene) -> (Vec<(MapSpline, Vec<f64>)>, Vec<Span>) {
-    let h = st.height;
-    let span = |section: i32, points: Vec<DVec3>| Span { section, points, ..Default::default() };
+/// A stretch of a span: `x` right of a piece, from `a` to `b` m along it.
+type Seg = (MapSpline, f64, f64, f64);
+
+/// A span of a scene: its section and the stretches it runs along.
+struct SpanDef {
+    section: i32,
+    segs: Vec<Seg>,
+}
+
+impl SpanDef {
+    fn points(&self, height: f64) -> Vec<DVec3> {
+        let mut pts: Vec<DVec3> = Vec::new();
+        for (p, x, a, b) in &self.segs {
+            let more = along(p, *x, height, *a, *b);
+            let skip = usize::from(!pts.is_empty());
+            pts.extend_from_slice(&more[skip..]);
+        }
+        pts
+    }
+}
+
+/// The streets of a scene (pieces and the pairs of wires over each, across its way) and its
+/// spans.
+fn layout(scene: Scene) -> (Vec<(MapSpline, Vec<f64>)>, Vec<SpanDef>) {
+    let span = |section: i32, segs: Vec<Seg>| SpanDef { section, segs };
     let both = vec![LANE, -LANE];
     match scene {
         Scene::Straight => {
             let p = piece(0.0, -35.0, 0.0, 70.0, 0.0);
             // (one way in two sections: an insulator where they meet)
-            let spans = vec![span(1, along(&p, LANE, h, 0.0, 35.0)), span(2, along(&p, LANE, h, 35.0, 70.0)), span(1, along(&p, -LANE, h, 70.0, 0.0))];
+            let spans = vec![span(1, vec![(p.clone(), LANE, 0.0, 35.0)]), span(2, vec![(p.clone(), LANE, 35.0, 70.0)]), span(1, vec![(p.clone(), -LANE, 70.0, 0.0)])];
             (vec![(p, both)], spans)
         }
         Scene::Curve => {
@@ -140,8 +169,8 @@ fn layout(st: &Style, scene: Scene) -> (Vec<(MapSpline, Vec<f64>)>, Vec<Span>) {
             let c = after(&b, 18.0, 0.0);
             let mut spans = Vec::new();
             for p in [&a, &b, &c] {
-                spans.push(span(1, along(p, LANE, h, 0.0, p.length)));
-                spans.push(span(1, along(p, -LANE, h, p.length, 0.0)));
+                spans.push(span(1, vec![(p.clone(), LANE, 0.0, p.length)]));
+                spans.push(span(1, vec![(p.clone(), -LANE, p.length, 0.0)]));
             }
             (vec![(a, both.clone()), (b, both.clone()), (c, both)], spans)
         }
@@ -150,10 +179,10 @@ fn layout(st: &Style, scene: Scene) -> (Vec<(MapSpline, Vec<f64>)>, Vec<Span>) {
             let b1 = piece(0.0, -6.0, 0.0, 14.0 * std::f64::consts::FRAC_PI_2, 14.0);
             let b2 = after(&b1, 18.0, 0.0);
             let spans = vec![
-                span(1, along(&main, LANE, h, 0.0, 28.0)),
-                span(1, along(&main, LANE, h, 28.0, 64.0)),
-                span(1, along(&main, -LANE, h, 64.0, 0.0)),
-                span(1, [along(&b1, LANE, h, 0.0, b1.length), along(&b2, LANE, h, 0.0, b2.length)[1..].to_vec()].concat()),
+                span(1, vec![(main.clone(), LANE, 0.0, 28.0)]),
+                span(1, vec![(main.clone(), LANE, 28.0, 64.0)]),
+                span(1, vec![(main.clone(), -LANE, 64.0, 0.0)]),
+                span(1, vec![(b1.clone(), LANE, 0.0, b1.length), (b2.clone(), LANE, 0.0, b2.length)]),
             ];
             (vec![(main, both), (b1, vec![LANE]), (b2, vec![LANE])], spans)
         }
@@ -165,8 +194,8 @@ fn layout(st: &Style, scene: Scene) -> (Vec<(MapSpline, Vec<f64>)>, Vec<Span>) {
             for (x, y, hd) in [(0.0, -32.0, 0.0), (-32.0, 0.0, 90.0)] {
                 let p1 = piece(x, y, hd, 32.0, 0.0);
                 let p2 = after(&p1, 32.0, 0.0);
-                spans.push(span(1, [along(&p1, LANE, h, 0.0, 32.0), along(&p2, LANE, h, 0.0, 32.0)[1..].to_vec()].concat()));
-                spans.push(span(1, [along(&p2, -LANE, h, 32.0, 0.0), along(&p1, -LANE, h, 32.0, 0.0)[1..].to_vec()].concat()));
+                spans.push(span(1, vec![(p1.clone(), LANE, 0.0, 32.0), (p2.clone(), LANE, 0.0, 32.0)]));
+                spans.push(span(1, vec![(p2.clone(), -LANE, 32.0, 0.0), (p1.clone(), -LANE, 32.0, 0.0)]));
                 roads.push((p1, both.clone()));
                 roads.push((p2, both.clone()));
             }
@@ -182,14 +211,14 @@ fn layout(st: &Style, scene: Scene) -> (Vec<(MapSpline, Vec<f64>)>, Vec<Span>) {
             let turn_in = piece(-8.0, -LANE, 90.0, r * std::f64::consts::FRAC_PI_2, r);
             let turn_out = piece(LANE, -8.0, 0.0, r * std::f64::consts::FRAC_PI_2, r);
             let spans = vec![
-                span(1, along(&m1, LANE, h, 0.0, 32.0)),
-                span(1, [along(&m1, LANE, h, 32.0, 40.0), along(&m2, LANE, h, 0.0, 8.0)[1..].to_vec()].concat()),
-                span(1, along(&m2, LANE, h, 8.0, 40.0)),
-                span(1, [along(&m2, -LANE, h, 40.0, 0.0), along(&m1, -LANE, h, 40.0, 0.0)[1..].to_vec()].concat()),
-                span(1, along(&turn_in, 0.0, h, 0.0, turn_in.length)),
-                span(1, along(&stem, LANE, h, 8.0 - HALF, 40.0)),
-                span(1, along(&stem, -LANE, h, 40.0, 8.0 - HALF)),
-                span(1, along(&turn_out, 0.0, h, 0.0, turn_out.length)),
+                span(1, vec![(m1.clone(), LANE, 0.0, 32.0)]),
+                span(1, vec![(m1.clone(), LANE, 32.0, 40.0), (m2.clone(), LANE, 0.0, 8.0)]),
+                span(1, vec![(m2.clone(), LANE, 8.0, 40.0)]),
+                span(1, vec![(m2.clone(), -LANE, 40.0, 0.0), (m1.clone(), -LANE, 40.0, 0.0)]),
+                span(1, vec![(turn_in.clone(), 0.0, 0.0, turn_in.length)]),
+                span(1, vec![(stem.clone(), LANE, 8.0 - HALF, 40.0)]),
+                span(1, vec![(stem.clone(), -LANE, 40.0, 8.0 - HALF)]),
+                span(1, vec![(turn_out.clone(), 0.0, 0.0, turn_out.length)]),
             ];
             (vec![(m1, both.clone()), (m2, both.clone()), (stem, both)], spans)
         }
@@ -200,10 +229,6 @@ fn v3(p: DVec3) -> Vec3 {
     p.as_vec3()
 }
 
-fn rgb(c: [f32; 4]) -> [f32; 3] {
-    [c[0], c[1], c[2]]
-}
-
 /// A face's colour lit from the upper left, both sides alike.
 fn lit(c: [f32; 3], n: Vec3) -> Color32 {
     let l = Vec3::new(-0.45, -0.55, 0.7).normalize();
@@ -212,39 +237,207 @@ fn lit(c: [f32; 3], n: Vec3) -> Color32 {
     Color32::from_rgb(f(c[0]), f(c[1]), f(c[2]))
 }
 
+/// A wire set's own models, as far as they have been read: what the previews draw.
+#[derive(Clone)]
+pub struct Parts {
+    pub kit: KitDef,
+    pub style: Style,
+    /// The wire spline's pair of wires: their middle across its line, spacing, height.
+    pub profile: Option<(f64, f64, f64)>,
+    pub wire: Option<Arc<SplineModel>>,
+    pub objects: HashMap<Piece, Arc<ObjectModel>>,
+    /// The average colour of each picture the models show.
+    colors: HashMap<PathBuf, [f32; 3]>,
+    /// A model or picture still being read (the parts are made again until all are there).
+    pub waiting: bool,
+    /// What they are: the kit and what of it is there (pictures are made again when it changes).
+    pub key: String,
+}
+
+impl Parts {
+    /// The parts of a kit with nothing of it read (the layout only: tests, no assets).
+    pub fn bare(kit: &KitDef, profile: Option<(f64, f64, f64)>) -> Parts {
+        Parts { style: kit.style(profile), profile, kit: kit.clone(), wire: None, objects: HashMap::new(), colors: HashMap::new(), waiting: false, key: kit.text() }
+    }
+
+    /// The colour of a material: its picture's average, tinted by its own colour.
+    fn color(&self, m: Option<&crate::assets::Material>) -> [f32; 3] {
+        let Some(m) = m else { return [0.6; 3] };
+        let t = m.texture.as_ref().and_then(|p| self.colors.get(p)).copied().unwrap_or([1.0; 3]);
+        [t[0] * m.color[0], t[1] * m.color[1], t[2] * m.color[2]]
+    }
+}
+
+/// A wire spline's pair of wires: their middle across its line, spacing, height.
+type Profile = (f64, f64, f64);
+
+/// A set's parts read in as they come, kept while the set is the same.
+#[derive(Default)]
+pub struct Models {
+    parts: Option<Parts>,
+    /// The wire spline's profile, read once for each wire spline.
+    profile: Option<(String, Option<Profile>)>,
+    colors: HashMap<PathBuf, [f32; 3]>,
+}
+
+impl Models {
+    /// The parts of `kit`: read again while some are still coming, or the set changed.
+    pub fn get(&mut self, kit: &KitDef, roots: Option<&Roots>, assets: Option<&mut Assets>) -> &Parts {
+        let fresh = self.parts.as_ref().is_some_and(|p| p.kit == *kit && !p.waiting);
+        if !fresh {
+            if self.profile.as_ref().is_none_or(|p| p.0 != kit.wire) {
+                self.profile = Some((kit.wire.clone(), roots.and_then(|r| kit.profile(r))));
+            }
+            let profile = self.profile.as_ref().and_then(|p| p.1);
+            let mut parts = Parts::bare(kit, profile);
+            if let Some(a) = assets {
+                read(&mut parts, a, &mut self.colors);
+            }
+            parts.colors = self.colors.clone();
+            self.parts = Some(parts);
+        }
+        self.parts.as_ref().unwrap()
+    }
+}
+
+/// The models of a kit and their pictures' colours, as far as they are there.
+fn read(parts: &mut Parts, a: &mut Assets, colors: &mut HashMap<PathBuf, [f32; 3]>) {
+    let mut there = String::new();
+    let mut textures: Vec<PathBuf> = Vec::new();
+    for r in Role::ALL {
+        let f = parts.kit.file(r).to_string();
+        if f.is_empty() {
+            continue;
+        }
+        let (got, failed) = if r.spline() {
+            let m = a.spline(&f);
+            if let Some(m) = &m {
+                textures.extend(m.materials.iter().filter_map(|t| t.texture.clone()));
+                parts.wire = Some(m.clone());
+            }
+            (m.is_some(), a.spline_failed(&f))
+        } else {
+            let m = a.object(&f);
+            if let (Some(m), Some(p)) = (&m, r.piece()) {
+                textures.extend(m.parts.iter().flat_map(|q| q.materials.iter().filter_map(|t| t.texture.clone())));
+                parts.objects.insert(p, m.clone());
+            }
+            (m.is_some(), a.object_failed(&f))
+        };
+        parts.waiting |= !got && !failed;
+        there.push(if got { '1' } else { '0' });
+    }
+    for t in textures {
+        if colors.contains_key(&t) {
+            continue;
+        }
+        match a.texture(&t) {
+            Some(img) => {
+                colors.insert(t, average(&img.image));
+            }
+            None if a.texture_failed(&t) => {
+                colors.insert(t, [0.7; 3]);
+            }
+            None => parts.waiting = true,
+        }
+    }
+    parts.key = format!("{}{there}{}", parts.kit.text(), colors.len());
+}
+
+/// A picture's average colour (a few hundred of its pixels).
+fn average(img: &omsi_texture::Image) -> [f32; 3] {
+    let n = (img.width as usize * img.height as usize).max(1);
+    let step = (n / 400).max(1);
+    let mut sum = [0.0f32; 3];
+    let mut k = 0.0;
+    for i in (0..n).step_by(step) {
+        let p = &img.rgba[i * 4..i * 4 + 4];
+        // (a cut-out's holes are not its colour)
+        if p[3] < 64 {
+            continue;
+        }
+        for c in 0..3 {
+            sum[c] += (p[c] as f32 / 255.0).powf(2.2);
+        }
+        k += 1.0;
+    }
+    if k == 0.0 {
+        return [0.7; 3];
+    }
+    sum.map(|s| (s / k).powf(1.0 / 2.2))
+}
+
 impl Look {
     fn bound(&mut self, p: Vec3) {
         self.lo = self.lo.min(p);
         self.hi = self.hi.max(p);
     }
 
-    /// A shape put with its origin at `pos`, its +y toward `heading`; nothing of it under the
-    /// road (its pole's foot reaches down for the ground beside an embankment).
-    fn place(&mut self, s: &Shape, pos: DVec3, heading: f64) {
-        let m = Mat4::from_translation(v3(pos)) * Mat4::from_rotation_z(-(heading.to_radians() as f32));
-        let floor = pos.z as f32;
+    /// A model's meshes with `m` placing them; nothing of them under `floor` (a pole's foot
+    /// reaching down for the ground beside an embankment).
+    fn meshes(&mut self, meshes: &[(&MeshData, &[crate::assets::Material])], parts: &Parts, m: Mat4, floor: Option<f32>) {
         let at = |p: Vec3| {
             let q = m.transform_point3(p);
-            q.with_z(q.z.max(floor))
+            match floor {
+                Some(f) => q.with_z(q.z.max(f)),
+                None => q,
+            }
         };
-        let t = s.solids.triangles(30.0);
-        for (i, c) in t.indices.chunks(3).enumerate() {
-            let p = [at(t.positions[c[0] as usize]), at(t.positions[c[1] as usize]), at(t.positions[c[2] as usize])];
-            let n = (p[1] - p[0]).cross(p[2] - p[0]);
-            if n.length_squared() < 1e-12 {
-                continue;
-            }
-            let col = s.materials.get(t.tri_material[i] as usize).map(|m| rgb(m.color)).unwrap_or([0.5; 3]);
-            self.tris.push(Tri { p, c: lit(col, n) });
-            for q in p {
-                self.bound(q);
+        for (mesh, mats) in meshes {
+            for &(first, count, slot) in &mesh.ranges {
+                let col = parts.color(mats.get(slot as usize));
+                for t in mesh.indices[first as usize..(first + count) as usize].chunks(3) {
+                    if t.len() < 3 {
+                        continue;
+                    }
+                    let p = [at(mesh.positions[t[0] as usize]), at(mesh.positions[t[1] as usize]), at(mesh.positions[t[2] as usize])];
+                    let n = (p[1] - p[0]).cross(p[2] - p[0]);
+                    if n.length_squared() < 1e-14 {
+                        continue;
+                    }
+                    self.tris.push(Tri { p, c: lit(col, n) });
+                    for q in p {
+                        self.bound(q);
+                    }
+                }
             }
         }
-        for r in &s.rods {
-            let col = s.materials.get(r.material as usize).map(|m| rgb(m.color)).unwrap_or([0.5; 3]);
-            let (a, b) = (at(r.a), at(r.b));
-            self.lines.push(Line3 { a, b, w: r.r * 2.0, c: lit(col, Vec3::Z) });
+    }
+
+    /// A piece of the set put with its origin at `pos`, its +y toward `heading`: its model, or
+    /// a post while it is being read.
+    fn place(&mut self, parts: &Parts, piece: Piece, pos: DVec3, heading: f64) {
+        let turn = if piece == Piece::Mast { parts.kit.turn } else { 0.0 };
+        let support = matches!(piece, Piece::Mast | Piece::Span);
+        match parts.objects.get(&piece) {
+            Some(model) => {
+                let q = crate::gizmo::object_quat([heading + turn, 0.0, 0.0]).as_quat();
+                let m = Mat4::from_rotation_translation(q, v3(pos));
+                let meshes: Vec<(&MeshData, &[crate::assets::Material])> = model.parts.iter().filter(|p| p.visible.is_none()).map(|p| (&p.mesh, p.materials.as_slice())).collect();
+                self.meshes(&meshes, parts, m, support.then_some(pos.z as f32));
+            }
+            None => {
+                let top = if support { parts.style.height + 1.0 } else { 0.4 };
+                self.lines.push(Line3 { a: v3(pos), b: v3(pos) + Vec3::Z * top as f32, w: 0.2, c: WAITING });
+            }
         }
+    }
+
+    /// A stretch of the set's wire spline: laid as the map lays it, a copy of the piece moved
+    /// over the lane.
+    fn wire(&mut self, parts: &Parts, model: &SplineModel, (p, x, a, b): &Seg) {
+        let (a, b) = (a.min(*b), a.max(*b));
+        if b - a < 0.05 {
+            return;
+        }
+        let c = omsi_geometry::SplineCurve::from_map(p, DVec2::ZERO);
+        let start = c.point_at(a);
+        let cut = MapSpline { pos: [start.x, start.y, start.z], heading: c.heading_at(a), length: b - a, ..p.clone() };
+        let mid = parts.profile.map(|q| q.0).unwrap_or(0.0);
+        let Some((mut s, at)) = crate::trolley_kit::sideways(&cut, DVec2::ZERO, x - mid) else { return };
+        s.pos = [at.x, at.y, s.pos[2]];
+        let Some(mesh) = crate::render::build_spline(model, &s, DVec2::ZERO) else { return };
+        self.meshes(&[(&mesh, model.materials.as_slice())], parts, Mat4::IDENTITY, None);
     }
 
     /// A street piece's surface, its kerbs and its middle line.
@@ -276,49 +469,58 @@ impl Look {
     }
 }
 
-/// A scene wired with a wire set, as it will be laid.
-pub fn look(st: &Style, scene: Scene) -> Look {
+/// A scene wired with a wire set's own models, as it will be laid.
+pub fn look(parts: &Parts, scene: Scene) -> Look {
+    let st = &parts.style;
     let mut l = Look { lo: Vec3::splat(f32::MAX), hi: Vec3::splat(f32::MIN), ..Default::default() };
-    let (roads, spans) = layout(st, scene);
+    let (roads, defs) = layout(scene);
     for (p, _) in &roads {
         l.street(p);
     }
     let mut w = Wire { spacing: st.spacing, ..Wire::default() };
-    w.spans = spans;
-    // the wires: a line a wire thick each side of every span's middle
-    let wire = lit([st.wire_color[0] as f32 / 255.0, st.wire_color[1] as f32 / 255.0, st.wire_color[2] as f32 / 255.0], Vec3::Z);
-    for (x, _) in st.wires() {
+    w.spans = defs.iter().map(|d| Span { section: d.section, points: d.points(st.height), ..Default::default() }).collect();
+    // the wire: the set's wire spline along every stretch, and a line a wire thick where each of
+    // its wires is (thinner than a pixel at a distance); without a wire spline, the game's wire
+    // alone, light
+    if let Some(model) = &parts.wire {
+        for d in &defs {
+            for seg in &d.segs {
+                l.wire(parts, model, seg);
+            }
+        }
+    }
+    let line_colour = match (&parts.wire, parts.kit.wire.trim().is_empty()) {
+        (Some(m), _) => lit(parts.color(m.materials.first()), Vec3::Z),
+        (None, true) => GAME_WIRE,
+        (None, false) => WAITING,
+    };
+    for x in [-st.spacing / 2.0, st.spacing / 2.0] {
         for sp in &w.spans {
             for s in sp.points.windows(2) {
                 let d = (s[1] - s[0]).truncate().normalize_or_zero();
                 let side = DVec3::new(d.y, -d.x, 0.0) * x;
-                l.lines.push(Line3 { a: v3(s[0] + side), b: v3(s[1] + side), w: st.gauge as f32 / 1000.0, c: wire });
+                l.lines.push(Line3 { a: v3(s[0] + side), b: v3(s[1] + side), w: 0.012, c: line_colour });
             }
         }
     }
-    let mut shapes: HashMap<String, Shape> = HashMap::new();
-    let mut put = |l: &mut Look, piece: &Piece, pos: DVec3, heading: f64| {
-        let s = shapes.entry(piece.stem()).or_insert_with(|| piece.shape(st));
-        l.place(s, pos, heading);
-    };
     for (p, pairs) in &roads {
         let c = omsi_geometry::SplineCurve::from_map(p, DVec2::ZERO);
         let at = |s: f64| (c.point_at(s), c.heading_at(s));
         for s in crate::trolley_style::supports(st, &at, p.length, p.radius, pairs) {
-            put(&mut l, &s.piece, s.pos, s.heading);
+            l.place(parts, s.piece, s.pos, s.heading);
             l.counts[0] += 1;
         }
     }
     // the frogs, insulators and crossings where the kit's would go
-    let names = |on: bool, p: Piece| if on { p.stem() } else { String::new() };
-    let kit = KitDef { frog: names(st.frog, Piece::Frog), insulator: names(st.section, Piece::Insulator), crossing: names(st.crossing, Piece::Crossing), ..KitDef::default() };
-    for (file, at, heading) in crate::trolley_kit::marks(&w, &kit) {
-        let (piece, n) = match file.as_str() {
-            "frog" => (Piece::Frog, 1),
-            "insulator" => (Piece::Insulator, 2),
-            _ => (Piece::Crossing, 3),
+    for (file, at, heading) in crate::trolley_kit::marks(&w, &parts.kit) {
+        let (piece, n) = if file == parts.kit.frog.trim() {
+            (Piece::Frog, 1)
+        } else if file == parts.kit.insulator.trim() {
+            (Piece::Insulator, 2)
+        } else {
+            (Piece::Crossing, 3)
         };
-        put(&mut l, &piece, at, heading);
+        l.place(parts, piece, at, heading);
         l.counts[n] += 1;
     }
     for ln in &l.lines.clone() {
@@ -511,7 +713,8 @@ pub fn view(ui: &mut egui::Ui, size: Vec2, look: &Look, o: &mut Orbit) -> egui::
     resp
 }
 
-/// The pictures of the picker, made again only when the wire set changes.
+/// The pictures of the picker, made again only when the wire set (or what of it is read)
+/// changes.
 #[derive(Default)]
 pub struct Thumbs {
     key: String,
@@ -520,22 +723,21 @@ pub struct Thumbs {
 }
 
 impl Thumbs {
-    fn refresh(&mut self, st: &Style) {
-        let key = st.lines();
-        if key != self.key {
-            self.key = key;
+    fn refresh(&mut self, parts: &Parts) {
+        if parts.key != self.key {
+            self.key = parts.key.clone();
             self.looks.clear();
             self.meshes.clear();
         }
     }
 
     /// A small picture of the scene, `size` big; its response (hover, click).
-    pub fn picture(&mut self, ui: &mut egui::Ui, st: &Style, scene: Scene, size: Vec2, selected: bool) -> egui::Response {
+    pub fn picture(&mut self, ui: &mut egui::Ui, parts: &Parts, scene: Scene, size: Vec2, selected: bool) -> egui::Response {
         let (rect, resp) = ui.allocate_exact_size(size, Sense::click());
-        self.refresh(st);
+        self.refresh(parts);
         let k = (scene, size.x as u32, size.y as u32);
         if !self.meshes.contains_key(&k) {
-            let look = self.looks.entry(scene).or_insert_with(|| look(st, scene));
+            let look = self.looks.entry(scene).or_insert_with(|| look(parts, scene));
             let local = Rect::from_min_size(Pos2::ZERO, size);
             self.meshes.insert(k, mesh(look, &Orbit::default(), local, 0.7));
         }
@@ -559,45 +761,72 @@ impl Thumbs {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::trolley_style::Suspension;
 
-    /// Every scene has its street, its wires and what it is there to show: supports on the
-    /// straight, more of them on the bend, a frog, crossing pieces, frogs at a junction.
-    #[test]
-    fn every_scene_shows_what_it_is_for() {
-        let st = Style::default();
-        for s in Scene::ALL {
-            let l = look(&st, s);
-            assert!(!l.flat.is_empty() && !l.tris.is_empty() && !l.lines.is_empty(), "{s:?}");
-            // (the wires are as high as the set says, and nothing is under the street)
-            assert!(l.lo.z > -0.01 && l.hi.z >= st.height as f32, "{s:?}: {:?} {:?}", l.lo, l.hi);
-            let (top, foot) = l.height.unwrap();
-            assert!((top.z - foot.z - st.height as f32).abs() < 1e-4);
-        }
-        let c = |s: Scene| look(&st, s).counts;
-        assert_eq!(c(Scene::Straight), [3, 0, 1, 0]);
-        assert_eq!(c(Scene::Frog)[1], 1);
-        assert_eq!(c(Scene::Crossing)[3], 4);
-        assert_eq!(c(Scene::Junction)[1], 2);
-        // (the bend's 39 m of arc need more than the 30 m step: its stray is 0.25 m)
-        assert!(c(Scene::Curve)[0] > 5, "{:?}", c(Scene::Curve));
-        // without supports, pieces it does not make are not shown
-        let bare = Style { suspension: Suspension::Wires, frog: false, crossing: false, section: false, ..st };
-        assert_eq!(c_of(&bare, Scene::Crossing), [0, 0, 0, 0]);
+    fn kit() -> KitDef {
+        KitDef { wire: "Splines\\Net\\wire.sli".into(), mast: "Sceneryobjects\\Net\\mast.sco".into(), frog: "Sceneryobjects\\Net\\frog.sco".into(), insulator: "Sceneryobjects\\Net\\ins.sco".into(), crossing: "Sceneryobjects\\Net\\cross.sco".into(), ..KitDef::default() }
     }
 
-    fn c_of(st: &Style, s: Scene) -> [usize; 4] {
-        look(st, s).counts
+    /// A unit box from (0, 0, 0) to (1, 1, h): a model's one mesh.
+    fn boxed(h: f32) -> MeshData {
+        let mut m = MeshData::default();
+        let c = |x: f32, y: f32, z: f32| Vec3::new(x, y, z);
+        m.positions = vec![c(0.0, 0.0, 0.0), c(1.0, 0.0, 0.0), c(1.0, 1.0, 0.0), c(0.0, 1.0, 0.0), c(0.0, 0.0, h), c(1.0, 0.0, h), c(1.0, 1.0, h), c(0.0, 1.0, h)];
+        m.indices = vec![0, 1, 5, 0, 5, 4, 1, 2, 6, 1, 6, 5, 2, 3, 7, 2, 7, 6, 3, 0, 4, 3, 4, 7, 4, 5, 6, 4, 6, 7];
+        m.ranges = vec![(0, 30, 0)];
+        m
+    }
+
+    /// Every scene has its street, its wires and what it is there to show: supports on the
+    /// straight, more of them on the bend, a frog, crossing pieces, frogs at a junction; the
+    /// pieces of a set that has none are not shown.
+    #[test]
+    fn every_scene_shows_what_it_is_for() {
+        let parts = Parts::bare(&kit(), Some((0.0, 0.6, 5.6)));
+        for s in Scene::ALL {
+            let l = look(&parts, s);
+            assert!(!l.flat.is_empty() && !l.lines.is_empty(), "{s:?}");
+            assert!(l.lo.z > -0.01 && l.hi.z >= 5.6, "{s:?}: {:?} {:?}", l.lo, l.hi);
+            let (top, foot) = l.height.unwrap();
+            assert!((top.z - foot.z - 5.6).abs() < 1e-4);
+        }
+        let c = |p: &Parts, s: Scene| look(p, s).counts;
+        // (a mast beside each of the two wires, at three places along 70 m)
+        assert_eq!(c(&parts, Scene::Straight), [6, 0, 1, 0]);
+        assert_eq!(c(&parts, Scene::Frog)[1], 1);
+        assert_eq!(c(&parts, Scene::Crossing)[3], 4);
+        assert_eq!(c(&parts, Scene::Junction)[1], 2);
+        assert!(c(&parts, Scene::Curve)[0] > 10, "{:?}", c(&parts, Scene::Curve));
+        let bare = Parts::bare(&KitDef { wire: "Splines\\Net\\wire.sli".into(), ..KitDef::default() }, None);
+        assert_eq!(c(&bare, Scene::Crossing), [0, 0, 0, 0]);
+    }
+
+    /// A model read is drawn where its piece stands, turned as the map turns it; one not read
+    /// yet is a post.
+    #[test]
+    fn the_sets_own_models_are_drawn_where_they_stand() {
+        let mut parts = Parts::bare(&KitDef { span: "Sceneryobjects\\Net\\span.sco".into(), ..kit() }, Some((0.0, 0.6, 5.6)));
+        let material = crate::assets::Material { texture: None, color: [0.2, 0.4, 0.6, 1.0], alpha: crate::assets::Alpha::Opaque, glow: None };
+        let model = ObjectModel { parts: vec![crate::assets::Part { mesh: boxed(7.0), materials: vec![material], texts: vec![], freetex: vec![], visible: None, faded: None }], ..Default::default() };
+        let before = look(&parts, Scene::Straight);
+        assert!(before.tris.is_empty(), "nothing read: posts only");
+        assert_eq!(before.counts[0], 3, "a span wire for both wires, at three places");
+        parts.objects.insert(Piece::Span, Arc::new(model));
+        let l = look(&parts, Scene::Straight);
+        // (ten triangles of the box at each of the three span wires, its colour lit)
+        assert_eq!(l.tris.len(), 30);
+        assert!(l.hi.z >= 7.0 - 1e-4);
+        // the street runs north: the box's +x (across) lies east, its +y north
+        let mid = l.tris.iter().flat_map(|t| t.p).filter(|p| p.y > -5.0 && p.y < 5.0).fold(Vec3::splat(f32::MAX), |a, p| a.min(p));
+        assert!((mid.x - 0.0).abs() < 1e-4, "{mid:?}");
     }
 
     /// The scenes' wires join as the map's would: a frog's three spans meet in one point, a
     /// junction's turns run from the main wire to the stem's.
     #[test]
     fn the_scenes_wires_join_end_to_end() {
-        let st = Style::default();
         for s in Scene::ALL {
-            let (_, spans) = layout(&st, s);
-            let w = Wire { spans, ..Wire::default() };
+            let (_, defs) = layout(s);
+            let w = Wire { spans: defs.iter().map(|d| Span { section: d.section, points: d.points(5.6), ..Default::default() }).collect(), ..Wire::default() };
             assert!(crate::trolley::problems(&w).is_empty(), "{s:?}");
             let js = crate::trolley::joints(&w);
             let frogs = js.iter().filter(|j| j.ends.len() == 3).count();
@@ -621,21 +850,21 @@ mod tests {
     fn pictures_follow_the_wire_set() {
         let ctx = egui::Context::default();
         let mut th = Thumbs::default();
-        let mut st = Style::default();
-        let run = |th: &mut Thumbs, st: &Style| {
+        let run = |th: &mut Thumbs, p: &Parts| {
             let _ = ctx.run_ui(egui::RawInput { screen_rect: Some(Rect::from_min_size(Pos2::ZERO, Vec2::new(800.0, 600.0))), ..Default::default() }, |ui| {
                 for s in Scene::ALL {
-                    th.picture(ui, st, s, Vec2::new(96.0, 64.0), false);
+                    th.picture(ui, p, s, Vec2::new(96.0, 64.0), false);
                 }
             });
         };
-        run(&mut th, &st);
+        let p = Parts::bare(&kit(), None);
+        run(&mut th, &p);
         assert_eq!(th.made(), 5);
         let first = th.meshes[&(Scene::Straight, 96, 64)].vertices.len();
-        run(&mut th, &st);
+        run(&mut th, &p);
         assert_eq!(th.made(), 5);
-        st.suspension = Suspension::Bracket;
-        run(&mut th, &st);
+        let p = Parts::bare(&KitDef { mast: String::new(), span: "Sceneryobjects\\Net\\span.sco".into(), ..kit() }, None);
+        run(&mut th, &p);
         assert_eq!(th.made(), 5);
         assert_ne!(th.meshes[&(Scene::Straight, 96, 64)].vertices.len(), first, "made again for the new set");
         let m = &th.meshes[&(Scene::Junction, 96, 64)];

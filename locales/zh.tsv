@@ -4431,3 +4431,34 @@ stop line at	停止线位置
 moved by	移动量
 Show the whole junction (F)	显示整个路口 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	拖动（或右键拖动）：旋转视角，中键拖动：平移，滚轮：缩放
+Span wire	横向拉线
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	横跨道路的 .sco：原点在道路中间，y 沿道路方向；代替立杆放置，道路上方所有导线共用一个
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	没有导线Spline线：地图上不会显示导线本身（openOMSI 仍按 trolley.txt 行驶）
+No mast and no span wire: nothing holds the wire	没有立杆也没有横向拉线：导线无物支撑
+No frog: nothing is hung where the wire branches	没有分线器：导线分岔处不会挂任何东西
+No insulator: nothing is hung where two sections meet	没有绝缘器：两个分段相接处不会挂任何东西
+No crossing piece: nothing is hung where two wires cross	没有交叉件：导线交叉处不会挂任何东西
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	地图上的导线由你自己的模型显示（用 Blender 或其他方式制作，放入内容文件夹）。为每个部件选择一个文件；留空的部件不会放置。
+The set's files	套件的文件
+Not in the set yet	套件中暂无
+Parts left empty are simply not put on the map	留空的部件不会放到地图上
+Where supports stand	支撑物的位置
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	你的立杆如何摆放：离它所托的导线多远，以及模型的悬臂伸向哪一侧
+A span wire stands in the road's middle: masts are not put	横向拉线位于道路中间：不放置立杆
+none: not put	无：不放置
+chosen	已选择
+not there	未找到
+choose…	选择…
+Leave this part out of the set	将此部件从套件中去除
+search the catalogue	搜索目录
+The content's spline types: type part of a name or a folder	内容中的Spline线类型：输入名称或文件夹的一部分
+The content's objects: type part of a name or a folder	内容中的物体：输入名称或文件夹的一部分
+Close the catalogue	关闭目录
+The catalogue is still being read…	目录仍在读取中…
+Reading the models… the grey posts stand where they will be	正在读取模型… 灰色柱子立在它们将来的位置
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	保存，然后用当前文件（导线Spline线、支撑物和部件）重新铺设此套件在地图上铺设的全部内容，作为一步撤销
+no wire spline	没有导线Spline线
+the wire spline is no pair of wires	导线Spline线不是一对导线
+masts	立杆
+span wires	横向拉线
+nothing holds it	无物支撑

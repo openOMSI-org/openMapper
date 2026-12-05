@@ -4433,3 +4433,34 @@ stop line at	стоп-лінія на
 moved by	зсув на
 Show the whole junction (F)	Показати все перехрестя (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Тягти (або правою кнопкою): обертати вигляд, середня кнопка: зсув, колесо: масштаб
+Span wire	Поперечина
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	.sco впоперек дороги: початок координат посеред дороги, y уздовж неї; ставиться замість щогл, одна на всі дроти над дорогою
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Немає сплайна дроту: сам провід на карті не показано (openOMSI усе одно їздить за trolley.txt)
+No mast and no span wire: nothing holds the wire	Немає ні щогли, ні поперечини: провід нічим не тримається
+No frog: nothing is hung where the wire branches	Немає розгалуження: там, де провід розгалужується, нічого не висить
+No insulator: nothing is hung where two sections meet	Немає ізолятора: на стику секцій нічого не висить
+No crossing piece: nothing is hung where two wires cross	Немає хрестовини: там, де проводи перетинаються, нічого не висить
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Провід на карті показують ваші моделі (зроблені в Blender чи деінде й покладені до теки вмісту). Виберіть файл для кожної частини; порожня частина не ставиться.
+The set's files	Файли комплекту
+Not in the set yet	Поки немає в комплекті
+Parts left empty are simply not put on the map	Порожні частини просто не ставляться на карту
+Where supports stand	Де стоять опори
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Як стоїть ваша щогла: як далеко від свого дроту вона тримається і куди спрямований кронштейн її моделі
+A span wire stands in the road's middle: masts are not put	Поперечина стоїть посеред дороги: щогли не ставляться
+none: not put	немає: не ставиться
+chosen	вибрано
+not there	не знайдено
+choose…	вибрати…
+Leave this part out of the set	Прибрати цю частину з комплекту
+search the catalogue	пошук у каталозі
+The content's spline types: type part of a name or a folder	Типи сплайнів вмісту: введіть частину імені чи теки
+The content's objects: type part of a name or a folder	Об'єкти вмісту: введіть частину імені чи теки
+Close the catalogue	Закрити каталог
+The catalogue is still being read…	Каталог ще читається…
+Reading the models… the grey posts stand where they will be	Моделі читаються… сірі стовпи стоять там, де вони будуть
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Зберегти, потім переукласти на карті все, що прокладено цим комплектом, з його нинішніми файлами (сплайн дроту, опори, вузли), одним кроком скасування
+no wire spline	немає сплайна дроту
+the wire spline is no pair of wires	сплайн дроту: не пара проводів
+masts	щогли
+span wires	поперечини
+nothing holds it	нічим не тримається

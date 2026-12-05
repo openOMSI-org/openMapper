@@ -4436,3 +4436,34 @@ stop line at	stopstreep op
 moved by	verschoven met
 Show the whole junction (F)	Het hele kruispunt tonen (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Slepen (of rechts slepen): de weergave draaien, middelste knop slepen: verschuiven, wiel: zoomen
+Span wire	Dwarsdraad
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Een .sco dwars over de weg: oorsprong in het midden van de weg, y langs de weg; wordt in plaats van masten geplaatst, één voor alle draden boven de weg
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Geen draadspline: van de draad wordt niets op de kaart getoond (openOMSI rijdt nog steeds volgens trolley.txt)
+No mast and no span wire: nothing holds the wire	Geen mast en geen dwarsdraad: niets draagt de draad
+No frog: nothing is hung where the wire branches	Geen luchtwissel: er hangt niets waar de draad zich vertakt
+No insulator: nothing is hung where two sections meet	Geen isolator: er hangt niets waar twee secties samenkomen
+No crossing piece: nothing is hung where two wires cross	Geen kruisstuk: er hangt niets waar twee draden elkaar kruisen
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Je eigen modellen (gemaakt in Blender of elders en in de contentmap gezet) tonen de draad op de kaart. Kies een bestand voor elk onderdeel; een leeg gelaten onderdeel wordt niet geplaatst.
+The set's files	Bestanden van de set
+Not in the set yet	Nog niet in de set
+Parts left empty are simply not put on the map	Leeg gelaten onderdelen worden gewoon niet op de kaart geplaatst
+Where supports stand	Waar de steunen staan
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Hoe je mast staat: hoe ver van zijn draad hij die houdt en waarheen de arm van zijn model wijst
+A span wire stands in the road's middle: masts are not put	Een dwarsdraad staat in het midden van de weg: masten worden niet geplaatst
+none: not put	geen: niet geplaatst
+chosen	gekozen
+not there	niet gevonden
+choose…	kiezen…
+Leave this part out of the set	Dit onderdeel uit de set halen
+search the catalogue	zoeken in de catalogus
+The content's spline types: type part of a name or a folder	De splinetypen van de content: typ een deel van een naam of map
+The content's objects: type part of a name or a folder	De objecten van de content: typ een deel van een naam of map
+Close the catalogue	Catalogus sluiten
+The catalogue is still being read…	De catalogus wordt nog gelezen…
+Reading the models… the grey posts stand where they will be	De modellen worden gelezen… de grijze palen staan waar ze zullen komen
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Opslaan en daarna alles wat deze set op de kaart heeft gelegd opnieuw leggen met de huidige bestanden van de set (draadspline, steunen en onderdelen), in één ongedaanmakingsstap
+no wire spline	geen draadspline
+the wire spline is no pair of wires	de draadspline is geen draadpaar
+masts	masten
+span wires	dwarsdraden
+nothing holds it	niets draagt het

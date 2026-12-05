@@ -4435,3 +4435,34 @@ stop line at	garis henti di
 moved by	digeser
 Show the whole junction (F)	Tampilkan seluruh persimpangan (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Seret (atau seret kanan): putar tampilan, seret tengah: geser, roda: zoom
+Span wire	Kabel bentang
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	.sco melintang jalan: titik asal di tengah jalan, y sepanjang jalan; dipasang sebagai pengganti tiang, satu untuk semua kabel di atas jalan
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Tidak ada spline kabel: kabelnya sendiri tidak ditampilkan di peta (openOMSI tetap berjalan dengan trolley.txt)
+No mast and no span wire: nothing holds the wire	Tidak ada tiang dan kabel bentang: tidak ada yang menahan kabel
+No frog: nothing is hung where the wire branches	Tidak ada percabangan: tidak ada yang digantung di tempat kabel bercabang
+No insulator: nothing is hung where two sections meet	Tidak ada isolator: tidak ada yang digantung di pertemuan dua seksi
+No crossing piece: nothing is hung where two wires cross	Tidak ada penyilang: tidak ada yang digantung di tempat dua kabel bersilangan
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Kabel di peta ditampilkan oleh model Anda sendiri (dibuat di Blender atau di mana saja, ditaruh di folder konten). Pilih file untuk tiap bagian; bagian yang dikosongkan tidak dipasang.
+The set's files	File kit
+Not in the set yet	Belum ada di kit
+Parts left empty are simply not put on the map	Bagian yang dikosongkan tidak dipasang di peta
+Where supports stand	Tempat penyangga berdiri
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Cara tiang Anda berdiri: seberapa jauh dari kabelnya ia menahan, dan ke arah mana lengan modelnya menjulur
+A span wire stands in the road's middle: masts are not put	Kabel bentang berdiri di tengah jalan: tiang tidak dipasang
+none: not put	tidak ada: tidak dipasang
+chosen	dipilih
+not there	tidak ditemukan
+choose…	pilih…
+Leave this part out of the set	Keluarkan bagian ini dari kit
+search the catalogue	cari di katalog
+The content's spline types: type part of a name or a folder	Tipe spline konten: ketik sebagian nama atau folder
+The content's objects: type part of a name or a folder	Objek konten: ketik sebagian nama atau folder
+Close the catalogue	Tutup katalog
+The catalogue is still being read…	Katalog masih dibaca…
+Reading the models… the grey posts stand where they will be	Membaca model… tiang abu-abu berdiri di tempat model akan berada
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Simpan, lalu letakkan ulang semua yang diletakkan kit ini di peta dengan file-nya yang sekarang (spline kabel, penyangga, dan bagian), dalam satu langkah urungkan
+no wire spline	tidak ada spline kabel
+the wire spline is no pair of wires	spline kabel bukan sepasang kabel
+masts	tiang
+span wires	kabel bentang
+nothing holds it	tidak ada yang menahannya

@@ -4435,3 +4435,34 @@ stop line at	linia zatrzymania na
 moved by	przesunięte o
 Show the whole junction (F)	Pokaż całe skrzyżowanie (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Przeciągnij (lub prawym): obróć widok, środkowym: przesuń, kółko: powiększ
+Span wire	Lina poprzeczna
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Plik .sco w poprzek drogi: początek układu na środku drogi, y wzdłuż drogi; stawiana zamiast słupów, jedna na wszystkie przewody nad drogą
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Brak splajnu przewodu: sam przewód nie jest pokazany na mapie (openOMSI i tak jeździ według trolley.txt)
+No mast and no span wire: nothing holds the wire	Brak słupa i liny poprzecznej: nic nie podtrzymuje przewodu
+No frog: nothing is hung where the wire branches	Brak zwrotnicy: tam, gdzie przewód się rozgałęzia, nic nie wisi
+No insulator: nothing is hung where two sections meet	Brak izolatora: tam, gdzie spotykają się dwie sekcje, nic nie wisi
+No crossing piece: nothing is hung where two wires cross	Brak krzyżownicy: tam, gdzie krzyżują się dwa przewody, nic nie wisi
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Przewód na mapie pokazują Twoje własne modele (zrobione w Blenderze lub gdziekolwiek i włożone do folderu zawartości). Wybierz plik dla każdej części; pusta część nie jest stawiana.
+The set's files	Pliki zestawu
+Not in the set yet	Jeszcze nie w zestawie
+Parts left empty are simply not put on the map	Puste części po prostu nie są stawiane na mapie
+Where supports stand	Gdzie stoją podpory
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Jak stoi Twój słup: jak daleko od swojego przewodu go trzyma i w którą stronę sięga wysięgnik jego modelu
+A span wire stands in the road's middle: masts are not put	Lina poprzeczna stoi na środku drogi: słupy nie są stawiane
+none: not put	brak: nie stawiana
+chosen	wybrano
+not there	nie znaleziono
+choose…	wybierz…
+Leave this part out of the set	Usuń tę część z zestawu
+search the catalogue	szukaj w katalogu
+The content's spline types: type part of a name or a folder	Typy splajnów zawartości: wpisz część nazwy lub folderu
+The content's objects: type part of a name or a folder	Obiekty zawartości: wpisz część nazwy lub folderu
+Close the catalogue	Zamknij katalog
+The catalogue is still being read…	Katalog jest jeszcze wczytywany…
+Reading the models… the grey posts stand where they will be	Wczytywanie modeli… szare słupki stoją tam, gdzie będą
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Zapisz, a potem ułóż na mapie od nowa wszystko, co ułożył ten zestaw, z jego obecnymi plikami (splajn przewodu, podpory i elementy), w jednym kroku cofania
+no wire spline	brak splajnu przewodu
+the wire spline is no pair of wires	splajn przewodu nie jest parą przewodów
+masts	słupy
+span wires	liny poprzeczne
+nothing holds it	nic go nie podtrzymuje
