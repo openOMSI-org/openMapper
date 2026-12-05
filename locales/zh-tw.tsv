@@ -4430,3 +4430,75 @@ stop line at	停止線位置
 moved by	移動量
 Show the whole junction (F)	顯示整個路口 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	拖動（或右鍵拖動）：旋轉視角，中鍵拖動：平移，滾輪：縮放
+files missing on this install:	本機安裝缺少的檔案：
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	點擊放下；R 或 Ctrl+滾輪旋轉，Shift 自由放置，Esc 結束
+Place preset	放置預設集
+put down:	已放下：
+the rest is off the map	其餘超出地圖範圍
+joined to roads:	已連接道路：
+Save as preset…	儲存為預設集…
+Toolbox…	工具箱…
+Crossings	行人穿越道
+Nature	自然
+Street furniture	街道設施
+Select what to keep as a preset in the view first	請先在視圖中選取要保存為預設集的內容
+Toolbox	工具箱
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	將視圖中選取的內容保存為預設集：物件、道路及其連結、路口、交通燈和路徑
+Select what to keep in the view first	請先在視圖中選取要保存的內容
+Take in presets shared as .ompreset files	匯入以 .ompreset 檔案分享的預設集
+openMapper preset	openMapper 預設集
+Presets taken in:	已匯入預設集：
+Read the presets folder again	重新讀取預設集資料夾
+Search by name, category or tag	按名稱、類別或標籤搜尋
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	尚無預設集：在視圖中選取內容（含候車亭的站牌、含紅綠燈的路口），再將其儲存為預設集。
+Shapes	形狀
+Made by openMapper as objects of the map, to change after	由 openMapper 建立為地圖物件，之後可再修改
+Putting down	正在放下
+Stop putting it down (Esc)	停止放下（Esc）
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	在視圖中點擊放下。R／Shift+R 或 Ctrl+滾輪旋轉；靠近道路的自由端時會被吸附（Shift：自由放置）
+Missing on this install:	本機安裝缺少：
+Leave out what uses them	不放置使用這些檔案的內容
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	否則它們仍會放入地圖，以標記顯示，待檔案安裝後便會出現
+Tags:	標籤：
+objects:	物件：
+splines:	Spline：
+Files missing on this install:	本機安裝缺少的檔案：
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	點擊：在點擊處放下。拖動到地圖上：放在該處。右鍵：更多
+Put down	放下
+Click in the view to put it down, as often as wanted	在視圖中點擊放下，次數不限
+Not a favourite	從我的最愛移除
+Favourite	加入我的最愛
+Favourites are listed first	我的最愛會排在最前
+Rename, category, tags…	重新命名、類別、標籤…
+Change its name, category, tags and description	修改其名稱、類別、標籤和說明
+Update from the selection…	以選取內容更新…
+What is selected in the view becomes this preset's content (its name and category stay)	視圖中選取的內容會成為此預設集的內容（名稱和類別保持不變）
+Select what it should hold in the view first	請先在視圖中選取它應包含的內容
+Save it as one .ompreset file to share	儲存為單一 .ompreset 檔案以供分享
+Preset saved:	預設集已儲存：
+Move it to openMapper's bin	移至 openMapper 資源回收桶
+Update preset	更新預設集
+Save as preset	儲存為預設集
+drawing…	繪製中…
+Picture from the view	從視圖取圖
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	以 3D 視圖的中央作為圖片（請先讓選取內容進入畫面：按 F 可對準它）
+Plan picture	平面圖
+Draw the picture from above again, as a plan	從上方重新繪製圖片，作為平面圖
+Bus stop with shelter	有候車亭的巴士站
+Category	類別
+Choose a category the toolbox has	選擇工具箱中已有的類別
+Tags	標籤
+tram, shelter, city	電車, 候車亭, 市區
+Words to find it by, separated by commas	用來搜尋的詞語，以逗號分隔
+Keep it in the toolbox, for every map	保存到工具箱，供所有地圖使用
+Give it a name first	請先命名
+Preset updated	預設集已更新
+Preset saved	預設集已儲存
+The preset could not be saved	無法儲存預設集
+Preset	預設集
+Presets of one category are listed together	同一類別的預設集會列在一起
+Keep the changes	保留變更
+Delete preset	刪除預設集
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	會移至 openMapper 資源回收桶（content/openMapper/bin/presets），之後可從那裡取回。
+Move the preset to the bin	將預設集移至資源回收桶
+Keep the preset	保留預設集

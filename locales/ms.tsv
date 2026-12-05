@@ -4435,3 +4435,75 @@ stop line at	garisan henti pada
 moved by	dialih sebanyak
 Show the whole junction (F)	Tunjuk seluruh simpang (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Seret (atau seret kanan): putar pandangan, seret tengah: anjak, roda: zum
+files missing on this install:	fail tiada pada pemasangan ini:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	klik untuk meletakkannya; R atau Ctrl+roda memutarnya, Shift meletakkannya bebas, Esc menamatkan
+Place preset	Letak pratetap
+put down:	diletakkan:
+the rest is off the map	selebihnya di luar peta
+joined to roads:	dicantum ke jalan:
+Save as preset…	Simpan sebagai pratetap…
+Toolbox…	Kotak alat…
+Crossings	Lintasan
+Nature	Alam semula jadi
+Street furniture	Perabot jalan
+Select what to keep as a preset in the view first	Pilih dahulu dalam pandangan apa yang hendak disimpan sebagai pratetap
+Toolbox	Kotak alat
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Simpan apa yang dipilih dalam pandangan sebagai pratetap: objek, jalan dengan pautannya, lintasan, isyarat dan laluan
+Select what to keep in the view first	Pilih dahulu dalam pandangan apa yang hendak disimpan
+Take in presets shared as .ompreset files	Ambil pratetap yang dikongsi sebagai fail .ompreset
+openMapper preset	Pratetap openMapper
+Presets taken in:	Pratetap diambil:
+Read the presets folder again	Baca semula folder pratetap
+Search by name, category or tag	Cari mengikut nama, kategori atau tag
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Belum ada pratetap: pilih sesuatu dalam pandangan (perhentian dengan pondoknya, lintasan dengan lampunya) dan simpan sebagai pratetap.
+Shapes	Bentuk
+Made by openMapper as objects of the map, to change after	Dibuat oleh openMapper sebagai objek peta, boleh diubah kemudian
+Putting down	Meletakkan
+Stop putting it down (Esc)	Berhenti meletakkan (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Klik dalam pandangan untuk meletakkannya. R / Shift+R atau Ctrl+roda memutarnya; hujung jalan bebas yang didekatinya akan menangkapnya (Shift: letak bebas)
+Missing on this install:	Tiada pada pemasangan ini:
+Leave out what uses them	Abaikan apa yang menggunakannya
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Jika tidak, ia tetap masuk ke peta, dipaparkan sebagai penanda, dan muncul sebaik fail dipasang
+Tags:	Tag:
+objects:	objek:
+splines:	splin:
+Files missing on this install:	Fail tiada pada pemasangan ini:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Klik: letak di tempat anda klik. Seret ke peta: letak di situ. Klik kanan: lagi
+Put down	Letak
+Click in the view to put it down, as often as wanted	Klik dalam pandangan untuk meletakkannya, seberapa kerap yang dikehendaki
+Not a favourite	Buang daripada kegemaran
+Favourite	Tambah ke kegemaran
+Favourites are listed first	Kegemaran disenaraikan dahulu
+Rename, category, tags…	Nama, kategori, tag…
+Change its name, category, tags and description	Ubah nama, kategori, tag dan perihalannya
+Update from the selection…	Kemas kini daripada pilihan…
+What is selected in the view becomes this preset's content (its name and category stay)	Apa yang dipilih dalam pandangan menjadi kandungan pratetap ini (nama dan kategorinya kekal)
+Select what it should hold in the view first	Pilih dahulu dalam pandangan apa yang patut dikandungnya
+Save it as one .ompreset file to share	Simpan sebagai satu fail .ompreset untuk dikongsi
+Preset saved:	Pratetap disimpan:
+Move it to openMapper's bin	Alih ke tong sampah openMapper
+Update preset	Kemas kini pratetap
+Save as preset	Simpan sebagai pratetap
+drawing…	melukis…
+Picture from the view	Gambar daripada pandangan
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Ambil bahagian tengah pandangan 3D sebagai gambar (bingkaikan pilihan dahulu: F memandangnya)
+Plan picture	Gambar pelan
+Draw the picture from above again, as a plan	Lukis semula gambar dari atas, sebagai pelan
+Bus stop with shelter	Perhentian bas berpondok
+Category	Kategori
+Choose a category the toolbox has	Pilih kategori yang sudah ada dalam kotak alat
+Tags	Tag
+tram, shelter, city	trem, pondok, bandar
+Words to find it by, separated by commas	Kata untuk mencarinya, dipisahkan dengan koma
+Keep it in the toolbox, for every map	Simpan dalam kotak alat, untuk setiap peta
+Give it a name first	Beri nama dahulu
+Preset updated	Pratetap dikemas kini
+Preset saved	Pratetap disimpan
+The preset could not be saved	Pratetap tidak dapat disimpan
+Preset	Pratetap
+Presets of one category are listed together	Pratetap dalam satu kategori disenaraikan bersama
+Keep the changes	Simpan perubahan
+Delete preset	Padam pratetap
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	dialih ke tong sampah openMapper (content/openMapper/bin/presets), dari situ ia boleh diambil semula.
+Move the preset to the bin	Alih pratetap ke tong sampah
+Keep the preset	Kekalkan pratetap

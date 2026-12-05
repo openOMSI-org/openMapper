@@ -4435,3 +4435,75 @@ stop line at	zastavovací čára na
 moved by	posunuto o
 Show the whole junction (F)	Zobrazit celou křižovatku (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Tažení (nebo pravým): otáčení pohledu, prostředním: posun, kolečko: přiblížení
+files missing on this install:	chybějící soubory v této instalaci:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	kliknutím umístíte; R nebo Ctrl+kolečko otáčí, Shift umístí volně, Esc ukončí
+Place preset	Umístění předvolby
+put down:	umístěno:
+the rest is off the map	zbytek je mimo mapu
+joined to roads:	připojeno k silnicím:
+Save as preset…	Uložit jako předvolbu…
+Toolbox…	Sada nástrojů…
+Crossings	Přechody pro chodce
+Nature	Příroda
+Street furniture	Městský mobiliář
+Select what to keep as a preset in the view first	Nejprve v pohledu vyberte, co uložit jako předvolbu
+Toolbox	Sada nástrojů
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Uložit vybrané v pohledu jako předvolbu: objekty, silnice s jejich vazbami, přechody, návěstidla a cesty
+Select what to keep in the view first	Nejprve v pohledu vyberte, co uložit
+Take in presets shared as .ompreset files	Načíst předvolby sdílené jako soubory .ompreset
+openMapper preset	Předvolba openMapper
+Presets taken in:	Načtené předvolby:
+Read the presets folder again	Znovu načíst složku předvoleb
+Search by name, category or tag	Hledat podle názvu, kategorie nebo štítku
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Zatím žádné předvolby: vyberte věci v pohledu (zastávku s přístřeškem, přechod se semafory) a uložte je jako předvolbu.
+Shapes	Tvary
+Made by openMapper as objects of the map, to change after	Vytvořeno openMapperem jako objekty mapy, lze později změnit
+Putting down	Umísťování
+Stop putting it down (Esc)	Ukončit umísťování (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Kliknutím v pohledu umístíte. R / Shift+R nebo Ctrl+kolečko otáčí; volný konec silnice poblíž ji zachytí (Shift: umístit volně)
+Missing on this install:	Chybí v této instalaci:
+Leave out what uses them	Vynechat, co je používá
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Jinak se do mapy dostanou i tak, zobrazené jako značky, a objeví se, jakmile budou soubory nainstalovány
+Tags:	Štítky:
+objects:	objekty:
+splines:	spliny:
+Files missing on this install:	Chybějící soubory v této instalaci:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Klik: umístit, kam kliknete. Přetažení na mapu: umístit tam. Pravý klik: další
+Put down	Umístit
+Click in the view to put it down, as often as wanted	Kliknutím v pohledu umístíte, kolikrát chcete
+Not a favourite	Odebrat z oblíbených
+Favourite	Přidat do oblíbených
+Favourites are listed first	Oblíbené jsou uvedeny první
+Rename, category, tags…	Název, kategorie, štítky…
+Change its name, category, tags and description	Změnit název, kategorii, štítky a popis
+Update from the selection…	Aktualizovat z výběru…
+What is selected in the view becomes this preset's content (its name and category stay)	Co je vybráno v pohledu, se stane obsahem této předvolby (název a kategorie zůstanou)
+Select what it should hold in the view first	Nejprve v pohledu vyberte, co má obsahovat
+Save it as one .ompreset file to share	Uložit jako jeden soubor .ompreset ke sdílení
+Preset saved:	Předvolba uložena:
+Move it to openMapper's bin	Přesunout do koše openMapper
+Update preset	Aktualizace předvolby
+Save as preset	Uložit jako předvolbu
+drawing…	kreslení…
+Picture from the view	Obrázek z pohledu
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Použít střed 3D pohledu jako obrázek (nejprve zaměřte výběr: F se na něj podívá)
+Plan picture	Obrázek půdorysu
+Draw the picture from above again, as a plan	Znovu nakreslit obrázek shora, jako půdorys
+Bus stop with shelter	Zastávka s přístřeškem
+Category	Kategorie
+Choose a category the toolbox has	Vyberte kategorii ze sady nástrojů
+Tags	Štítky
+tram, shelter, city	tramvaj, přístřešek, město
+Words to find it by, separated by commas	Slova, podle kterých ji najdete, oddělená čárkami
+Keep it in the toolbox, for every map	Uložit do sady nástrojů, pro každou mapu
+Give it a name first	Nejprve zadejte název
+Preset updated	Předvolba aktualizována
+Preset saved	Předvolba uložena
+The preset could not be saved	Předvolbu nelze uložit
+Preset	Předvolba
+Presets of one category are listed together	Předvolby jedné kategorie jsou uvedeny pohromadě
+Keep the changes	Ponechat změny
+Delete preset	Smazat předvolbu
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	se přesune do koše openMapper (content/openMapper/bin/presets), odkud ji lze vzít zpět.
+Move the preset to the bin	Přesunout předvolbu do koše
+Keep the preset	Ponechat předvolbu

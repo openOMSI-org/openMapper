@@ -4435,3 +4435,75 @@ stop line at	स्टॉप लाइन यहाँ
 moved by	खिसका
 Show the whole junction (F)	पूरा जंक्शन दिखाएँ (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	खींचें (या दायाँ बटन खींचें): व्यू घुमाएँ, बीच का बटन खींचें: खिसकाएँ, व्हील: ज़ूम
+files missing on this install:	इस इंस्टॉल में गायब फ़ाइलें:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	रखने के लिए क्लिक करें; R या Ctrl+व्हील से घुमाएँ, Shift से खुला रखें, Esc से खत्म करें
+Place preset	प्रीसेट लगाएँ
+put down:	रखे गए:
+the rest is off the map	बाकी मैप से बाहर है
+joined to roads:	सड़कों से जुड़े:
+Save as preset…	प्रीसेट के रूप में सेव करें…
+Toolbox…	टूलबॉक्स…
+Crossings	क्रॉसिंग
+Nature	प्रकृति
+Street furniture	स्ट्रीट फ़र्नीचर
+Select what to keep as a preset in the view first	पहले व्यू में वह चुनें जिसे प्रीसेट के रूप में रखना है
+Toolbox	टूलबॉक्स
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	व्यू में चुनी गई चीज़ों को प्रीसेट के रूप में रखें: ऑब्जेक्ट, अपने लिंक के साथ सड़कें, चौराहे, सिग्नल और पथ
+Select what to keep in the view first	पहले व्यू में वह चुनें जो रखना है
+Take in presets shared as .ompreset files	.ompreset फ़ाइलों के रूप में साझा किए गए प्रीसेट इम्पोर्ट करें
+openMapper preset	openMapper प्रीसेट
+Presets taken in:	इम्पोर्ट हुए प्रीसेट:
+Read the presets folder again	प्रीसेट फ़ोल्डर फिर से पढ़ें
+Search by name, category or tag	नाम, श्रेणी या टैग से खोजें
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	अभी कोई प्रीसेट नहीं: व्यू में चीज़ें चुनें (शेल्टर वाला स्टॉप, लाइटों वाला चौराहा) और उन्हें प्रीसेट के रूप में सेव करें।
+Shapes	आकार
+Made by openMapper as objects of the map, to change after	openMapper इन्हें मैप के ऑब्जेक्ट के रूप में बनाता है, बाद में बदले जा सकते हैं
+Putting down	रखा जा रहा है
+Stop putting it down (Esc)	रखना बंद करें (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	रखने के लिए व्यू में क्लिक करें। R / Shift+R या Ctrl+व्हील से घुमाएँ; पास आने पर सड़क का खुला सिरा इसे पकड़ लेता है (Shift: खुला रखें)
+Missing on this install:	इस इंस्टॉल में गायब:
+Leave out what uses them	उन्हें इस्तेमाल करने वाली चीज़ें छोड़ दें
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	नहीं तो वे फिर भी मैप में जाती हैं, मार्कर के रूप में दिखती हैं, और फ़ाइलें इंस्टॉल होते ही दिखने लगती हैं
+Tags:	टैग:
+objects:	ऑब्जेक्ट:
+splines:	स्प्लाइन:
+Files missing on this install:	इस इंस्टॉल में गायब फ़ाइलें:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	क्लिक: जहाँ क्लिक करें वहाँ रखें। मैप पर खींचें: वहाँ रखें। राइट-क्लिक: और विकल्प
+Put down	रखें
+Click in the view to put it down, as often as wanted	रखने के लिए व्यू में क्लिक करें, जितनी बार चाहें
+Not a favourite	पसंदीदा से हटाएँ
+Favourite	पसंदीदा में जोड़ें
+Favourites are listed first	पसंदीदा सबसे पहले दिखते हैं
+Rename, category, tags…	नाम, श्रेणी, टैग…
+Change its name, category, tags and description	इसका नाम, श्रेणी, टैग और विवरण बदलें
+Update from the selection…	चयन से अपडेट करें…
+What is selected in the view becomes this preset's content (its name and category stay)	व्यू में जो चुना है वह इस प्रीसेट की सामग्री बन जाता है (नाम और श्रेणी वही रहते हैं)
+Select what it should hold in the view first	पहले व्यू में वह चुनें जो इसमें होना चाहिए
+Save it as one .ompreset file to share	साझा करने के लिए एक .ompreset फ़ाइल के रूप में सेव करें
+Preset saved:	प्रीसेट सेव हुआ:
+Move it to openMapper's bin	openMapper के बिन में डालें
+Update preset	प्रीसेट अपडेट करें
+Save as preset	प्रीसेट के रूप में सेव करें
+drawing…	बन रहा है…
+Picture from the view	व्यू से तस्वीर
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	3D व्यू के बीच के हिस्से को तस्वीर बनाएँ (पहले चयन को फ़्रेम में लाएँ: F उसे देखता है)
+Plan picture	प्लान तस्वीर
+Draw the picture from above again, as a plan	तस्वीर को ऊपर से फिर से प्लान के रूप में बनाएँ
+Bus stop with shelter	शेल्टर वाला बस स्टॉप
+Category	श्रेणी
+Choose a category the toolbox has	टूलबॉक्स में मौजूद श्रेणी चुनें
+Tags	टैग
+tram, shelter, city	ट्राम, शेल्टर, शहर
+Words to find it by, separated by commas	इसे खोजने के शब्द, कॉमा से अलग
+Keep it in the toolbox, for every map	इसे टूलबॉक्स में रखें, हर मैप के लिए
+Give it a name first	पहले इसे नाम दें
+Preset updated	प्रीसेट अपडेट हुआ
+Preset saved	प्रीसेट सेव हुआ
+The preset could not be saved	प्रीसेट सेव नहीं हो सका
+Preset	प्रीसेट
+Presets of one category are listed together	एक श्रेणी के प्रीसेट साथ में दिखते हैं
+Keep the changes	बदलाव रखें
+Delete preset	प्रीसेट हटाएँ
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	openMapper के बिन (content/openMapper/bin/presets) में चला जाता है, जहाँ से इसे वापस लिया जा सकता है।
+Move the preset to the bin	प्रीसेट को बिन में डालें
+Keep the preset	प्रीसेट रहने दें

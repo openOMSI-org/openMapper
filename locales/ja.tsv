@@ -4435,3 +4435,75 @@ stop line at	停止線位置
 moved by	移動量
 Show the whole junction (F)	交差点全体を表示 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	ドラッグ（または右ドラッグ）：視点を回転、中ボタンドラッグ：移動、ホイール：ズーム
+files missing on this install:	この環境に不足しているファイル：
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	クリックで配置。R または Ctrl+ホイールで回転、Shift で自由配置、Esc で終了
+Place preset	プリセットを配置
+put down:	配置済み：
+the rest is off the map	残りはマップの外
+joined to roads:	道路と接続：
+Save as preset…	プリセットとして保存…
+Toolbox…	ツールボックス…
+Crossings	横断歩道
+Nature	自然
+Street furniture	ストリートファニチャー
+Select what to keep as a preset in the view first	先にビューでプリセットとして保存するものを選択してください
+Toolbox	ツールボックス
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	ビューで選択したものをプリセットとして保存：オブジェクト、リンクを含む道路、交差点、信号、経路
+Select what to keep in the view first	先にビューで保存するものを選択してください
+Take in presets shared as .ompreset files	.ompresetファイルとして共有されたプリセットをインポート
+openMapper preset	openMapperプリセット
+Presets taken in:	インポートしたプリセット：
+Read the presets folder again	プリセットフォルダを再読み込み
+Search by name, category or tag	名前・カテゴリ・タグで検索
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	プリセットはまだありません。ビューで対象（屋根付きの停留所、信号付きの交差点など）を選択し、プリセットとして保存してください。
+Shapes	形状
+Made by openMapper as objects of the map, to change after	openMapperがマップのオブジェクトとして作成します。後から変更できます
+Putting down	配置中
+Stop putting it down (Esc)	配置をやめる（Esc）
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	ビューをクリックして配置。R / Shift+R または Ctrl+ホイールで回転。道路の空いた端に近づくとそこに吸着します（Shift：自由に配置）
+Missing on this install:	この環境に不足：
+Leave out what uses them	それらを使うものは配置しない
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	オフの場合もマップには配置され、マーカーとして表示されます。ファイルをインストールすると表示されます
+Tags:	タグ：
+objects:	オブジェクト：
+splines:	スプライン：
+Files missing on this install:	この環境に不足しているファイル：
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	クリック：クリックした場所に配置。マップへドラッグ：そこに配置。右クリック：その他
+Put down	配置
+Click in the view to put it down, as often as wanted	ビューをクリックして何度でも配置
+Not a favourite	お気に入りから削除
+Favourite	お気に入りに追加
+Favourites are listed first	お気に入りは先頭に表示されます
+Rename, category, tags…	名前・カテゴリ・タグ…
+Change its name, category, tags and description	名前、カテゴリ、タグ、説明を変更
+Update from the selection…	選択範囲で更新…
+What is selected in the view becomes this preset's content (its name and category stay)	ビューで選択したものがこのプリセットの内容になります（名前とカテゴリはそのまま）
+Select what it should hold in the view first	先にビューで含めるものを選択してください
+Save it as one .ompreset file to share	共有用に1つの.ompresetファイルとして保存
+Preset saved:	プリセットを保存しました：
+Move it to openMapper's bin	openMapperのごみ箱へ移動
+Update preset	プリセットを更新
+Save as preset	プリセットとして保存
+drawing…	描画中…
+Picture from the view	ビューから撮影
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	3Dビューの中央を画像にします（先に選択範囲を画面に収めてください：Fで注視）
+Plan picture	平面図
+Draw the picture from above again, as a plan	上から平面図として画像を描き直す
+Bus stop with shelter	屋根付きバス停
+Category	カテゴリ
+Choose a category the toolbox has	ツールボックスにあるカテゴリを選択
+Tags	タグ
+tram, shelter, city	路面電車, 待合所, 市街地
+Words to find it by, separated by commas	検索に使う語句（カンマ区切り）
+Keep it in the toolbox, for every map	ツールボックスに保存し、すべてのマップで使用
+Give it a name first	先に名前を付けてください
+Preset updated	プリセットを更新しました
+Preset saved	プリセットを保存しました
+The preset could not be saved	プリセットを保存できませんでした
+Preset	プリセット
+Presets of one category are listed together	同じカテゴリのプリセットはまとめて表示されます
+Keep the changes	変更を保存
+Delete preset	プリセットを削除
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	はopenMapperのごみ箱（content/openMapper/bin/presets）へ移動され、そこから元に戻せます。
+Move the preset to the bin	プリセットをごみ箱へ移動
+Keep the preset	プリセットを残す

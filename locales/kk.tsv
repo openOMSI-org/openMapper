@@ -4435,3 +4435,75 @@ stop line at	тоқтау сызығы орны
 moved by	жылжу
 Show the whole junction (F)	Бүкіл қиылысты көрсету (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Сүйреу (немесе оң жақпен): көріністі бұру, ортаңғы сүйреу: жылжыту, дөңгелек: масштаб
+files missing on this install:	бұл орнатуда жоқ файлдар:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	қою үшін басыңыз; R немесе Ctrl+дөңгелек бұрады, Shift еркін қояды, Esc аяқтайды
+Place preset	Пресетті қою
+put down:	қойылды:
+the rest is off the map	қалғаны картадан тыс
+joined to roads:	жолдарға қосылды:
+Save as preset…	Пресет ретінде сақтау…
+Toolbox…	Құралдар жинағы…
+Crossings	Өткелдер
+Nature	Табиғат
+Street furniture	Көше жабдықтары
+Select what to keep as a preset in the view first	Алдымен көріністе пресет ретінде сақтайтынды таңдаңыз
+Toolbox	Құралдар жинағы
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Көріністе таңдалғанды пресет ретінде сақтау: нысандар, байланыстары бар жолдар, өткелдер, бағдаршамдар және жүру жолдары
+Select what to keep in the view first	Алдымен көріністе сақтайтынды таңдаңыз
+Take in presets shared as .ompreset files	.ompreset файлдарынан пресеттерді алу
+openMapper preset	openMapper пресеті
+Presets taken in:	Қосылған пресеттер:
+Read the presets folder again	Пресеттер қалтасын қайта оқу
+Search by name, category or tag	Атауы, санаты немесе тегі бойынша іздеу
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Әзірге пресеттер жоқ: көріністе бірдеңе таңдаңыз (павильоны бар аялдама, бағдаршамдары бар қиылыс) және оны пресет ретінде сақтаңыз.
+Shapes	Пішіндер
+Made by openMapper as objects of the map, to change after	openMapper карта нысандары ретінде жасайды, кейін өзгертуге болады
+Putting down	Қойылуда
+Stop putting it down (Esc)	Енді қоймау (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Қою үшін көріністі басыңыз. R / Shift+R немесе Ctrl+дөңгелек бұрайды; жақын тұрған жолдың бос ұшы оны тартып алады (Shift: еркін қою)
+Missing on this install:	Бұл орнатуда жоқ:
+Leave out what uses them	Оларды қолданатындарды қоймау
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Әйтпесе олар бәрібір картаға маркерлер түрінде түседі және файлдар орнатылғанда пайда болады
+Tags:	Тегтер:
+objects:	нысандар:
+splines:	сплайндар:
+Files missing on this install:	Бұл орнатуда жоқ файлдар:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Басу: басқан жерге қою. Картаға сүйреу: сол жерге қою. Оң жақпен басу: тағы
+Put down	Қою
+Click in the view to put it down, as often as wanted	Қою үшін көріністі қанша рет болса да басыңыз
+Not a favourite	Таңдаулылардан алып тастау
+Favourite	Таңдаулыға қосу
+Favourites are listed first	Таңдаулылар бірінші көрсетіледі
+Rename, category, tags…	Атауы, санаты, тегтері…
+Change its name, category, tags and description	Атауын, санатын, тегтерін және сипаттамасын өзгерту
+Update from the selection…	Таңдалғаннан жаңарту…
+What is selected in the view becomes this preset's content (its name and category stay)	Көріністе таңдалған осы пресеттің мазмұнына айналады (атауы мен санаты сақталады)
+Select what it should hold in the view first	Алдымен көріністе оның ішінде не болуы керек екенін таңдаңыз
+Save it as one .ompreset file to share	Бөлісу үшін бір .ompreset файлы ретінде сақтау
+Preset saved:	Пресет сақталды:
+Move it to openMapper's bin	openMapper себетіне жылжыту
+Update preset	Пресетті жаңарту
+Save as preset	Пресет ретінде сақтау
+drawing…	салынуда…
+Picture from the view	Көріністен сурет
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	3D көрінісінің ортасын сурет ретінде алу (алдымен көріністі таңдалғанға бағыттаңыз: F)
+Plan picture	План-сурет
+Draw the picture from above again, as a plan	Суретті қайтадан жоғарыдан, план ретінде салу
+Bus stop with shelter	Павильоны бар аялдама
+Category	Санат
+Choose a category the toolbox has	Бар санатты таңдау
+Tags	Тегтер
+tram, shelter, city	трамвай, павильон, қала
+Words to find it by, separated by commas	Іздеуге арналған сөздер, үтір арқылы
+Keep it in the toolbox, for every map	Кез келген карта үшін құралдар жинағына сақтау
+Give it a name first	Алдымен оған атау беріңіз
+Preset updated	Пресет жаңартылды
+Preset saved	Пресет сақталды
+The preset could not be saved	Пресетті сақтау мүмкін болмады
+Preset	Пресет
+Presets of one category are listed together	Бір санаттағы пресеттер бірге көрсетіледі
+Keep the changes	Өзгерістерді сақтау
+Delete preset	Пресетті жою
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	openMapper себетіне жылжиды (content/openMapper/bin/presets), ол жерден оны қайтаруға болады.
+Move the preset to the bin	Пресетті себетке жылжыту
+Keep the preset	Пресетті қалдыру

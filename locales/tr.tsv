@@ -4435,3 +4435,75 @@ stop line at	durma çizgisi yeri
 moved by	kayma miktarı
 Show the whole junction (F)	Tüm kavşağı göster (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Sürükle (veya sağ tuşla): görünümü döndür, orta tuşla: kaydır, tekerlek: yakınlaştır
+files missing on this install:	bu kurulumda eksik dosyalar:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	koymak için tıklayın; R veya Ctrl+tekerlek döndürür, Shift serbest koyar, Esc bitirir
+Place preset	Hazır ayar yerleştir
+put down:	yerleştirilen:
+the rest is off the map	kalanı haritanın dışında
+joined to roads:	yollara bağlanan:
+Save as preset…	Hazır ayar olarak kaydet…
+Toolbox…	Araç kutusu…
+Crossings	Yaya geçitleri
+Nature	Doğa
+Street furniture	Sokak mobilyaları
+Select what to keep as a preset in the view first	Önce görünümde hazır ayar olarak saklanacakları seçin
+Toolbox	Araç kutusu
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Görünümde seçili olanı hazır ayar olarak sakla: nesneler, bağlantılarıyla yollar, yaya geçitleri, sinyaller ve güzergâhlar
+Select what to keep in the view first	Önce görünümde saklanacakları seçin
+Take in presets shared as .ompreset files	.ompreset dosyası olarak paylaşılan hazır ayarları al
+openMapper preset	openMapper hazır ayarı
+Presets taken in:	Alınan hazır ayarlar:
+Read the presets folder again	Hazır ayarlar klasörünü yeniden oku
+Search by name, category or tag	Ad, kategori veya etikete göre ara
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Henüz hazır ayar yok: görünümde bir şeyler seçin (sundurmalı bir durak, ışıklı bir yaya geçidi) ve hazır ayar olarak kaydedin.
+Shapes	Şekiller
+Made by openMapper as objects of the map, to change after	openMapper tarafından haritanın nesneleri olarak yapılır, sonradan değiştirilebilir
+Putting down	Yerleştiriliyor
+Stop putting it down (Esc)	Yerleştirmeyi bırak (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Koymak için görünüme tıklayın. R / Shift+R veya Ctrl+tekerlek döndürür; yaklaştığı serbest yol ucu onu yakalar (Shift: serbest koy)
+Missing on this install:	Bu kurulumda eksik:
+Leave out what uses them	Bunları kullananları dışarıda bırak
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Aksi halde yine de haritaya girerler, işaretçi olarak gösterilirler ve dosyalar kurulunca görünürler
+Tags:	Etiketler:
+objects:	nesneler:
+splines:	spline:
+Files missing on this install:	Bu kurulumda eksik dosyalar:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Tıkla: tıkladığın yere koy. Haritaya sürükle: oraya koy. Sağ tık: daha fazla
+Put down	Yerleştir
+Click in the view to put it down, as often as wanted	Koymak için görünüme tıklayın, istediğiniz kadar
+Not a favourite	Sık kullanılanlardan çıkar
+Favourite	Sık kullanılanlara ekle
+Favourites are listed first	Sık kullanılanlar önce listelenir
+Rename, category, tags…	Ad, kategori, etiketler…
+Change its name, category, tags and description	Adını, kategorisini, etiketlerini ve açıklamasını değiştir
+Update from the selection…	Seçimden güncelle…
+What is selected in the view becomes this preset's content (its name and category stay)	Görünümde seçili olan bu hazır ayarın içeriği olur (adı ve kategorisi kalır)
+Select what it should hold in the view first	Önce görünümde içermesi gerekenleri seçin
+Save it as one .ompreset file to share	Paylaşmak için tek bir .ompreset dosyası olarak kaydet
+Preset saved:	Hazır ayar kaydedildi:
+Move it to openMapper's bin	openMapper çöp kutusuna taşı
+Update preset	Hazır ayarı güncelle
+Save as preset	Hazır ayar olarak kaydet
+drawing…	çiziliyor…
+Picture from the view	Görünümden resim
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	3B görünümün ortasını resim olarak al (önce seçimi çerçeveleyin: F ona bakar)
+Plan picture	Plan resmi
+Draw the picture from above again, as a plan	Resmi yukarıdan yeniden plan olarak çiz
+Bus stop with shelter	Sundurmalı otobüs durağı
+Category	Kategori
+Choose a category the toolbox has	Araç kutusundaki bir kategoriyi seçin
+Tags	Etiketler
+tram, shelter, city	tramvay, sundurma, şehir
+Words to find it by, separated by commas	Bulmak için kelimeler, virgülle ayrılmış
+Keep it in the toolbox, for every map	Araç kutusunda sakla, her harita için
+Give it a name first	Önce bir ad verin
+Preset updated	Hazır ayar güncellendi
+Preset saved	Hazır ayar kaydedildi
+The preset could not be saved	Hazır ayar kaydedilemedi
+Preset	Hazır ayar
+Presets of one category are listed together	Aynı kategorideki hazır ayarlar birlikte listelenir
+Keep the changes	Değişiklikleri sakla
+Delete preset	Hazır ayarı sil
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	openMapper çöp kutusuna gider (content/openMapper/bin/presets), oradan geri alınabilir.
+Move the preset to the bin	Hazır ayarı çöp kutusuna taşı
+Keep the preset	Hazır ayarı sakla

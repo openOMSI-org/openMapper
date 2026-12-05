@@ -4435,3 +4435,75 @@ stop line at	línia de detenció a
 moved by	desplaçat
 Show the whole junction (F)	Mostra tot el creuament (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrossega (o amb el botó dret): gira la vista, botó central: desplaça, roda: zoom
+files missing on this install:	falten fitxers en aquesta instal·lació:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	fes clic per posar-lo; R o Ctrl+roda el gira, Shift el posa lliurement, Esc acaba
+Place preset	Col·loca el predefinit
+put down:	posats:
+the rest is off the map	la resta queda fora del mapa
+joined to roads:	units a carreteres:
+Save as preset…	Desa com a predefinit…
+Toolbox…	Caixa d'eines…
+Crossings	Passos de vianants
+Nature	Natura
+Street furniture	Mobiliari urbà
+Select what to keep as a preset in the view first	Primer selecciona a la vista què vols desar com a predefinit
+Toolbox	Caixa d'eines
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Desa el que hi ha seleccionat a la vista com a predefinit: objectes, carreteres amb els seus enllaços, passos de vianants, semàfors i carrils
+Select what to keep in the view first	Primer selecciona a la vista què vols desar
+Take in presets shared as .ompreset files	Importa predefinits compartits com a fitxers .ompreset
+openMapper preset	Predefinit d'openMapper
+Presets taken in:	Predefinits importats:
+Read the presets folder again	Torna a llegir la carpeta de predefinits
+Search by name, category or tag	Cerca per nom, categoria o etiqueta
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Encara no hi ha predefinits: selecciona coses a la vista (una parada amb la seva marquesina, un pas de vianants amb els seus semàfors) i desa-les com a predefinit.
+Shapes	Formes
+Made by openMapper as objects of the map, to change after	Creades per openMapper com a objectes del mapa, per canviar-les després
+Putting down	Col·locant
+Stop putting it down (Esc)	Deixa de col·locar-lo (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Fes clic a la vista per posar-lo. R / Shift+R o Ctrl+roda el giren; un extrem lliure de carretera proper l'enganxa (Shift: posa'l lliurement)
+Missing on this install:	Falten en aquesta instal·lació:
+Leave out what uses them	Omet el que els fa servir
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Si no, van al mapa igualment, mostrats com a marcadors, i apareixen un cop instal·lats els fitxers
+Tags:	Etiquetes:
+objects:	objectes:
+splines:	splines:
+Files missing on this install:	Fitxers que falten en aquesta instal·lació:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Clic: posa'l on facis clic. Arrossega'l al mapa: posa'l allà. Clic dret: més
+Put down	Posa
+Click in the view to put it down, as often as wanted	Fes clic a la vista per posar-lo, tantes vegades com vulguis
+Not a favourite	Treu dels preferits
+Favourite	Afegeix als preferits
+Favourites are listed first	Els preferits surten primer
+Rename, category, tags…	Canvia el nom, categoria, etiquetes…
+Change its name, category, tags and description	Canvia'n el nom, la categoria, les etiquetes i la descripció
+Update from the selection…	Actualitza des de la selecció…
+What is selected in the view becomes this preset's content (its name and category stay)	El que hi ha seleccionat a la vista passa a ser el contingut d'aquest predefinit (el nom i la categoria es mantenen)
+Select what it should hold in the view first	Primer selecciona a la vista què ha de contenir
+Save it as one .ompreset file to share	Desa'l com un sol fitxer .ompreset per compartir
+Preset saved:	Predefinit desat:
+Move it to openMapper's bin	Mou-lo a la paperera d'openMapper
+Update preset	Actualitza el predefinit
+Save as preset	Desa com a predefinit
+drawing…	dibuixant…
+Picture from the view	Imatge de la vista
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Fes servir el centre de la vista 3D com a imatge (enquadra primer la selecció: F la mira)
+Plan picture	Imatge en planta
+Draw the picture from above again, as a plan	Torna a dibuixar la imatge des de dalt, com a planta
+Bus stop with shelter	Parada d'autobús amb marquesina
+Category	Categoria
+Choose a category the toolbox has	Tria una categoria que ja tingui la caixa d'eines
+Tags	Etiquetes
+tram, shelter, city	tramvia, marquesina, ciutat
+Words to find it by, separated by commas	Paraules per trobar-lo, separades per comes
+Keep it in the toolbox, for every map	Desa'l a la caixa d'eines, per a tots els mapes
+Give it a name first	Primer posa-li un nom
+Preset updated	Predefinit actualitzat
+Preset saved	Predefinit desat
+The preset could not be saved	No s'ha pogut desar el predefinit
+Preset	Predefinit
+Presets of one category are listed together	Els predefinits d'una mateixa categoria surten junts
+Keep the changes	Conserva els canvis
+Delete preset	Elimina el predefinit
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	va a la paperera d'openMapper (content/openMapper/bin/presets), d'on es pot recuperar.
+Move the preset to the bin	Mou el predefinit a la paperera
+Keep the preset	Conserva el predefinit
