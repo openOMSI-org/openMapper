@@ -3874,15 +3874,11 @@ Could not write the shape	No se pudo escribir la forma
 Now a plain mesh: Tab edits it	Ahora una malla normal: Tab la edita
 Custom shape	Forma libre
 Edit custom shape	Editar forma libre
-New custom shape	Nueva forma libre
 Back to moving the whole shape	Volver a mover la forma entera
 Undo the last change of the shape	Deshacer el último cambio de la forma
 Redo the change of the shape	Rehacer el cambio de la forma
 The name the object has in the catalogue	El nombre del objeto en el catálogo
 Turn into a plain mesh	Convertir en malla normal
-UV check (stripes)	Comprobación UV (rayas)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Elige una imagen o una textura para poner sobre la forma (se copia junto al objeto)
-No texture: red, green and blue stripes that show how a texture would run	Sin textura: rayas rojas, verdes y azules que muestran cómo iría una textura
 Scale U, V (m)	Escala U, V (m)
 Metres one repeat of the texture covers along U	Metros que cubre una repetición de la textura a lo largo de U
 Scale U and V together, keeping their ratio	Escalar U y V juntos, manteniendo su proporción
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Visible también d
 Fit To Mesh	Ajustar a la malla
 Above it (m)	Por encima (m)
 How far above the surface it lies, so the two do not flicker through each other	Cuánto queda por encima de la superficie, para que las dos no parpadeen una a través de la otra
-Detail (m)	Detalle (m)
 Lay it now	Colocar ahora
 Lay the shape on what is under it again (after the road under it has changed)	Volver a colocar la forma sobre lo que hay debajo (después de cambiar la carretera de debajo)
 Done (Tab)	Hecho (Tab)
@@ -4808,3 +4803,79 @@ Drag a rectangle on the Map area tab	Arrastra un rectángulo en la pestaña Áre
 Plan scale	Escala del plano
 How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Cuántas veces es más pequeño el plano que el mapa (1:1000: un metro es un milímetro en papel; 1:5000: la quinta parte de uno)
 Map area	Área del mapa
+Export UV layout	Exportar esquema UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Esquema UV escrito; parte de la forma queda fuera de la imagen («Ajustar una vez» la pone sobre ella una vez)
+UV layout written	Esquema UV escrito
+Export UV grid	Exportar cuadrícula UV
+UV grid written	Cuadrícula UV escrita
+UV grid	Cuadrícula UV
+No texture: the UV grid, whose named cells show how a texture would lie	Sin textura: la cuadrícula UV, cuyas celdas con nombre muestran cómo quedaría una textura
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	La imagen de la cuadrícula UV, en píxeles por lado: celdas de A1 a H8, de A1 a P16 desde 2048
+UV layout	Esquema UV
+The size of the pictures exported, pixels a side	El tamaño de las imágenes exportadas, en píxeles por lado
+Over the grid	Sobre la cuadrícula
+The layout drawn over the UV grid, else on a clear ground	El esquema dibujado sobre la cuadrícula UV; si no, sobre fondo transparente
+Export UV layout…	Exportar esquema UV…
+Export UV grid…	Exportar cuadrícula UV…
+The UV grid itself as a PNG picture	La propia cuadrícula UV como imagen PNG
+Choose the main texture first: a season's picture stands in for it	Elige primero la textura principal: una imagen de estación la sustituye
+Choose the season's picture	Elige la imagen de estación
+Season's picture set	Imagen de estación asignada
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Elige primero una carretera, dos líneas (bordillos, bordes de la carretera) o los splines alrededor de un contorno
+That spline has no width to make a shape of	Ese spline no tiene anchura con la que hacer una forma
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Los splines elegidos no forman un contorno: tienen que unirse extremo con extremo (o elige dos líneas)
+Export to o3d	Exportar a o3d
+Exported to o3d	Exportado a o3d
+Create shape from edges	Forma a partir de bordes
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Una forma entre las carreteras y splines elegidos: una carretera, todo su ancho a lo largo; dos líneas (bordillos, bordes de la carretera), el espacio entre ellas; splines que se unen alrededor de un contorno, lo que encierran
+Draw shape	Dibujar forma
+Mesh resolution (m)	Resolución de la malla (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	La malla de la forma como .o3d, el formato de modelos propio de OMSI, con sus texturas al lado
+Shape selection	Selección en la forma
+A click picks a vertex	Un clic elige un vértice
+A click picks an edge (both its ends)	Un clic elige una arista (sus dos extremos)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Un clic elige una cara: su propia textura y mapeado se le dan con Asignar o con una textura de la franja
+Whole mesh	Malla entera
+A click picks every vertex: the whole mesh moves together	Un clic elige todos los vértices: toda la malla se mueve junta
+The whole shape (pick faces for their own)	Toda la forma (elige caras para darles las suyas)
+faces picked	caras elegidas
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Dar a las caras elegidas este mapeado y la textura elegida en la franja de abajo (o la principal)
+The picked faces back to the shape's own texture and mapping	Devolver a las caras elegidas la textura y el mapeado de la forma
+Move the texture left by an eighth	Mover la textura un octavo a la izquierda
+Move the texture right by an eighth	Mover la textura un octavo a la derecha
+Move the texture up by an eighth	Mover la textura un octavo hacia arriba
+Move the texture down by an eighth	Mover la textura un octavo hacia abajo
+No presets	Sin preajustes
+Load preset	Cargar preajuste
+Use this texture mapping	Usar este mapeado de textura
+Texture mapping presets kept under a name, for every map	Preajustes de mapeado de textura guardados con un nombre, para todos los mapas
+Preset name	Nombre del preajuste
+The name to keep the mapping under	El nombre con el que guardar el mapeado
+Save preset	Guardar preajuste
+Keep this texture mapping under that name (one of the same name is replaced)	Guardar este mapeado de textura con ese nombre (uno con el mismo nombre se sustituye)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Se moja y brilla con la lluvia ([moisture] en el .cfg de la textura)
+Puddles stand on it in the rain ([puddles])	Con la lluvia se forman charcos encima ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	El juego coloca la textura según el lugar en el mundo, como la del suelo, no según el mapeado propio de la forma ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Cómo se dibuja la transparencia de la imagen ([matl_alpha]): nada, recortada donde es transparente, o mezclada
+Surface mode	Tipo de superficie
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	De qué está hecha para las ruedas: su agarre y su sonido ([surface] en el .cfg de la textura)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Sin textura: la forma muestra su aspecto (abajo). Cambia la textura principal o añade una a la franja
+Change main texture	Cambiar la textura principal
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Elige una imagen o una textura para toda la forma (se copia junto al objeto y se añade a la franja)
+Change winter texture	Cambiar la textura de invierno
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	La imagen que muestra la textura en invierno sin nieve (en la carpeta Winter a su lado, donde la busca OMSI 2)
+Change snow texture	Cambiar la textura de nieve
+The picture the texture shows in winter under snow (the WinterSnow folder)	La imagen que muestra la textura en invierno bajo la nieve (la carpeta WinterSnow)
+Change winter snowfall texture	Cambiar la textura de nevada
+The picture the texture shows while snow falls (the WinterSnowfall folder)	La imagen que muestra la textura mientras nieva (la carpeta WinterSnowfall)
+PBR settings	Ajustes PBR
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	Mapas PBR de las texturas del objeto para openOMSI (normales, rugosidad y metal), hechos a partir de las imágenes
+Without a texture	Sin textura
+rainbow	arcoíris
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Bandas de arcoíris a lo largo de U: donde la forma se estrecha o se estira, se comprimen o se abren en abanico, así que el mapeado se ve de un vistazo
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Los triángulos de la forma dibujados donde quedan sobre la textura, en PNG o SVG: pinta una textura encima en cualquier editor de imágenes y vuelve a añadirla (primero «Ajustar una vez» hace que la forma cubra la imagen una sola vez)
+Fit shape	Ajustar la forma
+Click: give it to the picked faces	Clic: dársela a las caras elegidas
+Click: the whole shape wears it (the main texture)	Clic: toda la forma la lleva (la textura principal)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Añadir una imagen o una textura a las texturas de la forma (se copia junto al objeto); las caras elegidas la reciben
+Take the picked texture away: what wore it wears the main texture	Quitar la textura elegida: lo que la llevaba lleva la textura principal

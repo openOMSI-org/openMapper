@@ -90,7 +90,7 @@ impl Editor {
         let hit = s.pick(&view);
         match hit {
             Some(Hit::Edge(r, i, p)) if ctrl => s.add_vertex(s.world(p), Some((r, i, p))),
-            None if ctrl => match at {
+            None | Some(Hit::Face(_)) | Some(Hit::Pair(..)) if ctrl => match at {
                 Some(c) => s.add_vertex(c, None),
                 None => return true,
             },
@@ -102,8 +102,20 @@ impl Editor {
                     return true;
                 }
             }
-            _ => {
-                s.click(hit, shift, false);
+            Some(h) => {
+                // (an edge, a face or the whole mesh: picked, and dragged straight away)
+                s.click(Some(h), shift, false);
+                let held = match h {
+                    Hit::Face(f) => s.pick == crate::shape_edit::Pick::Whole || s.faces.contains(&f),
+                    Hit::Pair(a, b) => s.sel.contains(&a) && s.sel.contains(&b),
+                    _ => !s.sel.is_empty(),
+                };
+                if !held {
+                    return true;
+                }
+            }
+            None => {
+                s.click(None, shift, false);
                 return true;
             }
         }

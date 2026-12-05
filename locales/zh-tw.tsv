@@ -3870,15 +3870,11 @@ Could not write the shape	無法寫入形狀
 Now a plain mesh: Tab edits it	現已是一般網格：按 Tab 編輯
 Custom shape	自訂形狀
 Edit custom shape	編輯自訂形狀
-New custom shape	新增自訂形狀
 Back to moving the whole shape	返回移動整個形狀
 Undo the last change of the shape	復原形狀的上一次變更
 Redo the change of the shape	重做形狀的變更
 The name the object has in the catalogue	物件在目錄中的名稱
 Turn into a plain mesh	轉為一般網格
-UV check (stripes)	UV 檢查（條紋）
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	選擇要鋪在形狀上的圖片或貼圖（會複製到物件旁）
-No texture: red, green and blue stripes that show how a texture would run	無貼圖：紅、綠、藍條紋顯示貼圖的走向
 Scale U, V (m)	縮放 U, V (m)
 Metres one repeat of the texture covers along U	貼圖重複一次在 U 方向涵蓋的公尺數
 Scale U and V together, keeping their ratio	同時縮放 U 和 V，保持比例
@@ -3901,7 +3897,6 @@ Seen from below as well (OMSI draws only the front of a face)	從下方也看得
 Fit To Mesh	貼合網格
 Above it (m)	高出表面 (m)
 How far above the surface it lies, so the two do not flicker through each other	高出表面多少，讓兩者不會互相穿插閃爍
-Detail (m)	細分 (m)
 Lay it now	立即貼合
 Lay the shape on what is under it again (after the road under it has changed)	將形狀重新貼合到其下方的表面（下方道路變更之後）
 Done (Tab)	完成 (Tab)
@@ -4803,3 +4798,79 @@ Drag a rectangle on the Map area tab	在「地圖區域」分頁上拖動畫出�
 Plan scale	平面圖比例
 How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	平面圖比地圖縮小多少倍（1:1000：1 米在紙上即 1 毫米；1:5000：即五分之一毫米）
 Map area	地圖區域
+Export UV layout	匯出 UV 佈局
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV 佈局已寫入；形狀有一部分在圖片之外（「鋪滿一次」可將其恰好鋪到圖片上一次）
+UV layout written	UV 佈局已寫入
+Export UV grid	匯出 UV 格線
+UV grid written	UV 格線已寫入
+UV grid	UV 格線
+No texture: the UV grid, whose named cells show how a texture would lie	無貼圖：UV 格線，以具名的格子顯示貼圖的鋪放方式
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV 格線圖片的邊長像素：格子 A1 至 H8，2048 起為 A1 至 P16
+UV layout	UV 佈局
+The size of the pictures exported, pixels a side	匯出圖片的邊長像素
+Over the grid	疊在格線上
+The layout drawn over the UV grid, else on a clear ground	在 UV 格線上繪製佈局，否則繪製在透明背景上
+Export UV layout…	匯出 UV 佈局…
+Export UV grid…	匯出 UV 格線…
+The UV grid itself as a PNG picture	UV 格線本身，PNG 圖片
+Choose the main texture first: a season's picture stands in for it	請先選擇主貼圖：季節圖片會代替它
+Choose the season's picture	選擇季節圖片
+Season's picture set	已設定季節圖片
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	請先選取一條道路、兩條線（路緣、路邊）或圍成輪廓的 Spline
+That spline has no width to make a shape of	該 Spline 沒有可構成形狀的寬度
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	選取的 Spline 無法構成一個輪廓：它們必須首尾相連（或選取兩條線）
+Export to o3d	匯出為 o3d
+Exported to o3d	已匯出為 o3d
+Create shape from edges	由邊緣建立形狀
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	選取的道路和 Spline 之間的形狀：一條道路時為沿道路的整個寬度；兩條線（路緣、路邊）時為它們之間的空間；首尾相連圍成輪廓的 Spline 時為其圍住的區域
+Draw shape	繪製形狀
+Mesh resolution (m)	網格解析度 (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	形狀的網格匯出為 .o3d（OMSI 自己的模型格式），貼圖放在旁邊
+Shape selection	形狀選取
+A click picks a vertex	按一下選取一個頂點
+A click picks an edge (both its ends)	按一下選取一條邊（兩個端點）
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	按一下選取一個面：用「套用」或條帶中的貼圖給它專屬的貼圖和對應
+Whole mesh	整個網格
+A click picks every vertex: the whole mesh moves together	按一下選取所有頂點：整個網格一起移動
+The whole shape (pick faces for their own)	整個形狀（選取面可個別設定）
+faces picked	個面已選取
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	為選取的面套用此對應和下方條帶中選取的貼圖（或主貼圖）
+The picked faces back to the shape's own texture and mapping	讓選取的面恢復為形狀本身的貼圖和對應
+Move the texture left by an eighth	將貼圖向左移動八分之一
+Move the texture right by an eighth	將貼圖向右移動八分之一
+Move the texture up by an eighth	將貼圖向上移動八分之一
+Move the texture down by an eighth	將貼圖向下移動八分之一
+No presets	沒有預設集
+Load preset	載入預設集
+Use this texture mapping	使用此貼圖對應
+Texture mapping presets kept under a name, for every map	以名稱儲存的貼圖對應預設集，所有地圖通用
+Preset name	預設集名稱
+The name to keep the mapping under	儲存對應所用的名稱
+Save preset	儲存預設集
+Keep this texture mapping under that name (one of the same name is replaced)	以該名稱儲存此貼圖對應（同名的會被取代）
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	下雨時變濕並反光（貼圖 .cfg 中的 [moisture]）
+Puddles stand on it in the rain ([puddles])	下雨時上面會積水（[puddles]）
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	遊戲依世界中的位置鋪設貼圖，像地面那樣，而不是依形狀本身的對應（[terrainmapping]）
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	圖片透明部分的繪製方式（[matl_alpha]）：不處理、在透明處鏤空，或混合
+Surface mode	路面模式
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	對車輪而言它是什麼材質：抓地力和聲音（貼圖 .cfg 中的 [surface]）
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	沒有貼圖：形狀顯示其外觀（見下方）。請更換主貼圖，或在條帶中新增一個
+Change main texture	更換主貼圖
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	為整個形狀選擇圖片或貼圖（會複製到物件旁並新增到條帶）
+Change winter texture	更換冬季貼圖
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	貼圖在無雪冬季顯示的圖片（在旁邊的 Winter 資料夾中，OMSI 2 會在那裡尋找）
+Change snow texture	更換雪天貼圖
+The picture the texture shows in winter under snow (the WinterSnow folder)	貼圖在冬季積雪時顯示的圖片（WinterSnow 資料夾）
+Change winter snowfall texture	更換降雪貼圖
+The picture the texture shows while snow falls (the WinterSnowfall folder)	貼圖在下雪時顯示的圖片（WinterSnowfall 資料夾）
+PBR settings	PBR 設定
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	由圖片產生的物件貼圖的 openOMSI PBR 貼圖（法線、粗糙度和金屬度）
+Without a texture	無貼圖時
+rainbow	彩虹
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	沿 U 方向的彩虹條紋：形狀變窄或拉伸處條紋會收緊或散開，對應一目了然
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	形狀的三角形依其在貼圖上的位置繪製，匯出為 PNG 或 SVG：在任意影像編輯器中在上面繪製貼圖，然後再新增回來（先用「鋪滿一次」讓形狀恰好覆蓋圖片一次）
+Fit shape	貼合形狀
+Click: give it to the picked faces	按一下：套用到選取的面
+Click: the whole shape wears it (the main texture)	按一下：整個形狀使用它（主貼圖）
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	將圖片或貼圖新增到形狀的貼圖中（會複製到物件旁）；選取的面會使用它
+Take the picked texture away: what wore it wears the main texture	移除選取的貼圖：原本使用它的部分改用主貼圖

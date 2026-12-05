@@ -3874,15 +3874,11 @@ Could not write the shape	Kunde inte skriva formen
 Now a plain mesh: Tab edits it	Nu en vanlig mesh: Tab redigerar den
 Custom shape	Egen form
 Edit custom shape	Redigera egen form
-New custom shape	Ny egen form
 Back to moving the whole shape	Tillbaka till att flytta hela formen
 Undo the last change of the shape	Ångra formens senaste ändring
 Redo the change of the shape	Gör om formens ändring
 The name the object has in the catalogue	Namnet objektet har i katalogen
 Turn into a plain mesh	Gör om till en vanlig mesh
-UV check (stripes)	UV-kontroll (ränder)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Välj en bild eller en textur att lägga på formen (den kopieras bredvid objektet)
-No texture: red, green and blue stripes that show how a texture would run	Ingen textur: röda, gröna och blå ränder som visar hur en textur skulle löpa
 Scale U, V (m)	Skala U, V (m)
 Metres one repeat of the texture covers along U	Hur många meter en upprepning av texturen täcker längs U
 Scale U and V together, keeping their ratio	Skala U och V tillsammans och behåll deras förhållande
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Syns även underif
 Fit To Mesh	Anpassa till mesh
 Above it (m)	Ovanför (m)
 How far above the surface it lies, so the two do not flicker through each other	Hur högt ovanför ytan den ligger, så att de två inte flimrar igenom varandra
-Detail (m)	Detalj (m)
 Lay it now	Lägg den nu
 Lay the shape on what is under it again (after the road under it has changed)	Lägg formen på det som är under den igen (efter att vägen under den har ändrats)
 Done (Tab)	Klart (Tab)
@@ -4808,3 +4803,79 @@ Drag a rectangle on the Map area tab	Dra en rektangel på fliken Kartområde
 Plan scale	Planens skala
 How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Hur många gånger mindre planen är än kartan (1:1000: en meter är en millimeter på papper; 1:5000: en femtedel av en)
 Map area	Kartområde
+Export UV layout	Exportera UV-layout
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV-layout skriven; en del av formen ligger utanför bilden (”Anpassa en gång” lägger den på bilden en gång)
+UV layout written	UV-layout skriven
+Export UV grid	Exportera UV-rutnät
+UV grid written	UV-rutnät skrivet
+UV grid	UV-rutnät
+No texture: the UV grid, whose named cells show how a texture would lie	Ingen textur: UV-rutnätet, vars namngivna rutor visar hur en textur skulle ligga
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV-rutnätets bild, pixlar per sida: rutor A1 till H8, från 2048 A1 till P16
+UV layout	UV-layout
+The size of the pictures exported, pixels a side	Storleken på de exporterade bilderna, pixlar per sida
+Over the grid	Över rutnätet
+The layout drawn over the UV grid, else on a clear ground	Layouten ritad över UV-rutnätet, annars på genomskinlig bakgrund
+Export UV layout…	Exportera UV-layout…
+Export UV grid…	Exportera UV-rutnät…
+The UV grid itself as a PNG picture	Själva UV-rutnätet som PNG-bild
+Choose the main texture first: a season's picture stands in for it	Välj huvudtexturen först: en säsongsbild ersätter den
+Choose the season's picture	Välj säsongsbilden
+Season's picture set	Säsongsbild satt
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Markera först en väg, två linjer (trottoarkanter, vägkanter) eller splines runt en kontur
+That spline has no width to make a shape of	Den splinen har ingen bredd att göra en form av
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	De markerade splinesen bildar inte en kontur: de måste mötas ände mot ände (eller markera två linjer)
+Export to o3d	Exportera till o3d
+Exported to o3d	Exporterat till o3d
+Create shape from edges	Form från kanter
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	En form mellan de markerade vägarna och splinesen: en väg, hela dess bredd längs den; två linjer (trottoarkanter, vägkanter), utrymmet mellan dem; splines som sluter sig runt en kontur, det de omsluter
+Draw shape	Rita form
+Mesh resolution (m)	Meshupplösning (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	Formens mesh som .o3d, OMSI:s eget modellformat, med texturerna bredvid
+Shape selection	Markering i formen
+A click picks a vertex	Ett klick markerar ett hörn
+A click picks an edge (both its ends)	Ett klick markerar en kant (båda dess ändar)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Ett klick markerar en yta: den får sin egen textur och mappning med Tilldela eller en textur i remsan
+Whole mesh	Hela meshen
+A click picks every vertex: the whole mesh moves together	Ett klick markerar alla hörn: hela meshen flyttas tillsammans
+The whole shape (pick faces for their own)	Hela formen (markera ytor för deras egen)
+faces picked	ytor markerade
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Ge de markerade ytorna den här mappningen och texturen som är vald i remsan nedan (eller huvudtexturen)
+The picked faces back to the shape's own texture and mapping	De markerade ytorna tillbaka till formens egen textur och mappning
+Move the texture left by an eighth	Flytta texturen åt vänster en åttondel
+Move the texture right by an eighth	Flytta texturen åt höger en åttondel
+Move the texture up by an eighth	Flytta texturen uppåt en åttondel
+Move the texture down by an eighth	Flytta texturen nedåt en åttondel
+No presets	Inga förval
+Load preset	Läs in förval
+Use this texture mapping	Använd den här texturmappningen
+Texture mapping presets kept under a name, for every map	Förval för texturmappning sparade under ett namn, för alla kartor
+Preset name	Förvalets namn
+The name to keep the mapping under	Namnet som mappningen sparas under
+Save preset	Spara förval
+Keep this texture mapping under that name (one of the same name is replaced)	Spara den här texturmappningen under det namnet (ett med samma namn ersätts)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Blir våt och glänser i regn ([moisture] i texturens .cfg)
+Puddles stand on it in the rain ([puddles])	Vattenpölar blir stående på den i regn ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	Spelet lägger texturen efter platsen i världen, som markens, inte efter formens egen mappning ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Hur bildens genomskinlighet ritas ([matl_alpha]): inte alls, urklippt där den är genomskinlig, eller blandad
+Surface mode	Underlag
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Vad den är gjord av för hjulen: deras grepp och ljud ([surface] i texturens .cfg)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Ingen textur: formen visar sitt utseende (nedan). Byt huvudtextur eller lägg till en i remsan
+Change main texture	Byt huvudtextur
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Välj en bild eller en textur för hela formen (den kopieras bredvid objektet och läggs till i remsan)
+Change winter texture	Byt vintertextur
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	Bilden texturen visar på vintern utan snö (i mappen Winter bredvid den, där OMSI 2 letar efter den)
+Change snow texture	Byt snötextur
+The picture the texture shows in winter under snow (the WinterSnow folder)	Bilden texturen visar på vintern under snö (mappen WinterSnow)
+Change winter snowfall texture	Byt snöfallstextur
+The picture the texture shows while snow falls (the WinterSnowfall folder)	Bilden texturen visar medan det snöar (mappen WinterSnowfall)
+PBR settings	PBR-inställningar
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	openOMSI:s PBR-kartor för objektets texturer (normal, roughness och metall), gjorda av bilderna
+Without a texture	Utan textur
+rainbow	regnbåge
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Regnbågsband längs U: där formen smalnar av eller sträcks ut trycks de ihop eller breder ut sig, så mappningen syns direkt
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Formens trianglar ritade där de ligger på texturen, som PNG eller SVG: måla en textur över den i valfritt bildprogram och lägg till den igen (”Anpassa en gång” först får formen att täcka bilden exakt en gång)
+Fit shape	Anpassa formen
+Click: give it to the picked faces	Klick: ge den till de markerade ytorna
+Click: the whole shape wears it (the main texture)	Klick: hela formen bär den (huvudtexturen)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Lägg till en bild eller en textur till formens texturer (den kopieras bredvid objektet); de markerade ytorna får den
+Take the picked texture away: what wore it wears the main texture	Ta bort den valda texturen: det som bar den får huvudtexturen

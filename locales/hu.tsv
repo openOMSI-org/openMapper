@@ -3874,15 +3874,11 @@ Could not write the shape	Az alakzat nem írható ki
 Now a plain mesh: Tab edits it	Most egyszerű háló: a Tab szerkeszti
 Custom shape	Egyéni alakzat
 Edit custom shape	Alakzat szerkesztése
-New custom shape	Új egyéni alakzat
 Back to moving the whole shape	Vissza a teljes alakzat mozgatásához
 Undo the last change of the shape	Az alakzat utolsó változásának visszavonása
 Redo the change of the shape	Az alakzat változásának újra végrehajtása
 The name the object has in the catalogue	Az objektum neve a katalógusban
 Turn into a plain mesh	Átalakítás egyszerű hálóvá
-UV check (stripes)	UV-ellenőrzés (csíkok)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Válassz képet vagy textúrát az alakzatra (az objektum mellé másolódik)
-No texture: red, green and blue stripes that show how a texture would run	Textúra nélkül: piros, zöld és kék csíkok mutatják, hogyan futna a textúra
 Scale U, V (m)	U, V méretezés (m)
 Metres one repeat of the texture covers along U	Hány métert fed le a textúra egy ismétlése az U mentén
 Scale U and V together, keeping their ratio	U és V együttes méretezése, az arányuk megtartásával
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Alulról is látsz
 Fit To Mesh	Hálóra illesztés
 Above it (m)	Fölötte (m)
 How far above the surface it lies, so the two do not flicker through each other	Milyen magasan fekszik a felület fölött, hogy a kettő ne villódzzon át egymáson
-Detail (m)	Részletesség (m)
 Lay it now	Ráfektetés most
 Lay the shape on what is under it again (after the road under it has changed)	Az alakzat újbóli ráfektetése arra, ami alatta van (miután az alatta lévő út megváltozott)
 Done (Tab)	Kész (Tab)
@@ -4808,3 +4803,79 @@ Drag a rectangle on the Map area tab	Húzz ki egy téglalapot a „Térképterü
 Plan scale	A rajz méretaránya
 How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Hányszor kisebb a rajz a térképnél (1:1000: egy méter a papíron egy milliméter; 1:5000: annak ötöde)
 Map area	Térképterület
+Export UV layout	UV-elrendezés exportálása
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV-elrendezés kiírva; az alakzat egy része a képen kívül esik (az „Illesztés egyszer” egyszer ráfekteti)
+UV layout written	UV-elrendezés kiírva
+Export UV grid	UV-rács exportálása
+UV grid written	UV-rács kiírva
+UV grid	UV-rács
+No texture: the UV grid, whose named cells show how a texture would lie	Textúra nélkül: az UV-rács, amelynek feliratozott cellái mutatják, hogyan feküdne a textúra
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Az UV-rács képe, pixel oldalanként: cellák A1-től H8-ig, 2048-tól A1-től P16-ig
+UV layout	UV-elrendezés
+The size of the pictures exported, pixels a side	Az exportált képek mérete, pixel oldalanként
+Over the grid	A rács fölött
+The layout drawn over the UV grid, else on a clear ground	Az elrendezés az UV-rácsra rajzolva, különben átlátszó háttérre
+Export UV layout…	UV-elrendezés exportálása…
+Export UV grid…	UV-rács exportálása…
+The UV grid itself as a PNG picture	Maga az UV-rács PNG-képként
+Choose the main texture first: a season's picture stands in for it	Előbb válaszd ki a fő textúrát: az évszakkép helyettesíti
+Choose the season's picture	Válaszd ki az évszakképet
+Season's picture set	Évszakkép beállítva
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Előbb jelölj ki egy utat, két vonalat (szegélyeket, útszéleket) vagy egy körvonalat körülvevő spline-okat
+That spline has no width to make a shape of	Ennek a spline-nak nincs szélessége, amiből alakzat lehetne
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	A kijelölt spline-ok nem alkotnak egy körvonalat: végükkel egymáshoz kell csatlakozniuk (vagy jelölj ki két vonalat)
+Export to o3d	Exportálás o3d-be
+Exported to o3d	Exportálva o3d-be
+Create shape from edges	Alakzat szélekből
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Alakzat a kijelölt utak és spline-ok között: egy út — a teljes szélessége végig rajta; két vonal (szegélyek, útszélek) — a köztük lévő tér; körvonallá záródó spline-ok — amit bezárnak
+Draw shape	Alakzat rajzolása
+Mesh resolution (m)	Hálófelbontás (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	Az alakzat hálója .o3d-ként, az OMSI saját modellformátumában, mellette a textúrái
+Shape selection	Kijelölés az alakzatban
+A click picks a vertex	Kattintás egy csúcsot jelöl ki
+A click picks an edge (both its ends)	Kattintás egy élt jelöl ki (mindkét végét)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Kattintás egy lapot jelöl ki: saját textúráját és leképezését a „Hozzárendelés” vagy a csík egy textúrája adja meg
+Whole mesh	Teljes háló
+A click picks every vertex: the whole mesh moves together	Kattintás minden csúcsot kijelöl: az egész háló együtt mozog
+The whole shape (pick faces for their own)	Az egész alakzat (jelölj ki lapokat a sajátjukhoz)
+faces picked	lap kijelölve
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	A kijelölt lapok kapják ezt a leképezést és a lenti csíkban kijelölt textúrát (vagy a főt)
+The picked faces back to the shape's own texture and mapping	A kijelölt lapok visszaállítása az alakzat saját textúrájára és leképezésére
+Move the texture left by an eighth	A textúra eltolása balra egy nyolcaddal
+Move the texture right by an eighth	A textúra eltolása jobbra egy nyolcaddal
+Move the texture up by an eighth	A textúra eltolása felfelé egy nyolcaddal
+Move the texture down by an eighth	A textúra eltolása lefelé egy nyolcaddal
+No presets	Nincsenek készletek
+Load preset	Készlet betöltése
+Use this texture mapping	Ennek a textúraleképezésnek a használata
+Texture mapping presets kept under a name, for every map	Név alatt tárolt textúraleképezés-készletek, minden térképhez
+Preset name	Készlet neve
+The name to keep the mapping under	A név, amely alatt a leképezés tárolódik
+Save preset	Készlet mentése
+Keep this texture mapping under that name (one of the same name is replaced)	Ennek a textúraleképezésnek a mentése ezen a néven (az azonos nevű lecserélődik)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Esőben nedves lesz és csillog ([moisture] a textúra .cfg-jében)
+Puddles stand on it in the rain ([puddles])	Esőben tócsák állnak rajta ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	A játék a textúrát a világbeli hely szerint teszi fel, mint a talajét, nem az alakzat saját leképezése szerint ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Hogyan rajzolódik a kép átlátszósága ([matl_alpha]): sehogy, kivágva ott, ahol átlátszó, vagy keverve
+Surface mode	Felület
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Miből van a kerekek számára: tapadásuk és hangjuk ([surface] a textúra .cfg-jében)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Nincs textúra: az alakzat a saját megjelenését mutatja (lent). Cseréld le a fő textúrát, vagy adj egyet a csíkhoz
+Change main texture	Fő textúra cseréje
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Válassz képet vagy textúrát az egész alakzathoz (az objektum mellé másolódik, és a csíkhoz adódik)
+Change winter texture	Téli textúra cseréje
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	A textúra képe télen hó nélkül (a mellette lévő Winter mappában, ahol az OMSI 2 keresi)
+Change snow texture	Havas textúra cseréje
+The picture the texture shows in winter under snow (the WinterSnow folder)	A textúra képe télen hó alatt (a WinterSnow mappa)
+Change winter snowfall texture	Havazási textúra cseréje
+The picture the texture shows while snow falls (the WinterSnowfall folder)	A textúra képe havazás közben (a WinterSnowfall mappa)
+PBR settings	PBR-beállítások
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	Az objektum textúráinak PBR-térképei az openOMSI számára (normál, érdesség és fém), a képekből készítve
+Without a texture	Textúra nélkül
+rainbow	szivárvány
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Szivárványcsíkok U mentén: ahol az alakzat szűkül vagy nyúlik, összenyomódnak vagy szétterülnek, így a leképezés egy pillantásra látszik
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Az alakzat háromszögei oda rajzolva, ahol a textúrán fekszenek, PNG vagy SVG formátumban: fess rá textúrát bármelyik képszerkesztőben, és add hozzá újra (előbb az „Illesztés egyszer”, hogy az alakzat pontosan egyszer fedje le a képet)
+Fit shape	Alakzat illesztése
+Click: give it to the picked faces	Kattintás: megadása a kijelölt lapoknak
+Click: the whole shape wears it (the main texture)	Kattintás: az egész alakzat ezt viseli (fő textúra)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Kép vagy textúra hozzáadása az alakzat textúráihoz (az objektum mellé másolódik); a kijelölt lapok megkapják
+Take the picked texture away: what wore it wears the main texture	A kijelölt textúra eltávolítása: ami viselte, a fő textúrát kapja

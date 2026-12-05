@@ -3874,15 +3874,11 @@ Could not write the shape	Không ghi được hình
 Now a plain mesh: Tab edits it	Giờ là lưới thường: Tab để sửa
 Custom shape	Hình tùy chỉnh
 Edit custom shape	Sửa hình tùy chỉnh
-New custom shape	Hình tùy chỉnh mới
 Back to moving the whole shape	Quay lại di chuyển cả hình
 Undo the last change of the shape	Hoàn tác thay đổi cuối của hình
 Redo the change of the shape	Làm lại thay đổi của hình
 The name the object has in the catalogue	Tên của đối tượng trong danh mục
 Turn into a plain mesh	Chuyển thành lưới thường
-UV check (stripes)	Kiểm tra UV (sọc)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Chọn ảnh hoặc texture để trải lên hình (được chép cạnh đối tượng)
-No texture: red, green and blue stripes that show how a texture would run	Không có texture: sọc đỏ, xanh lá và xanh dương cho thấy texture sẽ chạy thế nào
 Scale U, V (m)	Tỉ lệ U, V (m)
 Metres one repeat of the texture covers along U	Số mét một lần lặp texture phủ theo U
 Scale U and V together, keeping their ratio	Đổi tỉ lệ U và V cùng nhau, giữ nguyên tỉ số
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Nhìn thấy cả 
 Fit To Mesh	Bám theo lưới
 Above it (m)	Cao hơn (m)
 How far above the surface it lies, so the two do not flicker through each other	Nằm cao hơn bề mặt bao nhiêu, để hai lớp không nhấp nháy xuyên qua nhau
-Detail (m)	Chi tiết (m)
 Lay it now	Trải ngay
 Lay the shape on what is under it again (after the road under it has changed)	Trải lại hình lên thứ bên dưới nó (sau khi đường bên dưới thay đổi)
 Done (Tab)	Xong (Tab)
@@ -4808,3 +4803,79 @@ Drag a rectangle on the Map area tab	Kéo một hình chữ nhật trên thẻ V
 Plan scale	Tỷ lệ sơ đồ
 How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Sơ đồ nhỏ hơn bản đồ bao nhiêu lần (1:1000: một mét thành một milimét trên giấy; 1:5000: một phần năm milimét)
 Map area	Vùng bản đồ
+Export UV layout	Xuất bố cục UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Đã ghi bố cục UV; một phần hình nằm ngoài ảnh ("Khớp một lần" sẽ đặt nó lên ảnh đúng một lần)
+UV layout written	Đã ghi bố cục UV
+Export UV grid	Xuất lưới UV
+UV grid written	Đã ghi lưới UV
+UV grid	Lưới UV
+No texture: the UV grid, whose named cells show how a texture would lie	Không có texture: lưới UV, các ô có tên cho thấy texture sẽ nằm thế nào
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Ảnh lưới UV, số pixel mỗi cạnh: ô A1 đến H8, từ 2048 là A1 đến P16
+UV layout	Bố cục UV
+The size of the pictures exported, pixels a side	Kích thước ảnh xuất ra, số pixel mỗi cạnh
+Over the grid	Trên lưới
+The layout drawn over the UV grid, else on a clear ground	Vẽ bố cục lên trên lưới UV, nếu không thì trên nền trong suốt
+Export UV layout…	Xuất bố cục UV…
+Export UV grid…	Xuất lưới UV…
+The UV grid itself as a PNG picture	Chính lưới UV dưới dạng ảnh PNG
+Choose the main texture first: a season's picture stands in for it	Hãy chọn texture chính trước: ảnh của mùa sẽ thay thế nó
+Choose the season's picture	Chọn ảnh của mùa
+Season's picture set	Đã đặt ảnh của mùa
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Hãy chọn trước một con đường, hai đường (lề đường, mép đường) hoặc các spline bao quanh một đường viền
+That spline has no width to make a shape of	Spline đó không có chiều rộng để tạo hình
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Các spline đã chọn không tạo thành một đường viền: chúng phải nối đầu với đuôi (hoặc chọn hai đường)
+Export to o3d	Xuất sang o3d
+Exported to o3d	Đã xuất sang o3d
+Create shape from edges	Tạo hình từ các mép
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Một hình giữa các đường và spline đã chọn: một con đường, toàn bộ chiều rộng dọc theo nó; hai đường (lề đường, mép đường), khoảng giữa chúng; các spline nối thành một đường viền, phần mà chúng khép kín
+Draw shape	Vẽ hình
+Mesh resolution (m)	Độ phân giải lưới (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	Lưới của hình dưới dạng .o3d, định dạng mô hình riêng của OMSI, kèm các texture bên cạnh
+Shape selection	Chọn trong hình
+A click picks a vertex	Một cú nhấp chọn một đỉnh
+A click picks an edge (both its ends)	Một cú nhấp chọn một cạnh (cả hai đầu của nó)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Một cú nhấp chọn một mặt: texture và ánh xạ riêng được gán cho nó bằng "Gán" hoặc một texture trong dải
+Whole mesh	Toàn bộ lưới
+A click picks every vertex: the whole mesh moves together	Một cú nhấp chọn mọi đỉnh: toàn bộ lưới di chuyển cùng nhau
+The whole shape (pick faces for their own)	Toàn bộ hình (chọn mặt để gán riêng)
+faces picked	mặt đã chọn
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Gán cho các mặt đã chọn ánh xạ này và texture đã chọn ở dải bên dưới (hoặc texture chính)
+The picked faces back to the shape's own texture and mapping	Đưa các mặt đã chọn về texture và ánh xạ của chính hình
+Move the texture left by an eighth	Dịch texture sang trái một phần tám
+Move the texture right by an eighth	Dịch texture sang phải một phần tám
+Move the texture up by an eighth	Dịch texture lên trên một phần tám
+Move the texture down by an eighth	Dịch texture xuống dưới một phần tám
+No presets	Không có mẫu đặt sẵn
+Load preset	Tải mẫu đặt sẵn
+Use this texture mapping	Dùng ánh xạ texture này
+Texture mapping presets kept under a name, for every map	Các mẫu ánh xạ texture được lưu theo tên, dùng cho mọi bản đồ
+Preset name	Tên mẫu
+The name to keep the mapping under	Tên để lưu ánh xạ
+Save preset	Lưu mẫu
+Keep this texture mapping under that name (one of the same name is replaced)	Lưu ánh xạ texture này dưới tên đó (mẫu cùng tên sẽ bị thay thế)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Bị ướt và bóng lên khi mưa ([moisture] trong .cfg của texture)
+Puddles stand on it in the rain ([puddles])	Có vũng nước đọng trên đó khi mưa ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	Trò chơi đặt texture theo vị trí trong thế giới, như của mặt đất, chứ không theo ánh xạ riêng của hình ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Cách vẽ độ trong suốt của ảnh ([matl_alpha]): không vẽ, cắt bỏ chỗ trong suốt, hoặc hòa trộn
+Surface mode	Chế độ bề mặt
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Nó làm bằng gì đối với bánh xe: độ bám và âm thanh ([surface] trong .cfg của texture)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Chưa có texture: hình hiển thị diện mạo của nó (bên dưới). Đổi texture chính, hoặc thêm một texture vào dải
+Change main texture	Đổi texture chính
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Chọn một ảnh hoặc texture cho toàn bộ hình (được chép cạnh đối tượng và thêm vào dải)
+Change winter texture	Đổi texture mùa đông
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	Ảnh mà texture hiển thị vào mùa đông khi không có tuyết (trong thư mục Winter cạnh nó, nơi OMSI 2 tìm)
+Change snow texture	Đổi texture tuyết
+The picture the texture shows in winter under snow (the WinterSnow folder)	Ảnh mà texture hiển thị vào mùa đông dưới tuyết (thư mục WinterSnow)
+Change winter snowfall texture	Đổi texture tuyết rơi
+The picture the texture shows while snow falls (the WinterSnowfall folder)	Ảnh mà texture hiển thị khi tuyết đang rơi (thư mục WinterSnowfall)
+PBR settings	Cài đặt PBR
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	Các bản đồ PBR của openOMSI cho texture của đối tượng (normal, độ nhám và kim loại), được tạo từ các ảnh
+Without a texture	Khi không có texture
+rainbow	cầu vồng
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Các dải cầu vồng dọc theo U: nơi hình hẹp lại hay giãn ra, chúng co lại hoặc xòe ra, nên nhìn qua là thấy cách ánh xạ
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Các tam giác của hình được vẽ đúng chỗ chúng nằm trên texture, dạng PNG hoặc SVG: vẽ texture lên đó trong bất kỳ trình chỉnh sửa ảnh nào rồi thêm lại vào ("Khớp một lần" trước đó giúp hình phủ ảnh đúng một lần)
+Fit shape	Khớp hình
+Click: give it to the picked faces	Nhấp: gán cho các mặt đã chọn
+Click: the whole shape wears it (the main texture)	Nhấp: toàn bộ hình dùng nó (texture chính)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Thêm một ảnh hoặc texture vào các texture của hình (được chép cạnh đối tượng); các mặt đã chọn sẽ nhận nó
+Take the picked texture away: what wore it wears the main texture	Bỏ texture đã chọn: những gì đang dùng nó sẽ dùng texture chính

@@ -21,7 +21,7 @@ use crate::editable::{self, Source};
 use crate::gizmo::{self, View};
 use crate::install::Roots;
 use crate::render::{FrameExtras, OverlayPoint};
-use crate::shape::{CustomShape, Vid, UV_CHECK};
+use crate::shape::{CustomShape, Vid};
 use crate::shape_fit::Cover;
 
 /// What is under the cursor in the vertex mode.
@@ -30,6 +30,21 @@ pub enum Hit {
     Vertex(Vid),
     /// A point (the object's frame) on the edge of ring `.0` from its vertex `.1` to the next.
     Edge(usize, usize, Vec3),
+    /// An edge between two triangles inside the shape (edge selection).
+    Pair(Vid, Vid),
+    /// A triangle (face selection, or the whole mesh).
+    Face([Vid; 3]),
+}
+
+/// What a click picks (OMSI editors' "shape selection").
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum Pick {
+    #[default]
+    Vertices,
+    Edges,
+    Faces,
+    /// Every vertex: the whole mesh moves together.
+    Whole,
 }
 
 /// An outline being clicked out on the map (world points): a new shape, or a hole in the
@@ -56,6 +71,9 @@ pub struct Session {
     /// The vertex mode: vertices are picked and moved, not the object.
     pub editing: bool,
     pub sel: BTreeSet<Vid>,
+    /// What a click picks, and the faces picked (face selection: their vertices are `sel`).
+    pub pick: Pick,
+    pub faces: BTreeSet<[Vid; 3]>,
     pub hover: Option<Hit>,
     /// The last vertex clicked, and when (a second click soon takes its outline or hole).
     pub last_click: Option<(Vid, Instant)>,
@@ -77,6 +95,14 @@ pub struct Session {
     drag_base: Option<CustomShape>,
     /// A number of the panel is being dragged: its changes are one step of undo.
     pub panel_drag: bool,
+    /// The texture mapping presets (by name), and the name being typed for a new one.
+    pub presets: Vec<(String, crate::shape::UvMap)>,
+    pub preset_name: String,
+    /// The texture of the strip last clicked.
+    pub strip_pick: Option<usize>,
+    /// The UV layout's export: its size (pixels a side), and whether it is drawn over the grid.
+    pub export_size: u32,
+    pub export_over: bool,
     /// The object's `texture` folder.
     pub tex_dir: std::path::PathBuf,
 }
@@ -96,6 +122,8 @@ impl Session {
             src,
             editing: false,
             sel: BTreeSet::new(),
+            pick: Pick::Vertices,
+            faces: BTreeSet::new(),
             hover: None,
             last_click: None,
             dirty: false,
@@ -110,6 +138,11 @@ impl Session {
             redo: Vec::new(),
             drag_base: None,
             panel_drag: false,
+            presets: Vec::new(),
+            preset_name: String::new(),
+            strip_pick: None,
+            export_size: 1024,
+            export_over: true,
             tex_dir,
         }
     }
@@ -177,6 +210,7 @@ impl Session {
     fn after_undo(&mut self) {
         let shape = self.shape().clone();
         self.sel.retain(|id| shape.vertex(*id).is_some());
+        self.faces.clear();
         self.drag_base = None;
         self.changed();
     }
@@ -200,13 +234,15 @@ impl Session {
     }
 
     /// Write the files once a change has rested a moment (or at once with `now`): whether
-    /// they were written. A shape with no texture of its own gets the UV check.
+    /// they were written. Its look's picture is written beside it, and the `.cfg` of each of its
+    /// textures (OMSI's wetness, puddles, ground mapping and surface).
     pub fn write_if_due(&mut self, roots: &Roots, now: bool) -> anyhow::Result<bool> {
         if !self.dirty || self.rebuild || self.drag_base.is_some() || (!now && self.changed_at.elapsed().as_millis() < 300) {
             return Ok(false);
         }
-        if self.shape().texture.is_none() {
-            write_uv_check(&self.tex_dir)?;
+        write_look(&self.tex_dir, self.shape())?;
+        for t in &self.shape().textures {
+            write_cfg(&self.tex_dir, t)?;
         }
         editable::save(roots, &self.rel, &self.src)?;
         self.dirty = false;
@@ -238,6 +274,27 @@ impl Session {
     /// of the outline or a hole.
     pub fn pick(&self, view: &View) -> Option<Hit> {
         let shape = self.shape();
+        match self.pick {
+            Pick::Faces | Pick::Whole => return self.face_under(view).map(Hit::Face),
+            Pick::Edges => {
+                // (the outline's and the holes' edges first: a Ctrl+click puts a vertex in there)
+                if let Some(h) = self.ring_edge_under(view) {
+                    return Some(h);
+                }
+                let mut best: Option<(f64, Vid, Vid)> = None;
+                for t in shape.triangles() {
+                    for (a, b) in [(t[0], t[1]), (t[1], t[2]), (t[2], t[0])] {
+                        let (Some(pa), Some(pb)) = (shape.vertex(a), shape.vertex(b)) else { continue };
+                        let Some(d) = seg_px(view, self.world(pa), self.world(pb)).map(|x| x.0) else { continue };
+                        if d <= PICK_PX * 0.7 && best.is_none_or(|e| d < e.0) {
+                            best = Some((d, a.min(b), a.max(b)));
+                        }
+                    }
+                }
+                return best.map(|(_, a, b)| Hit::Pair(a, b));
+            }
+            Pick::Vertices => {}
+        }
         let mut best: Option<(f64, Vid)> = None;
         for (id, p) in shape.vertices() {
             let Some(s) = view_px(view, self.world(p)) else { continue };
@@ -249,17 +306,65 @@ impl Session {
         if let Some((_, id)) = best {
             return Some(Hit::Vertex(id));
         }
+        self.ring_edge_under(view)
+    }
+
+    /// The edge of the outline or a hole nearest the cursor, within a few points.
+    fn ring_edge_under(&self, view: &View) -> Option<Hit> {
         let mut edge: Option<(f64, usize, usize, Vec3)> = None;
-        for (r, i, a3, b3) in shape.edges() {
-            let (Some(a), Some(b)) = (view_px(view, self.world(a3)), view_px(view, self.world(b3))) else { continue };
-            let ab = b - a;
-            let t = if ab.length_squared() < 1e-9 { 0.0 } else { ((view.pointer - a).dot(ab) / ab.length_squared()).clamp(0.0, 1.0) };
-            let d = (a + ab * t - view.pointer).length();
+        for (r, i, a3, b3) in self.shape().edges() {
+            let Some((d, t)) = seg_px(view, self.world(a3), self.world(b3)) else { continue };
             if d <= PICK_PX * 0.7 && edge.is_none_or(|e| d < e.0) {
                 edge = Some((d, r, i, a3 + (b3 - a3) * t as f32));
             }
         }
         edge.map(|(_, r, i, p)| Hit::Edge(r, i, p))
+    }
+
+    /// The triangle under the cursor, the nearest to the eye (its vertices in order).
+    pub fn face_under(&self, view: &View) -> Option<[Vid; 3]> {
+        let shape = self.shape();
+        let eye = view.cam.eye();
+        let mut best: Option<(f64, [Vid; 3])> = None;
+        for t in shape.triangles() {
+            let w: Option<Vec<DVec3>> = t.iter().map(|v| shape.vertex(*v).map(|p| self.world(p))).collect();
+            let Some(w) = w else { continue };
+            let s: Option<Vec<DVec2>> = w.iter().map(|p| view_px(view, *p)).collect();
+            let Some(s) = s else { continue };
+            let p = view.pointer;
+            let (x, y, z) = ((s[1] - s[0]).perp_dot(p - s[0]), (s[2] - s[1]).perp_dot(p - s[1]), (s[0] - s[2]).perp_dot(p - s[2]));
+            if !((x >= 0.0 && y >= 0.0 && z >= 0.0) || (x <= 0.0 && y <= 0.0 && z <= 0.0)) {
+                continue;
+            }
+            let d = ((w[0] + w[1] + w[2]) / 3.0 - eye).length();
+            if best.is_none_or(|b| d < b.0) {
+                best = Some((d, crate::shape::face_key(t)));
+            }
+        }
+        best.map(|b| b.1)
+    }
+
+    /// The vertices of the faces picked made the selection (face selection moves them).
+    fn faces_to_sel(&mut self) {
+        self.sel = self.faces.iter().flatten().copied().collect();
+    }
+
+    /// What a click picks from now on; the picks made so far kept as far as they can be.
+    pub fn set_pick(&mut self, pick: Pick) {
+        self.pick = pick;
+        match pick {
+            Pick::Whole => {
+                self.faces.clear();
+                self.sel = self.shape().vertices().map(|(v, _)| v).collect();
+            }
+            Pick::Faces => {
+                // (the faces whose three corners are picked)
+                let sel = self.sel.clone();
+                self.faces = self.shape().triangles().into_iter().filter(|t| t.iter().all(|v| sel.contains(v))).map(crate::shape::face_key).collect();
+                self.faces_to_sel();
+            }
+            _ => self.faces.clear(),
+        }
     }
 
     /// Every vertex of the outline or hole `id` belongs to (of those inside, all of them).
@@ -298,9 +403,30 @@ impl Session {
                 let n = self.shape().rings.get(r).map_or(1, Vec::len).max(1);
                 self.sel.extend([Vid::Ring(r, i), Vid::Ring(r, (i + 1) % n)]);
             }
+            Some(Hit::Pair(a, b)) => {
+                if !shift {
+                    self.sel.clear();
+                }
+                self.sel.extend([a, b]);
+            }
+            Some(Hit::Face(_)) if self.pick == Pick::Whole => {
+                self.sel = self.shape().vertices().map(|(v, _)| v).collect();
+            }
+            Some(Hit::Face(f)) => {
+                if shift {
+                    if !self.faces.remove(&f) {
+                        self.faces.insert(f);
+                    }
+                } else if !self.faces.contains(&f) {
+                    self.faces.clear();
+                    self.faces.insert(f);
+                }
+                self.faces_to_sel();
+            }
             None => {
                 if !shift {
                     self.sel.clear();
+                    self.faces.clear();
                 }
             }
         }
@@ -314,6 +440,16 @@ impl Session {
         }
         let inside: Vec<Vid> = self.shape().vertices().filter(|(_, p)| view_px(view, self.world(*p)).is_some_and(|s| s.x >= lo.x && s.x <= hi.x && s.y >= lo.y && s.y <= hi.y)).map(|(id, _)| id).collect();
         self.sel.extend(inside);
+        if self.pick == Pick::Faces {
+            // (the faces wholly inside the box)
+            if !add {
+                self.faces.clear();
+            }
+            let sel = self.sel.clone();
+            let picked: Vec<[Vid; 3]> = self.shape().triangles().into_iter().filter(|t| t.iter().all(|v| sel.contains(v))).map(crate::shape::face_key).collect();
+            self.faces.extend(picked);
+            self.faces_to_sel();
+        }
     }
 
     /// The middle of the selected vertices, in the object's frame.
@@ -475,10 +611,8 @@ impl Session {
             return;
         }
         self.apply(|s, sel| {
-            if r < s.rings.len() {
-                s.rings.remove(r);
-                sel.clear();
-            }
+            s.remove_hole(r);
+            sel.clear();
         });
     }
 
@@ -492,6 +626,37 @@ impl Session {
         self.sel = (0..self.shape().inner.len()).map(Vid::Inner).collect();
     }
 
+    /// The faces picked (with no face picked: none).
+    pub fn picked_faces(&self) -> Vec<[Vid; 3]> {
+        self.faces.iter().copied().collect()
+    }
+
+    /// The picked faces given texture `tex` of the strip (None: the main one); with no face
+    /// picked, the whole shape wears it.
+    pub fn give_texture(&mut self, tex: Option<usize>) {
+        let faces = self.picked_faces();
+        self.apply(|s, _| {
+            if faces.is_empty() {
+                s.main = tex;
+            } else {
+                s.set_face_tex(&faces, tex);
+            }
+        });
+    }
+
+    /// The texture mapping the panel shows and changes: the first picked face's own, else the
+    /// shape's.
+    pub fn uv_target(&self) -> crate::shape::UvMap {
+        let sh = self.shape();
+        self.faces.iter().next().and_then(|f| sh.style_of(*f)).map_or_else(|| sh.uv.clone(), |s| s.uv.clone())
+    }
+
+    /// The texture the panel's properties are of: the first picked face's, else the main one.
+    pub fn tex_target(&self) -> Option<usize> {
+        let sh = self.shape();
+        self.faces.iter().next().and_then(|f| sh.style_of(*f)).and_then(|s| s.tex).or(sh.main)
+    }
+
     // ------------------------------------------------------------------------- drawing
 
     /// The shape as the view shows it: its mesh solid (tinted as its texture runs) while its
@@ -500,13 +665,13 @@ impl Session {
         let eye = view.cam.eye();
         if self.drawn_here() {
             let light = Vec3::new(0.35, -0.45, 0.82).normalize();
-            let checks = self.shape().texture.is_none();
+            let look = self.shape().look;
             if let Some(mesh) = self.src.model.parts.first().map(|p| &p.mesh) {
                 for (fi, f) in mesh.faces.iter().enumerate() {
                     let n = mesh.face_normal(fi);
                     let lit = 0.55 + 0.45 * n.dot(light).abs();
                     let uv = f.uvs.iter().copied().sum::<glam::Vec2>() / f.uvs.len().max(1) as f32;
-                    let base = if checks { check_color(uv) } else { [0.72, 0.72, 0.74] };
+                    let base = if f.material == 0 { look_color(look, uv) } else { [0.72, 0.72, 0.74] };
                     let col = [base[0] * lit, base[1] * lit, base[2] * lit, 1.0];
                     for t in mesh.triangulate_face(fi) {
                         for k in t {
@@ -522,12 +687,28 @@ impl Session {
         }
         let lift = |p: DVec3, by: f64| p + (eye - p).normalize_or_zero() * by;
         let shape = self.shape();
-        // (the triangles between the vertices, thin)
+        let hover_face = match self.hover {
+            Some(Hit::Face(f)) => Some(f),
+            _ => None,
+        };
+        // (the triangles between the vertices, thin; picked faces and edges coloured)
         for t in shape.triangles() {
+            let key = crate::shape::face_key(t);
             let p = t.map(|id| self.world(shape.vertex(id).unwrap_or_default()));
-            for (a, b) in [(p[0], p[1]), (p[1], p[2]), (p[2], p[0])] {
+            let tint = if self.faces.contains(&key) { Some([1.0, 0.55, 0.12, 0.45]) } else if hover_face == Some(key) { Some([1.0, 1.0, 1.0, 0.25]) } else { None };
+            if let Some(c) = tint {
+                let mpp = view.metres_per_point(p[0]);
+                for q in p {
+                    x.overlay.push(OverlayPoint { pos: lift(q, mpp * 2.0), color: c });
+                }
+            }
+            for (k, (a, b)) in [(p[0], p[1]), (p[1], p[2]), (p[2], p[0])].into_iter().enumerate() {
+                let (va, vb) = (t[k], t[(k + 1) % 3]);
+                let picked = self.pick == Pick::Edges && self.sel.contains(&va) && self.sel.contains(&vb);
+                let hot = self.hover == Some(Hit::Pair(va.min(vb), va.max(vb)));
                 let mpp = view.metres_per_point((a + b) * 0.5);
-                gizmo::ribbon(&mut x.overlay_depth, eye, lift(a, mpp * 2.0), lift(b, mpp * 2.0), mpp, [0.05, 0.05, 0.07, 0.7]);
+                let (w, c) = if hot { (2.5, [1.0, 1.0, 1.0, 1.0]) } else if picked { (2.5, PICKED) } else { (1.0, [0.05, 0.05, 0.07, 0.7]) };
+                gizmo::ribbon(&mut x.overlay_depth, eye, lift(a, mpp * 2.0), lift(b, mpp * 2.0), mpp * w, c);
             }
         }
         // (the outline and the holes; the edge under the cursor white)
@@ -610,24 +791,61 @@ fn seg_dist(a: Vec3, b: Vec3, p: Vec3) -> f32 {
     (a + d * t - p).length()
 }
 
-/// The UV check's colour at a texture coordinate (for the mesh drawn in the view): its stripe,
-/// lighter along V.
-fn check_color(uv: glam::Vec2) -> [f32; 3] {
-    let u = uv.x.rem_euclid(1.0);
-    let v = uv.y.rem_euclid(1.0);
-    let band = [[0.89, 0.2, 0.2], [0.19, 0.73, 0.28], [0.2, 0.38, 0.9]][((u * 3.0) as usize).min(2)];
-    let k = [0.62, 0.76, 0.88, 1.0][((v * 4.0) as usize).min(3)];
-    [band[0] * k, band[1] * k, band[2] * k]
+/// The colour of the shape's look at a texture coordinate (for the mesh drawn in the view):
+/// the rainbow's hue there, or the grid's cell.
+fn look_color(look: crate::shape::Look, uv: glam::Vec2) -> [f32; 3] {
+    match look {
+        crate::shape::Look::Rainbow => {
+            let c = crate::uv_grid::rainbow(64, 1).get_pixel(((uv.x.rem_euclid(1.0) * 64.0) as u32).min(63), 0).0;
+            [c[0] as f32 / 255.0, c[1] as f32 / 255.0, c[2] as f32 / 255.0]
+        }
+        crate::shape::Look::Grid => {
+            let cells = 8;
+            let at = |t: f32| ((t.rem_euclid(1.0) * cells as f32) as u32).min(cells - 1);
+            crate::uv_grid::cell_color(at(uv.x), at(uv.y), cells).map(|c| c as f32 / 255.0)
+        }
+    }
 }
 
-/// The UV check picture written into a `texture` folder, unless it is there.
-pub fn write_uv_check(dir: &std::path::Path) -> anyhow::Result<()> {
-    let path = dir.join(UV_CHECK);
+/// The picture of the shape's look written into its `texture` folder, unless it is there.
+pub fn write_look(dir: &std::path::Path, shape: &CustomShape) -> anyhow::Result<()> {
+    let path = dir.join(shape.look_file());
     if path.is_file() {
         return Ok(());
     }
     std::fs::create_dir_all(dir)?;
-    crate::app::mesh::save_picture(&crate::shape::uv_check(128), &path)
+    match shape.look {
+        crate::shape::Look::Rainbow => crate::uv_grid::rainbow(256, 32).save(&path)?,
+        crate::shape::Look::Grid => crate::uv_grid::grid(shape.grid).save(&path)?,
+    }
+    Ok(())
+}
+
+/// A texture's `.cfg` beside it, as OMSI 2 reads it: wetness, puddles, the ground's mapping and
+/// what it is made of. One with none of them has none (the shape's own folder: it is ours).
+pub fn write_cfg(dir: &std::path::Path, t: &crate::shape::ShapeTex) -> anyhow::Result<()> {
+    let path = dir.join(format!("{}.cfg", t.file));
+    let mut out: Vec<String> = Vec::new();
+    for (on, key) in [(t.terrain_mapping, "terrainmapping"), (t.moisture, "moisture"), (t.puddles, "puddles")] {
+        if on {
+            out.push(format!("[{key}]"));
+            out.push(String::new());
+        }
+    }
+    if let Some(s) = t.surface {
+        out.push("[surface]".into());
+        out.push(s.to_string());
+        out.push(String::new());
+    }
+    if out.is_empty() {
+        if path.is_file() {
+            std::fs::remove_file(&path)?;
+        }
+        return Ok(());
+    }
+    std::fs::create_dir_all(dir)?;
+    std::fs::write(&path, out.join("\r\n"))?;
+    Ok(())
 }
 
 /// A small square facing the eye.
@@ -640,6 +858,14 @@ fn square(out: &mut Vec<OverlayPoint>, cam: &crate::camera::Camera, c: DVec3, si
             out.push(OverlayPoint { pos: q[k], color });
         }
     }
+}
+
+/// How far (points) the cursor is from the segment `a b` on the screen, and where along it.
+fn seg_px(view: &View, a: DVec3, b: DVec3) -> Option<(f64, f64)> {
+    let (a, b) = (view_px(view, a)?, view_px(view, b)?);
+    let ab = b - a;
+    let t = if ab.length_squared() < 1e-9 { 0.0 } else { ((view.pointer - a).dot(ab) / ab.length_squared()).clamp(0.0, 1.0) };
+    Some(((a + ab * t - view.pointer).length(), t))
 }
 
 fn view_px(view: &View, p: DVec3) -> Option<DVec2> {
@@ -789,6 +1015,47 @@ mod tests {
     }
 
     #[test]
+    fn faces_are_picked_given_a_texture_and_moved_together() {
+        let mut s = session();
+        let tris = s.shape().triangles();
+        s.set_pick(Pick::Faces);
+        s.click(Some(Hit::Face(crate::shape::face_key(tris[0]))), false, false);
+        assert_eq!(s.faces.len(), 1);
+        assert_eq!(s.sel.len(), 3, "its corners are what moves");
+        let t = s.shape_mut().add_texture("kerb.png");
+        s.give_texture(Some(t));
+        assert_eq!(s.shape().face_look(tris[0]).0, 1);
+        assert_eq!(s.shape().face_look(tris[1]).0, 0, "the other keeps the look");
+        assert_eq!(s.tex_target(), Some(t));
+        // (with no face picked, the whole shape)
+        s.click(None, false, false);
+        s.give_texture(Some(t));
+        assert_eq!(s.shape().main, Some(t));
+        // (the whole mesh: every vertex)
+        s.set_pick(Pick::Whole);
+        assert_eq!(s.sel.len(), 4);
+        s.set_pick(Pick::Edges);
+        s.click(Some(Hit::Pair(Vid::Ring(0, 0), Vid::Ring(0, 2))), false, false);
+        assert_eq!(s.sel, [Vid::Ring(0, 0), Vid::Ring(0, 2)].into());
+    }
+
+    #[test]
+    fn a_textures_properties_are_written_in_its_cfg() {
+        let dir = std::env::temp_dir().join(format!("openmapper-shapecfg-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        let mut t = crate::shape::ShapeTex { file: "cobbles.png".into(), moisture: true, puddles: true, surface: Some(2), ..Default::default() };
+        write_cfg(&dir, &t).unwrap();
+        let text = std::fs::read_to_string(dir.join("cobbles.png.cfg")).unwrap();
+        let cfg = omsi_texture::TextureCfg::load(&dir.join("cobbles.png.cfg"));
+        assert!(cfg.moisture && cfg.puddles && !cfg.terrain_mapping && cfg.surface_given && cfg.surface == 2, "{text}");
+        // (none of them: no .cfg)
+        t = crate::shape::ShapeTex { file: "cobbles.png".into(), ..Default::default() };
+        write_cfg(&dir, &t).unwrap();
+        assert!(!dir.join("cobbles.png.cfg").exists());
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
     fn the_shape_is_written_as_an_object_omsi_reads() {
         let dir = std::env::temp_dir().join(format!("openmapper-shape-{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&dir);
@@ -807,8 +1074,8 @@ mod tests {
         assert!(sco.contains("[surface]"), "it lies on the road as part of it");
         assert!(obj.join("model").join("Shape_Shape.x").is_file());
         let x = std::fs::read_to_string(obj.join("model").join("Shape_Shape.x")).unwrap();
-        assert!(x.contains(UV_CHECK), "the mesh names its texture");
-        assert!(obj.join("texture").join(UV_CHECK).is_file());
+        assert!(x.contains(crate::shape::RAINBOW), "the mesh names its look's picture");
+        assert!(obj.join("texture").join(crate::shape::RAINBOW).is_file());
         // (and comes back as a shape)
         let back = Session::open(&roots, rel, Sel::Object((0, 0), 1)).expect("a shape again");
         assert_eq!(back.shape(), s.shape());

@@ -3874,15 +3874,11 @@ Could not write the shape	Tidak dapat menulis bentuk
 Now a plain mesh: Tab edits it	Kini mesh biasa: Tab untuk mengeditnya
 Custom shape	Bentuk tersuai
 Edit custom shape	Edit bentuk tersuai
-New custom shape	Bentuk tersuai baharu
 Back to moving the whole shape	Kembali menggerakkan seluruh bentuk
 Undo the last change of the shape	Buat asal perubahan terakhir bentuk
 Redo the change of the shape	Buat semula perubahan bentuk
 The name the object has in the catalogue	Nama objek dalam katalog
 Turn into a plain mesh	Jadikan mesh biasa
-UV check (stripes)	Semakan UV (belang)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	Pilih gambar atau tekstur untuk dibentang pada bentuk (ia disalin ke sebelah objek)
-No texture: red, green and blue stripes that show how a texture would run	Tiada tekstur: belang merah, hijau dan biru yang menunjukkan arah tekstur akan berjalan
 Scale U, V (m)	Skala U, V (m)
 Metres one repeat of the texture covers along U	Meter yang diliputi satu ulangan tekstur sepanjang U
 Scale U and V together, keeping their ratio	Skalakan U dan V bersama, mengekalkan nisbahnya
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	Kelihatan juga dar
 Fit To Mesh	Ikut mesh
 Above it (m)	Di atasnya (m)
 How far above the surface it lies, so the two do not flicker through each other	Berapa tinggi ia terletak di atas permukaan, supaya kedua-duanya tidak berkelip menembusi satu sama lain
-Detail (m)	Perincian (m)
 Lay it now	Bentang sekarang
 Lay the shape on what is under it again (after the road under it has changed)	Bentang semula bentuk pada apa yang ada di bawahnya (selepas jalan di bawahnya berubah)
 Done (Tab)	Selesai (Tab)
@@ -4808,3 +4803,79 @@ Drag a rectangle on the Map area tab	Seret segi empat tepat pada tab Kawasan pet
 Plan scale	Skala pelan
 How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Berapa kali pelan lebih kecil daripada peta (1:1000: satu meter menjadi satu milimeter di atas kertas; 1:5000: satu perlima milimeter)
 Map area	Kawasan peta
+Export UV layout	Eksport susun atur UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Susun atur UV ditulis; sebahagian bentuk terletak di luar gambar ("Muat sekali" meletakkannya pada gambar sekali)
+UV layout written	Susun atur UV ditulis
+Export UV grid	Eksport grid UV
+UV grid written	Grid UV ditulis
+UV grid	Grid UV
+No texture: the UV grid, whose named cells show how a texture would lie	Tiada tekstur: grid UV, yang sel bernamanya menunjukkan bagaimana tekstur akan terletak
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Gambar grid UV, piksel setiap sisi: sel A1 hingga H8, A1 hingga P16 mulai 2048
+UV layout	Susun atur UV
+The size of the pictures exported, pixels a side	Saiz gambar yang dieksport, piksel setiap sisi
+Over the grid	Di atas grid
+The layout drawn over the UV grid, else on a clear ground	Susun atur dilukis di atas grid UV, jika tidak pada latar lutsinar
+Export UV layout…	Eksport susun atur UV…
+Export UV grid…	Eksport grid UV…
+The UV grid itself as a PNG picture	Grid UV itu sendiri sebagai gambar PNG
+Choose the main texture first: a season's picture stands in for it	Pilih tekstur utama dahulu: gambar musim menggantikannya
+Choose the season's picture	Pilih gambar musim
+Season's picture set	Gambar musim ditetapkan
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	Pilih jalan, dua garisan (kerb, tepi jalan) atau splin yang mengelilingi garis luar dahulu
+That spline has no width to make a shape of	Splin itu tiada lebar untuk dijadikan bentuk
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	Splin terpilih tidak membentuk satu garis luar: hujung-hujungnya mesti bersambung (atau pilih dua garisan)
+Export to o3d	Eksport ke o3d
+Exported to o3d	Dieksport ke o3d
+Create shape from edges	Cipta bentuk daripada tepi
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	Bentuk di antara jalan dan splin terpilih: satu jalan, seluruh lebarnya di sepanjangnya; dua garisan (kerb, tepi jalan), ruang di antaranya; splin yang bersambung mengelilingi garis luar, kawasan yang ditutupnya
+Draw shape	Lukis bentuk
+Mesh resolution (m)	Resolusi mesh (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	Mesh bentuk sebagai .o3d, format model OMSI sendiri, dengan teksturnya di sebelahnya
+Shape selection	Pilihan bentuk
+A click picks a vertex	Klik memilih satu bucu
+A click picks an edge (both its ends)	Klik memilih satu tepi (kedua-dua hujungnya)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	Klik memilih satu muka: tekstur dan pemetaannya sendiri diberikan dengan "Tetapkan" atau tekstur daripada jalur
+Whole mesh	Seluruh mesh
+A click picks every vertex: the whole mesh moves together	Klik memilih semua bucu: seluruh mesh bergerak bersama
+The whole shape (pick faces for their own)	Seluruh bentuk (pilih muka untuk tekstur sendiri)
+faces picked	muka dipilih
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	Beri muka terpilih pemetaan ini dan tekstur yang dipilih dalam jalur di bawah (atau tekstur utama)
+The picked faces back to the shape's own texture and mapping	Kembalikan muka terpilih kepada tekstur dan pemetaan bentuk itu sendiri
+Move the texture left by an eighth	Alihkan tekstur ke kiri satu perlapan
+Move the texture right by an eighth	Alihkan tekstur ke kanan satu perlapan
+Move the texture up by an eighth	Alihkan tekstur ke atas satu perlapan
+Move the texture down by an eighth	Alihkan tekstur ke bawah satu perlapan
+No presets	Tiada pratetap
+Load preset	Muatkan pratetap
+Use this texture mapping	Guna pemetaan tekstur ini
+Texture mapping presets kept under a name, for every map	Pratetap pemetaan tekstur yang disimpan dengan nama, untuk semua peta
+Preset name	Nama pratetap
+The name to keep the mapping under	Nama untuk menyimpan pemetaan
+Save preset	Simpan pratetap
+Keep this texture mapping under that name (one of the same name is replaced)	Simpan pemetaan tekstur ini dengan nama itu (yang sama nama akan diganti)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	Menjadi basah dan berkilat ketika hujan ([moisture] dalam .cfg tekstur)
+Puddles stand on it in the rain ([puddles])	Lopak terbentuk di atasnya ketika hujan ([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	Permainan meletakkan tekstur mengikut kedudukan di dunia, seperti tanah, bukan mengikut pemetaan bentuk itu sendiri ([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	Cara ketelusan gambar dilukis ([matl_alpha]): langsung tidak, dipotong di bahagian yang lut sinar, atau diadun
+Surface mode	Mod permukaan
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	Bahannya bagi roda: cengkaman dan bunyinya ([surface] dalam .cfg tekstur)
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	Tiada tekstur: bentuk menunjukkan rupanya (di bawah). Tukar tekstur utama, atau tambah satu ke jalur
+Change main texture	Tukar tekstur utama
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	Pilih gambar atau tekstur untuk seluruh bentuk (disalin ke sebelah objek dan ditambah ke jalur)
+Change winter texture	Tukar tekstur musim sejuk
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	Gambar yang ditunjukkan tekstur pada musim sejuk tanpa salji (dalam folder Winter di sebelahnya, tempat OMSI 2 mencarinya)
+Change snow texture	Tukar tekstur salji
+The picture the texture shows in winter under snow (the WinterSnow folder)	Gambar yang ditunjukkan tekstur pada musim sejuk di bawah salji (folder WinterSnow)
+Change winter snowfall texture	Tukar tekstur salji turun
+The picture the texture shows while snow falls (the WinterSnowfall folder)	Gambar yang ditunjukkan tekstur ketika salji turun (folder WinterSnowfall)
+PBR settings	Tetapan PBR
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	Peta PBR openOMSI bagi tekstur objek (normal, kekasaran dan logam), dibuat daripada gambarnya
+Without a texture	Tanpa tekstur
+rainbow	pelangi
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	Jalur pelangi di sepanjang U: di tempat bentuk menyempit atau meregang, jalur itu memampat atau mengembang, jadi pemetaan kelihatan sekali pandang
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	Segi tiga bentuk dilukis di tempatnya pada tekstur, sebagai PNG atau SVG: cat tekstur di atasnya dalam mana-mana editor imej dan tambahkannya semula ("Muat sekali" dahulu menjadikan bentuk meliputi gambar sekali)
+Fit shape	Sesuaikan bentuk
+Click: give it to the picked faces	Klik: berikan kepada muka terpilih
+Click: the whole shape wears it (the main texture)	Klik: seluruh bentuk memakainya (tekstur utama)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Tambah gambar atau tekstur kepada tekstur bentuk (disalin ke sebelah objek); muka terpilih mendapatnya
+Take the picked texture away: what wore it wears the main texture	Buang tekstur terpilih: yang memakainya akan memakai tekstur utama

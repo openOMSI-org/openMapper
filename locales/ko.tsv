@@ -3874,15 +3874,11 @@ Could not write the shape	셰이프를 기록할 수 없습니다
 Now a plain mesh: Tab edits it	이제 일반 메시입니다: Tab으로 편집
 Custom shape	커스텀 셰이프
 Edit custom shape	커스텀 셰이프 편집
-New custom shape	새 커스텀 셰이프
 Back to moving the whole shape	셰이프 전체 이동으로 돌아가기
 Undo the last change of the shape	셰이프의 마지막 변경 실행 취소
 Redo the change of the shape	셰이프 변경 다시 실행
 The name the object has in the catalogue	카탈로그에 표시되는 오브젝트 이름
 Turn into a plain mesh	일반 메시로 변환
-UV check (stripes)	UV 확인 (줄무늬)
-Choose a picture or a texture to lay on the shape (it is copied beside the object)	셰이프에 입힐 이미지나 텍스처를 고르세요(오브젝트 옆에 복사됩니다)
-No texture: red, green and blue stripes that show how a texture would run	텍스처 없음: 빨강, 초록, 파랑 줄무늬로 텍스처가 어떻게 놓일지 보여 줍니다
 Scale U, V (m)	크기 U, V (m)
 Metres one repeat of the texture covers along U	텍스처 한 번 반복이 U 방향으로 차지하는 미터
 Scale U and V together, keeping their ratio	비율을 유지하며 U와 V를 함께 조절
@@ -3905,7 +3901,6 @@ Seen from below as well (OMSI draws only the front of a face)	아래에서도 �
 Fit To Mesh	메시에 맞추기
 Above it (m)	표면 위 높이 (m)
 How far above the surface it lies, so the two do not flicker through each other	표면보다 얼마나 위에 놓일지 정합니다. 둘이 서로 겹쳐 깜빡이지 않게 합니다
-Detail (m)	세분화 (m)
 Lay it now	지금 맞추기
 Lay the shape on what is under it again (after the road under it has changed)	셰이프를 아래에 있는 것에 다시 맞춥니다(아래 도로가 바뀐 뒤)
 Done (Tab)	완료 (Tab)
@@ -4808,3 +4803,79 @@ Drag a rectangle on the Map area tab	"맵 영역" 탭에서 직사각형을 드�
 Plan scale	평면도 축척
 How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	평면도가 맵보다 몇 배 작은지(1:1000: 1미터가 종이 위에서 1밀리미터, 1:5000: 그 5분의 1)
 Map area	맵 영역
+Export UV layout	UV 레이아웃 내보내기
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV 레이아웃을 저장했습니다. 셰이프 일부가 그림 밖에 있습니다("한 번에 맞추기"로 그림 위에 한 번 맞춰 놓을 수 있습니다)
+UV layout written	UV 레이아웃을 저장했습니다
+Export UV grid	UV 격자 내보내기
+UV grid written	UV 격자를 저장했습니다
+UV grid	UV 격자
+No texture: the UV grid, whose named cells show how a texture would lie	텍스처 없음: 이름 붙은 칸으로 텍스처가 어떻게 놓일지 보여 주는 UV 격자
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV 격자 그림의 한 변 픽셀 수: 칸은 A1~H8, 2048부터는 A1~P16
+UV layout	UV 레이아웃
+The size of the pictures exported, pixels a side	내보낼 그림의 한 변 픽셀 수
+Over the grid	격자 위에
+The layout drawn over the UV grid, else on a clear ground	레이아웃을 UV 격자 위에 그립니다. 끄면 투명한 바탕에 그립니다
+Export UV layout…	UV 레이아웃 내보내기…
+Export UV grid…	UV 격자 내보내기…
+The UV grid itself as a PNG picture	UV 격자 자체를 PNG 그림으로
+Choose the main texture first: a season's picture stands in for it	먼저 기본 텍스처를 선택하세요: 계절 그림이 그것을 대신합니다
+Choose the season's picture	계절 그림 선택
+Season's picture set	계절 그림을 설정했습니다
+Pick a road, two lines (kerbs, road edges) or the splines round an outline first	먼저 도로, 두 선(연석, 도로 가장자리) 또는 윤곽을 둘러싼 스플라인을 선택하세요
+That spline has no width to make a shape of	그 스플라인에는 셰이프를 만들 폭이 없습니다
+The picked splines do not make one outline: they have to join end to end (or pick two lines)	선택한 스플라인이 하나의 윤곽을 이루지 않습니다: 끝과 끝이 이어져야 합니다(또는 두 선을 선택하세요)
+Export to o3d	o3d로 내보내기
+Exported to o3d	o3d로 내보냈습니다
+Create shape from edges	엣지로 셰이프 만들기
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	선택한 도로와 스플라인 사이의 셰이프: 도로 하나면 그 도로를 따라 전체 폭, 두 선(연석, 도로 가장자리)이면 그 사이 공간, 윤곽을 둘러 이어진 스플라인이면 그것이 닫는 영역
+Draw shape	셰이프 그리기
+Mesh resolution (m)	메시 해상도 (m)
+The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	셰이프의 메시를 OMSI 고유 모델 형식인 .o3d로, 텍스처는 그 옆에
+Shape selection	셰이프 선택
+A click picks a vertex	클릭으로 정점 선택
+A click picks an edge (both its ends)	클릭으로 엣지 선택(양 끝)
+A click picks a face: its own texture and mapping are given to it with Assign or a texture of the strip	클릭으로 면 선택: "적용" 또는 스트립의 텍스처로 그 면만의 텍스처와 매핑을 줍니다
+Whole mesh	메시 전체
+A click picks every vertex: the whole mesh moves together	클릭으로 모든 정점 선택: 메시 전체가 함께 움직입니다
+The whole shape (pick faces for their own)	셰이프 전체 (면별로 지정하려면 면을 선택)
+faces picked	면 선택됨
+Give the picked faces this mapping and the texture picked in the strip below (or the main one)	선택한 면에 이 매핑과 아래 스트립에서 선택한 텍스처(또는 기본 텍스처)를 줍니다
+The picked faces back to the shape's own texture and mapping	선택한 면을 셰이프 자체의 텍스처와 매핑으로 되돌립니다
+Move the texture left by an eighth	텍스처를 왼쪽으로 1/8 이동
+Move the texture right by an eighth	텍스처를 오른쪽으로 1/8 이동
+Move the texture up by an eighth	텍스처를 위로 1/8 이동
+Move the texture down by an eighth	텍스처를 아래로 1/8 이동
+No presets	프리셋 없음
+Load preset	프리셋 불러오기
+Use this texture mapping	이 텍스처 매핑 사용
+Texture mapping presets kept under a name, for every map	이름으로 저장한 텍스처 매핑 프리셋, 모든 맵에서 사용
+Preset name	프리셋 이름
+The name to keep the mapping under	매핑을 저장할 이름
+Save preset	프리셋 저장
+Keep this texture mapping under that name (one of the same name is replaced)	이 텍스처 매핑을 그 이름으로 저장합니다(같은 이름은 대체됨)
+It gets wet and shines in the rain ([moisture] in the texture's .cfg)	비에 젖어 반짝입니다(텍스처 .cfg의 [moisture])
+Puddles stand on it in the rain ([puddles])	비가 오면 물웅덩이가 생깁니다([puddles])
+The game lays the texture by the world's place, as the ground's, not by the shape's own mapping ([terrainmapping])	게임이 텍스처를 셰이프 자체의 매핑이 아니라 지면처럼 세계 위치에 따라 입힙니다([terrainmapping])
+How the picture's transparency is drawn ([matl_alpha]): not at all, cut out where it is clear, or blended	그림의 투명도를 그리는 방식([matl_alpha]): 없음, 투명한 곳을 잘라냄, 또는 블렌드
+Surface mode	노면 모드
+What it is made of for the wheels: their grip and sound ([surface] in the texture's .cfg)	바퀴에 대한 재질: 접지력과 소리(텍스처 .cfg의 [surface])
+No texture: the shape shows its look (below). Change main texture, or add one to the strip	텍스처 없음: 셰이프가 자신의 모양(아래)으로 표시됩니다. 기본 텍스처를 변경하거나 스트립에 추가하세요
+Change main texture	기본 텍스처 변경
+Choose a picture or a texture for the whole shape (it is copied beside the object and added to the strip)	셰이프 전체에 쓸 그림이나 텍스처 선택(오브젝트 옆에 복사되고 스트립에 추가됨)
+Change winter texture	겨울 텍스처 변경
+The picture the texture shows in winter without snow (in the Winter folder beside it, as OMSI 2 looks for it)	눈이 없는 겨울에 텍스처가 보여 주는 그림(옆의 Winter 폴더, OMSI 2가 찾는 곳)
+Change snow texture	눈 텍스처 변경
+The picture the texture shows in winter under snow (the WinterSnow folder)	눈 덮인 겨울에 텍스처가 보여 주는 그림(WinterSnow 폴더)
+Change winter snowfall texture	강설 텍스처 변경
+The picture the texture shows while snow falls (the WinterSnowfall folder)	눈이 내리는 동안 텍스처가 보여 주는 그림(WinterSnowfall 폴더)
+PBR settings	PBR 설정
+openOMSI's PBR maps of the object's textures (normal, roughness and metal), made from the pictures	그림으로 만든 오브젝트 텍스처용 openOMSI PBR 맵(노멀, 거칠기, 금속)
+Without a texture	텍스처 없을 때
+rainbow	무지개
+Rainbow bands along U: where the shape narrows or stretches they squeeze or fan out, so the mapping shows at a glance	U 방향 무지개 띠: 셰이프가 좁아지거나 늘어나는 곳에서 띠가 조여지거나 퍼져 매핑이 한눈에 보입니다
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and add it back (Fit once first makes the shape cover the picture once)	셰이프의 삼각형을 텍스처 위 위치에 그린 PNG 또는 SVG: 아무 이미지 편집기에서 그 위에 텍스처를 그린 뒤 다시 추가하세요(먼저 "한 번에 맞추기"로 셰이프가 그림을 한 번 덮게 합니다)
+Fit shape	셰이프 맞추기
+Click: give it to the picked faces	클릭: 선택한 면에 적용
+Click: the whole shape wears it (the main texture)	클릭: 셰이프 전체에 사용(기본 텍스처)
+Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	그림이나 텍스처를 셰이프의 텍스처에 추가(오브젝트 옆에 복사됨). 선택한 면이 그것을 받습니다
+Take the picked texture away: what wore it wears the main texture	선택한 텍스처 제거: 그것을 쓰던 곳은 기본 텍스처를 씁니다
