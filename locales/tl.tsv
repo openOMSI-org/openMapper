@@ -3569,3 +3569,160 @@ Lay markings	Maglagay ng marka
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Isang putol-putol na linya sa gilid ng kalsada sa pagitan ng lane at ng bus bay, inilatag bilang marking spline sa ibabaw ng aspalto (wala kung hindi naka-tick)
 Put a bus stop at it	Maglagay ng hintuan dito
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Isang hintuan sa footway sa tabi ng gitna ng bus bay, kasinghaba ng hintuan, nakaharap sa trapiko ng bus bay (ang hintuang napili sa catalogue, kung wala ay ang una)
+not saved yet: its files are made when it is saved	hindi pa nase-save: ginagawa ang mga file nito kapag na-save
+the crossing piece	ang crossing piece
+Lay the wire again with its wire set	Ilatag muli ang wire gamit ang kit nito
+Straight	Tuwid
+A two-way street wired both ways, a section insulator in one wire	Dalawang-daang kalsada na may wire sa magkabilang direksyon, may section insulator sa isang wire
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Pakurbang tuwid-anggulo: mas magkakalapit ang mga suporta para manatili ang wire sa ibabaw ng lane
+A branch leaving the line: a frog where the wire splits	Sangang lumalabas sa linya: may frog kung saan nagkakahati ang wire
+Two wired streets crossing: a crossing piece where the wires cross	Dalawang kalsadang may wire na nagkrus: may crossing piece kung saan nagkakrus ang mga wire
+A T junction: right turns in and out, a frog at each	T junction: mga pakanan na liko papasok at palabas, may frog sa bawat isa
+Drag: turn · scroll: nearer · double-click: back	I-drag: iikot · scroll: lumapit · double-click: ibalik
+Masts with arms	Mga mast na may arm
+Span wires	Mga span wire
+Wires only	Mga wire lang
+A mast at the kerb beside each pair of wires, its arm reaching over them	Isang mast sa gilid ng kalsada sa tabi ng bawat pares ng wire, ang arm nito ay umaabot sa ibabaw ng mga ito
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Dalawang poste sa magkabilang panig ng kalsada na may wire sa pagitan; nakabitin dito ang bawat pares ng wire sa ibabaw ng kalsada
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Mga wire lang, walang sumusuporta (sa ilalim ng tulay, o kapag may mga mast na sa mapa)
+steel tube	bakal na tubo
+concrete	kongkreto
+City span wires	Mga span wire sa lungsod
+Poles either side of the street, a wire across it every 30 m; the usual city line	Mga poste sa magkabilang panig ng kalsada, may wire na tumatawid kada 30 m; ang karaniwang linya sa lungsod
+Side masts with arms	Mga side mast na may arm
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Berdeng bakal na mast sa gilid ng kalsada, ang arm nito ay nasa ibabaw ng mga wire; malalapad o tahimik na kalsada
+Concrete masts	Mga kongkretong mast
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Kulay-abong parisukat na kongkretong poste na may arm, bahagyang mas mataas ang wire; mga suburb at depot
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Ang mga wire kasama ang mga frog at insulator nila at walang sumusuporta: sa ilalim ng tulay, o sa ibabaw ng mga mast na nasa mapa
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Ang overhead wire na dinadaanan ng mga trolleybus. Inilalatag ng openMapper ang mga wire spline, mast at frog sa mapa, na ipinapakita ng OMSI 2, at isinusulat ang trolley.txt katabi ng mapa, na pinagbabatayan ng mga trolleybus ng openOMSI.
+Make the map's wire with its first section; then lay it over roads	Gawin ang wire ng mapa kasama ang unang section nito; saka ilatag ito sa mga kalsada
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Isang mapang ginawa para sa OMSI 2 na iginuguhit na ang wire nito gamit ang mga spline (isang pares ng manipis na wire): isang span sa bawat isa, ayon sa pagbasa ng openOMSI
+The wire set and laying the wire	Ang wire kit at ang paglalatag ng wire
+Stretches fed by one substation, and the insulators between them	Mga bahaging pinapakain ng iisang substation, at ang mga insulator sa pagitan nila
+The pieces of wire laid: picked in the view or in the list	Ang mga piraso ng wire na nailatag: pumili sa view o sa listahan
+How each frog is set: by current, indicator, radio or fixed	Kung paano itinatakda ang bawat frog: sa pamamagitan ng kasalukuyang, indicator, radyo o nakapirmi
+Pick	Pumili
+Wire set	Kit
+The chosen set on a straight street, as it will be laid	Ang napiling kit sa tuwid na kalsada, ayon sa magiging paglalatag
+None: the wire for openOMSI only	Wala: wire para lang sa openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Walang inilalatag sa mapa: trolley.txt lang, para sa openOMSI
+The wire set new wire is laid with	Ang kit na ginagamit sa paglalatag ng bagong wire
+Your own models	Sarili mong mga modelo
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Walang nagpapakita ng wire sa mapa. Gumawa ng kit: gumagawa ang openMapper ng wire, mga mast at frog para sa OMSI 2 at openOMSI.
+New set	Bagong kit
+Make a wire set from a template, seen as it will be laid	Gumawa ng kit mula sa template, tingnan ayon sa magiging paglalatag
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Baguhin ang kit na ito: ang taas, mga suporta, mga piraso; saka ilatag muli ang wire ng mapa gamit ito
+Choose a set first	Pumili muna ng kit
+its wire splines	ang mga wire spline nito
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Ilatag ang wire spline ng kit kasama ng bagong wire (iginuguhit ito ng OMSI 2)
+its supports	ang mga suporta nito
+Put the set's masts or span wires along roads	Maglagay ng mga mast o span wire ng kit sa tabi ng mga kalsada
+The set has no supports	Walang suporta ang kit
+Along roads	Sa tabi ng mga kalsada
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Sa ibabaw ng kerb lane ng mga kalsada, sumusunod sa mga kurba: mag-click ng mga kalsada sa view, o ilatag sa mga napiling kalsada
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Sa ibabaw ng mga lane ng junction na may tsek: ang mga liko na lumalabas o sumasama sa linya ay may frog
+By hand	Mano-mano
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Gumuhit ng span isa-isang punto; kapag nagsimula o nagtapos sa gitna ng isang span, sumasangay ito na may frog
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Kusang inilalagay ang mga frog, section insulator at crossing piece kung saan mayroon ang wire.
+The wire set's height: change it in the set	Ang taas ng kit: baguhin sa kit
+Which lanes of a road get the wire: both ways, or one	Aling mga lane ng kalsada ang lalagyan ng wire: magkabilang direksyon, o isa
+Click roads in the view	Mag-click ng mga kalsada sa view
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Habang naka-on, ipinapakita ng kalsada sa ilalim ng cursor ang wire na makukuha nito (light blue); inilalatag ito ng click sa buong kalsada, hanggang sa mga junction nito
+Lay the wire over the roads selected now (shown light blue in the view)	Ilatag ang wire sa mga kalsadang napili ngayon (light blue sa view)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Lagyan ng tsek ang mga lane ng napiling junction na dadaanan ng wire. Ang tatlong span na nagtatagpo ay gumagawa ng frog.
+Shown white in the view	Puti ang kulay sa view
+Lay the wire over the lanes ticked	Ilatag ang wire sa mga lane na may tsek
+Tick lanes first	Lagyan muna ng tsek ang mga lane
+Select one junction in the view to lay the wire over its lanes.	Pumili ng isang junction sa view para ilatag ang wire sa mga lane nito.
+Draw a span	Gumuhit ng span
+Lay the span drawn	Ilatag ang iginuhit na span
+A span needs two points	Kailangan ng span ng dalawang punto
+Leave the span undrawn	Iwanang hindi iginuguhit ang span
+The line's nominal voltage (600 V in most cities)	Ang nominal na boltahe ng linya (600 V sa karamihan ng lungsod)
+The distance between the two wires the game's poles run on	Ang distansya ng dalawang wire na dinadaanan ng mga pole ng laro
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Mawawala ang lahat ng nailatag; mawawala ang trolley.txt sa susunod na save, at babasahin muli ng laro ang mga wire spline ng mapa (maibabalik ito ng undo)
+The section's name (its substation, say)	Ang pangalan ng section (ang substation nito, halimbawa)
+A substation feeds it; off: a dead section	May substation na nagpapakain dito; naka-off: patay na section
+Delete the section (no span is in it)	Burahin ang section (walang span dito)
+A new section; choose it under Lay for the wire laid next	Bagong section; piliin ito sa Ilatag para sa susunod na wire na ilalatag
+How long the dead stretch is	Gaano katagal ang patay na bahagi
+pieces laid with	piraso ang inilatag gamit ang
+Change the wire set it is laid with	Palitan ang kit na ginamit sa paglalatag nito
+This span's own distance between the wires, not the network's	Sariling distansya ng span na ito sa pagitan ng mga wire, hindi ng network
+The view goes to the span	Pupunta ang view sa span
+The span goes, with the wire splines and supports laid for it	Buburahin ang span, kasama ang mga wire spline at suportang inilatag para dito
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Pumili ng span sa view (Pumili), pumili ng mast o wire na inilatag para dito, o piliin ito sa listahan.
+Pick it and go there	Piliin ito at pumunta roon
+The view goes to the switch	Pupunta ang view sa switch
+Spans laid again:	Mga span na muling inilatag:
+Wire set saved:	Na-save ang kit:
+The section (substation) the wire is in	Ang section (substation) na kinabibilangan ng wire
+A switch display on the map shows the switch of its name	Ipinapakita ng switch display sa mapa ang switch na may pangalan nito
+What sets the switch as a bus comes	Ano ang nagtatakda sa switch kapag dumating ang bus
+Where the contact plate that reads the bus is	Kung nasaan ang contact plate na bumabasa sa bus
+The current that counts as power on: the bus takes the branch	Ang kasalukuyang na ibinibilang na may kuryente: kumukuha ng sanga ang bus
+Power on (or the indicator) goes straight, coasting takes the branch	Diretso kapag may kuryente (o indicator), sumasanga kapag coasting
+Only buses sending on this channel set it	Ang mga bus lang na nagpapadala sa channel na ito ang nagtatakda nito
+How far from the frog a bus's request is heard	Gaano kalayo mula sa frog maririnig ang hiling ng bus
+A route code a bus sends	Isang route code na ipinapadala ng bus
+The way that route takes	Ang daang tinatahak ng rutang iyon
+Add a route code and the way it takes	Magdagdag ng route code at ang daang tinatahak nito
+What the set is called in the lists	Ang tawag sa kit sa mga listahan
+The name is the set's file: make a copy to rename it	Ang pangalan ay ang file ng kit: gumawa ng kopya para palitan ito
+Kept in the map's folder: only this map lists it	Nakatago sa folder ng mapa: ang mapang ito lang ang naglilista nito
+Kept in the content folder: every map can use it	Nakatago sa content folder: magagamit ito ng bawat mapa
+The set's .cfg file as text, to change it by hand	Ang .cfg file ng kit bilang teksto, para baguhin nang mano-mano
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	Ginagawa ng openMapper ang wire spline at ang mga mast, frog, insulator at crossing piece mula sa mga numero sa ibaba, para sa OMSI 2 at openOMSI
+My own models	Sarili kong mga modelo
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Ibigay ang pangalan ng sarili mong wire spline at mga object, gawa sa Blender o saanman at nasa content folder
+The wire	Ang wire
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Ang mga wire sa ibabaw ng kalsada, sa gitna nila; ang trolleybus wire ay nakabitin nang 5.5 hanggang 6 m ang taas
+Between the wires	Sa pagitan ng mga wire
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Ang distansya sa pagitan ng positibo at negatibong wire (0.6 m halos saanman; kinukuha dito ng mga bus ng openOMSI ang lawak ng mga pole nila)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Kapal ng wire ayon sa guhit (ang contact wire na 100 mm² ay mga 12 mm)
+The wire's colour: copper brown, or grey for old wire	Kulay ng wire: kayumangging tanso, o abo para sa lumang wire
+What holds it	Ang sumusuporta rito
+Metres between supports on a straight road	Metro sa pagitan ng mga suporta sa tuwid na kalsada
+On bends	Sa mga kurba
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	Sa kurba, magkakalapit ang mga suporta kaya ang tuwid na wire sa pagitan ng dalawa ay lumilihis sa lane nang hindi hihigit dito (mas malapit sa mas matatalim na kurba)
+within	sa loob ng
+Poles	Mga poste
+What the poles are made of	Kung saan gawa ang mga poste
+The poles' kind	Uri ng mga poste
+Pole height	Taas ng poste
+From the road to the pole's top; it stands at least a little over the arm or span wire	Mula sa kalsada hanggang sa tuktok ng poste; mas mataas ito nang kaunti man lang sa arm o span wire
+From the wires	Mula sa mga wire
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Mula sa paa ng poste hanggang sa gitna ng pinakamalapit na pares ng wire, sa kabila ng kalsada (nakatayo ang poste sa bangketa)
+Pole colour	Kulay ng poste
+The poles' and arms' colour	Kulay ng mga poste at arm
+Insulators on the hangers and arms	Mga insulator sa mga hanger at arm
+Dark insulators in every hanger, arm and span wire, as real ones have	Madilim na insulator sa bawat hanger, arm at span wire, tulad ng sa totoo
+Pieces where the wire meets	Mga piraso kung saan nagtatagpo ang wire
+Frogs	Mga frog
+Hung where three spans meet: the wire branches	Isinasabit kung saan nagtatagpo ang tatlong span: sumasanga ang wire
+Section insulators	Mga section insulator
+Hung where two sections meet: the dead stretch between two substations	Isinasabit kung saan nagtatagpo ang dalawang section: ang patay na bahagi sa pagitan ng dalawang substation
+Crossing pieces	Mga crossing piece
+Hung where two wires cross without meeting	Isinasabit kung saan nagkakrus ang dalawang wire nang hindi nagtatagpo
+They are put by themselves wherever the wire has them, and again after every change.	Kusa silang inilalagay saanman mayroon ang wire, at muli pagkatapos ng bawat pagbabago.
+frog	frog
+frogs	mga frog
+section insulator	section insulator
+section insulators	mga section insulator
+crossing piece	crossing piece
+crossing pieces	mga crossing piece
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Hindi iginuguhit dito ang sarili mong mga modelo: ipinapakita ng mga kulay-abong poste kung saan tatayo ang mga mast mo, at ng mga wire kung nasaan ang mga ito sa wire spline mo.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Isulat ang kit at gawin ang mga file nito (ang wire spline, mga mast at piraso) sa content folder
+Write the set's file	Isulat ang file ng kit
+Nothing changed	Walang nabago
+Save and lay the map's wire again	I-save at ilatag muli ang wire ng mapa
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	I-save, saka ilatag muli ang lahat ng inilatag ng kit na ito sa mapa ayon sa kasalukuyang kit (taas, suporta at piraso), sa isang hakbang ng undo
+The map's wire is not laid with this set	Hindi inilatag gamit ang kit na ito ang wire ng mapa
+Back to the set as it was saved	Bumalik sa kit ayon sa pagkaka-save
+A new set from this one (to rename it, or change it apart)	Bagong kit mula sa isang ito (para palitan ang pangalan, o baguhin nang hiwalay)
+The set's .cfg file in the file manager	Ang .cfg file ng kit sa file manager
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Sarili mong mga modelo (gawa sa Blender o saanman, nasa content folder) na nagpapakita ng wire sa mapa.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Isang .sco na isinabit kung saan nagkakrus ang dalawang wire: ang pinagmulan nito ay kung saan sila nagkakrus, y sa isa sa mga ito
+How far apart masts stand along a road, and from the wire they hold	Gaano kalayo ang pagitan ng mga mast sa kalsada, at mula sa wire na hawak nila
+Metres between masts on a straight road	Metro sa pagitan ng mga mast sa tuwid na kalsada
+Where your mast model's arm points	Kung saan nakaturo ang arm ng modelo mong mast

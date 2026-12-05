@@ -3565,3 +3565,160 @@ Lay markings	铺设标线
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	沿道路边缘、在车道与公交港湾之间的一条虚线，作为标线 Spline线铺设在沥青之上（不勾选则没有）
 Put a bus stop at it	放置公交站
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	港湾中部旁人行道上的一个公交站，长度与站台相同，朝向港湾内的车流（目录中选定的站，否则取其中第一个）
+not saved yet: its files are made when it is saved	尚未保存：其文件在保存时生成
+the crossing piece	交叉件
+Lay the wire again with its wire set	按其套件重新铺设架空线
+Straight	直线
+A two-way street wired both ways, a section insulator in one wire	双向都架线的双向街道，其中一根线上有一个分段绝缘器
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	直角转弯：支柱排得更密，使架空线保持在车道上方
+A branch leaving the line: a frog where the wire splits	从线路分出的支线：架空线分开处设一个分线器
+Two wired streets crossing: a crossing piece where the wires cross	两条有架空线的街道相交：两线交叉处设一个交叉件
+A T junction: right turns in and out, a frog at each	T 形路口：右转进出，各设一个分线器
+Drag: turn · scroll: nearer · double-click: back	拖动：旋转 · 滚轮：拉近 · 双击：还原
+Masts with arms	带悬臂的立柱
+Span wires	横跨线
+Wires only	仅架空线
+A mast at the kerb beside each pair of wires, its arm reaching over them	每对架空线旁的路缘处立一根立柱，其悬臂伸到线的上方
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	横过道路的两根电杆，中间拉一根钢索；道路上方所有成对的架空线都悬挂在它上面
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	只有架空线，没有任何支撑（在桥下，或地图上已有立柱时）
+steel tube	钢管
+concrete	混凝土
+City span wires	城市横跨线
+Poles either side of the street, a wire across it every 30 m; the usual city line	街道两侧立电杆，每 30 m 横过街道拉一根线；常见的城市线路
+Side masts with arms	侧立悬臂立柱
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	路缘处的绿色钢制立柱，悬臂伸到线上方；适用于宽阔或安静的街道
+Concrete masts	混凝土立柱
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	带悬臂的灰色方形混凝土柱，架空线稍高；适用于郊区和车库
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	带分线器和绝缘器、没有任何支撑的架空线：用于桥下，或地图上已有立柱的位置
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	无轨电车行驶其下的架空线。openMapper 在地图上铺设架空线样条、立柱和分线器（OMSI 2 会显示），并在地图旁写入 trolley.txt（openOMSI 的无轨电车据此运行）。
+Make the map's wire with its first section; then lay it over roads	创建地图的架空线网及其第一个分区；然后将它铺设到道路上方
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	为 OMSI 2 制作、已用样条（一对细线）绘出架空线的地图：沿每条样条生成一条线段，与 openOMSI 的读取方式一致
+The wire set and laying the wire	套件与铺设架空线
+Stretches fed by one substation, and the insulators between them	由同一变电站供电的区段，以及它们之间的绝缘器
+The pieces of wire laid: picked in the view or in the list	已铺设的架空线部件：在视图中或列表中选取
+How each frog is set: by current, indicator, radio or fixed	每个分线器如何转换：电流、转向灯、无线电或固定
+Pick	选取
+Wire set	架空线套件
+The chosen set on a straight street, as it will be laid	所选套件在直线街道上的样子，即铺设后的效果
+None: the wire for openOMSI only	无：架空线仅供 openOMSI 使用
+Nothing is laid on the map: trolley.txt alone, for openOMSI	不在地图上铺设任何东西：仅为 openOMSI 生成 trolley.txt
+The wire set new wire is laid with	铺设新架空线所用的套件
+Your own models	自有模型
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	地图上没有任何东西显示架空线。请制作一个架空线套件：openMapper 会为 OMSI 2 和 openOMSI 生成架空线、立柱和分线器。
+New set	新建套件
+Make a wire set from a template, seen as it will be laid	从模板制作套件，并看到它铺设后的样子
+Change this set: its height, supports, pieces; then lay the map's wire again with it	修改此套件：高度、支撑、部件；然后用它重新铺设地图的架空线
+Choose a set first	请先选择一个套件
+its wire splines	其架空线样条
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	沿新架空线铺设套件的架空线样条（由 OMSI 2 绘制）
+its supports	其支撑
+Put the set's masts or span wires along roads	沿道路放置套件的立柱或横跨线
+The set has no supports	此套件没有支撑
+Along roads	沿道路
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	铺设在道路最外侧车道上方并随道路弯曲：在视图中点击道路，或铺设到当前选中的道路上方
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	铺设在你勾选的路口车道上方：离开或汇入线路的转弯处会设分线器
+By hand	手动
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	逐点绘制线段；从线段中间开始或结束时，会带分线器分出支线
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	分线器、分段绝缘器和交叉件会在架空线上有这些部件的位置自动放置。
+The wire set's height: change it in the set	套件的高度：在套件中修改
+Which lanes of a road get the wire: both ways, or one	道路的哪些车道架线：双向，或单向
+Click roads in the view	在视图中点击道路
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	开启时，光标下的道路会以浅蓝色显示它将得到的架空线；点击即铺设到整条道路，直至路口
+Lay the wire over the roads selected now (shown light blue in the view)	把架空线铺设到当前选中的道路上方（视图中以浅蓝色显示）
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	勾选架空线经过的所选路口的车道。三条线段相交处会形成分线器。
+Shown white in the view	视图中以白色显示
+Lay the wire over the lanes ticked	把架空线铺设到已勾选的车道上方
+Tick lanes first	请先勾选车道
+Select one junction in the view to lay the wire over its lanes.	在视图中选择一个路口，以便在其车道上方铺设架空线。
+Draw a span	绘制线段
+Lay the span drawn	铺设已绘制的线段
+A span needs two points	线段需要两个点
+Leave the span undrawn	放弃绘制线段
+The line's nominal voltage (600 V in most cities)	线路的标称电压（多数城市为 600 V）
+The distance between the two wires the game's poles run on	游戏中集电杆所在的两根线之间的距离
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	所有已铺设的内容都会被清除；trolley.txt 将在下次保存时删除，游戏会重新读取地图的架空线样条（撤销可恢复）
+The section's name (its substation, say)	分区的名称（例如其变电站）
+A substation feeds it; off: a dead section	由变电站供电；关闭：无电分区
+Delete the section (no span is in it)	删除该分区（其中没有线段）
+A new section; choose it under Lay for the wire laid next	新建分区；在“铺设”下选择它，用于接下来铺设的架空线
+How long the dead stretch is	无电区段的长度
+pieces laid with	个部件，铺设所用套件：
+Change the wire set it is laid with	更改铺设它所用的套件
+This span's own distance between the wires, not the network's	此线段自己的两线间距，而非线网的间距
+The view goes to the span	视图转到该线段
+The span goes, with the wire splines and supports laid for it	删除该线段，连同为它铺设的架空线样条和支撑
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	在视图中选取线段（“选取”），选中为它铺设的立柱或架空线，或在列表中选择。
+Pick it and go there	选取并转到那里
+The view goes to the switch	视图转到该道岔
+Spans laid again:	已重新铺设的线段：
+Wire set saved:	套件已保存：
+The section (substation) the wire is in	架空线所在的分区（变电站）
+A switch display on the map shows the switch of its name	地图上的道岔显示牌显示同名的道岔
+What sets the switch as a bus comes	无轨电车驶来时由什么来转换道岔
+Where the contact plate that reads the bus is	读取无轨电车的接触板在哪里
+The current that counts as power on: the bus takes the branch	视为有电的电流：无轨电车驶入支线
+Power on (or the indicator) goes straight, coasting takes the branch	有电（或开转向灯）直行，滑行驶入支线
+Only buses sending on this channel set it	只有在此通道上发送的无轨电车才能转换它
+How far from the frog a bus's request is heard	离分线器多远能听到无轨电车的请求
+A route code a bus sends	无轨电车发送的线路代码
+The way that route takes	该线路所走的方向
+Add a route code and the way it takes	添加线路代码及其所走的方向
+What the set is called in the lists	套件在列表中的名称
+The name is the set's file: make a copy to rename it	名称即套件的文件名：要改名请先创建副本
+Kept in the map's folder: only this map lists it	保存在地图文件夹中：仅此地图的列表中可见
+Kept in the content folder: every map can use it	保存在内容文件夹中：所有地图都可以使用
+The set's .cfg file as text, to change it by hand	套件的 .cfg 文件（文本形式），可手动修改
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper 根据下面的数值，为 OMSI 2 和 openOMSI 生成架空线样条、立柱、分线器、绝缘器和交叉件
+My own models	我自己的模型
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	指定你自己的架空线样条和物体，在 Blender 或其他软件中制作并放入内容文件夹
+The wire	架空线
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	道路上方的架空线（取其中间）；无轨电车架空线悬挂高度为 5.5 至 6 m
+Between the wires	两线之间
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	正线与负线之间的距离（几乎各处都是 0.6 m；openOMSI 的车辆据此确定集电杆的张开角度）
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	绘制出的架空线粗细（100 mm² 的接触线约 12 mm）
+The wire's colour: copper brown, or grey for old wire	架空线的颜色：铜褐色，旧线用灰色
+What holds it	由什么支撑
+Metres between supports on a straight road	直线道路上相邻支撑之间的距离，单位为米
+On bends	弯道处
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	在弯道处支撑排得很密，使两支撑之间的直线架空线偏离车道不超过此距离（弯越急越密）
+within	不超过
+Poles	电杆
+What the poles are made of	电杆的材质
+The poles' kind	电杆的类型
+Pole height	电杆高度
+From the road to the pole's top; it stands at least a little over the arm or span wire	从路面到电杆顶端；它至少比悬臂或横跨线稍高
+From the wires	距架空线
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	从电杆根部横过道路到最近一对架空线的中间（电杆立在人行道上）
+Pole colour	电杆颜色
+The poles' and arms' colour	电杆和悬臂的颜色
+Insulators on the hangers and arms	吊线和悬臂上的绝缘器
+Dark insulators in every hanger, arm and span wire, as real ones have	每根吊线、悬臂和横跨线上都有深色绝缘器，与真实线路一样
+Pieces where the wire meets	架空线交汇处的部件
+Frogs	分线器
+Hung where three spans meet: the wire branches	挂在三条线段相交处：架空线在此分叉
+Section insulators	分段绝缘器
+Hung where two sections meet: the dead stretch between two substations	挂在两个分区相接处：两个变电站之间的无电区段
+Crossing pieces	交叉件
+Hung where two wires cross without meeting	挂在两条线交叉但不相连处
+They are put by themselves wherever the wire has them, and again after every change.	架空线上有这些部件的地方会自动放置，每次修改后也会重新放置。
+frog	分线器
+frogs	分线器
+section insulator	分段绝缘器
+section insulators	分段绝缘器
+crossing piece	交叉件
+crossing pieces	交叉件
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	此处不绘制你自己的模型：灰色柱子表示你的立柱将立在何处，线表示你的架空线样条所在的位置。
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	写入套件，并在内容文件夹中生成其文件（架空线样条、立柱和部件）
+Write the set's file	写入套件文件
+Nothing changed	没有任何更改
+Save and lay the map's wire again	保存并重新铺设地图的架空线
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	保存，然后按套件现在的样子（高度、支撑和部件）重新铺设此套件在地图上铺设的全部内容，作为一步撤销
+The map's wire is not laid with this set	地图的架空线不是用此套件铺设的
+Back to the set as it was saved	恢复到套件保存时的样子
+A new set from this one (to rename it, or change it apart)	基于此套件创建新套件（用于改名，或单独修改）
+The set's .cfg file in the file manager	在文件管理器中显示套件的 .cfg 文件
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	在地图上显示架空线的你自己的模型（在 Blender 或其他软件中制作，放入内容文件夹）。
+A .sco hung where two wires cross: its origin where they cross, y along one of them	挂在两条线交叉处的 .sco：原点在两线交叉处，y 沿其中一条线
+How far apart masts stand along a road, and from the wire they hold	立柱沿道路的间距，以及与其所托架空线的距离
+Metres between masts on a straight road	直线道路上立柱之间的距离，单位为米
+Where your mast model's arm points	你的立柱模型的悬臂指向哪里

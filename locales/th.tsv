@@ -3569,3 +3569,160 @@ Lay markings	วางเครื่องหมายจราจร
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	เส้นประตามขอบถนนระหว่างเลนกับช่องจอดรถบัส วางเป็นสไปลน์เครื่องหมายเหนือแอสฟัลต์ (ไม่มีถ้าไม่ติ๊ก)
 Put a bus stop at it	วางป้ายรถบัสที่นี่
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	ป้ายรถบัสบนทางเท้าข้างกึ่งกลางช่องจอดรถบัส ยาวเท่าป้าย หันไปทางการจราจรของช่อง (ป้ายที่เลือกในแค็ตตาล็อก ไม่เช่นนั้นป้ายแรก)
+not saved yet: its files are made when it is saved	ยังไม่ได้บันทึก: ไฟล์ของมันจะถูกสร้างเมื่อบันทึก
+the crossing piece	จุดตัดสาย
+Lay the wire again with its wire set	วางสายใหม่ตามชุดของมัน
+Straight	ตรง
+A two-way street wired both ways, a section insulator in one wire	ถนนสองทางที่มีสายไฟทั้งสองทิศ มีฉนวนแบ่งเซกชันในสายหนึ่ง
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	โค้งหักมุมฉาก: เสาตั้งถี่ขึ้นเพื่อให้สายอยู่เหนือเลน
+A branch leaving the line: a frog where the wire splits	ทางแยกออกจากสาย: มีจุดแยกสายตรงที่สายแตกออก
+Two wired streets crossing: a crossing piece where the wires cross	ถนนสองสายที่มีสายไฟตัดกัน: มีจุดตัดสายตรงที่สายตัดกัน
+A T junction: right turns in and out, a frog at each	สามแยกรูปตัว T: เลี้ยวขวาเข้าและออก มีจุดแยกสายที่แต่ละจุด
+Drag: turn · scroll: nearer · double-click: back	ลาก: หมุน · เลื่อนล้อ: เข้าใกล้ · ดับเบิลคลิก: กลับ
+Masts with arms	เสาพร้อมแขน
+Span wires	สายขึงข้ามถนน
+Wires only	เฉพาะสายไฟ
+A mast at the kerb beside each pair of wires, its arm reaching over them	เสาที่ขอบถนนข้างสายไฟแต่ละคู่ แขนของเสายื่นออกไปเหนือสาย
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	เสาสองต้นสองฝั่งถนนมีสายขึงระหว่างกัน สายไฟทุกคู่เหนือถนนห้อยจากสายนี้
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	สายไฟอย่างเดียว ไม่มีอะไรยึด (ใต้สะพาน หรือเมื่อมีเสาบนแผนที่อยู่แล้ว)
+steel tube	ท่อเหล็ก
+concrete	คอนกรีต
+City span wires	สายขึงข้ามถนนในเมือง
+Poles either side of the street, a wire across it every 30 m; the usual city line	เสาสองฝั่งถนน มีสายขึงข้ามถนนทุก 30 m; สายไฟในเมืองทั่วไป
+Side masts with arms	เสาข้างถนนพร้อมแขน
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	เสาเหล็กสีเขียวที่ขอบถนน แขนยื่นเหนือสายไฟ; ถนนกว้างหรือเงียบ
+Concrete masts	เสาคอนกรีต
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	เสาคอนกรีตสี่เหลี่ยมสีเทาพร้อมแขน สายสูงขึ้นเล็กน้อย; ชานเมืองและอู่รถ
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	สายไฟพร้อมจุดแยกสายและฉนวนโดยไม่มีอะไรยึด: ใต้สะพาน หรือเหนือเสาที่แผนที่มีอยู่แล้ว
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	สายไฟเหนือหัวที่รถโทรลลีย์บัสวิ่งใต้ openMapper วางสไปลน์สายไฟ เสา และจุดแยกสายลงบนแผนที่ ซึ่ง OMSI 2 แสดงผล และเขียน trolley.txt ไว้ข้างแผนที่ ซึ่งรถโทรลลีย์บัสของ openOMSI ใช้วิ่ง
+Make the map's wire with its first section; then lay it over roads	สร้างสายไฟของแผนที่พร้อมเซกชันแรก แล้ววางเหนือถนน
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	แผนที่ที่ทำสำหรับ OMSI 2 ซึ่งวาดสายไฟด้วยสไปลน์อยู่แล้ว (สายเส้นเล็กคู่หนึ่ง): ช่วงสายหนึ่งช่วงตามแต่ละสาย ตามที่ openOMSI อ่าน
+The wire set and laying the wire	ชุดและการวางสายไฟ
+Stretches fed by one substation, and the insulators between them	ช่วงที่ป้อนไฟจากสถานีไฟฟ้าย่อยเดียว และฉนวนระหว่างกัน
+The pieces of wire laid: picked in the view or in the list	ชิ้นส่วนสายไฟที่วางแล้ว: เลือกในมุมมองหรือในรายการ
+How each frog is set: by current, indicator, radio or fixed	วิธีตั้งจุดแยกสายแต่ละจุด: ด้วยกระแสไฟ สัญญาณไฟเลี้ยว วิทยุ หรือคงที่
+Pick	เลือก
+Wire set	ชุด
+The chosen set on a straight street, as it will be laid	ชุดที่เลือกบนถนนตรง ตามที่จะถูกวาง
+None: the wire for openOMSI only	ไม่มี: สายไฟสำหรับ openOMSI เท่านั้น
+Nothing is laid on the map: trolley.txt alone, for openOMSI	ไม่วางอะไรบนแผนที่: มีเพียง trolley.txt สำหรับ openOMSI
+The wire set new wire is laid with	ชุดที่ใช้วางสายไฟใหม่
+Your own models	โมเดลของคุณเอง
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	ไม่มีอะไรแสดงสายไฟบนแผนที่ สร้างชุด: openMapper จะสร้างสายไฟ เสา และจุดแยกสายให้ OMSI 2 และ openOMSI
+New set	ชุดใหม่
+Make a wire set from a template, seen as it will be laid	สร้างชุดจากแม่แบบ ดูตามที่จะถูกวาง
+Change this set: its height, supports, pieces; then lay the map's wire again with it	แก้ไขชุดนี้: ความสูง ตัวรองรับ ชิ้นส่วน แล้ววางสายไฟของแผนที่ใหม่ด้วยชุดนี้
+Choose a set first	เลือกชุดก่อน
+its wire splines	สไปลน์สายไฟของมัน
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	วางสไปลน์สายไฟของชุดตามสายไฟใหม่ (OMSI 2 เป็นผู้วาด)
+its supports	ตัวรองรับของมัน
+Put the set's masts or span wires along roads	ตั้งเสาหรือสายขึงของชุดตามถนน
+The set has no supports	ชุดนี้ไม่มีตัวรองรับ
+Along roads	ตามถนน
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	เหนือเลนริมขอบถนนตามความโค้ง: คลิกถนนในมุมมอง หรือวางเหนือถนนที่เลือก
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	เหนือเลนของทางแยกที่คุณติ๊ก: ทางเลี้ยวที่ออกหรือเข้าสายจะมีจุดแยกสาย
+By hand	ด้วยมือ
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	วาดช่วงสายทีละจุด; ถ้าเริ่มหรือจบกลางช่วงสาย มันจะแตกแขนงออกด้วยจุดแยกสาย
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	จุดแยกสาย ฉนวนแบ่งเซกชัน และจุดตัดสายจะถูกใส่เองตรงที่สายไฟมี
+The wire set's height: change it in the set	ความสูงของชุด: เปลี่ยนในชุด
+Which lanes of a road get the wire: both ways, or one	เลนใดของถนนที่ได้สายไฟ: ทั้งสองทิศ หรือทิศเดียว
+Click roads in the view	คลิกถนนในมุมมอง
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	เมื่อเปิดอยู่ ถนนใต้เคอร์เซอร์จะแสดงสายไฟที่จะได้ (สีฟ้าอ่อน); คลิกเพื่อวางเหนือถนนทั้งเส้นจนถึงทางแยก
+Lay the wire over the roads selected now (shown light blue in the view)	วางสายไฟเหนือถนนที่เลือกอยู่ตอนนี้ (แสดงสีฟ้าอ่อนในมุมมอง)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	ติ๊กเลนของทางแยกที่เลือกที่สายไฟจะผ่านเหนือ ช่วงสายสามช่วงที่มาบรรจบกันจะเกิดจุดแยกสาย
+Shown white in the view	แสดงสีขาวในมุมมอง
+Lay the wire over the lanes ticked	วางสายไฟเหนือเลนที่ติ๊กไว้
+Tick lanes first	ติ๊กเลนก่อน
+Select one junction in the view to lay the wire over its lanes.	เลือกทางแยกหนึ่งแห่งในมุมมองเพื่อวางสายไฟเหนือเลนของมัน
+Draw a span	วาดช่วงสาย
+Lay the span drawn	วางช่วงสายที่วาด
+A span needs two points	ช่วงสายต้องมีสองจุด
+Leave the span undrawn	ยกเลิกการวาดช่วงสาย
+The line's nominal voltage (600 V in most cities)	แรงดันไฟฟ้าปกติของสาย (600 V ในเมืองส่วนใหญ่)
+The distance between the two wires the game's poles run on	ระยะห่างระหว่างสายสองเส้นที่คันชักในเกมวิ่งอยู่
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	ทุกอย่างที่วางไว้จะถูกลบ; trolley.txt จะถูกลบเมื่อบันทึกครั้งถัดไป และเกมจะอ่านสไปลน์สายไฟของแผนที่อีกครั้ง (เลิกทำจะนำกลับมา)
+The section's name (its substation, say)	ชื่อของเซกชัน (เช่น สถานีไฟฟ้าย่อยของมัน)
+A substation feeds it; off: a dead section	มีสถานีไฟฟ้าย่อยป้อนไฟ; ปิด: เซกชันไร้ไฟ
+Delete the section (no span is in it)	ลบเซกชัน (ไม่มีช่วงสายอยู่ในนั้น)
+A new section; choose it under Lay for the wire laid next	เซกชันใหม่; เลือกใน วาง สำหรับสายไฟที่จะวางต่อไป
+How long the dead stretch is	ความยาวของช่วงไร้ไฟ
+pieces laid with	ชิ้นที่วางด้วย
+Change the wire set it is laid with	เปลี่ยนชุดที่ใช้วาง
+This span's own distance between the wires, not the network's	ระยะห่างระหว่างสายของช่วงสายนี้เอง ไม่ใช่ของเครือข่าย
+The view goes to the span	มุมมองไปที่ช่วงสาย
+The span goes, with the wire splines and supports laid for it	ช่วงสายจะถูกลบพร้อมสไปลน์สายไฟและตัวรองรับที่วางไว้ให้มัน
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	เลือกช่วงสายในมุมมอง (เลือก) เลือกเสาหรือสายไฟที่วางให้มัน หรือเลือกในรายการ
+Pick it and go there	เลือกและไปที่นั่น
+The view goes to the switch	มุมมองไปที่สวิตช์
+Spans laid again:	วางช่วงสายใหม่แล้ว:
+Wire set saved:	บันทึกชุดแล้ว:
+The section (substation) the wire is in	เซกชัน (สถานีไฟฟ้าย่อย) ที่สายไฟอยู่
+A switch display on the map shows the switch of its name	ป้ายสวิตช์บนแผนที่แสดงสวิตช์ที่มีชื่อตรงกัน
+What sets the switch as a bus comes	สิ่งที่ตั้งสวิตช์เมื่อรถมาถึง
+Where the contact plate that reads the bus is	ตำแหน่งแผ่นสัมผัสที่อ่านรถ
+The current that counts as power on: the bus takes the branch	กระแสที่นับว่ามีไฟ: รถจะเข้าทางแยก
+Power on (or the indicator) goes straight, coasting takes the branch	มีไฟ (หรือสัญญาณไฟเลี้ยว) ไปตรง ไหลเฉื่อยเข้าทางแยก
+Only buses sending on this channel set it	ตั้งได้เฉพาะรถที่ส่งในช่องนี้
+How far from the frog a bus's request is heard	ได้ยินคำขอของรถห่างจากจุดแยกสายแค่ไหน
+A route code a bus sends	รหัสสายที่รถส่ง
+The way that route takes	ทางที่สายนั้นไป
+Add a route code and the way it takes	เพิ่มรหัสสายและทางที่ไป
+What the set is called in the lists	ชื่อของชุดในรายการ
+The name is the set's file: make a copy to rename it	ชื่อคือไฟล์ของชุด: สร้างสำเนาเพื่อเปลี่ยนชื่อ
+Kept in the map's folder: only this map lists it	เก็บในโฟลเดอร์ของแผนที่: เฉพาะแผนที่นี้ที่เห็น
+Kept in the content folder: every map can use it	เก็บในโฟลเดอร์เนื้อหา: ทุกแผนที่ใช้ได้
+The set's .cfg file as text, to change it by hand	ไฟล์ .cfg ของชุดเป็นข้อความ เพื่อแก้ไขด้วยมือ
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper สร้างสไปลน์สายไฟและเสา จุดแยกสาย ฉนวน และจุดตัดสายจากตัวเลขด้านล่าง สำหรับ OMSI 2 และ openOMSI
+My own models	โมเดลของฉันเอง
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	ระบุสไปลน์สายไฟและวัตถุของคุณเอง ที่ทำใน Blender หรือที่ใดก็ได้และวางในโฟลเดอร์เนื้อหา
+The wire	สายไฟ
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	สายไฟเหนือถนน ตรงกึ่งกลาง; สายโทรลลีย์บัสแขวนสูง 5.5 ถึง 6 m
+Between the wires	ระหว่างสายไฟ
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	ระยะห่างระหว่างสายบวกและสายลบ (0.6 m เกือบทุกที่; รถของ openOMSI ใช้ค่านี้กำหนดการกางของคันชัก)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	ความหนาของสายตามที่วาด (สายสัมผัส 100 mm² ประมาณ 12 mm)
+The wire's colour: copper brown, or grey for old wire	สีของสาย: น้ำตาลทองแดง หรือเทาสำหรับสายเก่า
+What holds it	สิ่งที่ยึด
+Metres between supports on a straight road	ระยะเป็นเมตรระหว่างตัวรองรับบนถนนตรง
+On bends	ที่โค้ง
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	ที่โค้ง ตัวรองรับตั้งถี่จนสายตรงระหว่างสองต้นเบี่ยงออกจากเลนอย่างมากที่สุดเท่านี้ (ถี่ขึ้นที่โค้งแคบ)
+within	ไม่เกิน
+Poles	เสา
+What the poles are made of	เสาทำจากอะไร
+The poles' kind	ชนิดของเสา
+Pole height	ความสูงเสา
+From the road to the pole's top; it stands at least a little over the arm or span wire	จากถนนถึงยอดเสา; เสาสูงกว่าแขนหรือสายขึงอย่างน้อยเล็กน้อย
+From the wires	จากสายไฟ
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	จากโคนเสาถึงกึ่งกลางสายไฟคู่ที่ใกล้ที่สุดข้ามถนน (เสาตั้งบนทางเท้า)
+Pole colour	สีเสา
+The poles' and arms' colour	สีของเสาและแขน
+Insulators on the hangers and arms	ฉนวนที่ตัวแขวนและแขน
+Dark insulators in every hanger, arm and span wire, as real ones have	ฉนวนสีเข้มในตัวแขวน แขน และสายขึงทุกตัว เหมือนของจริง
+Pieces where the wire meets	ชิ้นส่วนตรงที่สายมาพบกัน
+Frogs	จุดแยกสาย
+Hung where three spans meet: the wire branches	แขวนตรงที่ช่วงสายสามช่วงมาพบกัน: สายแตกแขนง
+Section insulators	ฉนวนแบ่งเซกชัน
+Hung where two sections meet: the dead stretch between two substations	แขวนตรงที่สองเซกชันมาพบกัน: ช่วงไร้ไฟระหว่างสถานีไฟฟ้าย่อยสองแห่ง
+Crossing pieces	จุดตัดสาย
+Hung where two wires cross without meeting	แขวนตรงที่สายสองเส้นตัดกันโดยไม่เชื่อมกัน
+They are put by themselves wherever the wire has them, and again after every change.	ถูกใส่เองทุกที่ที่สายไฟมี และใส่ใหม่หลังการเปลี่ยนแปลงทุกครั้ง
+frog	จุดแยกสาย
+frogs	จุดแยกสาย
+section insulator	ฉนวนแบ่งเซกชัน
+section insulators	ฉนวนแบ่งเซกชัน
+crossing piece	จุดตัดสาย
+crossing pieces	จุดตัดสาย
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	โมเดลของคุณไม่ถูกวาดที่นี่: เสาสีเทาแสดงตำแหน่งที่เสาของคุณจะตั้ง สายแสดงตำแหน่งที่สไปลน์สายไฟของคุณมี
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	เขียนชุดและสร้างไฟล์ของมัน (สไปลน์สายไฟ เสา และชิ้นส่วน) ในโฟลเดอร์เนื้อหา
+Write the set's file	เขียนไฟล์ชุด
+Nothing changed	ไม่มีการเปลี่ยนแปลง
+Save and lay the map's wire again	บันทึกและวางสายไฟของแผนที่ใหม่
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	บันทึก แล้ววางทุกอย่างที่ชุดนี้วางบนแผนที่ใหม่ตามที่ชุดเป็นอยู่ตอนนี้ (ความสูง ตัวรองรับ และชิ้นส่วน) ในขั้นตอนเลิกทำเดียว
+The map's wire is not laid with this set	สายไฟของแผนที่ไม่ได้วางด้วยชุดนี้
+Back to the set as it was saved	กลับไปเป็นชุดตามที่บันทึกไว้
+A new set from this one (to rename it, or change it apart)	ชุดใหม่จากชุดนี้ (เพื่อเปลี่ยนชื่อ หรือแก้ไขแยกต่างหาก)
+The set's .cfg file in the file manager	ไฟล์ .cfg ของชุดในตัวจัดการไฟล์
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	โมเดลของคุณเอง (ทำใน Blender หรือที่ใดก็ได้ วางในโฟลเดอร์เนื้อหา) ที่แสดงสายไฟบนแผนที่
+A .sco hung where two wires cross: its origin where they cross, y along one of them	.sco ที่แขวนตรงที่สายสองเส้นตัดกัน: จุดกำเนิดอยู่ที่จุดตัด y ไปตามสายเส้นหนึ่ง
+How far apart masts stand along a road, and from the wire they hold	เสาตั้งห่างกันแค่ไหนตามถนน และห่างจากสายที่ยึดแค่ไหน
+Metres between masts on a straight road	ระยะเป็นเมตรระหว่างเสาบนถนนตรง
+Where your mast model's arm points	แขนของโมเดลเสาของคุณชี้ไปทางไหน

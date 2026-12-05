@@ -3569,3 +3569,160 @@ Lay markings	Traccia segnaletica
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Una linea tratteggiata lungo il bordo della strada tra la corsia e la baia bus, posata come spline di segnaletica sopra l'asfalto (nessuna se non è attivo)
 Put a bus stop at it	Metti una fermata
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Una fermata sul marciapiede accanto al centro della baia bus, lunga quanto la fermata, rivolta al traffico della baia (la fermata scelta nel catalogo, altrimenti la prima)
+not saved yet: its files are made when it is saved	non ancora salvato: i suoi file vengono creati al salvataggio
+the crossing piece	l'incrocio
+Lay the wire again with its wire set	Posare di nuovo la linea con il suo kit
+Straight	Rettilineo
+A two-way street wired both ways, a section insulator in one wire	Una strada a doppio senso con la linea in entrambe le direzioni, un isolatore di sezione in uno dei fili
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Una curva ad angolo retto: i sostegni stanno più vicini, così il filo resta sopra la corsia
+A branch leaving the line: a frog where the wire splits	Una derivazione che lascia la linea: una diramazione dove il filo si divide
+Two wired streets crossing: a crossing piece where the wires cross	Due strade con la linea che si incrociano: un incrocio dove i fili si incrociano
+A T junction: right turns in and out, a frog at each	Un incrocio a T: svolte a destra in entrata e in uscita, una diramazione per ciascuna
+Drag: turn · scroll: nearer · double-click: back	Trascina: ruota · rotella: avvicina · doppio clic: indietro
+Masts with arms	Pali con mensole
+Span wires	Tesate trasversali
+Wires only	Solo fili
+A mast at the kerb beside each pair of wires, its arm reaching over them	Un palo al bordo del marciapiede accanto a ogni coppia di fili, con la mensola che si protende sopra
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Due pali ai lati della strada con un cavo tra loro; ogni coppia di fili sopra la strada è appesa a esso
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Solo i fili, nulla li regge (sotto un ponte, o con pali già presenti sulla mappa)
+steel tube	tubo d'acciaio
+concrete	cemento
+City span wires	Tesate trasversali urbane
+Poles either side of the street, a wire across it every 30 m; the usual city line	Pali ai due lati della strada, un cavo di traverso ogni 30 m; la solita linea urbana
+Side masts with arms	Pali laterali con mensole
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Un palo d'acciaio verde al bordo del marciapiede, con la mensola sopra i fili; strade larghe o tranquille
+Concrete masts	Pali in cemento
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Pali quadrati grigi in cemento con mensole, filo un po' più alto; periferie e depositi
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	I fili con le loro diramazioni e i loro isolatori e nulla che li regga: sotto i ponti, o sopra pali che la mappa ha già
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	La linea aerea sotto cui corrono i filobus. openMapper posa sulla mappa le sue spline del filo, i pali e le diramazioni, che OMSI 2 mostra, e scrive trolley.txt accanto alla mappa, su cui corrono i filobus di openOMSI.
+Make the map's wire with its first section; then lay it over roads	Creare la linea della mappa con la sua prima sezione; poi posarla sulle strade
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Una mappa fatta per OMSI 2 che disegna già il suo filo con spline (una coppia di fili sottili): una campata lungo ciascuna, come le legge openOMSI
+The wire set and laying the wire	Il kit e la posa del filo
+Stretches fed by one substation, and the insulators between them	Tratti alimentati da una sottostazione e gli isolatori tra loro
+The pieces of wire laid: picked in the view or in the list	I pezzi di filo posati: si scelgono nella vista o nell'elenco
+How each frog is set: by current, indicator, radio or fixed	Come viene impostata ogni diramazione: da corrente, indicatore, radio o fissa
+Pick	Scegli
+Wire set	Kit
+The chosen set on a straight street, as it will be laid	Il kit scelto su una strada rettilinea, come verrà posato
+None: the wire for openOMSI only	Nessuno: il filo solo per openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Sulla mappa non viene posato nulla: solo trolley.txt, per openOMSI
+The wire set new wire is laid with	Il kit con cui viene posato il nuovo filo
+Your own models	I tuoi modelli
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Nulla mostra il filo sulla mappa. Crea un kit: openMapper fa il filo, i pali e le diramazioni per OMSI 2 e openOMSI.
+New set	Nuovo kit
+Make a wire set from a template, seen as it will be laid	Creare un kit da un modello, visto come verrà posato
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Modificare questo kit: altezza, sostegni, pezzi; poi posare di nuovo con esso il filo della mappa
+Choose a set first	Scegli prima un kit
+its wire splines	le sue spline del filo
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Posare la spline del filo del kit lungo il nuovo filo (la disegna OMSI 2)
+its supports	i suoi sostegni
+Put the set's masts or span wires along roads	Mettere i pali o le tesate trasversali del kit lungo le strade
+The set has no supports	Il kit non ha sostegni
+Along roads	Lungo le strade
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Sopra la corsia al bordo delle strade, seguendo le loro curve: clicca strade nella vista, o posa sulle strade selezionate
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Sopra le corsie spuntate di un incrocio: le svolte che lasciano o raggiungono la linea ricevono diramazioni
+By hand	A mano
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Disegna una campata punto per punto; se inizia o finisce a metà di una campata, si dirama con una diramazione
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Diramazioni, isolatori di sezione e incroci vengono messi da soli dove il filo li ha.
+The wire set's height: change it in the set	L'altezza del kit: si cambia nel kit
+Which lanes of a road get the wire: both ways, or one	Quali corsie di una strada ricevono il filo: entrambe le direzioni, o una
+Click roads in the view	Clicca strade nella vista
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Finché è attivo, la strada sotto il cursore mostra il filo che riceverebbe (azzurro); un clic lo posa su tutta la strada, fino ai suoi incroci
+Lay the wire over the roads selected now (shown light blue in the view)	Posare il filo sulle strade selezionate ora (in azzurro nella vista)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Spunta le corsie dell'incrocio selezionato su cui passa il filo. Tre campate che si incontrano fanno una diramazione.
+Shown white in the view	Mostrata in bianco nella vista
+Lay the wire over the lanes ticked	Posare il filo sulle corsie spuntate
+Tick lanes first	Spunta prima le corsie
+Select one junction in the view to lay the wire over its lanes.	Seleziona un incrocio nella vista per posare il filo sulle sue corsie.
+Draw a span	Disegna una campata
+Lay the span drawn	Posare la campata disegnata
+A span needs two points	Una campata richiede due punti
+Leave the span undrawn	Lasciare la campata non disegnata
+The line's nominal voltage (600 V in most cities)	La tensione nominale della linea (600 V nella maggior parte delle città)
+The distance between the two wires the game's poles run on	La distanza tra i due fili su cui corrono le aste nel gioco
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Tutto ciò che è posato viene tolto; trolley.txt viene tolto al prossimo salvataggio, e il gioco rilegge le spline del filo della mappa (annulla lo ripristina)
+The section's name (its substation, say)	Il nome della sezione (ad esempio la sua sottostazione)
+A substation feeds it; off: a dead section	Una sottostazione la alimenta; spento: una sezione senza tensione
+Delete the section (no span is in it)	Elimina la sezione (nessuna campata vi si trova)
+A new section; choose it under Lay for the wire laid next	Una nuova sezione; sceglila in Posa per il filo posato dopo
+How long the dead stretch is	Quanto è lungo il tratto senza tensione
+pieces laid with	pezzi posati con
+Change the wire set it is laid with	Cambiare il kit con cui è posata
+This span's own distance between the wires, not the network's	La distanza propria di questa campata tra i fili, non quella della rete
+The view goes to the span	La vista va alla campata
+The span goes, with the wire splines and supports laid for it	La campata viene eliminata, con le spline del filo e i sostegni posati per essa
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Scegli una campata nella vista (Scegli), seleziona un palo o un filo posato per essa, oppure sceglila nell'elenco.
+Pick it and go there	Sceglila e vai lì
+The view goes to the switch	La vista va allo scambio
+Spans laid again:	Campate posate di nuovo:
+Wire set saved:	Kit salvato:
+The section (substation) the wire is in	La sezione (sottostazione) in cui si trova il filo
+A switch display on the map shows the switch of its name	Un indicatore di scambio sulla mappa mostra lo scambio con il suo nome
+What sets the switch as a bus comes	Cosa imposta lo scambio quando arriva un autobus
+Where the contact plate that reads the bus is	Dove si trova il contatto che legge l'autobus
+The current that counts as power on: the bus takes the branch	La corrente che conta come tensione presente: l'autobus prende la deviazione
+Power on (or the indicator) goes straight, coasting takes the branch	Con tensione (o con l'indicatore) dritto, a ruota libera prende la deviazione
+Only buses sending on this channel set it	Lo impostano solo gli autobus che trasmettono su questo canale
+How far from the frog a bus's request is heard	A che distanza dalla diramazione si sente la richiesta di un autobus
+A route code a bus sends	Un codice di linea che un autobus trasmette
+The way that route takes	La strada che prende quella linea
+Add a route code and the way it takes	Aggiungere un codice di linea e la strada che prende
+What the set is called in the lists	Come si chiama il kit negli elenchi
+The name is the set's file: make a copy to rename it	Il nome è il file del kit: fai una copia per rinominarlo
+Kept in the map's folder: only this map lists it	Conservato nella cartella della mappa: solo questa mappa lo elenca
+Kept in the content folder: every map can use it	Conservato nella cartella dei contenuti: ogni mappa può usarlo
+The set's .cfg file as text, to change it by hand	Il file .cfg del kit come testo, per modificarlo a mano
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper crea la spline del filo, i pali, le diramazioni, gli isolatori e gli incroci dai numeri qui sotto, per OMSI 2 e openOMSI
+My own models	I miei modelli
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Indica la tua spline del filo e i tuoi oggetti, fatti in Blender o altrove e messi nella cartella dei contenuti
+The wire	Il filo
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	I fili sopra la strada, a metà; il filo del filobus pende a 5,5–6 m di altezza
+Between the wires	Tra i fili
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	La distanza tra il filo positivo e quello negativo (0,6 m quasi ovunque; i bus di openOMSI ne ricavano l'apertura delle loro aste)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Lo spessore di un filo come disegnato (un filo di contatto da 100 mm² è circa 12 mm)
+The wire's colour: copper brown, or grey for old wire	Il colore del filo: marrone rame, o grigio per il filo vecchio
+What holds it	Cosa lo regge
+Metres between supports on a straight road	Metri tra i sostegni su una strada rettilinea
+On bends	Nelle curve
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	In una curva i sostegni stanno così vicini che un filo dritto tra due di essi si discosta dalla corsia al massimo di questo valore (più vicini nelle curve strette)
+within	al massimo
+Poles	Pali
+What the poles are made of	Di cosa sono fatti i pali
+The poles' kind	Il tipo di pali
+Pole height	Altezza dei pali
+From the road to the pole's top; it stands at least a little over the arm or span wire	Dalla strada alla cima del palo; sta almeno un po' sopra la mensola o la tesata trasversale
+From the wires	Dai fili
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Dal piede del palo al centro della coppia di fili più vicina, attraverso la strada (il palo sta sul marciapiede)
+Pole colour	Colore dei pali
+The poles' and arms' colour	Il colore dei pali e delle mensole
+Insulators on the hangers and arms	Isolatori su pendini e mensole
+Dark insulators in every hanger, arm and span wire, as real ones have	Isolatori scuri in ogni pendino, mensola e tesata trasversale, come quelli veri
+Pieces where the wire meets	Pezzi dove i fili si incontrano
+Frogs	Diramazioni
+Hung where three spans meet: the wire branches	Appese dove si incontrano tre campate: il filo si dirama
+Section insulators	Isolatori di sezione
+Hung where two sections meet: the dead stretch between two substations	Appesi dove si incontrano due sezioni: il tratto senza tensione tra due sottostazioni
+Crossing pieces	Incroci
+Hung where two wires cross without meeting	Appesi dove due fili si incrociano senza incontrarsi
+They are put by themselves wherever the wire has them, and again after every change.	Vengono messi da soli ovunque il filo li abbia, e di nuovo dopo ogni modifica.
+frog	diramazione
+frogs	diramazioni
+section insulator	isolatore di sezione
+section insulators	isolatori di sezione
+crossing piece	incrocio
+crossing pieces	incroci
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	I tuoi modelli non vengono disegnati qui: i pali grigi mostrano dove staranno i tuoi pali, i fili dove li ha la tua spline del filo.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Scrivere il kit e creare i suoi file (la spline del filo, i pali e i pezzi) nella cartella dei contenuti
+Write the set's file	Scrivere il file del kit
+Nothing changed	Nulla è cambiato
+Save and lay the map's wire again	Salvare e posare di nuovo il filo della mappa
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Salvare, poi posare di nuovo sulla mappa tutto ciò che questo kit ha posato, com'è ora il kit (altezza, sostegni e pezzi), in un solo passo di annullamento
+The map's wire is not laid with this set	Il filo della mappa non è posato con questo kit
+Back to the set as it was saved	Tornare al kit com'era salvato
+A new set from this one (to rename it, or change it apart)	Un nuovo kit da questo (per rinominarlo o modificarlo a parte)
+The set's .cfg file in the file manager	Il file .cfg del kit nel gestore dei file
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	I tuoi modelli (fatti in Blender o altrove, messi nella cartella dei contenuti) che mostrano il filo sulla mappa.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Un .sco appeso dove due fili si incrociano: la sua origine dove si incrociano, asse y lungo uno di essi
+How far apart masts stand along a road, and from the wire they hold	A che distanza stanno i pali lungo una strada, e dal filo che reggono
+Metres between masts on a straight road	Metri tra i pali su una strada rettilinea
+Where your mast model's arm points	Dove punta la mensola del tuo modello di palo

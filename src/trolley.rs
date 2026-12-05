@@ -78,6 +78,9 @@ pub struct Span {
     /// The IDCodes of the wire splines and masts openMapper laid on the map for it (kept in
     /// the file as a comment the game skips): they go when the span goes.
     pub laid: Vec<i64>,
+    /// The road piece it was laid over (a comment line): laid again over it when its wire set
+    /// changes.
+    pub road: Option<RoadLane>,
 }
 
 impl Span {
@@ -199,6 +202,8 @@ const LAID: &str = "// openmapper laid";
 const KIT: &str = "// openmapper kit";
 /// The comment line of the net naming the frogs and insulators put from the kit.
 const MARKS: &str = "// openmapper marks";
+/// The comment line of a span naming the road piece it was laid over.
+const ROAD: &str = "// openmapper road";
 
 /// `trolley.txt` read (what it does not know kept as it is).
 pub fn parse(text: &str) -> Wire {
@@ -222,6 +227,13 @@ pub fn parse(text: &str) -> Wire {
         }
         if let (Some(k), "trolley_net") = (line.trim().strip_prefix(KIT), block.as_str()) {
             w.kit = Some(k.trim().to_string()).filter(|k| !k.is_empty());
+            continue;
+        }
+        if let (Some(r), "trolley_span") = (line.trim().strip_prefix(ROAD), block.as_str()) {
+            let v: Vec<f64> = r.split_whitespace().filter_map(|x| x.parse().ok()).collect();
+            if let (Some(s), [tx, ty, id, x, h]) = (w.spans.last_mut(), v.as_slice()) {
+                s.road = Some(RoadLane { tile: (*tx as i32, *ty as i32), id: *id as i64, x: *x, height: *h });
+            }
             continue;
         }
         if let (Some(ids), "trolley_span") = (line.trim().strip_prefix(LAID), block.as_str()) {
@@ -370,6 +382,9 @@ pub fn text(w: &Wire) -> String {
         if !sp.laid.is_empty() {
             s += &format!("{LAID} {}\n", sp.laid.iter().map(|i| i.to_string()).collect::<Vec<_>>().join(" "));
         }
+        if let Some(r) = &sp.road {
+            s += &format!("{ROAD} {} {} {} {} {}\n", r.tile.0, r.tile.1, r.id, num(r.x), num(r.height));
+        }
         s.push('\n');
     }
     for sw in &w.switches {
@@ -471,6 +486,63 @@ pub fn section_breaks(w: &Wire, joints: &[Joint]) -> Vec<(DVec3, f64, Option<usi
         .collect()
 }
 
+/// Where two spans cross, seen from above, without meeting (and neither passes a metre over
+/// the other): the point on the first, at its wires' height, and the first's heading there.
+pub fn crossings(w: &Wire) -> Vec<(DVec3, f64)> {
+    const CELL: f64 = 25.0;
+    let cell = |v: f64| (v / CELL).floor() as i64;
+    let mut grid: std::collections::HashMap<(i64, i64), Vec<(usize, usize)>> = std::collections::HashMap::new();
+    for (i, sp) in w.spans.iter().enumerate() {
+        for (k, s) in sp.points.windows(2).enumerate() {
+            let (lo, hi) = (s[0].truncate().min(s[1].truncate()), s[0].truncate().max(s[1].truncate()));
+            for cx in cell(lo.x)..=cell(hi.x) {
+                for cy in cell(lo.y)..=cell(hi.y) {
+                    grid.entry((cx, cy)).or_default().push((i, k));
+                }
+            }
+        }
+    }
+    let ends = |i: usize| {
+        let p = &w.spans[i].points;
+        [p[0].truncate(), p[p.len() - 1].truncate()]
+    };
+    let mut seen = std::collections::HashSet::new();
+    let mut out: Vec<(DVec3, f64)> = Vec::new();
+    let mut keys: Vec<_> = grid.keys().copied().collect();
+    keys.sort();
+    for c in keys {
+        let list = &grid[&c];
+        for (n, &(i, k)) in list.iter().enumerate() {
+            for &(j, l) in &list[n + 1..] {
+                if i == j || !seen.insert(((i, k).min((j, l)), (i, k).max((j, l)))) {
+                    continue;
+                }
+                let (p0, p1) = (w.spans[i].points[k], w.spans[i].points[k + 1]);
+                let (q0, q1) = (w.spans[j].points[l], w.spans[j].points[l + 1]);
+                let (d, e) = ((p1 - p0).truncate(), (q1 - q0).truncate());
+                let den = d.perp_dot(e);
+                if den.abs() < 1e-9 {
+                    continue;
+                }
+                let f = (q0 - p0).truncate();
+                let (t, u) = (f.perp_dot(e) / den, f.perp_dot(d) / den);
+                if !(0.0..=1.0).contains(&t) || !(0.0..=1.0).contains(&u) {
+                    continue;
+                }
+                let (p, q) = (p0.lerp(p1, t), q0.lerp(q1, u));
+                // (one far over the other flies over it; at a span's end it is a joint)
+                if (p.z - q.z).abs() > 1.0 || ends(i).iter().chain(ends(j).iter()).any(|e| e.distance(p.truncate()) <= JOIN) {
+                    continue;
+                }
+                if !out.iter().any(|o| o.0.distance(p) < 0.5) {
+                    out.push((p, crate::roads::heading_of(d)));
+                }
+            }
+        }
+    }
+    out
+}
+
 /// What the game will not make sense of.
 pub fn problems(w: &Wire) -> Vec<(DVec3, String)> {
     let js = joints(w);
@@ -566,11 +638,36 @@ pub fn over_roads(doc: &Document, assets: &mut crate::assets::Assets, sel: &[Sel
             if let Some(l) = kerb {
                 // (across the road's own way, for a wire spline laid as a copy of the road)
                 let x = if with { l.2 } else { -l.2 };
-                out.push((Span { section: lay.section, points: lifted(&l.0, lay.height), ..Default::default() }, Some(RoadLane { tile: k, id, x, height: lay.height })));
+                let road = RoadLane { tile: k, id, x, height: lay.height };
+                out.push((Span { section: lay.section, points: lifted(&l.0, lay.height), road: Some(road), ..Default::default() }, Some(road)));
             }
         }
     }
     out
+}
+
+/// The pieces of the road a piece belongs to: every piece joined to it end to end, up to a
+/// junction or the road's ends (as a double click selects a road).
+pub fn road_chain(doc: &Document, k: crate::doc::TileKey, id: i64) -> Vec<Sel> {
+    let mut links: std::collections::HashMap<i64, (crate::doc::TileKey, i64, i64)> = std::collections::HashMap::new();
+    for (tk, t) in &doc.tiles {
+        for s in t.tile.splines.iter().filter(|s| !s.deleted) {
+            links.entry(s.id).or_insert((*tk, s.prev_id, s.next_id));
+        }
+    }
+    let mut v = vec![Sel::Spline(k, id)];
+    let mut seen = std::collections::HashSet::from([id]);
+    let mut todo = vec![id];
+    while let Some(cur) = todo.pop() {
+        let Some(&(_, prev, next)) = links.get(&cur) else { continue };
+        for n in [prev, next] {
+            if n != 0 && seen.len() < 400 && seen.insert(n) && let Some(&(nk, _, _)) = links.get(&n) {
+                v.push(Sel::Spline(nk, n));
+                todo.push(n);
+            }
+        }
+    }
+    v
 }
 
 /// The road piece a span runs over and where across it: the wire is shown as a copy of the
@@ -716,7 +813,7 @@ pub fn split_near(w: &mut Wire, p: DVec2, reach: f64) -> Option<DVec3> {
     if q.distance(sp.points[0]) <= JOIN || q.distance(sp.points[sp.points.len() - 1]) <= JOIN {
         return None;
     }
-    let mut second = Span { section: sp.section, spacing: sp.spacing, points: vec![q], laid: Vec::new() };
+    let mut second = Span { section: sp.section, spacing: sp.spacing, points: vec![q], laid: Vec::new(), road: None };
     second.points.extend_from_slice(&sp.points[j + 1..]);
     let first = &mut w.spans[i];
     first.points.truncate(j + 1);
@@ -758,6 +855,12 @@ pub struct WireView {
     pub drawing: Option<Vec<DVec3>>,
     /// Where the next point of the span being drawn would go.
     pub next: Option<DVec3>,
+    /// What a click would lay, shown before it is laid: the middles of its pairs of wires (at
+    /// their height, with their spacing) and its supports (from the foot up to the wires).
+    pub ghost: Vec<(Vec<DVec3>, f64)>,
+    pub ghost_supports: Vec<(DVec3, DVec3)>,
+    /// Clicks in the view lay the wire over the road clicked (the window takes `click`).
+    pub on_click_roads: bool,
 }
 
 /// A section's colour in the view (they repeat after six).
@@ -803,6 +906,21 @@ pub fn draw(out: &mut crate::render::FrameExtras, cam: &crate::camera::Camera, w
         for s in l.windows(2) {
             line(&mut out.overlay, cam, s[0] + DVec3::Z * 0.3, s[1] + DVec3::Z * 0.3, width, [1.0, 1.0, 1.0, 0.9]);
         }
+    }
+    // what a click would lay: its wires light, its supports as posts
+    for (pts, spacing) in &view.ghost {
+        let half = spacing * 0.5;
+        for s in pts.windows(2) {
+            let d = (s[1] - s[0]).truncate().normalize_or_zero();
+            let side = DVec3::new(d.y, -d.x, 0.0) * half;
+            for o in [side, -side] {
+                line(&mut out.overlay, cam, s[0] + o, s[1] + o, width * 0.9, [0.55, 0.95, 1.0, 0.95]);
+            }
+        }
+    }
+    for (foot, top) in &view.ghost_supports {
+        line(&mut out.overlay, cam, *foot, *top, width * 1.1, [0.55, 0.95, 1.0, 0.8]);
+        disc(&mut out.overlay, cam, *foot, dot * 1.8, [0.55, 0.95, 1.0, 0.8]);
     }
     if let Some(d) = &view.drawing {
         let mut pts = d.clone();
@@ -891,6 +1009,36 @@ mod tests {
         assert_eq!(w.switches.len(), 1);
         assert_eq!(w.sections.len(), 1);
         assert_eq!(span_near(&w, DVec2::new(45.0, 1.0), 2.0), Some(1));
+    }
+
+    /// Two wires crossing without meeting are a crossing; a branch leaving a frog is not.
+    #[test]
+    fn crossings_are_found_where_wires_cross_without_meeting() {
+        let mut w = Wire::default();
+        let at = |x: f64, y: f64| DVec3::new(x, y, 6.0);
+        let spans = vec![
+            Span { section: 1, points: vec![at(-50.0, 0.0), at(0.0, 0.0), at(50.0, 0.0)], ..Default::default() },
+            Span { section: 1, points: vec![at(10.0, -50.0), at(10.0, 50.0)], ..Default::default() },
+            // (a branch from the first one's end: a joint, not a crossing)
+            Span { section: 1, points: vec![at(50.0, 0.0), at(80.0, 30.0)], ..Default::default() },
+            // (high over the first: it flies over)
+            Span { section: 1, points: vec![DVec3::new(30.0, -10.0, 9.0), DVec3::new(30.0, 10.0, 9.0)], ..Default::default() },
+        ];
+        add_spans(&mut w, spans.into_iter().map(|s| (s, ())).collect());
+        let c = crossings(&w);
+        assert_eq!(c.len(), 1, "{c:?}");
+        assert!((c[0].0 - at(10.0, 0.0)).length() < 1e-9 && (c[0].1 - 90.0).abs() < 1e-9, "{c:?}");
+    }
+
+    /// The road a span was laid over is kept with it in the file.
+    #[test]
+    fn a_span_keeps_its_road() {
+        let mut w = Wire::default();
+        let road = RoadLane { tile: (-1, 2), id: 77, x: -1.75, height: 5.6 };
+        add_spans(&mut w, vec![(Span { section: 1, points: vec![DVec3::ZERO, DVec3::X * 20.0], road: Some(road), laid: vec![5, 6], ..Default::default() }, ())]);
+        let back = parse(&text(&w));
+        assert_eq!(back.spans[0].road, Some(road));
+        assert_eq!(back, w);
     }
 
     /// A span drawn by hand from the middle of another cuts it there: a frog with its switch.

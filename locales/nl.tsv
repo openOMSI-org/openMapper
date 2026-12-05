@@ -3570,3 +3570,160 @@ Lay markings	Markeringen aanbrengen
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Een onderbroken lijn langs de wegrand tussen de rijstrook en de bushaven, aangelegd als markeringsspline over het asfalt (geen als dit niet is aangevinkt)
 Put a bus stop at it	Een halte erbij zetten
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Een halte op het trottoir naast het midden van de bushaven, zo lang als de halte, gericht op het verkeer van de bushaven (de halte gekozen in de catalogus, anders de eerste)
+not saved yet: its files are made when it is saved	nog niet opgeslagen: de bestanden worden gemaakt bij het opslaan
+the crossing piece	het kruisstuk
+Lay the wire again with its wire set	De draad opnieuw leggen met zijn set
+Straight	Recht
+A two-way street wired both ways, a section insulator in one wire	Een tweerichtingsstraat met draden voor beide richtingen, een sectie-isolator in één draad
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Een haakse bocht: de steunen staan dichter bij elkaar, zodat de draad boven de rijstrook blijft
+A branch leaving the line: a frog where the wire splits	Een aftakking van de lijn: een luchtwissel waar de draad splitst
+Two wired streets crossing: a crossing piece where the wires cross	Twee straten met draden die kruisen: een kruisstuk waar de draden elkaar kruisen
+A T junction: right turns in and out, a frog at each	Een T-kruispunt: rechtsaf heen en terug, op elk een luchtwissel
+Drag: turn · scroll: nearer · double-click: back	Slepen: draaien · scrollen: dichterbij · dubbelklik: terug
+Masts with arms	Masten met armen
+Span wires	Dwarsdraden
+Wires only	Alleen draden
+A mast at the kerb beside each pair of wires, its arm reaching over them	Een mast bij de stoeprand naast elk paar draden, met de arm erboven
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Twee palen aan weerszijden van de weg met een draad ertussen; elk paar draden boven de weg hangt eraan
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Alleen de draden, niets houdt ze vast (onder een brug, of met masten die al op de kaart staan)
+steel tube	stalen buis
+concrete	beton
+City span wires	Stedelijke dwarsdraden
+Poles either side of the street, a wire across it every 30 m; the usual city line	Palen aan weerszijden van de straat, om de 30 m een draad dwars erover; de gewone stadslijn
+Side masts with arms	Zijmasten met armen
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Een groene stalen mast bij de stoeprand, zijn arm boven de draden; brede of rustige straten
+Concrete masts	Betonnen masten
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Grijze vierkante betonpalen met armen, een iets hogere draad; buitenwijken en remises
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	De draden met hun luchtwissels en isolatoren en niets dat ze vasthoudt: onder bruggen, of boven masten die de kaart heeft
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	De bovenleiding waaronder trolleybussen rijden. openMapper legt de draadsplines, masten en luchtwissels op de kaart, die OMSI 2 toont, en schrijft trolley.txt naast de kaart, waarop de trolleybussen van openOMSI rijden.
+Make the map's wire with its first section; then lay it over roads	De draad van de kaart maken met zijn eerste sectie; daarna over wegen leggen
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Een kaart gemaakt voor OMSI 2 die zijn draad al met splines tekent (een paar dunne draden): een overspanning langs elk, zoals openOMSI ze leest
+The wire set and laying the wire	De set en het leggen van de draad
+Stretches fed by one substation, and the insulators between them	Stukken gevoed door één onderstation en de isolatoren ertussen
+The pieces of wire laid: picked in the view or in the list	De gelegde stukken draad: te kiezen in het beeld of in de lijst
+How each frog is set: by current, indicator, radio or fixed	Hoe elke luchtwissel wordt gezet: door stroom, richtingaanwijzer, radio of vast
+Pick	Kiezen
+Wire set	Set
+The chosen set on a straight street, as it will be laid	De gekozen set op een rechte straat, zoals hij wordt gelegd
+None: the wire for openOMSI only	Geen: draad alleen voor openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Er wordt niets op de kaart gelegd: alleen trolley.txt, voor openOMSI
+The wire set new wire is laid with	De set waarmee nieuwe draad wordt gelegd
+Your own models	Eigen modellen
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Niets toont de draad op de kaart. Maak een set: openMapper maakt de draad, masten en luchtwissels voor OMSI 2 en openOMSI.
+New set	Nieuwe set
+Make a wire set from a template, seen as it will be laid	Maak een set van een sjabloon, te zien zoals hij wordt gelegd
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Deze set wijzigen: hoogte, steunen, stukken; leg daarna de draad van de kaart opnieuw ermee
+Choose a set first	Kies eerst een set
+its wire splines	zijn draadsplines
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	De draadspline van de set langs de nieuwe draad leggen (OMSI 2 tekent hem)
+its supports	zijn steunen
+Put the set's masts or span wires along roads	De masten of dwarsdraden van de set langs wegen plaatsen
+The set has no supports	De set heeft geen steunen
+Along roads	Langs wegen
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Boven de buitenste rijstrook van wegen, hun bochten volgend: klik wegen aan in het beeld, of leg over de geselecteerde wegen
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Boven de aangevinkte rijstroken van een kruispunt: bochten die de lijn verlaten of erbij komen krijgen luchtwissels
+By hand	Met de hand
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Teken een overspanning punt voor punt; begonnen of eindigend op het midden van een overspanning takt hij af met een luchtwissel
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Luchtwissels, sectie-isolatoren en kruisstukken worden vanzelf geplaatst waar de draad ze heeft.
+The wire set's height: change it in the set	De hoogte van de set: wijzig die in de set
+Which lanes of a road get the wire: both ways, or one	Boven welke rijstroken van een weg de draad komt: beide richtingen, of één
+Click roads in the view	Klik wegen aan in het beeld
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Zolang dit aan staat, toont de weg onder de cursor de draad die hij zou krijgen (lichtblauw); een klik legt hem over de hele weg, tot de kruispunten
+Lay the wire over the roads selected now (shown light blue in the view)	De draad leggen over de nu geselecteerde wegen (lichtblauw in het beeld)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Vink de rijstroken van het geselecteerde kruispunt aan waar de draad overheen gaat. Drie samenkomende overspanningen maken een luchtwissel.
+Shown white in the view	Wit getoond in het beeld
+Lay the wire over the lanes ticked	De draad leggen over de aangevinkte rijstroken
+Tick lanes first	Vink eerst rijstroken aan
+Select one junction in the view to lay the wire over its lanes.	Selecteer één kruispunt in het beeld om de draad over zijn rijstroken te leggen.
+Draw a span	Een overspanning tekenen
+Lay the span drawn	De getekende overspanning leggen
+A span needs two points	Een overspanning heeft twee punten nodig
+Leave the span undrawn	De overspanning niet tekenen
+The line's nominal voltage (600 V in most cities)	De nominale spanning van de lijn (600 V in de meeste steden)
+The distance between the two wires the game's poles run on	De afstand tussen de twee draden waarop de stangen in het spel lopen
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Alles wat gelegd is verdwijnt; trolley.txt verdwijnt bij de volgende keer opslaan, en het spel leest de draadsplines van de kaart weer (ongedaan maken brengt het terug)
+The section's name (its substation, say)	De naam van de sectie (bijvoorbeeld haar onderstation)
+A substation feeds it; off: a dead section	Een onderstation voedt haar; uit: een spanningsloze sectie
+Delete the section (no span is in it)	De sectie verwijderen (er ligt geen overspanning in)
+A new section; choose it under Lay for the wire laid next	Een nieuwe sectie; kies haar onder Leggen voor de volgende draad
+How long the dead stretch is	Hoe lang het spanningsloze stuk is
+pieces laid with	stukken gelegd met
+Change the wire set it is laid with	De set wijzigen waarmee hij is gelegd
+This span's own distance between the wires, not the network's	De eigen afstand tussen de draden van deze overspanning, niet die van het net
+The view goes to the span	Het beeld gaat naar de overspanning
+The span goes, with the wire splines and supports laid for it	De overspanning verdwijnt, met de draadsplines en steunen die ervoor zijn gelegd
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Kies een overspanning in het beeld (Kiezen), selecteer een mast of draad die ervoor is gelegd, of kies haar in de lijst.
+Pick it and go there	Kiezen en erheen gaan
+The view goes to the switch	Het beeld gaat naar de luchtwissel
+Spans laid again:	Overspanningen opnieuw gelegd:
+Wire set saved:	Set opgeslagen:
+The section (substation) the wire is in	De sectie (het onderstation) waarin de draad ligt
+A switch display on the map shows the switch of its name	Een wisselbord op de kaart toont de luchtwissel met die naam
+What sets the switch as a bus comes	Wat de luchtwissel zet als er een bus aankomt
+Where the contact plate that reads the bus is	Waar de contactplaat staat die de bus uitleest
+The current that counts as power on: the bus takes the branch	De stroom die als ingeschakeld telt: de bus neemt de aftakking
+Power on (or the indicator) goes straight, coasting takes the branch	Met stroom (of de richtingaanwijzer) rechtdoor, uitrollen neemt de aftakking
+Only buses sending on this channel set it	Alleen bussen die op dit kanaal zenden zetten hem
+How far from the frog a bus's request is heard	Hoe ver van de luchtwissel het verzoek van een bus wordt gehoord
+A route code a bus sends	Een lijncode die een bus verzendt
+The way that route takes	De weg die die lijn neemt
+Add a route code and the way it takes	Een lijncode en de weg die hij neemt toevoegen
+What the set is called in the lists	Hoe de set in de lijsten heet
+The name is the set's file: make a copy to rename it	De naam is het bestand van de set: maak een kopie om hem te hernoemen
+Kept in the map's folder: only this map lists it	Bewaard in de map van de kaart: alleen deze kaart toont hem
+Kept in the content folder: every map can use it	Bewaard in de contentmap: elke kaart kan hem gebruiken
+The set's .cfg file as text, to change it by hand	Het .cfg-bestand van de set als tekst, om het met de hand te wijzigen
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper maakt de draadspline en de masten, luchtwissels, isolatoren en kruisstukken uit de getallen hieronder, voor OMSI 2 en openOMSI
+My own models	Mijn eigen modellen
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Geef je eigen draadspline en objecten op, gemaakt in Blender of waar dan ook en in de contentmap gezet
+The wire	De draad
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	De draden boven de weg, in het midden; trolleybusdraad hangt 5,5 tot 6 m hoog
+Between the wires	Tussen de draden
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	De afstand tussen de positieve en de negatieve draad (bijna overal 0,6 m; de bussen van openOMSI nemen de spreiding van hun stangen eruit)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	De dikte van een draad zoals getekend (een rijdraad van 100 mm² is ongeveer 12 mm)
+The wire's colour: copper brown, or grey for old wire	De kleur van de draad: koperbruin, of grijs voor oude draad
+What holds it	Waaraan hij hangt
+Metres between supports on a straight road	Meter tussen steunen op een rechte weg
+On bends	In bochten
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	In een bocht staan de steunen zo dicht bij elkaar dat een rechte draad tussen twee hooguit zo ver van de rijstrook afwijkt (dichterbij in scherpere bochten)
+within	binnen
+Poles	Palen
+What the poles are made of	Waarvan de palen zijn gemaakt
+The poles' kind	Het soort palen
+Pole height	Hoogte van de palen
+From the road to the pole's top; it stands at least a little over the arm or span wire	Van de weg tot de top van de paal; hij staat minstens iets boven de arm of dwarsdraad
+From the wires	Vanaf de draden
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Van de voet van een paal tot het midden van het dichtstbijzijnde paar draden, dwars over de weg (de paal staat op het trottoir)
+Pole colour	Kleur van de palen
+The poles' and arms' colour	De kleur van de palen en armen
+Insulators on the hangers and arms	Isolatoren op de ophangingen en armen
+Dark insulators in every hanger, arm and span wire, as real ones have	Donkere isolatoren in elke ophanging, arm en dwarsdraad, zoals echte hebben
+Pieces where the wire meets	Stukken waar de draad samenkomt
+Frogs	Luchtwissels
+Hung where three spans meet: the wire branches	Opgehangen waar drie overspanningen samenkomen: de draad vertakt
+Section insulators	Sectie-isolatoren
+Hung where two sections meet: the dead stretch between two substations	Opgehangen waar twee secties samenkomen: het spanningsloze stuk tussen twee onderstations
+Crossing pieces	Kruisstukken
+Hung where two wires cross without meeting	Opgehangen waar twee draden elkaar kruisen zonder samen te komen
+They are put by themselves wherever the wire has them, and again after every change.	Ze worden vanzelf geplaatst overal waar de draad ze heeft, en opnieuw na elke wijziging.
+frog	luchtwissel
+frogs	luchtwissels
+section insulator	sectie-isolator
+section insulators	sectie-isolatoren
+crossing piece	kruisstuk
+crossing pieces	kruisstukken
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Eigen modellen worden hier niet getekend: de grijze palen tonen waar je masten komen, de draden waar je draadspline ze heeft.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	De set schrijven en zijn bestanden maken (de draadspline, de masten en stukken) in de contentmap
+Write the set's file	Het bestand van de set schrijven
+Nothing changed	Niets gewijzigd
+Save and lay the map's wire again	Opslaan en de draad van de kaart opnieuw leggen
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Opslaan en daarna alles wat deze set op de kaart legde opnieuw leggen zoals de set nu is (hoogte, steunen en stukken), in één stap ongedaan maken
+The map's wire is not laid with this set	De draad van de kaart is niet met deze set gelegd
+Back to the set as it was saved	Terug naar de set zoals hij was opgeslagen
+A new set from this one (to rename it, or change it apart)	Een nieuwe set van deze (om hem te hernoemen, of apart te wijzigen)
+The set's .cfg file in the file manager	Het .cfg-bestand van de set in de bestandsbeheerder
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Je eigen modellen (gemaakt in Blender of waar dan ook, in de contentmap gezet) die de draad op de kaart tonen.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Een .sco opgehangen waar twee draden kruisen: de oorsprong waar ze kruisen, y langs een van beide
+How far apart masts stand along a road, and from the wire they hold	Hoe ver masten van elkaar langs een weg staan, en van de draad die ze dragen
+Metres between masts on a straight road	Meter tussen masten op een rechte weg
+Where your mast model's arm points	Waarheen de arm van je mastmodel wijst

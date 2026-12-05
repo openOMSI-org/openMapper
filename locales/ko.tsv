@@ -3569,3 +3569,160 @@ Lay markings	표시 그리기
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	차선과 버스 베이 사이 도로 가장자리를 따라 아스팔트 위에 표시 스플라인으로 깔리는 점선 (체크하지 않으면 없음)
 Put a bus stop at it	정류장 놓기
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	버스 베이 중앙 옆 보도에 놓는 정류장. 정류장 길이만큼이며 버스 베이의 교통 방향을 향합니다 (카탈로그에서 선택한 정류장, 없으면 첫 번째)
+not saved yet: its files are made when it is saved	아직 저장되지 않음: 파일은 저장할 때 만들어집니다
+the crossing piece	교차 장치
+Lay the wire again with its wire set	키트에 맞게 가선을 다시 놓기
+Straight	직선
+A two-way street wired both ways, a section insulator in one wire	양방향에 가선을 설치한 양방향 도로, 한쪽 선에 구분 절연기 하나
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	직각 커브: 지주가 더 촘촘히 서서 가선이 차선 위에 유지됩니다
+A branch leaving the line: a frog where the wire splits	본선에서 갈라지는 분기: 가선이 갈라지는 곳에 분기 장치
+Two wired streets crossing: a crossing piece where the wires cross	가선이 있는 두 도로의 교차: 가선이 교차하는 곳에 교차 장치
+A T junction: right turns in and out, a frog at each	T자 교차로: 우회전 진출입, 각각에 분기 장치
+Drag: turn · scroll: nearer · double-click: back	드래그: 회전 · 스크롤: 가까이 · 더블 클릭: 되돌리기
+Masts with arms	암이 달린 지주
+Span wires	스팬 와이어
+Wires only	가선만
+A mast at the kerb beside each pair of wires, its arm reaching over them	각 가선 쌍 옆 연석에 지주를 세우고 암이 가선 위로 뻗습니다
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	도로를 가로지르는 두 전주와 그 사이의 와이어. 도로 위의 모든 가선 쌍이 여기에 매달립니다
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	가선만 있고 받치는 것은 없음(다리 아래, 또는 지도에 지주가 이미 있을 때)
+steel tube	강관
+concrete	콘크리트
+City span wires	도시 스팬 와이어
+Poles either side of the street, a wire across it every 30 m; the usual city line	거리 양쪽에 전주, 30 m마다 도로를 가로지르는 와이어. 일반적인 도시 선로
+Side masts with arms	측면 암 지주
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	연석 옆 녹색 강철 지주, 암이 가선 위로 뻗음. 넓거나 한적한 거리용
+Concrete masts	콘크리트 지주
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	암이 달린 회색 사각 콘크리트 기둥, 가선이 약간 높음. 교외와 차고지용
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	분기 장치와 절연기가 있고 받치는 것은 없는 가선: 다리 아래, 또는 지도에 지주가 이미 있는 곳
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	트롤리버스가 달리는 가공선입니다. openMapper가 가선 스플라인, 지주, 분기 장치를 지도에 배치하고(OMSI 2가 표시), 지도 옆에 trolley.txt를 기록합니다(openOMSI의 트롤리버스가 이로 운행).
+Make the map's wire with its first section; then lay it over roads	첫 섹션과 함께 지도의 가선을 만든 다음 도로 위에 놓기
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	이미 가선이 스플라인(가는 선 한 쌍)으로 그려진 OMSI 2용 지도: openOMSI가 읽는 방식대로 각 스플라인을 따라 스팬 하나
+The wire set and laying the wire	키트와 가선 놓기
+Stretches fed by one substation, and the insulators between them	한 변전소가 급전하는 구간과 그 사이의 절연기
+The pieces of wire laid: picked in the view or in the list	놓은 가선 조각: 보기 또는 목록에서 선택
+How each frog is set: by current, indicator, radio or fixed	각 분기 장치를 바꾸는 방식: 전류, 방향지시등, 무선 또는 고정
+Pick	선택
+Wire set	가선 키트
+The chosen set on a straight street, as it will be laid	선택한 키트를 직선 도로에 놓은 모습
+None: the wire for openOMSI only	없음: openOMSI 전용 가선
+Nothing is laid on the map: trolley.txt alone, for openOMSI	지도에는 아무것도 놓지 않음: openOMSI용 trolley.txt만
+The wire set new wire is laid with	새 가선을 놓을 때 쓰는 키트
+Your own models	내 모델
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	지도에 가선을 보여 주는 것이 없습니다. 가선 키트를 만드세요: openMapper가 OMSI 2와 openOMSI용 가선, 지주, 분기 장치를 만듭니다.
+New set	새 키트
+Make a wire set from a template, seen as it will be laid	템플릿으로 키트를 만들고 놓았을 때의 모습 확인
+Change this set: its height, supports, pieces; then lay the map's wire again with it	이 키트 변경: 높이, 지지대, 부품. 그다음 이 키트로 지도의 가선을 다시 놓습니다
+Choose a set first	먼저 키트를 선택하세요
+its wire splines	키트의 가선 스플라인
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	새 가선을 따라 키트의 가선 스플라인 놓기(OMSI 2가 그림)
+its supports	키트의 지지대
+Put the set's masts or span wires along roads	키트의 지주나 스팬 와이어를 도로를 따라 놓기
+The set has no supports	이 키트에는 지지대가 없습니다
+Along roads	도로를 따라
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	도로의 연석 쪽 차선 위에 커브를 따라 놓기: 보기에서 도로를 클릭하거나 선택한 도로 위에 놓기
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	체크한 교차로 차선 위에 놓기: 선에서 나가거나 합류하는 회전에 분기 장치가 생깁니다
+By hand	직접
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	스팬을 점으로 그리기. 스팬 중간에서 시작하거나 끝내면 분기 장치와 함께 갈라집니다
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	분기 장치, 구분 절연기, 교차 장치는 가선에 있는 곳에 자동으로 놓입니다.
+The wire set's height: change it in the set	키트의 높이: 키트에서 변경
+Which lanes of a road get the wire: both ways, or one	도로의 어느 차선에 가선을 놓을지: 양방향 또는 한쪽
+Click roads in the view	보기에서 도로 클릭
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	켜져 있는 동안 커서 아래 도로에 놓일 가선이 하늘색으로 표시됩니다. 클릭하면 교차로까지 도로 전체에 놓입니다
+Lay the wire over the roads selected now (shown light blue in the view)	지금 선택한 도로 위에 가선 놓기(보기에서 하늘색)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	가선이 지나갈 선택한 교차로의 차선을 체크하세요. 스팬 세 개가 만나면 분기 장치가 생깁니다.
+Shown white in the view	보기에서 흰색으로 표시
+Lay the wire over the lanes ticked	체크한 차선 위에 가선 놓기
+Tick lanes first	먼저 차선을 체크하세요
+Select one junction in the view to lay the wire over its lanes.	차선 위에 가선을 놓으려면 보기에서 교차로 하나를 선택하세요.
+Draw a span	스팬 그리기
+Lay the span drawn	그린 스팬 놓기
+A span needs two points	스팬에는 점이 두 개 필요합니다
+Leave the span undrawn	스팬 그리기 취소
+The line's nominal voltage (600 V in most cities)	선로의 공칭 전압(대부분의 도시에서 600 V)
+The distance between the two wires the game's poles run on	게임의 집전봉이 달리는 두 가선 사이의 거리
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	놓은 것이 모두 삭제됩니다. trolley.txt는 다음 저장 때 삭제되고, 게임은 지도의 가선 스플라인을 다시 읽습니다(실행 취소로 복원)
+The section's name (its substation, say)	섹션 이름(예: 변전소 이름)
+A substation feeds it; off: a dead section	변전소가 급전합니다. 끔: 무전 섹션
+Delete the section (no span is in it)	섹션 삭제(스팬이 없음)
+A new section; choose it under Lay for the wire laid next	새 섹션. 다음에 놓을 가선은 '놓기'에서 선택하세요
+How long the dead stretch is	무전 구간의 길이
+pieces laid with	개 놓음, 키트:
+Change the wire set it is laid with	놓을 때 쓴 키트 변경
+This span's own distance between the wires, not the network's	이 스팬만의 가선 간격(선로 전체 값이 아님)
+The view goes to the span	보기가 스팬으로 이동합니다
+The span goes, with the wire splines and supports laid for it	스팬이 삭제되며, 그것을 위해 놓은 가선 스플라인과 지지대도 함께 삭제됩니다
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	보기에서 스팬을 선택하거나('선택'), 그것을 위해 놓은 지주나 가선을 선택하거나, 목록에서 고르세요.
+Pick it and go there	선택하고 그곳으로 이동
+The view goes to the switch	보기가 전환기로 이동합니다
+Spans laid again:	다시 놓은 스팬:
+Wire set saved:	키트 저장됨:
+The section (substation) the wire is in	가선이 속한 섹션(변전소)
+A switch display on the map shows the switch of its name	지도의 전환기 표시판이 같은 이름의 전환기를 보여 줍니다
+What sets the switch as a bus comes	버스가 올 때 전환기를 바꾸는 것
+Where the contact plate that reads the bus is	버스를 읽는 접촉판이 있는 곳
+The current that counts as power on: the bus takes the branch	전원이 켜진 것으로 보는 전류: 버스가 분기로 갑니다
+Power on (or the indicator) goes straight, coasting takes the branch	전원(또는 방향지시등)이면 직진, 타력 주행이면 분기
+Only buses sending on this channel set it	이 채널로 송신하는 버스만 바꿀 수 있습니다
+How far from the frog a bus's request is heard	분기 장치에서 얼마나 떨어진 버스의 요청까지 들리는지
+A route code a bus sends	버스가 보내는 노선 코드
+The way that route takes	그 노선이 가는 방향
+Add a route code and the way it takes	노선 코드와 그 방향 추가
+What the set is called in the lists	목록에 표시되는 키트 이름
+The name is the set's file: make a copy to rename it	이름이 곧 키트 파일입니다: 이름을 바꾸려면 복사본을 만드세요
+Kept in the map's folder: only this map lists it	지도 폴더에 보관: 이 지도의 목록에만 표시됩니다
+Kept in the content folder: every map can use it	콘텐츠 폴더에 보관: 모든 지도에서 사용할 수 있습니다
+The set's .cfg file as text, to change it by hand	키트의 .cfg 파일을 텍스트로 표시, 직접 수정 가능
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper가 아래 수치로 OMSI 2와 openOMSI용 가선 스플라인, 지주, 분기 장치, 절연기, 교차 장치를 만듭니다
+My own models	내 모델
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Blender 등으로 만들어 콘텐츠 폴더에 넣은 나만의 가선 스플라인과 오브젝트 지정
+The wire	가선
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	도로 위 가선(중앙 기준). 트롤리버스 가선은 높이 5.5~6 m에 걸립니다
+Between the wires	가선 사이
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	플러스 선과 마이너스 선 사이의 거리(거의 어디서나 0.6 m. openOMSI의 버스는 이로부터 집전봉의 벌어짐을 정합니다)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	그려지는 가선의 굵기(100 mm² 접촉선은 약 12 mm)
+The wire's colour: copper brown, or grey for old wire	가선의 색: 구리 갈색, 오래된 선은 회색
+What holds it	지지 방식
+Metres between supports on a straight road	직선 도로에서 지지대 사이의 거리(미터)
+On bends	커브
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	커브에서는 두 지지대 사이의 직선 가선이 차선에서 벗어나는 거리가 최대 이 값이 되도록 지지대가 촘촘히 섭니다(급커브일수록 더 촘촘히)
+within	이내
+Poles	전주
+What the poles are made of	전주의 재질
+The poles' kind	전주의 종류
+Pole height	전주 높이
+From the road to the pole's top; it stands at least a little over the arm or span wire	도로에서 전주 꼭대기까지. 암이나 스팬 와이어보다 최소한 조금은 높게 섭니다
+From the wires	가선에서
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	전주 밑동에서 도로를 가로질러 가장 가까운 가선 쌍의 중앙까지(전주는 보도에 섭니다)
+Pole colour	전주 색
+The poles' and arms' colour	전주와 암의 색
+Insulators on the hangers and arms	행어와 암의 절연기
+Dark insulators in every hanger, arm and span wire, as real ones have	실제와 같이 모든 행어, 암, 스팬 와이어에 어두운 절연기
+Pieces where the wire meets	가선이 만나는 곳의 부품
+Frogs	분기 장치
+Hung where three spans meet: the wire branches	스팬 세 개가 만나는 곳에 매닮: 가선이 갈라집니다
+Section insulators	구분 절연기
+Hung where two sections meet: the dead stretch between two substations	두 섹션이 만나는 곳에 매닮: 두 변전소 사이의 무전 구간
+Crossing pieces	교차 장치
+Hung where two wires cross without meeting	두 가선이 만나지 않고 교차하는 곳에 매닮
+They are put by themselves wherever the wire has them, and again after every change.	가선에 있는 곳에 자동으로 놓이며, 변경할 때마다 다시 놓입니다.
+frog	분기 장치
+frogs	분기 장치
+section insulator	구분 절연기
+section insulators	구분 절연기
+crossing piece	교차 장치
+crossing pieces	교차 장치
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	내 모델은 여기에 그려지지 않습니다: 회색 기둥은 내 지주가 설 위치, 선은 내 가선 스플라인이 지나는 위치를 보여 줍니다.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	키트를 기록하고 콘텐츠 폴더에 그 파일(가선 스플라인, 지주, 부품)을 만들기
+Write the set's file	키트 파일 기록
+Nothing changed	변경 사항 없음
+Save and lay the map's wire again	저장하고 지도의 가선 다시 놓기
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	저장한 뒤, 이 키트가 지도에 놓은 모든 것을 키트의 현재 상태(높이, 지지대, 부품)로 한 번의 실행 취소 단계로 다시 놓기
+The map's wire is not laid with this set	지도의 가선이 이 키트로 놓인 것이 아닙니다
+Back to the set as it was saved	키트를 저장된 상태로 되돌리기
+A new set from this one (to rename it, or change it apart)	이 키트로 새 키트 만들기(이름을 바꾸거나 따로 변경하려면)
+The set's .cfg file in the file manager	파일 관리자에서 키트의 .cfg 파일 표시
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	지도에 가선을 보여 주는 나만의 모델(Blender 등으로 만들어 콘텐츠 폴더에 넣은 것).
+A .sco hung where two wires cross: its origin where they cross, y along one of them	두 가선이 교차하는 곳에 매다는 .sco: 원점은 교차점, y는 그중 한 가선을 따라
+How far apart masts stand along a road, and from the wire they hold	도로를 따라 지주가 서는 간격과 지주가 받치는 가선에서의 거리
+Metres between masts on a straight road	직선 도로에서 지주 사이의 거리(미터)
+Where your mast model's arm points	내 지주 모델의 암이 향하는 방향

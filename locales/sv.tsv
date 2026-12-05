@@ -3569,3 +3569,160 @@ Lay markings	Lägg vägmarkeringar
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	En streckad linje längs vägkanten mellan körfältet och hållplatsfickan, lagd som en markeringsspline över asfalten (ingen om detta inte är ibockat)
 Put a bus stop at it	Sätt dit en hållplats
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	En hållplats på gångbanan intill mitten av hållplatsfickan, lika lång som hållplatsen, vänd mot trafiken i fickan (hållplatsen vald i katalogen, annars den första)
+not saved yet: its files are made when it is saved	inte sparad än: dess filer skapas när den sparas
+the crossing piece	kryssdelen
+Lay the wire again with its wire set	Lägg ledningen igen med dess sats
+Straight	Rak
+A two-way street wired both ways, a section insulator in one wire	En tvåvägsgata med ledningar åt båda hållen, en sektionsisolator i den ena ledningen
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	En rätvinklig kurva: stolparna står tätare så att ledningen håller sig över filen
+A branch leaving the line: a frog where the wire splits	En avgrening från linjen: en luftväxel där ledningen delar sig
+Two wired streets crossing: a crossing piece where the wires cross	Två gator med ledningar som korsar varandra: en kryssdel där ledningarna korsas
+A T junction: right turns in and out, a frog at each	En T-korsning: högersvängar in och ut, en luftväxel vid varje
+Drag: turn · scroll: nearer · double-click: back	Dra: vrid · rulla: närmare · dubbelklicka: tillbaka
+Masts with arms	Stolpar med armar
+Span wires	Tvärlinor
+Wires only	Bara ledningar
+A mast at the kerb beside each pair of wires, its arm reaching over them	En stolpe vid trottoarkanten bredvid varje ledningspar, med armen över dem
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Två stolpar över vägen med en lina mellan sig; varje ledningspar över vägen hänger i den
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Bara ledningarna, inget håller dem (under en bro, eller med stolpar som redan finns på kartan)
+steel tube	stålrör
+concrete	betong
+City span wires	Tvärlinor i staden
+Poles either side of the street, a wire across it every 30 m; the usual city line	Stolpar på båda sidor om gatan, en lina tvärs över var 30:e m; den vanliga stadslinjen
+Side masts with arms	Sidostolpar med armar
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	En grön stålstolpe vid trottoarkanten, dess arm över ledningarna; breda eller lugna gator
+Concrete masts	Betongstolpar
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Grå fyrkantiga betongstolpar med armar, en något högre ledning; förorter och depåer
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Ledningarna med sina luftväxlar och isolatorer och inget som håller dem: under broar, eller över stolpar som kartan redan har
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Kontaktledningen som trolleybussar går under. openMapper lägger ledningssplines, stolpar och luftväxlar på kartan, som OMSI 2 visar, och skriver trolley.txt bredvid kartan, som openOMSI:s trolleybussar går på.
+Make the map's wire with its first section; then lay it over roads	Skapa kartans ledning med dess första sektion; lägg den sedan över vägar
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	En karta gjord för OMSI 2 som redan ritar sin ledning med splines (ett par tunna ledningar): ett spann längs varje, så som openOMSI läser dem
+The wire set and laying the wire	Satsen och läggningen av ledningen
+Stretches fed by one substation, and the insulators between them	Sträckor som matas av en matarstation, och isolatorerna mellan dem
+The pieces of wire laid: picked in the view or in the list	De lagda ledningsbitarna: väljs i vyn eller i listan
+How each frog is set: by current, indicator, radio or fixed	Hur varje luftväxel ställs: med ström, blinkers, radio eller fast
+Pick	Välj
+Wire set	Sats
+The chosen set on a straight street, as it will be laid	Den valda satsen på en rak gata, så som den läggs
+None: the wire for openOMSI only	Ingen: ledningen bara för openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Inget läggs på kartan: bara trolley.txt, för openOMSI
+The wire set new wire is laid with	Satsen som ny ledning läggs med
+Your own models	Egna modeller
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Inget visar ledningen på kartan. Gör en sats: openMapper gör ledningen, stolparna och luftväxlarna för OMSI 2 och openOMSI.
+New set	Ny sats
+Make a wire set from a template, seen as it will be laid	Gör en sats från en mall, sedd så som den läggs
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Ändra den här satsen: höjd, stöd, delar; lägg sedan kartans ledning igen med den
+Choose a set first	Välj en sats först
+its wire splines	dess ledningssplines
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Lägg satsens ledningsspline längs den nya ledningen (OMSI 2 ritar den)
+its supports	dess stöd
+Put the set's masts or span wires along roads	Sätt satsens stolpar eller tvärlinor längs vägar
+The set has no supports	Satsen har inga stöd
+Along roads	Längs vägar
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Över vägarnas ytterfil, följande deras kurvor: klicka på vägar i vyn, eller lägg över de markerade vägarna
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Över de ikryssade filerna i en korsning: svängar som lämnar eller ansluter till linjen får luftväxlar
+By hand	För hand
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Rita ett spann punkt för punkt; påbörjat eller avslutat mitt på ett spann grenar det av med en luftväxel
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Luftväxlar, sektionsisolatorer och kryssdelar sätts ut av sig själva där ledningen har dem.
+The wire set's height: change it in the set	Satsens höjd: ändra den i satsen
+Which lanes of a road get the wire: both ways, or one	Över vilka filer på en väg ledningen går: båda hållen, eller ett
+Click roads in the view	Klicka på vägar i vyn
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Medan det är på visar vägen under markören ledningen den skulle få (ljusblå); ett klick lägger den över hela vägen, fram till dess korsningar
+Lay the wire over the roads selected now (shown light blue in the view)	Lägg ledningen över de vägar som är markerade nu (visas ljusblå i vyn)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Kryssa i filerna i den markerade korsningen som ledningen går över. Tre spann som möts ger en luftväxel.
+Shown white in the view	Visas vit i vyn
+Lay the wire over the lanes ticked	Lägg ledningen över de ikryssade filerna
+Tick lanes first	Kryssa i filer först
+Select one junction in the view to lay the wire over its lanes.	Markera en korsning i vyn för att lägga ledningen över dess filer.
+Draw a span	Rita ett spann
+Lay the span drawn	Lägg det ritade spannet
+A span needs two points	Ett spann behöver två punkter
+Leave the span undrawn	Avstå från att rita spannet
+The line's nominal voltage (600 V in most cities)	Linjens märkspänning (600 V i de flesta städer)
+The distance between the two wires the game's poles run on	Avståndet mellan de två ledningar som strömavtagarna går på i spelet
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Allt som lagts tas bort; trolley.txt tas bort vid nästa sparande, och spelet läser kartans ledningssplines igen (ångra för tillbaka det)
+The section's name (its substation, say)	Sektionens namn (till exempel dess matarstation)
+A substation feeds it; off: a dead section	En matarstation matar den; av: en spänningslös sektion
+Delete the section (no span is in it)	Ta bort sektionen (inget spann finns i den)
+A new section; choose it under Lay for the wire laid next	En ny sektion; välj den under Lägg för nästa ledning som läggs
+How long the dead stretch is	Hur lång den spänningslösa sträckan är
+pieces laid with	delar lagda med
+Change the wire set it is laid with	Ändra satsen som det är lagt med
+This span's own distance between the wires, not the network's	Det här spannets eget avstånd mellan ledningarna, inte nätets
+The view goes to the span	Vyn går till spannet
+The span goes, with the wire splines and supports laid for it	Spannet tas bort, med ledningssplines och stöd som lagts för det
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Välj ett spann i vyn (Välj), markera en stolpe eller ledning som lagts för det, eller välj det i listan.
+Pick it and go there	Välj det och gå dit
+The view goes to the switch	Vyn går till luftväxeln
+Spans laid again:	Spann lagda igen:
+Wire set saved:	Sats sparad:
+The section (substation) the wire is in	Sektionen (matarstationen) som ledningen ligger i
+A switch display on the map shows the switch of its name	En växeldisplay på kartan visar luftväxeln med dess namn
+What sets the switch as a bus comes	Vad som ställer luftväxeln när en buss kommer
+Where the contact plate that reads the bus is	Var kontaktplattan som läser av bussen finns
+The current that counts as power on: the bus takes the branch	Strömmen som räknas som påslagen: bussen tar avgreningen
+Power on (or the indicator) goes straight, coasting takes the branch	Med ström (eller blinkers) går rakt fram, frirullning tar avgreningen
+Only buses sending on this channel set it	Bara bussar som sänder på den här kanalen ställer den
+How far from the frog a bus's request is heard	Hur långt från luftväxeln en buss begäran hörs
+A route code a bus sends	En linjekod som en buss sänder
+The way that route takes	Vägen som den linjen tar
+Add a route code and the way it takes	Lägg till en linjekod och vägen den tar
+What the set is called in the lists	Vad satsen heter i listorna
+The name is the set's file: make a copy to rename it	Namnet är satsens fil: gör en kopia för att byta namn på den
+Kept in the map's folder: only this map lists it	Ligger i kartans mapp: bara den här kartan listar den
+Kept in the content folder: every map can use it	Ligger i innehållsmappen: alla kartor kan använda den
+The set's .cfg file as text, to change it by hand	Satsens .cfg-fil som text, för att ändra den för hand
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper gör ledningssplinen och stolparna, luftväxlarna, isolatorerna och kryssdelarna utifrån talen nedan, för OMSI 2 och openOMSI
+My own models	Mina egna modeller
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Ange din egen ledningsspline och dina objekt, gjorda i Blender eller var som helst och lagda i innehållsmappen
+The wire	Ledningen
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Ledningarna över vägen, på mitten; trolleybussledning hänger 5,5 till 6 m högt
+Between the wires	Mellan ledningarna
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Avståndet mellan den positiva och den negativa ledningen (0,6 m nästan överallt; openOMSI:s bussar tar sina strömavtagares spridning från det)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Ledningens tjocklek som ritad (en kontakttråd på 100 mm² är ungefär 12 mm)
+The wire's colour: copper brown, or grey for old wire	Ledningens färg: kopparbrun, eller grå för gammal ledning
+What holds it	Vad som håller upp den
+Metres between supports on a straight road	Meter mellan stöd på en rak väg
+On bends	I kurvor
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	I en kurva står stöden så tätt att en rak ledning mellan två avviker högst så här långt från filen (tätare i snävare kurvor)
+within	inom
+Poles	Stolpar
+What the poles are made of	Vad stolparna är gjorda av
+The poles' kind	Stolparnas typ
+Pole height	Stolphöjd
+From the road to the pole's top; it stands at least a little over the arm or span wire	Från vägen till stolpens topp; den står minst något över armen eller tvärlinan
+From the wires	Från ledningarna
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Från stolpfoten till mitten av närmaste ledningspar, tvärs över vägen (stolpen står på trottoaren)
+Pole colour	Stolpfärg
+The poles' and arms' colour	Stolparnas och armarnas färg
+Insulators on the hangers and arms	Isolatorer på upphängningar och armar
+Dark insulators in every hanger, arm and span wire, as real ones have	Mörka isolatorer i varje upphängning, arm och tvärlina, som riktiga har
+Pieces where the wire meets	Delar där ledningen möts
+Frogs	Luftväxlar
+Hung where three spans meet: the wire branches	Hängs där tre spann möts: ledningen grenar sig
+Section insulators	Sektionsisolatorer
+Hung where two sections meet: the dead stretch between two substations	Hängs där två sektioner möts: den spänningslösa sträckan mellan två matarstationer
+Crossing pieces	Kryssdelar
+Hung where two wires cross without meeting	Hängs där två ledningar korsar varandra utan att mötas
+They are put by themselves wherever the wire has them, and again after every change.	De sätts ut av sig själva överallt där ledningen har dem, och igen efter varje ändring.
+frog	luftväxel
+frogs	luftväxlar
+section insulator	sektionsisolator
+section insulators	sektionsisolatorer
+crossing piece	kryssdel
+crossing pieces	kryssdelar
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Dina egna modeller ritas inte här: de grå stolparna visar var dina stolpar kommer att stå, ledningarna var din ledningsspline har dem.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Skriv satsen och gör dess filer (ledningssplinen, stolparna och delarna) i innehållsmappen
+Write the set's file	Skriv satsens fil
+Nothing changed	Inget ändrat
+Save and lay the map's wire again	Spara och lägg kartans ledning igen
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Spara, lägg sedan allt som den här satsen lagt på kartan igen som satsen nu är (höjd, stöd och delar), i ett ångra-steg
+The map's wire is not laid with this set	Kartans ledning är inte lagd med den här satsen
+Back to the set as it was saved	Tillbaka till satsen som den sparades
+A new set from this one (to rename it, or change it apart)	En ny sats från den här (för att byta namn på den, eller ändra den separat)
+The set's .cfg file in the file manager	Satsens .cfg-fil i filhanteraren
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Dina egna modeller (gjorda i Blender eller var som helst, lagda i innehållsmappen) som visar ledningen på kartan.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	En .sco som hängs där två ledningar korsar varandra: dess origo där de korsas, y längs en av dem
+How far apart masts stand along a road, and from the wire they hold	Hur långt från varandra stolpar står längs en väg, och från ledningen de håller
+Metres between masts on a straight road	Meter mellan stolpar på en rak väg
+Where your mast model's arm points	Dit din stolpmodells arm pekar

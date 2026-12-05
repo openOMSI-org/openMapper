@@ -3569,3 +3569,160 @@ Lay markings	मार्किंग बिछाएँ
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	लेन और बस बे के बीच सड़क के किनारे के साथ एक टूटी रेखा, डामर के ऊपर मार्किंग स्प्लाइन के रूप में बिछाई गई (टिक न हो तो नहीं)
 Put a bus stop at it	वहाँ बस स्टॉप रखें
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	बस बे के बीच के पास फ़ुटपाथ पर एक बस स्टॉप, स्टॉप जितना लंबा, बे के यातायात की ओर मुख किए हुए (कैटलॉग में चुना गया स्टॉप, नहीं तो उसका पहला)
+not saved yet: its files are made when it is saved	अभी सहेजा नहीं गया: इसकी फ़ाइलें सहेजते समय बनती हैं
+the crossing piece	क्रॉसिंग पीस
+Lay the wire again with its wire set	तार को उसके किट से दोबारा बिछाएँ
+Straight	सीधी
+A two-way street wired both ways, a section insulator in one wire	दोनों दिशाओं में तार वाली दो-तरफ़ा सड़क, एक तार में सेक्शन इंसुलेटर
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	समकोण मोड़: सपोर्ट पास-पास खड़े होते हैं ताकि तार लेन के ऊपर रहे
+A branch leaving the line: a frog where the wire splits	लाइन से निकलती शाखा: जहाँ तार बँटता है वहाँ फ़्रॉग
+Two wired streets crossing: a crossing piece where the wires cross	तार वाली दो सड़कें जो एक-दूसरे को काटती हैं: जहाँ तार कटते हैं वहाँ क्रॉसिंग पीस
+A T junction: right turns in and out, a frog at each	T जंक्शन: अंदर और बाहर दाएँ मोड़, हर एक पर फ़्रॉग
+Drag: turn · scroll: nearer · double-click: back	खींचें: घुमाएँ · स्क्रॉल: पास करें · डबल-क्लिक: वापस
+Masts with arms	भुजा वाले खंभे
+Span wires	आड़े तार
+Wires only	सिर्फ़ तार
+A mast at the kerb beside each pair of wires, its arm reaching over them	हर तार-जोड़ी के पास सड़क के किनारे एक खंभा, उसकी भुजा तारों के ऊपर फैली हुई
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	सड़क के आर-पार दो खंभे और उनके बीच एक तार; सड़क के ऊपर की हर तार-जोड़ी उसी से लटकती है
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	सिर्फ़ तार, उन्हें कुछ थामे नहीं (पुल के नीचे, या जब नक्शे पर खंभे पहले से हों)
+steel tube	स्टील पाइप
+concrete	कंक्रीट
+City span wires	शहरी आड़े तार
+Poles either side of the street, a wire across it every 30 m; the usual city line	सड़क के दोनों ओर खंभे, हर 30 m पर आर-पार एक तार; आम शहरी लाइन
+Side masts with arms	किनारे के खंभे भुजा सहित
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	सड़क के किनारे हरा स्टील का खंभा, उसकी भुजा तारों के ऊपर; चौड़ी या शांत सड़कें
+Concrete masts	कंक्रीट के खंभे
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	भुजा वाले स्लेटी चौकोर कंक्रीट के खंभे, तार थोड़ा ऊँचा; उपनगर और डिपो
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	फ़्रॉग और इंसुलेटर सहित तार, बिना किसी सहारे के: पुलों के नीचे, या नक्शे पर मौजूद खंभों के ऊपर
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	वह ओवरहेड तार जिसके नीचे ट्रॉलीबसें चलती हैं। openMapper नक्शे पर तार स्प्लाइन, खंभे और फ़्रॉग बिछाता है, जिन्हें OMSI 2 दिखाता है, और नक्शे के बगल में trolley.txt लिखता है, जिस पर openOMSI की ट्रॉलीबसें चलती हैं।
+Make the map's wire with its first section; then lay it over roads	नक्शे का तार उसके पहले सेक्शन के साथ बनाएँ; फिर उसे सड़कों के ऊपर बिछाएँ
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	OMSI 2 के लिए बना नक्शा जिसमें तार पहले से स्प्लाइन से बना है (पतले तारों की जोड़ी): हर एक के साथ एक स्पैन, जैसे openOMSI उन्हें पढ़ता है
+The wire set and laying the wire	किट और तार बिछाना
+Stretches fed by one substation, and the insulators between them	एक सबस्टेशन से चलने वाले हिस्से, और उनके बीच के इंसुलेटर
+The pieces of wire laid: picked in the view or in the list	बिछाए गए तार के टुकड़े: व्यू में या सूची से चुनें
+How each frog is set: by current, indicator, radio or fixed	हर फ़्रॉग कैसे सेट होता है: करंट, इंडिकेटर, रेडियो या स्थिर
+Pick	चुनें
+Wire set	किट
+The chosen set on a straight street, as it will be laid	सीधी सड़क पर चुना गया किट, जैसा वह बिछेगा
+None: the wire for openOMSI only	कोई नहीं: तार सिर्फ़ openOMSI के लिए
+Nothing is laid on the map: trolley.txt alone, for openOMSI	नक्शे पर कुछ नहीं बिछता: सिर्फ़ openOMSI के लिए trolley.txt
+The wire set new wire is laid with	वह किट जिससे नया तार बिछाया जाता है
+Your own models	आपके अपने मॉडल
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	नक्शे पर तार कुछ नहीं दिखाता। किट बनाएँ: openMapper OMSI 2 और openOMSI के लिए तार, खंभे और फ़्रॉग बनाता है।
+New set	नया किट
+Make a wire set from a template, seen as it will be laid	टेम्पलेट से किट बनाएँ, जैसा वह बिछेगा वैसा देखें
+Change this set: its height, supports, pieces; then lay the map's wire again with it	इस किट को बदलें: ऊँचाई, सपोर्ट, टुकड़े; फिर नक्शे का तार इससे दोबारा बिछाएँ
+Choose a set first	पहले किट चुनें
+its wire splines	इसके तार स्प्लाइन
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	नए तार के साथ किट का तार स्प्लाइन बिछाएँ (इसे OMSI 2 खींचता है)
+its supports	इसके सपोर्ट
+Put the set's masts or span wires along roads	किट के खंभे या आड़े तार सड़कों के किनारे लगाएँ
+The set has no supports	किट में कोई सपोर्ट नहीं है
+Along roads	सड़कों के साथ
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	सड़कों की किनारे वाली लेन के ऊपर, उनके मोड़ों के साथ: व्यू में सड़कों पर क्लिक करें, या चुनी हुई सड़कों पर बिछाएँ
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	आपके टिक किए जंक्शन की लेनों के ऊपर: लाइन से निकलने या उससे जुड़ने वाले मोड़ों पर फ़्रॉग लगते हैं
+By hand	हाथ से
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	स्पैन बिंदु-दर-बिंदु बनाएँ; स्पैन के बीच से शुरू या खत्म करने पर वह फ़्रॉग के साथ शाखा बनकर निकलता है
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	फ़्रॉग, सेक्शन इंसुलेटर और क्रॉसिंग पीस वहाँ अपने आप लगते हैं जहाँ तार में होते हैं।
+The wire set's height: change it in the set	किट की ऊँचाई: किट में बदलें
+Which lanes of a road get the wire: both ways, or one	सड़क की किन लेनों पर तार हो: दोनों दिशाएँ, या एक
+Click roads in the view	व्यू में सड़कों पर क्लिक करें
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	चालू रहने पर, कर्सर के नीचे की सड़क वह तार दिखाती है जो उसे मिलेगा (हल्का नीला); क्लिक उसे पूरी सड़क पर, उसके जंक्शनों तक, बिछा देता है
+Lay the wire over the roads selected now (shown light blue in the view)	अभी चुनी हुई सड़कों पर तार बिछाएँ (व्यू में हल्का नीला)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	चुने हुए जंक्शन की वे लेनें टिक करें जिनके ऊपर से तार जाएगा। मिलते हुए तीन स्पैन से फ़्रॉग बनता है।
+Shown white in the view	व्यू में सफ़ेद दिखता है
+Lay the wire over the lanes ticked	टिक की गई लेनों पर तार बिछाएँ
+Tick lanes first	पहले लेनें टिक करें
+Select one junction in the view to lay the wire over its lanes.	लेनों के ऊपर तार बिछाने के लिए व्यू में एक जंक्शन चुनें।
+Draw a span	स्पैन बनाएँ
+Lay the span drawn	बनाया गया स्पैन बिछाएँ
+A span needs two points	स्पैन के लिए दो बिंदु चाहिए
+Leave the span undrawn	स्पैन बनाना छोड़ें
+The line's nominal voltage (600 V in most cities)	लाइन का नाममात्र वोल्टेज (ज़्यादातर शहरों में 600 V)
+The distance between the two wires the game's poles run on	उन दो तारों के बीच की दूरी जिन पर गेम के पोल चलते हैं
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	जो कुछ बिछा है सब हट जाता है; trolley.txt अगले सहेजने पर हट जाएगी, और गेम नक्शे के तार स्प्लाइन फिर से पढ़ेगा (पूर्ववत करने से वापस आ जाएगा)
+The section's name (its substation, say)	सेक्शन का नाम (जैसे उसका सबस्टेशन)
+A substation feeds it; off: a dead section	इसे एक सबस्टेशन बिजली देता है; बंद: बिना बिजली का सेक्शन
+Delete the section (no span is in it)	सेक्शन हटाएँ (इसमें कोई स्पैन नहीं है)
+A new section; choose it under Lay for the wire laid next	नया सेक्शन; अगले बिछाए जाने वाले तार के लिए इसे बिछाएँ में चुनें
+How long the dead stretch is	बिना बिजली वाले हिस्से की लंबाई
+pieces laid with	टुकड़े बिछाए गए, किट:
+Change the wire set it is laid with	जिस किट से इसे बिछाया गया है उसे बदलें
+This span's own distance between the wires, not the network's	इस स्पैन की अपनी तारों के बीच की दूरी, नेटवर्क की नहीं
+The view goes to the span	व्यू स्पैन पर जाता है
+The span goes, with the wire splines and supports laid for it	स्पैन हट जाता है, उसके लिए बिछे तार स्प्लाइन और सपोर्ट के साथ
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	व्यू में स्पैन चुनें (चुनें), उसके लिए बिछा खंभा या तार चुनें, या सूची में उसे चुनें।
+Pick it and go there	उसे चुनें और वहाँ जाएँ
+The view goes to the switch	व्यू स्विच पर जाता है
+Spans laid again:	दोबारा बिछाए गए स्पैन:
+Wire set saved:	किट सहेजा गया:
+The section (substation) the wire is in	वह सेक्शन (सबस्टेशन) जिसमें तार है
+A switch display on the map shows the switch of its name	नक्शे पर स्विच डिस्प्ले उसी नाम का स्विच दिखाता है
+What sets the switch as a bus comes	बस आने पर स्विच को क्या सेट करता है
+Where the contact plate that reads the bus is	बस को पढ़ने वाली कॉन्टैक्ट प्लेट कहाँ है
+The current that counts as power on: the bus takes the branch	वह करंट जो बिजली चालू माना जाता है: बस शाखा लेती है
+Power on (or the indicator) goes straight, coasting takes the branch	बिजली चालू (या इंडिकेटर) पर सीधे, कोस्टिंग पर शाखा में
+Only buses sending on this channel set it	इसे सिर्फ़ इस चैनल पर भेजने वाली बसें सेट करती हैं
+How far from the frog a bus's request is heard	फ़्रॉग से कितनी दूर बस का अनुरोध सुना जाता है
+A route code a bus sends	बस द्वारा भेजा गया रूट कोड
+The way that route takes	उस रूट का रास्ता
+Add a route code and the way it takes	रूट कोड और उसका रास्ता जोड़ें
+What the set is called in the lists	सूचियों में किट का नाम
+The name is the set's file: make a copy to rename it	नाम किट की फ़ाइल है: नाम बदलने के लिए प्रतिलिपि बनाएँ
+Kept in the map's folder: only this map lists it	नक्शे के फ़ोल्डर में रखा है: सिर्फ़ यही नक्शा इसे सूचीबद्ध करता है
+Kept in the content folder: every map can use it	कंटेंट फ़ोल्डर में रखा है: हर नक्शा इसका उपयोग कर सकता है
+The set's .cfg file as text, to change it by hand	किट की .cfg फ़ाइल टेक्स्ट के रूप में, हाथ से बदलने के लिए
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper नीचे की संख्याओं से तार स्प्लाइन और खंभे, फ़्रॉग, इंसुलेटर और क्रॉसिंग पीस बनाता है, OMSI 2 और openOMSI के लिए
+My own models	मेरे अपने मॉडल
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	अपना तार स्प्लाइन और ऑब्जेक्ट बताएँ, जो Blender या कहीं भी बने हों और कंटेंट फ़ोल्डर में रखे हों
+The wire	तार
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	सड़क के ऊपर के तार, उनके बीच में; ट्रॉलीबस तार 5.5 से 6 m ऊँचाई पर लटकता है
+Between the wires	तारों के बीच
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	धन और ऋण तार के बीच की दूरी (लगभग हर जगह 0.6 m; openOMSI की बसें इसी से अपने पोल का फैलाव लेती हैं)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	बने हुए तार की मोटाई (100 mm² का कॉन्टैक्ट तार लगभग 12 mm का होता है)
+The wire's colour: copper brown, or grey for old wire	तार का रंग: तांबे जैसा भूरा, या पुराने तार के लिए स्लेटी
+What holds it	इसे क्या थामता है
+Metres between supports on a straight road	सीधी सड़क पर सपोर्ट के बीच मीटर
+On bends	मोड़ों पर
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	मोड़ पर सपोर्ट इतने पास खड़े होते हैं कि दो के बीच का सीधा तार लेन से अधिकतम इतना ही हटे (तीखे मोड़ों पर और पास)
+within	अधिकतम
+Poles	खंभे
+What the poles are made of	खंभे किससे बने हैं
+The poles' kind	खंभों का प्रकार
+Pole height	खंभे की ऊँचाई
+From the road to the pole's top; it stands at least a little over the arm or span wire	सड़क से खंभे की चोटी तक; यह भुजा या आड़े तार से कम से कम थोड़ा ऊँचा खड़ा होता है
+From the wires	तारों से
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	खंभे के पैर से सड़क के आर-पार सबसे पास की तार-जोड़ी के बीच तक (खंभा फुटपाथ पर खड़ा होता है)
+Pole colour	खंभे का रंग
+The poles' and arms' colour	खंभों और भुजाओं का रंग
+Insulators on the hangers and arms	हैंगर और भुजाओं पर इंसुलेटर
+Dark insulators in every hanger, arm and span wire, as real ones have	हर हैंगर, भुजा और आड़े तार में गहरे इंसुलेटर, जैसे असली में होते हैं
+Pieces where the wire meets	जहाँ तार मिलता है वहाँ के टुकड़े
+Frogs	फ़्रॉग
+Hung where three spans meet: the wire branches	वहाँ लटकाए जाते हैं जहाँ तीन स्पैन मिलते हैं: तार शाखाओं में बँटता है
+Section insulators	सेक्शन इंसुलेटर
+Hung where two sections meet: the dead stretch between two substations	वहाँ लटकाए जाते हैं जहाँ दो सेक्शन मिलते हैं: दो सबस्टेशनों के बीच का बिना बिजली वाला हिस्सा
+Crossing pieces	क्रॉसिंग पीस
+Hung where two wires cross without meeting	वहाँ लटकाए जाते हैं जहाँ दो तार बिना मिले एक-दूसरे को काटते हैं
+They are put by themselves wherever the wire has them, and again after every change.	ये जहाँ भी तार में होते हैं वहाँ अपने आप लगते हैं, और हर बदलाव के बाद फिर से।
+frog	फ़्रॉग
+frogs	फ़्रॉग
+section insulator	सेक्शन इंसुलेटर
+section insulators	सेक्शन इंसुलेटर
+crossing piece	क्रॉसिंग पीस
+crossing pieces	क्रॉसिंग पीस
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	आपके अपने मॉडल यहाँ नहीं बनते: स्लेटी खंभे दिखाते हैं कि आपके खंभे कहाँ खड़े होंगे, तार वहाँ जहाँ आपके तार स्प्लाइन में हैं।
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	किट लिखें और कंटेंट फ़ोल्डर में उसकी फ़ाइलें (तार स्प्लाइन, खंभे और टुकड़े) बनाएँ
+Write the set's file	किट की फ़ाइल लिखें
+Nothing changed	कुछ नहीं बदला
+Save and lay the map's wire again	सहेजें और नक्शे का तार दोबारा बिछाएँ
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	सहेजें, फिर इस किट से नक्शे पर बिछा सब कुछ किट की मौजूदा स्थिति (ऊँचाई, सपोर्ट और टुकड़े) के अनुसार, एक पूर्ववत चरण में, दोबारा बिछाएँ
+The map's wire is not laid with this set	नक्शे का तार इस किट से नहीं बिछा है
+Back to the set as it was saved	किट को वैसा लौटाएँ जैसा सहेजा गया था
+A new set from this one (to rename it, or change it apart)	इससे नया किट (नाम बदलने या अलग से बदलने के लिए)
+The set's .cfg file in the file manager	फ़ाइल मैनेजर में किट की .cfg फ़ाइल
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	आपके अपने मॉडल (Blender या कहीं भी बने, कंटेंट फ़ोल्डर में रखे) जो नक्शे पर तार दिखाते हैं।
+A .sco hung where two wires cross: its origin where they cross, y along one of them	एक .sco जो वहाँ लटकता है जहाँ दो तार कटते हैं: उसका मूल बिंदु कटाव पर, y उनमें से एक के साथ
+How far apart masts stand along a road, and from the wire they hold	सड़क के साथ खंभे कितनी दूरी पर खड़े हों, और जिस तार को थामते हैं उससे कितनी दूर
+Metres between masts on a straight road	सीधी सड़क पर खंभों के बीच मीटर
+Where your mast model's arm points	आपके खंभे के मॉडल की भुजा किधर इशारा करती है

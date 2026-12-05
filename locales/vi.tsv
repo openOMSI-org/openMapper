@@ -3569,3 +3569,160 @@ Lay markings	Vẽ vạch kẻ
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Một đường đứt nét dọc theo mép đường giữa làn và vịnh đỗ xe buýt, đặt thành spline vạch kẻ phía trên nhựa đường (không có nếu không chọn)
 Put a bus stop at it	Đặt điểm dừng ở đó
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Một điểm dừng xe buýt trên vỉa hè cạnh giữa vịnh đỗ xe buýt, dài bằng điểm dừng, quay mặt về phía xe cộ của vịnh (điểm dừng chọn trong danh mục, nếu không thì điểm đầu tiên)
+not saved yet: its files are made when it is saved	chưa được lưu: các tệp của nó được tạo khi lưu
+the crossing piece	bộ giao dây
+Lay the wire again with its wire set	Đặt lại dây theo bộ của nó
+Straight	Thẳng
+A two-way street wired both ways, a section insulator in one wire	Phố hai chiều có dây cả hai hướng, một bộ cách điện phân đoạn ở một dây
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Khúc quẹo vuông góc: các trụ đứng gần hơn để dây vẫn nằm trên làn đường
+A branch leaving the line: a frog where the wire splits	Nhánh rẽ khỏi tuyến: một chạc rẽ ở chỗ dây tách ra
+Two wired streets crossing: a crossing piece where the wires cross	Hai phố có dây giao nhau: một bộ giao dây ở chỗ các dây cắt nhau
+A T junction: right turns in and out, a frog at each	Ngã ba chữ T: rẽ phải vào và ra, mỗi chỗ có một chạc rẽ
+Drag: turn · scroll: nearer · double-click: back	Kéo: xoay · cuộn: lại gần · nhấp đúp: về lại
+Masts with arms	Trụ có tay đỡ
+Span wires	Dây căng ngang
+Wires only	Chỉ có dây
+A mast at the kerb beside each pair of wires, its arm reaching over them	Một trụ ở lề đường cạnh mỗi cặp dây, tay đỡ vươn ra phía trên chúng
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Hai trụ hai bên đường với một sợi dây căng giữa chúng; mọi cặp dây trên đường treo vào đó
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Chỉ có dây, không có gì giữ chúng (dưới cầu, hoặc khi trên bản đồ đã có trụ)
+steel tube	ống thép
+concrete	bê tông
+City span wires	Dây căng ngang trong thành phố
+Poles either side of the street, a wire across it every 30 m; the usual city line	Trụ hai bên phố, cứ 30 m có một dây căng ngang; tuyến dây phổ biến trong thành phố
+Side masts with arms	Trụ bên đường có tay đỡ
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Trụ thép xanh ở lề đường, tay đỡ nằm trên dây; phố rộng hoặc yên tĩnh
+Concrete masts	Trụ bê tông
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Trụ bê tông vuông màu xám có tay đỡ, dây cao hơn một chút; vùng ngoại ô và bãi xe
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Dây cùng chạc rẽ và bộ cách điện, không có gì giữ: dưới cầu, hoặc trên các trụ đã có trên bản đồ
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Dây điện trên cao mà trolleybus chạy bên dưới. openMapper đặt spline dây, trụ và chạc rẽ lên bản đồ, được OMSI 2 hiển thị, và ghi trolley.txt cạnh bản đồ, được trolleybus của openOMSI dùng để chạy.
+Make the map's wire with its first section; then lay it over roads	Tạo dây của bản đồ cùng phân đoạn đầu tiên; sau đó đặt nó trên các đường
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Bản đồ làm cho OMSI 2 đã vẽ dây bằng spline (một cặp dây mảnh): một nhịp dọc theo mỗi dây, như openOMSI đọc chúng
+The wire set and laying the wire	Bộ và việc đặt dây
+Stretches fed by one substation, and the insulators between them	Các đoạn do một trạm biến áp cấp điện, và các bộ cách điện giữa chúng
+The pieces of wire laid: picked in the view or in the list	Các đoạn dây đã đặt: chọn trong khung xem hoặc trong danh sách
+How each frog is set: by current, indicator, radio or fixed	Cách đặt từng chạc rẽ: bằng dòng điện, đèn xi nhan, vô tuyến hoặc cố định
+Pick	Chọn
+Wire set	Bộ
+The chosen set on a straight street, as it will be laid	Bộ đã chọn trên phố thẳng, như khi được đặt
+None: the wire for openOMSI only	Không có: chỉ có dây cho openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Không đặt gì lên bản đồ: chỉ có trolley.txt, cho openOMSI
+The wire set new wire is laid with	Bộ dùng để đặt dây mới
+Your own models	Mô hình của bạn
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Không có gì hiển thị dây trên bản đồ. Hãy tạo một bộ: openMapper tạo dây, trụ và chạc rẽ cho OMSI 2 và openOMSI.
+New set	Bộ mới
+Make a wire set from a template, seen as it will be laid	Tạo một bộ từ mẫu, xem như khi được đặt
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Sửa bộ này: độ cao, giá đỡ, các chi tiết; rồi đặt lại dây của bản đồ bằng nó
+Choose a set first	Hãy chọn một bộ trước
+its wire splines	spline dây của nó
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Đặt spline dây của bộ dọc theo dây mới (OMSI 2 vẽ nó)
+its supports	giá đỡ của nó
+Put the set's masts or span wires along roads	Đặt các trụ hoặc dây căng ngang của bộ dọc theo đường
+The set has no supports	Bộ không có giá đỡ
+Along roads	Dọc theo đường
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Trên làn sát lề đường, theo các khúc cua: nhấp vào đường trong khung xem, hoặc đặt trên các đường đang chọn
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Trên các làn của nút giao mà bạn đánh dấu: các lối rẽ ra khỏi hoặc nhập vào tuyến có chạc rẽ
+By hand	Thủ công
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Vẽ một nhịp dây từng điểm một; bắt đầu hoặc kết thúc ở giữa một nhịp thì nó rẽ nhánh bằng một chạc rẽ
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Chạc rẽ, bộ cách điện phân đoạn và bộ giao dây được tự đặt ở nơi dây có chúng.
+The wire set's height: change it in the set	Độ cao của bộ: đổi trong bộ
+Which lanes of a road get the wire: both ways, or one	Dây đi trên những làn nào của đường: cả hai hướng, hoặc một
+Click roads in the view	Nhấp vào đường trong khung xem
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Khi bật, đường dưới con trỏ hiển thị dây nó sẽ có (màu xanh nhạt); nhấp sẽ đặt dây trên cả con đường, đến các nút giao
+Lay the wire over the roads selected now (shown light blue in the view)	Đặt dây trên các đường đang chọn (hiện màu xanh nhạt trong khung xem)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Đánh dấu các làn của nút giao đang chọn mà dây đi trên đó. Ba nhịp gặp nhau tạo thành một chạc rẽ.
+Shown white in the view	Hiện màu trắng trong khung xem
+Lay the wire over the lanes ticked	Đặt dây trên các làn đã đánh dấu
+Tick lanes first	Hãy đánh dấu các làn trước
+Select one junction in the view to lay the wire over its lanes.	Chọn một nút giao trong khung xem để đặt dây trên các làn của nó.
+Draw a span	Vẽ một nhịp dây
+Lay the span drawn	Đặt nhịp dây đã vẽ
+A span needs two points	Một nhịp dây cần hai điểm
+Leave the span undrawn	Hủy bỏ nhịp dây đang vẽ
+The line's nominal voltage (600 V in most cities)	Điện áp danh định của tuyến (600 V ở hầu hết các thành phố)
+The distance between the two wires the game's poles run on	Khoảng cách giữa hai dây mà cần lấy điện trong trò chơi chạy trên đó
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Mọi thứ đã đặt sẽ bị xóa; trolley.txt bị xóa ở lần lưu tiếp theo, và trò chơi lại đọc các spline dây của bản đồ (hoàn tác sẽ khôi phục)
+The section's name (its substation, say)	Tên của phân đoạn (ví dụ trạm biến áp của nó)
+A substation feeds it; off: a dead section	Có trạm biến áp cấp điện; tắt: phân đoạn không có điện
+Delete the section (no span is in it)	Xóa phân đoạn (không có nhịp dây nào trong đó)
+A new section; choose it under Lay for the wire laid next	Một phân đoạn mới; chọn nó trong Đặt cho dây được đặt tiếp theo
+How long the dead stretch is	Độ dài của đoạn không có điện
+pieces laid with	chi tiết được đặt bằng
+Change the wire set it is laid with	Đổi bộ dùng để đặt nó
+This span's own distance between the wires, not the network's	Khoảng cách giữa các dây riêng của nhịp dây này, không phải của mạng
+The view goes to the span	Khung xem chuyển đến nhịp dây
+The span goes, with the wire splines and supports laid for it	Nhịp dây bị xóa, cùng với các spline dây và giá đỡ đã đặt cho nó
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Chọn một nhịp dây trong khung xem (Chọn), chọn một trụ hoặc dây đã đặt cho nó, hoặc chọn nó trong danh sách.
+Pick it and go there	Chọn nó và đi đến đó
+The view goes to the switch	Khung xem chuyển đến ghi
+Spans laid again:	Đã đặt lại các nhịp dây:
+Wire set saved:	Đã lưu bộ:
+The section (substation) the wire is in	Phân đoạn (trạm biến áp) mà dây thuộc về
+A switch display on the map shows the switch of its name	Bảng hiển thị ghi trên bản đồ hiện ghi có tên này
+What sets the switch as a bus comes	Cái gì đặt ghi khi xe đến
+Where the contact plate that reads the bus is	Nơi đặt tấm tiếp xúc đọc xe
+The current that counts as power on: the bus takes the branch	Dòng điện được coi là có điện: xe rẽ vào nhánh
+Power on (or the indicator) goes straight, coasting takes the branch	Có điện (hoặc đèn xi nhan) thì đi thẳng, chạy đà thì rẽ vào nhánh
+Only buses sending on this channel set it	Chỉ những xe phát trên kênh này mới đặt được nó
+How far from the frog a bus's request is heard	Xa chạc rẽ bao nhiêu thì nghe được yêu cầu của xe
+A route code a bus sends	Mã tuyến mà xe phát
+The way that route takes	Hướng mà tuyến đó đi
+Add a route code and the way it takes	Thêm một mã tuyến và hướng nó đi
+What the set is called in the lists	Tên của bộ trong các danh sách
+The name is the set's file: make a copy to rename it	Tên là tệp của bộ: hãy tạo một bản sao để đổi tên
+Kept in the map's folder: only this map lists it	Lưu trong thư mục của bản đồ: chỉ bản đồ này liệt kê nó
+Kept in the content folder: every map can use it	Lưu trong thư mục nội dung: mọi bản đồ đều dùng được
+The set's .cfg file as text, to change it by hand	Tệp .cfg của bộ dưới dạng văn bản, để sửa thủ công
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper tạo spline dây, trụ, chạc rẽ, bộ cách điện và bộ giao dây từ các số bên dưới, cho OMSI 2 và openOMSI
+My own models	Mô hình của tôi
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Chỉ định spline dây và các đối tượng của bạn, làm trong Blender hoặc bất cứ đâu và đặt vào thư mục nội dung
+The wire	Dây
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Các dây trên đường, ở giữa; dây trolleybus treo ở độ cao 5,5 đến 6 m
+Between the wires	Giữa các dây
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Khoảng cách giữa dây dương và dây âm (0,6 m gần như ở mọi nơi; trolleybus của openOMSI lấy độ dang của cần lấy điện từ đó)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Độ dày của dây khi vẽ (dây tiếp xúc 100 mm² khoảng 12 mm)
+The wire's colour: copper brown, or grey for old wire	Màu của dây: nâu đồng, hoặc xám cho dây cũ
+What holds it	Cái giữ nó
+Metres between supports on a straight road	Số mét giữa các giá đỡ trên đường thẳng
+On bends	Ở khúc cua
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	Ở khúc cua, các giá đỡ đứng gần đến mức dây thẳng giữa hai giá đỡ lệch khỏi làn tối đa chừng này (gần hơn ở khúc cua gắt hơn)
+within	trong vòng
+Poles	Trụ
+What the poles are made of	Trụ làm bằng gì
+The poles' kind	Loại trụ
+Pole height	Độ cao trụ
+From the road to the pole's top; it stands at least a little over the arm or span wire	Từ mặt đường đến đỉnh trụ; nó cao hơn tay đỡ hoặc dây căng ngang ít nhất một chút
+From the wires	Từ dây
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Từ chân trụ đến giữa cặp dây gần nhất, ngang qua đường (trụ đứng trên vỉa hè)
+Pole colour	Màu trụ
+The poles' and arms' colour	Màu của trụ và tay đỡ
+Insulators on the hangers and arms	Bộ cách điện trên giá treo và tay đỡ
+Dark insulators in every hanger, arm and span wire, as real ones have	Bộ cách điện sẫm màu ở mọi giá treo, tay đỡ và dây căng ngang, như ở thật
+Pieces where the wire meets	Chi tiết nơi dây gặp nhau
+Frogs	Chạc rẽ
+Hung where three spans meet: the wire branches	Treo ở nơi ba nhịp gặp nhau: dây rẽ nhánh
+Section insulators	Bộ cách điện phân đoạn
+Hung where two sections meet: the dead stretch between two substations	Treo ở nơi hai phân đoạn gặp nhau: đoạn không điện giữa hai trạm biến áp
+Crossing pieces	Bộ giao dây
+Hung where two wires cross without meeting	Treo ở nơi hai dây cắt nhau mà không nối
+They are put by themselves wherever the wire has them, and again after every change.	Chúng được tự đặt ở bất cứ nơi nào dây có chúng, và đặt lại sau mỗi thay đổi.
+frog	chạc rẽ
+frogs	chạc rẽ
+section insulator	bộ cách điện phân đoạn
+section insulators	bộ cách điện phân đoạn
+crossing piece	bộ giao dây
+crossing pieces	bộ giao dây
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Mô hình của bạn không được vẽ ở đây: các cột xám cho thấy nơi trụ của bạn sẽ đứng, các dây ở nơi spline dây của bạn có chúng.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Ghi bộ và tạo các tệp của nó (spline dây, trụ và chi tiết) trong thư mục nội dung
+Write the set's file	Ghi tệp của bộ
+Nothing changed	Không có gì thay đổi
+Save and lay the map's wire again	Lưu và đặt lại dây của bản đồ
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Lưu, rồi đặt lại mọi thứ bộ này đã đặt trên bản đồ theo bộ như hiện nay (độ cao, giá đỡ và chi tiết), trong một bước hoàn tác
+The map's wire is not laid with this set	Dây của bản đồ không được đặt bằng bộ này
+Back to the set as it was saved	Quay lại bộ như khi đã lưu
+A new set from this one (to rename it, or change it apart)	Một bộ mới từ bộ này (để đổi tên, hoặc sửa riêng)
+The set's .cfg file in the file manager	Tệp .cfg của bộ trong trình quản lý tệp
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Mô hình của bạn (làm trong Blender hoặc bất cứ đâu, đặt vào thư mục nội dung) hiển thị dây trên bản đồ.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Một .sco treo ở nơi hai dây cắt nhau: gốc của nó ở chỗ chúng cắt nhau, y dọc theo một trong hai dây
+How far apart masts stand along a road, and from the wire they hold	Các trụ đứng cách nhau bao xa dọc đường, và cách dây chúng giữ bao xa
+Metres between masts on a straight road	Số mét giữa các trụ trên đường thẳng
+Where your mast model's arm points	Tay đỡ của mô hình trụ của bạn chỉ về đâu

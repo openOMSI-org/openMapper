@@ -3569,3 +3569,160 @@ Lay markings	Marca la senyalització
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Una línia discontínua al llarg de la vora de la carretera entre el carril i la baia d'autobús, col·locada com a spline de senyalització sobre l'asfalt (cap si no està activat)
 Put a bus stop at it	Posa-hi una parada
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Una parada d'autobús a la vorera al costat del centre de la baia d'autobús, de la longitud de la parada, de cara al trànsit de la baia (la parada triada al catàleg, si no la primera)
+not saved yet: its files are made when it is saved	encara no desat: els seus fitxers es creen en desar
+the crossing piece	el creuament
+Lay the wire again with its wire set	Tornar a posar el cable amb el seu kit
+Straight	Recta
+A two-way street wired both ways, a section insulator in one wire	Un carrer de doble sentit amb cable en tots dos sentits, un aïllador de secció en un d'ells
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Una corba en angle recte: els suports són més junts perquè el cable es mantingui sobre el carril
+A branch leaving the line: a frog where the wire splits	Una derivació que surt de la línia: un embrancament on el cable es divideix
+Two wired streets crossing: a crossing piece where the wires cross	Dos carrers amb cable que es creuen: un creuament on es creuen els cables
+A T junction: right turns in and out, a frog at each	Un encreuament en T: girs a la dreta d'entrada i de sortida, un embrancament a cadascun
+Drag: turn · scroll: nearer · double-click: back	Arrossega: girar · roda: acostar · doble clic: tornar
+Masts with arms	Pals amb ménsules
+Span wires	Cables transversals
+Wires only	Només cables
+A mast at the kerb beside each pair of wires, its arm reaching over them	Un pal a la vorada al costat de cada parell de cables, amb la ménsula per sobre
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Dos pals a banda i banda del carrer amb un cable entre ells; cada parell de cables sobre el carrer hi penja
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Només els cables, res els sosté (sota un pont, o amb pals que ja són al mapa)
+steel tube	tub d'acer
+concrete	formigó
+City span wires	Cables transversals urbans
+Poles either side of the street, a wire across it every 30 m; the usual city line	Pals a banda i banda del carrer, un cable de través cada 30 m; la línia urbana habitual
+Side masts with arms	Pals laterals amb ménsules
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Un pal d'acer verd a la vorada, amb la ménsula sobre els cables; carrers amples o tranquils
+Concrete masts	Pals de formigó
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Pals quadrats grisos de formigó amb ménsules, cable una mica més alt; afores i cotxeres
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Els cables amb els seus embrancaments i aïlladors, sense res que els sostingui: sota ponts, o sobre pals que el mapa ja té
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	El cable aeri sota el qual circulen els troleibusos. openMapper posa al mapa els seus splines de cable, pals i embrancaments, que mostra OMSI 2, i escriu trolley.txt al costat del mapa, amb el qual circulen els troleibusos d'openOMSI.
+Make the map's wire with its first section; then lay it over roads	Crear el cable del mapa amb la seva primera secció; després posar-lo sobre els carrers
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Un mapa fet per a OMSI 2 que ja dibuixa el seu cable amb splines (un parell de cables prims): un segment al llarg de cadascun, tal com els llegeix openOMSI
+The wire set and laying the wire	El kit i la col·locació del cable
+Stretches fed by one substation, and the insulators between them	Trams alimentats per una subestació, i els aïlladors entre ells
+The pieces of wire laid: picked in the view or in the list	Els trossos de cable col·locats: es trien a la vista o a la llista
+How each frog is set: by current, indicator, radio or fixed	Com s'acciona cada embrancament: per corrent, intermitent, ràdio o fix
+Pick	Tria
+Wire set	Kit
+The chosen set on a straight street, as it will be laid	El kit triat en un carrer recte, tal com es col·locarà
+None: the wire for openOMSI only	Cap: el cable només per a openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	No es posa res al mapa: només trolley.txt, per a openOMSI
+The wire set new wire is laid with	El kit amb què es col·loca el cable nou
+Your own models	Els teus models
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Res no mostra el cable al mapa. Crea un kit: openMapper fa el cable, els pals i els embrancaments per a OMSI 2 i openOMSI.
+New set	Kit nou
+Make a wire set from a template, seen as it will be laid	Crear un kit a partir d'una plantilla, vist tal com es col·locarà
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Canviar aquest kit: l'alçada, els suports, les peces; després tornar a posar amb ell el cable del mapa
+Choose a set first	Tria primer un kit
+its wire splines	els seus splines de cable
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Posar l'spline de cable del kit al llarg del cable nou (el dibuixa OMSI 2)
+its supports	els seus suports
+Put the set's masts or span wires along roads	Posar els pals o cables transversals del kit al llarg dels carrers
+The set has no supports	El kit no té suports
+Along roads	Al llarg dels carrers
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Sobre el carril vora la vorada dels carrers, seguint-ne les corbes: fes clic en carrers a la vista, o col·loca sobre els carrers seleccionats
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Sobre els carrils marcats d'un encreuament: els girs que surten de la línia o s'hi uneixen reben embrancaments
+By hand	A mà
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Dibuixa un segment punt per punt; si comença o acaba al mig d'un segment, es ramifica amb un embrancament
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Els embrancaments, aïlladors de secció i creuaments es posen sols on el cable en té.
+The wire set's height: change it in the set	L'alçada del kit: es canvia al kit
+Which lanes of a road get the wire: both ways, or one	Quins carrils d'un carrer reben el cable: els dos sentits, o un
+Click roads in the view	Fes clic en carrers a la vista
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Mentre estigui activat, el carrer sota el cursor mostra el cable que rebria (blau clar); un clic el posa sobre tot el carrer, fins als encreuaments
+Lay the wire over the roads selected now (shown light blue in the view)	Posar el cable sobre els carrers seleccionats ara (en blau clar a la vista)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Marca els carrils de l'encreuament seleccionat per on passa el cable. Tres segments que es troben fan un embrancament.
+Shown white in the view	Es mostra en blanc a la vista
+Lay the wire over the lanes ticked	Posar el cable sobre els carrils marcats
+Tick lanes first	Marca primer carrils
+Select one junction in the view to lay the wire over its lanes.	Selecciona un encreuament a la vista per posar el cable sobre els seus carrils.
+Draw a span	Dibuixar un segment
+Lay the span drawn	Posar el segment dibuixat
+A span needs two points	Un segment necessita dos punts
+Leave the span undrawn	Deixar el segment sense dibuixar
+The line's nominal voltage (600 V in most cities)	La tensió nominal de la línia (600 V a la majoria de ciutats)
+The distance between the two wires the game's poles run on	La distància entre els dos cables per on corren les perxes del joc
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Se suprimeix tot el que s'ha posat; trolley.txt se suprimeix en el proper desament, i el joc torna a llegir els splines de cable del mapa (desfer ho recupera)
+The section's name (its substation, say)	El nom de la secció (la seva subestació, per exemple)
+A substation feeds it; off: a dead section	Una subestació l'alimenta; desactivat: una secció sense corrent
+Delete the section (no span is in it)	Suprimir la secció (no hi ha cap segment)
+A new section; choose it under Lay for the wire laid next	Una secció nova; tria-la a Col·locar per al cable que es posi a continuació
+How long the dead stretch is	Quant fa el tram sense corrent
+pieces laid with	peces col·locades amb
+Change the wire set it is laid with	Canviar el kit amb què està col·locat
+This span's own distance between the wires, not the network's	La distància pròpia d'aquest segment entre els cables, no la de la xarxa
+The view goes to the span	La vista va al segment
+The span goes, with the wire splines and supports laid for it	El segment se suprimeix, amb els splines de cable i suports col·locats per a ell
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Tria un segment a la vista (Tria), selecciona un pal o cable col·locat per a ell, o tria'l a la llista.
+Pick it and go there	Triar-lo i anar-hi
+The view goes to the switch	La vista va a l'agulla
+Spans laid again:	Segments tornats a posar:
+Wire set saved:	Kit desat:
+The section (substation) the wire is in	La secció (subestació) on és el cable
+A switch display on the map shows the switch of its name	Un indicador d'agulla al mapa mostra l'agulla del seu nom
+What sets the switch as a bus comes	Què acciona l'agulla quan arriba un autobús
+Where the contact plate that reads the bus is	On és el contacte que llegeix l'autobús
+The current that counts as power on: the bus takes the branch	El corrent que compta com a amb tensió: l'autobús pren el ramal
+Power on (or the indicator) goes straight, coasting takes the branch	Amb tensió (o amb l'intermitent) recte, sense tracció pren el ramal
+Only buses sending on this channel set it	Només l'accionen els autobusos que emeten en aquest canal
+How far from the frog a bus's request is heard	A quina distància de l'embrancament se sent la petició d'un autobús
+A route code a bus sends	Un codi de línia que envia un autobús
+The way that route takes	El camí que pren aquesta línia
+Add a route code and the way it takes	Afegir un codi de línia i el camí que pren
+What the set is called in the lists	Com es diu el kit a les llistes
+The name is the set's file: make a copy to rename it	El nom és el fitxer del kit: fes-ne una còpia per canviar-lo
+Kept in the map's folder: only this map lists it	Desat a la carpeta del mapa: només aquest mapa el llista
+Kept in the content folder: every map can use it	Desat a la carpeta de contingut: tots els mapes el poden fer servir
+The set's .cfg file as text, to change it by hand	El fitxer .cfg del kit com a text, per canviar-lo a mà
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper fa l'spline de cable i els pals, embrancaments, aïlladors i creuaments a partir dels números de sota, per a OMSI 2 i openOMSI
+My own models	Els meus models
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Indica el teu propi spline de cable i els teus objectes, fets amb Blender o on sigui i posats a la carpeta de contingut
+The wire	El cable
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Els cables sobre el carrer, pel mig; el cable de troleibús penja a 5,5–6 m d'alçada
+Between the wires	Entre els cables
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	La distància entre el cable positiu i el negatiu (0,6 m gairebé arreu; els autobusos d'openOMSI en treuen l'obertura de les seves perxes)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	El gruix d'un cable tal com es dibuixa (un fil de contacte de 100 mm² fa uns 12 mm)
+The wire's colour: copper brown, or grey for old wire	El color del cable: marró coure, o gris per a cable vell
+What holds it	Què el sosté
+Metres between supports on a straight road	Metres entre suports en un carrer recte
+On bends	En corbes
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	En una corba els suports són tan junts que un cable recte entre dos s'aparta del carril com a molt aquesta distància (més junts en corbes tancades)
+within	com a màxim
+Poles	Pals
+What the poles are made of	De què són els pals
+The poles' kind	El tipus de pals
+Pole height	Alçada dels pals
+From the road to the pole's top; it stands at least a little over the arm or span wire	Del carrer a la punta del pal; queda almenys una mica per sobre de la ménsula o del cable transversal
+From the wires	Dels cables
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Del peu del pal al mig del parell de cables més proper, de través al carrer (el pal és a la vorera)
+Pole colour	Color dels pals
+The poles' and arms' colour	El color dels pals i ménsules
+Insulators on the hangers and arms	Aïlladors als penjadors i ménsules
+Dark insulators in every hanger, arm and span wire, as real ones have	Aïlladors foscos a cada penjador, ménsula i cable transversal, com els reals
+Pieces where the wire meets	Peces on es troben els cables
+Frogs	Embrancaments
+Hung where three spans meet: the wire branches	Pengen on es troben tres segments: el cable es ramifica
+Section insulators	Aïlladors de secció
+Hung where two sections meet: the dead stretch between two substations	Pengen on es troben dues seccions: el tram sense corrent entre dues subestacions
+Crossing pieces	Creuaments
+Hung where two wires cross without meeting	Pengen on dos cables es creuen sense tocar-se
+They are put by themselves wherever the wire has them, and again after every change.	Es posen sols allà on el cable en té, i de nou després de cada canvi.
+frog	embrancament
+frogs	embrancaments
+section insulator	aïllador de secció
+section insulators	aïlladors de secció
+crossing piece	creuament
+crossing pieces	creuaments
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Els teus models no es dibuixen aquí: els pals grisos mostren on seran els teus pals, els cables on els té el teu spline de cable.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Escriure el kit i crear-ne els fitxers (l'spline de cable, els pals i les peces) a la carpeta de contingut
+Write the set's file	Escriure el fitxer del kit
+Nothing changed	No ha canviat res
+Save and lay the map's wire again	Desar i tornar a posar el cable del mapa
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Desar i després tornar a posar al mapa tot el que aquest kit havia posat, tal com és ara el kit (alçada, suports i peces), en un sol pas de desfer
+The map's wire is not laid with this set	El cable del mapa no està posat amb aquest kit
+Back to the set as it was saved	Tornar al kit tal com estava desat
+A new set from this one (to rename it, or change it apart)	Un kit nou a partir d'aquest (per canviar-ne el nom, o canviar-lo a part)
+The set's .cfg file in the file manager	El fitxer .cfg del kit al gestor de fitxers
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Els teus models (fets amb Blender o on sigui, posats a la carpeta de contingut) que mostren el cable al mapa.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Un .sco penjat on dos cables es creuen: el seu origen on es creuen, l'eix y al llarg d'un d'ells
+How far apart masts stand along a road, and from the wire they hold	A quina distància hi ha els pals al llarg d'un carrer, i del cable que sostenen
+Metres between masts on a straight road	Metres entre pals en un carrer recte
+Where your mast model's arm points	Cap a on apunta la ménsula del teu model de pal

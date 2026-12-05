@@ -3567,3 +3567,160 @@ Lay markings	Markierungen anlegen
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Eine gestrichelte Linie am Fahrbahnrand zwischen Spur und Busbucht, als Markierungs-Spline über dem Asphalt angelegt (ohne Häkchen gibt es keine)
 Put a bus stop at it	Haltestelle dazusetzen
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Eine Haltestelle auf dem Gehweg neben der Mitte der Busbucht, so lang wie die Haltestelle, in Fahrtrichtung der Busbucht (die im Katalog gewählte Haltestelle, sonst die erste dort)
+not saved yet: its files are made when it is saved	noch nicht gespeichert: Seine Dateien werden beim Speichern erstellt
+the crossing piece	das Kreuzungsstück
+Lay the wire again with its wire set	Leitung mit ihrem Bausatz neu verlegen
+Straight	Gerade
+A two-way street wired both ways, a section insulator in one wire	Eine Straße mit Gegenverkehr, in beiden Richtungen beleitet, ein Streckentrenner in einer Leitung
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Eine rechtwinklige Kurve: Die Masten stehen enger, damit die Leitung über der Spur bleibt
+A branch leaving the line: a frog where the wire splits	Eine Abzweigung von der Linie: eine Luftweiche, wo sich die Leitung teilt
+Two wired streets crossing: a crossing piece where the wires cross	Zwei beleitete Straßen kreuzen sich: ein Kreuzungsstück, wo sich die Leitungen kreuzen
+A T junction: right turns in and out, a frog at each	Eine T-Kreuzung: Rechtsabbieger hinein und hinaus, je eine Luftweiche
+Drag: turn · scroll: nearer · double-click: back	Ziehen: drehen · Scrollen: näher · Doppelklick: zurück
+Masts with arms	Masten mit Auslegern
+Span wires	Querseile
+Wires only	Nur Leitungen
+A mast at the kerb beside each pair of wires, its arm reaching over them	Ein Mast am Bordstein neben jedem Leitungspaar, sein Ausleger reicht darüber
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Zwei Masten quer über der Straße mit einem Seil dazwischen; jedes Leitungspaar über der Straße hängt daran
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Nur die Leitungen, nichts hält sie (unter einer Brücke oder bei Masten, die schon auf der Karte stehen)
+steel tube	Stahlrohr
+concrete	Beton
+City span wires	Städtische Querseile
+Poles either side of the street, a wire across it every 30 m; the usual city line	Masten auf beiden Straßenseiten, alle 30 m ein Seil quer über die Straße; die übliche Stadtleitung
+Side masts with arms	Seitenmasten mit Auslegern
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Ein grüner Stahlmast am Bordstein, sein Ausleger über den Leitungen; für breite oder ruhige Straßen
+Concrete masts	Betonmasten
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Graue, eckige Betonmasten mit Auslegern, die Leitung etwas höher; Vororte und Depots
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Die Leitungen mit ihren Luftweichen und Isolatoren, ohne Halterung: unter Brücken oder über Masten, die auf der Karte stehen
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Die Oberleitung, unter der Oberleitungsbusse fahren. openMapper legt ihre Leitungs-Splines, Masten und Luftweichen auf die Karte, die OMSI 2 zeigt, und schreibt trolley.txt neben die Karte, nach der die Busse von openOMSI fahren.
+Make the map's wire with its first section; then lay it over roads	Die Leitung der Karte mit ihrem ersten Abschnitt anlegen; danach über Straßen verlegen
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Eine Karte für OMSI 2, die ihre Leitung schon mit Splines zeichnet (ein Paar dünner Drähte): ein Strang entlang jedem, wie openOMSI sie liest
+The wire set and laying the wire	Bausatz und Verlegen der Leitung
+Stretches fed by one substation, and the insulators between them	Strecken, die ein Unterwerk speist, und die Isolatoren dazwischen
+The pieces of wire laid: picked in the view or in the list	Die verlegten Leitungsstücke: in der Ansicht oder in der Liste wählen
+How each frog is set: by current, indicator, radio or fixed	Wie jede Luftweiche gestellt wird: per Strom, Blinker, Funk oder fest
+Pick	Wählen
+Wire set	Bausatz
+The chosen set on a straight street, as it will be laid	Der gewählte Bausatz auf einer geraden Straße, so wie er verlegt wird
+None: the wire for openOMSI only	Keiner: Leitung nur für openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Auf der Karte wird nichts verlegt: nur trolley.txt, für openOMSI
+The wire set new wire is laid with	Der Bausatz, mit dem neue Leitung verlegt wird
+Your own models	Deine eigenen Modelle
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Nichts zeigt die Leitung auf der Karte. Erstelle einen Bausatz: openMapper erzeugt Leitung, Masten und Luftweichen für OMSI 2 und openOMSI.
+New set	Neuer Bausatz
+Make a wire set from a template, seen as it will be laid	Einen Bausatz aus einer Vorlage erstellen, so gesehen, wie er verlegt wird
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Diesen Bausatz ändern: Höhe, Halterungen, Teile; danach die Leitung der Karte damit neu verlegen
+Choose a set first	Zuerst einen Bausatz wählen
+its wire splines	seine Leitungs-Splines
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Den Leitungs-Spline des Bausatzes entlang der neuen Leitung legen (OMSI 2 zeichnet ihn)
+its supports	seine Halterungen
+Put the set's masts or span wires along roads	Die Masten oder Querseile des Bausatzes entlang von Straßen setzen
+The set has no supports	Der Bausatz hat keine Halterungen
+Along roads	Entlang von Straßen
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Über der äußeren Spur von Straßen, ihren Kurven folgend: Straßen in der Ansicht anklicken oder über den gewählten Straßen verlegen
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Über den angehakten Spuren einer Kreuzung: Abbiegungen, die die Linie verlassen oder auf sie einmünden, bekommen Luftweichen
+By hand	Von Hand
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Einen Strang Punkt für Punkt zeichnen; beginnt oder endet er in der Mitte eines Strangs, zweigt er mit einer Luftweiche ab
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Luftweichen, Streckentrenner und Kreuzungsstücke werden von selbst gesetzt, wo die Leitung sie hat.
+The wire set's height: change it in the set	Die Höhe des Bausatzes: im Bausatz ändern
+Which lanes of a road get the wire: both ways, or one	Welche Spuren einer Straße die Leitung bekommen: beide Richtungen oder eine
+Click roads in the view	Straßen in der Ansicht anklicken
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Solange aktiv, zeigt die Straße unter dem Mauszeiger die Leitung, die sie bekäme (hellblau); ein Klick verlegt sie über die ganze Straße bis zu den Kreuzungen
+Lay the wire over the roads selected now (shown light blue in the view)	Die Leitung über den jetzt gewählten Straßen verlegen (in der Ansicht hellblau)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Hake die Spuren der gewählten Kreuzung an, über die die Leitung führt. Drei zusammentreffende Stränge ergeben eine Luftweiche.
+Shown white in the view	In der Ansicht weiß dargestellt
+Lay the wire over the lanes ticked	Die Leitung über den angehakten Spuren verlegen
+Tick lanes first	Zuerst Spuren anhaken
+Select one junction in the view to lay the wire over its lanes.	Wähle eine Kreuzung in der Ansicht, um die Leitung über ihren Spuren zu verlegen.
+Draw a span	Einen Strang zeichnen
+Lay the span drawn	Den gezeichneten Strang verlegen
+A span needs two points	Ein Strang braucht zwei Punkte
+Leave the span undrawn	Den Strang nicht zeichnen
+The line's nominal voltage (600 V in most cities)	Die Nennspannung der Linie (in den meisten Städten 600 V)
+The distance between the two wires the game's poles run on	Der Abstand zwischen den beiden Drähten, auf denen die Stromabnehmer im Spiel laufen
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Alles Verlegte wird entfernt; trolley.txt wird beim nächsten Speichern entfernt, und das Spiel liest die Leitungs-Splines der Karte wieder (Rückgängig stellt es wieder her)
+The section's name (its substation, say)	Der Name des Abschnitts (z. B. sein Unterwerk)
+A substation feeds it; off: a dead section	Ein Unterwerk speist ihn; aus: ein stromloser Abschnitt
+Delete the section (no span is in it)	Den Abschnitt löschen (kein Strang liegt in ihm)
+A new section; choose it under Lay for the wire laid next	Ein neuer Abschnitt; wähle ihn unter Verlegen für die als Nächstes verlegte Leitung
+How long the dead stretch is	Wie lang das stromlose Stück ist
+pieces laid with	Teile verlegt mit
+Change the wire set it is laid with	Den Bausatz ändern, mit dem er verlegt ist
+This span's own distance between the wires, not the network's	Der eigene Abstand der Drähte dieses Strangs, nicht der des Netzes
+The view goes to the span	Die Ansicht springt zum Strang
+The span goes, with the wire splines and supports laid for it	Der Strang wird mit den für ihn verlegten Leitungs-Splines und Halterungen entfernt
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Wähle einen Strang in der Ansicht (Wählen), einen für ihn verlegten Mast oder Draht, oder wähle ihn in der Liste.
+Pick it and go there	Wählen und dorthin gehen
+The view goes to the switch	Die Ansicht springt zur Weiche
+Spans laid again:	Neu verlegte Stränge:
+Wire set saved:	Bausatz gespeichert:
+The section (substation) the wire is in	Der Abschnitt (das Unterwerk), in dem die Leitung liegt
+A switch display on the map shows the switch of its name	Eine Weichenanzeige auf der Karte zeigt die Weiche ihres Namens
+What sets the switch as a bus comes	Was die Weiche stellt, wenn ein Bus kommt
+Where the contact plate that reads the bus is	Wo die Kontaktplatte liegt, die den Bus erkennt
+The current that counts as power on: the bus takes the branch	Der Strom, der als eingeschaltet zählt: Der Bus nimmt den Abzweig
+Power on (or the indicator) goes straight, coasting takes the branch	Mit Strom (oder Blinker) geradeaus, Auslaufen nimmt den Abzweig
+Only buses sending on this channel set it	Nur Busse, die auf diesem Kanal senden, stellen sie
+How far from the frog a bus's request is heard	Wie weit von der Luftweiche die Anforderung eines Busses gehört wird
+A route code a bus sends	Ein Liniencode, den ein Bus sendet
+The way that route takes	Der Weg, den diese Linie nimmt
+Add a route code and the way it takes	Einen Liniencode und seinen Weg hinzufügen
+What the set is called in the lists	Wie der Bausatz in den Listen heißt
+The name is the set's file: make a copy to rename it	Der Name ist die Datei des Bausatzes: Zum Umbenennen eine Kopie anlegen
+Kept in the map's folder: only this map lists it	Im Ordner der Karte gespeichert: nur diese Karte listet ihn
+Kept in the content folder: every map can use it	Im Content-Ordner gespeichert: jede Karte kann ihn verwenden
+The set's .cfg file as text, to change it by hand	Die .cfg-Datei des Bausatzes als Text, zum Ändern von Hand
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper erzeugt den Leitungs-Spline sowie Masten, Luftweichen, Isolatoren und Kreuzungsstücke aus den Zahlen unten, für OMSI 2 und openOMSI
+My own models	Eigene Modelle
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Nenne deinen eigenen Leitungs-Spline und deine Objekte, in Blender oder sonstwo erstellt und im Content-Ordner abgelegt
+The wire	Die Leitung
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Die Leitungen über der Straße, in ihrer Mitte; Oberleitung für Obusse hängt 5,5 bis 6 m hoch
+Between the wires	Zwischen den Leitungen
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Der Abstand zwischen Plus- und Minusleitung (fast überall 0,6 m; die Busse von openOMSI übernehmen daraus die Spreizung ihrer Stangen)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Die gezeichnete Dicke einer Leitung (ein Fahrdraht von 100 mm² hat etwa 12 mm)
+The wire's colour: copper brown, or grey for old wire	Die Farbe der Leitung: kupferbraun oder grau für alte Leitung
+What holds it	Was sie hält
+Metres between supports on a straight road	Meter zwischen den Halterungen auf einer geraden Straße
+On bends	In Kurven
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	In einer Kurve stehen die Halterungen so eng, dass eine gerade Leitung zwischen zwei von ihnen höchstens so weit von der Spur abweicht (in engeren Kurven enger)
+within	höchstens
+Poles	Masten
+What the poles are made of	Woraus die Masten bestehen
+The poles' kind	Die Art der Masten
+Pole height	Masthöhe
+From the road to the pole's top; it stands at least a little over the arm or span wire	Von der Straße bis zur Mastspitze; sie steht mindestens etwas über dem Ausleger oder Querseil
+From the wires	Von den Leitungen
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Vom Mastfuß bis zur Mitte des nächsten Leitungspaars, quer über die Straße (der Mast steht auf dem Gehweg)
+Pole colour	Mastfarbe
+The poles' and arms' colour	Die Farbe der Masten und Ausleger
+Insulators on the hangers and arms	Isolatoren an Aufhängungen und Auslegern
+Dark insulators in every hanger, arm and span wire, as real ones have	Dunkle Isolatoren in jeder Aufhängung, jedem Ausleger und Querseil, wie bei echten
+Pieces where the wire meets	Teile, wo sich die Leitung trifft
+Frogs	Luftweichen
+Hung where three spans meet: the wire branches	Aufgehängt, wo drei Stränge zusammentreffen: Die Leitung verzweigt sich
+Section insulators	Streckentrenner
+Hung where two sections meet: the dead stretch between two substations	Aufgehängt, wo zwei Abschnitte zusammentreffen: das stromlose Stück zwischen zwei Unterwerken
+Crossing pieces	Kreuzungsstücke
+Hung where two wires cross without meeting	Aufgehängt, wo sich zwei Leitungen kreuzen, ohne sich zu berühren
+They are put by themselves wherever the wire has them, and again after every change.	Sie werden von selbst gesetzt, wo die Leitung sie hat, und nach jeder Änderung neu.
+frog	Luftweiche
+frogs	Luftweichen
+section insulator	Streckentrenner
+section insulators	Streckentrenner
+crossing piece	Kreuzungsstück
+crossing pieces	Kreuzungsstücke
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Deine eigenen Modelle werden hier nicht gezeichnet: Die grauen Pfosten zeigen, wo deine Masten stehen werden, die Leitungen, wo dein Leitungs-Spline sie hat.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Den Bausatz schreiben und seine Dateien (Leitungs-Spline, Masten und Teile) im Content-Ordner erstellen
+Write the set's file	Die Datei des Bausatzes schreiben
+Nothing changed	Nichts geändert
+Save and lay the map's wire again	Speichern und die Leitung der Karte neu verlegen
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Speichern, dann alles, was dieser Bausatz auf der Karte verlegt hat, neu verlegen, so wie der Bausatz jetzt ist (Höhe, Halterungen und Teile), in einem Rückgängig-Schritt
+The map's wire is not laid with this set	Die Leitung der Karte ist nicht mit diesem Bausatz verlegt
+Back to the set as it was saved	Zurück zum Bausatz, wie er gespeichert war
+A new set from this one (to rename it, or change it apart)	Ein neuer Bausatz aus diesem (zum Umbenennen oder um ihn getrennt zu ändern)
+The set's .cfg file in the file manager	Die .cfg-Datei des Bausatzes im Dateimanager
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Deine eigenen Modelle (in Blender oder sonstwo erstellt und im Content-Ordner abgelegt), die die Leitung auf der Karte zeigen.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Ein .sco, aufgehängt, wo sich zwei Leitungen kreuzen: sein Ursprung dort, wo sie sich kreuzen, y entlang einer von ihnen
+How far apart masts stand along a road, and from the wire they hold	Wie weit die Masten entlang einer Straße auseinanderstehen und von der Leitung, die sie halten
+Metres between masts on a straight road	Meter zwischen den Masten auf einer geraden Straße
+Where your mast model's arm points	Wohin der Ausleger deines Mastmodells zeigt

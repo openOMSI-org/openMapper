@@ -3569,3 +3569,160 @@ Lay markings	Buat marka
 A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Garis putus-putus di sepanjang tepi jalan antara lajur dan teluk bus, dipasang sebagai spline marka di atas aspal (tidak ada jika tidak dicentang)
 Put a bus stop at it	Taruh halte di sini
 A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Halte di trotoar di samping bagian tengah teluk bus, sepanjang halte, menghadap lalu lintas teluk (halte yang dipilih di katalog, jika tidak yang pertama)
+not saved yet: its files are made when it is saved	belum disimpan: file-nya dibuat saat disimpan
+the crossing piece	persilangan kabel
+Lay the wire again with its wire set	Pasang ulang kabel dengan kit-nya
+Straight	Lurus
+A two-way street wired both ways, a section insulator in one wire	Jalan dua arah dengan kabel di kedua arah, satu isolator seksi di salah satu kabel
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Tikungan siku-siku: tiang berdiri lebih rapat agar kabel tetap di atas lajur
+A branch leaving the line: a frog where the wire splits	Cabang yang keluar dari jalur: percabangan di tempat kabel terpisah
+Two wired streets crossing: a crossing piece where the wires cross	Dua jalan berkabel yang berpotongan: persilangan kabel di tempat kabel bersilangan
+A T junction: right turns in and out, a frog at each	Pertigaan T: belok kanan masuk dan keluar, masing-masing dengan percabangan
+Drag: turn · scroll: nearer · double-click: back	Seret: putar · gulir: dekatkan · klik dua kali: kembali
+Masts with arms	Tiang dengan lengan
+Span wires	Kabel melintang
+Wires only	Hanya kabel
+A mast at the kerb beside each pair of wires, its arm reaching over them	Tiang di tepi jalan di samping setiap pasang kabel, lengannya menjulur di atas kabel
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Dua tiang di seberang jalan dengan kabel di antaranya; setiap pasang kabel di atas jalan digantung padanya
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Hanya kabel, tanpa penyangga (di bawah jembatan, atau bila peta sudah punya tiang)
+steel tube	pipa baja
+concrete	beton
+City span wires	Kabel melintang kota
+Poles either side of the street, a wire across it every 30 m; the usual city line	Tiang di kedua sisi jalan, kabel melintang setiap 30 m; jalur kota yang umum
+Side masts with arms	Tiang samping dengan lengan
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Tiang baja hijau di tepi jalan, lengannya di atas kabel; jalan lebar atau sepi
+Concrete masts	Tiang beton
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Tiang beton persegi abu-abu dengan lengan, kabel sedikit lebih tinggi; pinggiran kota dan depo
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Kabel dengan percabangan dan isolatornya tanpa penyangga: di bawah jembatan, atau di atas tiang yang sudah ada di peta
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Kabel atas tempat bus troli berjalan. openMapper memasang spline kabel, tiang, dan percabangan di peta, yang ditampilkan OMSI 2, dan menulis trolley.txt di samping peta, yang dipakai bus troli openOMSI.
+Make the map's wire with its first section; then lay it over roads	Buat kabel peta dengan seksi pertamanya; lalu pasang di atas jalan
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Peta yang dibuat untuk OMSI 2 dan sudah menggambar kabelnya dengan spline (sepasang kabel tipis): satu bentang di sepanjang tiap kabel, seperti yang dibaca openOMSI
+The wire set and laying the wire	Kit dan pemasangan kabel
+Stretches fed by one substation, and the insulators between them	Ruas yang diberi daya oleh satu gardu, dan isolator di antaranya
+The pieces of wire laid: picked in the view or in the list	Potongan kabel yang dipasang: pilih di tampilan atau di daftar
+How each frog is set: by current, indicator, radio or fixed	Cara tiap percabangan diatur: dengan arus, lampu sein, radio, atau tetap
+Pick	Pilih
+Wire set	Kit
+The chosen set on a straight street, as it will be laid	Kit yang dipilih di jalan lurus, seperti saat dipasang
+None: the wire for openOMSI only	Tidak ada: kabel hanya untuk openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Tidak ada yang dipasang di peta: hanya trolley.txt, untuk openOMSI
+The wire set new wire is laid with	Kit yang dipakai memasang kabel baru
+Your own models	Model Anda sendiri
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Tidak ada yang menampilkan kabel di peta. Buat kit: openMapper membuat kabel, tiang, dan percabangan untuk OMSI 2 dan openOMSI.
+New set	Kit baru
+Make a wire set from a template, seen as it will be laid	Buat kit dari templat, dilihat seperti saat dipasang
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Ubah kit ini: tinggi, penyangga, komponen; lalu pasang ulang kabel peta dengannya
+Choose a set first	Pilih kit dulu
+its wire splines	spline kabelnya
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Pasang spline kabel kit di sepanjang kabel baru (OMSI 2 menggambarnya)
+its supports	penyangganya
+Put the set's masts or span wires along roads	Pasang tiang atau kabel melintang kit di sepanjang jalan
+The set has no supports	Kit tidak punya penyangga
+Along roads	Di sepanjang jalan
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Di atas lajur tepi jalan, mengikuti tikungannya: klik jalan di tampilan, atau pasang di atas jalan yang dipilih
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Di atas lajur persimpangan yang Anda centang: belokan yang keluar atau bergabung ke jalur mendapat percabangan
+By hand	Manual
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Gambar bentang titik demi titik; dimulai atau diakhiri di tengah bentang, ia bercabang dengan percabangan
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Percabangan, isolator seksi, dan persilangan kabel dipasang otomatis di tempat kabel memilikinya.
+The wire set's height: change it in the set	Tinggi kit: ubah di kit
+Which lanes of a road get the wire: both ways, or one	Lajur jalan mana yang diberi kabel: kedua arah, atau satu
+Click roads in the view	Klik jalan di tampilan
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Saat aktif, jalan di bawah kursor menampilkan kabel yang akan didapatnya (biru muda); klik memasangnya di seluruh jalan, hingga persimpangannya
+Lay the wire over the roads selected now (shown light blue in the view)	Pasang kabel di atas jalan yang dipilih sekarang (tampak biru muda di tampilan)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Centang lajur persimpangan terpilih yang dilewati kabel. Tiga bentang yang bertemu membentuk percabangan.
+Shown white in the view	Tampak putih di tampilan
+Lay the wire over the lanes ticked	Pasang kabel di atas lajur yang dicentang
+Tick lanes first	Centang lajur dulu
+Select one junction in the view to lay the wire over its lanes.	Pilih satu persimpangan di tampilan untuk memasang kabel di atas lajurnya.
+Draw a span	Gambar bentang
+Lay the span drawn	Pasang bentang yang digambar
+A span needs two points	Bentang butuh dua titik
+Leave the span undrawn	Batalkan gambar bentang
+The line's nominal voltage (600 V in most cities)	Tegangan nominal jalur (600 V di sebagian besar kota)
+The distance between the two wires the game's poles run on	Jarak antara dua kabel tempat tiang kontak di game berjalan
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Semua yang terpasang dihapus; trolley.txt dihapus pada penyimpanan berikutnya, dan game membaca lagi spline kabel peta (urungkan mengembalikannya)
+The section's name (its substation, say)	Nama seksi (misalnya gardunya)
+A substation feeds it; off: a dead section	Sebuah gardu memberinya daya; mati: seksi tanpa daya
+Delete the section (no span is in it)	Hapus seksi (tidak ada bentang di dalamnya)
+A new section; choose it under Lay for the wire laid next	Seksi baru; pilih di Pasang untuk kabel yang dipasang berikutnya
+How long the dead stretch is	Panjang ruas tanpa daya
+pieces laid with	komponen dipasang dengan
+Change the wire set it is laid with	Ubah kit yang dipakai memasangnya
+This span's own distance between the wires, not the network's	Jarak antarkabel milik bentang ini sendiri, bukan milik jaringan
+The view goes to the span	Tampilan menuju ke bentang
+The span goes, with the wire splines and supports laid for it	Bentang dihapus, beserta spline kabel dan penyangga yang dipasang untuknya
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Pilih bentang di tampilan (Pilih), pilih tiang atau kabel yang dipasang untuknya, atau pilih di daftar.
+Pick it and go there	Pilih dan ke sana
+The view goes to the switch	Tampilan menuju ke wesel
+Spans laid again:	Bentang dipasang ulang:
+Wire set saved:	Kit disimpan:
+The section (substation) the wire is in	Seksi (gardu) tempat kabel berada
+A switch display on the map shows the switch of its name	Papan wesel di peta menampilkan wesel dengan namanya
+What sets the switch as a bus comes	Apa yang mengatur wesel saat bus datang
+Where the contact plate that reads the bus is	Di mana pelat kontak yang membaca bus berada
+The current that counts as power on: the bus takes the branch	Arus yang dianggap berdaya: bus mengambil cabang
+Power on (or the indicator) goes straight, coasting takes the branch	Berdaya (atau lampu sein) lurus, meluncur mengambil cabang
+Only buses sending on this channel set it	Hanya bus yang mengirim di kanal ini yang mengaturnya
+How far from the frog a bus's request is heard	Seberapa jauh dari percabangan permintaan bus terdengar
+A route code a bus sends	Kode rute yang dikirim bus
+The way that route takes	Jalur yang diambil rute itu
+Add a route code and the way it takes	Tambah kode rute dan jalur yang diambilnya
+What the set is called in the lists	Nama kit di daftar
+The name is the set's file: make a copy to rename it	Nama adalah file kit: buat salinan untuk mengganti nama
+Kept in the map's folder: only this map lists it	Disimpan di folder peta: hanya peta ini yang mendaftarkannya
+Kept in the content folder: every map can use it	Disimpan di folder konten: semua peta bisa memakainya
+The set's .cfg file as text, to change it by hand	File .cfg kit sebagai teks, untuk diubah manual
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper membuat spline kabel, tiang, percabangan, isolator, dan persilangan kabel dari angka di bawah, untuk OMSI 2 dan openOMSI
+My own models	Model saya sendiri
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Sebutkan spline kabel dan objek Anda sendiri, dibuat di Blender atau di mana saja dan diletakkan di folder konten
+The wire	Kabel
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Kabel di atas jalan, di tengahnya; kabel bus troli menggantung setinggi 5.5 sampai 6 m
+Between the wires	Antarkabel
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Jarak antara kabel positif dan negatif (0.6 m hampir di mana-mana; bus openOMSI mengambil bentangan tiang kontaknya dari sini)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Ketebalan kabel saat digambar (kabel kontak 100 mm² sekitar 12 mm)
+The wire's colour: copper brown, or grey for old wire	Warna kabel: cokelat tembaga, atau abu-abu untuk kabel lama
+What holds it	Penyangganya
+Metres between supports on a straight road	Meter antarpenyangga di jalan lurus
+On bends	Di tikungan
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	Di tikungan, penyangga berdiri begitu rapat sehingga kabel lurus di antara dua penyangga menyimpang dari lajur paling jauh sekian (lebih rapat di tikungan yang lebih tajam)
+within	dalam jarak
+Poles	Tiang
+What the poles are made of	Tiang terbuat dari apa
+The poles' kind	Jenis tiang
+Pole height	Tinggi tiang
+From the road to the pole's top; it stands at least a little over the arm or span wire	Dari jalan ke puncak tiang; tiang berdiri setidaknya sedikit di atas lengan atau kabel melintang
+From the wires	Dari kabel
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Dari kaki tiang ke tengah pasangan kabel terdekat, melintasi jalan (tiang berdiri di trotoar)
+Pole colour	Warna tiang
+The poles' and arms' colour	Warna tiang dan lengan
+Insulators on the hangers and arms	Isolator pada gantungan dan lengan
+Dark insulators in every hanger, arm and span wire, as real ones have	Isolator gelap di setiap gantungan, lengan, dan kabel melintang, seperti yang asli
+Pieces where the wire meets	Komponen di tempat kabel bertemu
+Frogs	Percabangan
+Hung where three spans meet: the wire branches	Digantung di tempat tiga bentang bertemu: kabel bercabang
+Section insulators	Isolator seksi
+Hung where two sections meet: the dead stretch between two substations	Digantung di tempat dua seksi bertemu: ruas mati di antara dua gardu
+Crossing pieces	Persilangan kabel
+Hung where two wires cross without meeting	Digantung di tempat dua kabel bersilangan tanpa bertemu
+They are put by themselves wherever the wire has them, and again after every change.	Dipasang otomatis di mana pun kabel memilikinya, dan lagi setelah setiap perubahan.
+frog	percabangan
+frogs	percabangan
+section insulator	isolator seksi
+section insulators	isolator seksi
+crossing piece	persilangan kabel
+crossing pieces	persilangan kabel
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Model Anda sendiri tidak digambar di sini: tiang abu-abu menunjukkan di mana tiang Anda akan berdiri, kabel di mana spline kabel Anda memilikinya.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Tulis kit dan buat file-nya (spline kabel, tiang, dan komponen) di folder konten
+Write the set's file	Tulis file kit
+Nothing changed	Tidak ada yang berubah
+Save and lay the map's wire again	Simpan dan pasang ulang kabel peta
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Simpan, lalu pasang ulang semua yang dipasang kit ini di peta sesuai kondisi kit sekarang (tinggi, penyangga, dan komponen), dalam satu langkah urungkan
+The map's wire is not laid with this set	Kabel peta tidak dipasang dengan kit ini
+Back to the set as it was saved	Kembali ke kit seperti saat disimpan
+A new set from this one (to rename it, or change it apart)	Kit baru dari kit ini (untuk mengganti nama, atau mengubahnya terpisah)
+The set's .cfg file in the file manager	File .cfg kit di pengelola file
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Model Anda sendiri (dibuat di Blender atau di mana saja, diletakkan di folder konten) yang menampilkan kabel di peta.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	.sco yang digantung di tempat dua kabel bersilangan: titik asalnya di tempat mereka bersilangan, y sepanjang salah satunya
+How far apart masts stand along a road, and from the wire they hold	Seberapa berjauhan tiang berdiri di sepanjang jalan, dan dari kabel yang ditopangnya
+Metres between masts on a straight road	Meter antartiang di jalan lurus
+Where your mast model's arm points	Ke mana lengan model tiang Anda menunjuk
