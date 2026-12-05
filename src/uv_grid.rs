@@ -163,6 +163,16 @@ pub fn grid(size: u32) -> RgbaImage {
     to_image(&pm)
 }
 
+/// The rainbow a custom shape shows without a texture: the hue going round once along U
+/// (`width` pixels), the same down V (`height`).
+pub fn rainbow(width: u32, height: u32) -> RgbaImage {
+    let (w, h) = (width.max(8), height.max(1));
+    RgbaImage::from_fn(w, h, |x, _| {
+        let c = hsl(x as f32 / w as f32, 0.9, 0.55);
+        image::Rgba([c[0], c[1], c[2], 255])
+    })
+}
+
 /// Where a texture coordinate is on a picture `size` pixels square.
 pub fn uv_px(uv: Vec2, size: u32) -> (f32, f32) {
     (uv.x * size as f32, uv.y * size as f32)
@@ -259,6 +269,19 @@ mod tests {
         // (the hue runs along U, the lightness down V)
         let l = |p: [f32; 3]| p.iter().sum::<f32>();
         assert!(l(mean(&img, 7 * cell + 40, 7 * cell + 50, 6)) > l(mean(&img, 7 * cell + 40, 50, 6)));
+    }
+
+    #[test]
+    fn the_rainbow_goes_round_the_hues_once_along_u() {
+        let img = rainbow(256, 32);
+        assert_eq!((img.width(), img.height()), (256, 32));
+        let at = |x: u32| img.get_pixel(x, 5).0;
+        // (red at 0, green a third on, blue two thirds, and back towards red at the end)
+        assert!(at(0)[0] > 200 && at(0)[1] < 60);
+        assert!(at(85)[1] > 200 && at(85)[0] < 60, "{:?}", at(85));
+        assert!(at(170)[2] > 200 && at(170)[1] < 60, "{:?}", at(170));
+        assert!(at(250)[0] > 200);
+        assert_eq!(img.get_pixel(40, 0), img.get_pixel(40, 31), "the same down V");
     }
 
     #[test]

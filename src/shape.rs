@@ -22,12 +22,58 @@ pub fn grid_name(size: u32) -> String {
     format!("uvgrid_{}.png", crate::uv_grid::size_of(size))
 }
 
+/// The rainbow a shape without a texture of its own shows by default: the hue going round once
+/// along U, so the texture's run, its repeats and its stretch show at a glance.
+pub const RAINBOW: &str = "uvrainbow.png";
+
+/// What a shape (or a face of it) without a texture of its own shows.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub enum Look {
+    /// Rainbow bands along U.
+    #[default]
+    Rainbow,
+    /// The UV test grid of named cells.
+    Grid,
+}
+
+/// One of the shape's textures (the strip along the bottom of the view), a picture in the
+/// object's `texture` folder, and what OMSI's `.cfg` beside it says of it.
+#[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct ShapeTex {
+    pub file: String,
+    /// Its transparency, as OMSI's `[matl_alpha]` (0 none, 1 cut out, 2 blended).
+    pub alpha: u8,
+    /// It gets wet in rain, holds puddles, is mapped as the ground is (`.cfg`).
+    pub moisture: bool,
+    pub puddles: bool,
+    pub terrain_mapping: bool,
+    /// What it is made of for the wheels (`[surface]` of the `.cfg`: 0 asphalt … 7 deep snow).
+    pub surface: Option<i32>,
+}
+
+/// A face's own texture and mapping (its three vertices, in order).
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+pub struct FaceStyle {
+    pub verts: [Vid; 3],
+    /// One of the shape's textures; None: the shape's main one.
+    pub tex: Option<usize>,
+    pub uv: UvMap,
+}
+
+/// A face's three vertices in one order, whichever way round it is given.
+pub fn face_key(t: [Vid; 3]) -> [Vid; 3] {
+    let mut k = t;
+    k.sort_unstable();
+    k
+}
+
 /// The name of the part a shape's mesh is written as.
 pub const PART: &str = "Shape";
 
 /// A vertex of a shape: the `i`-th of outline `r` (0 the shape's own, the others holes), or
 /// the `i`-th of those inside it.
-#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
 pub enum Vid {
     Ring(usize, usize),
     Inner(usize),
@@ -144,13 +190,15 @@ pub struct CustomShape {
     pub rings: Vec<Vec<Vec3>>,
     /// Vertices inside it, for a relief.
     pub inner: Vec<Vec3>,
-    /// Its picture, a file in the object's `texture` folder; None: the UV test grid.
-    pub texture: Option<String>,
-    /// The UV test grid's size (pixels a side), while it has no picture of its own.
+    /// Its textures, and the one it wears (None: its look, the rainbow or the UV grid).
+    pub textures: Vec<ShapeTex>,
+    pub main: Option<usize>,
+    pub look: Look,
+    /// The UV test grid's size (pixels a side).
     pub grid: u32,
-    /// The picture's transparency, as OMSI's `[matl_alpha]` (0 none, 1 cut out, 2 blended).
-    pub alpha: u8,
+    /// How its texture lies, and the faces that have one of their own.
     pub uv: UvMap,
+    pub faces: Vec<FaceStyle>,
     pub fit: Fit,
     /// Seen from below as well as from above.
     pub two_sided: bool,
@@ -175,7 +223,7 @@ const SAME: f64 = 1e-3;
 impl CustomShape {
     /// A shape of this outline (in either direction), nothing cut out of it.
     pub fn outline(pts: Vec<Vec3>) -> CustomShape {
-        CustomShape { rings: vec![pts], inner: Vec::new(), texture: None, grid: 512, alpha: 0, uv: UvMap::default(), fit: Fit::default(), two_sided: false, surface: true }
+        CustomShape { rings: vec![pts], inner: Vec::new(), textures: Vec::new(), main: None, look: Look::Rainbow, grid: 512, uv: UvMap::default(), faces: Vec::new(), fit: Fit::default(), two_sided: false, surface: true }
     }
 
     pub fn vertex(&self, v: Vid) -> Option<Vec3> {
@@ -206,9 +254,109 @@ impl CustomShape {
         self.rings.iter().enumerate().flat_map(|(r, ring)| (0..ring.len()).map(move |i| (r, i, ring[i], ring[(i + 1) % ring.len()])))
     }
 
-    /// The material its mesh is drawn with.
-    pub fn material(&self) -> Material {
-        Material { name: "Shape".into(), color: [1.0, 1.0, 1.0, 1.0], texture: Some(self.texture.clone().unwrap_or_else(|| grid_name(self.grid))), alpha: self.alpha, specular: [0.0; 3], ..Default::default() }
+    /// The picture of its look (the rainbow or the UV grid).
+    pub fn look_file(&self) -> String {
+        match self.look {
+            Look::Rainbow => RAINBOW.to_string(),
+            Look::Grid => grid_name(self.grid),
+        }
+    }
+
+    /// The materials its mesh is drawn with: its look's first, then one for each texture.
+    pub fn materials(&self) -> Vec<Material> {
+        let plain = |name: &str, file: String, alpha: u8| Material { name: name.into(), color: [1.0, 1.0, 1.0, 1.0], texture: Some(file), alpha, specular: [0.0; 3], ..Default::default() };
+        let mut out = vec![plain("Look", self.look_file(), 0)];
+        out.extend(self.textures.iter().enumerate().map(|(i, t)| plain(&format!("Texture{i}"), t.file.clone(), t.alpha)));
+        out
+    }
+
+    /// The style a face has of its own: by its three vertices, or (once the triangles were made
+    /// again another way, a vertex having moved) the style whose triangle holds its middle.
+    pub fn style_of(&self, t: [Vid; 3]) -> Option<&FaceStyle> {
+        let key = face_key(t);
+        if let Some(s) = self.faces.iter().find(|f| f.verts == key) {
+            return Some(s);
+        }
+        let c = t.iter().filter_map(|v| self.vertex(*v)).sum::<Vec3>().truncate() / 3.0;
+        self.faces.iter().find(|f| {
+            let p: Option<Vec<Vec2>> = f.verts.iter().map(|v| self.vertex(*v).map(|q| q.truncate())).collect();
+            p.is_some_and(|p| in_triangle(c, p[0], p[1], p[2]))
+        })
+    }
+
+    /// A face's material (in `materials`) and texture mapping.
+    pub fn face_look(&self, t: [Vid; 3]) -> (u32, &UvMap) {
+        let style = self.style_of(t);
+        let tex = style.and_then(|s| s.tex).or(self.main);
+        let material = tex.filter(|i| *i < self.textures.len()).map_or(0, |i| i as u32 + 1);
+        (material, style.map_or(&self.uv, |s| &s.uv))
+    }
+
+    /// These faces given texture `tex` (None: the main one), each made a style of its own from
+    /// the shape's mapping if it has none.
+    pub fn set_face_tex(&mut self, faces: &[[Vid; 3]], tex: Option<usize>) {
+        for f in faces {
+            let key = face_key(*f);
+            match self.faces.iter_mut().find(|s| s.verts == key) {
+                Some(s) => s.tex = tex,
+                None => self.faces.push(FaceStyle { verts: key, tex, uv: self.uv.clone() }),
+            }
+        }
+    }
+
+    /// These faces given this mapping (their texture kept).
+    pub fn set_face_uv(&mut self, faces: &[[Vid; 3]], uv: &UvMap) {
+        for f in faces {
+            let key = face_key(*f);
+            match self.faces.iter_mut().find(|s| s.verts == key) {
+                Some(s) => s.uv = uv.clone(),
+                None => self.faces.push(FaceStyle { verts: key, tex: None, uv: uv.clone() }),
+            }
+        }
+    }
+
+    /// These faces back to the shape's own texture and mapping.
+    pub fn clear_faces(&mut self, faces: &[[Vid; 3]]) {
+        let keys: Vec<[Vid; 3]> = faces.iter().map(|f| face_key(*f)).collect();
+        self.faces.retain(|s| !keys.contains(&s.verts));
+    }
+
+    /// A texture added to the strip; its number.
+    pub fn add_texture(&mut self, file: &str) -> usize {
+        if let Some(i) = self.textures.iter().position(|t| t.file.eq_ignore_ascii_case(file)) {
+            return i;
+        }
+        self.textures.push(ShapeTex { file: file.to_string(), ..Default::default() });
+        self.textures.len() - 1
+    }
+
+    /// Texture `i` taken out of the strip: what wore it wears the main texture (or the look).
+    pub fn remove_texture(&mut self, i: usize) {
+        if i >= self.textures.len() {
+            return;
+        }
+        self.textures.remove(i);
+        let shift = |t: Option<usize>| match t {
+            Some(j) if j == i => None,
+            Some(j) if j > i => Some(j - 1),
+            t => t,
+        };
+        self.main = shift(self.main);
+        for f in &mut self.faces {
+            f.tex = shift(f.tex);
+        }
+    }
+
+    /// The faces' styles carried over a change of the vertices' numbers (`f`: a vertex's new
+    /// number, None if it went): a style of a face that lost a vertex goes.
+    fn renumber(&mut self, f: impl Fn(Vid) -> Option<Vid>) {
+        self.faces.retain_mut(|s| match (f(s.verts[0]), f(s.verts[1]), f(s.verts[2])) {
+            (Some(a), Some(b), Some(c)) => {
+                s.verts = face_key([a, b, c]);
+                true
+            }
+            _ => false,
+        });
     }
 
     /// Whether a point (seen from above) is inside the shape: in its outline and in none of
@@ -227,6 +375,10 @@ impl CustomShape {
             return None;
         }
         ring.insert(i + 1, p);
+        self.renumber(|v| match v {
+            Vid::Ring(q, j) if q == r && j > i => Some(Vid::Ring(q, j + 1)),
+            v => Some(v),
+        });
         Some(Vid::Ring(r, i + 1))
     }
 
@@ -253,36 +405,51 @@ impl CustomShape {
         Some(self.rings.len() - 1)
     }
 
+    /// Hole `r` (from 1 on) filled again: its vertices go.
+    pub fn remove_hole(&mut self, r: usize) {
+        if r == 0 || r >= self.rings.len() {
+            return;
+        }
+        self.rings.remove(r);
+        self.renumber(|v| match v {
+            Vid::Ring(q, _) if q == r => None,
+            Vid::Ring(q, j) if q > r => Some(Vid::Ring(q - 1, j)),
+            v => Some(v),
+        });
+    }
+
     /// The vertices taken away: a hole left with fewer than three goes, the outline keeps
     /// three at least. Whether any went.
     pub fn delete(&mut self, ids: &[Vid]) -> bool {
-        let mut ids = ids.to_vec();
-        ids.sort_unstable();
-        ids.dedup();
+        let gone: std::collections::BTreeSet<Vid> = ids.iter().copied().collect();
+        let outline = self.rings.first().map_or(0, Vec::len);
+        let outline_gone = gone.iter().filter(|v| matches!(v, Vid::Ring(0, i) if *i < outline)).count();
+        // (each vertex's new number, or None)
+        let mut map: std::collections::HashMap<Vid, Option<Vid>> = std::collections::HashMap::new();
+        let mut rings = Vec::with_capacity(self.rings.len());
+        for (r, ring) in self.rings.iter().enumerate() {
+            let keep = |i: usize| !gone.contains(&Vid::Ring(r, i)) || (r == 0 && outline - outline_gone < 3);
+            let kept: Vec<usize> = (0..ring.len()).filter(|i| keep(*i)).collect();
+            if r > 0 && kept.len() < 3 {
+                for i in 0..ring.len() {
+                    map.insert(Vid::Ring(r, i), None);
+                }
+                continue;
+            }
+            let nr = rings.len();
+            for i in 0..ring.len() {
+                map.insert(Vid::Ring(r, i), kept.iter().position(|k| *k == i).map(|j| Vid::Ring(nr, j)));
+            }
+            rings.push(kept.iter().map(|i| ring[*i]).collect::<Vec<Vec3>>());
+        }
+        let kept_inner: Vec<usize> = (0..self.inner.len()).filter(|i| !gone.contains(&Vid::Inner(*i))).collect();
+        for i in 0..self.inner.len() {
+            map.insert(Vid::Inner(i), kept_inner.iter().position(|k| *k == i).map(Vid::Inner));
+        }
         let before = self.vertex_count();
-        let outline_left = self.rings.first().map_or(0, |r| r.len()).saturating_sub(ids.iter().filter(|v| matches!(v, Vid::Ring(0, _))).count());
-        for v in ids.into_iter().rev() {
-            match v {
-                Vid::Ring(0, _) if outline_left < 3 => {}
-                Vid::Ring(r, i) => {
-                    if let Some(ring) = self.rings.get_mut(r).filter(|ring| i < ring.len()) {
-                        ring.remove(i);
-                    }
-                }
-                Vid::Inner(i) if i < self.inner.len() => {
-                    self.inner.remove(i);
-                }
-                Vid::Inner(_) => {}
-            }
-        }
-        let mut r = 1;
-        while r < self.rings.len() {
-            if self.rings[r].len() < 3 {
-                self.rings.remove(r);
-            } else {
-                r += 1;
-            }
-        }
+        self.inner = kept_inner.iter().map(|i| self.inner[*i]).collect();
+        self.rings = rings;
+        self.renumber(|v| map.get(&v).copied().flatten());
         self.vertex_count() != before
     }
 
@@ -296,7 +463,33 @@ impl CustomShape {
     /// Its triangles where they lie on the texture (texture coordinates), as the UV layout is
     /// drawn: the same coordinates its mesh has, cut finer or not.
     pub fn layout_triangles(&self) -> Vec<[Vec2; 3]> {
-        self.triangles().iter().map(|t| t.map(|v| self.uv.apply(CustomShape::raw_uv(self.vertex(v).unwrap_or_default())))).collect()
+        self.triangles()
+            .iter()
+            .map(|t| {
+                let uv = self.face_look(*t).1;
+                t.map(|v| uv.apply(CustomShape::raw_uv(self.vertex(v).unwrap_or_default())))
+            })
+            .collect()
+    }
+
+    /// The texture turned so that U runs along the outline's longest way (its main axis, seen
+    /// from above): the look's bands then lie across the shape, as along a road.
+    pub fn turn_along(&mut self) {
+        let pts: Vec<Vec2> = self.rings.first().map(|r| r.iter().map(|p| CustomShape::raw_uv(*p)).collect()).unwrap_or_default();
+        if pts.len() < 2 {
+            return;
+        }
+        let c = pts.iter().sum::<Vec2>() / pts.len() as f32;
+        let (mut sxx, mut syy, mut sxy) = (0.0f32, 0.0f32, 0.0f32);
+        for p in &pts {
+            let d = *p - c;
+            sxx += d.x * d.x;
+            syy += d.y * d.y;
+            sxy += d.x * d.y;
+        }
+        // (the main axis's angle in the texture's plain coordinates; U turned onto it)
+        let a = 0.5 * (2.0 * sxy).atan2(sxx - syy);
+        self.uv.rotate = -a.to_degrees();
     }
 
     pub fn raw_uvs(&self) -> Vec<Vec2> {
@@ -384,8 +577,8 @@ impl CustomShape {
         let cuts = if fit.is_some() { self.cuts(&tris) } else { 1 };
         let mut mesh = Mesh::default();
         let mut corners: Vec<u32> = Vec::new();
-        let mut faces: Vec<[usize; 3]> = Vec::new();
-        for t in &tris {
+        let mut faces: Vec<([usize; 3], usize)> = Vec::new();
+        for (ti, t) in tris.iter().enumerate() {
             let p = t.map(|id| self.vertex(id).unwrap_or_default());
             // (a triangle cut into `cuts`² as a grid of its two sides: row `a` of the grid holds
             // `cuts + 1 - a` points)
@@ -399,19 +592,21 @@ impl CustomShape {
             }
             for a in 0..cuts {
                 for b in 0..cuts - a {
-                    faces.push([at(a, b), at(a + 1, b), at(a, b + 1)]);
+                    faces.push(([at(a, b), at(a + 1, b), at(a, b + 1)], ti));
                     if a + b + 2 <= cuts {
-                        faces.push([at(a + 1, b), at(a + 1, b + 1), at(a, b + 1)]);
+                        faces.push(([at(a + 1, b), at(a + 1, b + 1), at(a, b + 1)], ti));
                     }
                 }
             }
         }
         // (the texture lies by where the points are seen from above, before they are laid on
         // what is under them: it does not swim as the shape is laid)
-        for f in &faces {
+        let looks: Vec<(u32, &UvMap)> = tris.iter().map(|t| self.face_look(*t)).collect();
+        for (f, ti) in &faces {
+            let (material, uv) = looks[*ti];
             let verts = f.map(|c| corners[c]).to_vec();
-            let uvs = verts.iter().map(|v| self.uv.apply(CustomShape::raw_uv(mesh.positions[*v as usize]))).collect();
-            mesh.add_face(verts, uvs, 0);
+            let uvs = verts.iter().map(|v| uv.apply(CustomShape::raw_uv(mesh.positions[*v as usize]))).collect();
+            mesh.add_face(verts, uvs, material);
         }
         // (the corners the triangles share made one, so that the points laid on what is under
         // them stay together)
@@ -441,8 +636,14 @@ impl CustomShape {
 
     /// The object's model: the shape's mesh and its one material.
     pub fn model(&self, fit: Option<&dyn Fn(Vec3) -> Vec3>) -> Model {
-        Model { parts: vec![Part::new(PART, self.mesh(fit))], materials: vec![self.material()] }
+        Model { parts: vec![Part::new(PART, self.mesh(fit))], materials: self.materials() }
     }
+}
+
+/// Whether `p` is in the triangle `a b c` (either way round, edges included).
+fn in_triangle(p: Vec2, a: Vec2, b: Vec2, c: Vec2) -> bool {
+    let (x, y, z) = ((b - a).perp_dot(p - a), (c - b).perp_dot(p - b), (a - c).perp_dot(p - c));
+    (x >= -1e-6 && y >= -1e-6 && z >= -1e-6) || (x <= 1e-6 && y <= 1e-6 && z <= 1e-6)
 }
 
 /// Whether `p` is inside the closed ring (even-odd, seen from above).
@@ -661,7 +862,9 @@ mod tests {
         let mut s = CustomShape::outline(square(Vec2::ZERO, 3.0));
         s.add_hole(square(Vec2::ZERO, 1.0));
         s.add_inner(Vec3::new(2.0, 2.0, 0.5));
-        s.texture = Some("cobbles.dds".into());
+        let t = s.add_texture("cobbles.dds");
+        s.main = Some(t);
+        s.textures[t].puddles = true;
         s.uv.rotate = 45.0;
         let text = serde_json::to_string(&s).unwrap();
         let back: CustomShape = serde_json::from_str(&text).unwrap();
@@ -670,7 +873,95 @@ mod tests {
         let old: CustomShape = serde_json::from_str(r#"{"rings":[[[0,0,0],[1,0,0],[0,1,0]]]}"#).unwrap();
         assert_eq!(old.fit, Fit::default());
         assert!(old.surface);
-        assert_eq!(old.material().texture.as_deref(), Some("uvgrid_512.png"));
+        assert_eq!(old.materials()[0].texture.as_deref(), Some(RAINBOW));
+    }
+
+    #[test]
+    fn a_face_wears_its_own_texture_and_mapping() {
+        let mut s = CustomShape::outline(square(Vec2::ZERO, 2.0));
+        let tris = s.triangles();
+        assert_eq!(tris.len(), 2);
+        let (a, b) = (tris[0], tris[1]);
+        let asphalt = s.add_texture("asphalt.dds");
+        let cobbles = s.add_texture("cobbles.dds");
+        assert_eq!(s.add_texture("ASPHALT.dds"), asphalt, "one texture once");
+        s.main = Some(asphalt);
+        let turned = UvMap { rotate: 90.0, ..Default::default() };
+        s.set_face_tex(&[b], Some(cobbles));
+        s.set_face_uv(&[b], &turned);
+        assert_eq!(s.face_look(a), (1, &UvMap::default()));
+        assert_eq!(s.face_look(b), (2, &turned));
+        // (the materials: the look first, then the textures in order)
+        let mats = s.materials();
+        assert_eq!(mats.iter().map(|m| m.texture.clone().unwrap()).collect::<Vec<_>>(), vec![RAINBOW.to_string(), "asphalt.dds".into(), "cobbles.dds".into()]);
+        let m = s.mesh(None);
+        let mut used: Vec<u32> = m.faces.iter().map(|f| f.material).collect();
+        used.sort_unstable();
+        assert_eq!(used, vec![1, 2]);
+        // (a face given back to the shape wears its main texture again)
+        s.clear_faces(&[b]);
+        assert_eq!(s.face_look(b).0, 1);
+        // (with no texture at all, the look)
+        s.main = None;
+        assert_eq!(s.face_look(b).0, 0);
+    }
+
+    #[test]
+    fn a_faces_style_follows_its_vertices_as_they_are_put_in_and_taken_away() {
+        let mut s = CustomShape::outline(square(Vec2::ZERO, 2.0));
+        s.add_hole(square(Vec2::new(0.0, 0.0), 0.5));
+        let t = s.add_texture("grass.png");
+        // (a face of the outline's corner 2 (2, 2))
+        let corner = s.triangles().into_iter().find(|f| f.contains(&Vid::Ring(0, 2))).unwrap();
+        s.set_face_tex(&[corner], Some(t));
+        let centre = |s: &CustomShape, f: [Vid; 3]| f.iter().map(|v| s.vertex(*v).unwrap()).sum::<Vec3>() / 3.0;
+        let at = centre(&s, corner);
+        // (a vertex put in before it on the outline: its numbers move up, it keeps its texture)
+        s.insert_on_edge(0, 0, Vec3::new(0.0, -2.0, 0.0));
+        assert!(s.faces[0].verts.contains(&Vid::Ring(0, 3)));
+        let now = s.triangles().into_iter().find(|f| (centre(&s, *f) - at).length() < 1e-4).expect("the same face");
+        assert_eq!(s.face_look(now).0, t as u32 + 1);
+        // (the hole it touched filled: it goes with the hole's vertices)
+        assert!(now.iter().any(|v| matches!(v, Vid::Ring(1, _))));
+        s.remove_hole(1);
+        assert!(s.faces.is_empty());
+        // (a vertex of a face taken away: its style goes; the others' numbers move down)
+        let tris = s.triangles();
+        s.set_face_tex(&[tris[0]], Some(t));
+        s.set_face_tex(&[tris[1]], Some(t));
+        assert!(s.delete(&[tris[0][0]]));
+        assert!(s.faces.iter().all(|f| f.verts.iter().all(|v| s.vertex(*v).is_some())), "{:?}", s.faces);
+    }
+
+    #[test]
+    fn a_texture_taken_out_of_the_strip_hands_its_faces_to_the_main_one() {
+        let mut s = CustomShape::outline(square(Vec2::ZERO, 2.0));
+        let tris = s.triangles();
+        let (a, b, c) = (s.add_texture("a.png"), s.add_texture("b.png"), s.add_texture("c.png"));
+        s.main = Some(c);
+        s.set_face_tex(&[tris[0]], Some(b));
+        s.set_face_tex(&[tris[1]], Some(a));
+        s.remove_texture(b);
+        assert_eq!(s.main, Some(1), "c moved down");
+        assert_eq!(s.face_look(tris[0]).0, 2, "b's face wears the main one");
+        assert_eq!(s.face_look(tris[1]).0, 1, "a kept");
+    }
+
+    #[test]
+    fn a_new_shapes_bands_lie_across_its_length() {
+        // (long and thin, running north-east, north, east and south-east)
+        for deg in [45.0f32, 90.0, 0.0, -30.0, 120.0] {
+            let d = Vec2::new(deg.to_radians().cos(), deg.to_radians().sin());
+            let n = Vec2::new(-d.y, d.x);
+            let pts: Vec<Vec3> = [(-10.0, -1.0), (10.0, -1.0), (10.0, 1.0), (-10.0, 1.0)].iter().map(|(a, b)| (d * *a + n * *b).extend(0.0)).collect();
+            let mut s = CustomShape::outline(pts);
+            s.turn_along();
+            // (U changes along the length, not across it)
+            let uv = |p: Vec2| s.uv.apply(CustomShape::raw_uv(p.extend(0.0)));
+            let along = (uv(d * 10.0) - uv(-d * 10.0)).x.abs();
+            let across = (uv(n) - uv(-n)).x.abs();
+            assert!(along > 9.9 && across < 1e-3, "{deg}: {along} {across} (turned {})", s.uv.rotate);
+        }
     }
 
     #[test]

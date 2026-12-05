@@ -712,7 +712,7 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
             // what can be done to any other
             egui::Frame::new().inner_margin(Margin::same(8)).show(ui, |ui| {
                 if ed.shape.as_ref().is_some_and(|s| s.inst == Sel::Object(k, id)) {
-                    crate::ui_shape::object_panel(ui, ed, actions);
+                    crate::ui_shape::object_panel(ui, ed, &mut st.mesh_pics, actions);
                 } else if ed.mesh.as_ref().map(|m| m.inst == Sel::Object(k, id)).unwrap_or(false) {
                     crate::ui_mesh::object_panel(ui, ed, &mut st.bake, actions);
                 } else {

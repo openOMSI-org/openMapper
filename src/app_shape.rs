@@ -48,7 +48,9 @@ impl App {
             self.drop_shape();
             if let Some((rel, inst, src)) = want {
                 let tex = editable::folder_of(&roots, &rel).0.join("texture");
-                self.ed.shape = Some(Session::of(src, &rel, inst, tex));
+                let mut s = Session::of(src, &rel, inst, tex);
+                s.presets = load_presets(&roots);
+                self.ed.shape = Some(s);
             }
         }
         let view = self.ed.gizmo_view();
@@ -192,7 +194,21 @@ impl App {
                 ShapeAction::ToggleEdit => {
                     self.shape_toggle();
                 }
-                ShapeAction::PickTexture => self.shape_texture()?,
+                ShapeAction::FromEdges => self.shape_from_edges()?,
+                ShapeAction::AddTexture => self.add_texture(false)?,
+                ShapeAction::MainTexture => self.add_texture(true)?,
+                ShapeAction::Season(folder) => self.season_texture(folder)?,
+                ShapeAction::ExportO3d => self.export_o3d()?,
+                ShapeAction::SavePreset(name) => {
+                    let Some(roots) = self.roots.clone() else { return Ok(()) };
+                    if let Some(s) = self.ed.shape.as_mut() {
+                        let uv = s.uv_target();
+                        s.presets.retain(|(n, _)| !n.eq_ignore_ascii_case(&name));
+                        s.presets.push((name, uv));
+                        s.presets.sort_by_key(|p| p.0.to_lowercase());
+                        save_presets(&roots, &s.presets)?;
+                    }
+                }
                 ShapeAction::ExportLayout => self.export_layout()?,
                 ShapeAction::ExportGrid => self.export_grid()?,
                 ShapeAction::MakePlain => {
@@ -272,11 +288,10 @@ impl App {
             log::warn!("shape check: {e}");
             return;
         }
-        if let (Ok(tex), Some(roots), Some(s)) = (std::env::var("OPENMAPPER_SHAPE_TEX"), self.roots.clone(), self.ed.shape.as_mut()) {
-            let (_, stem) = editable::folder_of(&roots, &s.rel);
-            if let Ok(name) = super::bring_picture(std::path::Path::new(&tex), &s.tex_dir, &format!("{stem}_texture")) {
-                s.apply(|sh, _| sh.texture = Some(name));
-            }
+        if let Ok(tex) = std::env::var("OPENMAPPER_SHAPE_TEX")
+            && let Err(e) = self.bring_texture(std::path::Path::new(&tex), true)
+        {
+            log::warn!("shape check: {e}");
         }
         if std::env::var_os("OPENMAPPER_SHAPE_DONE").is_some() {
             self.shape_toggle();
@@ -291,12 +306,15 @@ impl App {
 
     /// A new shape with its object's origin at `at`, put on the map, selected and its vertices
     /// being edited.
-    fn new_shape_at(&mut self, at: DVec3, shape: CustomShape) -> anyhow::Result<()> {
+    fn new_shape_at(&mut self, at: DVec3, mut shape: CustomShape) -> anyhow::Result<()> {
+        shape.turn_along();
         let Some(roots) = self.roots.clone() else { return Ok(()) };
         let src = Source { name: tr("Custom shape", "Произвольная форма").to_string(), model: shape.model(None), abs_height: true, shape: Some(shape), ..Default::default() };
         let rel = editable::new_rel(&roots, &self.map_folder(), "Shape");
         let tex = editable::folder_of(&roots, &rel).0.join("texture");
-        crate::shape_edit::write_uv_grid(&tex, 512)?;
+        if let Some(sh) = &src.shape {
+            crate::shape_edit::write_look(&tex, sh)?;
+        }
         let Some(sel) = self.add_map_object_abs_pending(&roots, &rel, &src, at)? else {
             anyhow::bail!("{}", tr("The shape lies outside the map", "Форма вне карты"));
         };
@@ -348,24 +366,152 @@ impl App {
         Ok(())
     }
 
-    /// A picture chosen from a file laid on the selected shape.
-    fn shape_texture(&mut self) -> anyhow::Result<()> {
-        let Some(roots) = self.roots.clone() else { return Ok(()) };
+    /// A picture chosen from a file added to the selected shape's textures: given to the
+    /// picked faces, or with `main` (or no face picked and no main texture yet) worn by the
+    /// whole shape.
+    fn add_texture(&mut self, main: bool) -> anyhow::Result<()> {
         if self.ed.shape.is_none() {
             return Ok(());
         }
-        let Some(file) = rfd::FileDialog::new().set_title(tr("Choose a picture or a texture", "Выберите картинку или текстуру")).add_filter(tr("Pictures", "Картинки"), &["png", "jpg", "jpeg", "bmp", "tga", "dds", "tif", "tiff", "webp"]).pick_file() else { return Ok(()) };
-        let img = crate::models::picture(None, Some(&file)).ok_or_else(|| anyhow::anyhow!("{}: {}", tr("cannot read the picture", "картинка не читается"), file.display()))?;
+        let Some(file) = pick_picture(tr("Choose a picture or a texture", "Выберите картинку или текстуру")) else { return Ok(()) };
+        self.bring_texture(&file, main)
+    }
+
+    fn bring_texture(&mut self, file: &std::path::Path, main: bool) -> anyhow::Result<()> {
+        let Some(roots) = self.roots.clone() else { return Ok(()) };
+        let img = crate::models::picture(None, Some(file)).ok_or_else(|| anyhow::anyhow!("{}: {}", tr("cannot read the picture", "картинка не читается"), file.display()))?;
         let Some(s) = self.ed.shape.as_mut() else { return Ok(()) };
         let (_, stem) = editable::folder_of(&roots, &s.rel);
-        let name = super::bring_picture(&file, &s.tex_dir, &format!("{stem}_texture"))?;
+        let own = crate::omsi_name::ascii_stem(&file.file_stem().map(|f| f.to_string_lossy().to_string()).unwrap_or_default());
+        let name = super::bring_picture(file, &s.tex_dir, &format!("{stem}_{own}"))?;
         let alpha = crate::models::alpha_of(&img);
+        let faces = s.picked_faces();
         s.apply(|sh, _| {
-            sh.texture = Some(name);
-            sh.alpha = alpha;
+            let i = sh.add_texture(&name);
+            sh.textures[i].alpha = alpha;
+            if main || (faces.is_empty() && sh.main.is_none()) {
+                sh.main = Some(i);
+            } else if !faces.is_empty() {
+                sh.set_face_tex(&faces, Some(i));
+            }
         });
         Ok(())
     }
+
+    /// A picture chosen for a season (`Winter`, `WinterSnow`, `WinterSnowfall`) of the texture
+    /// the panel shows: OMSI 2 takes it from that folder beside the texture, by the same name.
+    fn season_texture(&mut self, folder: &'static str) -> anyhow::Result<()> {
+        let Some(s) = self.ed.shape.as_ref() else { return Ok(()) };
+        let Some(t) = s.tex_target().and_then(|i| s.shape().textures.get(i)) else {
+            anyhow::bail!("{}", tr("Choose the main texture first: a season's picture stands in for it", "Сначала выберите основную текстуру: картинка сезона заменяет её"));
+        };
+        let to = s.tex_dir.join(folder).join(&t.file);
+        let Some(file) = pick_picture(tr("Choose the season's picture", "Выберите картинку сезона")) else { return Ok(()) };
+        let img = crate::models::picture(None, Some(&file)).ok_or_else(|| anyhow::anyhow!("{}: {}", tr("cannot read the picture", "картинка не читается"), file.display()))?;
+        std::fs::create_dir_all(to.parent().unwrap_or(std::path::Path::new(".")))?;
+        super::mesh::save_picture(&img, &to)?;
+        let rel = s.rel.clone();
+        self.forget_object(&rel);
+        self.ed.toast(tr("Season's picture set", "Картинка сезона задана"));
+        Ok(())
+    }
+
+    /// A shape between the picked roads and splines: one road, its drawn width along it; two
+    /// lines (kerbs, road edges), the space between them; splines joining end to end round an
+    /// outline, what they close.
+    fn shape_from_edges(&mut self) -> anyhow::Result<()> {
+        let (Some(doc), Some(assets)) = (self.ed.doc.as_ref(), self.assets.as_mut()) else { return Ok(()) };
+        let mut lines: Vec<Vec<DVec3>> = Vec::new();
+        let mut road: Option<Vec<DVec3>> = None;
+        for sel in self.ed.selection() {
+            let Sel::Spline(k, id) = sel else { continue };
+            let Some(sp) = doc.spline(k, id) else { continue };
+            let c = omsi_geometry::SplineCurve::from_map(sp, crate::doc::tile_origin(k));
+            let n = (c.length / 2.0).ceil().clamp(1.0, 400.0) as usize;
+            let at = |x: f64| -> Vec<DVec3> { (0..=n).map(|i| omsi_geometry::skewed_point(&c, c.length * i as f64 / n as f64, x, 0.0).0).collect() };
+            lines.push(at(0.0));
+            if let Some(m) = assets.spline(&sp.file) {
+                let (x0, x1, _, _) = m.surface_span();
+                let (x0, x1) = if sp.mirror { (-(x1 as f64), -(x0 as f64)) } else { (x0 as f64, x1 as f64) };
+                if (x1 - x0).abs() > 0.1 {
+                    let mut out = at(x0);
+                    out.extend(at(x1).into_iter().rev());
+                    road = Some(out);
+                }
+            }
+        }
+        let pts = match lines.len() {
+            0 => anyhow::bail!("{}", tr("Pick a road, two lines (kerbs, road edges) or the splines round an outline first", "Сначала выделите дорогу, две линии (бордюры, края дороги) или сплайны вокруг контура")),
+            1 => road.ok_or_else(|| anyhow::anyhow!("{}", tr("That spline has no width to make a shape of", "У этого сплайна нет ширины, чтобы сделать форму")))?,
+            _ => match crate::makers::outline(lines.clone(), 1.5) {
+                Some(p) => p,
+                None if lines.len() == 2 => {
+                    // (the space between two lines: along the one, back along the other)
+                    let (a, b) = (&lines[0], &lines[1]);
+                    let ends = |p: &[DVec3]| (p[0].truncate(), p[p.len() - 1].truncate());
+                    let ((a0, a1), (b0, b1)) = (ends(a), ends(b));
+                    let mut out = a.clone();
+                    if (a1 - b1).length() + (a0 - b0).length() <= (a1 - b0).length() + (a0 - b1).length() {
+                        out.extend(b.iter().rev());
+                    } else {
+                        out.extend(b.iter());
+                    }
+                    out
+                }
+                None => anyhow::bail!("{}", tr("The picked splines do not make one outline: they have to join end to end (or pick two lines)", "Выделенные сплайны не образуют один контур: они должны смыкаться концами (или выделите две линии)")),
+            },
+        };
+        self.new_shape(&pts)
+    }
+
+    /// The selected shape's mesh as an `.o3d` (OMSI's own model format), its textures beside it.
+    fn export_o3d(&mut self) -> anyhow::Result<()> {
+        let Some(s) = self.ed.shape.as_ref() else { return Ok(()) };
+        let stem = std::path::Path::new(&s.rel.replace('\\', "/")).file_stem().map(|f| f.to_string_lossy().to_string()).unwrap_or_else(|| "Shape".into());
+        let Some(path) = rfd::FileDialog::new().set_title(tr("Export to o3d", "Экспорт в o3d")).set_file_name(format!("{stem}.o3d")).add_filter("O3D", &["o3d"]).save_file() else { return Ok(()) };
+        let path = path.with_extension("o3d");
+        let model = &s.src.model;
+        let Some(part) = model.parts.first() else { return Ok(()) };
+        let (bytes, used) = openmapper_mesh::export::to_o3d(&part.mesh, &model.materials);
+        std::fs::write(&path, bytes)?;
+        // (the pictures it names, beside it)
+        if let Some(dir) = path.parent() {
+            for m in used.iter().filter_map(|i| model.materials.get(*i as usize)) {
+                if let Some(t) = &m.texture {
+                    let from = s.tex_dir.join(t);
+                    if from.is_file() && !dir.join(t).exists() {
+                        std::fs::copy(&from, dir.join(t))?;
+                    }
+                }
+            }
+        }
+        self.ed.toast(tr("Exported to o3d", "Экспортировано в o3d"));
+        Ok(())
+    }
+}
+
+/// A picture chosen from a file.
+fn pick_picture(title: &str) -> Option<std::path::PathBuf> {
+    rfd::FileDialog::new().set_title(title).add_filter(tr("Pictures", "Картинки"), &["png", "jpg", "jpeg", "bmp", "tga", "dds", "tif", "tiff", "webp"]).pick_file()
+}
+
+/// Where the texture mapping presets are kept (for every map).
+fn presets_file(roots: &crate::install::Roots) -> std::path::PathBuf {
+    roots.content.join("openMapper").join("shape_uv_presets.json")
+}
+
+/// The texture mapping presets, by name.
+pub(crate) fn load_presets(roots: &crate::install::Roots) -> Vec<(String, crate::shape::UvMap)> {
+    std::fs::read_to_string(presets_file(roots)).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_default()
+}
+
+fn save_presets(roots: &crate::install::Roots, presets: &[(String, crate::shape::UvMap)]) -> anyhow::Result<()> {
+    let path = presets_file(roots);
+    if let Some(d) = path.parent() {
+        std::fs::create_dir_all(d)?;
+    }
+    std::fs::write(path, serde_json::to_string_pretty(presets)?)?;
+    Ok(())
 }
 
 /// The shape's mesh made again: with Fit To Mesh on, laid on what is under it (gathered again
@@ -467,7 +613,7 @@ mod tests {
         assert_eq!(std::fs::read_to_string(dir.join("layout.svg")).unwrap().matches("<polygon").count(), tris.len());
         // (painted over and chosen back as the shape's texture: nothing of the mapping moves)
         std::fs::copy(&png, dir.join("x_texture.png")).unwrap();
-        s.apply(|sh, _| sh.texture = Some("x_texture.png".into()));
+        s.apply(|sh, _| sh.main = Some(sh.add_texture("x_texture.png")));
         s.build(None);
         assert_eq!(uvs(&s), before);
         assert_eq!(s.shape().layout_triangles(), tris);
