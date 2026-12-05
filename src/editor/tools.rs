@@ -96,6 +96,10 @@ impl Editor {
 
     /// Build the road drawn so far (Enter).
     pub fn confirm_road(&mut self, assets: &mut Assets, lib: &Library) {
+        if self.shape_drawing() {
+            self.finish_shape_draw();
+            return;
+        }
         if self.tool == Tool::Objects && self.poly_draw {
             self.finish_polygon();
             return;

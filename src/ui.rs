@@ -59,6 +59,7 @@ pub enum Action {
     JunctionAtEnd(crate::doc::TileKey, i64, bool, String),
     /// Something done to openMapper's own objects (edit mode, join, booleans, export...).
     Mesh(crate::ui_mesh::MeshAction),
+    Shape(crate::ui_shape::ShapeAction),
     Play,
     /// A test drive from the start point nearest the view (false), or the view itself seen
     /// in openOMSI with a free camera (true).

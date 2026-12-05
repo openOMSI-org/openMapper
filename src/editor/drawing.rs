@@ -552,6 +552,7 @@ impl Editor {
             }
             x.hover = None;
         }
+        self.shape_extras(&mut x);
         self.gizmo_extras(&mut x);
         // the grid things snap to, round the cursor (fading out), while snapping is on
         if let (true, Some(c)) = (self.snap_grid, self.cursor) {

@@ -26,6 +26,8 @@ use crate::ui::{self, Action, UiState};
 
 #[path = "app_mesh.rs"]
 pub(crate) mod mesh;
+#[path = "app_shape.rs"]
+mod shape;
 pub use mesh::bring_picture;
 
 struct Gfx {
@@ -676,6 +678,20 @@ impl ApplicationHandler for App {
                                     if let (Some((o, d)), Some(assets)) = (self.view_ray(), self.assets.as_mut()) {
                                         self.ed.hover_ray(assets, &self.lib, o, d);
                                     }
+                                }
+                            } else if self.ed.shape_editing() || self.ed.shape_drawing() {
+                                // (a custom shape's vertices: a press on a vertex, an edge or a
+                                // handle, a Ctrl+click putting a vertex in, or a vertex of an
+                                // outline being clicked out, is the editor's; else a box)
+                                let picks = on_gizmo || self.keys.ctrl || self.ed.shape_drawing() || self.ed.shape.as_ref().is_some_and(|s| s.hover.is_some());
+                                if picks {
+                                    self.mouse.left = true;
+                                    self.mouse.press = self.mouse.pos;
+                                    if let Some(assets) = self.assets.as_mut() {
+                                        self.ed.left_press(assets, &self.lib, self.keys.shift);
+                                    }
+                                } else {
+                                    self.ed.select_box = Some([self.mouse.pos, self.mouse.pos]);
                                 }
                             } else if self.ed.mesh.as_ref().map(|m| m.editing).unwrap_or(false) {
                                 // (the edit mode: a press picks or takes a handle; on nothing it

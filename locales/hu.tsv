@@ -3870,3 +3870,77 @@ Writing the textures	Textúrák kiírása
 Writing the meshes	Hálók kiírása
 Imported:	Importálva:
 front	eleje
+Could not write the shape	Az alakzat nem írható ki
+Now a plain mesh: Tab edits it	Most egyszerű háló: a Tab szerkeszti
+Custom shape	Egyéni alakzat
+Edit custom shape	Alakzat szerkesztése
+New custom shape	Új egyéni alakzat
+Back to moving the whole shape	Vissza a teljes alakzat mozgatásához
+Undo the last change of the shape	Az alakzat utolsó változásának visszavonása
+Redo the change of the shape	Az alakzat változásának újra végrehajtása
+The name the object has in the catalogue	Az objektum neve a katalógusban
+Turn into a plain mesh	Átalakítás egyszerű hálóvá
+UV check (stripes)	UV-ellenőrzés (csíkok)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Válassz képet vagy textúrát az alakzatra (az objektum mellé másolódik)
+No texture: red, green and blue stripes that show how a texture would run	Textúra nélkül: piros, zöld és kék csíkok mutatják, hogyan futna a textúra
+Scale U, V (m)	U, V méretezés (m)
+Metres one repeat of the texture covers along U	Hány métert fed le a textúra egy ismétlése az U mentén
+Scale U and V together, keeping their ratio	U és V együttes méretezése, az arányuk megtartásával
+Metres one repeat of the texture covers along V	Hány métert fed le a textúra egy ismétlése a V mentén
+Offset U, V	U, V eltolás
+Moves the texture along U (1 is one repeat)	A textúrát az U mentén tolja el (1 egy ismétlés)
+Moves the texture along V (1 is one repeat)	A textúrát a V mentén tolja el (1 egy ismétlés)
+Turns the texture on the shape	A textúrát forgatja az alakzaton
+Turn the texture 90° to the left	A textúra forgatása 90°-kal balra
+Turn the texture 90° to the right	A textúra forgatása 90°-kal jobbra
+Mirror the texture along U	A textúra tükrözése az U mentén
+Mirror the texture along V	A textúra tükrözése a V mentén
+Fit once	Illesztés egyszer
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	A textúra méretezése és eltolása úgy, hogy pontosan egyszer fedje le az alakzatot (a forgatás és a tükrözés megmarad)
+The texture back to 2 m a repeat, unturned and unmirrored	A textúra vissza 2 m-re ismétlésenként, forgatás és tükrözés nélkül
+Part of the road	Az út része
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Felület, mint egy csomópont lapja ([surface]): a buszok gurulnak rajta, és az alatta lévő út fölé rajzolódik, ahelyett hogy vele együtt villódzna. Kapcsold ki álló alakzatnál (fal, tábla)
+Two-sided	Kétoldalú
+Seen from below as well (OMSI draws only the front of a face)	Alulról is látszik (az OMSI csak a lap elejét rajzolja ki)
+Fit To Mesh	Hálóra illesztés
+Above it (m)	Fölötte (m)
+How far above the surface it lies, so the two do not flicker through each other	Milyen magasan fekszik a felület fölött, hogy a kettő ne villódzzon át egymáson
+Detail (m)	Részletesség (m)
+Lay it now	Ráfektetés most
+Lay the shape on what is under it again (after the road under it has changed)	Az alakzat újbóli ráfektetése arra, ami alatta van (miután az alatta lévő út megváltozott)
+Done (Tab)	Kész (Tab)
+Undo (Ctrl+Z)	Visszavonás (Ctrl+Z)
+Redo (Ctrl+Y)	Újra (Ctrl+Y)
+Insert after	Beszúrás utána
+Height; with Fit To Mesh on it is laid on the surface again	Magasság; bekapcsolt Hálóra illesztésnél újra a felületre fekszik
+The outline keeps three vertices at least	A körvonal legalább három csúcsot megtart
+The shape lies outside the map	Az alakzat a térképen kívül esik
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Egyéni alakzat kész: húzd a csúcsait, a Ctrl+kattintás újat ad hozzá, Tab, ha végeztél
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Kattints a csúcsokra a talajon vagy az úton; az első újra vagy az Enter lezárja a körvonalat, a jobb kattintás vagy az Esc visszaveszi az utolsót
+A shape needs three vertices	Egy alakzathoz három csúcs kell
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Kattints a csúcsaira a talajon vagy az úton, mint egy tó partján; az első újra vagy az Enter lezárja. Ezután a csúcsai mozgathatók, hozzáadhatók és törölhetők, a textúrája pedig forgatható, méretezhető, eltolható és tükrözhető. Hálóra illesztéssel húzás közben ráfekszik az alatta lévő utakra és talajra, a kanyarokkal és dőlésekkel együtt
+Done with the vertices (Tab)	Kész a csúcsokkal (Tab)
+Edit the vertices (Tab)	Csúcsok szerkesztése (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Az alakzat csúcsainak mozgatása, hozzáadása és törlése a nézetben, lyukak vágása bele
+holes	lyuk
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Az alakzat csúcsainak elengedése: az objektum megtartja a hálóját úgy, ahogy most van, és bármely másként szerkeszthető (Tab, módosítók, UV). Ezután alakzatként már nem szerkeszthető
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Bekapcsolva az alakzat arra fekszik, ami alatta van: utakra és splinekre (azok magasságára, lejtésére és dőlésére), objektumokra, különben a talajra. Újra ráfekszik, amikor őt vagy a csúcsait húzod
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Milyen finoman van felvágva, hogy kövesse a csúcsai közti ívelt vagy dőlt felületet: a kisebb pontosabb, de több háromszög
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Kattintás egy csúcsra kijelöli, a húzás mozgatja; a Shift+kattintás hozzáad, a dupla kattintás az egész körvonalat vagy lyukat jelöli ki, kattintás egy élre mindkét végét, húzás a talajon kerettel jelöl ki. Ctrl+kattintás egy élen oda csúcsot szúr be, az alakzaton belül domborzati csúcsot, azon kívül körvonalcsúcsot. Delete: törlés, Tab vagy Esc: kész
+Leave the vertex mode	Kilépés a csúcsmódból
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Csúcs a körvonal vagy egy lyuk minden kijelölt csúcsa után, félúton a következőig (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	A kijelölt csúcsok törlése; a körvonal hármat megtart, az a lyuk, amelynek ennél kevesebb marad, eltűnik (Delete)
+Pick every vertex, or none if all are picked (A)	Minden csúcs kijelölése, vagy egyiké sem, ha mind ki van jelölve (A)
+Outline and holes	Körvonal és lyukak
+Outline	Körvonal
+Hole	Lyuk
+Pick its vertices	Csúcsainak kijelölése
+Fill the hole again	A lyuk újbóli kitöltése
+Relief vertices inside	Domborzati csúcsok belül
+Pick the vertices inside the shape	Az alakzaton belüli csúcsok kijelölése
+Cut a hole…	Lyuk vágása…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Kattints a lyuk csúcsaira az alakzaton belül; az első újra vagy az Enter lezárja
+No vertex picked	Nincs kijelölt csúcs
+Vertex (world, m)	Csúcs (világ, m)
+Middle of the picked vertices (world, m)	A kijelölt csúcsok közepe (világ, m)
+Type a place to move the picked vertices there	Írj be egy helyet, ahová a kijelölt csúcsok kerüljenek

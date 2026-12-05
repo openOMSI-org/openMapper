@@ -3868,3 +3868,77 @@ Writing the textures	Запис текстур
 Writing the meshes	Запис мешів
 Imported:	Імпортовано:
 front	перед
+Could not write the shape	Не вдалося записати форму
+Now a plain mesh: Tab edits it	Тепер звичайний меш: Tab — редагування
+Custom shape	Довільна форма
+Edit custom shape	Редагування форми
+New custom shape	Нова довільна форма
+Back to moving the whole shape	Повернутися до переміщення всієї форми
+Undo the last change of the shape	Скасувати останню зміну форми
+Redo the change of the shape	Повторити зміну форми
+The name the object has in the catalogue	Ім'я об'єкта в каталозі
+Turn into a plain mesh	Перетворити на звичайний меш
+UV check (stripes)	Перевірка UV (смуги)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Виберіть зображення або текстуру для форми (вона копіюється до об'єкта)
+No texture: red, green and blue stripes that show how a texture would run	Без текстури: червоні, зелені й сині смуги показують, як ляже текстура
+Scale U, V (m)	Масштаб U, V (м)
+Metres one repeat of the texture covers along U	Скільки метрів займає один повтор текстури по U
+Scale U and V together, keeping their ratio	Масштабувати U і V разом, зберігаючи співвідношення
+Metres one repeat of the texture covers along V	Скільки метрів займає один повтор текстури по V
+Offset U, V	Зсув U, V
+Moves the texture along U (1 is one repeat)	Зсуває текстуру по U (1 — один повтор)
+Moves the texture along V (1 is one repeat)	Зсуває текстуру по V (1 — один повтор)
+Turns the texture on the shape	Повертає текстуру на формі
+Turn the texture 90° to the left	Повернути текстуру на 90° ліворуч
+Turn the texture 90° to the right	Повернути текстуру на 90° праворуч
+Mirror the texture along U	Віддзеркалити текстуру по U
+Mirror the texture along V	Віддзеркалити текстуру по V
+Fit once	Вписати один раз
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Масштабувати й зсунути текстуру так, щоб вона вкрила форму рівно один раз (поворот і віддзеркалення зберігаються)
+The texture back to 2 m a repeat, unturned and unmirrored	Текстура знову 2 м на повтор, без повороту й віддзеркалення
+Part of the road	Частина дороги
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Поверхня, як плита перехрестя ([surface]): автобуси їдуть по ній, і вона малюється поверх дороги, а не мерехтить разом з нею. Вимкніть для форми, що стоїть (стіна, знак)
+Two-sided	Двостороння
+Seen from below as well (OMSI draws only the front of a face)	Видно й знизу (OMSI малює лише лицьовий бік грані)
+Fit To Mesh	Прилягання до меша
+Above it (m)	Над нею (м)
+How far above the surface it lies, so the two do not flicker through each other	Наскільки вище за поверхню вона лежить, щоб вони не мерехтіли одна крізь одну
+Detail (m)	Деталізація (м)
+Lay it now	Покласти зараз
+Lay the shape on what is under it again (after the road under it has changed)	Знову покласти форму на те, що під нею (після зміни дороги під нею)
+Done (Tab)	Готово (Tab)
+Undo (Ctrl+Z)	Скасувати (Ctrl+Z)
+Redo (Ctrl+Y)	Повторити (Ctrl+Y)
+Insert after	Вставити після
+Height; with Fit To Mesh on it is laid on the surface again	Висота; з увімкненим «Приляганням до меша» вона знову кладеться на поверхню
+The outline keeps three vertices at least	У контуру лишається щонайменше три вершини
+The shape lies outside the map	Форма поза картою
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Довільну форму створено: тягніть вершини, Ctrl+клац додає вершину, Tab — готово
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Клацайте по вершинах на землі або дорозі; знову перша або Enter замикає контур, правий клац або Esc прибирає останню
+A shape needs three vertices	Для форми потрібні три вершини
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Клацайте по її вершинах на землі або дорозі, як по берегу озера; знову перша або Enter замикає контур. Потім вершини можна рухати, додавати й видаляти, а текстуру повертати, масштабувати, зсувати й віддзеркалювати. З «Приляганням до меша» вона лягає на дороги й землю під собою, коли ви її тягнете, з вигинами й віражами
+Done with the vertices (Tab)	Закінчити з вершинами (Tab)
+Edit the vertices (Tab)	Редагувати вершини (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Рухати, додавати й видаляти вершини форми у вікні виду, вирізати в ній отвори
+holes	отворів
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Відпустити вершини форми: об'єкт збереже меш таким, як зараз, і редагуватиметься як будь-який інший (Tab, модифікатори, UV). Як форму його потім уже не відредагувати
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Поки ввімкнено, форма лежить на тому, що під нею: дорогах і сплайнах (їхній висоті, ухилі й віражі), об'єктах, інакше на землі. Вона кладеться знову, коли ви тягнете її або її вершини
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Наскільки дрібно вона ріжеться, щоб іти за вигнутою або нахиленою поверхнею між вершинами: менше — точніше, але більше трикутників
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Клац по вершині вибирає її, перетягування рухає; Shift+клац додає, подвійний клац вибирає весь контур або отвір, клац по ребру — обидва його кінці, перетягування по землі — рамкою. Ctrl+клац по ребру вставляє туди вершину, усередині форми — вершину рельєфу, ззовні — вершину контуру. Delete видаляє, Tab або Esc — готово
+Leave the vertex mode	Вийти з режиму вершин
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Вершина після кожної вибраної вершини контуру або отвору, на півдорозі до наступної (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Видалити вибрані вершини; у контуру лишаються три, отвір, де їх менше, видаляється (Delete)
+Pick every vertex, or none if all are picked (A)	Вибрати всі вершини або жодної, якщо вибрано всі (A)
+Outline and holes	Контур і отвори
+Outline	Контур
+Hole	Отвір
+Pick its vertices	Вибрати його вершини
+Fill the hole again	Знову заповнити отвір
+Relief vertices inside	Вершини рельєфу всередині
+Pick the vertices inside the shape	Вибрати вершини всередині форми
+Cut a hole…	Вирізати отвір…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Клацайте по вершинах отвору всередині форми; знову перша або Enter замикає його
+No vertex picked	Вершин не вибрано
+Vertex (world, m)	Вершина (світ, м)
+Middle of the picked vertices (world, m)	Середина вибраних вершин (світ, м)
+Type a place to move the picked vertices there	Введіть координату, щоб перемістити туди вибрані вершини

@@ -3870,3 +3870,77 @@ Writing the textures	Menulis tekstur
 Writing the meshes	Menulis mesh
 Imported:	Diimport:
 front	depan
+Could not write the shape	Tidak dapat menulis bentuk
+Now a plain mesh: Tab edits it	Kini mesh biasa: Tab untuk mengeditnya
+Custom shape	Bentuk tersuai
+Edit custom shape	Edit bentuk tersuai
+New custom shape	Bentuk tersuai baharu
+Back to moving the whole shape	Kembali menggerakkan seluruh bentuk
+Undo the last change of the shape	Buat asal perubahan terakhir bentuk
+Redo the change of the shape	Buat semula perubahan bentuk
+The name the object has in the catalogue	Nama objek dalam katalog
+Turn into a plain mesh	Jadikan mesh biasa
+UV check (stripes)	Semakan UV (belang)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Pilih gambar atau tekstur untuk dibentang pada bentuk (ia disalin ke sebelah objek)
+No texture: red, green and blue stripes that show how a texture would run	Tiada tekstur: belang merah, hijau dan biru yang menunjukkan arah tekstur akan berjalan
+Scale U, V (m)	Skala U, V (m)
+Metres one repeat of the texture covers along U	Meter yang diliputi satu ulangan tekstur sepanjang U
+Scale U and V together, keeping their ratio	Skalakan U dan V bersama, mengekalkan nisbahnya
+Metres one repeat of the texture covers along V	Meter yang diliputi satu ulangan tekstur sepanjang V
+Offset U, V	Ofset U, V
+Moves the texture along U (1 is one repeat)	Mengalihkan tekstur sepanjang U (1 ialah satu ulangan)
+Moves the texture along V (1 is one repeat)	Mengalihkan tekstur sepanjang V (1 ialah satu ulangan)
+Turns the texture on the shape	Memutar tekstur pada bentuk
+Turn the texture 90° to the left	Putar tekstur 90° ke kiri
+Turn the texture 90° to the right	Putar tekstur 90° ke kanan
+Mirror the texture along U	Cerminkan tekstur sepanjang U
+Mirror the texture along V	Cerminkan tekstur sepanjang V
+Fit once	Muat sekali
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Skalakan dan alihkan tekstur supaya ia meliputi bentuk tepat sekali (putaran dan cerminannya dikekalkan)
+The texture back to 2 m a repeat, unturned and unmirrored	Tekstur kembali kepada 2 m setiap ulangan, tanpa putaran dan tanpa cermin
+Part of the road	Sebahagian jalan
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Permukaan seperti plat simpang ([surface]): bas bergerak di atasnya, dan ia dilukis di atas jalan tempat ia terletak dan bukannya berkelip bersamanya. Matikan untuk bentuk yang berdiri (dinding, papan tanda)
+Two-sided	Dua belah
+Seen from below as well (OMSI draws only the front of a face)	Kelihatan juga dari bawah (OMSI hanya melukis bahagian depan sesuatu muka)
+Fit To Mesh	Ikut mesh
+Above it (m)	Di atasnya (m)
+How far above the surface it lies, so the two do not flicker through each other	Berapa tinggi ia terletak di atas permukaan, supaya kedua-duanya tidak berkelip menembusi satu sama lain
+Detail (m)	Perincian (m)
+Lay it now	Bentang sekarang
+Lay the shape on what is under it again (after the road under it has changed)	Bentang semula bentuk pada apa yang ada di bawahnya (selepas jalan di bawahnya berubah)
+Done (Tab)	Selesai (Tab)
+Undo (Ctrl+Z)	Buat asal (Ctrl+Z)
+Redo (Ctrl+Y)	Buat semula (Ctrl+Y)
+Insert after	Sisip selepas
+Height; with Fit To Mesh on it is laid on the surface again	Ketinggian; dengan Ikut mesh dihidupkan, nod dibentang semula pada permukaan
+The outline keeps three vertices at least	Garis luar mengekalkan sekurang-kurangnya tiga bucu
+The shape lies outside the map	Bentuk terletak di luar peta
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Bentuk tersuai dibuat: seret bucunya, Ctrl+klik menambah satu, Tab apabila selesai
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Klik bucu-bucu di tanah atau jalan; bucu pertama sekali lagi atau Enter menutup garis luar, klik kanan atau Esc mengambil semula bucu terakhir
+A shape needs three vertices	Bentuk memerlukan tiga bucu
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Klik bucu-bucunya di tanah atau jalan, seperti tebing tasik; bucu pertama sekali lagi atau Enter menutupnya. Selepas itu bucunya boleh dialihkan, ditambah dan dibuang, dan teksturnya diputar, diskalakan, dialihkan dan dicerminkan. Dengan Ikut mesh, ia terletak pada jalan dan tanah di bawahnya semasa anda menyeretnya, termasuk selekoh dan kecondongan
+Done with the vertices (Tab)	Selesai dengan bucu (Tab)
+Edit the vertices (Tab)	Edit bucu (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Alihkan, tambah dan padam bucu bentuk dalam pandangan, potong lubang padanya
+holes	lubang
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Lepaskan bucu bentuk: objek mengekalkan mesh seperti sekarang dan diedit seperti objek lain (Tab, pengubah suai, UV). Selepas itu bentuk tidak boleh diedit sebagai bentuk lagi
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Semasa dihidupkan, bentuk terletak pada apa yang ada di bawahnya: jalan dan spline (ketinggian, kecerunan dan kecondongannya), objek, jika tidak tanah. Ia dibentang semula apabila anda menyeretnya atau bucunya
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Sehalus mana ia dipotong untuk mengikut permukaan yang melengkung atau condong di antara bucunya: lebih kecil lebih tepat tetapi lebih banyak segi tiga
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Klik bucu untuk memilihnya dan seret untuk mengalihkannya; Shift+klik menambah, klik dua kali memilih seluruh garis luar atau lubangnya, klik pada tepi memilih kedua-dua hujungnya, seret di tanah memilih dengan kotak. Ctrl+klik pada tepi meletakkan bucu di situ, di dalam bentuk bucu rupa bumi, di luarnya bucu garis luar. Delete membuang, Tab atau Esc: selesai
+Leave the vertex mode	Keluar mod bucu
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Satu bucu selepas setiap bucu terpilih pada garis luar atau lubang, di pertengahan jalan ke bucu seterusnya (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Buang bucu terpilih; garis luar mengekalkan tiga, lubang yang tinggal kurang daripada itu dibuang (Delete)
+Pick every vertex, or none if all are picked (A)	Pilih semua bucu, atau tiada jika semua sudah dipilih (A)
+Outline and holes	Garis luar dan lubang
+Outline	Garis luar
+Hole	Lubang
+Pick its vertices	Pilih bucunya
+Fill the hole again	Isi semula lubang
+Relief vertices inside	Bucu rupa bumi di dalam
+Pick the vertices inside the shape	Pilih bucu di dalam bentuk
+Cut a hole…	Potong lubang…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Klik bucu-bucu lubang di dalam bentuk; bucu pertama sekali lagi atau Enter menutupnya
+No vertex picked	Tiada bucu dipilih
+Vertex (world, m)	Bucu (dunia, m)
+Middle of the picked vertices (world, m)	Tengah bucu terpilih (dunia, m)
+Type a place to move the picked vertices there	Taip kedudukan untuk mengalihkan bucu terpilih ke sana

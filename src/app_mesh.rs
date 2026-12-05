@@ -211,6 +211,9 @@ impl App {
     /// openMapper's yet), or out of it. A Tab pressed by mistake leaves nothing behind: the map
     /// object is handed the copy at the first change, and the copy goes if there was none.
     pub(super) fn toggle_edit_mode(&mut self) {
+        if self.shape_toggle() {
+            return;
+        }
         if let Some(m) = self.ed.mesh.as_mut().filter(|m| m.editing) {
             m.cancel();
             m.editing = false;
@@ -1030,7 +1033,7 @@ impl App {
     }
 
     /// The object saved and put on the map at `world`, if the map has a tile there.
-    fn add_map_object_abs_pending(&mut self, roots: &crate::install::Roots, rel: &str, src: &editable::Source, world: DVec3) -> anyhow::Result<Option<Sel>> {
+    pub(super) fn add_map_object_abs_pending(&mut self, roots: &crate::install::Roots, rel: &str, src: &editable::Source, world: DVec3) -> anyhow::Result<Option<Sel>> {
         let k = crate::doc::tile_of(world.truncate());
         if !self.ed.doc.as_ref().map_or(false, |d| d.tiles.contains_key(&k)) {
             return Ok(None);

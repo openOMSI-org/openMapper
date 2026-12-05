@@ -508,6 +508,12 @@ pub struct Editor {
     links_cache: Option<(u64, i64, (Option<(TileKey, i64)>, Vec<(TileKey, i64)>))>,
     /// The selected openMapper object's source, and its mesh being edited (Tab).
     pub mesh: Option<crate::meshedit::Session>,
+    /// The selected custom shape, and its vertices being edited (Tab).
+    pub shape: Option<crate::shape_edit::Session>,
+    /// A custom shape's outline (or a hole in one) being clicked out on the map, and a new
+    /// shape's outline for the app to make.
+    pub shape_draw: Option<crate::shape_edit::Draw>,
+    pub shape_new: Option<Vec<DVec3>>,
     /// What a drag has come to, for the status bar: metres, degrees or a factor.
     pub xform_value: f64,
     /// How those ends would follow, shown while dragging.
@@ -850,6 +856,9 @@ impl Default for Editor {
             links_cache: None,
             scale_requests: Vec::new(),
             mesh: None,
+            shape: None,
+            shape_draw: None,
+            shape_new: None,
             xform_value: 0.0,
             carry_preview: Vec::new(),
             shape_request: None,
@@ -1646,6 +1655,10 @@ impl Editor {
     /// Undo the last step. What the tool was in the middle of stops first: it may stand on
     /// what the undo takes away (a road drawn on from the end of the one undone).
     pub fn undo(&mut self) {
+        if let Some(s) = self.shape.as_mut().filter(|s| s.editing) {
+            s.undo();
+            return;
+        }
         if let Some(m) = self.mesh.as_mut().filter(|m| m.editing) {
             m.undo();
             return;
@@ -1662,6 +1675,10 @@ impl Editor {
     }
 
     pub fn redo(&mut self) {
+        if let Some(s) = self.shape.as_mut().filter(|s| s.editing) {
+            s.redo();
+            return;
+        }
         if let Some(m) = self.mesh.as_mut().filter(|m| m.editing) {
             m.redo();
             return;
@@ -1863,6 +1880,7 @@ mod tests;
 // (Editor's methods, by what they do)
 mod bay_tool;
 mod clicks;
+mod custom_shape;
 mod clipboard;
 mod drawing;
 mod frame;

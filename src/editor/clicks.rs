@@ -364,6 +364,9 @@ impl Editor {
     /// A right click without a drag: what the tool was doing is called off; true when the
     /// view's menu is to open instead.
     pub fn right_click(&mut self) -> bool {
+        if self.shape_draw_back() {
+            return false;
+        }
         if let Some(snap) = &mut self.vertex_snap {
             match snap.stage {
                 VertexSnapStage::PickTarget { .. } => {

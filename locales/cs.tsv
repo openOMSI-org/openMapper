@@ -3870,3 +3870,77 @@ Writing the textures	Zápis textur
 Writing the meshes	Zápis meshů
 Imported:	Importováno:
 front	předek
+Could not write the shape	Tvar se nepodařilo zapsat
+Now a plain mesh: Tab edits it	Nyní obyčejný mesh: Tab ho upraví
+Custom shape	Vlastní tvar
+Edit custom shape	Úprava tvaru
+New custom shape	Nový vlastní tvar
+Back to moving the whole shape	Zpět k posouvání celého tvaru
+Undo the last change of the shape	Vrátit poslední změnu tvaru
+Redo the change of the shape	Znovu provést změnu tvaru
+The name the object has in the catalogue	Název objektu v katalogu
+Turn into a plain mesh	Změnit na obyčejný mesh
+UV check (stripes)	Kontrola UV (pruhy)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Vyberte obrázek nebo texturu, která se položí na tvar (zkopíruje se vedle objektu)
+No texture: red, green and blue stripes that show how a texture would run	Bez textury: červené, zelené a modré pruhy ukazují, jak by textura vedla
+Scale U, V (m)	Měřítko U, V (m)
+Metres one repeat of the texture covers along U	Kolik metrů pokryje jedno opakování textury podél U
+Scale U and V together, keeping their ratio	Měnit U a V společně a zachovat jejich poměr
+Metres one repeat of the texture covers along V	Kolik metrů pokryje jedno opakování textury podél V
+Offset U, V	Posun U, V
+Moves the texture along U (1 is one repeat)	Posune texturu podél U (1 je jedno opakování)
+Moves the texture along V (1 is one repeat)	Posune texturu podél V (1 je jedno opakování)
+Turns the texture on the shape	Otáčí texturu na tvaru
+Turn the texture 90° to the left	Otočit texturu o 90° doleva
+Turn the texture 90° to the right	Otočit texturu o 90° doprava
+Mirror the texture along U	Zrcadlit texturu podél U
+Mirror the texture along V	Zrcadlit texturu podél V
+Fit once	Přizpůsobit jednou
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Změnit měřítko a posunout texturu tak, aby pokryla tvar přesně jednou (otočení a zrcadlení zůstanou)
+The texture back to 2 m a repeat, unturned and unmirrored	Textura zpět na 2 m na opakování, bez otočení a zrcadlení
+Part of the road	Součást silnice
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Povrch jako deska křižovatky ([surface]): autobusy po něm jezdí a kreslí se přes silnici, na které leží, místo aby s ní blikal. Vypněte pro tvar, který stojí (zeď, značka)
+Two-sided	Oboustranný
+Seen from below as well (OMSI draws only the front of a face)	Viditelný i zespodu (OMSI kreslí jen přední stranu stěny)
+Fit To Mesh	Přilnutí k meshi
+Above it (m)	Nad ním (m)
+How far above the surface it lies, so the two do not flicker through each other	Jak vysoko nad povrchem leží, aby skrz sebe navzájem neblikaly
+Detail (m)	Podrobnost (m)
+Lay it now	Položit teď
+Lay the shape on what is under it again (after the road under it has changed)	Znovu položit tvar na to, co je pod ním (po změně silnice pod ním)
+Done (Tab)	Hotovo (Tab)
+Undo (Ctrl+Z)	Zpět (Ctrl+Z)
+Redo (Ctrl+Y)	Znovu (Ctrl+Y)
+Insert after	Vložit za
+Height; with Fit To Mesh on it is laid on the surface again	Výška; se zapnutým Přilnutím k meshi se znovu položí na povrch
+The outline keeps three vertices at least	Obrys si ponechá nejméně tři vrcholy
+The shape lies outside the map	Tvar leží mimo mapu
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Vlastní tvar vytvořen: táhněte vrcholy, Ctrl+klik přidá vrchol, Tab až budete hotovi
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Klikejte na vrcholy na zemi nebo silnici; znovu první nebo Enter obrys uzavře, pravý klik nebo Esc vezme poslední zpět
+A shape needs three vertices	Tvar potřebuje tři vrcholy
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Klikejte na jeho vrcholy na zemi nebo silnici, jako na břeh jezera; znovu první nebo Enter obrys uzavře. Vrcholy pak lze posouvat, přidávat a odebírat a texturu otáčet, měnit její měřítko, posouvat a zrcadlit. S Přilnutím k meshi leží při tažení na silnicích a zemi pod sebou, včetně zatáček a klopení
+Done with the vertices (Tab)	Hotovo s vrcholy (Tab)
+Edit the vertices (Tab)	Upravit vrcholy (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Posouvat, přidávat a mazat vrcholy tvaru v pohledu, vyřezávat do něj otvory
+holes	otvorů
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Pustit vrcholy tvaru: objekt si ponechá mesh tak, jak je teď, a upravuje se jako každý jiný (Tab, modifikátory, UV). Jako tvar ho pak už upravit nelze
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Když je zapnuto, tvar leží na tom, co je pod ním: na silnicích a splinech (jejich výšce, sklonu a klopení), objektech, jinak na zemi. Znovu se položí, když táhnete jej nebo jeho vrcholy
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Jak jemně se dělí, aby sledoval zakřivený nebo klopený povrch mezi vrcholy: menší je přesnější, ale dá více trojúhelníků
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Klik na vrchol jej vybere, tažení jej posune; Shift+klik přidá, dvojklik vybere celý obrys nebo otvor, klik na hranu oba její konce, tažení po zemi obdélník. Ctrl+klik na hranu tam vloží vrchol, uvnitř tvaru vrchol reliéfu, mimo něj vrchol obrysu. Delete maže, Tab nebo Esc: hotovo
+Leave the vertex mode	Opustit režim vrcholů
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Vrchol za každým vybraným vrcholem obrysu nebo otvoru, v půli cesty k dalšímu (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Odebrat vybrané vrcholy; obrys si ponechá tři, otvor, kterému jich zbude méně, zmizí (Delete)
+Pick every vertex, or none if all are picked (A)	Vybrat všechny vrcholy, nebo žádný, pokud jsou vybrány všechny (A)
+Outline and holes	Obrys a otvory
+Outline	Obrys
+Hole	Otvor
+Pick its vertices	Vybrat jeho vrcholy
+Fill the hole again	Znovu vyplnit otvor
+Relief vertices inside	Vrcholy reliéfu uvnitř
+Pick the vertices inside the shape	Vybrat vrcholy uvnitř tvaru
+Cut a hole…	Vyříznout otvor…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Klikejte na vrcholy otvoru uvnitř tvaru; znovu první nebo Enter jej uzavře
+No vertex picked	Není vybrán žádný vrchol
+Vertex (world, m)	Vrchol (svět, m)
+Middle of the picked vertices (world, m)	Střed vybraných vrcholů (svět, m)
+Type a place to move the picked vertices there	Zadejte místo, kam přesunout vybrané vrcholy

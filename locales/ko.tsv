@@ -3870,3 +3870,77 @@ Writing the textures	텍스처를 기록하는 중
 Writing the meshes	메시를 기록하는 중
 Imported:	가져옴:
 front	앞쪽
+Could not write the shape	셰이프를 기록할 수 없습니다
+Now a plain mesh: Tab edits it	이제 일반 메시입니다: Tab으로 편집
+Custom shape	커스텀 셰이프
+Edit custom shape	커스텀 셰이프 편집
+New custom shape	새 커스텀 셰이프
+Back to moving the whole shape	셰이프 전체 이동으로 돌아가기
+Undo the last change of the shape	셰이프의 마지막 변경 실행 취소
+Redo the change of the shape	셰이프 변경 다시 실행
+The name the object has in the catalogue	카탈로그에 표시되는 오브젝트 이름
+Turn into a plain mesh	일반 메시로 변환
+UV check (stripes)	UV 확인 (줄무늬)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	셰이프에 입힐 이미지나 텍스처를 고르세요(오브젝트 옆에 복사됩니다)
+No texture: red, green and blue stripes that show how a texture would run	텍스처 없음: 빨강, 초록, 파랑 줄무늬로 텍스처가 어떻게 놓일지 보여 줍니다
+Scale U, V (m)	크기 U, V (m)
+Metres one repeat of the texture covers along U	텍스처 한 번 반복이 U 방향으로 차지하는 미터
+Scale U and V together, keeping their ratio	비율을 유지하며 U와 V를 함께 조절
+Metres one repeat of the texture covers along V	텍스처 한 번 반복이 V 방향으로 차지하는 미터
+Offset U, V	오프셋 U, V
+Moves the texture along U (1 is one repeat)	텍스처를 U 방향으로 이동합니다(1은 한 번 반복)
+Moves the texture along V (1 is one repeat)	텍스처를 V 방향으로 이동합니다(1은 한 번 반복)
+Turns the texture on the shape	셰이프 위에서 텍스처를 회전합니다
+Turn the texture 90° to the left	텍스처를 왼쪽으로 90° 회전
+Turn the texture 90° to the right	텍스처를 오른쪽으로 90° 회전
+Mirror the texture along U	텍스처를 U 방향으로 대칭
+Mirror the texture along V	텍스처를 V 방향으로 대칭
+Fit once	한 번에 맞추기
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	텍스처가 셰이프를 정확히 한 번 덮도록 크기와 위치를 조정합니다(회전과 대칭은 유지)
+The texture back to 2 m a repeat, unturned and unmirrored	텍스처를 반복당 2 m, 회전 및 대칭 없음으로 되돌립니다
+Part of the road	도로의 일부
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	교차로 판과 같은 면([surface]): 버스가 그 위를 달리고, 아래 도로와 함께 깜빡이지 않고 그 위에 그려집니다. 세워진 셰이프(벽, 표지판)에서는 끄세요
+Two-sided	양면
+Seen from below as well (OMSI draws only the front of a face)	아래에서도 보입니다(OMSI는 면의 앞면만 그립니다)
+Fit To Mesh	메시에 맞추기
+Above it (m)	표면 위 높이 (m)
+How far above the surface it lies, so the two do not flicker through each other	표면보다 얼마나 위에 놓일지 정합니다. 둘이 서로 겹쳐 깜빡이지 않게 합니다
+Detail (m)	세분화 (m)
+Lay it now	지금 맞추기
+Lay the shape on what is under it again (after the road under it has changed)	셰이프를 아래에 있는 것에 다시 맞춥니다(아래 도로가 바뀐 뒤)
+Done (Tab)	완료 (Tab)
+Undo (Ctrl+Z)	실행 취소 (Ctrl+Z)
+Redo (Ctrl+Y)	다시 실행 (Ctrl+Y)
+Insert after	뒤에 삽입
+Height; with Fit To Mesh on it is laid on the surface again	높이. 메시에 맞추기가 켜져 있으면 다시 표면에 놓입니다
+The outline keeps three vertices at least	윤곽에는 정점이 최소 세 개 남습니다
+The shape lies outside the map	셰이프가 맵 밖에 있습니다
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	커스텀 셰이프를 만들었습니다: 정점을 드래그하고, Ctrl+클릭으로 정점을 추가하고, 다 되면 Tab
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	지면이나 도로 위의 정점을 클릭하세요. 첫 정점을 다시 클릭하거나 Enter를 누르면 윤곽이 닫히고, 오른쪽 클릭이나 Esc는 마지막 정점을 되돌립니다
+A shape needs three vertices	셰이프에는 정점이 세 개 필요합니다
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	호수의 물가를 따라가듯 지면이나 도로 위에서 정점을 클릭하세요. 첫 정점을 다시 클릭하거나 Enter를 누르면 닫힙니다. 그 뒤 정점을 이동, 추가, 삭제하고 텍스처를 회전, 크기 조절, 이동, 대칭할 수 있습니다. 메시에 맞추기를 켜면 드래그하는 동안 아래의 도로와 지면에 맞춰 놓이며, 커브와 캔트도 따릅니다
+Done with the vertices (Tab)	정점 편집 마치기 (Tab)
+Edit the vertices (Tab)	정점 편집 (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	뷰에서 셰이프의 정점을 이동, 추가, 삭제하고 구멍을 냅니다
+holes	구멍
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	셰이프의 정점을 놓아 줍니다. 오브젝트는 지금의 메시를 그대로 유지하고 다른 오브젝트처럼 편집됩니다(Tab, 모디파이어, UV). 그 뒤에는 셰이프로 편집할 수 없습니다
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	켜져 있으면 셰이프가 아래에 있는 것 위에 놓입니다: 도로와 스플라인(높이, 경사, 캔트), 오브젝트, 그 밖에는 지면. 셰이프나 정점을 드래그하면 다시 놓입니다
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	정점 사이의 굽거나 기울어진 면을 따라가도록 얼마나 잘게 나눌지 정합니다. 작을수록 정확하지만 삼각형이 많아집니다
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	정점을 클릭하면 선택, 드래그하면 이동합니다. Shift+클릭은 추가, 더블 클릭은 그 윤곽이나 구멍 전체를 선택, 엣지를 클릭하면 양 끝을 선택, 지면을 드래그하면 상자로 선택합니다. 엣지를 Ctrl+클릭하면 그곳에 정점을 넣고, 셰이프 안에서는 기복 정점을, 밖에서는 윤곽 정점을 추가합니다. Delete는 삭제, Tab이나 Esc는 완료
+Leave the vertex mode	정점 모드 나가기
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	윤곽이나 구멍에서 선택한 각 정점 뒤, 다음 정점과의 중간에 정점 추가 (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	선택한 정점 삭제. 윤곽에는 세 개가 남고, 그보다 적어진 구멍은 사라집니다 (Delete)
+Pick every vertex, or none if all are picked (A)	모든 정점 선택, 모두 선택되어 있으면 선택 해제 (A)
+Outline and holes	윤곽과 구멍
+Outline	윤곽
+Hole	구멍
+Pick its vertices	정점 선택
+Fill the hole again	구멍 다시 메우기
+Relief vertices inside	안쪽의 기복 정점
+Pick the vertices inside the shape	셰이프 안쪽의 정점 선택
+Cut a hole…	구멍 내기…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	셰이프 안에서 구멍의 정점을 클릭하세요. 첫 정점을 다시 클릭하거나 Enter를 누르면 닫힙니다
+No vertex picked	선택된 정점 없음
+Vertex (world, m)	정점 (월드, m)
+Middle of the picked vertices (world, m)	선택한 정점의 중심 (월드, m)
+Type a place to move the picked vertices there	좌표를 입력하면 선택한 정점을 그곳으로 옮깁니다

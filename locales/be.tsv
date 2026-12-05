@@ -3870,3 +3870,77 @@ Writing the textures	Запіс тэкстур
 Writing the meshes	Запіс мешаў
 Imported:	Імпартавана:
 front	перад
+Could not write the shape	Не ўдалося запісаць форму
+Now a plain mesh: Tab edits it	Цяпер звычайны меш: Tab — рэдагаванне
+Custom shape	Адвольная форма
+Edit custom shape	Рэдагаванне формы
+New custom shape	Новая адвольная форма
+Back to moving the whole shape	Вярнуцца да перамяшчэння ўсёй формы
+Undo the last change of the shape	Адрабіць апошнюю змену формы
+Redo the change of the shape	Паўтарыць змену формы
+The name the object has in the catalogue	Імя аб'екта ў каталогу
+Turn into a plain mesh	Ператварыць у звычайны меш
+UV check (stripes)	Праверка UV (палосы)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Абярыце малюнак або тэкстуру для формы (яна капіюецца да аб'екта)
+No texture: red, green and blue stripes that show how a texture would run	Без тэкстуры: чырвоныя, зялёныя і сінія палосы паказваюць, як ляжа тэкстура
+Scale U, V (m)	Маштаб U, V (м)
+Metres one repeat of the texture covers along U	Колькі метраў займае адзін паўтор тэкстуры па U
+Scale U and V together, keeping their ratio	Маштабаваць U і V разам, захоўваючы суадносіны
+Metres one repeat of the texture covers along V	Колькі метраў займае адзін паўтор тэкстуры па V
+Offset U, V	Зрух U, V
+Moves the texture along U (1 is one repeat)	Зрушвае тэкстуру па U (1 — адзін паўтор)
+Moves the texture along V (1 is one repeat)	Зрушвае тэкстуру па V (1 — адзін паўтор)
+Turns the texture on the shape	Паварочвае тэкстуру на форме
+Turn the texture 90° to the left	Павярнуць тэкстуру на 90° улева
+Turn the texture 90° to the right	Павярнуць тэкстуру на 90° управа
+Mirror the texture along U	Адлюстраваць тэкстуру па U
+Mirror the texture along V	Адлюстраваць тэкстуру па V
+Fit once	Упісаць адзін раз
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Маштабаваць і зрушыць тэкстуру так, каб яна пакрыла форму роўна адзін раз (паварот і адлюстраванне захоўваюцца)
+The texture back to 2 m a repeat, unturned and unmirrored	Тэкстура зноў 2 м на паўтор, без павароту і адлюстравання
+Part of the road	Частка дарогі
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Паверхня, як пліта скрыжавання ([surface]): аўтобусы едуць па ёй, і яна малюецца паверх дарогі, а не мігціць разам з ёй. Выключыце для формы, што стаіць (сцяна, знак)
+Two-sided	Двухбаковая
+Seen from below as well (OMSI draws only the front of a face)	Бачна і знізу (OMSI малюе толькі пярэдні бок грані)
+Fit To Mesh	Прыляганне да меша
+Above it (m)	Над ёй (м)
+How far above the surface it lies, so the two do not flicker through each other	Наколькі вышэй за паверхню яна ляжыць, каб яны не мігцелі адна праз адну
+Detail (m)	Дэталізацыя (м)
+Lay it now	Пакласці зараз
+Lay the shape on what is under it again (after the road under it has changed)	Зноў пакласці форму на тое, што пад ёй (пасля змены дарогі пад ёй)
+Done (Tab)	Гатова (Tab)
+Undo (Ctrl+Z)	Адрабіць (Ctrl+Z)
+Redo (Ctrl+Y)	Паўтарыць (Ctrl+Y)
+Insert after	Уставіць пасля
+Height; with Fit To Mesh on it is laid on the surface again	Вышыня; пры ўключаным «Прыляганні да меша» яна зноў кладзецца на паверхню
+The outline keeps three vertices at least	У контуру застаецца не менш за тры вяршыні
+The shape lies outside the map	Форма за межамі карты
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Адвольная форма створана: цягніце вяршыні, Ctrl+пстрычка дадае вяршыню, Tab — гатова
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Пстрыкайце па вяршынях на зямлі або дарозе; зноў першая або Enter замыкае контур, правая пстрычка або Esc прыбірае апошнюю
+A shape needs three vertices	Для формы патрэбныя тры вяршыні
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Пстрыкайце па яе вяршынях на зямлі або дарозе, як па беразе возера; зноў першая або Enter замыкае контур. Потым вяршыні можна рухаць, дадаваць і выдаляць, а тэкстуру паварочваць, маштабаваць, зрушваць і адлюстроўваць. З «Прыляганнем да меша» яна кладзецца на дарогі і зямлю пад сабой, калі вы яе цягнеце, з выгібамі і віражамі
+Done with the vertices (Tab)	Скончыць з вяршынямі (Tab)
+Edit the vertices (Tab)	Рэдагаваць вяршыні (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Рухаць, дадаваць і выдаляць вяршыні формы ў акне выгляду, выразаць у ёй дзіркі
+holes	дзірак
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Адпусціць вяршыні формы: аб'ект захавае меш такім, як цяпер, і будзе рэдагавацца як любы іншы (Tab, мадыфікатары, UV). Як форму яго потым ужо не адрэдагаваць
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Пакуль уключана, форма ляжыць на тым, што пад ёй: дарогах і сплайнах (іх вышыні, ухіле і віражы), аб'ектах, інакш на зямлі. Яна кладзецца зноў, калі вы цягнеце яе або яе вяршыні
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Наколькі дробна яна рэжацца, каб ісці за выгнутай або нахіленай паверхняй паміж вяршынямі: менш — дакладней, але больш трохкутнікаў
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Пстрычка па вяршыні вылучае яе, цяганне рухае; Shift+пстрычка дадае, двайны пстрык вылучае ўвесь контур або дзірку, пстрычка па рабры — абодва яго канцы, цяганне па зямлі — рамкай. Ctrl+пстрычка па рабры ўстаўляе туды вяршыню, унутры формы — вяршыню рэльефу, звонку — вяршыню контуру. Delete выдаляе, Tab або Esc — гатова
+Leave the vertex mode	Выйсці з рэжыму вяршынь
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Вяршыня пасля кожнай вылучанай вяршыні контуру або дзіркі, на паўдарозе да наступнай (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Выдаліць вылучаныя вяршыні; у контуру застаюцца тры, дзірка, дзе іх менш, выдаляецца (Delete)
+Pick every vertex, or none if all are picked (A)	Вылучыць усе вяршыні або ніводнай, калі вылучаны ўсе (A)
+Outline and holes	Контур і дзіркі
+Outline	Контур
+Hole	Дзірка
+Pick its vertices	Вылучыць яго вяршыні
+Fill the hole again	Зноў запоўніць дзірку
+Relief vertices inside	Вяршыні рэльефу ўнутры
+Pick the vertices inside the shape	Вылучыць вяршыні ўнутры формы
+Cut a hole…	Выразаць дзірку…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Пстрыкайце па вяршынях дзіркі ўнутры формы; зноў першая або Enter замыкае яе
+No vertex picked	Вяршыні не вылучаны
+Vertex (world, m)	Вяршыня (свет, м)
+Middle of the picked vertices (world, m)	Сярэдзіна вылучаных вяршынь (свет, м)
+Type a place to move the picked vertices there	Увядзіце каардынату, каб перамясціць туды вылучаныя вяршыні

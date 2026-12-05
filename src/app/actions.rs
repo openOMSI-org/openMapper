@@ -1321,6 +1321,7 @@ impl App {
                 }
             }
             Action::Mesh(a) => self.mesh_action(a),
+            Action::Shape(a) => self.shape_action(a),
             Action::ExportTiles => {
                 if let Err(e) = self.export_tiles() {
                     self.ed.error(e.to_string());

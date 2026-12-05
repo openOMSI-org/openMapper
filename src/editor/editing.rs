@@ -359,6 +359,9 @@ impl Editor {
     /// own for that; it can still be turned).
     pub fn gizmo(&self) -> Option<crate::gizmo::Gizmo> {
         use crate::gizmo::{Gizmo, Mode};
+        if let Some(g) = self.shape_gizmo() {
+            return g;
+        }
         if let Some(m) = self.mesh.as_ref().filter(|m| m.editing) {
             // (in the edit mode the handles move what is selected, even in plain Select)
             return m.gizmo(match self.xform {
@@ -714,13 +717,16 @@ impl Editor {
         }
         if let (Some(gz), Some(view)) = (self.gizmo(), self.gizmo_view.clone()) {
             if let Some(part) = gz.hit(&view) {
-                if self.mesh.as_ref().map(|m| m.editing).unwrap_or(false) {
+                if self.mesh.as_ref().map(|m| m.editing).unwrap_or(false) || self.shape_editing() {
                     self.drag = Drag::MeshGizmo { grab: crate::gizmo::Grab::new(gz, part, &view), started: false };
                 } else {
                     self.start_gizmo(gz, part, &view);
                 }
                 return;
             }
+        }
+        if self.shape_press(shift) {
+            return;
         }
         if let (Some(m), Some(view)) = (self.mesh.as_mut().filter(|m| m.editing), self.gizmo_view.clone()) {
             // (a press in the edit mode: an operation going on is done, or vertices, edges or
@@ -1073,6 +1079,9 @@ impl Editor {
     /// selection with `add`). `view`: the 3D view's corner and size in window points.
     pub fn finish_box(&mut self, assets: &mut Assets, cam: &crate::camera::Camera, view: (f32, f32, f32, f32), add: bool) {
         let Some([a, b]) = self.select_box.take() else { return };
+        if self.shape_box(a, b, (view.0, view.1), add) {
+            return;
+        }
         if let (Some(m), Some(gv)) = (self.mesh.as_mut().filter(|m| m.editing), self.gizmo_view.as_ref()) {
             let (vx, vy, _, _) = view;
             if (a.0 - b.0).abs() < 4.0 && (a.1 - b.1).abs() < 4.0 {

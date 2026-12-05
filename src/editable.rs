@@ -155,6 +155,9 @@ pub struct Source {
     /// made from (paths, helpers, scripts...).
     #[serde(default)]
     pub extra: String,
+    /// A custom shape's strips, texture and fit (`shape`): its mesh is made from them.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub shape: Option<crate::shape::CustomShape>,
 }
 
 /// The folder an object's files are in, and its file stem.

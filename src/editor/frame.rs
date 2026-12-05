@@ -168,7 +168,9 @@ impl Editor {
                     self.history.commit();
                 }
                 Drag::MeshGizmo { started, .. } => {
-                    if let (true, Some(m)) = (started, self.mesh.as_mut()) {
+                    if let (true, Some(s)) = (started, self.shape.as_mut().filter(|s| s.editing)) {
+                        s.end_drag();
+                    } else if let (true, Some(m)) = (started, self.mesh.as_mut()) {
                         m.end_drag();
                     }
                 }
@@ -218,6 +220,7 @@ impl Editor {
                 self.set_selection_unique(now);
             }
             Drag::Gizmo { grab, started } => self.drag_gizmo(grab, started),
+            Drag::MeshGizmo { grab, started } if self.shape_editing() => self.shape_drag(grab, started),
             Drag::MeshGizmo { grab, started } => {
                 let (Some(view), Some(m)) = (self.gizmo_view.clone(), self.mesh.as_mut()) else { return };
                 if !started {

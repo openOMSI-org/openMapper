@@ -3870,3 +3870,77 @@ Writing the textures	Dokular yazılıyor
 Writing the meshes	Ağlar yazılıyor
 Imported:	İçe aktarıldı:
 front	ön
+Could not write the shape	Şekil yazılamadı
+Now a plain mesh: Tab edits it	Artık düz bir ağ: Tab ile düzenlenir
+Custom shape	Özel şekil
+Edit custom shape	Özel şekli düzenle
+New custom shape	Yeni özel şekil
+Back to moving the whole shape	Tüm şekli taşımaya geri dön
+Undo the last change of the shape	Şeklin son değişikliğini geri al
+Redo the change of the shape	Şeklin değişikliğini yinele
+The name the object has in the catalogue	Nesnenin katalogdaki adı
+Turn into a plain mesh	Düz ağa dönüştür
+UV check (stripes)	UV kontrolü (çizgiler)
+Choose a picture or a texture to lay on the shape (it is copied beside the object)	Şeklin üzerine döşenecek bir resim veya doku seçin (nesnenin yanına kopyalanır)
+No texture: red, green and blue stripes that show how a texture would run	Doku yok: bir dokunun nasıl uzanacağını gösteren kırmızı, yeşil ve mavi çizgiler
+Scale U, V (m)	Ölçek U, V (m)
+Metres one repeat of the texture covers along U	Dokunun bir tekrarının U boyunca kapladığı metre
+Scale U and V together, keeping their ratio	U ve V'yi oranlarını koruyarak birlikte ölçekle
+Metres one repeat of the texture covers along V	Dokunun bir tekrarının V boyunca kapladığı metre
+Offset U, V	Kayma U, V
+Moves the texture along U (1 is one repeat)	Dokuyu U boyunca kaydırır (1 bir tekrardır)
+Moves the texture along V (1 is one repeat)	Dokuyu V boyunca kaydırır (1 bir tekrardır)
+Turns the texture on the shape	Şeklin üzerindeki dokuyu döndürür
+Turn the texture 90° to the left	Dokuyu 90° sola döndür
+Turn the texture 90° to the right	Dokuyu 90° sağa döndür
+Mirror the texture along U	Dokuyu U boyunca yansıt
+Mirror the texture along V	Dokuyu V boyunca yansıt
+Fit once	Bir kez sığdır
+Scale and move the texture so that it covers the shape exactly once (its turn and mirroring kept)	Dokuyu, şekli tam bir kez kaplayacak biçimde ölçekle ve kaydır (dönüşü ve yansıması korunur)
+The texture back to 2 m a repeat, unturned and unmirrored	Doku yeniden tekrar başına 2 m, döndürülmemiş ve yansıtılmamış
+Part of the road	Yolun parçası
+A surface as a junction's plate ([surface]): buses roll on it, and it is drawn over the road it lies on instead of flickering with it. Off for a shape that stands up (a wall, a sign)	Kavşak plakası gibi bir yüzey ([surface]): otobüsler üzerinde gider ve üzerinde durduğu yolla birlikte titreşmek yerine onun üstüne çizilir. Dik duran bir şekil (duvar, tabela) için kapalı
+Two-sided	Çift taraflı
+Seen from below as well (OMSI draws only the front of a face)	Alttan da görünür (OMSI bir yüzün yalnızca önünü çizer)
+Fit To Mesh	Ağa uydur
+Above it (m)	Üstünde (m)
+How far above the surface it lies, so the two do not flicker through each other	Yüzeyin ne kadar üstünde durduğu; ikisi birbirinin içinden titreşmesin diye
+Detail (m)	Ayrıntı (m)
+Lay it now	Şimdi döşe
+Lay the shape on what is under it again (after the road under it has changed)	Şekli altındakinin üzerine yeniden döşe (altındaki yol değiştikten sonra)
+Done (Tab)	Bitti (Tab)
+Undo (Ctrl+Z)	Geri al (Ctrl+Z)
+Redo (Ctrl+Y)	Yinele (Ctrl+Y)
+Insert after	Arkasına ekle
+Height; with Fit To Mesh on it is laid on the surface again	Yükseklik; Ağa uydur açıkken düğüm yeniden yüzeye oturtulur
+The outline keeps three vertices at least	Konturda en az üç köşe kalır
+The shape lies outside the map	Şekil haritanın dışında kalıyor
+Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done	Özel şekil oluşturuldu: köşelerini sürükleyin, Ctrl+tık bir köşe ekler, bitince Tab
+Click the vertices on the ground or the road; the first one again or Enter closes the outline, a right click or Esc takes the last one back	Zemindeki veya yoldaki köşelere tıklayın; yeniden ilk köşe ya da Enter konturu kapatır, sağ tık veya Esc sonuncuyu geri alır
+A shape needs three vertices	Bir şekil için üç köşe gerekir
+Click its vertices on the ground or the road, as a lake's shore; the first one again or Enter closes it. Its vertices are then moved, added and taken away, and its texture turned, scaled, moved and mirrored. With Fit To Mesh it lies on the roads and ground under it as you drag it, curves and banking included	Köşelerine zeminde veya yolda, bir göl kıyısı gibi tıklayın; yeniden ilk köşe ya da Enter konturu kapatır. Sonra köşeleri taşınabilir, eklenebilir ve silinebilir, dokusu döndürülebilir, ölçeklenebilir, kaydırılabilir ve yansıtılabilir. Ağa uydur ile sürüklerken altındaki yollara ve zemine, virajlar ve yan eğim dahil, oturur
+Done with the vertices (Tab)	Köşeler bitti (Tab)
+Edit the vertices (Tab)	Köşeleri düzenle (Tab)
+Move, add and delete the shape's vertices in the view, cut holes in it	Şeklin köşelerini görünümde taşıyın, ekleyin ve silin, içinde delikler açın
+holes	delik
+Let go of the shape's vertices: the object keeps its mesh as it is now and is edited as any other (Tab, modifiers, UV). The shape cannot be edited as a shape after that	Şeklin köşelerini bırak: nesne ağını şimdiki hâliyle korur ve diğerleri gibi düzenlenir (Tab, değiştiriciler, UV). Bundan sonra şekil olarak düzenlenemez
+While on, the shape lies on what is under it: roads and splines (their height, gradient and banking), objects, else the ground. It is laid again as you drag it or its vertices	Açıkken şekil altındakinin üzerine oturur: yollar ve spline'lar (yükseklikleri, eğimleri ve yan eğimleri), nesneler, yoksa zemin. Onu veya köşelerini sürükledikçe yeniden döşenir
+How finely it is cut to follow a curved or banked surface between its vertices: smaller is closer but more triangles	Köşeleri arasındaki kavisli veya eğik bir yüzeyi izlemek için ne kadar ince bölündüğü: küçüğü daha yakın ama daha çok üçgen
+Click a vertex to pick it and drag it; Shift+click adds, a double click picks its whole outline or hole, a click on an edge both its ends, a drag on the ground a box. Ctrl+click on an edge puts a vertex in there, inside the shape a vertex for a relief, outside it a vertex of the outline. Delete removes, Tab or Esc: done	Seçmek için bir köşeye tıklayın, taşımak için sürükleyin; Shift+tık ekler, çift tık tüm konturunu veya deliğini seçer, bir kenara tık iki ucunu, zeminde sürükleme bir kutuyu. Bir kenara Ctrl+tık oraya bir köşe ekler, şeklin içinde kabartı köşesi, dışında kontur köşesi. Delete siler, Tab veya Esc: bitti
+Leave the vertex mode	Köşe modundan çık
+A vertex after each picked one of the outline or a hole, halfway to the next (I)	Konturun veya bir deliğin seçili her köşesinin ardından, bir sonrakine yarı yolda bir köşe (I)
+Take the picked vertices away; the outline keeps three, a hole left with fewer goes (Delete)	Seçili köşeleri sil; konturda üç köşe kalır, daha azı kalan delik kaldırılır (Delete)
+Pick every vertex, or none if all are picked (A)	Tüm köşeleri seç, hepsi seçiliyse hiçbirini (A)
+Outline and holes	Kontur ve delikler
+Outline	Kontur
+Hole	Delik
+Pick its vertices	Köşelerini seç
+Fill the hole again	Deliği yeniden doldur
+Relief vertices inside	İçerideki kabartı köşeleri
+Pick the vertices inside the shape	Şeklin içindeki köşeleri seç
+Cut a hole…	Delik aç…
+Click the hole's vertices inside the shape; the first one again or Enter closes it	Şeklin içinde deliğin köşelerine tıklayın; yeniden ilk köşe ya da Enter deliği kapatır
+No vertex picked	Seçili köşe yok
+Vertex (world, m)	Köşe (dünya, m)
+Middle of the picked vertices (world, m)	Seçili köşelerin ortası (dünya, m)
+Type a place to move the picked vertices there	Seçili köşeleri oraya taşımak için bir konum yazın
