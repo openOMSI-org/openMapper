@@ -3626,3 +3626,194 @@ Change in the junction creator…	Қиылыс редакторында өзге
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Бұл қиылысты күрделі қиылыстар редакторында ашады: кіреберістер, бұрыштар, өткелдер және жол түрлері
 Make it a complex junction…	Күрделі қиылысқа айналдыру…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Осы автоматты қиылыстың жолдарында күрделі қиылыстар редакторын ашады: өз бұрыштарыңыз, өткелдеріңіз бен таңбалауыңыз
+A slip lane needs a round corner: give the corner a radius	Шығу жолына дөңгеленген бұрыш керек: бұрышқа радиус беріңіз
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	Шығу жолының бұрышы оның аралшығы үшін тым кіші: бұрыштың радиусын үлкейтіңіз немесе шығу жолын тарылтыңыз
+A way through crosses an island: bend it round, or move the island	Өту жолы аралшықтан өтеді: оны айналдыра иіңіз немесе аралшықты жылжытыңыз
+a lane has no lane of the road to come from or go on in	жолақтың келетін немесе баратын жол жолағы жоқ
+A junction keeps two arms at least	Қиылыста кемінде екі кіреберіс қалады
+An arm keeps one lane at least	Кіреберісте кемінде бір жолақ қалады
+An island keeps three corners at least: delete the island instead	Аралшықта кемінде үш бұрыш қалады: аралшықты түгел жойыңыз
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Карта жолдарына жалғанған кіреберістерді шағылыстыру мүмкін емес: картаға қоймай тұрып шағылыстырыңыз
+Crossroads	Айқас қиылыс
+Four arms at right angles	Тік бұрышпен төрт кіреберіс
+T junction	Т-тәрізді қиылыс
+A road ending at another that runs on	Әрі қарай жалғасатын басқа жолға тіреледі
+Y junction	Y-тәрізді қиылыс
+Three arms, two of them at a sharp angle	Үш кіреберіс, екеуі сүйір бұрышпен
+Five arms	Бес кіреберіс
+Five arms at uneven angles	Бұрыштары әртүрлі бес кіреберіс
+Crossroads with turn lanes	Бұрылыс жолақтары бар қиылыс
+Every arm widens to a lane of its own for turning across, with a splitter island	Әр кіреберіс қарсы ағыннан өтіп бұрылу үшін жеке жолаққа дейін кеңейеді, бөлгіш аралшықпен
+Crossroads with slip lanes	Шығу жолдары бар қиылыс
+Every corner has a slip lane cut off by an island, with a crossing over it	Әр бұрышта аралшықпен бөлінген шығу жолы бар, үстінде өткелі бар
+not on the map yet	картада әлі жоқ
+Junction editor	Қиылыс редакторы
+Click where the roads meet: their ends become the junction's arms	Жолдар түйіскен жерді басыңыз: олардың ұштары қиылыстың кіреберістері болады
+Click where the junction goes: its arms join the roads they reach there	Қиылыс орнайтын жерді басыңыз: оның кіреберістері сол жердегі жолдарға жалғанады
+Back to the editor (Esc)	Редакторға оралу (Esc)
+arms joined to roads there; the others get a new road	кіреберіс жолдарға жалғанды; қалғандары жаңа жол алады
+A new junction: put it on the map again to join it to the roads there	Жаңа қиылыс: сол жердегі жолдарға жалғау үшін оны картаға қайта қойыңыз
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Үлгіден қайта бастау, таңдалған кіреберістің жол түрімен (Ctrl+Z болдырмайды)
+From the map…	Картадан…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Картада жолдар түйіскен жерді басыңыз: олардың ұштары кіреберіс болады, жанынан өтетін жол екіге бөлінеді, сондағы қиылыс ауыстырылады (мұнда жасалғаны өңдеуге ашылады)
+Move on the map…	Картада жылжыту…
+Put on the map…	Картаға қою…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Картада қиылыс орнайтын жерді басыңыз: әр кіреберіс бос ұшына жететін жолға жалғанады (оның бағыты мен түрін алады), қалғандары жаңа жол алады. Өзіңіз салмайынша ештеңе салынбайды
+Apply on the map	Картада қолдану
+Build on the map	Картада салу
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Қиылысты картаға жолақтары мен жаяу жолдары бар бір нысан етіп қояды: карта жолдары кіреберістерге дейін қысқартылады немесе ұзартылады, жолсыз кіреберістер 20 м жол алады, жер бетке келтіріледі. Бір қадам: картадағы Ctrl+Z болдырмайды
+Put it on the map first	Алдымен оны картаға қойыңыз
+Put right what the line at the bottom marks red first (every arm needs a road type)	Алдымен төмендегі жолда қызылмен белгіленгенді түзетіңіз (әр кіреберіске жол түрі керек)
+Undo in the editor (Ctrl+Z)	Редакторда болдырмау (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Редакторда қайталау (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Таңдау және сүйреу (V): тұтқалар пішінді өзгертеді, аралшықтар мен өткелдер жылжиды
+Draw a raised island with a kerb, corner by corner (I)	Жиекті көтеріңкі аралшықты бұрыштап салу (I)
+Draw a painted island: hatching on the road (H)	Таңбаланған аралшық салу: жолдағы штрих (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Кез келген жерде жаяу жүргіншілер өткелін салу, жаяу жол немесе аралшықтан жаяу жол немесе аралшыққа дейін (C)
+Draw a way through from a lane coming in to a lane going out (L)	Кіретін жолақтан шығатын жолаққа өту жолын салу (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Таңдалғанды жою (Del): өту жолы алынады, бұрыш қайтадан дөңгелек болады
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Таңдалғанды телнұсқалау (Ctrl+D): аралшықтар, өткелдер, жолақтар, кіреберістер
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Шағылыстыру (M): таңдалған аралшықтар мен өткелдер ортасына қатысты; олар таңдалмаса, бүкіл қиылыс шығыстан батысқа
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	План және қиылыс 3D-де қатар
+Only the plan	Тек план
+Only the junction in 3D	Тек 3D қиылыс
+Show the traffic's ways through	Көлік өту жолдарын көрсету
+Show the footways' paths	Жаяу жүргіншілер жолдарын көрсету
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Байлау: нүктелер метрдің төрттен біріне, бағыттар бүтін градусқа (сүйрегенде Alt: керісінше)
+Back to a window	Терезеге қайтару
+Fill the screen	Толық экран
+put it on the map to build it	салу үшін картаға қойыңыз
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Салынды: картада бір қадам, ондағы Ctrl+Z болдырмайды. Мұнда өзгертіп, қайта қолданыңыз немесе терезені жабыңыз.
+No road ends there: every arm gets a new road	Онда жол ұштары жоқ: әр кіреберіс жаңа жол алады
+Picked	Таңдалды
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	нысан таңдалды: Del жояды, Ctrl+D телнұсқалайды, M шағылыстырады
+The junction	Қиылыс
+lanes	жолақ
+ · road	 · жол
+A new arm halfway round the widest gap, of its neighbour's road type	Көршісінің жол түрімен, ең кең аралықтың ортасында жаңа кіреберіс
+Spread evenly	Тең бөлу
+The arms not joined to roads on the map spread evenly over the room the others leave	Карта жолдарына жалғанбаған кіреберістер басқалар қалдырған орынға тең бөлінеді
+Turn it	Бұру
+Turn the arms not joined to roads on the map round the centre	Карта жолдарына жалғанбаған кіреберістерді орталық төңірегінде бұру
+Set the kerb's radius of every round corner at once	Барлық дөңгелек бұрыштардың жиек радиусын бірден беру
+How wide the zebra crossings are along the road (each arm may have its own)	Жаяу жүргіншілер өткелдерінің жол бойымен ені (әр кіреберістің өз ені болуы мүмкін)
+No zebra crossings over the arms	Кіреберістерде жаяу жүргіншілер өткелдерісіз
+Keeps left	Солдан жүру
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Көлік қай жақпен жүреді: жиек жағындағы жолақ жиекке қарай бұрылады. Картадағы қиылыс картаның жағын алады
+All ways through as the arrows give	Барлық өту жолдары көрсеткілер бойынша
+Forget the ways taken away, added and bent by hand	Қолмен алынған, қосылған және иілген өту жолдарын ұмыту
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Жанындағы кеңірек аралықтың ортасында тағы бір осындай кіреберіс (Ctrl+D)
+Way out	Бағыты
+Drag or type; or drag the arm's end in the plan	Сүйреңіз немесе енгізіңіз; немесе планда кіреберіс ұшын сүйреңіз
+Off the centre	Ығысу
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	Кіреберістің орта сызығы орталықтан осыншама оңға (сыртқа қарағанда): бір нүктеде түйіспейтін жолдар
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Орталықтан жол жалғанатын кіреберіс ұшына дейін. Бұрыштарға, таңбаға және жолақтарға керектіден қысқа болмайды
+Zebra	Зебра
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Осы кіреберіс арқылы өтетін, екі жағындағы жаяу жолдарды жалғайтын жаяу жүргіншілер өткелі (планда оны кіреберіс бойымен сүйреңіз)
+A stop line across the lanes coming in; the ways through begin at it	Кіретін жолақтарды көлденең кесетін тоқтау сызығы; өту жолдары содан басталады
+The road	Жол
+Lanes at the stop line	Тоқтау сызығындағы жолақтар
+Pick this lane to set it	Баптау үшін осы жолақты таңдаңыз
+Turn lane across	Қарсы ағыннан өтіп бұрылу жолағы
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Қарсы келе жатқан көліктен өтіп бұрылу үшін ортаның жанындағы тағы бір кіретін жолақ; жол оған өтпелі учаскеде кеңейеді
+Turn lane by the kerb	Жиек жанындағы бұрылыс жолағы
+A lane more coming in, by the kerb, for turning toward it	Жиекке қарай бұрылу үшін жиек жанындағы тағы бір кіретін жолақ
+Lanes as the road's	Жолақтар жолдағыдай
+Forget the lanes laid out here: the road's own run straight through	Мұнда берілген жолақтарды ұмыту: жолдың өз жолақтары түзу өтеді
+Held for	Сақталады
+As given	Берілгендей
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Жолақтар тоқтау сызығынан кейін оның орналасуын қаншаға дейін сақтайды (бұрылыс жолағының ұзындығы)
+Over how long the roadway turns from the stop line's lanes into the road's	Қозғалыс бөлігі тоқтау сызығындағы жолақтардан жолдың жолақтарына қанша ұзындықта өтеді
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Карта жолына жалғанған: түрі сол жолдікі, сондықтан сәйкес келеді. Басқа жол түрі: қиылысты салыңыз, сосын жол түрін өзгертіңіз.
+Road type	Жол түрі
+Goes	Бағыты
+In	Кіру
+Traffic on it comes into the junction	Ондағы қозғалыс қиылысқа кіреді
+Traffic on it leaves the junction	Ондағы қозғалыс қиылыстан шығады
+Across	Көлденең
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Оның ортасы кіреберістің орта сызығынан оңға, сыртқа қарағанда (немесе планда сүйреңіз)
+How wide it is (or drag its edge's handle in the plan)	Оның ені (немесе планда шетінің тұтқасын сүйреңіз)
+Arrows: the ways traffic may go from it	Көрсеткілер: одан қайда жүруге болады
+Back the way it came (a U-turn)	Келген жағына қайту (кері бұрылу)
+Turn left	Солға бұрылу
+Turn right	Оңға бұрылу
+As it lies	Орналасуына қарай
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Орналасуына қарай: жиек жанында солға, ортада оңға, арасында түзу
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Орналасуына қарай: жиек жанында оңға, ортада солға, арасында түзу
+Lane on its left	Сол жағындағы жолақ
+A lane like it on its left (looking out along the arm); the lanes further left move over	Оның сол жағында осындай жолақ (кіреберіс бойымен сыртқа қарағанда); солдағы жолақтар жылжиды
+Lane on its right	Оң жағындағы жолақ
+A lane like it on its right (looking out along the arm); the lanes further right move over	Оның оң жағында осындай жолақ (кіреберіс бойымен сыртқа қарағанда); оңдағы жолақтар жылжиды
+This lane goes; the roadway narrows to the others	Бұл жолақ алынады; қозғалыс бөлігі қалғандарына дейін тарылады
+The arm's settings	Кіреберіс баптаулары
+Pick the arm this lane belongs to	Осы жолақтың кіреберісін таңдау
+Corner between arms	Кіреберістер арасындағы бұрыш
+Round	Дөңгелек
+An arc of one radius (drag its diamond in the plan)	Бір радиусты доға (планда ромбты сүйреңіз)
+Free	Еркін
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Еркін сызылатын қисық: планда оның әр жиектен шығатын нүктелерін және екі тұтқасын сүйреңіз
+Leaves this arm at	Осы кіреберістен шығады:
+How far out from the centre the kerb leaves this arm's line	Жиек осы кіреберіс сызығынан орталықтан қанша қашықтықта шығады
+Meets the next at	Келесіге жақындайды:
+How far out from the centre the kerb meets the next arm's line	Жиек келесі кіреберіс сызығына орталықтан қанша қашықтықта жақындайды
+Pull	Тартылу
+How far the curve runs on along this arm's kerb before it bends	Қисық иілмес бұрын осы кіреберістің жиегі бойымен қанша жүреді
+How far it comes in along the next arm's kerb	Келесі кіреберістің жиегі бойымен қанша келеді
+Slip lane	Шығу жолы
+With an island	Аралшықпен
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Бұрылатын көлік бұрышты айналып, қиылыстан аралшықпен бөлінген жеке жолақпен жүреді, үстінде жаяу жүргіншілер өткелі бар
+How wide the slip lane is	Шығу жолының ені
+The roads'	Жолдардағыдай
+How wide the footway round this corner is; 0: none	Осы бұрыштағы жаяу жолдың ені; 0: жаяу жолсыз
+crossing and stop line	өткел және тоқтау сызығы
+A zebra crossing over this arm	Осы кіреберіс арқылы жаяу жүргіншілер өткелі
+At	Орны:
+By the corners	Бұрыштарда
+Its near edge this far out from the centre (or drag it in the plan)	Оның жақын жиегі орталықтан осыншама қашықтықта (немесе планда сүйреңіз)
+The junction's	Қиылыстағыдай
+How wide it is along the road	Оның жол бойымен ені
+After the crossing	Өткелден кейін
+This far out from the centre (or drag it in the plan); the ways through begin at it	Орталықтан осыншама қашықтықта (немесе планда сүйреңіз); өту жолдары содан басталады
+Island	Аралшық
+Raised	Көтеріңкі
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Айналасында жиегі бар көтеріңкі, жаяу жолдар сияқты тақталған; жаяу жүргіншілер оның үстімен өте алады
+Only painted on the road: an outline and hatching	Тек жолға таңбаланған: контур және штрих
+Rounded	Дөңгелектеу
+Its corners rounded this much	Бұрыштары осыншама дөңгелектенген
+Corner	Бұрыш
+East of the centre	Орталықтан шығысқа
+North of the centre	Орталықтан солтүстікке
+corners	бұрыш
+drag them in the plan; Del removes the picked ones	оларды планда сүйреңіз; Del таңдалғандарды алады
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Оның ұштары үстінде жатқан жаяу жолға немесе аралшыққа жалғанады (3 м шегінде): оларды планда сүйреңіз.
+Way through	Қиылыстан өту жолы
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Бұл жол алынды. Оны «Жол» құралымен қайта салыңыз.
+Given by the lane's arrows	Жолақ көрсеткілері бойынша
+Added by hand	Қолмен қосылған
+Runs round the slip lane, along its kerb	Шығу жолымен, оның жиегі бойымен өтеді
+How far it runs on straight from the stop line before it turns	Бұрылар алдында тоқтау сызығынан түзу қанша жүреді
+How far it comes in straight to the lane out	Шығатын жолаққа дейін түзу қанша келеді
+As drawn by itself	Өзі салынғандай
+Forget the bend: the smooth turn again	Иілуді ұмыту: қайтадан тегіс бұрылыс
+Drag its two handles in the plan to bend it (round an island, say)	Иілу үшін оның екі тұтқасын планда сүйреңіз (мысалы, аралшықты айналдыру)
+Take it away	Жолды алу
+No traffic goes this way (Del)	Бұл жолмен көлік жүрмейді (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Аралшық бұрыштарын басыңыз; бірінші бұрышты қайта басу, қос шерту немесе Enter оны тұйықтайды. Backspace: соңғы бұрышты қайтару, Esc: тоқтату
+Drag from one footway or island across the road to the other: a zebra crossing	Бір жаяу жолдан немесе аралшықтан жол арқылы екіншісіне сүйреңіз: жаяу жүргіншілер өткелі
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Кіретін жолақтан (оның тоқтау сызығынан) шығатын жолаққа сүйреңіз: жаңа өту жолы
+road	жол
+back	кері
+way out	бағыты
+length	ұзындық
+off the centre	ығысу
+lanes hold for	жолақтар сақталады
+taper	өтпелі учаске
+across	көлденең
+radius	радиус
+pull	тартылу
+crossing at	өткел орны
+stop line at	тоқтау сызығы орны
+moved by	жылжу
+Show the whole junction (F)	Бүкіл қиылысты көрсету (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Сүйреу (немесе оң жақпен): көріністі бұру, ортаңғы сүйреу: жылжыту, дөңгелек: масштаб

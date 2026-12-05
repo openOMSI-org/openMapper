@@ -3624,3 +3624,194 @@ Change in the junction creator…	Modifier dans le créateur de carrefours…
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Ouvre ce carrefour dans le créateur de carrefours complexes : ses branches, ses angles, ses passages piétons et ses types de route
 Make it a complex junction…	En faire un carrefour complexe…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Ouvre le créateur de carrefours complexes sur les routes de ce carrefour automatique : angles, passages piétons et marquages à votre goût
+A slip lane needs a round corner: give the corner a radius	Une bretelle a besoin d'un angle arrondi : donnez un rayon à l'angle
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	L'angle de la bretelle est trop petit pour son îlot : agrandissez le rayon de l'angle ou rétrécissez la bretelle
+A way through crosses an island: bend it round, or move the island	Un trajet traverse un îlot : courbez-le pour le contourner, ou déplacez l'îlot
+a lane has no lane of the road to come from or go on in	une voie n'a pas de voie de la route d'où venir ou où continuer
+A junction keeps two arms at least	Un carrefour garde au moins deux branches
+An arm keeps one lane at least	Une branche garde au moins une voie
+An island keeps three corners at least: delete the island instead	Un îlot garde au moins trois angles : supprimez plutôt l'îlot entier
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Les branches reliées à des routes de la carte ne peuvent pas être inversées : inversez-le avant de le poser sur la carte
+Crossroads	Carrefour en croix
+Four arms at right angles	Quatre branches à angle droit
+T junction	Carrefour en T
+A road ending at another that runs on	Une route qui aboutit sur une autre qui continue
+Y junction	Carrefour en Y
+Three arms, two of them at a sharp angle	Trois branches, dont deux à angle aigu
+Five arms	Cinq branches
+Five arms at uneven angles	Cinq branches à angles inégaux
+Crossroads with turn lanes	Carrefour avec voies de virage
+Every arm widens to a lane of its own for turning across, with a splitter island	Chaque branche s'élargit en une voie propre pour tourner en coupant la circulation, avec un îlot séparateur
+Crossroads with slip lanes	Carrefour avec bretelles
+Every corner has a slip lane cut off by an island, with a crossing over it	Chaque angle a une bretelle séparée par un îlot, avec un passage piéton dessus
+not on the map yet	pas encore sur la carte
+Junction editor	Éditeur de carrefours
+Click where the roads meet: their ends become the junction's arms	Cliquez là où les routes se rejoignent : leurs extrémités deviennent les branches du carrefour
+Click where the junction goes: its arms join the roads they reach there	Cliquez là où va le carrefour : ses branches se relient aux routes qu'elles atteignent
+Back to the editor (Esc)	Retour à l'éditeur (Esc)
+arms joined to roads there; the others get a new road	branches reliées à des routes ; les autres reçoivent une nouvelle route
+A new junction: put it on the map again to join it to the roads there	Un nouveau carrefour : posez-le de nouveau sur la carte pour le relier aux routes
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Recommencer à partir d'un modèle, avec le type de route de la branche choisie (Ctrl+Z annule)
+From the map…	Depuis la carte…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Cliquez sur la carte là où des routes se rejoignent : leurs extrémités deviennent les branches, une route qui passe est coupée en deux, un carrefour existant est repris (un carrefour fait ici s'ouvre pour être modifié)
+Move on the map…	Déplacer sur la carte…
+Put on the map…	Poser sur la carte…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Cliquez sur la carte là où va le carrefour : chaque branche se relie à la route dont elle atteint l'extrémité libre (en prenant sa direction et son type), les autres reçoivent une nouvelle route. Rien n'est construit tant que vous ne le construisez pas
+Apply on the map	Appliquer sur la carte
+Build on the map	Construire sur la carte
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Pose le carrefour sur la carte comme un seul objet avec ses voies et ses trottoirs : les routes de la carte sont raccourcies ou prolongées jusqu'aux branches, les branches sans route reçoivent une route de 20 m, le terrain est ajusté. Une seule étape : Ctrl+Z sur la carte l'annule
+Put it on the map first	Posez-le d'abord sur la carte
+Put right what the line at the bottom marks red first (every arm needs a road type)	Corrigez d'abord ce que la ligne du bas marque en rouge (chaque branche a besoin d'un type de route)
+Undo in the editor (Ctrl+Z)	Annuler dans l'éditeur (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Rétablir dans l'éditeur (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Choisir et déplacer (V) : les poignées changent la forme, les îlots et passages se déplacent
+Draw a raised island with a kerb, corner by corner (I)	Dessiner un îlot surélevé avec bordure, angle par angle (I)
+Draw a painted island: hatching on the road (H)	Dessiner un îlot peint : hachures sur la route (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Dessiner un passage piéton n'importe où, d'un trottoir ou îlot à un trottoir ou îlot (C)
+Draw a way through from a lane coming in to a lane going out (L)	Tracer un trajet d'une voie entrante à une voie sortante (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Supprimer la sélection (Del) : un trajet est retiré, un angle redevient arrondi
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Dupliquer la sélection (Ctrl+D) : îlots, passages, voies, branches
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Miroir (M) : les îlots et passages choisis par rapport à leur milieu ; si aucun n'est choisi, tout le carrefour d'est en ouest
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	Le plan et le carrefour en 3D côte à côte
+Only the plan	Le plan seulement
+Only the junction in 3D	Le carrefour en 3D seulement
+Show the traffic's ways through	Afficher les trajets de la circulation
+Show the footways' paths	Afficher les parcours piétons
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Accrochage : points au quart de mètre, directions au degré entier (Alt en déplaçant : l'inverse)
+Back to a window	Revenir en fenêtre
+Fill the screen	Plein écran
+put it on the map to build it	posez-le sur la carte pour le construire
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Construit : une étape sur la carte, Ctrl+Z là-bas l'annule. Modifiez ici et appliquez de nouveau, ou fermez cette fenêtre.
+No road ends there: every arm gets a new road	Aucune extrémité de route là : chaque branche reçoit une nouvelle route
+Picked	Sélection
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	objets sélectionnés : Del les supprime, Ctrl+D les duplique, M les inverse
+The junction	Le carrefour
+lanes	voies
+ · road	 · route
+A new arm halfway round the widest gap, of its neighbour's road type	Une nouvelle branche au milieu du plus large intervalle, avec le type de route de sa voisine
+Spread evenly	Répartir également
+The arms not joined to roads on the map spread evenly over the room the others leave	Les branches non reliées à des routes de la carte se répartissent également sur la place laissée par les autres
+Turn it	Tourner
+Turn the arms not joined to roads on the map round the centre	Fait tourner autour du centre les branches non reliées à des routes de la carte
+Set the kerb's radius of every round corner at once	Régler d'un coup le rayon de bordure de tous les angles arrondis
+How wide the zebra crossings are along the road (each arm may have its own)	Largeur des passages piétons le long de la route (chaque branche peut avoir la sienne)
+No zebra crossings over the arms	Pas de passages piétons sur les branches
+Keeps left	Conduite à gauche
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	De quel côté roule la circulation : la voie côté bordure tourne vers la bordure. Un carrefour sur la carte prend le côté de la carte
+All ways through as the arrows give	Tous les trajets comme les flèches l'indiquent
+Forget the ways taken away, added and bent by hand	Oublier les trajets retirés, ajoutés et courbés à la main
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Une autre branche comme celle-ci, au milieu du plus large intervalle à côté (Ctrl+D)
+Way out	Direction
+Drag or type; or drag the arm's end in the plan	Faites glisser ou saisissez ; ou tirez l'extrémité de la branche sur le plan
+Off the centre	Décalage
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	La ligne médiane de la branche est à cette distance à droite du centre (vers l'extérieur) : routes qui ne se rejoignent pas en un point
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Du centre à l'extrémité de la branche, où la route se raccorde. Jamais plus court que ce qu'il faut à ses angles, marquages et voies
+Zebra	Zèbre
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Un passage piéton sur cette branche, reliant les trottoirs de chaque côté (tirez-le le long de la branche sur le plan)
+A stop line across the lanes coming in; the ways through begin at it	Une ligne d'arrêt en travers des voies entrantes ; les trajets commencent là
+The road	La route
+Lanes at the stop line	Voies à la ligne d'arrêt
+Pick this lane to set it	Choisir cette voie pour la régler
+Turn lane across	Voie de traversée
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Une voie entrante de plus, au milieu, pour tourner en coupant la circulation ; la route s'élargit jusqu'à elle sur la longueur de raccordement
+Turn lane by the kerb	Voie de virage côté bordure
+A lane more coming in, by the kerb, for turning toward it	Une voie entrante de plus, côté bordure, pour tourner de ce côté
+Lanes as the road's	Voies comme celles de la route
+Forget the lanes laid out here: the road's own run straight through	Oublier les voies définies ici : celles de la route continuent tout droit
+Held for	Maintenues sur
+As given	Comme indiqué
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Sur quelle longueur après la ligne d'arrêt les voies gardent sa disposition (longueur d'une voie de virage)
+Over how long the roadway turns from the stop line's lanes into the road's	Sur quelle longueur la chaussée passe des voies de la ligne d'arrêt à celles de la route
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Relié à la route de la carte : son type est celui de cette route, pour qu'ils s'alignent. Autre type de route : construisez le carrefour, puis changez le type de la route.
+Road type	Type de route
+Goes	Sens
+In	Entrée
+Traffic on it comes into the junction	La circulation sur elle entre dans le carrefour
+Traffic on it leaves the junction	La circulation sur elle quitte le carrefour
+Across	En travers
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Son milieu, à droite de la ligne médiane de la branche vers l'extérieur (ou tirez-le sur le plan)
+How wide it is (or drag its edge's handle in the plan)	Sa largeur (ou tirez la poignée de son bord sur le plan)
+Arrows: the ways traffic may go from it	Flèches : où l'on peut aller depuis elle
+Back the way it came (a U-turn)	Retour d'où elle vient (demi-tour)
+Turn left	Tourner à gauche
+Turn right	Tourner à droite
+As it lies	Selon la position
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Selon sa position : côté bordure elle tourne à gauche, au milieu à droite, entre les deux tout droit
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Selon sa position : côté bordure elle tourne à droite, au milieu à gauche, entre les deux tout droit
+Lane on its left	Voie à gauche
+A lane like it on its left (looking out along the arm); the lanes further left move over	Une voie identique à sa gauche (vers l'extérieur le long de la branche) ; les voies plus à gauche se décalent
+Lane on its right	Voie à droite
+A lane like it on its right (looking out along the arm); the lanes further right move over	Une voie identique à sa droite (vers l'extérieur le long de la branche) ; les voies plus à droite se décalent
+This lane goes; the roadway narrows to the others	Cette voie disparaît ; la chaussée se rétrécit aux autres
+The arm's settings	Réglages de la branche
+Pick the arm this lane belongs to	Choisir la branche de cette voie
+Corner between arms	Angle entre branches
+Round	Arrondi
+An arc of one radius (drag its diamond in the plan)	Un arc de rayon unique (tirez son losange sur le plan)
+Free	Libre
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Une courbe tracée librement : sur le plan, tirez les points où elle quitte chaque bordure et ses deux poignées
+Leaves this arm at	Quitte cette branche à
+How far out from the centre the kerb leaves this arm's line	À quelle distance du centre la bordure quitte la ligne de cette branche
+Meets the next at	Rejoint la suivante à
+How far out from the centre the kerb meets the next arm's line	À quelle distance du centre la bordure rejoint la ligne de la branche suivante
+Pull	Tension
+How far the curve runs on along this arm's kerb before it bends	Sur quelle longueur la courbe suit la bordure de cette branche avant de s'infléchir
+How far it comes in along the next arm's kerb	Sur quelle longueur elle arrive le long de la bordure de la branche suivante
+Slip lane	Bretelle
+With an island	Avec îlot
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	La circulation qui tourne a sa propre voie autour de l'angle, séparée du carrefour par un îlot, avec un passage piéton dessus
+How wide the slip lane is	Largeur de la bretelle
+The roads'	Comme les routes
+How wide the footway round this corner is; 0: none	Largeur du trottoir autour de cet angle ; 0 : aucun
+crossing and stop line	passage et ligne d'arrêt
+A zebra crossing over this arm	Un passage piéton sur cette branche
+At	À
+By the corners	Aux angles
+Its near edge this far out from the centre (or drag it in the plan)	Son bord proche est à cette distance du centre (ou tirez-le sur le plan)
+The junction's	Comme le carrefour
+How wide it is along the road	Sa largeur le long de la route
+After the crossing	Après le passage
+This far out from the centre (or drag it in the plan); the ways through begin at it	À cette distance du centre (ou tirez-la sur le plan) ; les trajets commencent là
+Island	Îlot
+Raised	Surélevé
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Surélevé avec une bordure tout autour, pavé comme les trottoirs ; les piétons peuvent le traverser
+Only painted on the road: an outline and hatching	Seulement peint sur la route : un contour et des hachures
+Rounded	Arrondi
+Its corners rounded this much	Ses angles sont arrondis de cette valeur
+Corner	Angle
+East of the centre	À l'est du centre
+North of the centre	Au nord du centre
+corners	angles
+drag them in the plan; Del removes the picked ones	tirez-les sur le plan ; Del supprime ceux choisis
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Ses extrémités se relient au trottoir ou à l'îlot sur lequel elles reposent (à moins de 3 m) : tirez-les sur le plan.
+Way through	Trajet
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Ce trajet est retiré. Tracez-le de nouveau avec l'outil « Trajet ».
+Given by the lane's arrows	Selon les flèches de la voie
+Added by hand	Ajouté à la main
+Runs round the slip lane, along its kerb	Contourne la bretelle, le long de sa bordure
+How far it runs on straight from the stop line before it turns	Sur quelle longueur il va tout droit depuis la ligne d'arrêt avant de tourner
+How far it comes in straight to the lane out	Sur quelle longueur il arrive tout droit sur la voie de sortie
+As drawn by itself	Comme tracé seul
+Forget the bend: the smooth turn again	Oublier la courbure : de nouveau le virage lisse
+Drag its two handles in the plan to bend it (round an island, say)	Tirez ses deux poignées sur le plan pour le courber (autour d'un îlot, par exemple)
+Take it away	Retirer
+No traffic goes this way (Del)	Aucune circulation par ce chemin (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Cliquez les angles de l'îlot ; cliquez de nouveau le premier, double-cliquez ou appuyez sur Enter pour le fermer. Backspace : retire le dernier angle, Esc : arrêter
+Drag from one footway or island across the road to the other: a zebra crossing	Tirez d'un trottoir ou îlot à l'autre à travers la route : un passage piéton
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Tirez d'une voie entrante (à sa ligne d'arrêt) vers une voie sortante : un nouveau trajet
+road	route
+back	retour
+way out	direction
+length	longueur
+off the centre	décalage
+lanes hold for	voies maintenues sur
+taper	raccordement
+across	en travers
+radius	rayon
+pull	tension
+crossing at	passage à
+stop line at	ligne d'arrêt à
+moved by	décalé de
+Show the whole junction (F)	Afficher tout le carrefour (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Glisser (ou clic droit) : tourner la vue, clic milieu : déplacer, molette : zoom

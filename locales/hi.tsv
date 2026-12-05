@@ -3626,3 +3626,194 @@ Change in the junction creator…	जंक्शन क्रिएटर म�
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	इस जंक्शन को जटिल जंक्शन क्रिएटर में खोलता है: इसके आर्म, कोने, क्रॉसिंग और सड़क प्रकार
 Make it a complex junction…	इसे जटिल जंक्शन बनाएँ…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	इस स्वचालित जंक्शन की सड़कों पर जटिल जंक्शन क्रिएटर खोलता है: अपने कोने, क्रॉसिंग और मार्किंग
+A slip lane needs a round corner: give the corner a radius	स्लिप लेन के लिए गोल कोना चाहिए: कोने की त्रिज्या तय करें
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	स्लिप लेन का कोना उसके आइलैंड के लिए बहुत छोटा है: कोने की त्रिज्या बढ़ाएँ या स्लिप लेन को पतला करें
+A way through crosses an island: bend it round, or move the island	एक पथ आइलैंड के आर-पार जाता है: उसे घुमाकर निकालें, या आइलैंड हटाएँ
+a lane has no lane of the road to come from or go on in	किसी लेन के पास सड़क की ऐसी कोई लेन नहीं है जहाँ से वह आए या जहाँ आगे जाए
+A junction keeps two arms at least	जंक्शन में कम से कम दो आर्म रहने चाहिए
+An arm keeps one lane at least	आर्म में कम से कम एक लेन रहनी चाहिए
+An island keeps three corners at least: delete the island instead	आइलैंड में कम से कम तीन कोने रहने चाहिए: इसके बजाय आइलैंड हटाएँ
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	मैप की सड़कों से जुड़े आर्म का दर्पण नहीं बन सकता: मैप पर रखने से पहले दर्पण करें
+Crossroads	चौराहा
+Four arms at right angles	समकोण पर चार आर्म
+T junction	T जंक्शन
+A road ending at another that runs on	एक सड़क जो आगे जाती दूसरी सड़क पर खत्म होती है
+Y junction	Y जंक्शन
+Three arms, two of them at a sharp angle	तीन आर्म, जिनमें से दो तीखे कोण पर
+Five arms	पाँच आर्म
+Five arms at uneven angles	असमान कोणों पर पाँच आर्म
+Crossroads with turn lanes	टर्न लेन वाला चौराहा
+Every arm widens to a lane of its own for turning across, with a splitter island	हर आर्म सामने से मुड़ने के लिए अपनी अलग लेन तक चौड़ा होता है, स्प्लिटर आइलैंड के साथ
+Crossroads with slip lanes	स्लिप लेन वाला चौराहा
+Every corner has a slip lane cut off by an island, with a crossing over it	हर कोने पर आइलैंड से कटी स्लिप लेन है, जिस पर क्रॉसिंग है
+not on the map yet	अभी मैप पर नहीं
+Junction editor	जंक्शन संपादक
+Click where the roads meet: their ends become the junction's arms	वहाँ क्लिक करें जहाँ सड़कें मिलती हैं: उनके सिरे जंक्शन के आर्म बन जाएँगे
+Click where the junction goes: its arms join the roads they reach there	वहाँ क्लिक करें जहाँ जंक्शन बनना है: उसके आर्म वहाँ पहुँचने वाली सड़कों से जुड़ेंगे
+Back to the editor (Esc)	संपादक पर वापस (Esc)
+arms joined to roads there; the others get a new road	आर्म वहाँ सड़कों से जुड़े; बाकी को नई सड़क मिलेगी
+A new junction: put it on the map again to join it to the roads there	नया जंक्शन: उसे सड़कों से जोड़ने के लिए फिर से मैप पर रखें
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	टेम्पलेट से दोबारा शुरू करें, चुने हुए आर्म के सड़क प्रकार के साथ (Ctrl+Z वापस ले लेता है)
+From the map…	मैप से…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	मैप पर वहाँ क्लिक करें जहाँ सड़कें मिलती हैं: उनके सिरे आर्म बनेंगे, पास से गुज़रती सड़क दो टुकड़ों में कटेगी, वहाँ का जंक्शन बदल दिया जाएगा (यहाँ बनाया गया जंक्शन बदलाव के लिए खुलेगा)
+Move on the map…	मैप पर सरकाएँ…
+Put on the map…	मैप पर रखें…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	मैप पर वहाँ क्लिक करें जहाँ जंक्शन बनना है: हर आर्म उस सड़क से जुड़ेगा जिसके खुले सिरे तक वह पहुँचता है (उसकी दिशा और प्रकार लेकर), बाकी को नई सड़क मिलेगी। जब तक आप बनाएँ नहीं, कुछ नहीं बनता
+Apply on the map	मैप पर लागू करें
+Build on the map	मैप पर बनाएँ
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	जंक्शन को लेन और फ़ुटपाथ के साथ एक ऑब्जेक्ट के रूप में मैप पर रखता है: मैप की सड़कें आर्म तक काटी या बढ़ाई जाती हैं, बिना सड़क वाले आर्म को 20 m की सड़क मिलती है, ज़मीन उसके अनुसार ढाली जाती है। एक ही स्टेप: मैप पर Ctrl+Z इसे वापस ले लेता है
+Put it on the map first	पहले इसे मैप पर रखें
+Put right what the line at the bottom marks red first (every arm needs a road type)	पहले नीचे की पंक्ति में लाल निशान वाली चीज़ें ठीक करें (हर आर्म को सड़क प्रकार चाहिए)
+Undo in the editor (Ctrl+Z)	संपादक में पूर्ववत करें (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	संपादक में फिर करें (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	चुनें और खींचें (V): हैंडल से आकार बदलता है, आइलैंड और क्रॉसिंग खिसकते हैं
+Draw a raised island with a kerb, corner by corner (I)	कर्ब वाला ऊँचा आइलैंड बनाएँ, कोना दर कोना (I)
+Draw a painted island: hatching on the road (H)	रंगे हुए आइलैंड बनाएँ: सड़क पर धारियाँ (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	कहीं भी ज़ेब्रा क्रॉसिंग बनाएँ, फ़ुटपाथ या आइलैंड से फ़ुटपाथ या आइलैंड तक (C)
+Draw a way through from a lane coming in to a lane going out (L)	आती हुई लेन से जाती हुई लेन तक पथ बनाएँ (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	चुना हुआ हटाएँ (Del): पथ हट जाता है, कोना फिर गोल हो जाता है
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	चुना हुआ डुप्लिकेट करें (Ctrl+D): आइलैंड, क्रॉसिंग, लेन, आर्म
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	दर्पण (M): चुने हुए आइलैंड और क्रॉसिंग उनके बीच के हिसाब से; कुछ न चुना हो तो पूरा जंक्शन पूर्व से पश्चिम
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	प्लान और जंक्शन 3D में, साथ-साथ
+Only the plan	सिर्फ़ प्लान
+Only the junction in 3D	सिर्फ़ 3D में जंक्शन
+Show the traffic's ways through	ट्रैफ़िक के पथ दिखाएँ
+Show the footways' paths	फ़ुटपाथ के पथ दिखाएँ
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	स्नैप: बिंदु पाव मीटर तक, दिशाएँ पूरे डिग्री तक (खींचते समय Alt: उल्टा)
+Back to a window	विंडो में वापस
+Fill the screen	पूरी स्क्रीन
+put it on the map to build it	इसे बनाने के लिए मैप पर रखें
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	बन गया: मैप पर एक स्टेप, वहाँ Ctrl+Z इसे वापस ले लेता है। यहाँ बदलें और फिर लागू करें, या यह विंडो बंद करें।
+No road ends there: every arm gets a new road	वहाँ कोई सड़क का सिरा नहीं: हर आर्म को नई सड़क मिलेगी
+Picked	चुना गया
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	चीज़ें चुनी गईं: Del हटाता है, Ctrl+D डुप्लिकेट करता है, M दर्पण बनाता है
+The junction	जंक्शन
+lanes	लेन
+ · road	 · सड़क
+A new arm halfway round the widest gap, of its neighbour's road type	सबसे चौड़े अंतराल के ठीक बीच में नया आर्म, पड़ोसी के सड़क प्रकार का
+Spread evenly	बराबर फैलाएँ
+The arms not joined to roads on the map spread evenly over the room the others leave	मैप की सड़कों से न जुड़े आर्म बाकियों से बची जगह में बराबर फैलते हैं
+Turn it	घुमाएँ
+Turn the arms not joined to roads on the map round the centre	मैप की सड़कों से न जुड़े आर्म को केंद्र के चारों ओर घुमाएँ
+Set the kerb's radius of every round corner at once	सभी गोल कोनों के कर्ब की त्रिज्या एक साथ तय करें
+How wide the zebra crossings are along the road (each arm may have its own)	ज़ेब्रा क्रॉसिंग सड़क के साथ कितनी चौड़ी हों (हर आर्म की अपनी हो सकती है)
+No zebra crossings over the arms	आर्म पर कोई ज़ेब्रा क्रॉसिंग नहीं
+Keeps left	बाएँ चलता है
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	ट्रैफ़िक किस ओर चलता है: कर्ब की लेन कर्ब की ओर मुड़ती है। मैप पर जंक्शन मैप की दिशा लेता है
+All ways through as the arrows give	सभी पथ तीरों के अनुसार
+Forget the ways taken away, added and bent by hand	हाथ से हटाए, जोड़े और मोड़े गए पथ भुला दें
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	इसके बगल के चौड़े अंतराल के बीच में इसी जैसा एक और आर्म (Ctrl+D)
+Way out	बाहर की दिशा
+Drag or type; or drag the arm's end in the plan	खींचें या लिखें; या प्लान पर आर्म का सिरा खींचें
+Off the centre	केंद्र से हटकर
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	आर्म की बीच की रेखा केंद्र से इतनी दाईं ओर (बाहर की ओर देखते हुए): सड़कें जो एक बिंदु पर नहीं मिलतीं
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	केंद्र से आर्म के सिरे तक, जहाँ उसकी सड़क जुड़ती है। यह कभी भी उसके कोनों, मार्किंग और लेन की ज़रूरत से छोटा नहीं होता
+Zebra	ज़ेब्रा
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	इस आर्म पर ज़ेब्रा क्रॉसिंग, जो दोनों ओर के फ़ुटपाथ जोड़ती है (प्लान पर इसे आर्म के साथ खींचें)
+A stop line across the lanes coming in; the ways through begin at it	आती हुई लेन के आर-पार स्टॉप लाइन; पथ यहीं से शुरू होते हैं
+The road	सड़क
+Lanes at the stop line	स्टॉप लाइन पर लेन
+Pick this lane to set it	इसे सेट करने के लिए यह लेन चुनें
+Turn lane across	सामने से मुड़ने की लेन
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	बीच के पास एक और आती हुई लेन, सामने के ट्रैफ़िक को काटकर मुड़ने के लिए; सड़क टेपर पर उस तक चौड़ी होती है
+Turn lane by the kerb	कर्ब के पास मुड़ने की लेन
+A lane more coming in, by the kerb, for turning toward it	कर्ब के पास एक और आती हुई लेन, उसकी ओर मुड़ने के लिए
+Lanes as the road's	सड़क जैसी लेन
+Forget the lanes laid out here: the road's own run straight through	यहाँ बिछाई लेन भुला दें: सड़क की अपनी लेन सीधी चलती हैं
+Held for	इतनी दूर तक
+As given	जैसा तय है
+How far the lanes keep the stop line's layout past it (a turn lane's length)	स्टॉप लाइन के बाद लेन कितनी दूर तक उसका लेआउट रखती हैं (मुड़ने की लेन की लंबाई)
+Over how long the roadway turns from the stop line's lanes into the road's	सड़क कितनी लंबाई में स्टॉप लाइन की लेन से सड़क की लेन में बदलती है
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	मैप की सड़क से जुड़ा: इसका प्रकार उसी सड़क का है, ताकि मेल बैठे। दूसरा सड़क प्रकार: जंक्शन बनाएँ, फिर सड़क का प्रकार बदलें।
+Road type	सड़क का प्रकार
+Goes	दिशा
+In	अंदर
+Traffic on it comes into the junction	इस पर ट्रैफ़िक जंक्शन में आता है
+Traffic on it leaves the junction	इस पर ट्रैफ़िक जंक्शन से निकलता है
+Across	आर-पार
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	इसका बीच, बाहर देखते हुए आर्म की बीच की रेखा के दाईं ओर (या प्लान पर खींचें)
+How wide it is (or drag its edge's handle in the plan)	यह कितनी चौड़ी है (या प्लान पर इसके किनारे का हैंडल खींचें)
+Arrows: the ways traffic may go from it	तीर: इससे ट्रैफ़िक किन दिशाओं में जा सकता है
+Back the way it came (a U-turn)	जिधर से आया उधर वापस (यू-टर्न)
+Turn left	बाएँ मुड़ें
+Turn right	दाएँ मुड़ें
+As it lies	जैसी स्थिति है
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	स्थिति के अनुसार: कर्ब के पास बाएँ, बीच के पास दाएँ, बीच की लेन सीधी
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	स्थिति के अनुसार: कर्ब के पास दाएँ, बीच के पास बाएँ, बीच की लेन सीधी
+Lane on its left	बाईं ओर लेन
+A lane like it on its left (looking out along the arm); the lanes further left move over	इसके बाईं ओर इसी जैसी लेन (आर्म के साथ बाहर देखते हुए); उससे बाएँ की लेन खिसक जाती हैं
+Lane on its right	दाईं ओर लेन
+A lane like it on its right (looking out along the arm); the lanes further right move over	इसके दाईं ओर इसी जैसी लेन (आर्म के साथ बाहर देखते हुए); उससे दाएँ की लेन खिसक जाती हैं
+This lane goes; the roadway narrows to the others	यह लेन हट जाती है; सड़क बाकी लेन तक सँकरी हो जाती है
+The arm's settings	आर्म की सेटिंग
+Pick the arm this lane belongs to	इस लेन का आर्म चुनें
+Corner between arms	आर्म के बीच का कोना
+Round	गोल
+An arc of one radius (drag its diamond in the plan)	एक त्रिज्या का चाप (प्लान पर इसका हीरा खींचें)
+Free	मुक्त
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	खुले हाथ से बनी वक्र रेखा: प्लान पर खींचें कि वह हर कर्ब से कहाँ निकलती है और उसके दो हैंडल
+Leaves this arm at	इस आर्म से निकलता है
+How far out from the centre the kerb leaves this arm's line	केंद्र से कितनी दूर कर्ब इस आर्म की रेखा से हटता है
+Meets the next at	अगले से मिलता है
+How far out from the centre the kerb meets the next arm's line	केंद्र से कितनी दूर कर्ब अगले आर्म की रेखा से मिलता है
+Pull	खिंचाव
+How far the curve runs on along this arm's kerb before it bends	मुड़ने से पहले वक्र इस आर्म के कर्ब के साथ कितना आगे जाता है
+How far it comes in along the next arm's kerb	यह अगले आर्म के कर्ब के साथ कितना अंदर आता है
+Slip lane	स्लिप लेन
+With an island	आइलैंड के साथ
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	मुड़ने वाला ट्रैफ़िक कोने के चारों ओर अपनी लेन लेता है, जो आइलैंड से जंक्शन से कटी है, उस पर ज़ेब्रा क्रॉसिंग है
+How wide the slip lane is	स्लिप लेन कितनी चौड़ी है
+The roads'	सड़कों जितनी
+How wide the footway round this corner is; 0: none	इस कोने पर फ़ुटपाथ कितना चौड़ा है; 0: कोई नहीं
+crossing and stop line	क्रॉसिंग और स्टॉप लाइन
+A zebra crossing over this arm	इस आर्म पर ज़ेब्रा क्रॉसिंग
+At	स्थान
+By the corners	कोनों के पास
+Its near edge this far out from the centre (or drag it in the plan)	इसका नज़दीकी किनारा केंद्र से इतनी दूर (या प्लान पर खींचें)
+The junction's	जंक्शन जितनी
+How wide it is along the road	सड़क के साथ यह कितनी चौड़ी है
+After the crossing	क्रॉसिंग के बाद
+This far out from the centre (or drag it in the plan); the ways through begin at it	केंद्र से इतनी दूर (या प्लान पर खींचें); पथ यहीं से शुरू होते हैं
+Island	आइलैंड
+Raised	ऊँचा
+Raised with a kerb round it, paved like the footways; walkers may cross over it	चारों ओर कर्ब के साथ ऊँचा, फ़ुटपाथ जैसा पक्का; पैदल यात्री इस पर से पार कर सकते हैं
+Only painted on the road: an outline and hatching	सड़क पर सिर्फ़ रंगा हुआ: रूपरेखा और धारियाँ
+Rounded	गोलाई
+Its corners rounded this much	इसके कोने इतने गोल किए गए
+Corner	कोना
+East of the centre	केंद्र के पूर्व में
+North of the centre	केंद्र के उत्तर में
+corners	कोने
+drag them in the plan; Del removes the picked ones	इन्हें प्लान पर खींचें; Del चुने हुए कोने हटाता है
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	इसके सिरे उस फ़ुटपाथ या आइलैंड से जुड़ते हैं जिस पर वे हैं (3 m के भीतर): इन्हें प्लान पर खींचें।
+Way through	जंक्शन से होकर पथ
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	यह पथ हटाया गया है। इसे «पथ» टूल से फिर बनाएँ।
+Given by the lane's arrows	लेन के तीरों के अनुसार
+Added by hand	हाथ से जोड़ा गया
+Runs round the slip lane, along its kerb	स्लिप लेन के चारों ओर, उसके कर्ब के साथ चलता है
+How far it runs on straight from the stop line before it turns	मुड़ने से पहले यह स्टॉप लाइन से कितनी दूर सीधा चलता है
+How far it comes in straight to the lane out	यह जाती हुई लेन तक कितनी दूर सीधा आता है
+As drawn by itself	अपने आप जैसा बना
+Forget the bend: the smooth turn again	मोड़ भुला दें: फिर से सहज मोड़
+Drag its two handles in the plan to bend it (round an island, say)	इसे मोड़ने के लिए प्लान पर इसके दो हैंडल खींचें (जैसे आइलैंड के चारों ओर)
+Take it away	हटाएँ
+No traffic goes this way (Del)	इस रास्ते कोई ट्रैफ़िक नहीं जाता (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	आइलैंड के कोनों पर क्लिक करें; इसे बंद करने के लिए पहले कोने पर फिर क्लिक करें, डबल-क्लिक करें या Enter दबाएँ। Backspace: पिछला कोना हटाएँ, Esc: रोकें
+Drag from one footway or island across the road to the other: a zebra crossing	एक फ़ुटपाथ या आइलैंड से सड़क पार दूसरे तक खींचें: ज़ेब्रा क्रॉसिंग
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	आती हुई लेन (उसकी स्टॉप लाइन पर) से जाती हुई लेन तक खींचें: नया पथ
+road	सड़क
+back	वापसी
+way out	बाहर की दिशा
+length	लंबाई
+off the centre	केंद्र से हटकर
+lanes hold for	लेन इतनी दूर तक
+taper	टेपर
+across	आर-पार
+radius	त्रिज्या
+pull	खिंचाव
+crossing at	क्रॉसिंग यहाँ
+stop line at	स्टॉप लाइन यहाँ
+moved by	खिसका
+Show the whole junction (F)	पूरा जंक्शन दिखाएँ (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	खींचें (या दायाँ बटन खींचें): व्यू घुमाएँ, बीच का बटन खींचें: खिसकाएँ, व्हील: ज़ूम

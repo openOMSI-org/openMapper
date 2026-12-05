@@ -3626,3 +3626,194 @@ Change in the junction creator…	Ubah di pembuat persimpangan…
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Membuka persimpangan ini di pembuat persimpangan kompleks: lengan, sudut, penyeberangan, dan jenis jalannya
 Make it a complex junction…	Jadikan persimpangan kompleks…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Membuka pembuat persimpangan kompleks pada jalan persimpangan otomatis ini: sudut, penyeberangan, dan marka jalan sendiri
+A slip lane needs a round corner: give the corner a radius	Lajur belok bebas butuh sudut membulat: beri sudut itu radius
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	Sudut lajur belok bebas terlalu kecil untuk pulaunya: perbesar radius sudut atau persempit lajur belok bebas
+A way through crosses an island: bend it round, or move the island	Jalur lintas memotong sebuah pulau: lengkungkan mengitarinya, atau geser pulaunya
+a lane has no lane of the road to come from or go on in	Sebuah lajur tidak punya lajur jalan untuk asal atau kelanjutannya
+A junction keeps two arms at least	Persimpangan minimal punya dua lengan
+An arm keeps one lane at least	Lengan minimal punya satu lajur
+An island keeps three corners at least: delete the island instead	Pulau minimal punya tiga sudut: hapus saja seluruh pulaunya
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Lengan yang tersambung ke jalan di peta tidak bisa dicerminkan: cerminkan sebelum menaruhnya di peta
+Crossroads	Persimpangan empat
+Four arms at right angles	Empat lengan bersiku-siku
+T junction	Pertigaan T
+A road ending at another that runs on	Jalan yang berakhir di jalan lain yang terus berlanjut
+Y junction	Pertigaan Y
+Three arms, two of them at a sharp angle	Tiga lengan, dua di antaranya bersudut tajam
+Five arms	Lima lengan
+Five arms at uneven angles	Lima lengan dengan sudut tidak rata
+Crossroads with turn lanes	Persimpangan empat dengan lajur belok
+Every arm widens to a lane of its own for turning across, with a splitter island	Setiap lengan melebar menjadi lajur sendiri untuk belok memotong arus, dengan pulau pemisah
+Crossroads with slip lanes	Persimpangan empat dengan lajur belok bebas
+Every corner has a slip lane cut off by an island, with a crossing over it	Setiap sudut punya lajur belok bebas yang dipisah pulau, dengan penyeberangan di atasnya
+not on the map yet	belum ada di peta
+Junction editor	Editor persimpangan
+Click where the roads meet: their ends become the junction's arms	Klik di tempat jalan-jalan bertemu: ujungnya menjadi lengan persimpangan
+Click where the junction goes: its arms join the roads they reach there	Klik di tempat persimpangan berada: lengannya tersambung ke jalan yang dijangkau di sana
+Back to the editor (Esc)	Kembali ke editor (Esc)
+arms joined to roads there; the others get a new road	lengan tersambung ke jalan di sana; sisanya mendapat jalan baru
+A new junction: put it on the map again to join it to the roads there	Persimpangan baru: taruh lagi di peta untuk menyambungkannya ke jalan di sana
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Mulai lagi dari templat, dengan jenis jalan lengan yang dipilih (Ctrl+Z membatalkan)
+From the map…	Dari peta…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Klik di peta tempat jalan-jalan bertemu: ujungnya menjadi lengan, jalan yang melintas dipotong jadi dua, persimpangan di sana diambil alih (yang dibuat di sini terbuka untuk diubah)
+Move on the map…	Pindah di peta…
+Put on the map…	Taruh di peta…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Klik di peta tempat persimpangan berada: setiap lengan tersambung ke jalan yang ujung bebasnya dijangkau (mengikuti arah dan jenisnya), sisanya mendapat jalan baru. Tidak ada yang dibangun sampai Anda membangunnya
+Apply on the map	Terapkan di peta
+Build on the map	Bangun di peta
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Menaruh persimpangan di peta sebagai satu objek dengan lajur dan trotoarnya: jalan di peta dipotong atau diperpanjang sampai ke lengan, lengan tanpa jalan mendapat jalan 20 m, tanah disesuaikan. Satu langkah: Ctrl+Z di peta membatalkannya
+Put it on the map first	Taruh di peta dulu
+Put right what the line at the bottom marks red first (every arm needs a road type)	Perbaiki dulu yang ditandai merah di baris bawah (setiap lengan butuh jenis jalan)
+Undo in the editor (Ctrl+Z)	Urungkan di editor (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Ulangi di editor (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Pilih dan seret (V): gagang mengubah bentuk, pulau dan penyeberangan berpindah
+Draw a raised island with a kerb, corner by corner (I)	Gambar pulau tinggi dengan tepi jalan, sudut demi sudut (I)
+Draw a painted island: hatching on the road (H)	Gambar pulau cat: garis arsir di jalan (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Gambar penyeberangan zebra di mana saja, dari trotoar atau pulau ke trotoar atau pulau (C)
+Draw a way through from a lane coming in to a lane going out (L)	Gambar jalur lintas dari lajur masuk ke lajur keluar (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Hapus yang dipilih (Del): jalur lintas dihilangkan, sudut kembali membulat
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Duplikat yang dipilih (Ctrl+D): pulau, penyeberangan, lajur, lengan
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Cermin (M): pulau dan penyeberangan yang dipilih terhadap titik tengahnya; jika tidak ada yang dipilih, seluruh persimpangan timur ke barat
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	Denah dan persimpangan dalam 3D berdampingan
+Only the plan	Hanya denah
+Only the junction in 3D	Hanya persimpangan dalam 3D
+Show the traffic's ways through	Tampilkan jalur lintas kendaraan
+Show the footways' paths	Tampilkan jalur trotoar
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Tempel: titik per seperempat meter, arah per derajat bulat (Alt saat menyeret: sebaliknya)
+Back to a window	Kembali ke jendela
+Fill the screen	Layar penuh
+put it on the map to build it	taruh di peta untuk membangunnya
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Dibangun: satu langkah di peta, Ctrl+Z di sana membatalkannya. Ubah di sini lalu terapkan lagi, atau tutup jendela ini.
+No road ends there: every arm gets a new road	Tidak ada ujung jalan di sana: setiap lengan mendapat jalan baru
+Picked	Dipilih
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	hal dipilih: Del menghapus, Ctrl+D menduplikasi, M mencerminkan
+The junction	Persimpangan
+lanes	lajur
+ · road	 · jalan
+A new arm halfway round the widest gap, of its neighbour's road type	Lengan baru di tengah celah terlebar, dengan jenis jalan tetangganya
+Spread evenly	Sebar merata
+The arms not joined to roads on the map spread evenly over the room the others leave	Lengan yang tidak tersambung ke jalan di peta disebar merata di ruang yang ditinggalkan lengan lain
+Turn it	Putar
+Turn the arms not joined to roads on the map round the centre	Putar lengan yang tidak tersambung ke jalan di peta mengelilingi pusat
+Set the kerb's radius of every round corner at once	Atur radius tepi jalan semua sudut membulat sekaligus
+How wide the zebra crossings are along the road (each arm may have its own)	Selebar apa penyeberangan zebra di sepanjang jalan (tiap lengan boleh punya sendiri)
+No zebra crossings over the arms	Tanpa penyeberangan zebra di lengan
+Keeps left	Lajur kiri
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Sisi lalu lintas: lajur tepi jalan berbelok ke arah tepi jalan. Persimpangan di peta mengikuti peta
+All ways through as the arrows give	Semua jalur lintas sesuai panah
+Forget the ways taken away, added and bent by hand	Lupakan jalur lintas yang dihapus, ditambah, dan dilengkungkan dengan tangan
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Satu lengan lagi seperti ini, di tengah celah yang lebih lebar di sebelahnya (Ctrl+D)
+Way out	Arah keluar
+Drag or type; or drag the arm's end in the plan	Seret atau ketik; atau seret ujung lengan di denah
+Off the centre	Bergeser dari pusat
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	Garis tengah lengan sejauh ini di kanan pusat (menghadap keluar): jalan yang tidak bertemu di satu titik
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Dari pusat ke ujung lengan, tempat jalan tersambung. Tidak pernah lebih pendek dari yang dibutuhkan sudut, marka, dan lajurnya
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Penyeberangan zebra di lengan ini, menyambung trotoar di kedua sisi (seret sepanjang lengan di denah)
+A stop line across the lanes coming in; the ways through begin at it	Garis henti melintang di lajur masuk; jalur lintas dimulai dari sini
+The road	Jalan
+Lanes at the stop line	Lajur di garis henti
+Pick this lane to set it	Pilih lajur ini untuk mengaturnya
+Turn lane across	Lajur belok memotong
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Satu lajur masuk lagi, di dekat tengah, untuk belok memotong arus lawan; jalan melebar ke sana sepanjang runcing
+Turn lane by the kerb	Lajur belok di tepi jalan
+A lane more coming in, by the kerb, for turning toward it	Satu lajur masuk lagi, di tepi jalan, untuk belok ke arah itu
+Lanes as the road's	Lajur seperti jalan
+Forget the lanes laid out here: the road's own run straight through	Lupakan lajur yang diatur di sini: lajur jalan itu sendiri berjalan lurus
+Held for	Dipertahankan
+As given	Sesuai pengaturan
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Seberapa jauh lajur mempertahankan tata letak garis henti setelahnya (panjang lajur belok)
+Over how long the roadway turns from the stop line's lanes into the road's	Sepanjang apa badan jalan beralih dari lajur garis henti ke lajur jalan
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Tersambung ke jalan di peta: jenisnya mengikuti jalan itu agar sejajar. Jenis jalan lain: bangun persimpangan, lalu ubah jenis jalannya.
+Road type	Jenis jalan
+Goes	Arah
+In	Masuk
+Traffic on it comes into the junction	Lalu lintas di atasnya masuk ke persimpangan
+Traffic on it leaves the junction	Lalu lintas di atasnya keluar dari persimpangan
+Across	Melintang
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Tengahnya, di kanan garis tengah lengan menghadap keluar (atau seret di denah)
+How wide it is (or drag its edge's handle in the plan)	Selebar apa (atau seret gagang tepinya di denah)
+Arrows: the ways traffic may go from it	Panah: arah yang boleh dituju dari lajur ini
+Back the way it came (a U-turn)	Kembali ke arah asal (putar balik)
+Turn left	Belok kiri
+Turn right	Belok kanan
+As it lies	Sesuai posisi
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Sesuai posisinya: di tepi jalan belok kiri, di tengah belok kanan, di antaranya lurus
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Sesuai posisinya: di tepi jalan belok kanan, di tengah belok kiri, di antaranya lurus
+Lane on its left	Lajur di kirinya
+A lane like it on its left (looking out along the arm); the lanes further left move over	Lajur serupa di kirinya (menghadap keluar sepanjang lengan); lajur yang lebih kiri bergeser
+Lane on its right	Lajur di kanannya
+A lane like it on its right (looking out along the arm); the lanes further right move over	Lajur serupa di kanannya (menghadap keluar sepanjang lengan); lajur yang lebih kanan bergeser
+This lane goes; the roadway narrows to the others	Lajur ini dihapus; badan jalan menyempit mengikuti lajur lainnya
+The arm's settings	Pengaturan lengan
+Pick the arm this lane belongs to	Pilih lengan pemilik lajur ini
+Corner between arms	Sudut antar lengan
+Round	Bulat
+An arc of one radius (drag its diamond in the plan)	Busur satu radius (seret berlian di denah)
+Free	Bebas
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Kurva yang digambar bebas: seret titik keluarnya dari tiap tepi jalan dan dua gagangnya di denah
+Leaves this arm at	Keluar dari lengan ini di
+How far out from the centre the kerb leaves this arm's line	Sejauh apa dari pusat tepi jalan meninggalkan garis lengan ini
+Meets the next at	Bertemu lengan berikutnya di
+How far out from the centre the kerb meets the next arm's line	Sejauh apa dari pusat tepi jalan bertemu garis lengan berikutnya
+Pull	Tarikan
+How far the curve runs on along this arm's kerb before it bends	Sejauh apa kurva berjalan di sepanjang tepi jalan lengan ini sebelum melengkung
+How far it comes in along the next arm's kerb	Sejauh apa kurva masuk di sepanjang tepi jalan lengan berikutnya
+Slip lane	Lajur belok bebas
+With an island	Dengan pulau
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Lalu lintas yang berbelok memakai lajur sendiri mengitari sudut, dipisah dari persimpangan oleh pulau, dengan penyeberangan zebra di atasnya
+How wide the slip lane is	Selebar apa lajur belok bebas
+The roads'	Seperti jalan
+How wide the footway round this corner is; 0: none	Selebar apa trotoar di sudut ini; 0: tanpa
+crossing and stop line	penyeberangan dan garis henti
+A zebra crossing over this arm	Penyeberangan zebra di lengan ini
+At	Di
+By the corners	Dekat sudut
+Its near edge this far out from the centre (or drag it in the plan)	Tepi dekatnya sejauh ini dari pusat (atau seret di denah)
+The junction's	Seperti persimpangan
+How wide it is along the road	Selebar apa sepanjang jalan
+After the crossing	Setelah penyeberangan
+This far out from the centre (or drag it in the plan); the ways through begin at it	Sejauh ini dari pusat (atau seret di denah); jalur lintas dimulai dari sini
+Island	Pulau
+Raised	Tinggi
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Tinggi dengan tepi jalan di sekelilingnya, berpaving seperti trotoar; pejalan kaki boleh menyeberang di atasnya
+Only painted on the road: an outline and hatching	Hanya dicat di jalan: garis tepi dan arsiran
+Rounded	Pembulatan
+Its corners rounded this much	Sudutnya dibulatkan sebesar ini
+Corner	Sudut
+East of the centre	Timur pusat
+North of the centre	Utara pusat
+corners	sudut
+drag them in the plan; Del removes the picked ones	seret di denah; Del menghapus yang dipilih
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Ujungnya menyambung ke trotoar atau pulau tempatnya berada (dalam 3 m): seret di denah.
+Way through	Jalur lintas
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Jalur ini dihapus. Gambar lagi dengan alat «Jalur».
+Given by the lane's arrows	Sesuai panah lajur
+Added by hand	Ditambah manual
+Runs round the slip lane, along its kerb	Berjalan mengitari lajur belok bebas, di sepanjang tepi jalannya
+How far it runs on straight from the stop line before it turns	Sejauh apa jalur lurus dari garis henti sebelum berbelok
+How far it comes in straight to the lane out	Sejauh apa jalur masuk lurus ke lajur keluar
+As drawn by itself	Seperti gambar otomatis
+Forget the bend: the smooth turn again	Lupakan lengkungan: kembali ke belokan halus
+Drag its two handles in the plan to bend it (round an island, say)	Seret dua gagangnya di denah untuk melengkungkan (misalnya mengitari pulau)
+Take it away	Hapus jalur
+No traffic goes this way (Del)	Tidak ada lalu lintas lewat sini (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Klik sudut-sudut pulau; klik sudut pertama lagi, klik ganda, atau tekan Enter untuk menutupnya. Backspace: mundur satu sudut, Esc: berhenti
+Drag from one footway or island across the road to the other: a zebra crossing	Seret dari satu trotoar atau pulau melintasi jalan ke yang lain: penyeberangan zebra
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Seret dari lajur masuk (di garis hentinya) ke lajur keluar: jalur lintas baru
+road	jalan
+back	balik
+way out	arah keluar
+length	panjang
+off the centre	bergeser dari pusat
+lanes hold for	lajur bertahan
+taper	runcing
+across	melintang
+radius	radius
+pull	tarikan
+crossing at	penyeberangan di
+stop line at	garis henti di
+moved by	digeser
+Show the whole junction (F)	Tampilkan seluruh persimpangan (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Seret (atau seret kanan): putar tampilan, seret tengah: geser, roda: zoom

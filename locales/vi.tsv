@@ -3626,3 +3626,194 @@ Change in the junction creator…	Sửa trong trình tạo nút giao…
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Mở nút giao này trong trình tạo ngã tư phức hợp: nhánh, góc, vạch qua đường và loại đường
 Make it a complex junction…	Chuyển thành ngã tư phức hợp…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Mở trình tạo ngã tư phức hợp trên các đường của nút giao tự động này: góc, vạch qua đường và vạch kẻ đường theo ý bạn
+A slip lane needs a round corner: give the corner a radius	Làn rẽ tách cần góc bo tròn: hãy đặt bán kính cho góc
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	Góc của làn rẽ tách quá nhỏ so với đảo của nó: tăng bán kính góc hoặc thu hẹp làn rẽ tách
+A way through crosses an island: bend it round, or move the island	Một lối đi qua cắt ngang đảo: uốn nó vòng qua, hoặc dời đảo
+a lane has no lane of the road to come from or go on in	Một làn không có làn của đường để đi tới hoặc đi tiếp
+A junction keeps two arms at least	Nút giao phải còn ít nhất hai nhánh
+An arm keeps one lane at least	Nhánh phải còn ít nhất một làn
+An island keeps three corners at least: delete the island instead	Đảo phải còn ít nhất ba góc: hãy xóa cả đảo
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Nhánh nối với đường trên bản đồ không thể lật đối xứng: hãy lật trước khi đặt lên bản đồ
+Crossroads	Ngã tư
+Four arms at right angles	Bốn nhánh vuông góc
+T junction	Ngã ba chữ T
+A road ending at another that runs on	Một con đường kết thúc vào con đường khác chạy tiếp
+Y junction	Ngã ba chữ Y
+Three arms, two of them at a sharp angle	Ba nhánh, hai trong số đó tạo góc nhọn
+Five arms	Năm nhánh
+Five arms at uneven angles	Năm nhánh với các góc không đều
+Crossroads with turn lanes	Ngã tư có làn rẽ
+Every arm widens to a lane of its own for turning across, with a splitter island	Mỗi nhánh mở rộng thành một làn riêng để rẽ cắt ngang, có đảo phân chia
+Crossroads with slip lanes	Ngã tư có làn rẽ tách
+Every corner has a slip lane cut off by an island, with a crossing over it	Mỗi góc có một làn rẽ tách bị đảo ngăn cách, với vạch qua đường trên đó
+not on the map yet	chưa có trên bản đồ
+Junction editor	Trình sửa nút giao
+Click where the roads meet: their ends become the junction's arms	Nhấp vào nơi các đường gặp nhau: đầu của chúng sẽ thành nhánh của nút giao
+Click where the junction goes: its arms join the roads they reach there	Nhấp vào nơi đặt nút giao: các nhánh sẽ nối với những đường chúng chạm tới ở đó
+Back to the editor (Esc)	Quay lại trình sửa (Esc)
+arms joined to roads there; the others get a new road	nhánh được nối với đường ở đó; các nhánh còn lại sẽ có đường mới
+A new junction: put it on the map again to join it to the roads there	Nút giao mới: hãy đặt lại lên bản đồ để nối nó với các đường ở đó
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Bắt đầu lại từ mẫu, với loại đường của nhánh đã chọn (Ctrl+Z để hoàn tác)
+From the map…	Từ bản đồ…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Nhấp trên bản đồ nơi các đường gặp nhau: đầu của chúng sẽ thành nhánh, đường chạy ngang qua sẽ bị cắt làm đôi, nút giao ở đó sẽ được thay thế (nút giao làm ở đây sẽ mở ra để sửa)
+Move on the map…	Dời trên bản đồ…
+Put on the map…	Đặt lên bản đồ…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Nhấp trên bản đồ nơi đặt nút giao: mỗi nhánh nối với con đường có đầu tự do mà nó chạm tới (lấy hướng và loại của đường đó), các nhánh khác sẽ có đường mới. Không có gì được xây cho đến khi bạn xây
+Apply on the map	Áp dụng lên bản đồ
+Build on the map	Xây trên bản đồ
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Đặt nút giao lên bản đồ như một đối tượng với các làn và vỉa hè: các đường trên bản đồ bị cắt ngắn hoặc kéo dài tới các nhánh, nhánh không có đường sẽ có đường dài 20 m, mặt đất được san cho khớp. Một bước: Ctrl+Z trên bản đồ sẽ hoàn tác
+Put it on the map first	Hãy đặt nó lên bản đồ trước
+Put right what the line at the bottom marks red first (every arm needs a road type)	Hãy sửa những chỗ dòng bên dưới đánh dấu đỏ trước (mỗi nhánh cần một loại đường)
+Undo in the editor (Ctrl+Z)	Hoàn tác trong trình sửa (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Làm lại trong trình sửa (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Chọn và kéo (V): tay cầm đổi hình dạng, đảo và vạch qua đường di chuyển
+Draw a raised island with a kerb, corner by corner (I)	Vẽ đảo nổi có lề đường, từng góc một (I)
+Draw a painted island: hatching on the road (H)	Vẽ đảo sơn: vạch kẻ chéo trên đường (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Vẽ vạch qua đường ở bất cứ đâu, từ vỉa hè hoặc đảo tới vỉa hè hoặc đảo (C)
+Draw a way through from a lane coming in to a lane going out (L)	Vẽ một lối đi qua từ làn vào tới làn ra (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Xóa mục đã chọn (Del): lối đi qua bị bỏ, góc trở lại dạng bo tròn
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Nhân đôi mục đã chọn (Ctrl+D): đảo, vạch qua đường, làn, nhánh
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Đối xứng (M): đảo và vạch qua đường đã chọn quanh tâm của chúng; nếu không chọn gì, lật cả nút giao từ đông sang tây
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	Sơ đồ và nút giao dạng 3D cạnh nhau
+Only the plan	Chỉ sơ đồ
+Only the junction in 3D	Chỉ nút giao dạng 3D
+Show the traffic's ways through	Hiện các lối đi qua của xe
+Show the footways' paths	Hiện đường đi của vỉa hè
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Bắt dính: điểm theo một phần tư mét, hướng theo độ nguyên (giữ Alt khi kéo: ngược lại)
+Back to a window	Về dạng cửa sổ
+Fill the screen	Toàn màn hình
+put it on the map to build it	hãy đặt lên bản đồ để xây
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Đã xây: một bước trên bản đồ, Ctrl+Z ở đó sẽ hoàn tác. Sửa ở đây rồi áp dụng lại, hoặc đóng cửa sổ này.
+No road ends there: every arm gets a new road	Ở đó không có đầu đường: mỗi nhánh sẽ có đường mới
+Picked	Đã chọn
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	mục đã chọn: Del xóa, Ctrl+D nhân đôi, M đối xứng
+The junction	Nút giao
+lanes	làn
+ · road	 · đường
+A new arm halfway round the widest gap, of its neighbour's road type	Nhánh mới ở giữa khoảng trống rộng nhất, với loại đường của nhánh bên cạnh
+Spread evenly	Dàn đều
+The arms not joined to roads on the map spread evenly over the room the others leave	Các nhánh không nối với đường trên bản đồ được dàn đều trong chỗ trống mà các nhánh khác để lại
+Turn it	Xoay
+Turn the arms not joined to roads on the map round the centre	Xoay các nhánh không nối với đường trên bản đồ quanh tâm
+Set the kerb's radius of every round corner at once	Đặt bán kính lề đường của mọi góc bo tròn cùng lúc
+How wide the zebra crossings are along the road (each arm may have its own)	Vạch qua đường rộng bao nhiêu dọc theo đường (mỗi nhánh có thể có riêng)
+No zebra crossings over the arms	Không có vạch qua đường trên các nhánh
+Keeps left	Đi bên trái
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Xe đi bên nào: làn sát lề đường rẽ về phía lề đường. Nút giao trên bản đồ lấy theo bản đồ
+All ways through as the arrows give	Mọi lối đi qua theo mũi tên
+Forget the ways taken away, added and bent by hand	Bỏ các lối đi qua đã gỡ, đã thêm và đã uốn bằng tay
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Một nhánh nữa giống nhánh này, ở giữa khoảng trống rộng hơn bên cạnh (Ctrl+D)
+Way out	Hướng ra
+Drag or type; or drag the arm's end in the plan	Kéo hoặc nhập; hoặc kéo đầu nhánh trên sơ đồ
+Off the centre	Lệch tâm
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	Đường giữa của nhánh nằm lệch sang phải tâm chừng này (nhìn ra ngoài): các đường không gặp nhau tại một điểm
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Từ tâm tới đầu nhánh, nơi đường nối vào. Không bao giờ ngắn hơn mức các góc, vạch kẻ và làn cần
+Zebra	Vạch qua đường
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Vạch qua đường trên nhánh này, nối vỉa hè hai bên (kéo dọc theo nhánh trên sơ đồ)
+A stop line across the lanes coming in; the ways through begin at it	Vạch dừng ngang các làn vào; các lối đi qua bắt đầu từ đó
+The road	Đường
+Lanes at the stop line	Các làn tại vạch dừng
+Pick this lane to set it	Chọn làn này để chỉnh
+Turn lane across	Làn rẽ cắt ngang
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Thêm một làn vào ở gần giữa, để rẽ cắt ngang dòng xe ngược chiều; đường mở rộng ra làn này trên đoạn thu hẹp
+Turn lane by the kerb	Làn rẽ sát lề đường
+A lane more coming in, by the kerb, for turning toward it	Thêm một làn vào sát lề đường, để rẽ về phía lề đường
+Lanes as the road's	Làn như của đường
+Forget the lanes laid out here: the road's own run straight through	Bỏ các làn đã bố trí ở đây: các làn của đường chạy thẳng qua
+Held for	Giữ trong
+As given	Như đã đặt
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Các làn giữ bố cục của vạch dừng tới đâu sau nó (chiều dài làn rẽ)
+Over how long the roadway turns from the stop line's lanes into the road's	Trên chiều dài bao nhiêu thì lòng đường chuyển từ các làn ở vạch dừng sang các làn của đường
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Nối với đường trên bản đồ: loại đường là của đường đó, để khớp nhau. Loại đường khác: hãy xây nút giao, rồi đổi loại đường.
+Road type	Loại đường
+Goes	Hướng
+In	Vào
+Traffic on it comes into the junction	Xe trên làn này đi vào nút giao
+Traffic on it leaves the junction	Xe trên làn này đi ra khỏi nút giao
+Across	Ngang
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Giữa của nó, bên phải đường giữa của nhánh khi nhìn ra ngoài (hoặc kéo trên sơ đồ)
+How wide it is (or drag its edge's handle in the plan)	Rộng bao nhiêu (hoặc kéo tay cầm ở mép của nó trên sơ đồ)
+Arrows: the ways traffic may go from it	Mũi tên: các hướng xe có thể đi từ làn này
+Back the way it came (a U-turn)	Quay lại đường đã tới (quay đầu)
+Turn left	Rẽ trái
+Turn right	Rẽ phải
+As it lies	Theo vị trí
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Theo vị trí của làn: sát lề đường rẽ trái, gần giữa rẽ phải, ở giữa đi thẳng
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Theo vị trí của làn: sát lề đường rẽ phải, gần giữa rẽ trái, ở giữa đi thẳng
+Lane on its left	Làn bên trái
+A lane like it on its left (looking out along the arm); the lanes further left move over	Một làn giống nó ở bên trái (nhìn ra ngoài dọc theo nhánh); các làn xa hơn về bên trái dịch sang
+Lane on its right	Làn bên phải
+A lane like it on its right (looking out along the arm); the lanes further right move over	Một làn giống nó ở bên phải (nhìn ra ngoài dọc theo nhánh); các làn xa hơn về bên phải dịch sang
+This lane goes; the roadway narrows to the others	Làn này bị bỏ; lòng đường thu hẹp lại theo các làn còn lại
+The arm's settings	Cài đặt của nhánh
+Pick the arm this lane belongs to	Chọn nhánh mà làn này thuộc về
+Corner between arms	Góc giữa các nhánh
+Round	Bo tròn
+An arc of one radius (drag its diamond in the plan)	Một cung có một bán kính (kéo hình thoi của nó trên sơ đồ)
+Free	Tự do
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Đường cong vẽ tự do: kéo điểm nó rời mỗi lề đường và hai tay cầm của nó trên sơ đồ
+Leaves this arm at	Rời nhánh này tại
+How far out from the centre the kerb leaves this arm's line	Lề đường rời khỏi đường của nhánh này cách tâm bao xa
+Meets the next at	Gặp nhánh kế tại
+How far out from the centre the kerb meets the next arm's line	Lề đường gặp đường của nhánh kế cách tâm bao xa
+Pull	Độ căng
+How far the curve runs on along this arm's kerb before it bends	Đường cong chạy tiếp dọc lề đường của nhánh này bao xa trước khi uốn
+How far it comes in along the next arm's kerb	Nó đi vào dọc lề đường của nhánh kế bao xa
+Slip lane	Làn rẽ tách
+With an island	Có đảo
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Xe rẽ đi trên một làn riêng quanh góc, bị đảo ngăn khỏi nút giao, với vạch qua đường trên đó
+How wide the slip lane is	Làn rẽ tách rộng bao nhiêu
+The roads'	Như của đường
+How wide the footway round this corner is; 0: none	Vỉa hè quanh góc này rộng bao nhiêu; 0: không có
+crossing and stop line	vạch qua đường và vạch dừng
+A zebra crossing over this arm	Một vạch qua đường trên nhánh này
+At	Tại
+By the corners	Gần các góc
+Its near edge this far out from the centre (or drag it in the plan)	Mép gần của nó cách tâm chừng này (hoặc kéo trên sơ đồ)
+The junction's	Như của nút giao
+How wide it is along the road	Rộng bao nhiêu dọc theo đường
+After the crossing	Sau vạch qua đường
+This far out from the centre (or drag it in the plan); the ways through begin at it	Cách tâm chừng này (hoặc kéo trên sơ đồ); các lối đi qua bắt đầu từ đó
+Island	Đảo
+Raised	Nổi
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Nổi có lề đường quanh, lát như vỉa hè; người đi bộ có thể băng qua
+Only painted on the road: an outline and hatching	Chỉ sơn trên đường: đường viền và vạch kẻ chéo
+Rounded	Bo tròn
+Its corners rounded this much	Các góc của nó được bo tròn chừng này
+Corner	Góc
+East of the centre	Phía đông của tâm
+North of the centre	Phía bắc của tâm
+corners	góc
+drag them in the plan; Del removes the picked ones	kéo chúng trên sơ đồ; Del xóa các góc đã chọn
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Hai đầu của nó nối với vỉa hè hoặc đảo mà chúng nằm trên (trong vòng 3 m): kéo chúng trên sơ đồ.
+Way through	Lối đi qua
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Lối đi này đã bị bỏ. Vẽ lại bằng công cụ «Lối đi».
+Given by the lane's arrows	Theo mũi tên của làn
+Added by hand	Thêm bằng tay
+Runs round the slip lane, along its kerb	Chạy quanh làn rẽ tách, dọc lề đường của nó
+How far it runs on straight from the stop line before it turns	Nó đi thẳng từ vạch dừng bao xa trước khi rẽ
+How far it comes in straight to the lane out	Nó đi vào thẳng tới làn ra bao xa
+As drawn by itself	Như tự vẽ
+Forget the bend: the smooth turn again	Bỏ chỗ uốn: trở lại khúc rẽ mượt
+Drag its two handles in the plan to bend it (round an island, say)	Kéo hai tay cầm của nó trên sơ đồ để uốn (ví dụ vòng qua đảo)
+Take it away	Bỏ lối đi
+No traffic goes this way (Del)	Không xe nào đi lối này (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Nhấp vào các góc của đảo; nhấp lại góc đầu, nhấp đúp hoặc nhấn Enter để khép kín. Backspace: lùi góc cuối, Esc: dừng
+Drag from one footway or island across the road to the other: a zebra crossing	Kéo từ một vỉa hè hoặc đảo qua đường tới cái kia: vạch qua đường
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Kéo từ một làn vào (tại vạch dừng của nó) tới một làn ra: một lối đi qua mới
+road	đường
+back	quay đầu
+way out	hướng ra
+length	chiều dài
+off the centre	lệch tâm
+lanes hold for	làn giữ trong
+taper	thu hẹp
+across	ngang
+radius	bán kính
+pull	độ căng
+crossing at	vạch qua đường tại
+stop line at	vạch dừng tại
+moved by	dời
+Show the whole junction (F)	Hiện cả nút giao (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Kéo (hoặc kéo chuột phải): xoay góc nhìn, kéo chuột giữa: dịch chuyển, con lăn: thu phóng

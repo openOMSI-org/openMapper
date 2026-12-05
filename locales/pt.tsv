@@ -3626,3 +3626,194 @@ Change in the junction creator…	Alterar no criador de cruzamentos…
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Abre este cruzamento no criador de cruzamentos complexos: braços, cantos, faixas de pedestres e tipos de estrada
 Make it a complex junction…	Tornar um cruzamento complexo…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Abre o criador de cruzamentos complexos nas estradas deste cruzamento automático: cantos, faixas de pedestres e marcações do seu jeito
+A slip lane needs a round corner: give the corner a radius	Uma alça de giro precisa de uma esquina arredondada: dê um raio à esquina
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	A esquina da alça de giro é pequena demais para a sua ilha: aumente o raio da esquina ou estreite a alça
+A way through crosses an island: bend it round, or move the island	Um percurso atravessa uma ilha: curve-o para contorná-la ou mova a ilha
+a lane has no lane of the road to come from or go on in	uma faixa não tem faixa da estrada de onde vir ou por onde seguir
+A junction keeps two arms at least	Um cruzamento mantém pelo menos dois braços
+An arm keeps one lane at least	Um braço mantém pelo menos uma faixa
+An island keeps three corners at least: delete the island instead	Uma ilha mantém pelo menos três esquinas: exclua a ilha inteira
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Braços ligados a estradas do mapa não podem ser espelhados: espelhe antes de colocá-lo no mapa
+Crossroads	Cruzamento em cruz
+Four arms at right angles	Quatro braços em ângulo reto
+T junction	Cruzamento em T
+A road ending at another that runs on	Uma estrada que termina em outra que continua
+Y junction	Cruzamento em Y
+Three arms, two of them at a sharp angle	Três braços, dois deles em ângulo agudo
+Five arms	Cinco braços
+Five arms at uneven angles	Cinco braços em ângulos desiguais
+Crossroads with turn lanes	Cruzamento com faixas de conversão
+Every arm widens to a lane of its own for turning across, with a splitter island	Cada braço se alarga em uma faixa própria para converter cruzando o tráfego, com ilha separadora
+Crossroads with slip lanes	Cruzamento com alças de giro
+Every corner has a slip lane cut off by an island, with a crossing over it	Cada esquina tem uma alça de giro separada por uma ilha, com uma faixa de pedestres sobre ela
+not on the map yet	ainda não está no mapa
+Junction editor	Editor de cruzamentos
+Click where the roads meet: their ends become the junction's arms	Clique onde as estradas se encontram: suas pontas viram os braços do cruzamento
+Click where the junction goes: its arms join the roads they reach there	Clique onde o cruzamento vai ficar: seus braços se ligam às estradas que alcançam ali
+Back to the editor (Esc)	Voltar ao editor (Esc)
+arms joined to roads there; the others get a new road	braços ligados a estradas; os outros ganham uma estrada nova
+A new junction: put it on the map again to join it to the roads there	Um cruzamento novo: coloque-o no mapa de novo para ligá-lo às estradas dali
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Recomeçar a partir de um modelo, com o tipo de estrada do braço escolhido (Ctrl+Z desfaz)
+From the map…	Do mapa…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Clique no mapa onde as estradas se encontram: suas pontas viram os braços, uma estrada que passa é cortada em duas, um cruzamento ali é substituído (um feito aqui abre para ser editado)
+Move on the map…	Mover no mapa…
+Put on the map…	Colocar no mapa…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Clique no mapa onde o cruzamento vai ficar: cada braço se liga à estrada cuja ponta livre alcança (assumindo sua direção e tipo), os outros ganham uma estrada nova. Nada é construído até você construir
+Apply on the map	Aplicar no mapa
+Build on the map	Construir no mapa
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Coloca o cruzamento no mapa como um só objeto com suas faixas e calçadas: as estradas do mapa são cortadas ou prolongadas até os braços, braços sem estrada ganham uma estrada de 20 m, o terreno é ajustado. Um só passo: Ctrl+Z no mapa desfaz
+Put it on the map first	Coloque-o no mapa primeiro
+Put right what the line at the bottom marks red first (every arm needs a road type)	Corrija primeiro o que a linha de baixo marca em vermelho (todo braço precisa de um tipo de estrada)
+Undo in the editor (Ctrl+Z)	Desfazer no editor (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Refazer no editor (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Escolher e arrastar (V): as alças mudam a forma, ilhas e travessias se movem
+Draw a raised island with a kerb, corner by corner (I)	Desenhar uma ilha elevada com meio-fio, esquina por esquina (I)
+Draw a painted island: hatching on the road (H)	Desenhar uma ilha pintada: hachura sobre a estrada (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Desenhar uma faixa de pedestres em qualquer lugar, de calçada ou ilha a calçada ou ilha (C)
+Draw a way through from a lane coming in to a lane going out (L)	Traçar um percurso de uma faixa de entrada a uma de saída (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Excluir o que está escolhido (Del): um percurso é removido, uma esquina volta a ser redonda
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Duplicar o que está escolhido (Ctrl+D): ilhas, travessias, faixas, braços
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Espelhar (M): as ilhas e travessias escolhidas em torno do seu meio; se nenhuma estiver escolhida, o cruzamento inteiro de leste a oeste
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	A planta e o cruzamento em 3D lado a lado
+Only the plan	Só a planta
+Only the junction in 3D	Só o cruzamento em 3D
+Show the traffic's ways through	Mostrar os percursos do tráfego
+Show the footways' paths	Mostrar os percursos de pedestres
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Encaixe: pontos em quartos de metro, direções em graus inteiros (Alt ao arrastar: o contrário)
+Back to a window	Voltar para janela
+Fill the screen	Tela cheia
+put it on the map to build it	coloque no mapa para construir
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Construído: um passo no mapa, Ctrl+Z lá desfaz. Altere aqui e aplique de novo, ou feche esta janela.
+No road ends there: every arm gets a new road	Ali nenhuma estrada termina: cada braço ganha uma estrada nova
+Picked	Escolhido
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	objetos escolhidos: Del exclui, Ctrl+D duplica, M espelha
+The junction	O cruzamento
+lanes	faixas
+ · road	 · estrada
+A new arm halfway round the widest gap, of its neighbour's road type	Um novo braço no meio do maior vão, com o tipo de estrada do vizinho
+Spread evenly	Distribuir por igual
+The arms not joined to roads on the map spread evenly over the room the others leave	Os braços não ligados a estradas do mapa se distribuem por igual no espaço que os outros deixam
+Turn it	Girar
+Turn the arms not joined to roads on the map round the centre	Gira em torno do centro os braços não ligados a estradas do mapa
+Set the kerb's radius of every round corner at once	Definir de uma vez o raio do meio-fio de todas as esquinas redondas
+How wide the zebra crossings are along the road (each arm may have its own)	Largura das faixas de pedestres ao longo da estrada (cada braço pode ter a sua)
+No zebra crossings over the arms	Sem faixas de pedestres nos braços
+Keeps left	Tráfego pela esquerda
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Por qual lado o tráfego circula: a faixa junto ao meio-fio vira em direção ao meio-fio. Um cruzamento no mapa assume o lado do mapa
+All ways through as the arrows give	Todos os percursos como as setas indicam
+Forget the ways taken away, added and bent by hand	Esquecer os percursos removidos, adicionados e curvados à mão
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Outro braço como este, no meio do vão maior ao lado (Ctrl+D)
+Way out	Direção
+Drag or type; or drag the arm's end in the plan	Arraste ou digite; ou arraste a ponta do braço na planta
+Off the centre	Deslocamento
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	A linha central do braço fica tão à direita do centro (olhando para fora): estradas que não se encontram em um ponto
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Do centro à ponta do braço, onde a estrada se liga. Nunca é mais curto do que suas esquinas, marcações e faixas precisam
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Uma faixa de pedestres sobre este braço, ligando as calçadas dos dois lados (arraste-a ao longo do braço na planta)
+A stop line across the lanes coming in; the ways through begin at it	Uma linha de retenção atravessando as faixas de entrada; os percursos começam nela
+The road	A estrada
+Lanes at the stop line	Faixas na linha de retenção
+Pick this lane to set it	Escolher esta faixa para ajustá-la
+Turn lane across	Faixa de conversão cruzada
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Mais uma faixa de entrada, pelo meio, para converter cruzando o tráfego; a estrada se alarga até ela no trecho de transição
+Turn lane by the kerb	Faixa de conversão no meio-fio
+A lane more coming in, by the kerb, for turning toward it	Mais uma faixa de entrada, junto ao meio-fio, para converter em direção a ele
+Lanes as the road's	Faixas como as da estrada
+Forget the lanes laid out here: the road's own run straight through	Esquecer as faixas definidas aqui: as da própria estrada seguem retas
+Held for	Mantidas por
+As given	Como definido
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Até onde as faixas mantêm depois da linha de retenção a disposição dela (comprimento de uma faixa de conversão)
+Over how long the roadway turns from the stop line's lanes into the road's	Em que comprimento a pista passa das faixas da linha de retenção para as da estrada
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Ligado à estrada do mapa: o tipo é o dessa estrada, para se alinharem. Outro tipo de estrada: construa o cruzamento e depois mude o tipo da estrada.
+Road type	Tipo de estrada
+Goes	Vai
+In	Entra
+Traffic on it comes into the junction	O tráfego nela entra no cruzamento
+Traffic on it leaves the junction	O tráfego nela sai do cruzamento
+Across	Transversal
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Seu meio, à direita da linha central do braço olhando para fora (ou arraste na planta)
+How wide it is (or drag its edge's handle in the plan)	Quão larga ela é (ou arraste a alça da sua borda na planta)
+Arrows: the ways traffic may go from it	Setas: para onde se pode ir a partir dela
+Back the way it came (a U-turn)	Voltar por onde veio (retorno)
+Turn left	Virar à esquerda
+Turn right	Virar à direita
+As it lies	Conforme a posição
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Conforme a posição: junto ao meio-fio vira à esquerda, junto ao meio à direita, entre as duas segue em frente
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Conforme a posição: junto ao meio-fio vira à direita, junto ao meio à esquerda, entre as duas segue em frente
+Lane on its left	Faixa à esquerda
+A lane like it on its left (looking out along the arm); the lanes further left move over	Uma faixa igual à sua esquerda (olhando para fora ao longo do braço); as faixas mais à esquerda se deslocam
+Lane on its right	Faixa à direita
+A lane like it on its right (looking out along the arm); the lanes further right move over	Uma faixa igual à sua direita (olhando para fora ao longo do braço); as faixas mais à direita se deslocam
+This lane goes; the roadway narrows to the others	Esta faixa é removida; a pista se estreita para as outras
+The arm's settings	Ajustes do braço
+Pick the arm this lane belongs to	Escolher o braço desta faixa
+Corner between arms	Esquina entre braços
+Round	Redonda
+An arc of one radius (drag its diamond in the plan)	Um arco de um só raio (arraste o seu losango na planta)
+Free	Livre
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Uma curva desenhada livremente: na planta, arraste os pontos onde ela sai de cada meio-fio e as suas duas alças
+Leaves this arm at	Sai deste braço em
+How far out from the centre the kerb leaves this arm's line	A que distância do centro o meio-fio sai da linha deste braço
+Meets the next at	Encontra o próximo em
+How far out from the centre the kerb meets the next arm's line	A que distância do centro o meio-fio encontra a linha do próximo braço
+Pull	Tensão
+How far the curve runs on along this arm's kerb before it bends	Até onde a curva segue pelo meio-fio deste braço antes de se curvar
+How far it comes in along the next arm's kerb	Até onde ela entra pelo meio-fio do próximo braço
+Slip lane	Alça de giro
+With an island	Com ilha
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	O tráfego que vira tem uma faixa própria em volta da esquina, separada do cruzamento por uma ilha, com uma faixa de pedestres sobre ela
+How wide the slip lane is	Largura da alça de giro
+The roads'	A das estradas
+How wide the footway round this corner is; 0: none	Largura da calçada em volta desta esquina; 0: nenhuma
+crossing and stop line	travessia e linha de retenção
+A zebra crossing over this arm	Uma faixa de pedestres sobre este braço
+At	Em
+By the corners	Nas esquinas
+Its near edge this far out from the centre (or drag it in the plan)	Sua borda próxima a esta distância do centro (ou arraste na planta)
+The junction's	A do cruzamento
+How wide it is along the road	Quão larga é ao longo da estrada
+After the crossing	Depois da travessia
+This far out from the centre (or drag it in the plan); the ways through begin at it	A esta distância do centro (ou arraste na planta); os percursos começam nela
+Island	Ilha
+Raised	Elevada
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Elevada, com meio-fio em volta, pavimentada como as calçadas; os pedestres podem atravessá-la
+Only painted on the road: an outline and hatching	Só pintada na estrada: um contorno e hachura
+Rounded	Arredondamento
+Its corners rounded this much	Suas esquinas são arredondadas tanto assim
+Corner	Esquina
+East of the centre	A leste do centro
+North of the centre	A norte do centro
+corners	esquinas
+drag them in the plan; Del removes the picked ones	arraste-as na planta; Del remove as escolhidas
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Suas pontas se ligam à calçada ou ilha onde estão (a até 3 m): arraste-as na planta.
+Way through	Percurso
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Este percurso foi removido. Trace-o de novo com a ferramenta «Percurso».
+Given by the lane's arrows	Conforme as setas da faixa
+Added by hand	Adicionado à mão
+Runs round the slip lane, along its kerb	Contorna a alça de giro, ao longo do seu meio-fio
+How far it runs on straight from the stop line before it turns	Até onde segue reto desde a linha de retenção antes de virar
+How far it comes in straight to the lane out	Até onde chega reto à faixa de saída
+As drawn by itself	Como traçado sozinho
+Forget the bend: the smooth turn again	Esquecer a curva: de novo a conversão suave
+Drag its two handles in the plan to bend it (round an island, say)	Arraste as suas duas alças na planta para curvá-lo (em volta de uma ilha, por exemplo)
+Take it away	Remover
+No traffic goes this way (Del)	Nenhum tráfego passa por aqui (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Clique nas esquinas da ilha; clique na primeira, clique duplo ou Enter a fecham. Backspace: remove a última esquina, Esc: parar
+Drag from one footway or island across the road to the other: a zebra crossing	Arraste de uma calçada ou ilha à outra através da estrada: uma faixa de pedestres
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Arraste de uma faixa de entrada (na sua linha de retenção) a uma de saída: um novo percurso
+road	estrada
+back	retorno
+way out	direção
+length	comprimento
+off the centre	deslocamento
+lanes hold for	faixas mantidas por
+taper	transição
+across	transversal
+radius	raio
+pull	tensão
+crossing at	travessia em
+stop line at	linha de retenção em
+moved by	deslocado
+Show the whole junction (F)	Mostrar todo o cruzamento (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrastar (ou botão direito): girar a vista, botão do meio: deslocar, roda: zoom

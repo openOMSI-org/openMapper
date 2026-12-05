@@ -3626,3 +3626,194 @@ Change in the junction creator…	Baguhin sa junction creator…
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Binubuksan ang junction na ito sa kumplikadong junction creator: mga arm, sulok, tawiran at uri ng kalsada nito
 Make it a complex junction…	Gawing kumplikadong junction…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Binubuksan ang kumplikadong junction creator sa mga kalsada ng awtomatikong junction na ito: sariling sulok, tawiran at marka
+A slip lane needs a round corner: give the corner a radius	Kailangan ng slip lane ng bilugang kanto: bigyan ng radius ang kanto
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	Masyadong maliit ang kanto ng slip lane para sa island nito: palakihin ang radius ng kanto o paliitin ang slip lane
+A way through crosses an island: bend it round, or move the island	May daanang tumatawid sa isang island: baluktutin ito paikot, o ilipat ang island
+a lane has no lane of the road to come from or go on in	Walang lane ng kalsada ang isang lane na pagmumulan o patutunguhan
+A junction keeps two arms at least	Kailangan ng junction ng hindi bababa sa dalawang arm
+An arm keeps one lane at least	Kailangan ng arm ng hindi bababa sa isang lane
+An island keeps three corners at least: delete the island instead	Kailangan ng island ng hindi bababa sa tatlong kanto: burahin na lang ang buong island
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Hindi maisasalamin ang mga arm na nakakabit sa mga kalsada sa mapa: isalamin muna bago ilagay sa mapa
+Crossroads	Sangandaan
+Four arms at right angles	Apat na arm sa tamang anggulo
+T junction	T junction
+A road ending at another that runs on	Kalsadang nagtatapos sa isa pang kalsadang nagpapatuloy
+Y junction	Y junction
+Three arms, two of them at a sharp angle	Tatlong arm, dalawa rito ay matulis ang anggulo
+Five arms	Limang arm
+Five arms at uneven angles	Limang arm na hindi pantay ang anggulo
+Crossroads with turn lanes	Sangandaan na may turn lane
+Every arm widens to a lane of its own for turning across, with a splitter island	Lumalapad ang bawat arm tungo sa sarili nitong lane para sa pagliko sa kabila, may splitter island
+Crossroads with slip lanes	Sangandaan na may slip lane
+Every corner has a slip lane cut off by an island, with a crossing over it	May slip lane ang bawat kanto na hiwalay sa island, may tawiran sa ibabaw nito
+not on the map yet	wala pa sa mapa
+Junction editor	Editor ng junction
+Click where the roads meet: their ends become the junction's arms	I-click kung saan nagtatagpo ang mga kalsada: ang mga dulo nila ang magiging arm ng junction
+Click where the junction goes: its arms join the roads they reach there	I-click kung saan ilalagay ang junction: ang mga arm nito ay kakabit sa mga kalsadang aabutin nila roon
+Back to the editor (Esc)	Bumalik sa editor (Esc)
+arms joined to roads there; the others get a new road	mga arm na nakakabit sa mga kalsada roon; ang iba ay bibigyan ng bagong kalsada
+A new junction: put it on the map again to join it to the roads there	Bagong junction: ilagay ulit sa mapa para ikabit sa mga kalsada roon
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Magsimulang muli mula sa template, gamit ang uri ng kalsada ng napiling arm (ibinabalik ng Ctrl+Z)
+From the map…	Mula sa mapa…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	I-click sa mapa kung saan nagtatagpo ang mga kalsada: ang mga dulo nila ang magiging arm, ang kalsadang dumadaan ay puputulin sa dalawa, papalitan ang junction doon (ang ginawa rito ay magbubukas para baguhin)
+Move on the map…	Ilipat sa mapa…
+Put on the map…	Ilagay sa mapa…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	I-click sa mapa kung saan ilalagay ang junction: ikakabit ang bawat arm sa kalsadang ang libreng dulo ay naaabot nito (kukunin ang direksyon at uri nito), ang iba ay bibigyan ng bagong kalsada. Walang itatayo hangga't hindi mo itinatayo
+Apply on the map	Ilapat sa mapa
+Build on the map	Itayo sa mapa
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Inilalagay ang junction sa mapa bilang isang object kasama ang mga lane at footway nito: ang mga kalsada sa mapa ay pinuputol o pinahahaba hanggang sa mga arm, ang mga arm na walang kalsada ay bibigyan ng 20 m na kalsada, aayusin ang lupa. Isang hakbang: ibinabalik ito ng Ctrl+Z sa mapa
+Put it on the map first	Ilagay muna ito sa mapa
+Put right what the line at the bottom marks red first (every arm needs a road type)	Ayusin muna ang minarkahan ng pula sa linya sa ibaba (kailangan ng bawat arm ng uri ng kalsada)
+Undo in the editor (Ctrl+Z)	I-undo sa editor (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	I-redo sa editor (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Pumili at mag-drag (V): binabago ng mga handle ang hugis, gumagalaw ang mga island at tawiran
+Draw a raised island with a kerb, corner by corner (I)	Gumuhit ng nakataas na island na may kerb, kanto por kanto (I)
+Draw a painted island: hatching on the road (H)	Gumuhit ng pininturahang island: guhit-guhit sa kalsada (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Gumuhit ng zebra crossing kahit saan, mula footway o island hanggang footway o island (C)
+Draw a way through from a lane coming in to a lane going out (L)	Gumuhit ng daanan mula sa papasok na lane hanggang sa palabas na lane (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Burahin ang napili (Del): aalisin ang daanan, babalik sa bilog ang kanto
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	I-duplicate ang napili (Ctrl+D): mga island, tawiran, lane, arm
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Salamin (M): ang napiling island at tawiran sa paligid ng gitna nila; kung walang napili, ang buong junction mula silangan hanggang kanluran
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	Ang plano at ang junction sa 3D, magkatabi
+Only the plan	Plano lang
+Only the junction in 3D	Junction lang sa 3D
+Show the traffic's ways through	Ipakita ang mga daanan ng trapiko
+Show the footways' paths	Ipakita ang mga daanan ng footway
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Snap: ang mga punto sa kapat ng metro, ang mga direksyon sa buong digri (Alt habang nagda-drag: kabaligtaran)
+Back to a window	Ibalik sa window
+Fill the screen	Punuin ang screen
+put it on the map to build it	ilagay sa mapa para maitayo
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Naitayo: isang hakbang sa mapa, ibinabalik ito ng Ctrl+Z doon. Baguhin dito at ilapat muli, o isara ang window na ito.
+No road ends there: every arm gets a new road	Walang dulo ng kalsada roon: bibigyan ng bagong kalsada ang bawat arm
+Picked	Napili
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	mga bagay ang napili: binubura ng Del, dinu-duplicate ng Ctrl+D, isinasalamin ng M
+The junction	Ang junction
+lanes	mga lane
+ · road	 · kalsada
+A new arm halfway round the widest gap, of its neighbour's road type	Bagong arm sa gitna ng pinakamalawak na puwang, na may uri ng kalsada ng katabi nito
+Spread evenly	Ipantay ang pagitan
+The arms not joined to roads on the map spread evenly over the room the others leave	Pantay na ikakalat ang mga arm na hindi nakakabit sa mga kalsada sa mapa sa espasyong iniwan ng iba
+Turn it	Paikutin
+Turn the arms not joined to roads on the map round the centre	Paikutin ang mga arm na hindi nakakabit sa mga kalsada sa mapa sa paligid ng gitna
+Set the kerb's radius of every round corner at once	Itakda nang sabay ang radius ng kerb ng bawat bilugang kanto
+How wide the zebra crossings are along the road (each arm may have its own)	Gaano kalapad ang mga zebra crossing sa kahabaan ng kalsada (puwedeng may sarili ang bawat arm)
+No zebra crossings over the arms	Walang zebra crossing sa mga arm
+Keeps left	Kaliwa ang takbo
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Aling panig ang takbo ng trapiko: lumiliko papunta sa kerb ang lane sa kerb. Kinukuha ng junction sa mapa ang sa mapa
+All ways through as the arrows give	Lahat ng daanan ayon sa mga arrow
+Forget the ways taken away, added and bent by hand	Kalimutan ang mga daanang inalis, idinagdag at binaluktot nang mano-mano
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Isa pang arm na tulad nito, sa gitna ng mas malawak na puwang sa tabi nito (Ctrl+D)
+Way out	Direksyon palabas
+Drag or type; or drag the arm's end in the plan	I-drag o i-type; o i-drag ang dulo ng arm sa plano
+Off the centre	Alis sa gitna
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	Ang gitnang linya ng arm ay ganito kalayo sa kanan ng gitna (nakatingin palabas): mga kalsadang hindi nagtatagpo sa isang punto
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Mula sa gitna hanggang sa dulo ng arm, kung saan kumakabit ang kalsada nito. Hindi ito kailanman mas maikli sa kailangan ng mga kanto, marka at lane nito
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Zebra crossing sa arm na ito, na nag-uugnay sa mga footway sa magkabilang panig (i-drag ito sa kahabaan ng arm sa plano)
+A stop line across the lanes coming in; the ways through begin at it	Stop line sa kabila ng mga papasok na lane; dito nagsisimula ang mga daanan
+The road	Kalsada
+Lanes at the stop line	Mga lane sa stop line
+Pick this lane to set it	Piliin ang lane na ito para itakda
+Turn lane across	Turn lane pakabila
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Isa pang papasok na lane, malapit sa gitna, para sa pagliko sa kabila ng trapiko; lumalapad ang kalsada papunta rito sa haba ng taper
+Turn lane by the kerb	Turn lane sa kerb
+A lane more coming in, by the kerb, for turning toward it	Isa pang papasok na lane, sa kerb, para sa pagliko papunta rito
+Lanes as the road's	Mga lane tulad ng kalsada
+Forget the lanes laid out here: the road's own run straight through	Kalimutan ang mga lane na inayos dito: tuwid na dumadaan ang sariling mga lane ng kalsada
+Held for	Pinananatili sa
+As given	Ayon sa itinakda
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Gaano kalayo pagkatapos ng stop line pinananatili ng mga lane ang ayos nito (haba ng turn lane)
+Over how long the roadway turns from the stop line's lanes into the road's	Sa gaano kahabang distansya lilipat ang daanan mula sa mga lane sa stop line patungo sa mga lane ng kalsada
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Nakakabit sa kalsada sa mapa: sa kalsadang iyon ang uri nito, kaya magkatapat. Ibang uri ng kalsada: itayo ang junction, saka palitan ang uri ng kalsada.
+Road type	Uri ng kalsada
+Goes	Papunta
+In	Papasok
+Traffic on it comes into the junction	Ang trapiko rito ay pumapasok sa junction
+Traffic on it leaves the junction	Ang trapiko rito ay lumalabas sa junction
+Across	Pahalang
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Ang gitna nito, sa kanan ng gitnang linya ng arm nakatingin palabas (o i-drag sa plano)
+How wide it is (or drag its edge's handle in the plan)	Gaano ito kalapad (o i-drag ang handle ng gilid nito sa plano)
+Arrows: the ways traffic may go from it	Mga arrow: ang mga direksyong maaaring puntahan mula rito
+Back the way it came (a U-turn)	Pabalik sa pinanggalingan (U-turn)
+Turn left	Kaliwa
+Turn right	Kanan
+As it lies	Ayon sa pwesto
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Ayon sa pwesto: sa kerb ay kaliwa, sa gitna ay kanan, sa pagitan ay diretso
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Ayon sa pwesto: sa kerb ay kanan, sa gitna ay kaliwa, sa pagitan ay diretso
+Lane on its left	Lane sa kaliwa nito
+A lane like it on its left (looking out along the arm); the lanes further left move over	Kaparehong lane sa kaliwa nito (nakatingin palabas sa kahabaan ng arm); lumilipat ang mga lane na mas kaliwa
+Lane on its right	Lane sa kanan nito
+A lane like it on its right (looking out along the arm); the lanes further right move over	Kaparehong lane sa kanan nito (nakatingin palabas sa kahabaan ng arm); lumilipat ang mga lane na mas kanan
+This lane goes; the roadway narrows to the others	Aalisin ang lane na ito; sisikip ang daanan ayon sa iba
+The arm's settings	Mga setting ng arm
+Pick the arm this lane belongs to	Piliin ang arm na kinabibilangan ng lane na ito
+Corner between arms	Kanto sa pagitan ng mga arm
+Round	Bilog
+An arc of one radius (drag its diamond in the plan)	Arko na may iisang radius (i-drag ang diamond nito sa plano)
+Free	Malaya
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Kurbang malayang iginuhit: i-drag kung saan ito umaalis sa bawat kerb at ang dalawang handle nito sa plano
+Leaves this arm at	Umaalis sa arm na ito sa
+How far out from the centre the kerb leaves this arm's line	Gaano kalayo mula sa gitna umaalis ang kerb sa linya ng arm na ito
+Meets the next at	Nakakatagpo ang susunod sa
+How far out from the centre the kerb meets the next arm's line	Gaano kalayo mula sa gitna nakakatagpo ng kerb ang linya ng susunod na arm
+Pull	Hila
+How far the curve runs on along this arm's kerb before it bends	Gaano kalayo tumatakbo ang kurba sa kerb ng arm na ito bago yumuko
+How far it comes in along the next arm's kerb	Gaano kalayo ito pumapasok sa kerb ng susunod na arm
+Slip lane	Slip lane
+With an island	May island
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Sariling lane ang kinukuha ng lumiliko sa paligid ng kanto, hiwalay sa junction ng island, may zebra crossing sa ibabaw nito
+How wide the slip lane is	Gaano kalapad ang slip lane
+The roads'	Gaya ng mga kalsada
+How wide the footway round this corner is; 0: none	Gaano kalapad ang footway sa paligid ng kantong ito; 0: wala
+crossing and stop line	tawiran at stop line
+A zebra crossing over this arm	Zebra crossing sa arm na ito
+At	Sa
+By the corners	Sa mga kanto
+Its near edge this far out from the centre (or drag it in the plan)	Ang malapit na gilid nito ay ganito kalayo mula sa gitna (o i-drag sa plano)
+The junction's	Gaya ng junction
+How wide it is along the road	Gaano ito kalapad sa kahabaan ng kalsada
+After the crossing	Pagkatapos ng tawiran
+This far out from the centre (or drag it in the plan); the ways through begin at it	Ganito kalayo mula sa gitna (o i-drag sa plano); dito nagsisimula ang mga daanan
+Island	Island
+Raised	Nakataas
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Nakataas na may kerb sa paligid, nakapaving tulad ng mga footway; puwedeng tumawid dito ang mga naglalakad
+Only painted on the road: an outline and hatching	Pininturahan lang sa kalsada: balangkas at guhit-guhit
+Rounded	Pagbilog
+Its corners rounded this much	Ganito kabilog ang mga kanto nito
+Corner	Kanto
+East of the centre	Silangan ng gitna
+North of the centre	Hilaga ng gitna
+corners	mga kanto
+drag them in the plan; Del removes the picked ones	i-drag sa plano; inaalis ng Del ang mga napili
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Ang mga dulo nito ay kumakabit sa footway o island na kinalalagyan nila (sa loob ng 3 m): i-drag sa plano.
+Way through	Daanan
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Inalis ang daanang ito. Iguhit muli gamit ang tool na «Daanan».
+Given by the lane's arrows	Ayon sa mga arrow ng lane
+Added by hand	Idinagdag nang mano-mano
+Runs round the slip lane, along its kerb	Tumatakbo paikot sa slip lane, sa kahabaan ng kerb nito
+How far it runs on straight from the stop line before it turns	Gaano kalayo itong tuwid mula sa stop line bago lumiko
+How far it comes in straight to the lane out	Gaano kalayo itong tuwid na pumapasok sa palabas na lane
+As drawn by itself	Ayon sa sariling guhit
+Forget the bend: the smooth turn again	Kalimutan ang baluktot: ang makinis na liko ulit
+Drag its two handles in the plan to bend it (round an island, say)	I-drag ang dalawang handle nito sa plano para baluktutin (paikot sa island, halimbawa)
+Take it away	Alisin
+No traffic goes this way (Del)	Walang trapikong dumadaan dito (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	I-click ang mga kanto ng island; i-click ulit ang una, mag-double-click o pindutin ang Enter para isara. Backspace: bawiin ang huling kanto, Esc: ihinto
+Drag from one footway or island across the road to the other: a zebra crossing	I-drag mula sa isang footway o island sa kabila ng kalsada hanggang sa isa pa: zebra crossing
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	I-drag mula sa papasok na lane (sa stop line nito) hanggang sa palabas na lane: bagong daanan
+road	kalsada
+back	pabalik
+way out	direksyon palabas
+length	haba
+off the centre	alis sa gitna
+lanes hold for	hawak ng mga lane
+taper	taper
+across	pahalang
+radius	radius
+pull	hila
+crossing at	tawiran sa
+stop line at	stop line sa
+moved by	inilipat ng
+Show the whole junction (F)	Ipakita ang buong junction (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Mag-drag (o right drag): ikot ng view, middle drag: pan, wheel: zoom

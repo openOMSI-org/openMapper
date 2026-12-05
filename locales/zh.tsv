@@ -3622,3 +3622,194 @@ Change in the junction creator…	在路口创建器中修改…
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	在复杂交叉口创建器中打开此路口：入口、拐角、斑马线和道路类型
 Make it a complex junction…	改为复杂交叉口…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	在此自动路口的道路上打开复杂交叉口创建器：自定拐角、斑马线和标线
+A slip lane needs a round corner: give the corner a radius	分流道需要圆角：请给转角设置半径
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	分流道的转角对其交通岛来说太小：请加大转角半径或把分流道改窄
+A way through crosses an island: bend it round, or move the island	通行路径穿过了交通岛：请把它弯绕过去，或移动交通岛
+a lane has no lane of the road to come from or go on in	车道没有可接入或可驶向的道路车道
+A junction keeps two arms at least	路口至少保留两个入口
+An arm keeps one lane at least	入口至少保留一条车道
+An island keeps three corners at least: delete the island instead	交通岛至少保留三个转角：请直接删除交通岛
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	连接到地图道路的入口不能镜像：请在放到地图上之前镜像
+Crossroads	十字路口
+Four arms at right angles	四个入口成直角
+T junction	T 形路口
+A road ending at another that runs on	一条道路止于另一条继续延伸的道路
+Y junction	Y 形路口
+Three arms, two of them at a sharp angle	三个入口，其中两个成锐角
+Five arms	五个入口
+Five arms at uneven angles	五个入口，角度不均
+Crossroads with turn lanes	带转弯车道的十字路口
+Every arm widens to a lane of its own for turning across, with a splitter island	每个入口都拓宽出一条专用车道，用于穿越对向车流转弯，并设分隔交通岛
+Crossroads with slip lanes	带分流道的十字路口
+Every corner has a slip lane cut off by an island, with a crossing over it	每个转角都有一条由交通岛隔开的分流道，上面设有人行横道
+not on the map yet	尚未放到地图上
+Junction editor	路口编辑器
+Click where the roads meet: their ends become the junction's arms	点击道路交汇处：道路的端点会成为路口的入口
+Click where the junction goes: its arms join the roads they reach there	点击路口的位置：其入口会连接到那里的道路
+Back to the editor (Esc)	返回编辑器 (Esc)
+arms joined to roads there; the others get a new road	个入口已连接到道路；其余的将生成新道路
+A new junction: put it on the map again to join it to the roads there	新路口：请再次放到地图上，以连接到那里的道路
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	从模板重新开始，使用所选入口的道路类型 (Ctrl+Z 可撤销)
+From the map…	从地图…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	在地图上点击道路交汇处：道路端点会成为入口，从旁经过的道路会被切成两段，那里的路口会被接管（在此创建的路口会打开供修改）
+Move on the map…	在地图上移动…
+Put on the map…	放到地图上…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	在地图上点击路口的位置：每个入口会连接到其自由端能够到达的道路（沿用该道路的方向和类型），其余的生成新道路。在你执行建造之前不会建造任何东西
+Apply on the map	应用到地图
+Build on the map	在地图上建造
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	把路口作为一个带车道和人行道的整体放到地图上：地图上的道路会被截短或延伸到入口，没有道路的入口会生成 20 m 道路，地面会被调整。只算一步：在地图上按 Ctrl+Z 即可撤销
+Put it on the map first	请先放到地图上
+Put right what the line at the bottom marks red first (every arm needs a road type)	请先修正底部一行用红色标出的问题（每个入口都需要道路类型）
+Undo in the editor (Ctrl+Z)	在编辑器中撤销 (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	在编辑器中重做 (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	选择并拖动 (V)：手柄可改变形状，交通岛和人行横道可移动
+Draw a raised island with a kerb, corner by corner (I)	逐个转角绘制带路缘的凸起交通岛 (I)
+Draw a painted island: hatching on the road (H)	绘制划线交通岛：路面上的斜纹线 (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	在任意位置绘制人行横道，从人行道或交通岛到人行道或交通岛 (C)
+Draw a way through from a lane coming in to a lane going out (L)	绘制从驶入车道到驶出车道的通行路径 (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	删除所选内容 (Del)：通行路径会被移除，转角恢复为圆角
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	复制所选内容 (Ctrl+D)：交通岛、人行横道、车道、入口
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	镜像 (M)：所选的交通岛和人行横道绕其中心镜像；未选这些时，整个路口东西镜像
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	平面图和 3D 路口并排显示
+Only the plan	仅平面图
+Only the junction in 3D	仅 3D 路口
+Show the traffic's ways through	显示车辆通行路径
+Show the footways' paths	显示行人路径
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	吸附：点吸附到四分之一米，方向吸附到整数度（拖动时按 Alt：反之）
+Back to a window	恢复为窗口
+Fill the screen	全屏
+put it on the map to build it	放到地图上才能建造
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	已建造：在地图上算一步，在那里按 Ctrl+Z 可撤销。可在此修改后再次应用，或关闭此窗口。
+No road ends there: every arm gets a new road	那里没有道路端点：每个入口都会生成新道路
+Picked	已选择
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	个对象已选择：Del 删除，Ctrl+D 复制，M 镜像
+The junction	路口
+lanes	条车道
+ · road	 · 道路
+A new arm halfway round the widest gap, of its neighbour's road type	在最宽空隙的正中添加新入口，道路类型与相邻入口相同
+Spread evenly	均匀分布
+The arms not joined to roads on the map spread evenly over the room the others leave	未连接到地图道路的入口会均匀分布在其他入口留下的空间里
+Turn it	旋转
+Turn the arms not joined to roads on the map round the centre	让未连接到地图道路的入口绕中心旋转
+Set the kerb's radius of every round corner at once	一次设置所有圆角的路缘半径
+How wide the zebra crossings are along the road (each arm may have its own)	人行横道沿道路方向的宽度（每个入口可单独设置）
+No zebra crossings over the arms	入口上没有人行横道
+Keeps left	靠左行驶
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	车辆靠哪一侧行驶：路缘侧的车道向路缘方向转弯。地图上的路口沿用地图的设置
+All ways through as the arrows give	所有通行路径按箭头生成
+Forget the ways taken away, added and bent by hand	忘掉手动移除、添加和弯曲过的通行路径
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	在旁边较宽的空隙正中再添加一个相同的入口 (Ctrl+D)
+Way out	朝向
+Drag or type; or drag the arm's end in the plan	拖动或输入；也可在平面图中拖动入口的端点
+Off the centre	偏离中心
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	入口的中线在中心右侧这么远（朝外看）：用于不交于一点的道路
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	从中心到入口端点，即道路连接处。不会短于转角、标线和车道所需的长度
+Zebra	斑马线
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	穿过此入口、连接两侧人行道的人行横道（在平面图中沿入口拖动）
+A stop line across the lanes coming in; the ways through begin at it	横跨驶入车道的停止线；通行路径从这里开始
+The road	道路
+Lanes at the stop line	停止线处的车道
+Pick this lane to set it	选择此车道以进行设置
+Turn lane across	穿越对向转弯车道
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	在中间一侧再加一条驶入车道，用于穿越对向车流转弯；道路在渐变段内拓宽到它
+Turn lane by the kerb	路缘侧转弯车道
+A lane more coming in, by the kerb, for turning toward it	在路缘侧再加一条驶入车道，用于向路缘方向转弯
+Lanes as the road's	车道与道路相同
+Forget the lanes laid out here: the road's own run straight through	忘掉在此设置的车道：使用道路本身的车道直通
+Held for	保持长度
+As given	按设置
+How far the lanes keep the stop line's layout past it (a turn lane's length)	车道在停止线之后保持停止线布局的距离（转弯车道的长度）
+Over how long the roadway turns from the stop line's lanes into the road's	车行道从停止线处的车道过渡到道路车道所用的长度
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	已连接到地图上的道路：类型取自该道路，以便对齐。要用其他道路类型：先建造路口，再更改道路的类型。
+Road type	道路类型
+Goes	方向
+In	驶入
+Traffic on it comes into the junction	其上的车辆驶入路口
+Traffic on it leaves the junction	其上的车辆驶出路口
+Across	横向
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	其中心位于入口中线右侧（朝外看）（或在平面图中拖动）
+How wide it is (or drag its edge's handle in the plan)	它的宽度（或在平面图中拖动其边缘的手柄）
+Arrows: the ways traffic may go from it	箭头：从此车道可以行驶的方向
+Back the way it came (a U-turn)	沿来路返回（掉头）
+Turn left	左转
+Turn right	右转
+As it lies	按位置
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	按位置决定：靠路缘左转，靠中间右转，居中直行
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	按位置决定：靠路缘右转，靠中间左转，居中直行
+Lane on its left	左侧车道
+A lane like it on its left (looking out along the arm); the lanes further left move over	在其左侧添加一条相同的车道（沿入口朝外看）；更左边的车道依次移开
+Lane on its right	右侧车道
+A lane like it on its right (looking out along the arm); the lanes further right move over	在其右侧添加一条相同的车道（沿入口朝外看）；更右边的车道依次移开
+This lane goes; the roadway narrows to the others	移除此车道；车行道收窄到其余车道
+The arm's settings	入口设置
+Pick the arm this lane belongs to	选择此车道所属的入口
+Corner between arms	入口之间的转角
+Round	圆弧
+An arc of one radius (drag its diamond in the plan)	单一半径的圆弧（在平面图中拖动菱形）
+Free	自由
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	自由绘制的曲线：在平面图中拖动它离开各路缘的位置和它的两个手柄
+Leaves this arm at	离开此入口的位置
+How far out from the centre the kerb leaves this arm's line	路缘离开此入口中线的位置，距中心的距离
+Meets the next at	与下一个入口相接的位置
+How far out from the centre the kerb meets the next arm's line	路缘与下一个入口中线相接的位置，距中心的距离
+Pull	拉力
+How far the curve runs on along this arm's kerb before it bends	曲线弯曲之前沿此入口路缘延伸多远
+How far it comes in along the next arm's kerb	它沿下一个入口的路缘延伸进来多远
+Slip lane	分流道
+With an island	带交通岛
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	转弯车辆在转角处走专用车道，由交通岛与路口隔开，上面设有人行横道
+How wide the slip lane is	分流道的宽度
+The roads'	与道路相同
+How wide the footway round this corner is; 0: none	此转角处人行道的宽度；0：没有人行道
+crossing and stop line	人行横道和停止线
+A zebra crossing over this arm	穿过此入口的人行横道
+At	位置
+By the corners	靠近转角
+Its near edge this far out from the centre (or drag it in the plan)	其近侧边缘距中心这么远（或在平面图中拖动）
+The junction's	与路口相同
+How wide it is along the road	它沿道路方向的宽度
+After the crossing	人行横道之后
+This far out from the centre (or drag it in the plan); the ways through begin at it	距中心这么远（或在平面图中拖动）；通行路径从这里开始
+Island	交通岛
+Raised	凸起
+Raised with a kerb round it, paved like the footways; walkers may cross over it	周围有路缘，铺装与人行道相同；行人可以从上面通过
+Only painted on the road: an outline and hatching	只在路面上划线：轮廓和斜纹线
+Rounded	圆角
+Its corners rounded this much	其转角圆化的程度
+Corner	转角
+East of the centre	中心以东
+North of the centre	中心以北
+corners	个转角
+drag them in the plan; Del removes the picked ones	在平面图中拖动；Del 移除所选的转角
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	其两端会连接到所在的人行道或交通岛（3 m 以内）：请在平面图中拖动。
+Way through	通行路径
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	此路径已被移除。请用“路径”工具重新绘制。
+Given by the lane's arrows	按车道箭头生成
+Added by hand	手动添加
+Runs round the slip lane, along its kerb	沿分流道、贴着其路缘行驶
+How far it runs on straight from the stop line before it turns	转弯之前从停止线直行多远
+How far it comes in straight to the lane out	直行进入驶出车道多远
+As drawn by itself	按其自身绘制
+Forget the bend: the smooth turn again	忘掉弯曲：恢复平滑转弯
+Drag its two handles in the plan to bend it (round an island, say)	在平面图中拖动它的两个手柄来弯曲它（例如绕过交通岛）
+Take it away	移除路径
+No traffic goes this way (Del)	没有车辆走这条路径 (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	点击交通岛的各个转角；再次点击第一个、双击或按 Enter 即可闭合。Backspace：撤回上一个转角，Esc：停止
+Drag from one footway or island across the road to the other: a zebra crossing	从一条人行道或交通岛横过道路拖到另一侧：人行横道
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	从驶入车道（在其停止线处）拖到驶出车道：新的通行路径
+road	道路
+back	掉头
+way out	朝向
+length	长度
+off the centre	偏离中心
+lanes hold for	车道保持长度
+taper	渐变段
+across	横向
+radius	半径
+pull	拉力
+crossing at	人行横道位置
+stop line at	停止线位置
+moved by	移动量
+Show the whole junction (F)	显示整个路口 (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	拖动（或右键拖动）：旋转视角，中键拖动：平移，滚轮：缩放

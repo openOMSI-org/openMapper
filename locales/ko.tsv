@@ -3626,3 +3626,194 @@ Change in the junction creator…	교차로 편집기에서 변경…
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	이 교차로를 복합 교차로 편집기에서 엽니다: 접속부, 모서리, 횡단보도, 도로 유형
 Make it a complex junction…	복합 교차로로 만들기…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	이 자동 교차로의 도로로 복합 교차로 편집기를 엽니다: 직접 정하는 모서리, 횡단보도, 노면표시
+A slip lane needs a round corner: give the corner a radius	슬립 레인에는 둥근 모서리가 필요합니다: 모서리에 반지름을 지정하세요
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	슬립 레인의 모서리가 교통섬에 비해 너무 작습니다: 모서리 반지름을 키우거나 슬립 레인을 좁히세요
+A way through crosses an island: bend it round, or move the island	통과 경로가 교통섬을 가로지릅니다: 돌아가게 구부리거나 교통섬을 옮기세요
+a lane has no lane of the road to come from or go on in	차선에 이어지는 도로의 차선이 없습니다
+A junction keeps two arms at least	교차로에는 접속부가 최소 두 개 있어야 합니다
+An arm keeps one lane at least	접속부에는 차선이 최소 하나 있어야 합니다
+An island keeps three corners at least: delete the island instead	교통섬에는 모서리가 최소 세 개 있어야 합니다: 대신 교통섬을 삭제하세요
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	맵의 도로에 연결된 접속부는 대칭 반전할 수 없습니다: 맵에 놓기 전에 반전하세요
+Crossroads	사거리
+Four arms at right angles	직각으로 만나는 접속부 네 개
+T junction	T자 교차로
+A road ending at another that runs on	계속 이어지는 다른 도로에 닿는 도로
+Y junction	Y자 교차로
+Three arms, two of them at a sharp angle	접속부 세 개, 그중 둘은 예각
+Five arms	접속부 다섯 개
+Five arms at uneven angles	각도가 고르지 않은 접속부 다섯 개
+Crossroads with turn lanes	회전 차선이 있는 사거리
+Every arm widens to a lane of its own for turning across, with a splitter island	모든 접속부가 맞은편을 가로질러 회전하기 위한 전용 차선으로 넓어지고, 분리 교통섬이 있습니다
+Crossroads with slip lanes	슬립 레인이 있는 사거리
+Every corner has a slip lane cut off by an island, with a crossing over it	모든 모서리에 교통섬으로 분리된 슬립 레인이 있고, 그 위에 횡단보도가 있습니다
+not on the map yet	아직 맵에 없음
+Junction editor	교차로 편집기
+Click where the roads meet: their ends become the junction's arms	도로가 만나는 곳을 클릭: 도로 끝이 교차로의 접속부가 됩니다
+Click where the junction goes: its arms join the roads they reach there	교차로를 놓을 곳을 클릭: 접속부가 그곳에 닿는 도로에 연결됩니다
+Back to the editor (Esc)	편집기로 돌아가기 (Esc)
+arms joined to roads there; the others get a new road	개의 접속부가 도로에 연결됨; 나머지는 새 도로가 생깁니다
+A new junction: put it on the map again to join it to the roads there	새 교차로: 그곳의 도로에 연결하려면 맵에 다시 놓으세요
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	템플릿에서 다시 시작, 선택한 접속부의 도로 유형 사용 (Ctrl+Z로 되돌림)
+From the map…	맵에서…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	도로가 만나는 맵 위치를 클릭: 도로 끝이 접속부가 되고, 지나가는 도로는 둘로 잘리며, 그곳의 교차로는 대체됩니다 (여기서 만든 것은 편집용으로 열립니다)
+Move on the map…	맵에서 이동…
+Put on the map…	맵에 놓기…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	교차로를 놓을 맵 위치를 클릭: 각 접속부가 자유 끝이 닿는 도로에 연결되고 (그 방향과 유형을 따름) 나머지는 새 도로가 생깁니다. 건설하기 전에는 아무것도 만들어지지 않습니다
+Apply on the map	맵에 적용
+Build on the map	맵에 건설
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	교차로를 차선과 보도가 있는 하나의 오브젝트로 맵에 놓습니다: 맵의 도로는 접속부까지 잘리거나 연장되고, 도로가 없는 접속부에는 20 m 도로가 생기며, 지면이 맞춰집니다. 한 단계: 맵에서 Ctrl+Z로 되돌립니다
+Put it on the map first	먼저 맵에 놓으세요
+Put right what the line at the bottom marks red first (every arm needs a road type)	먼저 아래 줄에 빨갛게 표시된 부분을 고치세요 (모든 접속부에 도로 유형이 필요합니다)
+Undo in the editor (Ctrl+Z)	편집기에서 실행 취소 (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	편집기에서 다시 실행 (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	선택 및 드래그 (V): 핸들로 모양을 바꾸고, 교통섬과 횡단보도를 옮깁니다
+Draw a raised island with a kerb, corner by corner (I)	연석이 있는 높은 교통섬을 모서리 하나씩 그리기 (I)
+Draw a painted island: hatching on the road (H)	도색 교통섬 그리기: 도로 위 빗금 (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	보도나 교통섬에서 보도나 교통섬까지 어디에나 횡단보도 그리기 (C)
+Draw a way through from a lane coming in to a lane going out (L)	들어오는 차선에서 나가는 차선으로 통과 경로 그리기 (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	선택한 항목 삭제 (Del): 통과 경로는 제거되고, 모서리는 둥근 모서리로 돌아갑니다
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	선택한 항목 복제 (Ctrl+D): 교통섬, 횡단보도, 차선, 접속부
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	대칭 (M): 선택한 교통섬과 횡단보도를 그 중심 기준으로; 선택한 것이 없으면 교차로 전체를 동서로
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	평면도와 3D 교차로를 나란히 표시
+Only the plan	평면도만
+Only the junction in 3D	3D 교차로만
+Show the traffic's ways through	차량 통과 경로 표시
+Show the footways' paths	보행 경로 표시
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	스냅: 점은 0.25 m 단위, 방향은 정수 도 단위 (드래그 중 Alt: 반대로)
+Back to a window	창으로 되돌리기
+Fill the screen	전체 화면
+put it on the map to build it	건설하려면 맵에 놓으세요
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	건설됨: 맵에서 한 단계, 거기서 Ctrl+Z로 되돌립니다. 여기서 바꾸고 다시 적용하거나 이 창을 닫으세요.
+No road ends there: every arm gets a new road	그곳에는 도로 끝이 없습니다: 모든 접속부에 새 도로가 생깁니다
+Picked	선택됨
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	개 선택됨: Del 삭제, Ctrl+D 복제, M 대칭
+The junction	교차로
+lanes	차선
+ · road	 · 도로
+A new arm halfway round the widest gap, of its neighbour's road type	가장 넓은 틈의 가운데에 이웃 접속부의 도로 유형으로 새 접속부 추가
+Spread evenly	고르게 펼치기
+The arms not joined to roads on the map spread evenly over the room the others leave	맵의 도로에 연결되지 않은 접속부를 다른 접속부가 남긴 공간에 고르게 펼칩니다
+Turn it	회전
+Turn the arms not joined to roads on the map round the centre	맵의 도로에 연결되지 않은 접속부를 중심 둘레로 회전합니다
+Set the kerb's radius of every round corner at once	모든 둥근 모서리의 연석 반지름을 한 번에 지정
+How wide the zebra crossings are along the road (each arm may have its own)	도로를 따라 잰 횡단보도의 폭 (접속부마다 따로 지정할 수 있음)
+No zebra crossings over the arms	접속부에 횡단보도 없음
+Keeps left	좌측통행
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	차량이 다니는 쪽: 연석 쪽 차선이 연석을 향해 회전합니다. 맵의 교차로는 맵의 설정을 따릅니다
+All ways through as the arrows give	모든 통과 경로를 화살표대로
+Forget the ways taken away, added and bent by hand	손으로 제거하거나 추가하거나 구부린 통과 경로를 잊기
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	옆의 더 넓은 틈 가운데에 이것과 같은 접속부 하나 더 (Ctrl+D)
+Way out	방향
+Drag or type; or drag the arm's end in the plan	드래그하거나 입력; 또는 평면도에서 접속부 끝을 드래그
+Off the centre	중심에서 어긋남
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	접속부 중심선이 중심에서 (바깥을 보고) 이만큼 오른쪽: 한 점에서 만나지 않는 도로용
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	중심에서 도로가 연결되는 접속부 끝까지. 모서리, 노면 표시, 차선에 필요한 길이보다 짧아지지 않습니다
+Zebra	횡단보도
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	이 접속부를 가로질러 양쪽 보도를 잇는 횡단보도 (평면도에서 접속부를 따라 드래그)
+A stop line across the lanes coming in; the ways through begin at it	들어오는 차선을 가로지르는 정지선; 통과 경로는 여기서 시작합니다
+The road	도로
+Lanes at the stop line	정지선의 차선
+Pick this lane to set it	이 차선을 선택해 설정
+Turn lane across	가로질러 회전하는 차선
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	맞은편 차량을 가로질러 회전하기 위해 가운데 쪽에 들어오는 차선 하나 추가; 도로는 테이퍼 구간에서 그곳까지 넓어집니다
+Turn lane by the kerb	연석 쪽 회전 차선
+A lane more coming in, by the kerb, for turning toward it	연석 쪽으로 회전하기 위해 연석 쪽에 들어오는 차선 하나 추가
+Lanes as the road's	도로와 같은 차선
+Forget the lanes laid out here: the road's own run straight through	여기서 정한 차선을 잊기: 도로 자체의 차선이 그대로 이어집니다
+Held for	유지 구간
+As given	지정대로
+How far the lanes keep the stop line's layout past it (a turn lane's length)	정지선 뒤로 차선이 정지선의 배치를 얼마나 멀리 유지하는지 (회전 차선의 길이)
+Over how long the roadway turns from the stop line's lanes into the road's	차도가 정지선의 차선에서 도로의 차선으로 바뀌는 길이
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	맵의 도로에 연결됨: 유형은 그 도로의 것이라 서로 맞습니다. 다른 도로 유형: 교차로를 건설한 뒤 도로의 유형을 바꾸세요.
+Road type	도로 유형
+Goes	방향
+In	진입
+Traffic on it comes into the junction	이 차선의 차량이 교차로로 들어옵니다
+Traffic on it leaves the junction	이 차선의 차량이 교차로에서 나갑니다
+Across	가로 방향
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	그 가운데는 바깥을 볼 때 접속부 중심선의 오른쪽 (또는 평면도에서 드래그)
+How wide it is (or drag its edge's handle in the plan)	폭 (또는 평면도에서 가장자리 핸들을 드래그)
+Arrows: the ways traffic may go from it	화살표: 이 차선에서 갈 수 있는 방향
+Back the way it came (a U-turn)	온 방향으로 되돌아가기 (유턴)
+Turn left	좌회전
+Turn right	우회전
+As it lies	위치에 따라
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	위치로 정해짐: 연석 쪽은 좌회전, 가운데 쪽은 우회전, 그 사이는 직진
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	위치로 정해짐: 연석 쪽은 우회전, 가운데 쪽은 좌회전, 그 사이는 직진
+Lane on its left	왼쪽 차선
+A lane like it on its left (looking out along the arm); the lanes further left move over	그 왼쪽에 같은 차선 추가 (접속부를 따라 바깥을 볼 때); 더 왼쪽 차선은 밀려납니다
+Lane on its right	오른쪽 차선
+A lane like it on its right (looking out along the arm); the lanes further right move over	그 오른쪽에 같은 차선 추가 (접속부를 따라 바깥을 볼 때); 더 오른쪽 차선은 밀려납니다
+This lane goes; the roadway narrows to the others	이 차선을 없앱니다; 차도는 나머지 차선에 맞게 좁아집니다
+The arm's settings	접속부 설정
+Pick the arm this lane belongs to	이 차선이 속한 접속부 선택
+Corner between arms	접속부 사이의 모서리
+Round	원호
+An arc of one radius (drag its diamond in the plan)	반지름이 일정한 호 (평면도에서 마름모를 드래그)
+Free	자유
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	자유롭게 그리는 곡선: 평면도에서 각 연석에서 갈라지는 점과 두 핸들을 드래그
+Leaves this arm at	이 접속부에서 갈라지는 위치
+How far out from the centre the kerb leaves this arm's line	연석이 이 접속부의 선에서 갈라지는, 중심으로부터의 거리
+Meets the next at	다음 접속부와 만나는 위치
+How far out from the centre the kerb meets the next arm's line	연석이 다음 접속부의 선과 만나는, 중심으로부터의 거리
+Pull	당김
+How far the curve runs on along this arm's kerb before it bends	구부러지기 전에 곡선이 이 접속부의 연석을 따라 얼마나 이어지는지
+How far it comes in along the next arm's kerb	다음 접속부의 연석을 따라 얼마나 들어오는지
+Slip lane	슬립 레인
+With an island	교통섬 있음
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	회전하는 차량이 교차로와 교통섬으로 분리된 전용 차선으로 모서리를 돌고, 그 위에 횡단보도가 있습니다
+How wide the slip lane is	슬립 레인의 폭
+The roads'	도로와 같게
+How wide the footway round this corner is; 0: none	이 모서리의 보도 폭; 0: 보도 없음
+crossing and stop line	횡단보도와 정지선
+A zebra crossing over this arm	이 접속부를 가로지르는 횡단보도
+At	위치
+By the corners	모서리 쪽
+Its near edge this far out from the centre (or drag it in the plan)	가까운 쪽 가장자리가 중심에서 이만큼 바깥 (또는 평면도에서 드래그)
+The junction's	교차로와 같게
+How wide it is along the road	도로를 따라 잰 폭
+After the crossing	횡단보도 뒤
+This far out from the centre (or drag it in the plan); the ways through begin at it	중심에서 이만큼 바깥 (또는 평면도에서 드래그); 통과 경로가 여기서 시작합니다
+Island	교통섬
+Raised	높음
+Raised with a kerb round it, paved like the footways; walkers may cross over it	둘레에 연석이 있고 보도처럼 포장됨; 보행자가 건널 수 있습니다
+Only painted on the road: an outline and hatching	도로에 도색만: 윤곽과 빗금
+Rounded	둥글림
+Its corners rounded this much	모서리를 이만큼 둥글립니다
+Corner	모서리
+East of the centre	중심에서 동쪽
+North of the centre	중심에서 북쪽
+corners	개의 모서리
+drag them in the plan; Del removes the picked ones	평면도에서 드래그; Del로 선택한 것을 제거
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	양 끝이 그 위에 놓인 보도나 교통섬(3 m 이내)에 연결됩니다: 평면도에서 드래그하세요.
+Way through	통과 경로
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	이 경로는 제거되었습니다. '경로' 도구로 다시 그리세요.
+Given by the lane's arrows	차선의 화살표대로
+Added by hand	손으로 추가됨
+Runs round the slip lane, along its kerb	슬립 레인을 따라 그 연석 옆으로 갑니다
+How far it runs on straight from the stop line before it turns	회전하기 전에 정지선에서 얼마나 직진하는지
+How far it comes in straight to the lane out	나가는 차선까지 얼마나 직진해 들어오는지
+As drawn by itself	스스로 그려진 대로
+Forget the bend: the smooth turn again	구부림 잊기: 다시 부드러운 회전
+Drag its two handles in the plan to bend it (round an island, say)	평면도에서 두 핸들을 드래그해 구부리세요 (예: 교통섬을 돌아서)
+Take it away	경로 제거
+No traffic goes this way (Del)	이 경로로는 차량이 가지 않습니다 (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	교통섬의 모서리를 클릭; 첫 모서리를 다시 클릭, 더블클릭 또는 Enter로 닫습니다. Backspace: 마지막 모서리 취소, Esc: 중지
+Drag from one footway or island across the road to the other: a zebra crossing	한 보도나 교통섬에서 도로 건너 다른 쪽으로 드래그: 횡단보도
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	들어오는 차선(정지선 위치)에서 나가는 차선으로 드래그: 새 통과 경로
+road	도로
+back	유턴
+way out	방향
+length	길이
+off the centre	중심에서 어긋남
+lanes hold for	차선 유지
+taper	테이퍼
+across	가로 방향
+radius	반지름
+pull	당김
+crossing at	횡단보도 위치
+stop line at	정지선 위치
+moved by	이동량
+Show the whole junction (F)	교차로 전체 보기 (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	드래그(또는 오른쪽 드래그): 시점 회전, 가운데 버튼 드래그: 이동, 휠: 확대/축소

@@ -3626,3 +3626,194 @@ Change in the junction creator…	แก้ไขในตัวสร้าง�
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	เปิดทางแยกนี้ในตัวสร้างทางแยกซับซ้อน: แขน มุม ทางม้าลาย และชนิดถนน
 Make it a complex junction…	ทำเป็นทางแยกซับซ้อน…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	เปิดตัวสร้างทางแยกซับซ้อนบนถนนของทางแยกอัตโนมัตินี้: มุม ทางม้าลาย และเส้นจราจรของคุณเอง
+A slip lane needs a round corner: give the corner a radius	เลนแยกเลี้ยวต้องมีมุมโค้งมน: กำหนดรัศมีให้มุม
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	มุมของเลนแยกเลี้ยวเล็กเกินไปสำหรับเกาะ: เพิ่มรัศมีของมุมหรือทำเลนแยกเลี้ยวให้แคบลง
+A way through crosses an island: bend it round, or move the island	เส้นทางผ่านตัดผ่านเกาะ: ดัดให้อ้อมเกาะ หรือย้ายเกาะ
+a lane has no lane of the road to come from or go on in	เลนหนึ่งไม่มีเลนของถนนให้ต่อมาหรือไปต่อ
+A junction keeps two arms at least	ทางแยกต้องมีแขนอย่างน้อยสองแขน
+An arm keeps one lane at least	แขนต้องมีอย่างน้อยหนึ่งเลน
+An island keeps three corners at least: delete the island instead	เกาะต้องมีอย่างน้อยสามมุม: ให้ลบทั้งเกาะแทน
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	แขนที่เชื่อมกับถนนบนแผนที่สะท้อนกลับไม่ได้: สะท้อนก่อนวางลงบนแผนที่
+Crossroads	สี่แยก
+Four arms at right angles	สี่แขนตั้งฉากกัน
+T junction	ทางแยกตัว T
+A road ending at another that runs on	ถนนที่ชนเข้ากับอีกเส้นที่ต่อไปได้
+Y junction	ทางแยกตัว Y
+Three arms, two of them at a sharp angle	สามแขน สองแขนทำมุมแหลม
+Five arms	ห้าแขน
+Five arms at uneven angles	ห้าแขนทำมุมไม่เท่ากัน
+Crossroads with turn lanes	สี่แยกพร้อมเลนเลี้ยว
+Every arm widens to a lane of its own for turning across, with a splitter island	ทุกแขนขยายเป็นเลนของตัวเองสำหรับเลี้ยวตัดหน้ารถสวน พร้อมเกาะแบ่งทาง
+Crossroads with slip lanes	สี่แยกพร้อมเลนแยกเลี้ยว
+Every corner has a slip lane cut off by an island, with a crossing over it	ทุกมุมมีเลนแยกเลี้ยวที่คั่นด้วยเกาะ และมีทางข้ามอยู่บนนั้น
+not on the map yet	ยังไม่อยู่บนแผนที่
+Junction editor	ตัวแก้ไขทางแยก
+Click where the roads meet: their ends become the junction's arms	คลิกตรงที่ถนนมาบรรจบกัน: ปลายถนนจะกลายเป็นแขนของทางแยก
+Click where the junction goes: its arms join the roads they reach there	คลิกตรงที่จะวางทางแยก: แขนจะเชื่อมกับถนนที่ไปถึงตรงนั้น
+Back to the editor (Esc)	กลับไปที่ตัวแก้ไข (Esc)
+arms joined to roads there; the others get a new road	แขนที่เชื่อมกับถนนตรงนั้น; แขนที่เหลือจะได้ถนนใหม่
+A new junction: put it on the map again to join it to the roads there	ทางแยกใหม่: วางบนแผนที่อีกครั้งเพื่อเชื่อมกับถนนตรงนั้น
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	เริ่มใหม่จากแม่แบบ โดยใช้ชนิดถนนของแขนที่เลือก (Ctrl+Z เลิกทำได้)
+From the map…	จากแผนที่…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	คลิกบนแผนที่ตรงที่ถนนมาบรรจบกัน: ปลายถนนจะกลายเป็นแขน ถนนที่วิ่งผ่านจะถูกตัดเป็นสองท่อน ทางแยกที่อยู่ตรงนั้นจะถูกแทนที่ (ทางแยกที่สร้างที่นี่จะเปิดขึ้นมาให้แก้ไข)
+Move on the map…	ย้ายบนแผนที่…
+Put on the map…	วางบนแผนที่…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	คลิกบนแผนที่ตรงที่จะวางทางแยก: แต่ละแขนจะเชื่อมกับถนนที่มีปลายอิสระที่แขนไปถึง (ใช้ทิศทางและชนิดของถนนนั้น) แขนอื่นจะได้ถนนใหม่ จะไม่มีอะไรถูกสร้างจนกว่าคุณจะสั่งสร้าง
+Apply on the map	นำไปใช้บนแผนที่
+Build on the map	สร้างบนแผนที่
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	วางทางแยกบนแผนที่เป็นวัตถุเดียวพร้อมเลนและทางเท้า: ถนนบนแผนที่จะถูกตัดสั้นหรือต่อไปถึงแขน แขนที่ไม่มีถนนจะได้ถนน 20 m พื้นดินจะถูกปรับให้เข้ากัน ทำในขั้นเดียว: Ctrl+Z บนแผนที่เลิกทำได้
+Put it on the map first	วางบนแผนที่ก่อน
+Put right what the line at the bottom marks red first (every arm needs a road type)	แก้สิ่งที่ถูกทำเครื่องหมายสีแดงในบรรทัดด้านล่างก่อน (ทุกแขนต้องมีชนิดถนน)
+Undo in the editor (Ctrl+Z)	เลิกทำในตัวแก้ไข (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	ทำซ้ำในตัวแก้ไข (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	เลือกและลาก (V): แฮนเดิลปรับรูปร่าง เกาะและทางข้ามย้ายได้
+Draw a raised island with a kerb, corner by corner (I)	วาดเกาะยกสูงที่มีขอบทาง ทีละมุม (I)
+Draw a painted island: hatching on the road (H)	วาดเกาะแบบทาสี: ลายขีดบนถนน (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	วาดทางม้าลายที่ไหนก็ได้ จากทางเท้าหรือเกาะไปยังทางเท้าหรือเกาะ (C)
+Draw a way through from a lane coming in to a lane going out (L)	วาดเส้นทางผ่านจากเลนขาเข้าไปยังเลนขาออก (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	ลบสิ่งที่เลือก (Del): เส้นทางจะถูกเอาออก มุมจะกลับเป็นโค้งมน
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	ทำสำเนาสิ่งที่เลือก (Ctrl+D): เกาะ ทางข้าม เลน แขน
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	สะท้อน (M): เกาะและทางข้ามที่เลือกรอบจุดกึ่งกลางของมัน; ถ้าไม่ได้เลือก จะสะท้อนทั้งทางแยกจากตะวันออกไปตะวันตก
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	แผนผังและทางแยกแบบ 3D เคียงกัน
+Only the plan	แผนผังอย่างเดียว
+Only the junction in 3D	ทางแยกแบบ 3D อย่างเดียว
+Show the traffic's ways through	แสดงเส้นทางผ่านของรถ
+Show the footways' paths	แสดงเส้นทางของทางเท้า
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	ดูดติด: จุดทุกหนึ่งในสี่เมตร ทิศทางทุกหนึ่งองศา (กด Alt ขณะลาก: ตรงข้าม)
+Back to a window	กลับเป็นหน้าต่าง
+Fill the screen	เต็มหน้าจอ
+put it on the map to build it	วางบนแผนที่เพื่อสร้าง
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	สร้างแล้ว: หนึ่งขั้นบนแผนที่ Ctrl+Z ตรงนั้นเลิกทำได้ แก้ที่นี่แล้วนำไปใช้อีกครั้ง หรือปิดหน้าต่างนี้
+No road ends there: every arm gets a new road	ไม่มีปลายถนนตรงนั้น: ทุกแขนจะได้ถนนใหม่
+Picked	เลือกแล้ว
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	สิ่งที่เลือก: Del ลบ, Ctrl+D ทำสำเนา, M สะท้อน
+The junction	ทางแยก
+lanes	เลน
+ · road	 · ถนน
+A new arm halfway round the widest gap, of its neighbour's road type	แขนใหม่กึ่งกลางช่องว่างที่กว้างที่สุด ใช้ชนิดถนนของแขนข้างเคียง
+Spread evenly	กระจายเท่ากัน
+The arms not joined to roads on the map spread evenly over the room the others leave	แขนที่ไม่ได้เชื่อมกับถนนบนแผนที่จะกระจายเท่าๆ กันในที่ว่างที่แขนอื่นเหลือไว้
+Turn it	หมุน
+Turn the arms not joined to roads on the map round the centre	หมุนแขนที่ไม่ได้เชื่อมกับถนนบนแผนที่รอบจุดศูนย์กลาง
+Set the kerb's radius of every round corner at once	กำหนดรัศมีขอบทางของทุกมุมโค้งมนพร้อมกัน
+How wide the zebra crossings are along the road (each arm may have its own)	ความกว้างของทางม้าลายตามแนวถนน (แต่ละแขนมีค่าของตัวเองได้)
+No zebra crossings over the arms	ไม่มีทางม้าลายบนแขน
+Keeps left	ชิดซ้าย
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	รถวิ่งชิดด้านไหน: เลนริมขอบทางจะเลี้ยวเข้าหาขอบทาง ทางแยกบนแผนที่ใช้ตามแผนที่
+All ways through as the arrows give	ทุกเส้นทางตามลูกศร
+Forget the ways taken away, added and bent by hand	ลืมเส้นทางที่เอาออก เพิ่ม และดัดด้วยมือ
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	อีกแขนหนึ่งแบบเดียวกัน กึ่งกลางช่องว่างที่กว้างกว่าข้างๆ (Ctrl+D)
+Way out	ทิศทางออก
+Drag or type; or drag the arm's end in the plan	ลากหรือพิมพ์; หรือลากปลายแขนบนแผนผัง
+Off the centre	เยื้องจากศูนย์กลาง
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	เส้นกลางของแขนอยู่ทางขวาของศูนย์กลางเท่านี้ (มองออกไป): ถนนที่ไม่มาบรรจบที่จุดเดียว
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	จากศูนย์กลางถึงปลายแขนที่ถนนเชื่อมอยู่ จะไม่สั้นกว่าที่มุม เครื่องหมาย และเลนต้องการ
+Zebra	ทางม้าลาย
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	ทางม้าลายข้ามแขนนี้ เชื่อมทางเท้าทั้งสองข้าง (ลากตามแขนบนแผนผัง)
+A stop line across the lanes coming in; the ways through begin at it	เส้นหยุดขวางเลนขาเข้า; เส้นทางผ่านเริ่มจากตรงนี้
+The road	ถนน
+Lanes at the stop line	เลนที่เส้นหยุด
+Pick this lane to set it	เลือกเลนนี้เพื่อตั้งค่า
+Turn lane across	เลนเลี้ยวตัดหน้ารถสวน
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	อีกหนึ่งเลนขาเข้าใกล้กึ่งกลาง สำหรับเลี้ยวตัดหน้ารถสวน ถนนขยายไปหาเลนนี้ตามช่วงเรียว
+Turn lane by the kerb	เลนเลี้ยวริมขอบทาง
+A lane more coming in, by the kerb, for turning toward it	อีกหนึ่งเลนขาเข้าริมขอบทาง สำหรับเลี้ยวเข้าหาขอบทาง
+Lanes as the road's	เลนเหมือนถนน
+Forget the lanes laid out here: the road's own run straight through	ลืมเลนที่จัดไว้ตรงนี้: เลนของถนนเองวิ่งตรงผ่าน
+Held for	คงไว้
+As given	ตามที่กำหนด
+How far the lanes keep the stop line's layout past it (a turn lane's length)	เลนคงรูปแบบของเส้นหยุดไปไกลแค่ไหนหลังเส้นหยุด (ความยาวเลนเลี้ยว)
+Over how long the roadway turns from the stop line's lanes into the road's	ผิวจราจรเปลี่ยนจากเลนที่เส้นหยุดเป็นเลนของถนนในระยะเท่าไร
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	เชื่อมกับถนนบนแผนที่: ชนิดถนนเป็นของถนนนั้น เพื่อให้ต่อกันพอดี ชนิดถนนอื่น: สร้างทางแยกก่อน แล้วเปลี่ยนชนิดถนน
+Road type	ชนิดถนน
+Goes	ทิศทาง
+In	ขาเข้า
+Traffic on it comes into the junction	รถบนเลนนี้วิ่งเข้าทางแยก
+Traffic on it leaves the junction	รถบนเลนนี้วิ่งออกจากทางแยก
+Across	ขวาง
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	กึ่งกลางของมัน อยู่ทางขวาของเส้นกลางแขน มองออกไป (หรือลากบนแผนผัง)
+How wide it is (or drag its edge's handle in the plan)	กว้างเท่าไร (หรือลากแฮนเดิลที่ขอบบนแผนผัง)
+Arrows: the ways traffic may go from it	ลูกศร: ทิศทางที่รถไปได้จากเลนนี้
+Back the way it came (a U-turn)	กลับทางที่มา (กลับรถ)
+Turn left	เลี้ยวซ้าย
+Turn right	เลี้ยวขวา
+As it lies	ตามตำแหน่ง
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	ตามตำแหน่งที่อยู่: ริมขอบทางเลี้ยวซ้าย ใกล้กึ่งกลางเลี้ยวขวา ระหว่างกลางตรงไป
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	ตามตำแหน่งที่อยู่: ริมขอบทางเลี้ยวขวา ใกล้กึ่งกลางเลี้ยวซ้าย ระหว่างกลางตรงไป
+Lane on its left	เลนทางซ้าย
+A lane like it on its left (looking out along the arm); the lanes further left move over	เลนแบบเดียวกันทางซ้าย (มองออกไปตามแขน); เลนที่อยู่ซ้ายกว่าจะเลื่อนไป
+Lane on its right	เลนทางขวา
+A lane like it on its right (looking out along the arm); the lanes further right move over	เลนแบบเดียวกันทางขวา (มองออกไปตามแขน); เลนที่อยู่ขวากว่าจะเลื่อนไป
+This lane goes; the roadway narrows to the others	ลบเลนนี้; ผิวจราจรจะแคบลงเหลือเท่าเลนอื่น
+The arm's settings	การตั้งค่าของแขน
+Pick the arm this lane belongs to	เลือกแขนที่เลนนี้เป็นของ
+Corner between arms	มุมระหว่างแขน
+Round	โค้งมน
+An arc of one radius (drag its diamond in the plan)	ส่วนโค้งรัศมีเดียว (ลากเพชรบนแผนผัง)
+Free	อิสระ
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	เส้นโค้งที่วาดอิสระ: ลากจุดที่เส้นแยกจากแต่ละขอบทางและแฮนเดิลสองตัวของมันบนแผนผัง
+Leaves this arm at	ออกจากแขนนี้ที่
+How far out from the centre the kerb leaves this arm's line	ขอบทางแยกจากเส้นของแขนนี้ห่างจากศูนย์กลางเท่าไร
+Meets the next at	บรรจบแขนถัดไปที่
+How far out from the centre the kerb meets the next arm's line	ขอบทางบรรจบเส้นของแขนถัดไปห่างจากศูนย์กลางเท่าไร
+Pull	แรงดึง
+How far the curve runs on along this arm's kerb before it bends	เส้นโค้งวิ่งต่อไปตามขอบทางของแขนนี้ไกลแค่ไหนก่อนจะโค้ง
+How far it comes in along the next arm's kerb	เส้นโค้งเข้ามาตามขอบทางของแขนถัดไปไกลแค่ไหน
+Slip lane	เลนแยกเลี้ยว
+With an island	พร้อมเกาะ
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	รถที่เลี้ยวใช้เลนของตัวเองรอบมุม คั่นจากทางแยกด้วยเกาะ และมีทางม้าลายข้าม
+How wide the slip lane is	เลนแยกเลี้ยวกว้างเท่าไร
+The roads'	เท่ากับถนน
+How wide the footway round this corner is; 0: none	ทางเท้ารอบมุมนี้กว้างเท่าไร; 0: ไม่มี
+crossing and stop line	ทางข้ามและเส้นหยุด
+A zebra crossing over this arm	ทางม้าลายข้ามแขนนี้
+At	ที่
+By the corners	ใกล้มุม
+Its near edge this far out from the centre (or drag it in the plan)	ขอบด้านใกล้ของมันห่างจากศูนย์กลางเท่านี้ (หรือลากบนแผนผัง)
+The junction's	เท่ากับทางแยก
+How wide it is along the road	กว้างเท่าไรตามแนวถนน
+After the crossing	หลังทางข้าม
+This far out from the centre (or drag it in the plan); the ways through begin at it	ห่างจากศูนย์กลางเท่านี้ (หรือลากบนแผนผัง); เส้นทางผ่านเริ่มจากตรงนี้
+Island	เกาะ
+Raised	ยกสูง
+Raised with a kerb round it, paved like the footways; walkers may cross over it	ยกสูงมีขอบทางรอบ ปูเหมือนทางเท้า; คนเดินข้ามผ่านได้
+Only painted on the road: an outline and hatching	ทาสีบนถนนเท่านั้น: เส้นขอบและลายขีด
+Rounded	โค้งมน
+Its corners rounded this much	มุมของมันถูกทำให้โค้งมนเท่านี้
+Corner	มุม
+East of the centre	ทางตะวันออกของศูนย์กลาง
+North of the centre	ทางเหนือของศูนย์กลาง
+corners	มุม
+drag them in the plan; Del removes the picked ones	ลากบนแผนผัง; Del ลบมุมที่เลือก
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	ปลายของมันเชื่อมกับทางเท้าหรือเกาะที่มันวางอยู่ (ภายใน 3 m): ลากบนแผนผัง
+Way through	เส้นทางผ่าน
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	เส้นทางนี้ถูกเอาออก วาดใหม่ด้วยเครื่องมือ «เส้นทาง»
+Given by the lane's arrows	ตามลูกศรของเลน
+Added by hand	เพิ่มด้วยมือ
+Runs round the slip lane, along its kerb	วิ่งอ้อมเลนแยกเลี้ยวตามขอบทางของมัน
+How far it runs on straight from the stop line before it turns	เส้นทางวิ่งตรงจากเส้นหยุดไปไกลแค่ไหนก่อนเลี้ยว
+How far it comes in straight to the lane out	เส้นทางเข้ามาตรงถึงเลนขาออกไกลแค่ไหน
+As drawn by itself	ตามที่สร้างเอง
+Forget the bend: the smooth turn again	ลืมส่วนที่ดัด: กลับเป็นการเลี้ยวเรียบอีกครั้ง
+Drag its two handles in the plan to bend it (round an island, say)	ลากแฮนเดิลสองตัวของมันบนแผนผังเพื่อดัด (เช่น อ้อมเกาะ)
+Take it away	เอาออก
+No traffic goes this way (Del)	ไม่มีรถไปทางนี้ (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	คลิกที่มุมของเกาะ; คลิกมุมแรกอีกครั้ง ดับเบิลคลิก หรือกด Enter เพื่อปิด Backspace: ถอยมุมสุดท้าย, Esc: หยุด
+Drag from one footway or island across the road to the other: a zebra crossing	ลากจากทางเท้าหรือเกาะข้ามถนนไปอีกฝั่ง: ทางม้าลาย
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	ลากจากเลนขาเข้า (ที่เส้นหยุด) ไปยังเลนขาออก: เส้นทางผ่านใหม่
+road	ถนน
+back	กลับรถ
+way out	ทิศทางออก
+length	ความยาว
+off the centre	เยื้องจากศูนย์กลาง
+lanes hold for	เลนคงไว้
+taper	ช่วงเรียว
+across	ขวาง
+radius	รัศมี
+pull	แรงดึง
+crossing at	ทางข้ามที่
+stop line at	เส้นหยุดที่
+moved by	ย้ายไป
+Show the whole junction (F)	แสดงทางแยกทั้งหมด (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	ลาก (หรือลากด้วยปุ่มขวา): หมุนมุมมอง, ลากปุ่มกลาง: เลื่อน, ลูกกลิ้ง: ซูม

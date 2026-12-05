@@ -3626,3 +3626,194 @@ Change in the junction creator…	Cambiar en el creador de cruces…
 Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Abre este cruce en el creador de cruces complejos: sus accesos, esquinas, pasos de cebra y tipos de carretera
 Make it a complex junction…	Convertir en cruce complejo…
 Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Abre el creador de cruces complejos sobre las carreteras de este cruce automático: esquinas, pasos de cebra y marcas a tu gusto
+A slip lane needs a round corner: give the corner a radius	Un ramal de giro necesita una esquina redondeada: dé un radio a la esquina
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	La esquina del ramal de giro es demasiado pequeña para su isla: aumente el radio de la esquina o estreche el ramal
+A way through crosses an island: bend it round, or move the island	Una trayectoria atraviesa una isla: cúrvela para rodearla o mueva la isla
+a lane has no lane of the road to come from or go on in	un carril no tiene carril de la carretera de donde venir o por donde seguir
+A junction keeps two arms at least	Un cruce conserva al menos dos accesos
+An arm keeps one lane at least	Un acceso conserva al menos un carril
+An island keeps three corners at least: delete the island instead	Una isla conserva al menos tres esquinas: borre la isla entera
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Los accesos unidos a carreteras del mapa no se pueden reflejar: refléjelo antes de ponerlo en el mapa
+Crossroads	Cruce en cruz
+Four arms at right angles	Cuatro accesos en ángulo recto
+T junction	Cruce en T
+A road ending at another that runs on	Una carretera que termina en otra que sigue
+Y junction	Cruce en Y
+Three arms, two of them at a sharp angle	Tres accesos, dos de ellos en ángulo agudo
+Five arms	Cinco accesos
+Five arms at uneven angles	Cinco accesos en ángulos desiguales
+Crossroads with turn lanes	Cruce con carriles de giro
+Every arm widens to a lane of its own for turning across, with a splitter island	Cada acceso se ensancha en un carril propio para girar cruzando el tráfico, con isleta divisoria
+Crossroads with slip lanes	Cruce con ramales de giro
+Every corner has a slip lane cut off by an island, with a crossing over it	Cada esquina tiene un ramal de giro separado por una isla, con un paso de peatones encima
+not on the map yet	aún no está en el mapa
+Junction editor	Editor de cruces
+Click where the roads meet: their ends become the junction's arms	Haga clic donde se juntan las carreteras: sus extremos pasan a ser los accesos del cruce
+Click where the junction goes: its arms join the roads they reach there	Haga clic donde irá el cruce: sus accesos se unen a las carreteras que alcancen allí
+Back to the editor (Esc)	Volver al editor (Esc)
+arms joined to roads there; the others get a new road	accesos unidos a carreteras; los demás reciben una carretera nueva
+A new junction: put it on the map again to join it to the roads there	Un cruce nuevo: póngalo de nuevo en el mapa para unirlo a las carreteras de allí
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Empezar de nuevo desde una plantilla, con el tipo de carretera del acceso elegido (Ctrl+Z lo deshace)
+From the map…	Desde el mapa…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Haga clic en el mapa donde se juntan carreteras: sus extremos pasan a ser los accesos, una carretera que pasa se corta en dos, un cruce que haya allí se reemplaza (uno hecho aquí se abre para editarlo)
+Move on the map…	Mover en el mapa…
+Put on the map…	Poner en el mapa…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Haga clic en el mapa donde irá el cruce: cada acceso se une a la carretera cuyo extremo libre alcanza (con su dirección y tipo), los demás reciben una carretera nueva. No se construye nada hasta que lo construya
+Apply on the map	Aplicar en el mapa
+Build on the map	Construir en el mapa
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Pone el cruce en el mapa como un solo objeto con sus carriles y aceras: las carreteras del mapa se recortan o se prolongan hasta los accesos, los accesos sin carretera reciben una de 20 m, el terreno se ajusta. Un solo paso: Ctrl+Z en el mapa lo deshace
+Put it on the map first	Primero póngalo en el mapa
+Put right what the line at the bottom marks red first (every arm needs a road type)	Corrija primero lo que la línea de abajo marca en rojo (cada acceso necesita un tipo de carretera)
+Undo in the editor (Ctrl+Z)	Deshacer en el editor (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Rehacer en el editor (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Elegir y arrastrar (V): los tiradores cambian la forma, las islas y los pasos se mueven
+Draw a raised island with a kerb, corner by corner (I)	Dibujar una isla elevada con bordillo, esquina por esquina (I)
+Draw a painted island: hatching on the road (H)	Dibujar una isla pintada: rayado sobre la carretera (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Dibujar un paso de cebra donde sea, de acera o isla a acera o isla (C)
+Draw a way through from a lane coming in to a lane going out (L)	Trazar una trayectoria de un carril de entrada a uno de salida (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Borrar lo elegido (Del): una trayectoria se quita, una esquina vuelve a ser redonda
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Duplicar lo elegido (Ctrl+D): islas, pasos, carriles, accesos
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Reflejar (M): las islas y pasos elegidos respecto a su centro; si no hay ninguno elegido, todo el cruce de este a oeste
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	El plano y el cruce en 3D lado a lado
+Only the plan	Solo el plano
+Only the junction in 3D	Solo el cruce en 3D
+Show the traffic's ways through	Mostrar las trayectorias del tráfico
+Show the footways' paths	Mostrar los recorridos peatonales
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Ajuste: puntos al cuarto de metro, direcciones a grados enteros (Alt al arrastrar: al revés)
+Back to a window	Volver a ventana
+Fill the screen	Pantalla completa
+put it on the map to build it	póngalo en el mapa para construirlo
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Construido: un paso en el mapa, Ctrl+Z allí lo deshace. Cámbielo aquí y aplique de nuevo, o cierre esta ventana.
+No road ends there: every arm gets a new road	Allí no termina ninguna carretera: cada acceso recibe una carretera nueva
+Picked	Elegido
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	objetos elegidos: Del los borra, Ctrl+D los duplica, M los refleja
+The junction	El cruce
+lanes	carriles
+ · road	 · carretera
+A new arm halfway round the widest gap, of its neighbour's road type	Un acceso nuevo a mitad del hueco más ancho, con el tipo de carretera de su vecino
+Spread evenly	Repartir por igual
+The arms not joined to roads on the map spread evenly over the room the others leave	Los accesos no unidos a carreteras del mapa se reparten por igual en el espacio que dejan los demás
+Turn it	Girar
+Turn the arms not joined to roads on the map round the centre	Gira alrededor del centro los accesos no unidos a carreteras del mapa
+Set the kerb's radius of every round corner at once	Fijar de una vez el radio del bordillo de todas las esquinas redondeadas
+How wide the zebra crossings are along the road (each arm may have its own)	Ancho de los pasos de cebra a lo largo de la carretera (cada acceso puede tener el suyo)
+No zebra crossings over the arms	Sin pasos de cebra en los accesos
+Keeps left	Circula por la izquierda
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Por qué lado circula el tráfico: el carril junto al bordillo gira hacia el bordillo. Un cruce en el mapa toma el lado del mapa
+All ways through as the arrows give	Todas las trayectorias como dan las flechas
+Forget the ways taken away, added and bent by hand	Olvidar las trayectorias quitadas, añadidas y curvadas a mano
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Otro acceso como este, a mitad del hueco más ancho junto a él (Ctrl+D)
+Way out	Dirección
+Drag or type; or drag the arm's end in the plan	Arrastre o escriba; o arrastre el extremo del acceso en el plano
+Off the centre	Desplazamiento
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	La línea central del acceso queda tan a la derecha del centro (mirando hacia fuera): carreteras que no se juntan en un punto
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Del centro al extremo del acceso, donde se une la carretera. Nunca es más corto de lo que necesitan sus esquinas, marcas y carriles
+Zebra	Cebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Un paso de cebra sobre este acceso, que une las aceras de ambos lados (arrástrelo a lo largo del acceso en el plano)
+A stop line across the lanes coming in; the ways through begin at it	Una línea de detención a lo ancho de los carriles de entrada; las trayectorias empiezan en ella
+The road	La carretera
+Lanes at the stop line	Carriles en la línea de detención
+Pick this lane to set it	Elegir este carril para ajustarlo
+Turn lane across	Carril de giro cruzado
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Un carril de entrada más, por el centro, para girar cruzando el tráfico; la carretera se ensancha hasta él en el tramo de transición
+Turn lane by the kerb	Carril de giro junto al bordillo
+A lane more coming in, by the kerb, for turning toward it	Un carril de entrada más, junto al bordillo, para girar hacia él
+Lanes as the road's	Carriles como los de la carretera
+Forget the lanes laid out here: the road's own run straight through	Olvidar los carriles dispuestos aquí: los propios de la carretera siguen derechos
+Held for	Se mantienen
+As given	Según lo dado
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Hasta dónde mantienen los carriles la disposición de la línea de detención tras ella (longitud de un carril de giro)
+Over how long the roadway turns from the stop line's lanes into the road's	En qué longitud pasa la calzada de los carriles de la línea de detención a los de la carretera
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Unido a la carretera del mapa: su tipo es el de esa carretera, para que encajen. Otro tipo de carretera: construya el cruce y luego cambie el tipo de la carretera.
+Road type	Tipo de carretera
+Goes	Va
+In	Entra
+Traffic on it comes into the junction	El tráfico por él entra en el cruce
+Traffic on it leaves the junction	El tráfico por él sale del cruce
+Across	Transversal
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Su centro, a la derecha de la línea central del acceso mirando hacia fuera (o arrástrelo en el plano)
+How wide it is (or drag its edge's handle in the plan)	Su ancho (o arrastre el tirador de su borde en el plano)
+Arrows: the ways traffic may go from it	Flechas: hacia dónde se puede ir desde él
+Back the way it came (a U-turn)	Volver por donde vino (cambio de sentido)
+Turn left	Girar a la izquierda
+Turn right	Girar a la derecha
+As it lies	Según su posición
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Según su posición: junto al bordillo gira a la izquierda, por el centro a la derecha, entre medias sigue recto
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Según su posición: junto al bordillo gira a la derecha, por el centro a la izquierda, entre medias sigue recto
+Lane on its left	Carril a la izquierda
+A lane like it on its left (looking out along the arm); the lanes further left move over	Un carril igual a su izquierda (mirando hacia fuera a lo largo del acceso); los carriles más a la izquierda se desplazan
+Lane on its right	Carril a la derecha
+A lane like it on its right (looking out along the arm); the lanes further right move over	Un carril igual a su derecha (mirando hacia fuera a lo largo del acceso); los carriles más a la derecha se desplazan
+This lane goes; the roadway narrows to the others	Este carril se quita; la calzada se estrecha a los demás
+The arm's settings	Ajustes del acceso
+Pick the arm this lane belongs to	Elegir el acceso de este carril
+Corner between arms	Esquina entre accesos
+Round	Redonda
+An arc of one radius (drag its diamond in the plan)	Un arco de un solo radio (arrastre su rombo en el plano)
+Free	Libre
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Una curva dibujada libremente: en el plano, arrastre los puntos donde sale de cada bordillo y sus dos tiradores
+Leaves this arm at	Sale de este acceso a
+How far out from the centre the kerb leaves this arm's line	A qué distancia del centro el bordillo sale de la línea de este acceso
+Meets the next at	Llega al siguiente a
+How far out from the centre the kerb meets the next arm's line	A qué distancia del centro el bordillo llega a la línea del siguiente acceso
+Pull	Tensión
+How far the curve runs on along this arm's kerb before it bends	Hasta dónde sigue la curva por el bordillo de este acceso antes de curvarse
+How far it comes in along the next arm's kerb	Hasta dónde entra por el bordillo del siguiente acceso
+Slip lane	Ramal de giro
+With an island	Con isla
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	El tráfico que gira tiene un carril propio alrededor de la esquina, separado del cruce por una isla, con un paso de cebra encima
+How wide the slip lane is	Ancho del ramal de giro
+The roads'	El de las carreteras
+How wide the footway round this corner is; 0: none	Ancho de la acera alrededor de esta esquina; 0: ninguna
+crossing and stop line	paso y línea de detención
+A zebra crossing over this arm	Un paso de cebra sobre este acceso
+At	En
+By the corners	En las esquinas
+Its near edge this far out from the centre (or drag it in the plan)	Su borde cercano a esta distancia del centro (o arrástrelo en el plano)
+The junction's	El del cruce
+How wide it is along the road	Su ancho a lo largo de la carretera
+After the crossing	Tras el paso
+This far out from the centre (or drag it in the plan); the ways through begin at it	A esta distancia del centro (o arrástrela en el plano); las trayectorias empiezan en ella
+Island	Isla
+Raised	Elevada
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Elevada, con bordillo alrededor, pavimentada como las aceras; los peatones pueden cruzarla
+Only painted on the road: an outline and hatching	Solo pintada en la carretera: un contorno y rayado
+Rounded	Redondeo
+Its corners rounded this much	Sus esquinas se redondean tanto
+Corner	Esquina
+East of the centre	Al este del centro
+North of the centre	Al norte del centro
+corners	esquinas
+drag them in the plan; Del removes the picked ones	arrástrelas en el plano; Del quita las elegidas
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Sus extremos se unen a la acera o isla sobre la que están (a menos de 3 m): arrástrelos en el plano.
+Way through	Trayectoria
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Esta trayectoria está quitada. Vuelva a trazarla con la herramienta «Trayectoria».
+Given by the lane's arrows	Según las flechas del carril
+Added by hand	Añadida a mano
+Runs round the slip lane, along its kerb	Rodea el ramal de giro, junto a su bordillo
+How far it runs on straight from the stop line before it turns	Cuánto sigue recta desde la línea de detención antes de girar
+How far it comes in straight to the lane out	Cuánto llega recta hasta el carril de salida
+As drawn by itself	Como se trazó sola
+Forget the bend: the smooth turn again	Olvidar la curva: de nuevo el giro suave
+Drag its two handles in the plan to bend it (round an island, say)	Arrastre sus dos tiradores en el plano para curvarla (por ejemplo, alrededor de una isla)
+Take it away	Quitar
+No traffic goes this way (Del)	Ningún tráfico va por aquí (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Haga clic en las esquinas de la isla; clic en la primera, doble clic o Enter la cierran. Backspace: quita la última esquina, Esc: parar
+Drag from one footway or island across the road to the other: a zebra crossing	Arrastre de una acera o isla a la otra a través de la carretera: un paso de cebra
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Arrastre de un carril de entrada (en su línea de detención) a uno de salida: una trayectoria nueva
+road	carretera
+back	retorno
+way out	dirección
+length	longitud
+off the centre	desplazamiento
+lanes hold for	carriles se mantienen
+taper	transición
+across	transversal
+radius	radio
+pull	tensión
+crossing at	paso en
+stop line at	línea de detención en
+moved by	desplazado
+Show the whole junction (F)	Mostrar todo el cruce (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrastrar (o con el botón derecho): girar la vista, botón central: desplazar, rueda: zoom
