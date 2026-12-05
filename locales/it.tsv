@@ -3541,3 +3541,31 @@ Branch created; now on	Ramo creato; ora su
 Branch created:	Ramo creato:
 New branch from here	Nuovo ramo da qui
 A new branch that starts from this version	Un nuovo ramo che parte da questa versione
+There is no content folder to write the bay's road types into	Non c'è una cartella dei contenuti dove scrivere i tipi di strada della baia bus
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Su questo lato della strada non c'è un cordolo con marciapiede da spostare: una baia bus si ricava dietro un cordolo
+A road type of the bay could not be read	Non è stato possibile leggere un tipo di strada della baia bus
+There is a bay here already	C'è già una baia bus qui
+The road changes its type where the bay would be: put the bay where the road is all one type	La strada cambia tipo dove sarebbe la baia bus: metti la baia dove la strada è di un solo tipo
+The road bends too tightly here for a bay of that size	La strada qui curva troppo stretto per una baia bus di quella dimensione
+The bay would reach off the map's tiles	La baia bus uscirebbe dai tile della mappa
+Point at a road, on the side the bay is to be	Punta su una strada, dal lato in cui vuoi la baia bus
+Bus bay	Baia bus
+No bus stop in the catalogue: the bay is laid without one	Nessuna fermata nel catalogo: la baia bus viene posata senza
+Bus bay laid on the right of the road	Baia bus posata a destra della strada
+Bus bay laid on the left of the road	Baia bus posata a sinistra della strada
+The road could not be cut where the bay starts and ends	Non è stato possibile tagliare la strada dove la baia bus inizia e finisce
+Bus Bay Tool	Strumento Baia bus
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Attivalo e punta su una strada: la baia bus compare sul lato della strada dove si trova il cursore, la sua fermata dove si trova il cursore lungo la strada; clicca per posarla. Il cordolo si sposta verso l'esterno, mai verso la carreggiata; la strada accanto mantiene il suo tipo e un solo annulla toglie l'intera baia bus. Resta attivo, baia dopo baia, finché non lo disattivi
+Stop length	Lunghezza fermata
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Quanto è lungo il tratto alla piena profondità della baia bus, dove si ferma un bus (un bus snodato ha bisogno di 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Di quanto si spostano il cordolo e il marciapiede dal bordo della strada; la carreggiata stessa non cambia
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Su quale lunghezza lungo la strada il cordolo si sposta fino alla profondità della baia bus, dove entrano i bus
+Taper out	Rastremazione in uscita
+How long along the road the kerb takes to come back, where buses leave	Su quale lunghezza lungo la strada il cordolo torna indietro, dove escono i bus
+Untick "Both tapers alike" to give it its own length	Disattiva "Entrambe le rastremazioni uguali" per dargli una lunghezza propria
+Both tapers alike	Entrambe le rastremazioni uguali
+The taper out is as long as the taper in	La rastremazione in uscita è lunga quanto quella in entrata
+Lay markings	Traccia segnaletica
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Una linea tratteggiata lungo il bordo della strada tra la corsia e la baia bus, posata come spline di segnaletica sopra l'asfalto (nessuna se non è attivo)
+Put a bus stop at it	Metti una fermata
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Una fermata sul marciapiede accanto al centro della baia bus, lunga quanto la fermata, rivolta al traffico della baia (la fermata scelta nel catalogo, altrimenti la prima)

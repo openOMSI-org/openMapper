@@ -3541,3 +3541,31 @@ Branch created; now on	Đã tạo nhánh; giờ đang ở
 Branch created:	Đã tạo nhánh:
 New branch from here	Nhánh mới từ đây
 A new branch that starts from this version	Một nhánh mới bắt đầu từ phiên bản này
+There is no content folder to write the bay's road types into	Không có thư mục nội dung để ghi các loại đường của vịnh đỗ xe buýt
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Phía này của đường không có lề đường và vỉa hè để dời ra: vịnh đỗ xe buýt được làm phía sau lề đường
+A road type of the bay could not be read	Không đọc được một loại đường của vịnh đỗ xe buýt
+There is a bay here already	Ở đây đã có vịnh đỗ xe buýt
+The road changes its type where the bay would be: put the bay where the road is all one type	Đường đổi loại ở chỗ vịnh đỗ xe buýt sẽ nằm: hãy đặt vịnh ở chỗ đường chỉ có một loại
+The road bends too tightly here for a bay of that size	Đường ở đây cong quá gắt cho một vịnh đỗ xe buýt cỡ đó
+The bay would reach off the map's tiles	Vịnh đỗ xe buýt sẽ vượt ra ngoài các ô của bản đồ
+Point at a road, on the side the bay is to be	Trỏ vào một con đường, ở phía muốn có vịnh đỗ xe buýt
+Bus bay	Vịnh đỗ xe buýt
+No bus stop in the catalogue: the bay is laid without one	Không có điểm dừng xe buýt trong danh mục: vịnh đỗ xe buýt được làm mà không có
+Bus bay laid on the right of the road	Đã làm vịnh đỗ xe buýt bên phải đường
+Bus bay laid on the left of the road	Đã làm vịnh đỗ xe buýt bên trái đường
+The road could not be cut where the bay starts and ends	Không cắt được đường ở chỗ vịnh đỗ xe buýt bắt đầu và kết thúc
+Bus Bay Tool	Công cụ Vịnh đỗ xe buýt
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Bật lên rồi trỏ vào một con đường: vịnh đỗ xe buýt hiện ở phía đường nơi con trỏ đang đứng, điểm dừng của nó ở chỗ con trỏ dọc theo đường; nhấn để làm. Lề đường dời ra ngoài, không bao giờ vào lòng đường; con đường bên cạnh giữ nguyên loại, và một lần hoàn tác gỡ cả vịnh đỗ xe buýt. Công cụ vẫn bật, hết vịnh này đến vịnh khác, cho đến khi bạn tắt
+Stop length	Chiều dài điểm dừng
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Đoạn ở độ sâu đầy đủ của vịnh đỗ xe buýt, nơi xe buýt đứng, dài bao nhiêu (xe buýt khớp nối cần 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Lề đường và vỉa hè dời ra khỏi mép đường bao xa; bản thân lòng đường không đổi
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Dọc theo đường, lề đường mất bao xa để dời ra đến độ sâu của vịnh đỗ xe buýt, nơi xe buýt đi vào
+Taper out	Thu hẹp ra
+How long along the road the kerb takes to come back, where buses leave	Dọc theo đường, lề đường mất bao xa để quay lại, nơi xe buýt đi ra
+Untick "Both tapers alike" to give it its own length	Bỏ chọn "Hai đoạn thu hẹp bằng nhau" để đặt chiều dài riêng
+Both tapers alike	Hai đoạn thu hẹp bằng nhau
+The taper out is as long as the taper in	Đoạn thu hẹp ra dài bằng đoạn thu hẹp vào
+Lay markings	Vẽ vạch kẻ
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Một đường đứt nét dọc theo mép đường giữa làn và vịnh đỗ xe buýt, đặt thành spline vạch kẻ phía trên nhựa đường (không có nếu không chọn)
+Put a bus stop at it	Đặt điểm dừng ở đó
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Một điểm dừng xe buýt trên vỉa hè cạnh giữa vịnh đỗ xe buýt, dài bằng điểm dừng, quay mặt về phía xe cộ của vịnh (điểm dừng chọn trong danh mục, nếu không thì điểm đầu tiên)

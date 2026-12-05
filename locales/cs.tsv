@@ -3541,3 +3541,31 @@ Branch created; now on	Větev vytvořena; nyní na
 Branch created:	Větev vytvořena:
 New branch from here	Nová větev odsud
 A new branch that starts from this version	Nová větev začínající touto verzí
+There is no content folder to write the bay's road types into	Není žádná složka obsahu, do které by se daly zapsat typy silnic autobusového zálivu
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Na této straně silnice není obrubník s chodníkem, který by šel odsunout: autobusový záliv se dělá za obrubníkem
+A road type of the bay could not be read	Typ silnice autobusového zálivu se nepodařilo přečíst
+There is a bay here already	Autobusový záliv tu už je
+The road changes its type where the bay would be: put the bay where the road is all one type	Silnice mění typ tam, kde by byl autobusový záliv: umístěte záliv tam, kde je silnice jednoho typu
+The road bends too tightly here for a bay of that size	Silnice se tu ohýbá příliš ostře pro autobusový záliv této velikosti
+The bay would reach off the map's tiles	Autobusový záliv by přesahoval dlaždice mapy
+Point at a road, on the side the bay is to be	Zamiřte na silnici na té straně, kde má záliv být
+Bus bay	Autobusový záliv
+No bus stop in the catalogue: the bay is laid without one	V katalogu není žádná zastávka: autobusový záliv se vytvoří bez ní
+Bus bay laid on the right of the road	Autobusový záliv vytvořen vpravo od silnice
+Bus bay laid on the left of the road	Autobusový záliv vytvořen vlevo od silnice
+The road could not be cut where the bay starts and ends	Silnici se nepodařilo rozříznout tam, kde autobusový záliv začíná a končí
+Bus Bay Tool	Nástroj Autobusový záliv
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Zaškrtněte a zamiřte na silnici: záliv se ukáže na straně silnice, kde je kurzor, jeho zastávka tam, kde je kurzor podél silnice; kliknutím ho vytvoříte. Obrubník se odsouvá ven, nikdy do vozovky; silnice vedle si ponechá svůj typ a jedním krokem zpět se odstraní celý autobusový záliv. Nástroj zůstává zapnutý, záliv za zálivem, dokud ho neodškrtnete
+Stop length	Délka zastávky
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Jak dlouhý je úsek v plné hloubce zálivu, kde autobus stojí (kloubový autobus potřebuje 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	O kolik se obrubník a chodník odsunou od okraje silnice; samotná vozovka zůstane, jak je
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Jak dlouho podél silnice se obrubník odsouvá do hloubky zálivu, kde autobusy najíždějí
+Taper out	Zúžení ven
+How long along the road the kerb takes to come back, where buses leave	Jak dlouho podél silnice se obrubník vrací, kde autobusy vyjíždějí
+Untick "Both tapers alike" to give it its own length	Odškrtněte „Obě zúžení stejná“, abyste mu dali vlastní délku
+Both tapers alike	Obě zúžení stejná
+The taper out is as long as the taper in	Zúžení ven je stejně dlouhé jako zúžení dovnitř
+Lay markings	Nanést značení
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Přerušovaná čára podél okraje silnice mezi pruhem a zálivem, položená jako spline značení nad asfaltem (bez zaškrtnutí žádné není)
+Put a bus stop at it	Přidat zastávku
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Autobusová zastávka na chodníku vedle středu zálivu, stejně dlouhá jako zastávka, otočená k provozu v zálivu (zastávka vybraná v katalogu, jinak první z něj)

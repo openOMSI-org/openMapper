@@ -3537,3 +3537,31 @@ Branch created; now on	分支已创建；现在位于
 Branch created:	分支已创建：
 New branch from here	从这里新建分支
 A new branch that starts from this version	从此版本开始的新分支
+There is no content folder to write the bay's road types into	没有内容文件夹可写入公交港湾的道路类型
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	道路这一侧没有可外移的路缘和人行道：公交港湾要做在路缘后面
+A road type of the bay could not be read	无法读取公交港湾的一个道路类型
+There is a bay here already	这里已经有公交港湾
+The road changes its type where the bay would be: put the bay where the road is all one type	公交港湾所在位置道路类型发生变化：请把公交港湾放在道路类型统一的地方
+The road bends too tightly here for a bay of that size	这里的道路弯得太急，容不下这种大小的公交港湾
+The bay would reach off the map's tiles	公交港湾会超出地图的图块
+Point at a road, on the side the bay is to be	请指向一条道路，位于要放公交港湾的那一侧
+Bus bay	公交港湾
+No bus stop in the catalogue: the bay is laid without one	目录中没有公交站：公交港湾不带站台生成
+Bus bay laid on the right of the road	已在道路右侧生成公交港湾
+Bus bay laid on the left of the road	已在道路左侧生成公交港湾
+The road could not be cut where the bay starts and ends	无法在公交港湾起止处切开道路
+Bus Bay Tool	公交港湾工具
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	勾选后指向一条道路：公交港湾显示在光标所在的道路一侧，其站台位于光标沿道路的位置；点击即可生成。路缘向外移动，绝不会移进车行道；旁边的道路保持原有类型，一次撤销即可移除整个公交港湾。它会一直开启，一个接一个地生成，直到你取消勾选
+Stop length	站台长度
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	港湾全深度路段（公交车停靠处）的长度（铰接车需要 20 m）
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	路缘和人行道从道路边缘外移多远；车行道本身保持不变
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	沿道路方向，路缘外移到港湾深度需要多长，即公交车驶入处
+Taper out	出口锥化
+How long along the road the kerb takes to come back, where buses leave	沿道路方向，路缘折回需要多长，即公交车驶出处
+Untick "Both tapers alike" to give it its own length	取消勾选“两端锥化相同”可单独设定其长度
+Both tapers alike	两端锥化相同
+The taper out is as long as the taper in	出口锥化与入口锥化一样长
+Lay markings	铺设标线
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	沿道路边缘、在车道与公交港湾之间的一条虚线，作为标线 Spline线铺设在沥青之上（不勾选则没有）
+Put a bus stop at it	放置公交站
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	港湾中部旁人行道上的一个公交站，长度与站台相同，朝向港湾内的车流（目录中选定的站，否则取其中第一个）

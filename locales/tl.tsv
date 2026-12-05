@@ -3541,3 +3541,31 @@ Branch created; now on	Nagawa ang branch; nasa ngayon
 Branch created:	Nagawa ang branch:
 New branch from here	Bagong branch mula rito
 A new branch that starts from this version	Bagong branch na nagsisimula sa bersyong ito
+There is no content folder to write the bay's road types into	Walang folder ng content na mapagsusulatan ng mga uri ng kalsada ng bus bay
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Walang kerb at footway sa panig na ito ng kalsada na maaaring ilayo: ang bus bay ay ginagawa sa likod ng kerb
+A road type of the bay could not be read	Hindi nabasa ang isang uri ng kalsada ng bus bay
+There is a bay here already	May bus bay na rito
+The road changes its type where the bay would be: put the bay where the road is all one type	Nagpapalit ng uri ang kalsada kung saan magiging bus bay: ilagay ang bus bay kung saan iisa ang uri ng kalsada
+The road bends too tightly here for a bay of that size	Masyadong matalim ang liko ng kalsada rito para sa bus bay na ganoon ang laki
+The bay would reach off the map's tiles	Lalampas ang bus bay sa mga tile ng mapa
+Point at a road, on the side the bay is to be	Ituro ang isang kalsada, sa panig kung saan ilalagay ang bus bay
+Bus bay	Bus bay
+No bus stop in the catalogue: the bay is laid without one	Walang hintuan sa catalogue: ginagawa ang bus bay nang wala nito
+Bus bay laid on the right of the road	Nagawa ang bus bay sa kanan ng kalsada
+Bus bay laid on the left of the road	Nagawa ang bus bay sa kaliwa ng kalsada
+The road could not be cut where the bay starts and ends	Hindi nahati ang kalsada kung saan nagsisimula at nagtatapos ang bus bay
+Bus Bay Tool	Tool na Bus Bay
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	I-tick ito, saka ituro ang isang kalsada: ipinapakita ang bus bay sa panig ng kalsada kung nasaan ang cursor, ang hintuan nito kung nasaan ang cursor sa kahabaan ng kalsada; pindutin para gawin ito. Lumalayo ang kerb palabas, hindi kailanman papasok sa daanan; nananatili ang uri ng katabing kalsada, at isang undo ang nag-aalis ng buong bus bay. Nananatili itong naka-on, bus bay pagkatapos ng bus bay, hanggang i-untick mo ito
+Stop length	Haba ng hintuan
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Gaano kahaba ang bahagi sa buong lalim ng bus bay, kung saan humihinto ang bus (kailangan ng 20 m ng articulated bus)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Gaano kalayo lumalayo ang kerb at footway sa gilid ng kalsada; hindi nagbabago ang mismong daanan
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Gaano kahaba sa kahabaan ng kalsada bago lumayo ang kerb hanggang sa lalim ng bus bay, kung saan pumapasok ang mga bus
+Taper out	Taper palabas
+How long along the road the kerb takes to come back, where buses leave	Gaano kahaba sa kahabaan ng kalsada bago bumalik ang kerb, kung saan lumalabas ang mga bus
+Untick "Both tapers alike" to give it its own length	I-untick ang "Parehong taper" para bigyan ito ng sariling haba
+Both tapers alike	Parehong taper
+The taper out is as long as the taper in	Kasinghaba ng taper papasok ang taper palabas
+Lay markings	Maglagay ng marka
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Isang putol-putol na linya sa gilid ng kalsada sa pagitan ng lane at ng bus bay, inilatag bilang marking spline sa ibabaw ng aspalto (wala kung hindi naka-tick)
+Put a bus stop at it	Maglagay ng hintuan dito
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Isang hintuan sa footway sa tabi ng gitna ng bus bay, kasinghaba ng hintuan, nakaharap sa trapiko ng bus bay (ang hintuang napili sa catalogue, kung wala ay ang una)

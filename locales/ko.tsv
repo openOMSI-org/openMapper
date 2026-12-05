@@ -3541,3 +3541,31 @@ Branch created; now on	브랜치 생성됨; 현재:
 Branch created:	브랜치 생성됨:
 New branch from here	여기서 새 브랜치
 A new branch that starts from this version	이 버전에서 시작하는 새 브랜치
+There is no content folder to write the bay's road types into	버스 베이의 도로 유형을 기록할 콘텐츠 폴더가 없습니다
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	도로의 이 쪽에는 옮길 연석과 보도가 없습니다. 버스 베이는 연석 뒤로 파내어 만듭니다
+A road type of the bay could not be read	버스 베이의 도로 유형을 읽을 수 없습니다
+There is a bay here already	여기에는 이미 버스 베이가 있습니다
+The road changes its type where the bay would be: put the bay where the road is all one type	버스 베이가 들어갈 곳에서 도로 유형이 바뀝니다. 도로 유형이 하나인 곳에 버스 베이를 놓으세요
+The road bends too tightly here for a bay of that size	이 크기의 버스 베이에는 여기 도로가 너무 급하게 굽어 있습니다
+The bay would reach off the map's tiles	버스 베이가 지도 타일 밖으로 나갑니다
+Point at a road, on the side the bay is to be	버스 베이를 만들 쪽의 도로를 가리키세요
+Bus bay	버스 베이
+No bus stop in the catalogue: the bay is laid without one	카탈로그에 정류장이 없습니다. 버스 베이는 정류장 없이 만들어집니다
+Bus bay laid on the right of the road	도로 오른쪽에 버스 베이를 만들었습니다
+Bus bay laid on the left of the road	도로 왼쪽에 버스 베이를 만들었습니다
+The road could not be cut where the bay starts and ends	버스 베이가 시작되고 끝나는 곳에서 도로를 자를 수 없습니다
+Bus Bay Tool	버스 베이 도구
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	체크한 뒤 도로를 가리키세요. 커서가 있는 도로 쪽에 버스 베이가, 도로를 따라 커서가 있는 곳에 그 정류장이 표시됩니다. 클릭하면 만들어집니다. 연석은 바깥쪽으로 밀리며 차도 안쪽으로는 절대 들어가지 않습니다. 옆 도로는 유형을 유지하고, 실행 취소 한 번으로 버스 베이 전체가 사라집니다. 체크를 해제할 때까지 버스 베이를 계속 만들 수 있습니다
+Stop length	정차 길이
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	버스가 서는, 버스 베이의 전체 깊이 구간의 길이 (굴절 버스는 20 m 필요)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	연석과 보도를 도로 가장자리에서 얼마나 바깥으로 옮길지. 차도 자체는 그대로입니다
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	버스가 들어오는 곳에서 연석이 버스 베이의 깊이까지 바깥으로 밀리는 데 도로를 따라 걸리는 길이
+Taper out	출구 테이퍼
+How long along the road the kerb takes to come back, where buses leave	버스가 나가는 곳에서 연석이 되돌아오는 데 도로를 따라 걸리는 길이
+Untick "Both tapers alike" to give it its own length	자체 길이를 지정하려면 "두 테이퍼 동일"의 체크를 해제하세요
+Both tapers alike	두 테이퍼 동일
+The taper out is as long as the taper in	출구 테이퍼는 입구 테이퍼와 길이가 같습니다
+Lay markings	표시 그리기
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	차선과 버스 베이 사이 도로 가장자리를 따라 아스팔트 위에 표시 스플라인으로 깔리는 점선 (체크하지 않으면 없음)
+Put a bus stop at it	정류장 놓기
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	버스 베이 중앙 옆 보도에 놓는 정류장. 정류장 길이만큼이며 버스 베이의 교통 방향을 향합니다 (카탈로그에서 선택한 정류장, 없으면 첫 번째)

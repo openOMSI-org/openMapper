@@ -3541,3 +3541,31 @@ Branch created; now on	Gren skapad; nu på
 Branch created:	Gren skapad:
 New branch from here	Ny gren härifrån
 A new branch that starts from this version	En ny gren som börjar vid den här versionen
+There is no content folder to write the bay's road types into	Det finns ingen innehållsmapp att skriva hållplatsfickans vägtyper till
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Den här sidan av vägen har ingen trottoarkant med gångbana att flytta ut: en hållplatsficka läggs bakom en trottoarkant
+A road type of the bay could not be read	En vägtyp i hållplatsfickan kunde inte läsas
+There is a bay here already	Det finns redan en hållplatsficka här
+The road changes its type where the bay would be: put the bay where the road is all one type	Vägen byter typ där hållplatsfickan skulle ligga: lägg hållplatsfickan där vägen är av en enda typ
+The road bends too tightly here for a bay of that size	Vägen svänger för snävt här för en hållplatsficka i den storleken
+The bay would reach off the map's tiles	Hållplatsfickan skulle ligga utanför kartans kartrutor
+Point at a road, on the side the bay is to be	Peka på en väg, på den sida där hållplatsfickan ska ligga
+Bus bay	Hållplatsficka
+No bus stop in the catalogue: the bay is laid without one	Ingen hållplats i katalogen: hållplatsfickan läggs utan
+Bus bay laid on the right of the road	Hållplatsficka lagd till höger om vägen
+Bus bay laid on the left of the road	Hållplatsficka lagd till vänster om vägen
+The road could not be cut where the bay starts and ends	Vägen kunde inte delas där hållplatsfickan börjar och slutar
+Bus Bay Tool	Verktyget Hållplatsficka
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Bocka i det och peka på en väg: hållplatsfickan visas på den sida av vägen där markören är, dess hållplats där markören är längs vägen; klicka för att lägga den. Trottoarkanten flyttas utåt, aldrig in i körbanan; vägen bredvid behåller sin typ, och en enda ångra tar bort hela hållplatsfickan. Det förblir på, ficka efter ficka, tills du bockar ur det
+Stop length	Hållplatslängd
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Hur lång sträckan på hållplatsfickans fulla djup är, där en buss står (en ledbuss behöver 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Hur långt trottoarkanten och gångbanan flyttas ut från vägkanten; själva körbanan förblir som den är
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Hur lång sträcka längs vägen trottoarkanten tar på sig att flytta ut till hållplatsfickans djup, där bussarna kör in
+Taper out	Avsmalning ut
+How long along the road the kerb takes to come back, where buses leave	Hur lång sträcka längs vägen trottoarkanten tar på sig att komma tillbaka, där bussarna kör ut
+Untick "Both tapers alike" to give it its own length	Bocka ur ”Båda avsmalningarna lika” för att ge den en egen längd
+Both tapers alike	Båda avsmalningarna lika
+The taper out is as long as the taper in	Avsmalningen ut är lika lång som avsmalningen in
+Lay markings	Lägg vägmarkeringar
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	En streckad linje längs vägkanten mellan körfältet och hållplatsfickan, lagd som en markeringsspline över asfalten (ingen om detta inte är ibockat)
+Put a bus stop at it	Sätt dit en hållplats
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	En hållplats på gångbanan intill mitten av hållplatsfickan, lika lång som hållplatsen, vänd mot trafiken i fickan (hållplatsen vald i katalogen, annars den första)

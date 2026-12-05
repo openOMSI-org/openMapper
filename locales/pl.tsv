@@ -3541,3 +3541,31 @@ Branch created; now on	Gałąź utworzona; teraz na
 Branch created:	Gałąź utworzona:
 New branch from here	Nowa gałąź stąd
 A new branch that starts from this version	Nowa gałąź zaczynająca się od tej wersji
+There is no content folder to write the bay's road types into	Brak folderu zawartości, do którego można zapisać typy dróg zatoki autobusowej
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Po tej stronie drogi nie ma krawężnika z chodnikiem do odsunięcia: zatokę autobusową robi się za krawężnikiem
+A road type of the bay could not be read	Nie udało się odczytać typu drogi zatoki autobusowej
+There is a bay here already	Jest tu już zatoka autobusowa
+The road changes its type where the bay would be: put the bay where the road is all one type	Droga zmienia tu typ tam, gdzie byłaby zatoka autobusowa: postaw zatokę tam, gdzie droga ma jeden typ
+The road bends too tightly here for a bay of that size	Droga skręca tu zbyt ostro jak na zatokę autobusową takiej wielkości
+The bay would reach off the map's tiles	Zatoka autobusowa wyszłaby poza kafelki mapy
+Point at a road, on the side the bay is to be	Wskaż drogę, po stronie, gdzie ma być zatoka autobusowa
+Bus bay	Zatoka autobusowa
+No bus stop in the catalogue: the bay is laid without one	W katalogu nie ma przystanku: zatoka autobusowa powstaje bez niego
+Bus bay laid on the right of the road	Zatoka autobusowa zrobiona po prawej stronie drogi
+Bus bay laid on the left of the road	Zatoka autobusowa zrobiona po lewej stronie drogi
+The road could not be cut where the bay starts and ends	Nie udało się przeciąć drogi tam, gdzie zatoka autobusowa się zaczyna i kończy
+Bus Bay Tool	Narzędzie Zatoka autobusowa
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Zaznacz i wskaż drogę: zatoka autobusowa pokazuje się po tej stronie drogi, na której jest kursor, a jej przystanek tam, gdzie kursor jest wzdłuż drogi; kliknij, aby ją zrobić. Krawężnik odsuwa się na zewnątrz, nigdy w głąb jezdni; droga obok zachowuje swój typ, a jedno cofnięcie usuwa całą zatokę autobusową. Narzędzie działa, zatoka po zatoce, dopóki go nie odznaczysz
+Stop length	Długość przystanku
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Jak długi jest odcinek na pełnej głębokości zatoki autobusowej, gdzie staje autobus (przegubowy potrzebuje 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	O ile krawężnik i chodnik odsuwają się od krawędzi drogi; sama jezdnia się nie zmienia
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Na jakiej długości wzdłuż drogi krawężnik odsuwa się na głębokość zatoki autobusowej, tam gdzie autobusy wjeżdżają
+Taper out	Zwężenie wyjazdu
+How long along the road the kerb takes to come back, where buses leave	Na jakiej długości wzdłuż drogi krawężnik wraca, tam gdzie autobusy wyjeżdżają
+Untick "Both tapers alike" to give it its own length	Odznacz „Oba zwężenia jednakowe”, aby ustawić własną długość
+Both tapers alike	Oba zwężenia jednakowe
+The taper out is as long as the taper in	Zwężenie wyjazdu ma taką samą długość jak zwężenie wjazdu
+Lay markings	Nanieś oznakowanie
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Linia przerywana wzdłuż krawędzi drogi między pasem a zatoką autobusową, ułożona jako spline oznakowania na asfalcie (bez zaznaczenia nie ma oznakowania)
+Put a bus stop at it	Postaw przystanek
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Przystanek na chodniku obok środka zatoki autobusowej, długości przystanku, skierowany ku ruchowi w zatoce (wybrany w katalogu, w przeciwnym razie pierwszy z niego)

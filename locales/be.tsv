@@ -3541,3 +3541,31 @@ Branch created; now on	Галіна створана; цяпер на
 Branch created:	Галіна створана:
 New branch from here	Новая галіна адсюль
 A new branch that starts from this version	Новая галіна, што пачынаецца з гэтай версіі
+There is no content folder to write the bay's road types into	Няма тэчкі кантэнту, куды запісаць тыпы дарог кішэні
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	З гэтага боку дарогі няма бардзюра з тратуарам, якія можна адсунуць: кішэня робіцца за бардзюрам
+A road type of the bay could not be read	Не ўдалося прачытаць тып дарогі кішэні
+There is a bay here already	Тут ужо ёсць кішэня
+The road changes its type where the bay would be: put the bay where the road is all one type	Там, дзе была б кішэня, дарога змяняе тып: пастаўце кішэню там, дзе тып адзін
+The road bends too tightly here for a bay of that size	Дарога тут выгінаецца занадта крута для кішэні такога памеру
+The bay would reach off the map's tiles	Кішэня выйшла б за тайлы карты
+Point at a road, on the side the bay is to be	Навядзіце на дарогу, з таго боку, дзе патрэбна кішэня
+Bus bay	Аўтобусная кішэня
+No bus stop in the catalogue: the bay is laid without one	У каталогу няма прыпынку: кішэня зроблена без яго
+Bus bay laid on the right of the road	Аўтобусная кішэня зроблена справа ад дарогі
+Bus bay laid on the left of the road	Аўтобусная кішэня зроблена злева ад дарогі
+The road could not be cut where the bay starts and ends	Не ўдалося разрэзаць дарогу там, дзе пачынаецца і канчаецца кішэня
+Bus Bay Tool	Інструмент «Аўтобусная кішэня»
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Уключыце і навядзіце на дарогу: кішэня паказваецца з таго боку дарогі, дзе курсор, яе прыпынак - там, дзе курсор уздоўж дарогі; націсніце, каб яе зрабіць. Бардзюр адсоўваецца вонкі, ніколі ўнутр праезнай часткі; дарога побач застаецца свайго тыпу, а адна адмена прыбірае ўсю кішэню. Інструмент працуе, пакуль вы яго не выключыце
+Stop length	Даўжыня прыпынку
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Даўжыня ўчастка кішэні на поўную глыбіню, дзе стаіць аўтобус (счляпіўнаму трэба 20 м)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	На колькі бардзюр і тратуар адсоўваюцца ад краю дарогі; сама праезная частка не змяняецца
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	На якім працягу ўздоўж дарогі бардзюр адыходзіць на глыбіню кішэні, там дзе аўтобусы ўязджаюць
+Taper out	Выезд
+How long along the road the kerb takes to come back, where buses leave	На якім працягу ўздоўж дарогі бардзюр вяртаецца, там дзе аўтобусы выязджаюць
+Untick "Both tapers alike" to give it its own length	Здымце «Абодва пераходы аднолькавыя», каб задаць сваю даўжыню
+Both tapers alike	Абодва пераходы аднолькавыя
+The taper out is as long as the taper in	Выезд такой жа даўжыні, як і ўезд
+Lay markings	Нанесці разметку
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Перарывістая лінія ўздоўж краю дарогі паміж паласой і кішэняй, пракладзеная сплайнам разметкі паверх асфальту (без галачкі разметкі няма)
+Put a bus stop at it	Паставіць прыпынак
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Прыпынак на тратуары каля сярэдзіны кішэні, даўжынёй з прыпынак, па ходзе руху ў кішэні (абраны ў каталогу, інакш першы з яго)
