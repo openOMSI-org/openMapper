@@ -451,6 +451,8 @@ pub struct Editor {
     pub select_box: Option<[(f32, f32); 2]>,
     /// What was copied.
     pub clip: Option<crate::clipboard::Clip>,
+    /// A preset from the toolbox being put down (`preset_tool`).
+    pub placing: Option<preset_tool::Placing>,
     /// The crossing whose paths are being edited: its object and the paths as the editor has
     /// them, so the map shows the change before it is saved (and the object's own lanes are
     /// not drawn a second time under them).
@@ -829,6 +831,7 @@ impl Default for Editor {
             hover_ground_only: false,
             select_box: None,
             clip: None,
+            placing: None,
             crossing_draft: None,
             crossing_selected: Vec::new(),
             crossing_sink: Vec::new(),
@@ -1640,6 +1643,7 @@ impl Editor {
         self.cutting = false;
         self.vertex_snap = None;
         self.edge_snap = None;
+        self.placing = None;
         if let Some(doc) = &mut self.doc {
             self.history.commit();
             let _ = doc;
@@ -1882,6 +1886,7 @@ mod grab;
 mod junctions;
 mod objects;
 mod picking;
+pub mod preset_tool;
 mod ring;
 mod road_edits;
 mod terrain;

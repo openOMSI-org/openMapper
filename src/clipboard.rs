@@ -47,6 +47,21 @@ impl Clip {
     pub fn len(&self) -> usize {
         self.objects.len() + self.splines.len()
     }
+
+    /// The start points among its objects: (IDCode in the clip, name). A tile file has no
+    /// place for them, so a preset keeps them beside it (see `presets`).
+    pub fn entries(&self) -> Vec<(i64, String)> {
+        self.objects.iter().filter_map(|c| c.entry.clone().map(|n| (c.o.id, n))).collect()
+    }
+
+    /// Its objects with these IDCodes made start points again, under these names.
+    pub fn name_entries(&mut self, entries: &[(i64, String)]) {
+        for c in &mut self.objects {
+            if let Some((_, n)) = entries.iter().find(|(id, _)| *id == c.o.id) {
+                c.entry = Some(n.clone());
+            }
+        }
+    }
 }
 
 impl Clip {

@@ -72,7 +72,7 @@ pub enum Action {
     RunCmd(crate::controls::Cmd),
     /// Paste at this ground point (the view's menu).
     PasteAt(Option<glam::DVec3>),
-    /// The groups kept for other maps.
+    /// The toolbox opens; with something selected, "Save as preset…" for it too.
     SavedGroups,
     Undo,
     Redo,
@@ -282,7 +282,8 @@ pub struct UiState {
     pub assets: crate::ui_assets::AssetBrowser,
     pub check: crate::check::Checker,
     pub find: crate::ui_find::Find,
-    pub groups: crate::ui_groups::Groups,
+    /// The toolbox: presets and shapes to put down (it took over the groups kept for other maps).
+    pub groups: crate::ui_toolbox::Toolbox,
     /// The window of the map's earlier versions (backups of its saves).
     pub versions_open: bool,
     /// File > History and branches.
