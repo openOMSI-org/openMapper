@@ -4157,3 +4157,279 @@ How long a stretch of the road the view shows (only the view)	Wie lang ein Stra�
 Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Den Abschnitt auf diesen Radius biegen, um den Querschnitt in einer Kurve zu sehen: positiv nach rechts, 0 gerade (nur die Ansicht)
 Front	Vorne
 Look along the road from its start	Entlang der Straße von ihrem Anfang blicken
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Zwei benachbarte Zufahrten sind fast parallel: ihre Bordsteine werden gerade verbunden
+A junction needs at least two arms	Eine Kreuzung braucht mindestens zwei Zufahrten
+Two arms are too close together: spread them out	Zwei Zufahrten liegen zu nah beieinander: weiter auseinanderlegen
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Der Umriss der Fahrbahn schneidet sich selbst: Ecken kleiner oder Zufahrten länger machen
+A road is too short to reach its arm: make the arm longer or the corner smaller	Eine Straße ist zu kurz, um ihre Zufahrt zu erreichen: Zufahrt länger oder Ecke kleiner machen
+the junction's shape does not close	die Form der Kreuzung schließt sich nicht
+Open a map first	Zuerst eine Karte öffnen
+Every arm needs a road type	Jede Zufahrt braucht einen Straßentyp
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Eine maßgeschneiderte Kreuzung, wo Straßen sich treffen: Zufahrten, abgerundete Ecken, Fußgängerüberwege und Haltelinien, alle Spuren verbunden
+1. Where	1. Wo
+Click the place in the view… (Esc: stop)	Den Ort in der Ansicht anklicken… (Esc: abbrechen)
+Pick another place	Anderen Ort wählen
+Click the place on the map	Ort auf der Karte anklicken
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Dort klicken, wo die Straßen sich treffen. Straßenenden in der Nähe werden zu Zufahrten der Kreuzung, eine durchlaufende Straße wird zweigeteilt, und eine openMapper-Kreuzung dort wird übernommen (eine hier erstellte öffnet sich zum Ändern)
+At the middle of the view	In der Mitte der Ansicht
+Start at the point the view looks at, from the roads there	Am Punkt beginnen, auf den die Ansicht blickt, mit den Straßen dort
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Den Ort für die Kreuzung wählen. Ihre Straßen werden dort gefunden; dann jede Zufahrt einstellen und bauen.
+joined to roads on the map	mit Straßen der Karte verbunden
+with a new road	mit neuer Straße
+Takes the place of the junction that is there now	Ersetzt die Kreuzung, die jetzt dort ist
+2. Arms	2. Zufahrten
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Jede Straße, die aus der Kreuzung führt. Eine wählen, um sie einzustellen; sie ist in der Ansicht orange markiert
+no road type	kein Straßentyp
+· road on the map	· Straße auf der Karte
+· new road	· neue Straße
+Pick this arm to set it	Diese Zufahrt zum Einstellen wählen
+Add an arm	Zufahrt hinzufügen
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Eine neue Zufahrt in der Mitte der breitesten Lücke, mit einer neuen Straße vom Typ der Nachbarin
+Spread the new arms evenly	Neue Zufahrten gleichmäßig verteilen
+The arms with a new road spread evenly over the room the roads on the map leave	Die Zufahrten mit neuer Straße werden gleichmäßig über den Platz verteilt, den die Straßen der Karte lassen
+3. The whole junction	3. Die ganze Kreuzung
+How wide the zebra crossings are along the road	Wie breit die Fußgängerüberwege entlang der Straße sind
+All on	Alle an
+A zebra crossing on every arm	Ein Fußgängerüberweg an jeder Zufahrt
+All off	Alle aus
+No zebra crossings	Keine Fußgängerüberwege
+Every corner	Alle Ecken
+Set the kerb's radius of every corner at once	Den Bordsteinradius aller Ecken auf einmal setzen
+Take back the last change made in the creator	Die letzte Änderung im Kreuzungseditor rückgängig machen
+Do again what was taken back	Das Rückgängiggemachte wiederholen
+4. Build	4. Bauen
+Apply the changes	Änderungen anwenden
+Build the junction	Kreuzung bauen
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Setzt die Kreuzung als ein Objekt mit Spuren und Gehwegen auf die Karte: die Straßen der Karte werden bis zu ihren Zufahrten gekürzt oder verlängert, Zufahrten ohne Straße bekommen eine 20 m lange Straße, das Gelände wird angepasst. Ein Schritt: Ctrl+Z macht ihn rückgängig
+Put right what is marked red first (every arm needs a road type)	Zuerst das rot Markierte beheben (jede Zufahrt braucht einen Straßentyp)
+Discard	Verwerfen
+Forget this junction without building it (the map stays as it is)	Diese Kreuzung verwerfen, ohne sie zu bauen (die Karte bleibt unverändert)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	In der Ansicht: gelbe Linien sind die Fahrspuren, blaue die Gehwege, die Punkte die Enden der Zufahrten.
+This arm goes; a road of the map it joined stays as it is	Diese Zufahrt wird entfernt; eine verbundene Straße der Karte bleibt, wie sie ist
+The way the arm leaves the junction, in degrees clockwise from north	Die Richtung, in der die Zufahrt die Kreuzung verlässt, in Grad im Uhrzeigersinn ab Norden
+Turning an arm joined to a road bends the road's end onto it with a short piece	Das Drehen einer mit einer Straße verbundenen Zufahrt biegt das Straßenende mit einem kurzen Stück zu ihr hin
+Drag or type the direction	Richtung ziehen oder eingeben
+Turn it 15° anticlockwise	15° gegen den Uhrzeigersinn drehen
+Turn it 15° clockwise	15° im Uhrzeigersinn drehen
+Corner to arm	Ecke zur Zufahrt
+The kerb's radius round the corner between this arm and the next one clockwise	Der Bordsteinradius der Ecke zwischen dieser Zufahrt und der nächsten im Uhrzeigersinn
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Größer: eine weitere, sanftere Kurve und längere Zufahrten; 0: eine scharfe Ecke
+From the junction's centre to the arm's end, where its road joins	Vom Mittelpunkt der Kreuzung bis zum Ende der Zufahrt, wo ihre Straße anschließt
+Shortest	Kürzeste
+As short as its corners, crossing and stop line allow	So kurz, wie Ecken, Überweg und Haltelinie es erlauben
+It is never shorter than its corners and markings need	Nie kürzer, als Ecken und Markierungen brauchen
+Markings	Markierungen
+Zebra crossing	Fußgängerüberweg
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Ein Fußgängerüberweg über diese Zufahrt, mit einem Gehweg darüber, der die Gehwege der Ecken verbindet
+A stop line across the lanes coming in	Eine Haltelinie quer über die einfahrenden Spuren
+footways	Gehwege
+kerb	Bordstein
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Mit der Straße der Karte verbunden: Spuren und Breiten stammen von dieser Straße, damit sie zusammenpassen. Ein anderer Straßentyp: die Kreuzung bauen, dann den Typ der Straße ändern.
+Road type (sets the lanes, widths and footways)	Straßentyp (legt Spuren, Breiten und Gehwege fest)
+Lanes in	Spuren ein
+Search road types	Straßentypen suchen
+Words of the road type's name or folder	Wörter aus Name oder Ordner des Straßentyps
+No road type loaded so far fits: wait a moment, search, or make one	Noch passt kein geladener Straßentyp: kurz warten, suchen oder einen erstellen
+Make a road type…	Straßentyp erstellen…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Öffnet das Fenster der Straßentypen, in dem eine Straße mit beliebigen Spuren und Breiten entsteht; sie erscheint dann in dieser Liste
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Gebaut: ein Schritt, Ctrl+Z macht ihn rückgängig. Hier ändern und erneut anwenden oder dieses Fenster schließen.
+Complex junction built	Komplexe Kreuzung gebaut
+No road ends there: a new crossing of four arms to begin with	Dort enden keine Straßen: zu Beginn eine neue Kreuzung mit vier Zufahrten
+A road runs past there: it is cut in two, two arms. Add the others	Dort verläuft eine Straße: sie wird zweigeteilt, zwei Zufahrten. Die anderen hinzufügen
+road ends found: each is an arm	Straßenenden gefunden: jedes ist eine Zufahrt
+Show only road types with so many lanes	Nur Straßentypen mit so vielen Spuren zeigen
+Change in the junction creator…	Im Kreuzungseditor ändern…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Öffnet diese Kreuzung im Editor für komplexe Kreuzungen: Zufahrten, Ecken, Überwege und Straßentypen
+Make it a complex junction…	Zur komplexen Kreuzung machen…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Öffnet den Editor für komplexe Kreuzungen auf den Straßen dieser automatischen Kreuzung: eigene Ecken, Überwege und Markierungen
+A slip lane needs a round corner: give the corner a radius	Eine Abbiegeschleife braucht eine runde Ecke: Gib der Ecke einen Radius
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	Die Ecke der Abbiegeschleife ist für ihre Insel zu klein: Vergrößere den Eckenradius oder verschmälere die Abbiegeschleife
+A way through crosses an island: bend it round, or move the island	Ein Fahrweg führt durch eine Insel: Biege ihn um sie herum oder verschiebe die Insel
+a lane has no lane of the road to come from or go on in	eine Spur hat keine Spur der Straße, aus der sie kommt oder in die sie übergeht
+A junction keeps two arms at least	Eine Kreuzung behält mindestens zwei Zufahrten
+An arm keeps one lane at least	Eine Zufahrt behält mindestens eine Spur
+An island keeps three corners at least: delete the island instead	Eine Insel behält mindestens drei Ecken: Lösche stattdessen die ganze Insel
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Zufahrten, die mit Straßen auf der Karte verbunden sind, lassen sich nicht spiegeln: Spiegle sie, bevor du sie auf die Karte setzt
+Crossroads	Kreuzung mit vier Zufahrten
+Four arms at right angles	Vier Zufahrten im rechten Winkel
+T junction	T-Kreuzung
+A road ending at another that runs on	Eine Straße, die an einer durchgehenden endet
+Y junction	Y-Kreuzung
+Three arms, two of them at a sharp angle	Drei Zufahrten, zwei davon in spitzem Winkel
+Five arms	Fünf Zufahrten
+Five arms at uneven angles	Fünf Zufahrten in ungleichen Winkeln
+Crossroads with turn lanes	Kreuzung mit Abbiegespuren
+Every arm widens to a lane of its own for turning across, with a splitter island	Jede Zufahrt weitet sich zu einer eigenen Spur zum Linksabbiegen über die Gegenspur auf, mit Teilerinsel
+Crossroads with slip lanes	Kreuzung mit Abbiegeschleifen
+Every corner has a slip lane cut off by an island, with a crossing over it	Jede Ecke hat eine Abbiegeschleife, durch eine Insel abgetrennt, mit einem Übergang darüber
+not on the map yet	noch nicht auf der Karte
+Junction editor	Kreuzungseditor
+Click where the roads meet: their ends become the junction's arms	Klicke dorthin, wo sich die Straßen treffen: Ihre Enden werden zu den Zufahrten der Kreuzung
+Click where the junction goes: its arms join the roads they reach there	Klicke dorthin, wo die Kreuzung hinkommt: Ihre Zufahrten verbinden sich mit den Straßen, die sie dort erreichen
+Back to the editor (Esc)	Zurück zum Editor (Esc)
+arms joined to roads there; the others get a new road	Zufahrten sind dort mit Straßen verbunden; die übrigen bekommen eine neue Straße
+A new junction: put it on the map again to join it to the roads there	Eine neue Kreuzung: Setze sie erneut auf die Karte, um sie mit den Straßen dort zu verbinden
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Neu beginnen mit einer Vorlage, mit dem Straßentyp der gewählten Zufahrt (Strg+Z macht es rückgängig)
+From the map…	Von der Karte…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Klicke auf der Karte dorthin, wo sich Straßen treffen: Ihre Enden werden zu Zufahrten, eine vorbeiführende Straße wird in zwei geteilt, eine dortige Kreuzung wird übernommen (eine hier erstellte öffnet sich zum Bearbeiten)
+Move on the map…	Auf der Karte verschieben…
+Put on the map…	Auf die Karte setzen…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Klicke auf der Karte dorthin, wo die Kreuzung hinkommt: Jede Zufahrt verbindet sich mit der Straße, deren freies Ende sie dort erreicht (und übernimmt deren Richtung und Typ), die übrigen bekommen eine neue Straße. Gebaut wird erst, wenn du es baust
+Apply on the map	Auf der Karte anwenden
+Build on the map	Auf der Karte bauen
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Setzt die Kreuzung als ein Objekt mit ihren Spuren und Gehwegen auf die Karte: Die Straßen der Karte werden bis an die Zufahrten gekürzt oder verlängert, Zufahrten ohne Straße bekommen eine 20 m lange Straße, das Gelände wird angepasst. Ein Schritt: Strg+Z auf der Karte macht ihn rückgängig
+Put it on the map first	Setze sie zuerst auf die Karte
+Put right what the line at the bottom marks red first (every arm needs a road type)	Behebe zuerst, was die Zeile unten rot markiert (jede Zufahrt braucht einen Straßentyp)
+Undo in the editor (Ctrl+Z)	Im Editor rückgängig (Strg+Z)
+Redo in the editor (Ctrl+Y)	Im Editor wiederholen (Strg+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Wählen und ziehen (V): Griffe ändern die Form, Inseln und Übergänge werden verschoben
+Draw a raised island with a kerb, corner by corner (I)	Eine erhöhte Insel mit Bordstein zeichnen, Ecke für Ecke (I)
+Draw a painted island: hatching on the road (H)	Eine aufgemalte Insel zeichnen: Schraffur auf der Straße (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Einen Fußgängerüberweg beliebig zeichnen, von Gehweg oder Insel zu Gehweg oder Insel (C)
+Draw a way through from a lane coming in to a lane going out (L)	Einen Fahrweg von einer einfahrenden zu einer ausfahrenden Spur zeichnen (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Auswahl löschen (Entf): Ein Fahrweg wird entfernt, eine Ecke wird wieder rund
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Auswahl duplizieren (Strg+D): Inseln, Übergänge, Spuren, Zufahrten
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Spiegeln (M): die gewählten Inseln und Übergänge an ihrer Mitte; ist keine davon gewählt, die ganze Kreuzung von Ost nach West
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	Plan und Kreuzung in 3D nebeneinander
+Only the plan	Nur der Plan
+Only the junction in 3D	Nur die Kreuzung in 3D
+Show the traffic's ways through	Fahrwege des Verkehrs anzeigen
+Show the footways' paths	Fußwege anzeigen
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Einrasten: Punkte auf Viertelmeter, Richtungen auf ganze Grad (Alt beim Ziehen: umgekehrt)
+Back to a window	Zurück ins Fenster
+Fill the screen	Vollbild
+put it on the map to build it	auf die Karte setzen, um zu bauen
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Gebaut: ein Schritt auf der Karte, Strg+Z dort macht ihn rückgängig. Ändere hier und wende erneut an oder schließe dieses Fenster.
+No road ends there: every arm gets a new road	Dort endet keine Straße: Jede Zufahrt bekommt eine neue Straße
+Picked	Gewählt
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	Objekte gewählt: Entf löscht sie, Strg+D dupliziert, M spiegelt
+The junction	Die Kreuzung
+lanes	Spuren
+ · road	 · Straße
+A new arm halfway round the widest gap, of its neighbour's road type	Eine neue Zufahrt in der Mitte der größten Lücke, mit dem Straßentyp ihrer Nachbarin
+Spread evenly	Gleichmäßig verteilen
+The arms not joined to roads on the map spread evenly over the room the others leave	Die Zufahrten, die nicht mit Straßen auf der Karte verbunden sind, verteilen sich gleichmäßig auf den Platz, den die anderen lassen
+Turn it	Drehen
+Turn the arms not joined to roads on the map round the centre	Die Zufahrten, die nicht mit Straßen auf der Karte verbunden sind, um die Mitte drehen
+Set the kerb's radius of every round corner at once	Den Bordsteinradius aller runden Ecken auf einmal festlegen
+How wide the zebra crossings are along the road (each arm may have its own)	Wie breit die Fußgängerüberwege entlang der Straße sind (jede Zufahrt kann eine eigene Breite haben)
+No zebra crossings over the arms	Keine Fußgängerüberwege über die Zufahrten
+Keeps left	Linksverkehr
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Auf welcher Seite der Verkehr fährt: Die Spur am Bordstein biegt zum Bordstein hin ab. Eine Kreuzung auf der Karte übernimmt die Seite der Karte
+All ways through as the arrows give	Alle Fahrwege wie die Pfeile vorgeben
+Forget the ways taken away, added and bent by hand	Von Hand entfernte, hinzugefügte und gebogene Fahrwege vergessen
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Noch eine Zufahrt wie diese, in der Mitte der größeren Lücke daneben (Strg+D)
+Way out	Richtung
+Drag or type; or drag the arm's end in the plan	Ziehen oder eintippen; oder das Ende der Zufahrt im Plan ziehen
+Off the centre	Versatz
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	Die Mittellinie der Zufahrt liegt so weit rechts der Mitte (nach außen gesehen): Straßen, die sich nicht in einem Punkt treffen
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Von der Mitte bis zum Ende der Zufahrt, wo die Straße anschließt. Sie ist nie kürzer, als ihre Ecken, Markierungen und Spuren brauchen
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Ein Fußgängerüberweg über diese Zufahrt, der die Gehwege beider Seiten verbindet (im Plan entlang der Zufahrt ziehen)
+A stop line across the lanes coming in; the ways through begin at it	Eine Haltelinie quer über die einfahrenden Spuren; die Fahrwege beginnen dort
+The road	Die Straße
+Lanes at the stop line	Spuren an der Haltelinie
+Pick this lane to set it	Diese Spur wählen, um sie einzustellen
+Turn lane across	Abbiegespur über die Gegenspur
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Eine weitere einfahrende Spur in der Mitte, zum Abbiegen über den Gegenverkehr; die Straße weitet sich auf der Übergangsstrecke dorthin auf
+Turn lane by the kerb	Abbiegespur am Bordstein
+A lane more coming in, by the kerb, for turning toward it	Eine weitere einfahrende Spur am Bordstein, zum Abbiegen zu ihm hin
+Lanes as the road's	Spuren wie die der Straße
+Forget the lanes laid out here: the road's own run straight through	Die hier angelegten Spuren vergessen: Die eigenen Spuren der Straße laufen durch
+Held for	Gehalten für
+As given	Wie angegeben
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Wie weit die Spuren hinter der Haltelinie deren Anordnung behalten (Länge einer Abbiegespur)
+Over how long the roadway turns from the stop line's lanes into the road's	Auf welcher Länge die Fahrbahn von den Spuren an der Haltelinie in die der Straße übergeht
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Mit der Straße auf der Karte verbunden: Ihr Typ ist der dieser Straße, damit sie zusammenpassen. Anderer Straßentyp: Baue die Kreuzung und ändere dann den Typ der Straße.
+Road type	Straßentyp
+Goes	Fährt
+In	Ein
+Traffic on it comes into the junction	Der Verkehr darauf fährt in die Kreuzung ein
+Traffic on it leaves the junction	Der Verkehr darauf verlässt die Kreuzung
+Across	Quer
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Ihre Mitte, rechts der Mittellinie der Zufahrt nach außen gesehen (oder im Plan ziehen)
+How wide it is (or drag its edge's handle in the plan)	Wie breit sie ist (oder den Griff ihres Rands im Plan ziehen)
+Arrows: the ways traffic may go from it	Pfeile: wohin man von ihr aus fahren darf
+Back the way it came (a U-turn)	Zurück, woher sie kam (Wenden)
+Turn left	Links abbiegen
+Turn right	Rechts abbiegen
+As it lies	Nach Lage
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Nach ihrer Lage: Am Bordstein biegt sie links ab, in der Mitte rechts, dazwischen geradeaus
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Nach ihrer Lage: Am Bordstein biegt sie rechts ab, in der Mitte links, dazwischen geradeaus
+Lane on its left	Spur links
+A lane like it on its left (looking out along the arm); the lanes further left move over	Eine gleiche Spur links von ihr (nach außen entlang der Zufahrt gesehen); die weiter links rücken weiter
+Lane on its right	Spur rechts
+A lane like it on its right (looking out along the arm); the lanes further right move over	Eine gleiche Spur rechts von ihr (nach außen entlang der Zufahrt gesehen); die weiter rechts rücken weiter
+This lane goes; the roadway narrows to the others	Diese Spur entfällt; die Fahrbahn verengt sich auf die übrigen
+The arm's settings	Einstellungen der Zufahrt
+Pick the arm this lane belongs to	Die Zufahrt dieser Spur wählen
+Corner between arms	Ecke zwischen Zufahrten
+Round	Rund
+An arc of one radius (drag its diamond in the plan)	Ein Bogen mit einem Radius (die Raute im Plan ziehen)
+Free	Frei
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Eine frei gezeichnete Kurve: Ziehe im Plan die Punkte, wo sie jeden Bordstein verlässt, und ihre zwei Griffe
+Leaves this arm at	Verlässt diese Zufahrt bei
+How far out from the centre the kerb leaves this arm's line	Wie weit von der Mitte entfernt der Bordstein die Linie dieser Zufahrt verlässt
+Meets the next at	Trifft die nächste bei
+How far out from the centre the kerb meets the next arm's line	Wie weit von der Mitte entfernt der Bordstein auf die Linie der nächsten Zufahrt trifft
+Pull	Zug
+How far the curve runs on along this arm's kerb before it bends	Wie weit die Kurve am Bordstein dieser Zufahrt weiterläuft, bevor sie sich biegt
+How far it comes in along the next arm's kerb	Wie weit sie am Bordstein der nächsten Zufahrt hereinkommt
+Slip lane	Abbiegeschleife
+With an island	Mit Insel
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Der abbiegende Verkehr hat um die Ecke eine eigene Spur, durch eine Insel von der Kreuzung abgetrennt, mit einem Fußgängerüberweg darüber
+How wide the slip lane is	Wie breit die Abbiegeschleife ist
+The roads'	Wie bei den Straßen
+How wide the footway round this corner is; 0: none	Wie breit der Gehweg um diese Ecke ist; 0: keiner
+crossing and stop line	Übergang und Haltelinie
+A zebra crossing over this arm	Ein Fußgängerüberweg über diese Zufahrt
+At	Bei
+By the corners	An den Ecken
+Its near edge this far out from the centre (or drag it in the plan)	Sein naher Rand liegt so weit von der Mitte entfernt (oder im Plan ziehen)
+The junction's	Wie bei der Kreuzung
+How wide it is along the road	Wie breit er entlang der Straße ist
+After the crossing	Nach dem Übergang
+This far out from the centre (or drag it in the plan); the ways through begin at it	So weit von der Mitte entfernt (oder im Plan ziehen); die Fahrwege beginnen dort
+Island	Insel
+Raised	Erhöht
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Erhöht, mit Bordstein ringsum, gepflastert wie die Gehwege; Fußgänger dürfen darüber gehen
+Only painted on the road: an outline and hatching	Nur auf die Straße gemalt: ein Umriss und Schraffur
+Rounded	Abrundung
+Its corners rounded this much	So stark sind ihre Ecken abgerundet
+Corner	Ecke
+East of the centre	Östlich der Mitte
+North of the centre	Nördlich der Mitte
+corners	Ecken
+drag them in the plan; Del removes the picked ones	im Plan ziehen; Entf entfernt die gewählten
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Seine Enden verbinden sich mit dem Gehweg oder der Insel, auf dem sie liegen (innerhalb von 3 m): im Plan ziehen.
+Way through	Fahrweg
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Dieser Fahrweg ist entfernt. Zeichne ihn erneut mit dem Werkzeug „Fahrweg“.
+Given by the lane's arrows	Nach den Pfeilen der Spur
+Added by hand	Von Hand hinzugefügt
+Runs round the slip lane, along its kerb	Führt um die Abbiegeschleife, entlang ihres Bordsteins
+How far it runs on straight from the stop line before it turns	Wie weit er von der Haltelinie geradeaus läuft, bevor er abbiegt
+How far it comes in straight to the lane out	Wie weit er geradeaus bis zur ausfahrenden Spur hereinkommt
+As drawn by itself	Wie von selbst gezeichnet
+Forget the bend: the smooth turn again	Die Biegung vergessen: wieder die glatte Kurve
+Drag its two handles in the plan to bend it (round an island, say)	Ziehe im Plan seine zwei Griffe, um ihn zu biegen (zum Beispiel um eine Insel)
+Take it away	Entfernen
+No traffic goes this way (Del)	Auf diesem Weg fährt kein Verkehr (Entf)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Klicke die Ecken der Insel; Klick auf die erste, Doppelklick oder Enter schließt sie. Backspace: letzte Ecke zurück, Esc: abbrechen
+Drag from one footway or island across the road to the other: a zebra crossing	Ziehe von einem Gehweg oder einer Insel über die Straße zum anderen: ein Fußgängerüberweg
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Ziehe von einer einfahrenden Spur (an ihrer Haltelinie) zu einer ausfahrenden Spur: ein neuer Fahrweg
+road	Straße
+back	zurück
+way out	Richtung
+length	Länge
+off the centre	Versatz
+lanes hold for	Spuren gehalten für
+taper	Übergang
+across	quer
+radius	Radius
+pull	Zug
+crossing at	Übergang bei
+stop line at	Haltelinie bei
+moved by	verschoben um
+Show the whole junction (F)	Ganze Kreuzung zeigen (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Ziehen (oder rechts ziehen): Ansicht drehen, mittlere Taste: verschieben, Rad: zoomen

@@ -156,60 +156,37 @@ impl Server {
         }))
     }
 
-    /// `complex_junction`: a junction drawn from pieces (any spline types: asphalt, markings,
-    /// kerbs, footways) along points or arcs, and objects, in world coordinates; the plate made
-    /// where its road pieces cross. Put on the map as ordinary splines and objects.
+    /// `complex_junction`: a junction made to measure at `center` (see `cjunction`): the roads
+    /// that end there are its arms (a road running past is cut in two), or the arms given
+    /// (`arms`: [{heading, type, corner, crosswalk, stop_line, length}], each a new road).
+    /// Built in one undo step; its object's IDCode comes back.
     pub fn complex_junction(&mut self, a: Args) -> Done {
-        let raw = a.arr("pieces").ok_or("`pieces` is needed: [{type, points | segs, lift}]")?.clone();
-        let mut pieces = Vec::new();
-        let mut all: Vec<DVec2> = Vec::new();
-        for p in &raw {
-            let file = self.resolve(p.get("type").or(p.get("file")).and_then(|f| f.as_str()).ok_or("pieces[].type is needed")?, Some(true))?;
-            self.wait_spline(&file)?;
-            let segs: Vec<Seg> = if let Some(s) = p.get("segs").and_then(|s| s.as_array()) {
-                s.iter()
-                    .map(|s| {
-                        let g = |k: &str| s.get(k).and_then(|x| x.as_f64());
-                        Ok(Seg { start: DVec2::new(g("x").ok_or("segs[].x")?, g("y").ok_or("segs[].y")?), heading: g("heading").ok_or("segs[].heading")?, length: g("length").ok_or("segs[].length")?, radius: g("radius").unwrap_or(0.0) })
-                    })
-                    .collect::<Result<_, String>>()?
-            } else {
-                let pts: Vec<DVec2> = p.get("points").and_then(|v| v.as_array()).ok_or("pieces[].points or segs is needed")?.iter().map(|v| self.point(v)).collect::<Result<_, _>>()?;
-                crate::ed_author::chain_through(&pts, p.get("start_heading").and_then(|x| x.as_f64()), p.get("end_heading").and_then(|x| x.as_f64()))?
-            };
-            all.extend(segs.iter().flat_map(|s| [s.start, s.end()]));
-            pieces.push((file, segs, p.get("lift").and_then(|x| x.as_f64()).unwrap_or(0.0)));
+        let at = self.point(a.get("center").ok_or("`center` is needed")?)?;
+        let road = self.ed.road_type.clone();
+        let doc = self.ed.doc.as_ref().ok_or("no map")?;
+        let mut d = crate::cjunction::map::Draft::gather(doc, Some(&self.roots), &mut self.assets, at, road.as_deref());
+        if let Some(arms) = a.arr("arms") {
+            let arms = arms.clone();
+            let mut list = Vec::new();
+            for arm in &arms {
+                let file = self.resolve(arm.get("type").and_then(|f| f.as_str()).ok_or("arms[].type is needed")?, Some(true))?;
+                self.wait_spline(&file)?;
+                let m = self.assets.spline_wait(&file, 5000).ok_or("the road type cannot be read")?;
+                let g = |k: &str| arm.get(k).and_then(|x| x.as_f64());
+                let b = |k: &str| arm.get(k).and_then(|x| x.as_bool());
+                list.push(crate::cjunction::Arm { heading: g("heading").ok_or("arms[].heading is needed")?, road: file, profile: crate::cjunction::Profile::read(&m, false, false), corner: g("corner").unwrap_or(6.0), crosswalk: b("crosswalk").unwrap_or(true), stop_line: b("stop_line").unwrap_or(true), length: g("length"), ..Default::default() });
+            }
+            d.junction.arms = list;
+            d.links = vec![None; d.junction.arms.len()];
+            d.replaces.clear();
+            d.sort();
         }
-        if all.is_empty() {
-            return Err("no pieces".into());
-        }
-        let origin = match a.get("center") {
-            Some(c) => self.point(c)?,
-            None => all.iter().sum::<DVec2>() / all.len() as f64,
-        };
-        let mut layout = crate::cjunction::Layout { name: a.str("name").unwrap_or("mcp junction").to_string(), ..Default::default() };
-        layout.build.plate = a.bool("plate").unwrap_or(true);
         if let Some(r) = a.f64("radius") {
-            layout.build.radius = r;
+            d.junction.arms.iter_mut().for_each(|x| x.corner = r);
         }
-        for (file, segs, lift) in pieces {
-            layout.pieces.push(crate::cjunction::Piece { file, segs: segs.iter().map(|s| crate::cjunction::LSeg { x: s.start.x - origin.x, y: s.start.y - origin.y, heading: s.heading, radius: s.radius, length: s.length }).collect(), lift, hidden: false, auto: false });
-        }
-        for o in a.arr("objects").into_iter().flatten() {
-            let file = self.resolve(o.get("type").or(o.get("file")).and_then(|f| f.as_str()).ok_or("objects[].type is needed")?, Some(false))?;
-            let at = self.point(o.get("at").ok_or("objects[].at is needed")?)?;
-            layout.objects.push(crate::cjunction::LObject { file, x: at.x - origin.x, y: at.y - origin.y, z: o.get("z").and_then(|x| x.as_f64()).unwrap_or(0.0), heading: o.get("heading").and_then(|x| x.as_f64()).unwrap_or(0.0) });
-        }
-        // (what is selected afterwards is what was put: a junction that could not be put
-        // leaves the selection as it was)
-        self.ed.select(None);
-        self.ed.place_layout(&mut self.assets, &layout, origin, 0.0);
-        let errs: Vec<String> = self.ed.toasts.iter().map(|t| t.text.clone()).collect();
-        let sel = self.ed.selection();
-        if sel.is_empty() {
-            return Err(format!("nothing was put: {}", errs.join("; ")));
-        }
-        Ok(json!({ "ids": sel.iter().filter_map(|s| match s { Sel::Spline(_, id) | Sel::Object(_, id) => Some(*id), _ => None }).collect::<Vec<_>>(), "origin": [number(origin.x), number(origin.y)] }))
+        let roots = self.roots.clone();
+        let (_, id) = self.ed.build_complex_junction(&roots, &d)?;
+        Ok(json!({ "id": id, "arms": d.junction.arms.len(), "joined": d.links.iter().filter(|l| l.is_some()).count(), "center": [number(d.centre.x), number(d.centre.y)] }))
     }
 }
 

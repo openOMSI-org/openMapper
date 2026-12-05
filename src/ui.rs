@@ -109,12 +109,8 @@ pub enum Action {
     /// The crossing editor saved an object: its rel path is now what the map names. Only that
     /// object's model is read again - the catalogue and the other models stay as they are.
     CrossingSaved(String),
-    /// A complex junction drawing put on the map as splines, turned by so many degrees.
-    PlaceComplex(Box<crate::cjunction::Layout>, f64),
-    /// A drawing written as a custom junction (an object, and a layout for automatic junctions).
-    SaveCustomJunction(Box<crate::cjunction::Layout>),
-    /// A drawing written as a plain scenery object (an object of the catalogue).
-    SaveComplexObject(Box<crate::cjunction::Layout>),
+    /// The complex junction creator on the junction object at this place, to change it.
+    EditComplexJunction(crate::doc::TileKey, i64),
     /// The PBR window on an object's textures.
     PbrForObject(String),
     /// The PBR window on a road type's textures.

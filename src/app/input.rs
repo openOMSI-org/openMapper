@@ -12,8 +12,8 @@ impl App {
                 self.capture_key(code);
                 return;
             }
-            // (the spline editor's window under the pointer takes its own keys)
-            if self.spline_ed.takes_keys {
+            // (the spline editor's or the junction editor's window under the pointer takes its own keys)
+            if self.spline_ed.takes_keys || self.cj.takes_keys {
                 return;
             }
             // (the edit mode of a mesh takes its keys first, Blender's where it can)

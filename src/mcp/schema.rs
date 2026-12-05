@@ -244,11 +244,10 @@ impl Server {
                 "segs": { "type": "array", "items": { "type": "object" } },
                 "lift": { "type": "number" }
             }), &["type"], false),
-            tool("complex_junction", "Draw a junction of one's own from pieces of any spline type (asphalt roads, painted lines, kerbs, footways), each through `points` (tangent-continuous) or exact `segs`, plus objects (`objects`: [{type, at, heading, z}]), in world coordinates. Where its road pieces cross, the plate is made (`plate`: false for none). Put on the map as ordinary splines and objects (one undo step).", json!({
-                "pieces": { "type": "array", "items": { "type": "object", "properties": { "type": { "type": "string" }, "points": points("Points of the piece."), "segs": { "type": "array" }, "lift": { "type": "number" }, "start_heading": { "type": "number" }, "end_heading": { "type": "number" } } } },
-                "objects": { "type": "array", "items": { "type": "object" } },
-                "center": p, "plate": { "type": "boolean" }, "radius": { "type": "number" }, "name": { "type": "string" }
-            }), &["pieces"], false),
+            tool("complex_junction", "Make a junction to measure at `center`: the free road ends within 30 m running toward it become its arms (a road running past is cut in two; an openMapper junction there is replaced), each with a rounded kerb (`radius`, m), a zebra crossing and a stop line; or give `arms` [{heading, type, corner, crosswalk, stop_line, length}] for a new junction with a 20 m road on each. One object with every lane and footway joined, the roads cut back or carried on to it (one undo step).", json!({
+                "center": p, "radius": { "type": "number" },
+                "arms": { "type": "array", "items": { "type": "object", "properties": { "heading": { "type": "number" }, "type": { "type": "string" }, "corner": { "type": "number" }, "crosswalk": { "type": "boolean" }, "stop_line": { "type": "boolean" }, "length": { "type": "number" } } } }
+            }), &["center"], false),
             tool("street_check", "What the street model forbids, found on the map (docs/street-model.md): road_end_free (a road ends with nothing there, not at the map edge), ends_unjoined (two ends on one another, not linked), link_kink (a link with a kink > 1.5° or a gap > 5 cm), path_into_road (a path ends inside a carriageway), object_on_road (an object stands in a carriageway), object_not_square (a lamp, sign, light or stop not square to its road). `fix`: the fixable ones put right (objects to the kerb + 0.9 m and squared, ends linked). In `center` + `radius`, or the whole map.", json!({
                 "center": p, "radius": { "type": "number" }, "fix": { "type": "boolean" },
                 "kinds": { "type": "array", "items": { "type": "string" } }, "limit": { "type": "integer" }

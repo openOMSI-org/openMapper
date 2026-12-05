@@ -4159,3 +4159,279 @@ How long a stretch of the road the view shows (only the view)	Hur långt vägsty
 Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Böj stycket till den här radien för att se tvärsnittet i en kurva: positivt åt höger, 0 rakt (bara vyn)
 Front	Framifrån
 Look along the road from its start	Titta längs vägen från dess början
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Två grannarmar är nästan parallella: deras trottoarkanter förbinds rakt
+A junction needs at least two arms	En korsning behöver minst två armar
+Two arms are too close together: spread them out	Två armar ligger för nära varandra: sprid ut dem
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Körbanans kontur korsar sig själv: minska hörnradierna eller förläng armarna
+A road is too short to reach its arm: make the arm longer or the corner smaller	En väg är för kort för att nå sin arm: förläng armen eller minska hörnet
+the junction's shape does not close	korsningens form sluter sig inte
+Open a map first	Öppna en karta först
+Every arm needs a road type	Varje arm behöver en vägtyp
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	En måttbeställd korsning där vägar möts: armar, rundade hörn, övergångsställen och stopplinjer, med alla körfält anslutna
+1. Where	1. Var
+Click the place in the view… (Esc: stop)	Klicka på platsen i vyn… (Esc: avbryt)
+Pick another place	Välj en annan plats
+Click the place on the map	Klicka på platsen på kartan
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Klicka där vägarna möts. Vägändar i närheten blir korsningens armar, en väg som går förbi delas i två, och en openMapper-korsning där ersätts (en som gjorts här öppnas för ändring)
+At the middle of the view	Mitt i vyn
+Start at the point the view looks at, from the roads there	Börja i punkten vyn tittar på, från vägarna där
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Välj platsen där korsningen ska ligga. Dess vägar hittas där; ställ sedan in varje arm och bygg den.
+joined to roads on the map	anslutna till vägar på kartan
+with a new road	med en ny väg
+Takes the place of the junction that is there now	Ersätter korsningen som finns där nu
+2. Arms	2. Armar
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Varje väg som går ut från korsningen. Välj en för att ställa in den; den markeras orange i vyn
+no road type	ingen vägtyp
+· road on the map	· väg på kartan
+· new road	· ny väg
+Pick this arm to set it	Välj den här armen för att ställa in den
+Add an arm	Lägg till en arm
+A new arm halfway round the widest gap, with a new road of its neighbour's type	En ny arm mitt i den bredaste luckan, med en ny väg av grannens typ
+Spread the new arms evenly	Sprid ut de nya armarna jämnt
+The arms with a new road spread evenly over the room the roads on the map leave	Armarna med ny väg sprids jämnt över utrymmet som vägarna på kartan lämnar
+3. The whole junction	3. Hela korsningen
+How wide the zebra crossings are along the road	Hur breda övergångsställena är längs vägen
+All on	Alla på
+A zebra crossing on every arm	Ett övergångsställe på varje arm
+All off	Alla av
+No zebra crossings	Inga övergångsställen
+Every corner	Alla hörn
+Set the kerb's radius of every corner at once	Ställ in trottoarkantens radie för alla hörn på en gång
+Take back the last change made in the creator	Ångra den senaste ändringen i skaparen
+Do again what was taken back	Gör om det som ångrades
+4. Build	4. Bygg
+Apply the changes	Verkställ ändringarna
+Build the junction	Bygg korsningen
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Lägger korsningen på kartan som ett objekt med körfält och gångbanor: vägarna på kartan kortas eller förlängs till armarna, armar utan väg får en 20 m lång väg att fortsätta från, marken anpassas efter den. Ett steg: Ctrl+Z ångrar det
+Put right what is marked red first (every arm needs a road type)	Rätta först det som är rödmarkerat (varje arm behöver en vägtyp)
+Discard	Förkasta
+Forget this junction without building it (the map stays as it is)	Glöm den här korsningen utan att bygga den (kartan förblir som den är)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	I vyn: gula linjer är trafikens körfält, blå gångbanorna, prickarna armarnas ändar.
+This arm goes; a road of the map it joined stays as it is	Den här armen tas bort; en väg på kartan som den var ansluten till förblir som den är
+The way the arm leaves the junction, in degrees clockwise from north	Riktningen armen lämnar korsningen åt, i grader medurs från norr
+Turning an arm joined to a road bends the road's end onto it with a short piece	Att vrida en arm som är ansluten till en väg böjer vägens ände mot den med en kort bit
+Drag or type the direction	Dra eller skriv in riktningen
+Turn it 15° anticlockwise	Vrid 15° moturs
+Turn it 15° clockwise	Vrid 15° medurs
+Corner to arm	Hörn till arm
+The kerb's radius round the corner between this arm and the next one clockwise	Trottoarkantens radie i hörnet mellan den här armen och nästa medurs
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Större: en bredare, mjukare sväng och längre armar; 0: ett skarpt hörn
+From the junction's centre to the arm's end, where its road joins	Från korsningens mitt till armens ände, där dess väg ansluter
+Shortest	Kortast
+As short as its corners, crossing and stop line allow	Så kort som hörnen, övergångsstället och stopplinjen tillåter
+It is never shorter than its corners and markings need	Den blir aldrig kortare än hörnen och vägmarkeringarna kräver
+Markings	Vägmarkeringar
+Zebra crossing	Övergångsställe
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Ett övergångsställe över den här armen, med en gångbana som förbinder hörnens gångbanor
+A stop line across the lanes coming in	En stopplinje tvärs över de inkommande körfälten
+footways	gångbanor
+kerb	trottoarkant
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Ansluten till vägen på kartan: dess körfält och bredder är den vägens, så att de passar ihop. En annan vägtyp: bygg korsningen och byt sedan vägens typ.
+Road type (sets the lanes, widths and footways)	Vägtyp (bestämmer körfält, bredder och gångbanor)
+Lanes in	Körfält in
+Search road types	Sök vägtyper
+Words of the road type's name or folder	Ord ur vägtypens namn eller mapp
+No road type loaded so far fits: wait a moment, search, or make one	Ingen vägtyp som laddats hittills passar: vänta en stund, sök eller skapa en
+Make a road type…	Skapa en vägtyp…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Öppnar vägtypsfönstret, där en väg med valfria körfält och bredder skapas; den visas sedan i den här listan
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Byggd: ett steg, Ctrl+Z ångrar det. Ändra här och verkställ igen, eller stäng fönstret.
+Complex junction built	Komplex korsning byggd
+No road ends there: a new crossing of four arms to begin with	Inga vägändar där: en ny korsning med fyra armar till att börja med
+A road runs past there: it is cut in two, two arms. Add the others	En väg går förbi där: den delas i två, två armar. Lägg till de andra
+road ends found: each is an arm	vägändar hittade: var och en är en arm
+Show only road types with so many lanes	Visa bara vägtyper med så många körfält
+Change in the junction creator…	Ändra i korsningsskaparen…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Öppnar den här korsningen i skaparen för komplexa korsningar: armar, hörn, övergångsställen och vägtyper
+Make it a complex junction…	Gör om till komplex korsning…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Öppnar skaparen för komplexa korsningar på vägarna i den här automatiska korsningen: egna hörn, övergångsställen och vägmarkeringar
+A slip lane needs a round corner: give the corner a radius	En svängslinga behöver ett runt hörn: ge hörnet en radie
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	Svängslingans hörn är för litet för sin refug: gör hörnets radie större eller svängslingan smalare
+A way through crosses an island: bend it round, or move the island	En färdväg går genom en refug: böj den runt, eller flytta refugen
+a lane has no lane of the road to come from or go on in	ett körfält har inget körfält på vägen att komma från eller fortsätta på
+A junction keeps two arms at least	En korsning behåller minst två armar
+An arm keeps one lane at least	En arm behåller minst ett körfält
+An island keeps three corners at least: delete the island instead	En refug behåller minst tre hörn: ta bort hela refugen i stället
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Armar som är anslutna till vägar på kartan kan inte speglas: spegla den innan du placerar den på kartan
+Crossroads	Fyrvägskorsning
+Four arms at right angles	Fyra armar i rät vinkel
+T junction	T-korsning
+A road ending at another that runs on	En väg som slutar vid en annan som fortsätter
+Y junction	Y-korsning
+Three arms, two of them at a sharp angle	Tre armar, två av dem i spetsig vinkel
+Five arms	Femvägskorsning
+Five arms at uneven angles	Fem armar i ojämna vinklar
+Crossroads with turn lanes	Fyrvägskorsning med svängfält
+Every arm widens to a lane of its own for turning across, with a splitter island	Varje arm breddas till ett eget fält för att svänga över mötande trafik, med en delarrefug
+Crossroads with slip lanes	Fyrvägskorsning med svängslingor
+Every corner has a slip lane cut off by an island, with a crossing over it	Varje hörn har en svängslinga som avskiljs av en refug, med ett övergångsställe över den
+not on the map yet	inte på kartan än
+Junction editor	Korsningseditor
+Click where the roads meet: their ends become the junction's arms	Klicka där vägarna möts: deras ändar blir korsningens armar
+Click where the junction goes: its arms join the roads they reach there	Klicka där korsningen ska ligga: dess armar ansluts till vägarna de når där
+Back to the editor (Esc)	Tillbaka till editorn (Esc)
+arms joined to roads there; the others get a new road	armar anslutna till vägar där; de andra får en ny väg
+A new junction: put it on the map again to join it to the roads there	En ny korsning: placera den på kartan igen för att ansluta den till vägarna där
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Börja om från en mall, med den valda armens vägtyp (Ctrl+Z ångrar)
+From the map…	Från kartan…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Klicka på kartan där vägar möts: deras ändar blir armar, en väg som går förbi delas i två, en korsning där tas över (en som gjorts här öppnas för ändring)
+Move on the map…	Flytta på kartan…
+Put on the map…	Placera på kartan…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Klicka på kartan där korsningen ska ligga: varje arm ansluts till den väg vars fria ände den når där (och får dess riktning och typ), de andra får en ny väg. Inget byggs förrän du bygger
+Apply on the map	Tillämpa på kartan
+Build on the map	Bygg på kartan
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Placerar korsningen på kartan som ett enda objekt med körfält och trottoarer: vägarna på kartan kortas av eller förlängs till armarna, armar utan väg får en väg på 20 m, marken anpassas. Ett steg: Ctrl+Z på kartan ångrar
+Put it on the map first	Placera den på kartan först
+Put right what the line at the bottom marks red first (every arm needs a road type)	Rätta först det som är rödmarkerat längst ned (varje arm behöver en vägtyp)
+Undo in the editor (Ctrl+Z)	Ångra i editorn (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Gör om i editorn (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Markera och dra (V): handtag ändrar formen, refuger och övergångsställen flyttas
+Draw a raised island with a kerb, corner by corner (I)	Rita en upphöjd refug med trottoarkant, hörn för hörn (I)
+Draw a painted island: hatching on the road (H)	Rita en målad refug: snedstreck på vägen (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Rita ett övergångsställe var som helst, från trottoar eller refug till trottoar eller refug (C)
+Draw a way through from a lane coming in to a lane going out (L)	Dra en färdväg från ett infartsfält till ett utfartsfält (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Ta bort det markerade (Del): en färdväg tas bort, ett hörn blir runt igen
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Duplicera det markerade (Ctrl+D): refuger, övergångsställen, körfält, armar
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Spegla (M): de markerade refugerna och övergångsställena kring sin mitt; om inget av dem är markerat, hela korsningen från öster till väster
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	Planen och korsningen i 3D sida vid sida
+Only the plan	Bara planen
+Only the junction in 3D	Bara korsningen i 3D
+Show the traffic's ways through	Visa trafikens färdvägar
+Show the footways' paths	Visa gångvägarna
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Fäst: punkter till en kvarts meter, riktningar till hela grader (Alt under dragning: tvärtom)
+Back to a window	Tillbaka till ett fönster
+Fill the screen	Fyll skärmen
+put it on the map to build it	placera den på kartan för att bygga den
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Byggd: ett steg på kartan, Ctrl+Z där ångrar. Ändra här och tillämpa igen, eller stäng det här fönstret.
+No road ends there: every arm gets a new road	Ingen väg slutar där: varje arm får en ny väg
+Picked	Markerat
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	objekt markerade: Del tar bort dem, Ctrl+D duplicerar, M speglar
+The junction	Korsningen
+lanes	körfält
+ · road	 · väg
+A new arm halfway round the widest gap, of its neighbour's road type	En ny arm halvvägs i det bredaste mellanrummet, med grannens vägtyp
+Spread evenly	Fördela jämnt
+The arms not joined to roads on the map spread evenly over the room the others leave	Armarna som inte är anslutna till vägar på kartan fördelas jämnt över utrymmet de andra lämnar
+Turn it	Vrid
+Turn the arms not joined to roads on the map round the centre	Vrid armarna som inte är anslutna till vägar på kartan runt mitten
+Set the kerb's radius of every round corner at once	Ställ in trottoarkantens radie för alla runda hörn på en gång
+How wide the zebra crossings are along the road (each arm may have its own)	Hur breda övergångsställena är längs vägen (varje arm kan ha sin egen)
+No zebra crossings over the arms	Inga övergångsställen över armarna
+Keeps left	Vänstertrafik
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Vilken sida trafiken håller: körfältet vid trottoarkanten svänger mot trottoarkanten. En korsning på kartan tar kartans
+All ways through as the arrows give	Alla färdvägar enligt pilarna
+Forget the ways taken away, added and bent by hand	Glöm de färdvägar som tagits bort, lagts till och böjts för hand
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	En arm till som den här, halvvägs i det bredare mellanrummet bredvid (Ctrl+D)
+Way out	Riktning
+Drag or type; or drag the arm's end in the plan	Dra eller skriv; eller dra armens ände i planen
+Off the centre	Förskjutning
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	Armens mittlinje så här långt till höger om mitten (sett utåt): för vägar som inte möts i en punkt
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Från mitten till armens ände, där dess väg ansluter. Aldrig kortare än vad hörnen, markeringarna och körfälten behöver
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Ett övergångsställe över den här armen som förbinder trottoarerna på båda sidor (dra det längs armen i planen)
+A stop line across the lanes coming in; the ways through begin at it	En stopplinje över infartsfälten; färdvägarna börjar vid den
+The road	Vägen
+Lanes at the stop line	Körfält vid stopplinjen
+Pick this lane to set it	Markera det här körfältet för att ställa in det
+Turn lane across	Svängfält över
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Ytterligare ett infartsfält, vid mitten, för att svänga över mötande trafik; vägen breddas till det över övergången
+Turn lane by the kerb	Svängfält vid kanten
+A lane more coming in, by the kerb, for turning toward it	Ytterligare ett infartsfält, vid trottoarkanten, för att svänga mot den
+Lanes as the road's	Körfält som vägens
+Forget the lanes laid out here: the road's own run straight through	Glöm körfälten som lagts upp här: vägens egna går rakt igenom
+Held for	Hålls över
+As given	Som angivet
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Hur långt körfälten behåller stopplinjens upplägg efter den (ett svängfälts längd)
+Over how long the roadway turns from the stop line's lanes into the road's	Över hur lång sträcka vägbanan går från stopplinjens körfält till vägens
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Ansluten till vägen på kartan: dess typ är den vägens, så att de passar ihop. En annan vägtyp: bygg korsningen och ändra sedan vägens typ.
+Road type	Vägtyp
+Goes	Körriktning
+In	In
+Traffic on it comes into the junction	Trafiken på det kommer in i korsningen
+Traffic on it leaves the junction	Trafiken på det lämnar korsningen
+Across	Tvärs
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Dess mitt, till höger om armens mittlinje sett utåt (eller dra den i planen)
+How wide it is (or drag its edge's handle in the plan)	Hur bred det är (eller dra handtaget på dess kant i planen)
+Arrows: the ways traffic may go from it	Pilar: vart trafiken får köra härifrån
+Back the way it came (a U-turn)	Tillbaka dit den kom ifrån (en U-sväng)
+Turn left	Sväng vänster
+Turn right	Sväng höger
+As it lies	Efter läge
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Bestäms av läget: vid trottoarkanten svänger det vänster, vid mitten höger, däremellan rakt fram
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Bestäms av läget: vid trottoarkanten svänger det höger, vid mitten vänster, däremellan rakt fram
+Lane on its left	Körfält till vänster
+A lane like it on its left (looking out along the arm); the lanes further left move over	Ett likadant körfält till vänster om det (sett utåt längs armen); körfälten längre åt vänster flyttas över
+Lane on its right	Körfält till höger
+A lane like it on its right (looking out along the arm); the lanes further right move over	Ett likadant körfält till höger om det (sett utåt längs armen); körfälten längre åt höger flyttas över
+This lane goes; the roadway narrows to the others	Det här körfältet tas bort; vägbanan smalnar av till de andra
+The arm's settings	Armens inställningar
+Pick the arm this lane belongs to	Markera armen som det här körfältet hör till
+Corner between arms	Hörn mellan armar
+Round	Rund
+An arc of one radius (drag its diamond in the plan)	En båge med en radie (dra romben i planen)
+Free	Fri
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	En fritt ritad kurva: dra i planen där den lämnar varje trottoarkant och dess två handtag
+Leaves this arm at	Lämnar den här armen vid
+How far out from the centre the kerb leaves this arm's line	Hur långt från mitten trottoarkanten lämnar den här armens linje
+Meets the next at	Möter nästa vid
+How far out from the centre the kerb meets the next arm's line	Hur långt från mitten trottoarkanten möter nästa arms linje
+Pull	Dragning
+How far the curve runs on along this arm's kerb before it bends	Hur långt kurvan fortsätter längs den här armens trottoarkant innan den böjer
+How far it comes in along the next arm's kerb	Hur långt den kommer in längs nästa arms trottoarkant
+Slip lane	Svängslinga
+With an island	Med en refug
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Svängande trafik får ett eget körfält runt hörnet, avskilt från korsningen av en refug, med ett övergångsställe över det
+How wide the slip lane is	Hur bred svängslingan är
+The roads'	Vägarnas
+How wide the footway round this corner is; 0: none	Hur bred trottoaren runt det här hörnet är; 0: ingen
+crossing and stop line	övergångsställe och stopplinje
+A zebra crossing over this arm	Ett övergångsställe över den här armen
+At	Vid
+By the corners	Vid hörnen
+Its near edge this far out from the centre (or drag it in the plan)	Dess närmaste kant så här långt från mitten (eller dra den i planen)
+The junction's	Korsningens
+How wide it is along the road	Hur brett det är längs vägen
+After the crossing	Efter övergångsstället
+This far out from the centre (or drag it in the plan); the ways through begin at it	Så här långt från mitten (eller dra den i planen); färdvägarna börjar vid den
+Island	Refug
+Raised	Upphöjd
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Upphöjd med trottoarkant runt om, belagd som trottoarerna; gående får gå över den
+Only painted on the road: an outline and hatching	Bara målad på vägen: en kontur och snedstreck
+Rounded	Rundning
+Its corners rounded this much	Dess hörn rundade så här mycket
+Corner	Hörn
+East of the centre	Öster om mitten
+North of the centre	Norr om mitten
+corners	hörn
+drag them in the plan; Del removes the picked ones	dra dem i planen; Del tar bort de markerade
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Dess ändar ansluts till trottoaren eller refugen de ligger på (inom 3 m): dra dem i planen.
+Way through	Färdväg
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Den här färdvägen är borttagen. Dra den igen med verktyget Färdväg.
+Given by the lane's arrows	Enligt körfältets pilar
+Added by hand	Tillagd för hand
+Runs round the slip lane, along its kerb	Går runt svängslingan, längs dess trottoarkant
+How far it runs on straight from the stop line before it turns	Hur långt den går rakt fram från stopplinjen innan den svänger
+How far it comes in straight to the lane out	Hur långt den kommer in rakt till utfartsfältet
+As drawn by itself	Som den ritar sig själv
+Forget the bend: the smooth turn again	Glöm böjen: den mjuka svängen igen
+Drag its two handles in the plan to bend it (round an island, say)	Dra dess två handtag i planen för att böja den (runt en refug, till exempel)
+Take it away	Ta bort
+No traffic goes this way (Del)	Ingen trafik går den här vägen (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Klicka på refugens hörn; klicka på det första igen, dubbelklicka eller tryck Enter för att stänga den. Backspace: det sista hörnet tillbaka, Esc: avbryt
+Drag from one footway or island across the road to the other: a zebra crossing	Dra från en trottoar eller refug över vägen till den andra: ett övergångsställe
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Dra från ett infartsfält (vid dess stopplinje) till ett utfartsfält: en ny färdväg
+road	väg
+back	tillbaka
+way out	riktning
+length	längd
+off the centre	förskjutning
+lanes hold for	körfält hålls över
+taper	övergång
+across	tvärs
+radius	radie
+pull	dragning
+crossing at	övergångsställe vid
+stop line at	stopplinje vid
+moved by	flyttad med
+Show the whole junction (F)	Visa hela korsningen (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Dra (eller högerdra): vrid vyn, mittendrag: panorera, hjul: zooma

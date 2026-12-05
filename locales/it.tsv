@@ -4159,3 +4159,279 @@ How long a stretch of the road the view shows (only the view)	Quanto tratto di s
 Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Curva il tratto con questo raggio per vedere la sezione trasversale in una curva: positivo a destra, 0 rettilineo (solo la vista)
 Front	Frontale
 Look along the road from its start	Guarda lungo la strada dal suo inizio
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Due accessi vicini sono quasi paralleli: i loro cordoli sono uniti in linea retta
+A junction needs at least two arms	Un incrocio ha bisogno di almeno due accessi
+Two arms are too close together: spread them out	Due accessi sono troppo vicini: allontanali
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Il contorno della carreggiata si interseca: riduci i raggi degli angoli o allunga gli accessi
+A road is too short to reach its arm: make the arm longer or the corner smaller	Una strada è troppo corta per raggiungere il suo accesso: allunga l'accesso o riduci l'angolo
+the junction's shape does not close	la forma dell'incrocio non si chiude
+Open a map first	Apri prima una mappa
+Every arm needs a road type	Ogni accesso ha bisogno di un tipo di strada
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Un incrocio su misura dove le strade si incontrano: accessi, angoli arrotondati, strisce pedonali e linee di arresto, con tutte le corsie collegate
+1. Where	1. Dove
+Click the place in the view… (Esc: stop)	Clicca il punto nella vista… (Esc: interrompi)
+Pick another place	Scegli un altro punto
+Click the place on the map	Clicca il punto sulla mappa
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Clicca dove le strade si incontrano. Le estremità di strada vicine diventano gli accessi dell'incrocio, una strada che passa accanto viene tagliata in due e un incrocio di openMapper in quel punto viene sostituito (uno fatto qui si apre per essere modificato)
+At the middle of the view	Al centro della vista
+Start at the point the view looks at, from the roads there	Inizia dal punto che la vista guarda, dalle strade che ci sono
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Scegli il punto in cui va l'incrocio. Le sue strade vengono trovate lì; poi imposta ogni accesso e costruiscilo.
+joined to roads on the map	collegati a strade della mappa
+with a new road	con una strada nuova
+Takes the place of the junction that is there now	Prende il posto dell'incrocio che c'è ora
+2. Arms	2. Accessi
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Ogni strada che esce dall'incrocio. Scegline uno per impostarlo; è segnato in arancione nella vista
+no road type	nessun tipo di strada
+· road on the map	· strada sulla mappa
+· new road	· strada nuova
+Pick this arm to set it	Scegli questo accesso per impostarlo
+Add an arm	Aggiungi un accesso
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Un accesso nuovo a metà del varco più ampio, con una strada nuova del tipo del vicino
+Spread the new arms evenly	Distribuisci i nuovi accessi in modo uniforme
+The arms with a new road spread evenly over the room the roads on the map leave	Gli accessi con una strada nuova si distribuiscono in modo uniforme nello spazio lasciato dalle strade della mappa
+3. The whole junction	3. L'intero incrocio
+How wide the zebra crossings are along the road	Larghezza delle strisce pedonali lungo la strada
+All on	Tutte
+A zebra crossing on every arm	Strisce pedonali su ogni accesso
+All off	Nessuna
+No zebra crossings	Nessuna striscia pedonale
+Every corner	Tutti gli angoli
+Set the kerb's radius of every corner at once	Imposta in una volta il raggio del cordolo di tutti gli angoli
+Take back the last change made in the creator	Annulla l'ultima modifica fatta nel creatore
+Do again what was taken back	Ripeti ciò che è stato annullato
+4. Build	4. Costruisci
+Apply the changes	Applica le modifiche
+Build the junction	Costruisci l'incrocio
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Mette l'incrocio sulla mappa come un unico oggetto con corsie e marciapiedi: le strade della mappa vengono accorciate o prolungate fino ai suoi accessi, gli accessi senza strada ricevono una strada di 20 m da cui proseguire, il terreno viene adattato. Un solo passo: Ctrl+Z lo annulla
+Put right what is marked red first (every arm needs a road type)	Prima correggi ciò che è segnato in rosso (ogni accesso ha bisogno di un tipo di strada)
+Discard	Scarta
+Forget this junction without building it (the map stays as it is)	Dimentica questo incrocio senza costruirlo (la mappa resta com'è)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	Nella vista: le linee gialle sono le corsie del traffico, quelle blu i marciapiedi, i punti le estremità degli accessi.
+This arm goes; a road of the map it joined stays as it is	Questo accesso viene tolto; la strada della mappa a cui era collegato resta com'è
+The way the arm leaves the junction, in degrees clockwise from north	Direzione in cui l'accesso lascia l'incrocio, in gradi in senso orario dal nord
+Turning an arm joined to a road bends the road's end onto it with a short piece	Ruotare un accesso collegato a una strada piega l'estremità della strada verso di esso con un breve tratto
+Drag or type the direction	Trascina o digita la direzione
+Turn it 15° anticlockwise	Ruota di 15° in senso antiorario
+Turn it 15° clockwise	Ruota di 15° in senso orario
+Corner to arm	Angolo verso l'accesso
+The kerb's radius round the corner between this arm and the next one clockwise	Raggio del cordolo all'angolo tra questo accesso e il successivo in senso orario
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Più grande: una svolta più ampia e morbida e accessi più lunghi; 0: un angolo vivo
+From the junction's centre to the arm's end, where its road joins	Dal centro dell'incrocio all'estremità dell'accesso, dove si collega la sua strada
+Shortest	Minima
+As short as its corners, crossing and stop line allow	Corto quanto lo consentono i suoi angoli, le strisce pedonali e la linea di arresto
+It is never shorter than its corners and markings need	Non è mai più corto di quanto richiedono i suoi angoli e la segnaletica
+Markings	Segnaletica
+Zebra crossing	Strisce pedonali
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Strisce pedonali su questo accesso, con un marciapiede che unisce i marciapiedi degli angoli
+A stop line across the lanes coming in	Una linea di arresto attraverso le corsie in entrata
+footways	marciapiedi
+kerb	cordolo
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Collegato alla strada della mappa: corsie e larghezze sono quelle di quella strada, così combaciano. Per un altro tipo di strada: costruisci l'incrocio, poi cambia il tipo della strada.
+Road type (sets the lanes, widths and footways)	Tipo di strada (imposta corsie, larghezze e marciapiedi)
+Lanes in	Corsie in entrata
+Search road types	Cerca tipi di strada
+Words of the road type's name or folder	Parole del nome o della cartella del tipo di strada
+No road type loaded so far fits: wait a moment, search, or make one	Nessun tipo di strada caricato finora va bene: attendi un momento, cerca o creane uno
+Make a road type…	Crea un tipo di strada…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Apre la finestra dei tipi di strada, dove si crea una strada con corsie e larghezze qualsiasi; poi compare in questo elenco
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Costruito: un solo passo, Ctrl+Z lo annulla. Modificalo qui e applica di nuovo, o chiudi questa finestra.
+Complex junction built	Incrocio complesso costruito
+No road ends there: a new crossing of four arms to begin with	Qui non finisce nessuna strada: per iniziare, un incrocio nuovo a quattro accessi
+A road runs past there: it is cut in two, two arms. Add the others	Qui passa una strada: viene tagliata in due, due accessi. Aggiungi gli altri
+road ends found: each is an arm	estremità di strada trovate: ognuna è un accesso
+Show only road types with so many lanes	Mostra solo i tipi di strada con questo numero di corsie
+Change in the junction creator…	Modifica nel creatore di incroci…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Apre questo incrocio nel creatore di incroci complessi: accessi, angoli, strisce pedonali e tipi di strada
+Make it a complex junction…	Rendilo un incrocio complesso…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Apre il creatore di incroci complessi sulle strade di questo incrocio automatico: angoli, strisce pedonali e segnaletica a tuo piacere
+A slip lane needs a round corner: give the corner a radius	Una svolta separata ha bisogno di un angolo arrotondato: dai all'angolo un raggio
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	L'angolo della svolta separata è troppo piccolo per la sua isola: aumenta il raggio dell'angolo o restringi la svolta
+A way through crosses an island: bend it round, or move the island	Un percorso attraversa un'isola: piegalo per aggirarla o sposta l'isola
+a lane has no lane of the road to come from or go on in	una corsia non ha una corsia della strada da cui arrivare o in cui proseguire
+A junction keeps two arms at least	Un incrocio mantiene almeno due accessi
+An arm keeps one lane at least	Un accesso mantiene almeno una corsia
+An island keeps three corners at least: delete the island instead	Un'isola mantiene almeno tre angoli: elimina invece l'isola intera
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Gli accessi collegati a strade della mappa non si possono specchiare: specchialo prima di metterlo sulla mappa
+Crossroads	Incrocio a croce
+Four arms at right angles	Quattro accessi ad angolo retto
+T junction	Incrocio a T
+A road ending at another that runs on	Una strada che finisce su un'altra che prosegue
+Y junction	Incrocio a Y
+Three arms, two of them at a sharp angle	Tre accessi, due dei quali ad angolo acuto
+Five arms	Cinque accessi
+Five arms at uneven angles	Cinque accessi ad angoli diversi
+Crossroads with turn lanes	Incrocio con corsie di svolta
+Every arm widens to a lane of its own for turning across, with a splitter island	Ogni accesso si allarga in una corsia propria per svoltare tagliando il traffico, con isola spartitraffico
+Crossroads with slip lanes	Incrocio con svolte separate
+Every corner has a slip lane cut off by an island, with a crossing over it	Ogni angolo ha una svolta separata da un'isola, con un attraversamento sopra
+not on the map yet	non ancora sulla mappa
+Junction editor	Editor degli incroci
+Click where the roads meet: their ends become the junction's arms	Fai clic dove le strade si incontrano: le loro estremità diventano gli accessi dell'incrocio
+Click where the junction goes: its arms join the roads they reach there	Fai clic dove va l'incrocio: i suoi accessi si collegano alle strade che raggiungono lì
+Back to the editor (Esc)	Torna all'editor (Esc)
+arms joined to roads there; the others get a new road	accessi collegati a strade; gli altri ricevono una strada nuova
+A new junction: put it on the map again to join it to the roads there	Un nuovo incrocio: mettilo di nuovo sulla mappa per collegarlo alle strade lì
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Ricomincia da un modello, con il tipo di strada dell'accesso scelto (Ctrl+Z annulla)
+From the map…	Dalla mappa…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Fai clic sulla mappa dove le strade si incontrano: le loro estremità diventano gli accessi, una strada che passa viene tagliata in due, un incrocio lì viene sostituito (uno fatto qui si apre per modificarlo)
+Move on the map…	Sposta sulla mappa…
+Put on the map…	Metti sulla mappa…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Fai clic sulla mappa dove va l'incrocio: ogni accesso si collega alla strada di cui raggiunge l'estremità libera (prendendone direzione e tipo), gli altri ricevono una strada nuova. Non viene costruito nulla finché non lo costruisci
+Apply on the map	Applica sulla mappa
+Build on the map	Costruisci sulla mappa
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Mette l'incrocio sulla mappa come un solo oggetto con corsie e marciapiedi: le strade della mappa vengono accorciate o prolungate fino agli accessi, gli accessi senza strada ricevono una strada di 20 m, il terreno viene adattato. Un solo passo: Ctrl+Z sulla mappa lo annulla
+Put it on the map first	Prima mettilo sulla mappa
+Put right what the line at the bottom marks red first (every arm needs a road type)	Correggi prima ciò che la riga in basso segna in rosso (ogni accesso ha bisogno di un tipo di strada)
+Undo in the editor (Ctrl+Z)	Annulla nell'editor (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Ripeti nell'editor (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Scegli e trascina (V): le maniglie cambiano la forma, isole e attraversamenti si spostano
+Draw a raised island with a kerb, corner by corner (I)	Disegna un'isola rialzata con cordolo, angolo per angolo (I)
+Draw a painted island: hatching on the road (H)	Disegna un'isola dipinta: tratteggio sulla strada (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Disegna delle strisce pedonali ovunque, da marciapiede o isola a marciapiede o isola (C)
+Draw a way through from a lane coming in to a lane going out (L)	Traccia un percorso da una corsia in entrata a una in uscita (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Elimina la selezione (Del): un percorso viene tolto, un angolo torna rotondo
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Duplica la selezione (Ctrl+D): isole, attraversamenti, corsie, accessi
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Specchia (M): le isole e gli attraversamenti scelti rispetto al loro centro; se non ne è scelto nessuno, l'intero incrocio da est a ovest
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	La pianta e l'incrocio in 3D affiancati
+Only the plan	Solo la pianta
+Only the junction in 3D	Solo l'incrocio in 3D
+Show the traffic's ways through	Mostra i percorsi del traffico
+Show the footways' paths	Mostra i percorsi pedonali
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Aggancio: punti al quarto di metro, direzioni ai gradi interi (Alt durante il trascinamento: il contrario)
+Back to a window	Torna alla finestra
+Fill the screen	Schermo intero
+put it on the map to build it	mettilo sulla mappa per costruirlo
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Costruito: un passo sulla mappa, Ctrl+Z lì lo annulla. Modificalo qui e applica di nuovo, oppure chiudi questa finestra.
+No road ends there: every arm gets a new road	Lì non finisce nessuna strada: ogni accesso riceve una strada nuova
+Picked	Scelto
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	oggetti scelti: Del li elimina, Ctrl+D li duplica, M li specchia
+The junction	L'incrocio
+lanes	corsie
+ · road	 · strada
+A new arm halfway round the widest gap, of its neighbour's road type	Un nuovo accesso a metà dello spazio più largo, con il tipo di strada del vicino
+Spread evenly	Distribuisci in modo uniforme
+The arms not joined to roads on the map spread evenly over the room the others leave	Gli accessi non collegati a strade della mappa si distribuiscono in modo uniforme nello spazio lasciato dagli altri
+Turn it	Ruota
+Turn the arms not joined to roads on the map round the centre	Ruota attorno al centro gli accessi non collegati a strade della mappa
+Set the kerb's radius of every round corner at once	Imposta in una volta il raggio del cordolo di tutti gli angoli arrotondati
+How wide the zebra crossings are along the road (each arm may have its own)	Larghezza delle strisce pedonali lungo la strada (ogni accesso può avere la sua)
+No zebra crossings over the arms	Nessuna striscia pedonale sugli accessi
+Keeps left	Guida a sinistra
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Da che parte circola il traffico: la corsia accanto al cordolo svolta verso il cordolo. Un incrocio sulla mappa prende il lato della mappa
+All ways through as the arrows give	Tutti i percorsi come danno le frecce
+Forget the ways taken away, added and bent by hand	Dimentica i percorsi tolti, aggiunti e curvati a mano
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Un altro accesso come questo, a metà dello spazio più largo accanto (Ctrl+D)
+Way out	Direzione
+Drag or type; or drag the arm's end in the plan	Trascina o scrivi; oppure trascina l'estremità dell'accesso nella pianta
+Off the centre	Scostamento
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	La linea mediana dell'accesso è così a destra del centro (guardando verso l'esterno): strade che non si incontrano in un punto
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Dal centro all'estremità dell'accesso, dove si collega la strada. Non è mai più corto di quanto servono ai suoi angoli, segni e corsie
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Delle strisce pedonali su questo accesso, che collegano i marciapiedi dei due lati (trascinale lungo l'accesso nella pianta)
+A stop line across the lanes coming in; the ways through begin at it	Una linea di arresto attraverso le corsie in entrata; i percorsi iniziano da lì
+The road	La strada
+Lanes at the stop line	Corsie alla linea di arresto
+Pick this lane to set it	Scegli questa corsia per impostarla
+Turn lane across	Corsia di svolta attraverso
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Una corsia in entrata in più, al centro, per svoltare tagliando il traffico; la strada si allarga fino a essa lungo il tratto di raccordo
+Turn lane by the kerb	Corsia di svolta al cordolo
+A lane more coming in, by the kerb, for turning toward it	Una corsia in entrata in più, accanto al cordolo, per svoltare verso di esso
+Lanes as the road's	Corsie come quelle della strada
+Forget the lanes laid out here: the road's own run straight through	Dimentica le corsie disposte qui: quelle della strada proseguono dritte
+Held for	Mantenute per
+As given	Come indicato
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Fin dove le corsie mantengono dopo la linea di arresto la sua disposizione (lunghezza di una corsia di svolta)
+Over how long the roadway turns from the stop line's lanes into the road's	Su che lunghezza la carreggiata passa dalle corsie della linea di arresto a quelle della strada
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Collegato alla strada della mappa: il suo tipo è quello di quella strada, così combaciano. Altro tipo di strada: costruisci l'incrocio, poi cambia il tipo della strada.
+Road type	Tipo di strada
+Goes	Va
+In	Entra
+Traffic on it comes into the junction	Il traffico su di essa entra nell'incrocio
+Traffic on it leaves the junction	Il traffico su di essa esce dall'incrocio
+Across	Trasversale
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Il suo centro, a destra della linea mediana dell'accesso guardando verso l'esterno (o trascinalo nella pianta)
+How wide it is (or drag its edge's handle in the plan)	Quanto è larga (o trascina la maniglia del suo bordo nella pianta)
+Arrows: the ways traffic may go from it	Frecce: dove si può andare da essa
+Back the way it came (a U-turn)	Tornare da dove è venuta (inversione)
+Turn left	Svolta a sinistra
+Turn right	Svolta a destra
+As it lies	Secondo la posizione
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	In base alla posizione: vicino al cordolo svolta a sinistra, vicino al centro a destra, in mezzo dritto
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	In base alla posizione: vicino al cordolo svolta a destra, vicino al centro a sinistra, in mezzo dritto
+Lane on its left	Corsia a sinistra
+A lane like it on its left (looking out along the arm); the lanes further left move over	Una corsia uguale alla sua sinistra (guardando verso l'esterno lungo l'accesso); le corsie più a sinistra si spostano
+Lane on its right	Corsia a destra
+A lane like it on its right (looking out along the arm); the lanes further right move over	Una corsia uguale alla sua destra (guardando verso l'esterno lungo l'accesso); le corsie più a destra si spostano
+This lane goes; the roadway narrows to the others	Questa corsia viene tolta; la carreggiata si restringe alle altre
+The arm's settings	Impostazioni dell'accesso
+Pick the arm this lane belongs to	Scegli l'accesso di questa corsia
+Corner between arms	Angolo tra gli accessi
+Round	Rotondo
+An arc of one radius (drag its diamond in the plan)	Un arco di un solo raggio (trascina il suo rombo nella pianta)
+Free	Libero
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Una curva disegnata liberamente: nella pianta trascina i punti dove lascia ogni cordolo e le sue due maniglie
+Leaves this arm at	Lascia questo accesso a
+How far out from the centre the kerb leaves this arm's line	A che distanza dal centro il cordolo lascia la linea di questo accesso
+Meets the next at	Incontra il successivo a
+How far out from the centre the kerb meets the next arm's line	A che distanza dal centro il cordolo incontra la linea dell'accesso successivo
+Pull	Tensione
+How far the curve runs on along this arm's kerb before it bends	Fin dove la curva prosegue lungo il cordolo di questo accesso prima di piegare
+How far it comes in along the next arm's kerb	Fin dove arriva lungo il cordolo dell'accesso successivo
+Slip lane	Svolta separata
+With an island	Con isola
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Il traffico che svolta ha una corsia propria attorno all'angolo, separata dall'incrocio da un'isola, con delle strisce pedonali sopra
+How wide the slip lane is	Larghezza della svolta separata
+The roads'	Delle strade
+How wide the footway round this corner is; 0: none	Larghezza del marciapiede attorno a questo angolo; 0: nessuno
+crossing and stop line	attraversamento e linea di arresto
+A zebra crossing over this arm	Delle strisce pedonali su questo accesso
+At	A
+By the corners	Agli angoli
+Its near edge this far out from the centre (or drag it in the plan)	Il suo bordo vicino a questa distanza dal centro (o trascinalo nella pianta)
+The junction's	Dell'incrocio
+How wide it is along the road	Quanto è largo lungo la strada
+After the crossing	Dopo l'attraversamento
+This far out from the centre (or drag it in the plan); the ways through begin at it	A questa distanza dal centro (o trascinala nella pianta); i percorsi iniziano da lì
+Island	Isola
+Raised	Rialzata
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Rialzata con un cordolo attorno, pavimentata come i marciapiedi; i pedoni possono attraversarla
+Only painted on the road: an outline and hatching	Solo dipinta sulla strada: un contorno e un tratteggio
+Rounded	Arrotondamento
+Its corners rounded this much	I suoi angoli sono arrotondati di tanto
+Corner	Angolo
+East of the centre	A est del centro
+North of the centre	A nord del centro
+corners	angoli
+drag them in the plan; Del removes the picked ones	trascinali nella pianta; Del toglie quelli scelti
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Le sue estremità si collegano al marciapiede o all'isola su cui si trovano (entro 3 m): trascinale nella pianta.
+Way through	Percorso
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Questo percorso è tolto. Tracciane uno nuovo con lo strumento «Percorso».
+Given by the lane's arrows	Secondo le frecce della corsia
+Added by hand	Aggiunto a mano
+Runs round the slip lane, along its kerb	Gira attorno alla svolta separata, lungo il suo cordolo
+How far it runs on straight from the stop line before it turns	Quanto prosegue dritto dalla linea di arresto prima di svoltare
+How far it comes in straight to the lane out	Quanto arriva dritto alla corsia in uscita
+As drawn by itself	Come tracciato da solo
+Forget the bend: the smooth turn again	Dimentica la curvatura: di nuovo la svolta dolce
+Drag its two handles in the plan to bend it (round an island, say)	Trascina le sue due maniglie nella pianta per curvarlo (per esempio attorno a un'isola)
+Take it away	Togli
+No traffic goes this way (Del)	Nessun traffico passa di qui (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Fai clic sugli angoli dell'isola; clic sul primo, doppio clic o Enter la chiudono. Backspace: toglie l'ultimo angolo, Esc: interrompi
+Drag from one footway or island across the road to the other: a zebra crossing	Trascina da un marciapiede o un'isola all'altro attraverso la strada: delle strisce pedonali
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Trascina da una corsia in entrata (alla sua linea di arresto) a una in uscita: un nuovo percorso
+road	strada
+back	inversione
+way out	direzione
+length	lunghezza
+off the centre	scostamento
+lanes hold for	corsie mantenute per
+taper	raccordo
+across	trasversale
+radius	raggio
+pull	tensione
+crossing at	attraversamento a
+stop line at	linea di arresto a
+moved by	spostato di
+Show the whole junction (F)	Mostra tutto l'incrocio (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Trascina (o col tasto destro): ruota la vista, tasto centrale: sposta, rotella: zoom

@@ -4160,3 +4160,279 @@ How long a stretch of the road the view shows (only the view)	Hoe lang een stuk 
 Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Het stuk tot deze straal buigen om de dwarsdoorsnede in een bocht te zien: positief naar rechts, 0 recht (alleen de weergave)
 Front	Voor
 Look along the road from its start	Langs de weg kijken vanaf het begin
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Twee naburige armen lopen bijna parallel: hun stoepranden worden recht verbonden
+A junction needs at least two arms	Een kruispunt heeft minstens twee armen nodig
+Two arms are too close together: spread them out	Twee armen liggen te dicht bij elkaar: zet ze verder uit elkaar
+The roadway's outline crosses itself: make the corners smaller or the arms longer	De omtrek van de rijbaan snijdt zichzelf: maak de hoeken kleiner of de armen langer
+A road is too short to reach its arm: make the arm longer or the corner smaller	Een weg is te kort om zijn arm te bereiken: maak de arm langer of de hoek kleiner
+the junction's shape does not close	de vorm van het kruispunt sluit niet
+Open a map first	Open eerst een kaart
+Every arm needs a road type	Elke arm heeft een wegtype nodig
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Een kruispunt op maat waar wegen samenkomen: armen, afgeronde hoeken, zebrapaden en stopstrepen, met alle rijstroken verbonden
+1. Where	1. Waar
+Click the place in the view… (Esc: stop)	Klik op de plek in het beeld… (Esc: stoppen)
+Pick another place	Andere plek kiezen
+Click the place on the map	Plek op de kaart aanklikken
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Klik waar de wegen samenkomen. Wegeinden in de buurt worden de armen van het kruispunt, een weg die erlangs loopt wordt in tweeën gesneden en een openMapper-kruispunt daar wordt overgenomen (een hier gemaakt kruispunt opent om te wijzigen)
+At the middle of the view	In het midden van het beeld
+Start at the point the view looks at, from the roads there	Beginnen op het punt waar het beeld naar kijkt, met de wegen daar
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Kies de plek voor het kruispunt. De wegen daar worden gevonden; stel daarna elke arm in en bouw het.
+joined to roads on the map	verbonden met wegen op de kaart
+with a new road	met een nieuwe weg
+Takes the place of the junction that is there now	Vervangt het kruispunt dat er nu ligt
+2. Arms	2. Armen
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Elke weg die uit het kruispunt loopt. Kies er een om hem in te stellen; hij is oranje gemarkeerd in het beeld
+no road type	geen wegtype
+· road on the map	· weg op de kaart
+· new road	· nieuwe weg
+Pick this arm to set it	Deze arm kiezen om in te stellen
+Add an arm	Arm toevoegen
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Een nieuwe arm halverwege de breedste opening, met een nieuwe weg van het type van zijn buur
+Spread the new arms evenly	Nieuwe armen gelijkmatig verdelen
+The arms with a new road spread evenly over the room the roads on the map leave	De armen met een nieuwe weg worden gelijkmatig verdeeld over de ruimte die de wegen op de kaart laten
+3. The whole junction	3. Het hele kruispunt
+How wide the zebra crossings are along the road	Hoe breed de zebrapaden langs de weg zijn
+All on	Alle aan
+A zebra crossing on every arm	Een zebrapad op elke arm
+All off	Alle uit
+No zebra crossings	Geen zebrapaden
+Every corner	Alle hoeken
+Set the kerb's radius of every corner at once	De straal van de stoeprand van alle hoeken tegelijk instellen
+Take back the last change made in the creator	De laatste wijziging in de kruispunteditor ongedaan maken
+Do again what was taken back	Het ongedaan gemaakte opnieuw doen
+4. Build	4. Bouwen
+Apply the changes	Wijzigingen toepassen
+Build the junction	Kruispunt bouwen
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Zet het kruispunt als één object met rijstroken en trottoirs op de kaart: de wegen op de kaart worden ingekort of doorgetrokken tot de armen, armen zonder weg krijgen een weg van 20 m, het terrein wordt aangepast. Eén stap: Ctrl+Z maakt het ongedaan
+Put right what is marked red first (every arm needs a road type)	Herstel eerst wat rood gemarkeerd is (elke arm heeft een wegtype nodig)
+Discard	Verwerpen
+Forget this junction without building it (the map stays as it is)	Dit kruispunt vergeten zonder het te bouwen (de kaart blijft zoals ze is)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	In het beeld: gele lijnen zijn de rijstroken, blauwe de trottoirs, de stippen de uiteinden van de armen.
+This arm goes; a road of the map it joined stays as it is	Deze arm verdwijnt; een weg op de kaart waarmee hij verbonden was blijft zoals hij is
+The way the arm leaves the junction, in degrees clockwise from north	De richting waarin de arm het kruispunt verlaat, in graden met de klok mee vanaf het noorden
+Turning an arm joined to a road bends the road's end onto it with a short piece	Een arm draaien die met een weg verbonden is, buigt het einde van de weg er met een kort stuk naartoe
+Drag or type the direction	Richting slepen of typen
+Turn it 15° anticlockwise	15° tegen de klok in draaien
+Turn it 15° clockwise	15° met de klok mee draaien
+Corner to arm	Hoek naar arm
+The kerb's radius round the corner between this arm and the next one clockwise	De straal van de stoeprand in de hoek tussen deze arm en de volgende met de klok mee
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Groter: een ruimere, vloeiendere bocht en langere armen; 0: een scherpe hoek
+From the junction's centre to the arm's end, where its road joins	Van het midden van het kruispunt tot het einde van de arm, waar zijn weg aansluit
+Shortest	Kortste
+As short as its corners, crossing and stop line allow	Zo kort als de hoeken, het zebrapad en de stopstreep toelaten
+It is never shorter than its corners and markings need	Nooit korter dan de hoeken en markeringen nodig hebben
+Markings	Markeringen
+Zebra crossing	Zebrapad
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Een zebrapad over deze arm, met een trottoir erover dat de trottoirs van de hoeken verbindt
+A stop line across the lanes coming in	Een stopstreep over de inkomende rijstroken
+footways	trottoirs
+kerb	stoeprand
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Verbonden met de weg op de kaart: rijstroken en breedtes komen van die weg, zodat ze aansluiten. Een ander wegtype: bouw het kruispunt en wijzig dan het type van de weg.
+Road type (sets the lanes, widths and footways)	Wegtype (bepaalt rijstroken, breedtes en trottoirs)
+Lanes in	Rijstroken in
+Search road types	Wegtypes zoeken
+Words of the road type's name or folder	Woorden uit de naam of map van het wegtype
+No road type loaded so far fits: wait a moment, search, or make one	Nog geen geladen wegtype past: wacht even, zoek of maak er een
+Make a road type…	Wegtype maken…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Opent het venster met wegtypes, waar een weg met willekeurige rijstroken en breedtes wordt gemaakt; daarna staat hij in deze lijst
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Gebouwd: één stap, Ctrl+Z maakt het ongedaan. Wijzig hier en pas opnieuw toe, of sluit dit venster.
+Complex junction built	Complex kruispunt gebouwd
+No road ends there: a new crossing of four arms to begin with	Daar eindigen geen wegen: om te beginnen een nieuw kruispunt met vier armen
+A road runs past there: it is cut in two, two arms. Add the others	Daar loopt een weg langs: die wordt in tweeën gesneden, twee armen. Voeg de andere toe
+road ends found: each is an arm	wegeinden gevonden: elk is een arm
+Show only road types with so many lanes	Alleen wegtypes met zoveel rijstroken tonen
+Change in the junction creator…	Wijzigen in de kruispunteditor…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Opent dit kruispunt in de editor voor complexe kruispunten: armen, hoeken, zebrapaden en wegtypes
+Make it a complex junction…	Er een complex kruispunt van maken…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Opent de editor voor complexe kruispunten op de wegen van dit automatische kruispunt: eigen hoeken, zebrapaden en markeringen
+A slip lane needs a round corner: give the corner a radius	Een vrije afslag heeft een ronde hoek nodig: geef de hoek een straal
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	De hoek van de vrije afslag is te klein voor het eiland: maak de straal van de hoek groter of de afslag smaller
+A way through crosses an island: bend it round, or move the island	Een route loopt door een eiland: buig hem eromheen of verplaats het eiland
+a lane has no lane of the road to come from or go on in	een rijstrook heeft geen rijstrook van de weg om vandaan te komen of op door te gaan
+A junction keeps two arms at least	Een kruispunt houdt minstens twee takken
+An arm keeps one lane at least	Een tak houdt minstens één rijstrook
+An island keeps three corners at least: delete the island instead	Een eiland houdt minstens drie hoeken: verwijder in plaats daarvan het hele eiland
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Takken die op wegen van de kaart aansluiten kunnen niet worden gespiegeld: spiegel het voordat je het op de kaart zet
+Crossroads	Viersprong
+Four arms at right angles	Vier takken onder rechte hoeken
+T junction	T-splitsing
+A road ending at another that runs on	Een weg die op een andere weg uitkomt die doorloopt
+Y junction	Y-splitsing
+Three arms, two of them at a sharp angle	Drie takken, twee ervan onder een scherpe hoek
+Five arms	Vijf takken
+Five arms at uneven angles	Vijf takken onder ongelijke hoeken
+Crossroads with turn lanes	Viersprong met afslagstroken
+Every arm widens to a lane of its own for turning across, with a splitter island	Elke tak wordt breder tot een eigen strook om over het tegenverkeer af te slaan, met een scheidingseiland
+Crossroads with slip lanes	Viersprong met vrije afslagen
+Every corner has a slip lane cut off by an island, with a crossing over it	Elke hoek heeft een vrije afslag, door een eiland afgescheiden, met een zebrapad erover
+not on the map yet	nog niet op de kaart
+Junction editor	Kruispunteditor
+Click where the roads meet: their ends become the junction's arms	Klik waar de wegen samenkomen: hun uiteinden worden de takken van het kruispunt
+Click where the junction goes: its arms join the roads they reach there	Klik waar het kruispunt komt: zijn takken sluiten aan op de wegen die ze daar bereiken
+Back to the editor (Esc)	Terug naar de editor (Esc)
+arms joined to roads there; the others get a new road	takken aangesloten op wegen daar; de andere krijgen een nieuwe weg
+A new junction: put it on the map again to join it to the roads there	Een nieuw kruispunt: zet het opnieuw op de kaart om het op de wegen daar aan te sluiten
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Opnieuw beginnen vanaf een sjabloon, met het wegtype van de gekozen tak (Ctrl+Z maakt het ongedaan)
+From the map…	Van de kaart…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Klik op de kaart waar wegen samenkomen: hun uiteinden worden de takken, een weg die er langs loopt wordt in tweeën gesneden, een kruispunt daar wordt overgenomen (een hier gemaakt kruispunt gaat open om te wijzigen)
+Move on the map…	Verplaatsen op de kaart…
+Put on the map…	Op de kaart zetten…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Klik op de kaart waar het kruispunt komt: elke tak sluit aan op de weg waarvan hij het vrije uiteinde bereikt (met diens richting en type), de andere krijgen een nieuwe weg. Er wordt niets gebouwd totdat je bouwt
+Apply on the map	Toepassen op de kaart
+Build on the map	Op de kaart bouwen
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Zet het kruispunt als één object met zijn rijstroken en voetpaden op de kaart: de wegen op de kaart worden ingekort of doorgetrokken tot zijn takken, takken zonder weg krijgen een weg van 20 m, het terrein wordt eraan aangepast. Eén stap: Ctrl+Z op de kaart maakt het ongedaan
+Put it on the map first	Zet het eerst op de kaart
+Put right what the line at the bottom marks red first (every arm needs a road type)	Herstel eerst wat onderaan rood is gemarkeerd (elke tak heeft een wegtype nodig)
+Undo in the editor (Ctrl+Z)	Ongedaan maken in de editor (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Opnieuw in de editor (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Kiezen en slepen (V): handvatten veranderen de vorm, eilanden en oversteken verplaatsen mee
+Draw a raised island with a kerb, corner by corner (I)	Een verhoogd eiland met stoeprand tekenen, hoek voor hoek (I)
+Draw a painted island: hatching on the road (H)	Een geschilderd eiland tekenen: arcering op de weg (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Een zebrapad overal tekenen, van voetpad of eiland naar voetpad of eiland (C)
+Draw a way through from a lane coming in to a lane going out (L)	Een route tekenen van een inkomende naar een uitgaande rijstrook (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Het gekozen verwijderen (Del): een route verdwijnt, een hoek wordt weer rond
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Het gekozen dupliceren (Ctrl+D): eilanden, oversteken, rijstroken, takken
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Spiegelen (M): de gekozen eilanden en oversteken om hun midden; is daarvan niets gekozen, dan het hele kruispunt van oost naar west
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	Het plan en het kruispunt in 3D naast elkaar
+Only the plan	Alleen het plan
+Only the junction in 3D	Alleen het kruispunt in 3D
+Show the traffic's ways through	De routes van het verkeer tonen
+Show the footways' paths	De paden van de voetgangers tonen
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Vastklikken: punten op een kwart meter, richtingen op hele graden (Alt tijdens het slepen: andersom)
+Back to a window	Terug naar een venster
+Fill the screen	Beeldvullend
+put it on the map to build it	zet het op de kaart om het te bouwen
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Gebouwd: één stap op de kaart, Ctrl+Z daar maakt het ongedaan. Wijzig het hier en pas opnieuw toe, of sluit dit venster.
+No road ends there: every arm gets a new road	Daar eindigt geen weg: elke tak krijgt een nieuwe weg
+Picked	Gekozen
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	dingen gekozen: Del verwijdert ze, Ctrl+D dupliceert, M spiegelt
+The junction	Het kruispunt
+lanes	rijstroken
+ · road	 · weg
+A new arm halfway round the widest gap, of its neighbour's road type	Een nieuwe tak halverwege de breedste ruimte, met het wegtype van zijn buurman
+Spread evenly	Gelijk verdelen
+The arms not joined to roads on the map spread evenly over the room the others leave	De takken die niet op wegen van de kaart aansluiten, worden gelijk verdeeld over de ruimte die de andere overlaten
+Turn it	Draaien
+Turn the arms not joined to roads on the map round the centre	Draai de takken die niet op wegen van de kaart aansluiten om het midden
+Set the kerb's radius of every round corner at once	De straal van de stoeprand van alle ronde hoeken in één keer instellen
+How wide the zebra crossings are along the road (each arm may have its own)	Hoe breed de zebrapaden zijn langs de weg (elke tak mag een eigen breedte hebben)
+No zebra crossings over the arms	Geen zebrapaden over de takken
+Keeps left	Links rijden
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Aan welke kant het verkeer rijdt: de rijstrook bij de stoeprand slaat af naar de stoeprand. Een kruispunt op de kaart neemt de kant van de kaart
+All ways through as the arrows give	Alle routes volgens de pijlen
+Forget the ways taken away, added and bent by hand	De met de hand weggehaalde, toegevoegde en gebogen routes vergeten
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Nog een tak zoals deze, halverwege de bredere ruimte ernaast (Ctrl+D)
+Way out	Richting
+Drag or type; or drag the arm's end in the plan	Sleep of typ; of sleep het uiteinde van de tak in het plan
+Off the centre	Verschuiving
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	De middellijn van de tak zo ver rechts van het midden (naar buiten kijkend): voor wegen die niet in één punt samenkomen
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Van het midden tot het uiteinde van de tak, waar zijn weg aansluit. Nooit korter dan zijn hoeken, markeringen en rijstroken nodig hebben
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Een zebrapad over deze tak, dat de voetpaden aan beide kanten verbindt (sleep het langs de tak in het plan)
+A stop line across the lanes coming in; the ways through begin at it	Een stopstreep dwars over de inkomende rijstroken; de routes beginnen erbij
+The road	De weg
+Lanes at the stop line	Rijstroken bij de stopstreep
+Pick this lane to set it	Kies deze rijstrook om hem in te stellen
+Turn lane across	Afslagstrook (kruisend)
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Nog een inkomende rijstrook, bij het midden, om over het tegenverkeer af te slaan; de weg wordt er over de overgang breder voor
+Turn lane by the kerb	Afslagstrook bij stoeprand
+A lane more coming in, by the kerb, for turning toward it	Nog een inkomende rijstrook, bij de stoeprand, om die kant op af te slaan
+Lanes as the road's	Rijstroken zoals van de weg
+Forget the lanes laid out here: the road's own run straight through	De hier ingestelde rijstroken vergeten: die van de weg zelf lopen recht door
+Held for	Behouden over
+As given	Zoals ingesteld
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Hoe ver de rijstroken de indeling van de stopstreep erna behouden (de lengte van een afslagstrook)
+Over how long the roadway turns from the stop line's lanes into the road's	Over welke lengte het wegdek overgaat van de rijstroken bij de stopstreep naar die van de weg
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Aangesloten op de weg op de kaart: het type is dat van die weg, zodat ze op elkaar aansluiten. Een ander wegtype: bouw het kruispunt en wijzig dan het type van de weg.
+Road type	Wegtype
+Goes	Rijrichting
+In	In
+Traffic on it comes into the junction	Het verkeer erop komt het kruispunt op
+Traffic on it leaves the junction	Het verkeer erop verlaat het kruispunt
+Across	Dwars
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Het midden ervan, rechts van de middellijn van de tak naar buiten kijkend (of sleep het in het plan)
+How wide it is (or drag its edge's handle in the plan)	Hoe breed hij is (of sleep het handvat van zijn rand in het plan)
+Arrows: the ways traffic may go from it	Pijlen: waarheen het verkeer vanaf hier mag rijden
+Back the way it came (a U-turn)	Terug waar het vandaan kwam (keren)
+Turn left	Linksaf
+Turn right	Rechtsaf
+As it lies	Naar ligging
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Bepaald door de ligging: bij de stoeprand gaat het linksaf, bij het midden rechtsaf, ertussen rechtdoor
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Bepaald door de ligging: bij de stoeprand gaat het rechtsaf, bij het midden linksaf, ertussen rechtdoor
+Lane on its left	Rijstrook links ervan
+A lane like it on its left (looking out along the arm); the lanes further left move over	Een rijstrook zoals deze links ervan (naar buiten kijkend langs de tak); de rijstroken verder naar links schuiven op
+Lane on its right	Rijstrook rechts ervan
+A lane like it on its right (looking out along the arm); the lanes further right move over	Een rijstrook zoals deze rechts ervan (naar buiten kijkend langs de tak); de rijstroken verder naar rechts schuiven op
+This lane goes; the roadway narrows to the others	Deze rijstrook verdwijnt; het wegdek wordt smaller tot de andere
+The arm's settings	Instellingen van de tak
+Pick the arm this lane belongs to	Kies de tak waartoe deze rijstrook behoort
+Corner between arms	Hoek tussen takken
+Round	Rond
+An arc of one radius (drag its diamond in the plan)	Een boog met één straal (sleep de ruit in het plan)
+Free	Vrij
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Een vrij getekende bocht: sleep in het plan waar hij elke stoeprand verlaat en zijn twee handvatten
+Leaves this arm at	Verlaat deze tak op
+How far out from the centre the kerb leaves this arm's line	Hoe ver van het midden de stoeprand de lijn van deze tak verlaat
+Meets the next at	Komt de volgende tegen op
+How far out from the centre the kerb meets the next arm's line	Hoe ver van het midden de stoeprand de lijn van de volgende tak tegenkomt
+Pull	Spanning
+How far the curve runs on along this arm's kerb before it bends	Hoe ver de bocht langs de stoeprand van deze tak doorloopt voordat hij buigt
+How far it comes in along the next arm's kerb	Hoe ver hij langs de stoeprand van de volgende tak naar binnen komt
+Slip lane	Vrije afslag
+With an island	Met een eiland
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Afslaand verkeer krijgt een eigen strook om de hoek, door een eiland van het kruispunt gescheiden, met een zebrapad erover
+How wide the slip lane is	Hoe breed de vrije afslag is
+The roads'	Van de wegen
+How wide the footway round this corner is; 0: none	Hoe breed het voetpad om deze hoek is; 0: geen
+crossing and stop line	oversteek en stopstreep
+A zebra crossing over this arm	Een zebrapad over deze tak
+At	Op
+By the corners	Bij de hoeken
+Its near edge this far out from the centre (or drag it in the plan)	De dichtstbijzijnde rand zo ver van het midden (of sleep hem in het plan)
+The junction's	Van het kruispunt
+How wide it is along the road	Hoe breed het is langs de weg
+After the crossing	Na de oversteek
+This far out from the centre (or drag it in the plan); the ways through begin at it	Zo ver van het midden (of sleep het in het plan); de routes beginnen erbij
+Island	Eiland
+Raised	Verhoogd
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Verhoogd met een stoeprand eromheen, bestraat als de voetpaden; voetgangers mogen erover oversteken
+Only painted on the road: an outline and hatching	Alleen op de weg geschilderd: een omtrek en arcering
+Rounded	Afronding
+Its corners rounded this much	De hoeken zoveel afgerond
+Corner	Hoek
+East of the centre	Ten oosten van het midden
+North of the centre	Ten noorden van het midden
+corners	hoeken
+drag them in the plan; Del removes the picked ones	sleep ze in het plan; Del verwijdert de gekozen
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	De uiteinden sluiten aan op het voetpad of eiland waarop ze liggen (binnen 3 m): sleep ze in het plan.
+Way through	Route
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Deze route is weggehaald. Teken hem opnieuw met het gereedschap Route.
+Given by the lane's arrows	Volgens de pijlen van de rijstrook
+Added by hand	Met de hand toegevoegd
+Runs round the slip lane, along its kerb	Loopt om de vrije afslag, langs zijn stoeprand
+How far it runs on straight from the stop line before it turns	Hoe ver hij vanaf de stopstreep rechtdoor loopt voordat hij draait
+How far it comes in straight to the lane out	Hoe ver hij rechtdoor naar de uitgaande rijstrook komt
+As drawn by itself	Zoals zelf getekend
+Forget the bend: the smooth turn again	De bocht vergeten: weer de gladde draai
+Drag its two handles in the plan to bend it (round an island, say)	Sleep zijn twee handvatten in het plan om hem te buigen (bijvoorbeeld om een eiland heen)
+Take it away	Weghalen
+No traffic goes this way (Del)	Over deze route rijdt geen verkeer (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Klik op de hoeken van het eiland; klik opnieuw op de eerste, dubbelklik of druk op Enter om het te sluiten. Backspace: de laatste hoek terug, Esc: stoppen
+Drag from one footway or island across the road to the other: a zebra crossing	Sleep van het ene voetpad of eiland over de weg naar het andere: een zebrapad
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Sleep van een inkomende rijstrook (bij zijn stopstreep) naar een uitgaande rijstrook: een nieuwe route
+road	weg
+back	terug
+way out	richting
+length	lengte
+off the centre	verschuiving
+lanes hold for	rijstroken behouden over
+taper	overgang
+across	dwars
+radius	straal
+pull	spanning
+crossing at	oversteek op
+stop line at	stopstreep op
+moved by	verschoven met
+Show the whole junction (F)	Het hele kruispunt tonen (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Slepen (of rechts slepen): de weergave draaien, middelste knop slepen: verschuiven, wiel: zoomen

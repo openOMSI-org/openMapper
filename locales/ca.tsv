@@ -4159,3 +4159,279 @@ How long a stretch of the road the view shows (only the view)	Quin tram de la ca
 Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Corba el tram amb aquest radi per veure la secció transversal en un revolt: positiu a la dreta, 0 recte (només la vista)
 Front	Frontal
 Look along the road from its start	Mira al llarg de la carretera des del seu inici
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Dos braços veïns són gairebé paral·lels: les seves vorades s'uneixen en línia recta
+A junction needs at least two arms	Un encreuament necessita almenys dos braços
+Two arms are too close together: spread them out	Dos braços són massa a prop: separa'ls
+The roadway's outline crosses itself: make the corners smaller or the arms longer	El contorn de la calçada es creua amb si mateix: redueix els radis de les cantonades o allarga els braços
+A road is too short to reach its arm: make the arm longer or the corner smaller	Una carretera és massa curta per arribar al seu braç: allarga el braç o redueix la cantonada
+the junction's shape does not close	la forma de l'encreuament no es tanca
+Open a map first	Primer obre un mapa
+Every arm needs a road type	Cada braç necessita un tipus de carretera
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Un encreuament a mida on es troben les carreteres: els seus braços, cantonades arrodonides, passos de vianants i línies de detenció, amb tots els carrils units
+1. Where	1. On
+Click the place in the view… (Esc: stop)	Fes clic al lloc a la vista… (Esc: atura)
+Pick another place	Tria un altre lloc
+Click the place on the map	Fes clic al lloc del mapa
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Fes clic on es troben les carreteres. Els extrems de carretera propers esdevenen els braços de l'encreuament, una carretera que hi passa pel costat es talla en dos, i un encreuament d'openMapper en aquell lloc se substitueix (un de fet aquí s'obre per modificar-lo)
+At the middle of the view	Al centre de la vista
+Start at the point the view looks at, from the roads there	Comença al punt on mira la vista, a partir de les carreteres que hi ha
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Tria el lloc de l'encreuament. S'hi troben les seves carreteres; després ajusta cada braç i construeix-lo.
+joined to roads on the map	units a carreteres del mapa
+with a new road	amb una carretera nova
+Takes the place of the junction that is there now	Substitueix l'encreuament que hi ha ara
+2. Arms	2. Braços
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Cada carretera que surt de l'encreuament. Tria'n un per ajustar-lo; es marca en taronja a la vista
+no road type	sense tipus de carretera
+· road on the map	· carretera del mapa
+· new road	· carretera nova
+Pick this arm to set it	Tria aquest braç per ajustar-lo
+Add an arm	Afegeix un braç
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Un braç nou a la meitat del buit més ample, amb una carretera nova del tipus del seu veí
+Spread the new arms evenly	Reparteix els braços nous per igual
+The arms with a new road spread evenly over the room the roads on the map leave	Els braços amb una carretera nova es reparteixen per igual en l'espai que deixen les carreteres del mapa
+3. The whole junction	3. Tot l'encreuament
+How wide the zebra crossings are along the road	Amplada dels passos de vianants al llarg de la carretera
+All on	Tots
+A zebra crossing on every arm	Un pas de vianants a cada braç
+All off	Cap
+No zebra crossings	Sense passos de vianants
+Every corner	Totes les cantonades
+Set the kerb's radius of every corner at once	Ajusta alhora el radi de la vorada de totes les cantonades
+Take back the last change made in the creator	Desfés l'últim canvi fet al creador
+Do again what was taken back	Refés el que s'ha desfet
+4. Build	4. Construeix
+Apply the changes	Aplica els canvis
+Build the junction	Construeix l'encreuament
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Posa l'encreuament al mapa com un sol objecte amb els seus carrils i voreres: les carreteres del mapa es retallen o es perllonguen fins als seus braços, els braços sense carretera reben una carretera de 20 m per continuar, el terreny s'hi ajusta. Un sol pas: Ctrl+Z el desfà
+Put right what is marked red first (every arm needs a road type)	Primer corregeix el que està marcat en vermell (cada braç necessita un tipus de carretera)
+Discard	Descarta
+Forget this junction without building it (the map stays as it is)	Oblida aquest encreuament sense construir-lo (el mapa es queda com està)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	A la vista: les línies grogues són els carrils del trànsit, les blaves les voreres, els punts els extrems dels braços.
+This arm goes; a road of the map it joined stays as it is	Aquest braç es treu; la carretera del mapa a què estava unit es queda com està
+The way the arm leaves the junction, in degrees clockwise from north	Direcció en què el braç surt de l'encreuament, en graus en sentit horari des del nord
+Turning an arm joined to a road bends the road's end onto it with a short piece	Girar un braç unit a una carretera doblega l'extrem de la carretera cap a ell amb un tram curt
+Drag or type the direction	Arrossega o escriu la direcció
+Turn it 15° anticlockwise	Gira 15° en sentit antihorari
+Turn it 15° clockwise	Gira 15° en sentit horari
+Corner to arm	Cantonada cap al braç
+The kerb's radius round the corner between this arm and the next one clockwise	Radi de la vorada a la cantonada entre aquest braç i el següent en sentit horari
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Més gran: un gir més ample i suau i braços més llargs; 0: una cantonada viva
+From the junction's centre to the arm's end, where its road joins	Del centre de l'encreuament a l'extrem del braç, on s'uneix la seva carretera
+Shortest	Mínima
+As short as its corners, crossing and stop line allow	Tan curt com ho permeten les seves cantonades, el pas de vianants i la línia de detenció
+It is never shorter than its corners and markings need	Mai no és més curt del que necessiten les seves cantonades i marques
+Markings	Marques viàries
+Zebra crossing	Pas de vianants
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Un pas de vianants sobre aquest braç, amb una vorera que uneix les voreres de les cantonades
+A stop line across the lanes coming in	Una línia de detenció a través dels carrils d'entrada
+footways	voreres
+kerb	vorada
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Unit a la carretera del mapa: els seus carrils i amplades són els d'aquesta carretera, perquè coincideixin. Per a un altre tipus de carretera: construeix l'encreuament i després canvia el tipus de la carretera.
+Road type (sets the lanes, widths and footways)	Tipus de carretera (defineix els carrils, les amplades i les voreres)
+Lanes in	Carrils d'entrada
+Search road types	Cerca tipus de carretera
+Words of the road type's name or folder	Paraules del nom o la carpeta del tipus de carretera
+No road type loaded so far fits: wait a moment, search, or make one	Cap tipus de carretera carregat fins ara no encaixa: espera un moment, cerca o crea'n un
+Make a road type…	Crea un tipus de carretera…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Obre la finestra de tipus de carretera, on es fa una carretera amb qualsevol nombre de carrils i amplades; després apareix en aquesta llista
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Construït: un sol pas, Ctrl+Z el desfà. Canvia'l aquí i torna a aplicar, o tanca aquesta finestra.
+Complex junction built	Encreuament complex construït
+No road ends there: a new crossing of four arms to begin with	Aquí no acaba cap carretera: per començar, un encreuament nou de quatre braços
+A road runs past there: it is cut in two, two arms. Add the others	Aquí hi passa una carretera: es talla en dos, dos braços. Afegeix els altres
+road ends found: each is an arm	extrems de carretera trobats: cadascun és un braç
+Show only road types with so many lanes	Mostra només tipus de carretera amb aquest nombre de carrils
+Change in the junction creator…	Canvia al creador d'encreuaments…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Obre aquest encreuament al creador d'encreuaments complexos: els seus braços, cantonades, passos de vianants i tipus de carretera
+Make it a complex junction…	Converteix-lo en encreuament complex…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Obre el creador d'encreuaments complexos sobre les carreteres d'aquest encreuament automàtic: cantonades, passos de vianants i marques a mida
+A slip lane needs a round corner: give the corner a radius	Un ramal de gir necessita una cantonada arrodonida: doneu un radi a la cantonada
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	La cantonada del ramal de gir és massa petita per a la seva illa: augmenteu el radi de la cantonada o estreneu el ramal
+A way through crosses an island: bend it round, or move the island	Un recorregut travessa una illa: corbeu-lo per rodejar-la o moveu l'illa
+a lane has no lane of the road to come from or go on in	un carril no té cap carril de la carretera d'on venir o on continuar
+A junction keeps two arms at least	Un creuament conserva almenys dues entrades
+An arm keeps one lane at least	Una entrada conserva almenys un carril
+An island keeps three corners at least: delete the island instead	Una illa conserva almenys tres cantonades: elimineu l'illa sencera
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Les entrades unides a carreteres del mapa no es poden emmirallar: emmiralleu-lo abans de posar-lo al mapa
+Crossroads	Creuament en creu
+Four arms at right angles	Quatre entrades en angle recte
+T junction	Creuament en T
+A road ending at another that runs on	Una carretera que acaba en una altra que continua
+Y junction	Creuament en Y
+Three arms, two of them at a sharp angle	Tres entrades, dues d'elles en angle agut
+Five arms	Cinc entrades
+Five arms at uneven angles	Cinc entrades en angles desiguals
+Crossroads with turn lanes	Creuament amb carrils de gir
+Every arm widens to a lane of its own for turning across, with a splitter island	Cada entrada s'eixampla en un carril propi per girar creuant el trànsit, amb illa separadora
+Crossroads with slip lanes	Creuament amb ramals de gir
+Every corner has a slip lane cut off by an island, with a crossing over it	Cada cantonada té un ramal de gir separat per una illa, amb un pas de vianants a sobre
+not on the map yet	encara no és al mapa
+Junction editor	Editor de creuaments
+Click where the roads meet: their ends become the junction's arms	Feu clic on es troben les carreteres: els seus extrems passen a ser les entrades del creuament
+Click where the junction goes: its arms join the roads they reach there	Feu clic on anirà el creuament: les seves entrades s'uneixen a les carreteres que hi arriben
+Back to the editor (Esc)	Torna a l'editor (Esc)
+arms joined to roads there; the others get a new road	entrades unides a carreteres; les altres reben una carretera nova
+A new junction: put it on the map again to join it to the roads there	Un creuament nou: poseu-lo de nou al mapa per unir-lo a les carreteres d'allà
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Torna a començar des d'una plantilla, amb el tipus de carretera de l'entrada triada (Ctrl+Z ho desfà)
+From the map…	Des del mapa…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Feu clic al mapa on es troben carreteres: els seus extrems passen a ser les entrades, una carretera que passa es talla en dues, un creuament d'allà se substitueix (un fet aquí s'obre per editar-lo)
+Move on the map…	Mou al mapa…
+Put on the map…	Posa al mapa…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Feu clic al mapa on anirà el creuament: cada entrada s'uneix a la carretera de la qual arriba a l'extrem lliure (prenent-ne la direcció i el tipus), les altres reben una carretera nova. No es construeix res fins que ho construïu
+Apply on the map	Aplica al mapa
+Build on the map	Construeix al mapa
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Posa el creuament al mapa com un sol objecte amb els seus carrils i voreres: les carreteres del mapa es retallen o es prolonguen fins a les entrades, les entrades sense carretera reben una carretera de 20 m, el terreny s'ajusta. Un sol pas: Ctrl+Z al mapa el desfà
+Put it on the map first	Primer poseu-lo al mapa
+Put right what the line at the bottom marks red first (every arm needs a road type)	Primer corregiu el que la línia de baix marca en vermell (cada entrada necessita un tipus de carretera)
+Undo in the editor (Ctrl+Z)	Desfés a l'editor (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Refés a l'editor (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Tria i arrossega (V): els tiradors canvien la forma, les illes i els passos es mouen
+Draw a raised island with a kerb, corner by corner (I)	Dibuixa una illa elevada amb vorada, cantonada per cantonada (I)
+Draw a painted island: hatching on the road (H)	Dibuixa una illa pintada: ratllat sobre la carretera (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Dibuixa un pas de vianants on sigui, de vorera o illa a vorera o illa (C)
+Draw a way through from a lane coming in to a lane going out (L)	Traça un recorregut d'un carril d'entrada a un de sortida (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Elimina el que s'ha triat (Del): un recorregut es treu, una cantonada torna a ser rodona
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Duplica el que s'ha triat (Ctrl+D): illes, passos, carrils, entrades
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Emmiralla (M): les illes i passos triats respecte al seu centre; si no n'hi ha cap de triat, tot el creuament d'est a oest
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	El plànol i el creuament en 3D un al costat de l'altre
+Only the plan	Només el plànol
+Only the junction in 3D	Només el creuament en 3D
+Show the traffic's ways through	Mostra els recorreguts del trànsit
+Show the footways' paths	Mostra els recorreguts de vianants
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Ajust: punts al quart de metre, direccions a graus sencers (Alt en arrossegar: al revés)
+Back to a window	Torna a la finestra
+Fill the screen	Pantalla completa
+put it on the map to build it	poseu-lo al mapa per construir-lo
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Construït: un pas al mapa, Ctrl+Z allà el desfà. Canvieu-lo aquí i apliqueu de nou, o tanqueu aquesta finestra.
+No road ends there: every arm gets a new road	Allà no acaba cap carretera: cada entrada rep una carretera nova
+Picked	Triat
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	objectes triats: Del els elimina, Ctrl+D els duplica, M els emmiralla
+The junction	El creuament
+lanes	carrils
+ · road	 · carretera
+A new arm halfway round the widest gap, of its neighbour's road type	Una entrada nova enmig de l'espai més ample, amb el tipus de carretera del veí
+Spread evenly	Reparteix per igual
+The arms not joined to roads on the map spread evenly over the room the others leave	Les entrades no unides a carreteres del mapa es reparteixen per igual en l'espai que deixen les altres
+Turn it	Gira
+Turn the arms not joined to roads on the map round the centre	Gira al voltant del centre les entrades no unides a carreteres del mapa
+Set the kerb's radius of every round corner at once	Fixa d'un cop el radi de la vorada de totes les cantonades arrodonides
+How wide the zebra crossings are along the road (each arm may have its own)	Amplada dels passos de vianants al llarg de la carretera (cada entrada pot tenir la seva)
+No zebra crossings over the arms	Sense passos de vianants a les entrades
+Keeps left	Circula per l'esquerra
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Per quin costat circula el trànsit: el carril de la vorada gira cap a la vorada. Un creuament al mapa pren el costat del mapa
+All ways through as the arrows give	Tots els recorreguts com donen les fletxes
+Forget the ways taken away, added and bent by hand	Oblida els recorreguts trets, afegits i corbats a mà
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Una altra entrada com aquesta, enmig de l'espai més ample al costat (Ctrl+D)
+Way out	Direcció
+Drag or type; or drag the arm's end in the plan	Arrossegueu o escriviu; o arrossegueu l'extrem de l'entrada al plànol
+Off the centre	Desplaçament
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	La línia central de l'entrada queda tan a la dreta del centre (mirant cap enfora): carreteres que no es troben en un punt
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Del centre a l'extrem de l'entrada, on s'uneix la carretera. Mai és més curt del que necessiten les seves cantonades, marques i carrils
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Un pas de vianants sobre aquesta entrada, que uneix les voreres dels dos costats (arrossegueu-lo al llarg de l'entrada al plànol)
+A stop line across the lanes coming in; the ways through begin at it	Una línia de detenció a través dels carrils d'entrada; els recorreguts comencen allà
+The road	La carretera
+Lanes at the stop line	Carrils a la línia de detenció
+Pick this lane to set it	Tria aquest carril per ajustar-lo
+Turn lane across	Carril de gir creuat
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Un carril d'entrada més, pel centre, per girar creuant el trànsit; la carretera s'eixampla fins a ell al tram de transició
+Turn lane by the kerb	Carril de gir a la vorada
+A lane more coming in, by the kerb, for turning toward it	Un carril d'entrada més, vora la vorada, per girar cap a ella
+Lanes as the road's	Carrils com els de la carretera
+Forget the lanes laid out here: the road's own run straight through	Oblida els carrils disposats aquí: els propis de la carretera segueixen drets
+Held for	Es mantenen
+As given	Segons el que s'ha donat
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Fins on mantenen els carrils la disposició de la línia de detenció després d'ella (longitud d'un carril de gir)
+Over how long the roadway turns from the stop line's lanes into the road's	En quina longitud la calçada passa dels carrils de la línia de detenció als de la carretera
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Unit a la carretera del mapa: el seu tipus és el d'aquella carretera, perquè quadrin. Un altre tipus de carretera: construïu el creuament i després canvieu el tipus de la carretera.
+Road type	Tipus de carretera
+Goes	Va
+In	Entra
+Traffic on it comes into the junction	El trànsit per ell entra al creuament
+Traffic on it leaves the junction	El trànsit per ell surt del creuament
+Across	Transversal
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	El seu centre, a la dreta de la línia central de l'entrada mirant cap enfora (o arrossegueu-lo al plànol)
+How wide it is (or drag its edge's handle in the plan)	Quant d'ample és (o arrossegueu el tirador de la seva vora al plànol)
+Arrows: the ways traffic may go from it	Fletxes: cap a on es pot anar des d'ell
+Back the way it came (a U-turn)	Tornar per on ha vingut (canvi de sentit)
+Turn left	Gira a l'esquerra
+Turn right	Gira a la dreta
+As it lies	Segons la posició
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Segons la seva posició: vora la vorada gira a l'esquerra, pel centre a la dreta, entremig segueix recte
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Segons la seva posició: vora la vorada gira a la dreta, pel centre a l'esquerra, entremig segueix recte
+Lane on its left	Carril a l'esquerra
+A lane like it on its left (looking out along the arm); the lanes further left move over	Un carril igual a la seva esquerra (mirant cap enfora al llarg de l'entrada); els carrils més a l'esquerra es desplacen
+Lane on its right	Carril a la dreta
+A lane like it on its right (looking out along the arm); the lanes further right move over	Un carril igual a la seva dreta (mirant cap enfora al llarg de l'entrada); els carrils més a la dreta es desplacen
+This lane goes; the roadway narrows to the others	Aquest carril es treu; la calçada s'estreny als altres
+The arm's settings	Ajustos de l'entrada
+Pick the arm this lane belongs to	Tria l'entrada d'aquest carril
+Corner between arms	Cantonada entre entrades
+Round	Rodona
+An arc of one radius (drag its diamond in the plan)	Un arc d'un sol radi (arrossegueu el seu rombe al plànol)
+Free	Lliure
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Una corba dibuixada lliurement: al plànol, arrossegueu els punts on surt de cada vorada i els seus dos tiradors
+Leaves this arm at	Surt d'aquesta entrada a
+How far out from the centre the kerb leaves this arm's line	A quina distància del centre la vorada surt de la línia d'aquesta entrada
+Meets the next at	Arriba a la següent a
+How far out from the centre the kerb meets the next arm's line	A quina distància del centre la vorada arriba a la línia de l'entrada següent
+Pull	Tensió
+How far the curve runs on along this arm's kerb before it bends	Fins on segueix la corba per la vorada d'aquesta entrada abans de corbar-se
+How far it comes in along the next arm's kerb	Fins on entra per la vorada de l'entrada següent
+Slip lane	Ramal de gir
+With an island	Amb illa
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	El trànsit que gira té un carril propi al voltant de la cantonada, separat del creuament per una illa, amb un pas de vianants a sobre
+How wide the slip lane is	Amplada del ramal de gir
+The roads'	La de les carreteres
+How wide the footway round this corner is; 0: none	Amplada de la vorera al voltant d'aquesta cantonada; 0: cap
+crossing and stop line	pas i línia de detenció
+A zebra crossing over this arm	Un pas de vianants sobre aquesta entrada
+At	A
+By the corners	A les cantonades
+Its near edge this far out from the centre (or drag it in the plan)	La seva vora propera a aquesta distància del centre (o arrossegueu-la al plànol)
+The junction's	La del creuament
+How wide it is along the road	Quant d'ample és al llarg de la carretera
+After the crossing	Després del pas
+This far out from the centre (or drag it in the plan); the ways through begin at it	A aquesta distància del centre (o arrossegueu-la al plànol); els recorreguts comencen allà
+Island	Illa
+Raised	Elevada
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Elevada, amb vorada al voltant, pavimentada com les voreres; els vianants la poden creuar
+Only painted on the road: an outline and hatching	Només pintada a la carretera: un contorn i un ratllat
+Rounded	Arrodoniment
+Its corners rounded this much	Les seves cantonades s'arrodoneixen tant
+Corner	Cantonada
+East of the centre	A l'est del centre
+North of the centre	Al nord del centre
+corners	cantonades
+drag them in the plan; Del removes the picked ones	arrossegueu-les al plànol; Del treu les triades
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Els seus extrems s'uneixen a la vorera o illa sobre la qual són (a menys de 3 m): arrossegueu-los al plànol.
+Way through	Recorregut
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Aquest recorregut està tret. Torneu a traçar-lo amb l'eina «Recorregut».
+Given by the lane's arrows	Segons les fletxes del carril
+Added by hand	Afegit a mà
+Runs round the slip lane, along its kerb	Rodeja el ramal de gir, al llarg de la seva vorada
+How far it runs on straight from the stop line before it turns	Fins on va recte des de la línia de detenció abans de girar
+How far it comes in straight to the lane out	Fins on arriba recte al carril de sortida
+As drawn by itself	Com es va traçar sol
+Forget the bend: the smooth turn again	Oblida la corba: de nou el gir suau
+Drag its two handles in the plan to bend it (round an island, say)	Arrossegueu els seus dos tiradors al plànol per corbar-lo (per exemple, al voltant d'una illa)
+Take it away	Treu
+No traffic goes this way (Del)	Cap trànsit va per aquí (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Feu clic a les cantonades de l'illa; clic a la primera, doble clic o Enter la tanquen. Backspace: treu l'última cantonada, Esc: atura
+Drag from one footway or island across the road to the other: a zebra crossing	Arrossegueu d'una vorera o illa a l'altra a través de la carretera: un pas de vianants
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Arrossegueu d'un carril d'entrada (a la seva línia de detenció) a un de sortida: un recorregut nou
+road	carretera
+back	retorn
+way out	direcció
+length	longitud
+off the centre	desplaçament
+lanes hold for	carrils es mantenen
+taper	transició
+across	transversal
+radius	radi
+pull	tensió
+crossing at	pas a
+stop line at	línia de detenció a
+moved by	desplaçat
+Show the whole junction (F)	Mostra tot el creuament (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrossega (o amb el botó dret): gira la vista, botó central: desplaça, roda: zoom

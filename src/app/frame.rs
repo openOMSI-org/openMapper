@@ -345,7 +345,7 @@ impl App {
                 self.traffic.window(&ctx, &mut self.ed, self.roots.as_ref());
                 self.pbr.window(&ctx, self.roots.as_ref(), &mut actions);
                 self.road_types.window(&ctx, &mut self.ed, &self.lib, self.roots.as_ref(), &mut actions);
-                self.cj.window(&ctx, &mut self.ed, &self.lib, self.roots.as_ref().map(|r| &r.content), self.assets.as_mut(), &mut actions);
+                self.cj.window(&ctx, &mut self.ed, &self.lib, self.roots.as_ref(), self.assets.as_mut(), self.cam.target.truncate(), &mut actions);
                 self.crossing.window(&ctx, &mut self.ed, &self.lib, self.roots.as_ref(), self.assets.as_mut(), &mut actions);
                 self.sync_crossing_nearby();
                 let folder = self.map_folder();
@@ -519,6 +519,7 @@ impl App {
                 let t_x = Instant::now();
                 let mut extras = self.ed.extras(&self.cam, assets);
                 self.tt.overlay(&self.ed, &self.cam, &mut extras);
+                self.cj.overlay(&self.cam, &mut extras);
                 g.renderer.profile.add("extras", crate::render::profile::ms(t_x));
                 let t_geo = Instant::now();
                 self.geo.feed(&mut g.renderer.imagery, &g.gpu, &self.ed, super::camera_on_map(&self.cam));

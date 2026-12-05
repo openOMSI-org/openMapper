@@ -588,10 +588,6 @@ pub struct Editor {
     /// (`crate::fork`), until it is switched off; and how.
     pub fork_tool: bool,
     pub fork: crate::fork::Params,
-    /// The custom junctions saved (read when first needed) and whether automatic junctions
-    /// use those that fit.
-    pub custom_layouts: Option<Vec<crate::cjunction::Layout>>,
-    pub use_custom: bool,
     /// The bay's stop: how long the stretch a bus stands in is (m).
     pub pocket_len: f64,
     /// The tapers into and out of a bay along the road (m), and whether the two are alike.
@@ -896,8 +892,6 @@ impl Default for Editor {
             bus_pocket: false,
             fork_tool: false,
             fork: Default::default(),
-            custom_layouts: None,
-            use_custom: true,
             pocket_len: 20.0,
             pocket_alike: true,
             pocket_in_m: 15.0,

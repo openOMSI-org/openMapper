@@ -4159,3 +4159,279 @@ How long a stretch of the road the view shows (only the view)	Jak dlouhý úsek 
 Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Ohnout úsek na tento poloměr, aby byl příčný řez vidět v oblouku: kladný doprava, 0 rovně (jen pohled)
 Front	Zepředu
 Look along the road from its start	Dívat se podél silnice od jejího začátku
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Dvě sousední ramena jsou téměř rovnoběžná: jejich obrubníky jsou spojeny rovně
+A junction needs at least two arms	Křižovatka potřebuje alespoň dvě ramena
+Two arms are too close together: spread them out	Dvě ramena jsou příliš blízko: oddalte je od sebe
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Obrys vozovky protíná sám sebe: zmenšete rohy nebo prodlužte ramena
+A road is too short to reach its arm: make the arm longer or the corner smaller	Silnice je příliš krátká, aby dosáhla ke svému rameni: prodlužte rameno nebo zmenšete roh
+the junction's shape does not close	tvar křižovatky se neuzavírá
+Open a map first	Nejprve otevřete mapu
+Every arm needs a road type	Každé rameno potřebuje typ silnice
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Křižovatka na míru tam, kde se silnice potkávají: ramena, zaoblené rohy, přechody pro chodce a zastavovací čáry, všechny pruhy propojené
+1. Where	1. Kde
+Click the place in the view… (Esc: stop)	Klikněte na místo v pohledu… (Esc: zrušit)
+Pick another place	Vybrat jiné místo
+Click the place on the map	Kliknout na místo na mapě
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Klikněte tam, kde se silnice potkávají. Blízké konce silnic se stanou rameny křižovatky, silnice vedoucí kolem se rozdělí na dvě a křižovatka openMapper na tom místě bude převzata (vytvořená zde se otevře k úpravě)
+At the middle of the view	Uprostřed pohledu
+Start at the point the view looks at, from the roads there	Začít v bodě, na který se pohled dívá, od silnic tam
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Vyberte místo pro křižovatku. Její silnice se tam najdou; pak nastavte každé rameno a postavte ji.
+joined to roads on the map	napojeno na silnice na mapě
+with a new road	s novou silnicí
+Takes the place of the junction that is there now	Nahradí křižovatku, která tam teď je
+2. Arms	2. Ramena
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Každá silnice vycházející z křižovatky. Vyberte jednu a nastavte ji; v pohledu je označena oranžově
+no road type	bez typu silnice
+· road on the map	· silnice na mapě
+· new road	· nová silnice
+Pick this arm to set it	Vybrat toto rameno k nastavení
+Add an arm	Přidat rameno
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Nové rameno uprostřed nejširší mezery, s novou silnicí typu souseda
+Spread the new arms evenly	Rozmístit nová ramena rovnoměrně
+The arms with a new road spread evenly over the room the roads on the map leave	Ramena s novou silnicí se rovnoměrně rozmístí v prostoru, který nechávají silnice na mapě
+3. The whole junction	3. Celá křižovatka
+How wide the zebra crossings are along the road	Jak široké jsou přechody pro chodce podél silnice
+All on	Všechny
+A zebra crossing on every arm	Přechod pro chodce na každém rameni
+All off	Žádné
+No zebra crossings	Bez přechodů pro chodce
+Every corner	Všechny rohy
+Set the kerb's radius of every corner at once	Nastavit poloměr obrubníku všech rohů najednou
+Take back the last change made in the creator	Vrátit poslední změnu v editoru křižovatek
+Do again what was taken back	Znovu provést vrácené
+4. Build	4. Postavit
+Apply the changes	Použít změny
+Build the junction	Postavit křižovatku
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Umístí křižovatku na mapu jako jeden objekt s pruhy a chodníky: silnice na mapě se zkrátí nebo prodlouží k jejím ramenům, ramena bez silnice dostanou 20 m silnice, terén se přizpůsobí. Jeden krok: Ctrl+Z ho vrátí
+Put right what is marked red first (every arm needs a road type)	Nejprve opravte, co je označeno červeně (každé rameno potřebuje typ silnice)
+Discard	Zahodit
+Forget this junction without building it (the map stays as it is)	Zahodit tuto křižovatku bez postavení (mapa zůstane, jak je)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	V pohledu: žluté čáry jsou jízdní pruhy, modré chodníky, tečky konce ramen.
+This arm goes; a road of the map it joined stays as it is	Toto rameno zmizí; silnice na mapě, na kterou bylo napojeno, zůstane, jak je
+The way the arm leaves the junction, in degrees clockwise from north	Směr, kterým rameno opouští křižovatku, ve stupních po směru hodinových ručiček od severu
+Turning an arm joined to a road bends the road's end onto it with a short piece	Otočení ramene napojeného na silnici k němu ohne konec silnice krátkým úsekem
+Drag or type the direction	Přetáhněte nebo zadejte směr
+Turn it 15° anticlockwise	Otočit o 15° proti směru hodinových ručiček
+Turn it 15° clockwise	Otočit o 15° po směru hodinových ručiček
+Corner to arm	Roh k rameni
+The kerb's radius round the corner between this arm and the next one clockwise	Poloměr obrubníku v rohu mezi tímto ramenem a dalším po směru hodinových ručiček
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Větší: širší, plynulejší zatáčka a delší ramena; 0: ostrý roh
+From the junction's centre to the arm's end, where its road joins	Od středu křižovatky ke konci ramene, kde se napojuje jeho silnice
+Shortest	Nejkratší
+As short as its corners, crossing and stop line allow	Tak krátké, jak dovolí rohy, přechod a zastavovací čára
+It is never shorter than its corners and markings need	Nikdy kratší, než potřebují rohy a značení
+Markings	Značení
+Zebra crossing	Přechod pro chodce
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Přechod pro chodce přes toto rameno, s chodníkem, který spojuje chodníky rohů
+A stop line across the lanes coming in	Zastavovací čára napříč přijíždějícími pruhy
+footways	chodníky
+kerb	obrubník
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Napojeno na silnici na mapě: pruhy a šířky jsou z té silnice, aby navazovaly. Jiný typ silnice: postavte křižovatku, pak změňte typ silnice.
+Road type (sets the lanes, widths and footways)	Typ silnice (určuje pruhy, šířky a chodníky)
+Lanes in	Pruhy: vjezd
+Search road types	Hledat typy silnic
+Words of the road type's name or folder	Slova z názvu nebo složky typu silnice
+No road type loaded so far fits: wait a moment, search, or make one	Zatím žádný načtený typ silnice nevyhovuje: chvíli počkejte, vyhledejte nebo vytvořte vlastní
+Make a road type…	Vytvořit typ silnice…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Otevře okno typů silnic, kde se vytvoří silnice s libovolnými pruhy a šířkami; pak se objeví v tomto seznamu
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Postaveno: jeden krok, Ctrl+Z ho vrátí. Změňte zde a použijte znovu, nebo zavřete toto okno.
+Complex junction built	Složitá křižovatka postavena
+No road ends there: a new crossing of four arms to begin with	Žádné konce silnic tam nejsou: pro začátek nová křižovatka se čtyřmi rameny
+A road runs past there: it is cut in two, two arms. Add the others	Vede tam silnice: rozdělí se na dvě, to jsou dvě ramena. Přidejte ostatní
+road ends found: each is an arm	nalezených konců silnic: každý je ramenem
+Show only road types with so many lanes	Zobrazit jen typy silnic s tolika pruhy
+Change in the junction creator…	Změnit v editoru křižovatek…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Otevře tuto křižovatku v editoru složitých křižovatek: ramena, rohy, přechody a typy silnic
+Make it a complex junction…	Udělat z ní složitou křižovatku…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Otevře editor složitých křižovatek na silnicích této automatické křižovatky: vlastní rohy, přechody a značení
+A slip lane needs a round corner: give the corner a radius	Oddělená odbočka potřebuje zaoblený roh: zadejte rohu poloměr
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	Roh oddělené odbočky je pro její ostrůvek příliš malý: zvětšete poloměr rohu nebo odbočku zúžte
+A way through crosses an island: bend it round, or move the island	Průjezd vede přes ostrůvek: ohněte ho okolo nebo ostrůvek posuňte
+a lane has no lane of the road to come from or go on in	pruh nemá pruh silnice, ze kterého by přijížděl nebo na který by navazoval
+A junction keeps two arms at least	Křižovatce zůstanou alespoň dvě ramena
+An arm keeps one lane at least	Rameni zůstane alespoň jeden pruh
+An island keeps three corners at least: delete the island instead	Ostrůvku zůstanou alespoň tři rohy: smažte raději celý ostrůvek
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Ramena napojená na silnice mapy nelze zrcadlit: zrcadlete je dřív, než křižovatku umístíte na mapu
+Crossroads	Čtyřramenná křižovatka
+Four arms at right angles	Čtyři ramena v pravých úhlech
+T junction	Křižovatka tvaru T
+A road ending at another that runs on	Silnice končící u jiné, která pokračuje dál
+Y junction	Křižovatka tvaru Y
+Three arms, two of them at a sharp angle	Tři ramena, dvě z nich v ostrém úhlu
+Five arms	Pět ramen
+Five arms at uneven angles	Pět ramen v nestejných úhlech
+Crossroads with turn lanes	Křižovatka s odbočovacími pruhy
+Every arm widens to a lane of its own for turning across, with a splitter island	Každé rameno se rozšiřuje na samostatný pruh pro odbočení přes protijedoucí provoz, s dělicím ostrůvkem
+Crossroads with slip lanes	Křižovatka s odděleným odbočením
+Every corner has a slip lane cut off by an island, with a crossing over it	Každý roh má odbočku oddělenou ostrůvkem, s přechodem pro chodce přes ni
+not on the map yet	ještě není na mapě
+Junction editor	Editor křižovatek
+Click where the roads meet: their ends become the junction's arms	Klikněte tam, kde se silnice stýkají: jejich konce se stanou rameny křižovatky
+Click where the junction goes: its arms join the roads they reach there	Klikněte tam, kde má křižovatka být: její ramena se napojí na silnice, kterých tam dosáhnou
+Back to the editor (Esc)	Zpět do editoru (Esc)
+arms joined to roads there; the others get a new road	ramen napojeno na tamní silnice; ostatní dostanou novou silnici
+A new junction: put it on the map again to join it to the roads there	Nová křižovatka: umístěte ji na mapu znovu, aby se napojila na tamní silnice
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Začít znovu ze šablony, s typem silnice vybraného ramena (Ctrl+Z vrátí zpět)
+From the map…	Z mapy…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Klikněte na mapě tam, kde se silnice stýkají: jejich konce se stanou rameny, silnice vedoucí okolo se rozdělí na dvě, tamní křižovatka se převezme (zde vytvořená se otevře k úpravě)
+Move on the map…	Přesunout na mapě…
+Put on the map…	Umístit na mapu…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Klikněte na mapě tam, kde má křižovatka být: každé rameno se napojí na silnici, jejíhož volného konce tam dosáhne (převezme její směr a typ), ostatní dostanou novou silnici. Nic se nestaví, dokud nezačnete stavět
+Apply on the map	Použít na mapě
+Build on the map	Postavit na mapě
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Umístí křižovatku na mapu jako jeden objekt s pruhy a chodníky: silnice mapy se zkrátí nebo prodlouží k ramenům, ramena bez silnice dostanou silnici dlouhou 20 m, terén se přizpůsobí. Jeden krok: Ctrl+Z na mapě ho vrátí zpět
+Put it on the map first	Nejprve ji umístěte na mapu
+Put right what the line at the bottom marks red first (every arm needs a road type)	Nejprve opravte to, co je dole označeno červeně (každé rameno potřebuje typ silnice)
+Undo in the editor (Ctrl+Z)	Zpět v editoru (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Znovu v editoru (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Výběr a přetahování (V): úchyty mění tvar, ostrůvky a přechody se posouvají
+Draw a raised island with a kerb, corner by corner (I)	Nakreslit zvýšený ostrůvek s obrubníkem, roh po rohu (I)
+Draw a painted island: hatching on the road (H)	Nakreslit natřený ostrůvek: šrafování na silnici (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Nakreslit přechod pro chodce kdekoli, od chodníku nebo ostrůvku k chodníku nebo ostrůvku (C)
+Draw a way through from a lane coming in to a lane going out (L)	Vést průjezd od vjezdového pruhu k výjezdovému pruhu (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Smazat vybrané (Del): průjezd se odebere, roh se vrátí na zaoblený
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Duplikovat vybrané (Ctrl+D): ostrůvky, přechody, pruhy, ramena
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Zrcadlit (M): vybrané ostrůvky a přechody podle jejich středu; není-li z nich nic vybráno, celá křižovatka z východu na západ
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	Plán a křižovatka ve 3D vedle sebe
+Only the plan	Jen plán
+Only the junction in 3D	Jen křižovatka ve 3D
+Show the traffic's ways through	Zobrazit průjezdy provozu
+Show the footways' paths	Zobrazit trasy chodníků
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Přichytávání: body na čtvrt metru, směry na celé stupně (Alt při přetahování: naopak)
+Back to a window	Zpět do okna
+Fill the screen	Na celou obrazovku
+put it on the map to build it	umístěte ji na mapu, abyste ji postavili
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Postaveno: jeden krok na mapě, Ctrl+Z tam ho vrátí zpět. Upravte zde a použijte znovu, nebo okno zavřete.
+No road ends there: every arm gets a new road	Nekončí tam žádná silnice: každé rameno dostane novou silnici
+Picked	Vybráno
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	objektů vybráno: Del je smaže, Ctrl+D duplikuje, M zrcadlí
+The junction	Křižovatka
+lanes	pruhů
+ · road	 · silnice
+A new arm halfway round the widest gap, of its neighbour's road type	Nové rameno uprostřed nejširší mezery, s typem silnice souseda
+Spread evenly	Rozmístit rovnoměrně
+The arms not joined to roads on the map spread evenly over the room the others leave	Ramena nenapojená na silnice mapy se rovnoměrně rozmístí po místě, které ostatní nechají
+Turn it	Otočit
+Turn the arms not joined to roads on the map round the centre	Otočit ramena nenapojená na silnice mapy kolem středu
+Set the kerb's radius of every round corner at once	Nastavit poloměr obrubníku všech zaoblených rohů najednou
+How wide the zebra crossings are along the road (each arm may have its own)	Jak široké jsou přechody pro chodce podél silnice (každé rameno může mít vlastní)
+No zebra crossings over the arms	Bez přechodů pro chodce přes ramena
+Keeps left	Levostranný provoz
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Na které straně se jezdí: pruh u obrubníku odbočuje k obrubníku. Křižovatka na mapě přebírá nastavení mapy
+All ways through as the arrows give	Všechny průjezdy podle šipek
+Forget the ways taken away, added and bent by hand	Zapomenout ručně odebrané, přidané a ohnuté průjezdy
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Další takové rameno, uprostřed širší mezery vedle něj (Ctrl+D)
+Way out	Směr
+Drag or type; or drag the arm's end in the plan	Přetáhněte nebo zadejte; nebo táhněte konec ramene v plánu
+Off the centre	Posun
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	Střední čára ramene o tolik vpravo od středu (při pohledu ven): pro silnice, které se nesbíhají v jednom bodě
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Od středu ke konci ramene, kde se napojuje silnice. Nikdy kratší, než potřebují jeho rohy, značení a pruhy
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Přechod pro chodce přes toto rameno, spojující chodníky po obou stranách (táhněte ho podél ramene v plánu)
+A stop line across the lanes coming in; the ways through begin at it	Zastavovací čára napříč vjezdovými pruhy; průjezdy začínají u ní
+The road	Silnice
+Lanes at the stop line	Pruhy u zastavovací čáry
+Pick this lane to set it	Vyberte tento pruh pro nastavení
+Turn lane across	Odbočovací pruh přes protisměr
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Další vjezdový pruh u středu pro odbočení přes protijedoucí provoz; silnice se k němu rozšiřuje na úseku přechodu
+Turn lane by the kerb	Odbočovací pruh u obrubníku
+A lane more coming in, by the kerb, for turning toward it	Další vjezdový pruh u obrubníku pro odbočení k němu
+Lanes as the road's	Pruhy jako u silnice
+Forget the lanes laid out here: the road's own run straight through	Zapomenout zde nastavené pruhy: pruhy samotné silnice vedou rovně
+Held for	Drží se
+As given	Podle zadání
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Jak daleko za zastavovací čárou si pruhy ponechají její uspořádání (délka odbočovacího pruhu)
+Over how long the roadway turns from the stop line's lanes into the road's	Na jak dlouhém úseku vozovka přechází z pruhů u zastavovací čáry na pruhy silnice
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Napojeno na silnici na mapě: jeho typ je typ té silnice, aby na sebe navazovaly. Jiný typ silnice: postavte křižovatku a pak změňte typ silnice.
+Road type	Typ silnice
+Goes	Směr jízdy
+In	Vjezd
+Traffic on it comes into the junction	Provoz na něm vjíždí do křižovatky
+Traffic on it leaves the junction	Provoz na něm vyjíždí z křižovatky
+Across	Příčně
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Jeho střed, vpravo od střední čáry ramene při pohledu ven (nebo ho táhněte v plánu)
+How wide it is (or drag its edge's handle in the plan)	Jak je široký (nebo táhněte úchyt jeho okraje v plánu)
+Arrows: the ways traffic may go from it	Šipky: kam se z něj smí jet
+Back the way it came (a U-turn)	Zpět, odkud přijel (otočení)
+Turn left	Vlevo
+Turn right	Vpravo
+As it lies	Podle polohy
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Podle polohy: u obrubníku odbočuje vlevo, u středu vpravo, mezi nimi rovně
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Podle polohy: u obrubníku odbočuje vpravo, u středu vlevo, mezi nimi rovně
+Lane on its left	Pruh vlevo
+A lane like it on its left (looking out along the arm); the lanes further left move over	Stejný pruh vlevo od něj (při pohledu ven podél ramene); pruhy více vlevo se posunou
+Lane on its right	Pruh vpravo
+A lane like it on its right (looking out along the arm); the lanes further right move over	Stejný pruh vpravo od něj (při pohledu ven podél ramene); pruhy více vpravo se posunou
+This lane goes; the roadway narrows to the others	Tento pruh se odebere; vozovka se zúží na ostatní
+The arm's settings	Nastavení ramene
+Pick the arm this lane belongs to	Vyberte rameno, ke kterému tento pruh patří
+Corner between arms	Roh mezi rameny
+Round	Zaoblený
+An arc of one radius (drag its diamond in the plan)	Oblouk o jednom poloměru (táhněte jeho kosočtverec v plánu)
+Free	Volný
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Volně kreslená křivka: v plánu táhněte místa, kde opouští každý obrubník, a její dva úchyty
+Leaves this arm at	Opouští toto rameno na
+How far out from the centre the kerb leaves this arm's line	Jak daleko od středu obrubník opouští osu tohoto ramene
+Meets the next at	Navazuje na další na
+How far out from the centre the kerb meets the next arm's line	Jak daleko od středu obrubník navazuje na osu dalšího ramene
+Pull	Tah
+How far the curve runs on along this arm's kerb before it bends	Jak daleko křivka pokračuje podél obrubníku tohoto ramene, než se ohne
+How far it comes in along the next arm's kerb	Jak daleko přichází podél obrubníku dalšího ramene
+Slip lane	Oddělená odbočka
+With an island	S ostrůvkem
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Odbočující provoz jede vlastním pruhem okolo rohu, oddělen od křižovatky ostrůvkem, s přechodem pro chodce přes něj
+How wide the slip lane is	Jak široká je oddělená odbočka
+The roads'	Jako u silnic
+How wide the footway round this corner is; 0: none	Jak široký je chodník okolo tohoto rohu; 0: žádný
+crossing and stop line	přechod a zastavovací čára
+A zebra crossing over this arm	Přechod pro chodce přes toto rameno
+At	Na
+By the corners	U rohů
+Its near edge this far out from the centre (or drag it in the plan)	Jeho bližší okraj takto daleko od středu (nebo ho táhněte v plánu)
+The junction's	Jako u křižovatky
+How wide it is along the road	Jak je široký podél silnice
+After the crossing	Za přechodem
+This far out from the centre (or drag it in the plan); the ways through begin at it	Takto daleko od středu (nebo ji táhněte v plánu); průjezdy začínají u ní
+Island	Ostrůvek
+Raised	Zvýšený
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Zvýšený s obrubníkem okolo, dlážděný jako chodníky; chodci jím mohou přecházet
+Only painted on the road: an outline and hatching	Jen natřený na silnici: obrys a šrafování
+Rounded	Zaoblení
+Its corners rounded this much	Jeho rohy zaoblené o tolik
+Corner	Roh
+East of the centre	Východně od středu
+North of the centre	Severně od středu
+corners	rohů
+drag them in the plan; Del removes the picked ones	táhněte je v plánu; Del odebere vybrané
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Jeho konce se napojí na chodník nebo ostrůvek, na kterém leží (do 3 m): táhněte je v plánu.
+Way through	Průjezd
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Tento průjezd je odebrán. Nakreslete ho znovu nástrojem „Průjezd".
+Given by the lane's arrows	Podle šipek pruhu
+Added by hand	Přidáno ručně
+Runs round the slip lane, along its kerb	Vede okolo oddělené odbočky, podél jejího obrubníku
+How far it runs on straight from the stop line before it turns	Jak daleko vede rovně od zastavovací čáry, než zatočí
+How far it comes in straight to the lane out	Jak daleko přichází rovně k výjezdovému pruhu
+As drawn by itself	Tak, jak se nakreslí sám
+Forget the bend: the smooth turn again	Zapomenout ohyb: opět hladké odbočení
+Drag its two handles in the plan to bend it (round an island, say)	Táhněte jeho dva úchyty v plánu a ohněte ho (třeba okolo ostrůvku)
+Take it away	Odebrat průjezd
+No traffic goes this way (Del)	Tudy žádný provoz nejede (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Klikejte na rohy ostrůvku; klik na první, dvojklik nebo Enter ho uzavře. Backspace: poslední roh zpět, Esc: zrušit
+Drag from one footway or island across the road to the other: a zebra crossing	Táhněte od jednoho chodníku nebo ostrůvku přes silnici k druhému: přechod pro chodce
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Táhněte od vjezdového pruhu (u jeho zastavovací čáry) k výjezdovému pruhu: nový průjezd
+road	silnice
+back	zpět
+way out	směr
+length	délka
+off the centre	posun
+lanes hold for	pruhy se drží
+taper	změna šířky
+across	příčně
+radius	poloměr
+pull	tah
+crossing at	přechod na
+stop line at	zastavovací čára na
+moved by	posunuto o
+Show the whole junction (F)	Zobrazit celou křižovatku (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Tažení (nebo pravým): otáčení pohledu, prostředním: posun, kolečko: přiblížení

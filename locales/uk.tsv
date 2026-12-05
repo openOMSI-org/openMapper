@@ -4157,3 +4157,279 @@ How long a stretch of the road the view shows (only the view)	Якої довж�
 Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Вигнути ділянку з цим радіусом, щоб побачити переріз у повороті: додатний праворуч, 0 прямо (лише вигляд)
 Front	Спереду
 Look along the road from its start	Дивитися вздовж дороги з її початку
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Два сусідні в’їзди майже паралельні: їхні бордюри з’єднано прямо
+A junction needs at least two arms	Перехрестю потрібно щонайменше два в’їзди
+Two arms are too close together: spread them out	Два в’їзди надто близько: розведіть їх
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Контур проїжджої частини перетинає сам себе: зменште радіуси кутів або подовжте в’їзди
+A road is too short to reach its arm: make the arm longer or the corner smaller	Дорога надто коротка, щоб дійти до свого в’їзду: подовжте в’їзд або зменште кут
+the junction's shape does not close	форма перехрестя не замикається
+Open a map first	Спершу відкрийте карту
+Every arm needs a road type	Кожному в’їзду потрібен тип дороги
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Перехрестя на мірку там, де сходяться дороги: в’їзди, заокруглені кути, зебри й стоп-лінії, усі смуги з’єднано
+1. Where	1. Де
+Click the place in the view… (Esc: stop)	Клацніть місце у вікні виду… (Esc: скасувати)
+Pick another place	Вибрати інше місце
+Click the place on the map	Вказати місце на карті
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Клацніть там, де сходяться дороги. Кінці доріг поруч стануть в’їздами перехрестя, дорогу, що йде повз, буде розрізано навпіл, а перехрестя openMapper на цьому місці буде замінено (зроблене тут відкриється для редагування)
+At the middle of the view	У центрі виду
+Start at the point the view looks at, from the roads there	Почати в точці, на яку дивиться вид, від доріг там
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Вкажіть місце, де буде перехрестя. Дороги там знайдуться самі; потім налаштуйте кожен в’їзд і побудуйте його.
+joined to roads on the map	приєднано до доріг карти
+with a new road	з новою дорогою
+Takes the place of the junction that is there now	Замінить перехрестя, яке там зараз
+2. Arms	2. В’їзди
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Кожна дорога, що виходить із перехрестя. Виберіть в’їзд, щоб налаштувати його; у вікні виду він позначений помаранчевим
+no road type	немає типу дороги
+· road on the map	· дорога на карті
+· new road	· нова дорога
+Pick this arm to set it	Вибрати цей в’їзд для налаштування
+Add an arm	Додати в’їзд
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Новий в’їзд посередині найширшого проміжку, з новою дорогою типу сусіда
+Spread the new arms evenly	Розвести нові в’їзди рівномірно
+The arms with a new road spread evenly over the room the roads on the map leave	В’їзди з новою дорогою рівномірно розподіляються по місцю, яке залишають дороги карти
+3. The whole junction	3. Усе перехрестя
+How wide the zebra crossings are along the road	Ширина пішохідних переходів уздовж дороги
+All on	Усі
+A zebra crossing on every arm	Пішохідний перехід на кожному в’їзді
+All off	Жодного
+No zebra crossings	Без пішохідних переходів
+Every corner	Усі кути
+Set the kerb's radius of every corner at once	Задати радіус бордюру одразу для всіх кутів
+Take back the last change made in the creator	Скасувати останню зміну в редакторі перехрестя
+Do again what was taken back	Повторити скасоване
+4. Build	4. Побудувати
+Apply the changes	Застосувати зміни
+Build the junction	Побудувати перехрестя
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Ставить перехрестя на карту одним об’єктом зі смугами й тротуарами: дороги карти обрізаються або подовжуються до в’їздів, в’їзди без дороги отримують дорогу 20 м, ґрунт підганяється. Один крок: Ctrl+Z скасовує
+Put right what is marked red first (every arm needs a road type)	Спершу виправте позначене червоним (кожному в’їзду потрібен тип дороги)
+Discard	Відкинути
+Forget this junction without building it (the map stays as it is)	Відкинути це перехрестя, не будуючи його (карта не змінюється)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	У вікні виду: жовті лінії: смуги руху, блакитні: тротуари, точки: кінці в’їздів.
+This arm goes; a road of the map it joined stays as it is	Цей в’їзд прибирається; дорога карти, до якої він приєднаний, залишається як є
+The way the arm leaves the junction, in degrees clockwise from north	Напрямок, у якому в’їзд виходить із перехрестя, у градусах за годинниковою стрілкою від півночі
+Turning an arm joined to a road bends the road's end onto it with a short piece	Поворот в’їзду, приєднаного до дороги, загинає кінець дороги на нього коротким відрізком
+Drag or type the direction	Перетягніть або введіть напрямок
+Turn it 15° anticlockwise	Повернути на 15° проти годинникової стрілки
+Turn it 15° clockwise	Повернути на 15° за годинниковою стрілкою
+Corner to arm	Кут до в’їзду
+The kerb's radius round the corner between this arm and the next one clockwise	Радіус бордюру на куті між цим в’їздом і наступним за годинниковою стрілкою
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Більше: ширший і плавніший поворот, довші в’їзди; 0: гострий кут
+From the junction's centre to the arm's end, where its road joins	Від центру перехрестя до кінця в’їзду, де приєднується його дорога
+Shortest	Найкоротша
+As short as its corners, crossing and stop line allow	Настільки короткий, наскільки дозволяють кути, перехід і стоп-лінія
+It is never shorter than its corners and markings need	Ніколи не коротший, ніж потрібно кутам і розмітці
+Markings	Розмітка
+Zebra crossing	Зебра
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Пішохідний перехід через цей в’їзд, із пішохідною доріжкою, що з’єднує тротуари кутів
+A stop line across the lanes coming in	Стоп-лінія впоперек вхідних смуг
+footways	тротуари
+kerb	бордюр
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Приєднаний до дороги карти: смуги й ширини беруться з неї, щоб збігатися. Інший тип дороги: побудуйте перехрестя, потім змініть тип дороги.
+Road type (sets the lanes, widths and footways)	Тип дороги (задає смуги, ширини й тротуари)
+Lanes in	Смуги: вхід
+Search road types	Пошук типів доріг
+Words of the road type's name or folder	Слова з назви або теки типу дороги
+No road type loaded so far fits: wait a moment, search, or make one	Поки жоден завантажений тип дороги не підходить: зачекайте, пошукайте або створіть свій
+Make a road type…	Створити тип дороги…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Відкриває вікно типів доріг, де робиться дорога з будь-якими смугами й ширинами; потім вона з’явиться в цьому списку
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Побудовано: один крок, Ctrl+Z скасовує. Змінюйте тут і застосуйте знову або закрийте вікно.
+Complex junction built	Складне перехрестя побудовано
+No road ends there: a new crossing of four arms to begin with	Там немає кінців доріг: для початку нове перехрестя з чотирьох в’їздів
+A road runs past there: it is cut in two, two arms. Add the others	Там проходить дорога: її розрізано навпіл, це два в’їзди. Додайте решту
+road ends found: each is an arm	кінців доріг знайдено: кожен став в’їздом
+Show only road types with so many lanes	Показувати лише типи доріг із такою кількістю смуг
+Change in the junction creator…	Змінити в редакторі перехресть…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Відкриває це перехрестя в редакторі складних перехресть: в’їзди, кути, переходи й типи доріг
+Make it a complex junction…	Зробити складним перехрестям…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Відкриває редактор складних перехресть на дорогах цього автоматичного перехрестя: власні кути, переходи й розмітка
+A slip lane needs a round corner: give the corner a radius	З'їзду потрібен округлений кут: задайте куту радіус
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	Кут з'їзду замалий для його острівця: збільште радіус кута або зробіть з'їзд вужчим
+A way through crosses an island: bend it round, or move the island	Шлях проходить через острівець: зігніть його в обхід або посуньте острівець
+a lane has no lane of the road to come from or go on in	у смуги немає смуги дороги, звідки вона йде або куди
+A junction keeps two arms at least	У перехрестя лишається щонайменше два в'їзди
+An arm keeps one lane at least	У в'їзду лишається щонайменше одна смуга
+An island keeps three corners at least: delete the island instead	В острівця лишається щонайменше три кути: видаліть острівець цілком
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	В'їзди, приєднані до доріг карти, не можна віддзеркалити: віддзеркальте до того, як ставити на карту
+Crossroads	Хрестоподібне
+Four arms at right angles	Чотири в'їзди під прямим кутом
+T junction	Т-подібне
+A road ending at another that runs on	Дорога, що впирається в іншу, яка йде далі
+Y junction	Y-подібне
+Three arms, two of them at a sharp angle	Три в'їзди, два з них під гострим кутом
+Five arms	П'ять в'їздів
+Five arms at uneven angles	П'ять в'їздів під нерівними кутами
+Crossroads with turn lanes	Перехрестя зі смугами повороту
+Every arm widens to a lane of its own for turning across, with a splitter island	Кожен в'їзд розширюється до окремої смуги повороту через зустрічну, з розділювальним острівцем
+Crossroads with slip lanes	Перехрестя зі з'їздами
+Every corner has a slip lane cut off by an island, with a crossing over it	На кожному куті з'їзд, відділений острівцем, із переходом через нього
+not on the map yet	ще не на карті
+Junction editor	Редактор перехресть
+Click where the roads meet: their ends become the junction's arms	Клацніть там, де сходяться дороги: їхні кінці стануть в'їздами перехрестя
+Click where the junction goes: its arms join the roads they reach there	Клацніть, де буде перехрестя: його в'їзди приєднаються до доріг, до яких дістануть
+Back to the editor (Esc)	Назад до редактора (Esc)
+arms joined to roads there; the others get a new road	в'їздів приєднано до доріг; решта дістане нову дорогу
+A new junction: put it on the map again to join it to the roads there	Нове перехрестя: поставте його на карту знову, щоб приєднати до доріг там
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Почати знову із шаблону, з типом дороги вибраного в'їзду (Ctrl+Z скасовує)
+From the map…	З карти…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Клацніть на карті, де сходяться дороги: їхні кінці стануть в'їздами, дорогу повз буде розрізано надвоє, перехрестя там буде замінено (зроблене тут відкриється для правки)
+Move on the map…	Пересунути…
+Put on the map…	Поставити на карту…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Клацніть на карті, де буде перехрестя: кожен в'їзд приєднається до дороги, вільного кінця якої він сягає (узявши її напрямок і тип), решта дістане нову дорогу. Нічого не будується, доки ви не побудуєте
+Apply on the map	Застосувати на карті
+Build on the map	Побудувати на карті
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Ставить перехрестя на карту одним об'єктом зі смугами й тротуарами: дороги карти обрізаються або продовжуються до в'їздів, в'їзди без дороги дістають дорогу 20 м, ґрунт підганяється. Один крок: Ctrl+Z на карті скасовує
+Put it on the map first	Спершу поставте його на карту
+Put right what the line at the bottom marks red first (every arm needs a road type)	Спершу виправте те, що внизу позначено червоним (кожному в'їзду потрібен тип дороги)
+Undo in the editor (Ctrl+Z)	Скасувати в редакторі (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Повторити в редакторі (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Вибір і перетягування (V): ручки змінюють форму, острівці й переходи рухаються
+Draw a raised island with a kerb, corner by corner (I)	Намалювати піднятий острівець із бордюром, кут за кутом (I)
+Draw a painted island: hatching on the road (H)	Намалювати острівець розміткою: штриховка на дорозі (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Намалювати пішохідний перехід будь-де, від тротуару чи острівця до тротуару чи острівця (C)
+Draw a way through from a lane coming in to a lane going out (L)	Провести шлях від вхідної смуги до вихідної (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Видалити вибране (Del): шлях прибирається, кут знову стає звичайним округленим
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Дублювати вибране (Ctrl+D): острівці, переходи, смуги, в'їзди
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Віддзеркалити (M): вибрані острівці та переходи відносно їхньої середини; якщо їх не вибрано, усе перехрестя зі сходу на захід
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	План і перехрестя в 3D поруч
+Only the plan	Лише план
+Only the junction in 3D	Лише перехрестя в 3D
+Show the traffic's ways through	Показувати шляхи транспорту
+Show the footways' paths	Показувати пішохідні шляхи
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Прив'язка: точки до чверті метра, напрямки до цілих градусів (Alt під час перетягування: навпаки)
+Back to a window	Повернути вікно
+Fill the screen	На весь екран
+put it on the map to build it	поставте на карту, щоб побудувати
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Побудовано: один крок на карті, Ctrl+Z там скасовує. Змінюйте тут і застосуйте знову або закрийте вікно.
+No road ends there: every arm gets a new road	Там немає кінців доріг: кожен в'їзд дістане нову дорогу
+Picked	Вибрано
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	об'єктів вибрано: Del видаляє, Ctrl+D дублює, M віддзеркалює
+The junction	Перехрестя
+lanes	смуг
+ · road	 · дорога
+A new arm halfway round the widest gap, of its neighbour's road type	Новий в'їзд посередині найширшого проміжку, з типом дороги сусіда
+Spread evenly	Розвести рівномірно
+The arms not joined to roads on the map spread evenly over the room the others leave	В'їзди, не приєднані до доріг карти, рівномірно розподіляються по місцю, що лишили інші
+Turn it	Повернути
+Turn the arms not joined to roads on the map round the centre	Повернути в'їзди, не приєднані до доріг карти, навколо центру
+Set the kerb's radius of every round corner at once	Задати радіус бордюру всіх округлених кутів одразу
+How wide the zebra crossings are along the road (each arm may have its own)	Ширина пішохідних переходів уздовж дороги (у в'їзду може бути своя)
+No zebra crossings over the arms	Без пішохідних переходів на в'їздах
+Keeps left	Лівосторонній рух
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	З якого боку рух: смуга біля бордюру повертає до бордюру. На карті береться сторона карти
+All ways through as the arrows give	Усі шляхи за стрілками
+Forget the ways taken away, added and bent by hand	Забути шляхи, прибрані, додані та зігнуті вручну
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Ще один такий самий в'їзд посередині ширшого проміжку поруч (Ctrl+D)
+Way out	Напрямок
+Drag or type; or drag the arm's end in the plan	Перетягніть або введіть; або тягніть кінець в'їзду на плані
+Off the centre	Зсув
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	Середня лінія в'їзду на стільки правіше центру (дивлячись назовні): дороги, що не сходяться в одній точці
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Від центру до кінця в'їзду, де приєднується дорога. Не коротше, ніж потрібно кутам, розмітці й смугам
+Zebra	Зебра
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Пішохідний перехід через цей в'їзд, що з'єднує тротуари з обох боків (тягніть його вздовж в'їзду на плані)
+A stop line across the lanes coming in; the ways through begin at it	Стоп-лінія впоперек вхідних смуг; від неї починаються шляхи через перехрестя
+The road	Дорога
+Lanes at the stop line	Смуги біля стоп-лінії
+Pick this lane to set it	Виберіть цю смугу для налаштування
+Turn lane across	Смуга повороту через зустрічну
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Ще одна вхідна смуга біля середини, для повороту через зустрічний рух; дорога розширюється до неї на ділянці переходу
+Turn lane by the kerb	Смуга повороту біля бордюру
+A lane more coming in, by the kerb, for turning toward it	Ще одна вхідна смуга біля бордюру, для повороту в її бік
+Lanes as the road's	Смуги як у дороги
+Forget the lanes laid out here: the road's own run straight through	Забути смуги, задані тут: смуги дороги йдуть прямо
+Held for	Тримаються
+As given	Як задано
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Як далеко за стоп-лінією смуги зберігають своє розташування (довжина смуги повороту)
+Over how long the roadway turns from the stop line's lanes into the road's	На якій довжині проїзна частина переходить від смуг біля стоп-лінії до смуг дороги
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Приєднаний до дороги карти: тип береться в неї, щоб збігатися. Інший тип дороги: побудуйте перехрестя, потім змініть тип дороги.
+Road type	Тип дороги
+Goes	Напрямок
+In	В'їзд
+Traffic on it comes into the junction	Рух по ній в'їжджає на перехрестя
+Traffic on it leaves the junction	Рух по ній виїжджає з перехрестя
+Across	Упоперек
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Її середина правіше середньої лінії в'їзду, дивлячись назовні (або тягніть на плані)
+How wide it is (or drag its edge's handle in the plan)	Її ширина (або тягніть ручку її краю на плані)
+Arrows: the ways traffic may go from it	Стрілки: куди можна їхати з неї
+Back the way it came (a U-turn)	Назад, звідки приїхали (розворот)
+Turn left	Ліворуч
+Turn right	Праворуч
+As it lies	За положенням
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	За положенням: біля бордюру ліворуч, біля середини праворуч, між ними прямо
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	За положенням: біля бордюру праворуч, біля середини ліворуч, між ними прямо
+Lane on its left	Смуга ліворуч
+A lane like it on its left (looking out along the arm); the lanes further left move over	Така сама смуга ліворуч від неї (дивлячись назовні вздовж в'їзду); смуги лівіше зсуваються
+Lane on its right	Смуга праворуч
+A lane like it on its right (looking out along the arm); the lanes further right move over	Така сама смуга праворуч від неї (дивлячись назовні вздовж в'їзду); смуги правіше зсуваються
+This lane goes; the roadway narrows to the others	Цю смугу прибрано; проїзна частина звужується до решти
+The arm's settings	Налаштування в'їзду
+Pick the arm this lane belongs to	Вибрати в'їзд цієї смуги
+Corner between arms	Кут між в'їздами
+Round	Округлений
+An arc of one radius (drag its diamond in the plan)	Дуга одного радіуса (тягніть ромб на плані)
+Free	Вільний
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Крива довільної форми: на плані тягніть точки, де вона відходить від бордюрів, і дві її ручки
+Leaves this arm at	Відходить від цього в'їзду на
+How far out from the centre the kerb leaves this arm's line	На якій відстані від центру бордюр відходить від лінії цього в'їзду
+Meets the next at	Підходить до наступного на
+How far out from the centre the kerb meets the next arm's line	На якій відстані від центру бордюр підходить до лінії наступного в'їзду
+Pull	Натяг
+How far the curve runs on along this arm's kerb before it bends	Як далеко крива йде вздовж бордюру цього в'їзду, перш ніж зігнутися
+How far it comes in along the next arm's kerb	Як далеко вона підходить уздовж бордюру наступного в'їзду
+Slip lane	З'їзд
+With an island	З острівцем
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Транспорт, що повертає, їде своєю смугою навколо кута, відділеною від перехрестя острівцем, із переходом через неї
+How wide the slip lane is	Ширина з'їзду
+The roads'	Як у доріг
+How wide the footway round this corner is; 0: none	Ширина тротуару на цьому куті; 0: без тротуару
+crossing and stop line	перехід і стоп-лінія
+A zebra crossing over this arm	Пішохідний перехід через цей в'їзд
+At	На
+By the corners	Біля кутів
+Its near edge this far out from the centre (or drag it in the plan)	Його ближній край на такій відстані від центру (або тягніть на плані)
+The junction's	Як у перехрестя
+How wide it is along the road	Його ширина вздовж дороги
+After the crossing	Після переходу
+This far out from the centre (or drag it in the plan); the ways through begin at it	На такій відстані від центру (або тягніть на плані); від неї починаються шляхи через перехрестя
+Island	Острівець
+Raised	Піднятий
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Піднятий, з бордюром навколо, вимощений як тротуари; пішоходи можуть переходити по ньому
+Only painted on the road: an outline and hatching	Лише розмітка на дорозі: контур і штриховка
+Rounded	Заокруглення
+Its corners rounded this much	Наскільки заокруглені його кути
+Corner	Кут
+East of the centre	На схід від центру
+North of the centre	На північ від центру
+corners	кутів
+drag them in the plan; Del removes the picked ones	тягніть їх на плані; Del прибирає вибрані
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Його кінці з'єднуються з тротуаром або острівцем, на якому лежать (у межах 3 м): тягніть їх на плані.
+Way through	Шлях через перехрестя
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Цей шлях прибрано. Проведіть його знову інструментом «Шлях».
+Given by the lane's arrows	За стрілками смуги
+Added by hand	Додано вручну
+Runs round the slip lane, along its kerb	Йде по з'їзду, уздовж його бордюру
+How far it runs on straight from the stop line before it turns	Як далеко шлях іде прямо від стоп-лінії, перш ніж повернути
+How far it comes in straight to the lane out	Як далеко він підходить прямо до вихідної смуги
+As drawn by itself	Як побудовано сам
+Forget the bend: the smooth turn again	Забути вигин: знову плавний поворот
+Drag its two handles in the plan to bend it (round an island, say)	Тягніть дві його ручки на плані, щоб зігнути (наприклад, навколо острівця)
+Take it away	Прибрати шлях
+No traffic goes this way (Del)	Цим шляхом транспорт не їде (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Клацайте кути острівця; клацання по першому, подвійне клацання або Enter замикають його. Backspace: прибрати останній кут, Esc: скасувати
+Drag from one footway or island across the road to the other: a zebra crossing	Протягніть від тротуару чи острівця через дорогу до іншого: пішохідний перехід
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Протягніть від вхідної смуги (біля її стоп-лінії) до вихідної смуги: новий шлях
+road	дорога
+back	назад
+way out	напрямок
+length	довжина
+off the centre	зсув
+lanes hold for	смуги тримаються
+taper	перехід ширини
+across	упоперек
+radius	радіус
+pull	натяг
+crossing at	перехід на
+stop line at	стоп-лінія на
+moved by	зсув на
+Show the whole junction (F)	Показати все перехрестя (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Тягти (або правою кнопкою): обертати вигляд, середня кнопка: зсув, колесо: масштаб

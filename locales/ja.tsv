@@ -4159,3 +4159,279 @@ How long a stretch of the road the view shows (only the view)	ビューに表示
 Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	この半径に曲げて、カーブでの断面を確認：右が正、0は直線 (表示のみ)
 Front	前面
 Look along the road from its start	道路を始点から見る
+Two neighbouring arms are almost parallel: their kerbs are joined straight	隣り合う2本のアームがほぼ平行です：縁石は直線でつながります
+A junction needs at least two arms	交差点には少なくとも2本のアームが必要です
+Two arms are too close together: spread them out	2本のアームが近すぎます：間隔を広げてください
+The roadway's outline crosses itself: make the corners smaller or the arms longer	車道の輪郭が自己交差しています：角を小さくするかアームを長くしてください
+A road is too short to reach its arm: make the arm longer or the corner smaller	道路が短すぎてアームに届きません：アームを長くするか角を小さくしてください
+the junction's shape does not close	交差点の形状が閉じていません
+Open a map first	先にマップを開いてください
+Every arm needs a road type	各アームに道路タイプが必要です
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	道路が出会う場所に合わせて作る交差点：アーム、丸めた角、横断歩道、停止線を備え、すべての車線をつなぎます
+1. Where	1. 場所
+Click the place in the view… (Esc: stop)	ビューで場所をクリック…（Esc：中止）
+Pick another place	別の場所を選ぶ
+Click the place on the map	マップ上で場所をクリック
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	道路が出会う場所をクリックします。近くの道路端は交差点のアームになり、そこを通り抜ける道路は2つに分割され、そこにあるopenMapperの交差点は引き継がれます（ここで作ったものは編集用に開きます）
+At the middle of the view	ビューの中心で
+Start at the point the view looks at, from the roads there	ビューが見ている地点から、そこにある道路で始めます
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	交差点を置く場所を選んでください。そこにある道路は自動で見つかります。次に各アームを設定して作成します。
+joined to roads on the map	マップの道路に接続
+with a new road	新しい道路付き
+Takes the place of the junction that is there now	現在そこにある交差点と置き換えます
+2. Arms	2. アーム
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	交差点から延びる各道路です。選ぶと設定でき、ビューではオレンジで表示されます
+no road type	道路タイプなし
+· road on the map	· マップ上の道路
+· new road	· 新しい道路
+Pick this arm to set it	このアームを選んで設定
+Add an arm	アームを追加
+A new arm halfway round the widest gap, with a new road of its neighbour's type	最も広い隙間の中央に新しいアームを追加し、隣と同じタイプの新しい道路を付けます
+Spread the new arms evenly	新しいアームを均等に配置
+The arms with a new road spread evenly over the room the roads on the map leave	新しい道路付きのアームを、マップの道路が残す空間に均等に配置します
+3. The whole junction	3. 交差点全体
+How wide the zebra crossings are along the road	道路方向の横断歩道の幅
+All on	すべてオン
+A zebra crossing on every arm	すべてのアームに横断歩道
+All off	すべてオフ
+No zebra crossings	横断歩道なし
+Every corner	すべての角
+Set the kerb's radius of every corner at once	すべての角の縁石半径を一度に設定
+Take back the last change made in the creator	作成ツールでの最後の変更を元に戻す
+Do again what was taken back	元に戻した操作をやり直す
+4. Build	4. 作成
+Apply the changes	変更を適用
+Build the junction	交差点を作成
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	交差点を車線と歩道を含む1つのオブジェクトとしてマップに配置します：マップの道路はアームまで切り詰めるか延長され、道路のないアームには続きとなる20 mの道路が付き、地面は交差点に合わせられます。1ステップなので Ctrl+Z で元に戻せます
+Put right what is marked red first (every arm needs a road type)	先に赤く表示された箇所を直してください（各アームに道路タイプが必要です）
+Discard	破棄
+Forget this junction without building it (the map stays as it is)	この交差点を作成せずに破棄します（マップはそのまま）
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	ビューでは：黄色の線は車線、青い線は歩道、点はアームの端です。
+This arm goes; a road of the map it joined stays as it is	このアームは削除されます。接続していたマップの道路はそのまま残ります
+The way the arm leaves the junction, in degrees clockwise from north	アームが交差点から出ていく方向（北から時計回りの度数）
+Turning an arm joined to a road bends the road's end onto it with a short piece	道路に接続したアームを回すと、道路の端が短い区間で曲がってつながります
+Drag or type the direction	ドラッグまたは入力で方向を指定
+Turn it 15° anticlockwise	反時計回りに15°回転
+Turn it 15° clockwise	時計回りに15°回転
+Corner to arm	角：アーム
+The kerb's radius round the corner between this arm and the next one clockwise	このアームと時計回りで次のアームの間の角の縁石半径
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	大きく：より広く滑らかな曲がりで、アームが長くなります。0：鋭い角
+From the junction's centre to the arm's end, where its road joins	交差点の中心から、道路がつながるアームの端まで
+Shortest	最短
+As short as its corners, crossing and stop line allow	角、横断歩道、停止線が許す限り短く
+It is never shorter than its corners and markings need	角と道路標示に必要な長さより短くはなりません
+Markings	道路標示
+Zebra crossing	横断歩道
+A zebra crossing over this arm, with a footway over it joining the corners' footways	このアームを横切る横断歩道。角の歩道同士をつなぐ歩道付き
+A stop line across the lanes coming in	進入車線を横切る停止線
+footways	歩道
+kerb	縁石
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	マップの道路に接続：車線と幅はその道路のものなので揃います。別の道路タイプにするには、交差点を作成してから道路のタイプを変更してください。
+Road type (sets the lanes, widths and footways)	道路タイプ（車線、幅、歩道を決めます）
+Lanes in	流入車線
+Search road types	道路タイプを検索
+Words of the road type's name or folder	道路タイプの名前やフォルダーの単語
+No road type loaded so far fits: wait a moment, search, or make one	読み込み済みの道路タイプで合うものはまだありません：少し待つか、検索するか、作成してください
+Make a road type…	道路タイプを作成…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	道路タイプのウィンドウを開きます。任意の車線と幅の道路を作ると、この一覧に表示されます
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	作成しました：1ステップ、Ctrl+Z で元に戻せます。ここで変更して再度適用するか、このウィンドウを閉じてください。
+Complex junction built	複合交差点を作成しました
+No road ends there: a new crossing of four arms to begin with	そこに道路端はありません：まずは4本のアームの新しい交差点から
+A road runs past there: it is cut in two, two arms. Add the others	そこを道路が通っています：2つに分割され、2本のアームになります。残りを追加してください
+road ends found: each is an arm	個の道路端が見つかりました：それぞれがアームになります
+Show only road types with so many lanes	この車線数の道路タイプだけを表示
+Change in the junction creator…	交差点作成ツールで変更…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	この交差点を複合交差点作成ツールで開きます：アーム、角、横断歩道、道路タイプ
+Make it a complex junction…	複合交差点にする…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	この自動交差点の道路で複合交差点作成ツールを開きます：独自の角、横断歩道、道路標示
+A slip lane needs a round corner: give the corner a radius	スリップレーンには丸い角が必要です：角に半径を設定してください
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	スリップレーンの角が交通島に対して小さすぎます：角の半径を大きくするか、スリップレーンを狭くしてください
+A way through crosses an island: bend it round, or move the island	通過経路が交通島を横切っています：迂回するように曲げるか、交通島を動かしてください
+a lane has no lane of the road to come from or go on in	車線に、接続元または接続先となる道路の車線がありません
+A junction keeps two arms at least	交差点には少なくとも2本のアームが必要です
+An arm keeps one lane at least	アームには少なくとも1本の車線が必要です
+An island keeps three corners at least: delete the island instead	交通島には少なくとも3つの角が必要です：代わりに交通島ごと削除してください
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	マップ上の道路に接続されたアームは反転できません：マップに置く前に反転してください
+Crossroads	十字路
+Four arms at right angles	直角に交わる4本のアーム
+T junction	T字路
+A road ending at another that runs on	先へ続く別の道路に突き当たる道路
+Y junction	Y字路
+Three arms, two of them at a sharp angle	3本のアーム、うち2本は鋭角
+Five arms	5本のアーム
+Five arms at uneven angles	不均等な角度の5本のアーム
+Crossroads with turn lanes	右左折レーン付きの十字路
+Every arm widens to a lane of its own for turning across, with a splitter island	各アームが、対向車線を横切って曲がるための専用車線に広がり、分離島が付きます
+Crossroads with slip lanes	スリップレーン付きの十字路
+Every corner has a slip lane cut off by an island, with a crossing over it	各角に、交通島で区切られたスリップレーンがあり、その上に横断歩道が付きます
+not on the map yet	まだマップ上にありません
+Junction editor	交差点エディター
+Click where the roads meet: their ends become the junction's arms	道路が集まる場所をクリック：その端が交差点のアームになります
+Click where the junction goes: its arms join the roads they reach there	交差点を置く場所をクリック：アームが、そこに届く道路に接続されます
+Back to the editor (Esc)	エディターに戻る (Esc)
+arms joined to roads there; the others get a new road	本のアームが道路に接続済み。残りは新しい道路になります
+A new junction: put it on the map again to join it to the roads there	新しい交差点：そこの道路に接続するには、もう一度マップに置いてください
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	テンプレートからやり直す（選択中のアームの道路タイプを使用。Ctrl+Z で元に戻せます）
+From the map…	マップから…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	道路が集まるマップ上の場所をクリック：その端がアームになり、通り過ぎる道路は2つに分割され、そこにある交差点は置き換えられます（ここで作ったものは編集用に開きます）
+Move on the map…	マップ上で移動…
+Put on the map…	マップに置く…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	交差点を置くマップ上の場所をクリック：各アームは、自由端が届く道路に接続され（その向きとタイプを引き継ぎます）、残りは新しい道路になります。作成を実行するまで何も作られません
+Apply on the map	マップに適用
+Build on the map	マップに作成
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	交差点を車線と歩道を持つ1つのオブジェクトとしてマップに置きます：マップ上の道路はアームまで短縮または延長され、道路のないアームには20 mの道路が付き、地面が合わせられます。1ステップ：マップ上の Ctrl+Z で元に戻せます
+Put it on the map first	先にマップに置いてください
+Put right what the line at the bottom marks red first (every arm needs a road type)	先に下の行で赤く示された箇所を直してください（各アームに道路タイプが必要です）
+Undo in the editor (Ctrl+Z)	エディターで元に戻す (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	エディターでやり直し (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	選択とドラッグ (V)：ハンドルで形を変え、交通島と横断歩道を動かします
+Draw a raised island with a kerb, corner by corner (I)	縁石付きの高い交通島を角ごとに描く (I)
+Draw a painted island: hatching on the road (H)	ペイントの交通島を描く：道路上のゼブラ模様 (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	歩道または交通島から歩道または交通島まで、どこにでも横断歩道を描く (C)
+Draw a way through from a lane coming in to a lane going out (L)	流入する車線から流出する車線へ通過経路を描く (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	選択したものを削除 (Del)：通過経路は取り除かれ、角は丸い角に戻ります
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	選択したものを複製 (Ctrl+D)：交通島、横断歩道、車線、アーム
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	反転 (M)：選択した交通島と横断歩道をその中心で反転。何も選択していなければ交差点全体を東西に反転
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	平面図と3Dの交差点を並べて表示
+Only the plan	平面図のみ
+Only the junction in 3D	3Dの交差点のみ
+Show the traffic's ways through	車両の通過経路を表示
+Show the footways' paths	歩行者の経路を表示
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	スナップ：点は0.25 m単位、向きは整数の度単位（ドラッグ中の Alt：逆の動作）
+Back to a window	ウィンドウに戻す
+Fill the screen	全画面表示
+put it on the map to build it	作成するにはマップに置いてください
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	作成しました：マップ上で1ステップ、そこで Ctrl+Z を押すと元に戻せます。ここで変更して再度適用するか、このウィンドウを閉じてください。
+No road ends there: every arm gets a new road	そこに道路の端はありません：各アームは新しい道路になります
+Picked	選択中
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	個を選択中：Del で削除、Ctrl+D で複製、M で反転
+The junction	交差点
+lanes	車線
+ · road	 · 道路
+A new arm halfway round the widest gap, of its neighbour's road type	最も広い隙間の中央に、隣のアームと同じ道路タイプで新しいアームを追加
+Spread evenly	等間隔に配置
+The arms not joined to roads on the map spread evenly over the room the others leave	マップ上の道路に接続されていないアームを、他のアームが残した空きに等間隔で配置します
+Turn it	回転
+Turn the arms not joined to roads on the map round the centre	マップ上の道路に接続されていないアームを中心の周りで回転します
+Set the kerb's radius of every round corner at once	すべての丸い角の縁石の半径を一度に設定
+How wide the zebra crossings are along the road (each arm may have its own)	道路方向の横断歩道の幅（アームごとに個別に設定できます）
+No zebra crossings over the arms	アームに横断歩道なし
+Keeps left	左側通行
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	車両が通行する側：縁石側の車線は縁石の方へ曲がります。マップ上の交差点はマップの設定に従います
+All ways through as the arrows give	すべての通過経路を矢印どおりに
+Forget the ways taken away, added and bent by hand	手作業で取り除いた、追加した、曲げた通過経路を破棄
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	隣の広い方の隙間の中央に、これと同じアームをもう1つ追加 (Ctrl+D)
+Way out	向き
+Drag or type; or drag the arm's end in the plan	ドラッグまたは入力。または平面図でアームの端をドラッグ
+Off the centre	中心からのずれ
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	アームの中心線を中心から（外向きに見て）この分だけ右へ：1点で交わらない道路用
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	中心から、道路が接続するアームの端まで。角、路面表示、車線に必要な長さより短くはなりません
+Zebra	横断歩道
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	このアームを横切り、両側の歩道をつなぐ横断歩道（平面図でアームに沿ってドラッグ）
+A stop line across the lanes coming in; the ways through begin at it	流入する車線を横切る停止線：通過経路はここから始まります
+The road	道路
+Lanes at the stop line	停止線での車線
+Pick this lane to set it	設定するにはこの車線を選択
+Turn lane across	右左折（対向横断）車線
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	対向車線を横切って曲がるための流入車線を中央側にもう1本追加：道路はすり付け区間でそこまで広がります
+Turn lane by the kerb	縁石側の右左折車線
+A lane more coming in, by the kerb, for turning toward it	縁石側へ曲がるための流入車線を縁石側にもう1本追加
+Lanes as the road's	道路と同じ車線
+Forget the lanes laid out here: the road's own run straight through	ここで設定した車線を破棄：道路本来の車線がそのまま通ります
+Held for	維持区間
+As given	設定どおり
+How far the lanes keep the stop line's layout past it (a turn lane's length)	停止線の先で、車線が停止線での配置をどこまで保つか（右左折車線の長さ）
+Over how long the roadway turns from the stop line's lanes into the road's	停止線での車線から道路の車線へ、車道が移り変わる長さ
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	マップ上の道路に接続済み：タイプはその道路のものなので、揃います。別の道路タイプにするには、交差点を作成してから道路のタイプを変更してください。
+Road type	道路タイプ
+Goes	向き
+In	流入
+Traffic on it comes into the junction	この車線の交通は交差点に入ります
+Traffic on it leaves the junction	この車線の交通は交差点から出ます
+Across	横方向
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	その中心は、外向きに見てアームの中心線の右側（または平面図でドラッグ）
+How wide it is (or drag its edge's handle in the plan)	その幅（または平面図でその端のハンドルをドラッグ）
+Arrows: the ways traffic may go from it	矢印：この車線から進める方向
+Back the way it came (a U-turn)	来た方向へ戻る（Uターン）
+Turn left	左折
+Turn right	右折
+As it lies	位置による
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	位置で決まります：縁石側は左折、中央側は右折、その間は直進
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	位置で決まります：縁石側は右折、中央側は左折、その間は直進
+Lane on its left	左隣の車線
+A lane like it on its left (looking out along the arm); the lanes further left move over	その左に同じ車線を追加（アームに沿って外向きに見て）。さらに左の車線は1つずつずれます
+Lane on its right	右隣の車線
+A lane like it on its right (looking out along the arm); the lanes further right move over	その右に同じ車線を追加（アームに沿って外向きに見て）。さらに右の車線は1つずつずれます
+This lane goes; the roadway narrows to the others	この車線を取り除きます：車道は残りの車線に合わせて狭くなります
+The arm's settings	アームの設定
+Pick the arm this lane belongs to	この車線が属するアームを選択
+Corner between arms	アーム間の角
+Round	円弧
+An arc of one radius (drag its diamond in the plan)	半径が一定の円弧（平面図でひし形をドラッグ）
+Free	自由形
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	自由に描く曲線：平面図で、各縁石から離れる点と2つのハンドルをドラッグ
+Leaves this arm at	このアームから離れる位置
+How far out from the centre the kerb leaves this arm's line	縁石がこのアームの線から離れる、中心からの距離
+Meets the next at	次のアームに合流する位置
+How far out from the centre the kerb meets the next arm's line	縁石が次のアームの線に合流する、中心からの距離
+Pull	引き
+How far the curve runs on along this arm's kerb before it bends	曲がる前に、曲線がこのアームの縁石に沿ってどこまで続くか
+How far it comes in along the next arm's kerb	次のアームの縁石に沿ってどこまで入ってくるか
+Slip lane	スリップレーン
+With an island	交通島あり
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	曲がる車両は、交差点から交通島で区切られた専用車線で角を回り、その上に横断歩道が付きます
+How wide the slip lane is	スリップレーンの幅
+The roads'	道路と同じ
+How wide the footway round this corner is; 0: none	この角の歩道の幅。0：歩道なし
+crossing and stop line	横断歩道と停止線
+A zebra crossing over this arm	このアームを横切る横断歩道
+At	位置
+By the corners	角の近く
+Its near edge this far out from the centre (or drag it in the plan)	その手前の端が中心からこの距離（または平面図でドラッグ）
+The junction's	交差点と同じ
+How wide it is along the road	道路方向の幅
+After the crossing	横断歩道の先
+This far out from the centre (or drag it in the plan); the ways through begin at it	中心からこの距離（または平面図でドラッグ）：通過経路はここから始まります
+Island	交通島
+Raised	高い
+Raised with a kerb round it, paved like the footways; walkers may cross over it	周りに縁石があり、歩道と同じ舗装：歩行者が渡れます
+Only painted on the road: an outline and hatching	道路への塗装のみ：輪郭とゼブラ模様
+Rounded	丸め
+Its corners rounded this much	角をこの分だけ丸める
+Corner	角
+East of the centre	中心の東
+North of the centre	中心の北
+corners	個の角
+drag them in the plan; Del removes the picked ones	平面図でドラッグ。Del で選択した角を削除
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	その端は、上にある歩道または交通島（3 m以内）に接続されます：平面図でドラッグしてください。
+Way through	通過経路
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	この経路は取り除かれています。「経路」ツールでもう一度描いてください。
+Given by the lane's arrows	車線の矢印どおり
+Added by hand	手動で追加
+Runs round the slip lane, along its kerb	スリップレーンに沿って、その縁石沿いを通ります
+How far it runs on straight from the stop line before it turns	曲がる前に、停止線からどこまで直進するか
+How far it comes in straight to the lane out	流出する車線にどこまで直進して入るか
+As drawn by itself	単独で描いた形のまま
+Forget the bend: the smooth turn again	曲がりを破棄：なめらかなカーブに戻します
+Drag its two handles in the plan to bend it (round an island, say)	平面図で2つのハンドルをドラッグして曲げます（交通島を避けるなど）
+Take it away	経路を取り除く
+No traffic goes this way (Del)	この経路は通行しません (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	交通島の角をクリック。最初の角をもう一度クリック、ダブルクリック、または Enter で閉じます。Backspace：直前の角を戻す、Esc：中止
+Drag from one footway or island across the road to the other: a zebra crossing	歩道または交通島から道路を横切って反対側へドラッグ：横断歩道
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	流入する車線（停止線の位置）から流出する車線へドラッグ：新しい通過経路
+road	道路
+back	戻る
+way out	向き
+length	長さ
+off the centre	中心からのずれ
+lanes hold for	維持区間
+taper	すり付け
+across	横方向
+radius	半径
+pull	引き
+crossing at	横断歩道位置
+stop line at	停止線位置
+moved by	移動量
+Show the whole junction (F)	交差点全体を表示 (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	ドラッグ（または右ドラッグ）：視点を回転、中ボタンドラッグ：移動、ホイール：ズーム

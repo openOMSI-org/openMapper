@@ -1216,7 +1216,6 @@ impl Editor {
         let (Some(content), asphalt) = (self.content_dir.clone(), self.asphalt.clone()) else { return 0 };
         let follow = self.follow_ground;
         let adapt = self.auto_adapt;
-        let customs: Vec<crate::cjunction::Layout> = if self.use_custom { self.custom_layouts().to_vec() } else { Vec::new() };
         let styles = self.road_styles.clone();
         let mine_style = self.road_type.as_deref().map(|r| styles.get(r)).unwrap_or_default();
         let Some(doc) = self.doc.as_mut() else { return 0 };
@@ -1237,14 +1236,6 @@ impl Editor {
             let other = doc.spline(k, id).map(|s| styles.get(&s.file)).unwrap_or_default();
             let r = crate::junction::radius_at(&[hw, half], angle) * mine_style.corner.max(other.corner).clamp(0.5, 3.0);
             let (p, q) = doc.cut_at(k, id, at);
-            // a custom junction drawn for roads meeting like these takes the place of the plate
-            if let Some(used) = crate::ed_cjunction::apply_custom(doc, assets, &customs, &[p, q, Some((nk, nid, at_end))], centre, follow) {
-                if let Some(c) = used[2] {
-                    mine.push(c.1);
-                }
-                count += 1;
-                continue;
-            }
             // (each cut back as far as its corners ask, and clear of the other roads' roadways:
             // the road run in stops at the kerb of a wide one whatever the corner style)
             let back = crate::junction::cut_back(doc, assets, &[p, q, Some((nk, nid, at_end))], r);
@@ -1374,14 +1365,6 @@ impl Editor {
                 mine.push(x.1);
             }
             let (p2, q2) = doc.cut_at(k2, id2, a2);
-            if let Some(used) = crate::ed_cjunction::apply_custom(doc, assets, &customs, &[p1, q1, p2, q2], centre, follow) {
-                for a in used.iter().take(2).flatten() {
-                    mine.push(a.1);
-                }
-                skip.push((id1, id2));
-                count += 1;
-                continue;
-            }
             // (each cut back as far as its corners ask, and clear of the other road's roadway)
             let back = crate::junction::cut_back(doc, assets, &[p1, q1, p2, q2], r);
             // (the same where it crosses a road just beside a junction made before)

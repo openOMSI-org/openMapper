@@ -4159,3 +4159,279 @@ How long a stretch of the road the view shows (only the view)	Yolun ne kadar uzu
 Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Kesiti virajda görmek için kısmı bu yarıçapla eğ: pozitif sağa, 0 düz (yalnızca görünüm)
 Front	Önden
 Look along the road from its start	Yola başından boyunca bak
+Two neighbouring arms are almost parallel: their kerbs are joined straight	İki komşu kol neredeyse paralel: kaldırım kenarları düz birleştirilir
+A junction needs at least two arms	Bir kavşağın en az iki kolu olmalı
+Two arms are too close together: spread them out	İki kol birbirine çok yakın: aralarını açın
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Yol yüzeyinin dış hattı kendini kesiyor: köşeleri küçültün veya kolları uzatın
+A road is too short to reach its arm: make the arm longer or the corner smaller	Bir yol, koluna ulaşmak için çok kısa: kolu uzatın veya köşeyi küçültün
+the junction's shape does not close	kavşağın şekli kapanmıyor
+Open a map first	Önce bir harita açın
+Every arm needs a road type	Her kolun bir yol türü olmalı
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Yolların buluştuğu yere ölçüsüne göre bir kavşak: kollar, yuvarlatılmış köşeler, yaya geçitleri ve dur çizgileri, tüm şeritler birleştirilmiş
+1. Where	1. Nerede
+Click the place in the view… (Esc: stop)	Görünümde yere tıklayın… (Esc: durdur)
+Pick another place	Başka bir yer seç
+Click the place on the map	Haritada yere tıkla
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Yolların buluştuğu yere tıklayın. Yakındaki yol uçları kavşağın kolları olur, yanından geçen bir yol ikiye kesilir ve oradaki bir openMapper kavşağı devralınır (burada yapılmış olan değiştirilmek üzere açılır)
+At the middle of the view	Görünümün ortasında
+Start at the point the view looks at, from the roads there	Görünümün baktığı noktada, oradaki yollardan başla
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Kavşağın yerini seçin. Yolları orada bulunur; sonra her kolu ayarlayıp kavşağı yapın.
+joined to roads on the map	haritadaki yollara bağlı
+with a new road	yeni yollu
+Takes the place of the junction that is there now	Şu anda oradaki kavşağın yerini alır
+2. Arms	2. Kollar
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Kavşaktan çıkan her yol. Ayarlamak için birini seçin; görünümde turuncu işaretlenir
+no road type	yol türü yok
+· road on the map	· haritadaki yol
+· new road	· yeni yol
+Pick this arm to set it	Ayarlamak için bu kolu seç
+Add an arm	Kol ekle
+A new arm halfway round the widest gap, with a new road of its neighbour's type	En geniş boşluğun ortasında, komşusunun türünde yeni yolu olan yeni bir kol
+Spread the new arms evenly	Yeni kolları eşit dağıt
+The arms with a new road spread evenly over the room the roads on the map leave	Yeni yollu kollar, haritadaki yolların bıraktığı alana eşit dağıtılır
+3. The whole junction	3. Tüm kavşak
+How wide the zebra crossings are along the road	Yaya geçitlerinin yol boyunca genişliği
+All on	Hepsi açık
+A zebra crossing on every arm	Her kolda bir yaya geçidi
+All off	Hepsi kapalı
+No zebra crossings	Yaya geçidi yok
+Every corner	Tüm köşeler
+Set the kerb's radius of every corner at once	Tüm köşelerin kaldırım kenarı yarıçapını bir kerede ayarla
+Take back the last change made in the creator	Kavşak düzenleyicideki son değişikliği geri al
+Do again what was taken back	Geri alınanı yinele
+4. Build	4. Yap
+Apply the changes	Değişiklikleri uygula
+Build the junction	Kavşağı yap
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Kavşağı şeritleri ve kaldırımlarıyla tek bir nesne olarak haritaya koyar: haritadaki yollar kollarına kadar kısaltılır veya uzatılır, yolu olmayan kollar 20 m'lik bir yol alır, zemin ona uydurulur. Tek adım: Ctrl+Z geri alır
+Put right what is marked red first (every arm needs a road type)	Önce kırmızı işaretli olanı düzeltin (her kolun bir yol türü olmalı)
+Discard	Vazgeç
+Forget this junction without building it (the map stays as it is)	Bu kavşağı yapmadan bırak (harita olduğu gibi kalır)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	Görünümde: sarı çizgiler trafik şeritleri, maviler kaldırımlar, noktalar kolların uçlarıdır.
+This arm goes; a road of the map it joined stays as it is	Bu kol kaldırılır; bağlı olduğu haritadaki yol olduğu gibi kalır
+The way the arm leaves the junction, in degrees clockwise from north	Kolun kavşaktan çıktığı yön, kuzeyden saat yönünde derece olarak
+Turning an arm joined to a road bends the road's end onto it with a short piece	Bir yola bağlı kolu döndürmek, yolun ucunu kısa bir parçayla ona doğru büker
+Drag or type the direction	Yönü sürükleyin veya yazın
+Turn it 15° anticlockwise	15° saat yönünün tersine döndür
+Turn it 15° clockwise	15° saat yönünde döndür
+Corner to arm	Köşe – kol
+The kerb's radius round the corner between this arm and the next one clockwise	Bu kol ile saat yönündeki sonraki kol arasındaki köşede kaldırım kenarının yarıçapı
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Daha büyük: daha geniş, daha yumuşak dönüş ve daha uzun kollar; 0: keskin köşe
+From the junction's centre to the arm's end, where its road joins	Kavşağın merkezinden kolun, yolunun bağlandığı ucuna kadar
+Shortest	En kısa
+As short as its corners, crossing and stop line allow	Köşelerinin, geçidin ve dur çizgisinin izin verdiği kadar kısa
+It is never shorter than its corners and markings need	Köşelerinin ve işaretlerinin gerektirdiğinden asla kısa olmaz
+Markings	Yol işaretleri
+Zebra crossing	Yaya geçidi
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Bu kolun üzerinden, köşelerin kaldırımlarını birleştiren bir kaldırımla yaya geçidi
+A stop line across the lanes coming in	Gelen şeritlerin önünde enine bir dur çizgisi
+footways	kaldırımlar
+kerb	kaldırım kenarı
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Haritadaki yola bağlı: şeritleri ve genişlikleri o yolunkidir, böylece hizalanırlar. Başka bir yol türü için: kavşağı yapın, sonra yolun türünü değiştirin.
+Road type (sets the lanes, widths and footways)	Yol türü (şeritleri, genişlikleri ve kaldırımları belirler)
+Lanes in	Şeritler: giriş
+Search road types	Yol türlerinde ara
+Words of the road type's name or folder	Yol türünün adından veya klasöründen kelimeler
+No road type loaded so far fits: wait a moment, search, or make one	Şimdiye kadar yüklenen hiçbir yol türü uymuyor: biraz bekleyin, arayın veya bir tane oluşturun
+Make a road type…	Yol türü oluştur…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Yol türleri penceresini açar; orada istenen şerit ve genişlikte bir yol yapılır, sonra bu listede görünür
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Yapıldı: tek adım, Ctrl+Z geri alır. Burada değiştirip yeniden uygulayın veya bu pencereyi kapatın.
+Complex junction built	Karmaşık kavşak yapıldı
+No road ends there: a new crossing of four arms to begin with	Orada yol ucu yok: başlangıç için dört kollu yeni bir kavşak
+A road runs past there: it is cut in two, two arms. Add the others	Oradan bir yol geçiyor: ikiye kesilir, iki kol. Diğerlerini ekleyin
+road ends found: each is an arm	yol ucu bulundu: her biri bir kol
+Show only road types with so many lanes	Yalnızca bu kadar şeritli yol türlerini göster
+Change in the junction creator…	Kavşak düzenleyicide değiştir…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Bu kavşağı karmaşık kavşak düzenleyicide açar: kollar, köşeler, geçitler ve yol türleri
+Make it a complex junction…	Karmaşık kavşağa dönüştür…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Karmaşık kavşak düzenleyiciyi bu otomatik kavşağın yollarında açar: kendi köşeleriniz, geçitleriniz ve işaretleriniz
+A slip lane needs a round corner: give the corner a radius	Ayrık dönüş şeridi yuvarlak bir köşe ister: köşeye bir yarıçap verin
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	Ayrık dönüş şeridinin köşesi adası için çok küçük: köşenin yarıçapını büyütün veya şeridi daraltın
+A way through crosses an island: bend it round, or move the island	Bir geçiş yolu adanın içinden geçiyor: yolu etrafından kıvırın veya adayı kaydırın
+a lane has no lane of the road to come from or go on in	bir şeridin yolun geldiği veya devam ettiği bir şeridi yok
+A junction keeps two arms at least	Bir kavşakta en az iki kol kalır
+An arm keeps one lane at least	Bir kolda en az bir şerit kalır
+An island keeps three corners at least: delete the island instead	Bir adada en az üç köşe kalır: bunun yerine adanın tamamını silin
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Haritadaki yollara bağlı kollar aynalanamaz: haritaya koymadan önce aynalayın
+Crossroads	Dört kollu kavşak
+Four arms at right angles	Dik açılı dört kol
+T junction	T kavşağı
+A road ending at another that runs on	Devam eden başka bir yola bitişen bir yol
+Y junction	Y kavşağı
+Three arms, two of them at a sharp angle	Üç kol, ikisi dar açılı
+Five arms	Beş kol
+Five arms at uneven angles	Eşit olmayan açılarla beş kol
+Crossroads with turn lanes	Dönüş şeritli kavşak
+Every arm widens to a lane of its own for turning across, with a splitter island	Her kol, karşı trafiğin önünden dönmek için kendi şeridine genişler, ayırıcı adayla
+Crossroads with slip lanes	Ayrık dönüşlü kavşak
+Every corner has a slip lane cut off by an island, with a crossing over it	Her köşede bir adayla ayrılmış ayrık dönüş şeridi ve üzerinde yaya geçidi var
+not on the map yet	henüz haritada değil
+Junction editor	Kavşak düzenleyici
+Click where the roads meet: their ends become the junction's arms	Yolların buluştuğu yere tıklayın: uçları kavşağın kolları olur
+Click where the junction goes: its arms join the roads they reach there	Kavşağın geleceği yere tıklayın: kolları oradaki ulaştığı yollara bağlanır
+Back to the editor (Esc)	Düzenleyiciye dön (Esc)
+arms joined to roads there; the others get a new road	kol oradaki yollara bağlı; diğerleri yeni yol alır
+A new junction: put it on the map again to join it to the roads there	Yeni bir kavşak: oradaki yollara bağlamak için tekrar haritaya koyun
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Bir şablondan yeniden başla, seçili kolun yol türüyle (Ctrl+Z geri alır)
+From the map…	Haritadan…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Yolların buluştuğu yere haritada tıklayın: uçları kol olur, yanından geçen yol ikiye bölünür, oradaki kavşak devralınır (burada yapılan düzenlemek için açılır)
+Move on the map…	Haritada taşı…
+Put on the map…	Haritaya koy…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Kavşağın geleceği yere haritada tıklayın: her kol, serbest ucuna ulaştığı yola bağlanır (yönünü ve türünü alır), diğerleri yeni yol alır. Siz inşa edene kadar hiçbir şey yapılmaz
+Apply on the map	Haritaya uygula
+Build on the map	Haritada inşa et
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Kavşağı şeritleri ve kaldırımlarıyla tek nesne olarak haritaya koyar: haritadaki yollar kollara kadar kısaltılır veya uzatılır, yolsuz kollara 20 m yol eklenir, zemin buna uydurulur. Tek adım: haritada Ctrl+Z geri alır
+Put it on the map first	Önce haritaya koyun
+Put right what the line at the bottom marks red first (every arm needs a road type)	Önce altta kırmızıyla işaretlenenleri düzeltin (her kolun bir yol türü olmalı)
+Undo in the editor (Ctrl+Z)	Düzenleyicide geri al (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Düzenleyicide yinele (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Seç ve sürükle (V): tutamaçlar şekli değiştirir, adalar ve geçitler taşınır
+Draw a raised island with a kerb, corner by corner (I)	Kaldırım kenarlı yükseltilmiş ada çiz, köşe köşe (I)
+Draw a painted island: hatching on the road (H)	Boyalı ada çiz: yol üzerinde tarama (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Yaya geçidini herhangi bir yere çiz, kaldırımdan veya adadan kaldırıma veya adaya (C)
+Draw a way through from a lane coming in to a lane going out (L)	Gelen bir şeritten giden bir şeride geçiş yolu çiz (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Seçileni sil (Del): geçiş yolu kaldırılır, köşe yine yuvarlak olur
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Seçileni çoğalt (Ctrl+D): adalar, geçitler, şeritler, kollar
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Aynala (M): seçili adalar ve geçitler kendi ortalarına göre; hiçbiri seçili değilse tüm kavşak doğudan batıya
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	Plan ve kavşak 3D olarak yan yana
+Only the plan	Yalnızca plan
+Only the junction in 3D	Yalnızca 3D kavşak
+Show the traffic's ways through	Trafiğin geçiş yollarını göster
+Show the footways' paths	Yaya yollarını göster
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Yakalama: noktalar çeyrek metreye, yönler tam derecelere (sürüklerken Alt: tersi)
+Back to a window	Pencereye dön
+Fill the screen	Ekranı kapla
+put it on the map to build it	inşa etmek için haritaya koyun
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	İnşa edildi: haritada tek adım, orada Ctrl+Z geri alır. Burada değiştirip tekrar uygulayın ya da bu pencereyi kapatın.
+No road ends there: every arm gets a new road	Orada hiçbir yol bitmiyor: her kol yeni yol alır
+Picked	Seçili
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	nesne seçili: Del siler, Ctrl+D çoğaltır, M aynalar
+The junction	Kavşak
+lanes	şerit
+ · road	 · yol
+A new arm halfway round the widest gap, of its neighbour's road type	En geniş boşluğun ortasında yeni bir kol, komşusunun yol türüyle
+Spread evenly	Eşit dağıt
+The arms not joined to roads on the map spread evenly over the room the others leave	Haritadaki yollara bağlı olmayan kollar, diğerlerinin bıraktığı yere eşit dağıtılır
+Turn it	Döndür
+Turn the arms not joined to roads on the map round the centre	Haritadaki yollara bağlı olmayan kolları merkez etrafında döndürün
+Set the kerb's radius of every round corner at once	Tüm yuvarlak köşelerin kaldırım kenarı yarıçapını bir kerede ayarla
+How wide the zebra crossings are along the road (each arm may have its own)	Yaya geçitlerinin yol boyunca genişliği (her kolun kendi genişliği olabilir)
+No zebra crossings over the arms	Kollarda yaya geçidi yok
+Keeps left	Soldan trafik
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Trafik hangi taraftan akar: kaldırım kenarındaki şerit kaldırıma doğru döner. Haritadaki kavşak haritanınkini alır
+All ways through as the arrows give	Tüm geçiş yolları oklara göre
+Forget the ways taken away, added and bent by hand	Elle kaldırılan, eklenen ve bükülen geçiş yollarını unut
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Bunun gibi bir kol daha, yanındaki daha geniş boşluğun ortasında (Ctrl+D)
+Way out	Yön
+Drag or type; or drag the arm's end in the plan	Sürükleyin veya yazın; ya da planda kolun ucunu sürükleyin
+Off the centre	Kayma
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	Kolun orta çizgisi merkezin bu kadar sağında (dışarı bakarken): bir noktada buluşmayan yollar için
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Merkezden kolun ucuna, yolunun bağlandığı yere kadar. Köşelerinin, işaretlerinin ve şeritlerinin gerektirdiğinden asla kısa olmaz
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Bu kolun üzerinde iki yandaki kaldırımları bağlayan yaya geçidi (planda kol boyunca sürükleyin)
+A stop line across the lanes coming in; the ways through begin at it	Gelen şeritleri kesen durma çizgisi; geçiş yolları ondan başlar
+The road	Yol
+Lanes at the stop line	Durma çizgisindeki şeritler
+Pick this lane to set it	Ayarlamak için bu şeridi seçin
+Turn lane across	Karşıdan dönüş şeridi
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Ortada, karşı trafiğin önünden dönmek için bir gelen şerit daha; yol buna geçiş uzunluğunda genişler
+Turn lane by the kerb	Kaldırım kenarında dönüş şeridi
+A lane more coming in, by the kerb, for turning toward it	Kaldırım kenarında, ona doğru dönmek için bir gelen şerit daha
+Lanes as the road's	Yolunki gibi şeritler
+Forget the lanes laid out here: the road's own run straight through	Burada düzenlenen şeritleri unut: yolun kendi şeritleri düz devam eder
+Held for	Korunur
+As given	Verildiği gibi
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Şeritlerin durma çizgisinden sonra düzenini ne kadar koruduğu (dönüş şeridi uzunluğu)
+Over how long the roadway turns from the stop line's lanes into the road's	Yolun gövdesinin durma çizgisindeki şeritlerden yolun şeritlerine ne uzunlukta geçtiği
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Haritadaki yola bağlı: türü o yolunki, böylece hizalanırlar. Başka bir yol türü: kavşağı inşa edin, sonra yolun türünü değiştirin.
+Road type	Yol türü
+Goes	Gidiş yönü
+In	Giriş
+Traffic on it comes into the junction	Üzerindeki trafik kavşağa girer
+Traffic on it leaves the junction	Üzerindeki trafik kavşaktan çıkar
+Across	Enine
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Ortası, dışarı bakarken kolun orta çizgisinin sağında (veya planda sürükleyin)
+How wide it is (or drag its edge's handle in the plan)	Ne kadar geniş olduğu (veya planda kenarının tutamacını sürükleyin)
+Arrows: the ways traffic may go from it	Oklar: buradan trafiğin gidebileceği yönler
+Back the way it came (a U-turn)	Geldiği yöne geri (U dönüşü)
+Turn left	Sola dön
+Turn right	Sağa dön
+As it lies	Konumuna göre
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Konumuyla belirlenir: kaldırım kenarında sola, ortada sağa, arada düz gider
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Konumuyla belirlenir: kaldırım kenarında sağa, ortada sola, arada düz gider
+Lane on its left	Solunda şerit
+A lane like it on its left (looking out along the arm); the lanes further left move over	Solunda onun gibi bir şerit (kol boyunca dışarı bakarken); daha soldaki şeritler kayar
+Lane on its right	Sağında şerit
+A lane like it on its right (looking out along the arm); the lanes further right move over	Sağında onun gibi bir şerit (kol boyunca dışarı bakarken); daha sağdaki şeritler kayar
+This lane goes; the roadway narrows to the others	Bu şerit kaldırılır; yol gövdesi diğerlerine daralır
+The arm's settings	Kolun ayarları
+Pick the arm this lane belongs to	Bu şeridin ait olduğu kolu seçin
+Corner between arms	Kollar arası köşe
+Round	Yuvarlak
+An arc of one radius (drag its diamond in the plan)	Tek yarıçaplı bir yay (planda eşkenar dörtgenini sürükleyin)
+Free	Serbest
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Serbest çizilen bir eğri: planda her kaldırım kenarından ayrıldığı yeri ve iki tutamacını sürükleyin
+Leaves this arm at	Bu koldan ayrıldığı yer
+How far out from the centre the kerb leaves this arm's line	Kaldırım kenarının bu kolun çizgisinden merkezden ne kadar uzakta ayrıldığı
+Meets the next at	Sonrakiyle buluştuğu yer
+How far out from the centre the kerb meets the next arm's line	Kaldırım kenarının sonraki kolun çizgisiyle merkezden ne kadar uzakta buluştuğu
+Pull	Çekme
+How far the curve runs on along this arm's kerb before it bends	Eğrinin bükülmeden önce bu kolun kaldırım kenarı boyunca ne kadar devam ettiği
+How far it comes in along the next arm's kerb	Sonraki kolun kaldırım kenarı boyunca ne kadar girdiği
+Slip lane	Ayrık dönüş şeridi
+With an island	Adayla
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Dönen trafik köşede kendi şeridini kullanır, kavşaktan bir adayla ayrılmıştır, üzerinde yaya geçidi vardır
+How wide the slip lane is	Ayrık dönüş şeridinin genişliği
+The roads'	Yolunkiler gibi
+How wide the footway round this corner is; 0: none	Bu köşedeki kaldırımın genişliği; 0: yok
+crossing and stop line	geçit ve durma çizgisi
+A zebra crossing over this arm	Bu kolun üzerinde yaya geçidi
+At	Yer
+By the corners	Köşelerde
+Its near edge this far out from the centre (or drag it in the plan)	Yakın kenarı merkezden bu kadar uzakta (veya planda sürükleyin)
+The junction's	Kavşağınki gibi
+How wide it is along the road	Yol boyunca genişliği
+After the crossing	Geçitten sonra
+This far out from the centre (or drag it in the plan); the ways through begin at it	Merkezden bu kadar uzakta (veya planda sürükleyin); geçiş yolları ondan başlar
+Island	Ada
+Raised	Yükseltilmiş
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Etrafı kaldırım kenarlı yükseltilmiş, kaldırımlar gibi döşeli; yayalar üzerinden geçebilir
+Only painted on the road: an outline and hatching	Yalnızca yola boyalı: bir çizgi ve tarama
+Rounded	Yuvarlama
+Its corners rounded this much	Köşeleri bu kadar yuvarlatılır
+Corner	Köşe
+East of the centre	Merkezin doğusunda
+North of the centre	Merkezin kuzeyinde
+corners	köşe
+drag them in the plan; Del removes the picked ones	bunları planda sürükleyin; Del seçilenleri kaldırır
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Uçları üzerinde durdukları kaldırıma veya adaya bağlanır (3 m içinde): bunları planda sürükleyin.
+Way through	Geçiş yolu
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Bu geçiş yolu kaldırıldı. "Geçiş yolu" aracıyla yeniden çizin.
+Given by the lane's arrows	Şeridin oklarına göre
+Added by hand	Elle eklendi
+Runs round the slip lane, along its kerb	Ayrık dönüş şeridini kaldırım kenarı boyunca dolaşır
+How far it runs on straight from the stop line before it turns	Dönmeden önce durma çizgisinden düz ne kadar gittiği
+How far it comes in straight to the lane out	Giden şeride düz ne kadar girdiği
+As drawn by itself	Kendi kendine çizildiği gibi
+Forget the bend: the smooth turn again	Bükümü unut: yine yumuşak dönüş
+Drag its two handles in the plan to bend it (round an island, say)	Bükmek için planda iki tutamacını sürükleyin (örneğin bir adanın etrafından)
+Take it away	Kaldır
+No traffic goes this way (Del)	Trafik bu yoldan gitmez (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Adanın köşelerine tıklayın; kapatmak için ilkine tekrar tıklayın, çift tıklayın veya Enter'a basın. Backspace: son köşeyi geri al, Esc: bırak
+Drag from one footway or island across the road to the other: a zebra crossing	Bir kaldırımdan veya adadan yolun karşısına diğerine sürükleyin: yaya geçidi
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Gelen bir şeritten (durma çizgisinden) giden bir şeride sürükleyin: yeni geçiş yolu
+road	yol
+back	geri
+way out	yön
+length	uzunluk
+off the centre	kayma
+lanes hold for	şeritler korunur
+taper	geçiş
+across	enine
+radius	yarıçap
+pull	çekme
+crossing at	geçit yeri
+stop line at	durma çizgisi yeri
+moved by	kayma miktarı
+Show the whole junction (F)	Tüm kavşağı göster (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Sürükle (veya sağ tuşla): görünümü döndür, orta tuşla: kaydır, tekerlek: yakınlaştır

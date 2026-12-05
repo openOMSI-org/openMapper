@@ -4159,3 +4159,279 @@ How long a stretch of the road the view shows (only the view)	Jak długi odcinek
 Bend the stretch to this radius to see the cross-section in a curve: positive to the right, 0 straight (only the view)	Wygnij odcinek do tego promienia, aby zobaczyć przekrój w łuku: dodatni w prawo, 0 prosto (tylko widok)
 Front	Z przodu
 Look along the road from its start	Patrz wzdłuż drogi od jej początku
+Two neighbouring arms are almost parallel: their kerbs are joined straight	Dwa sąsiednie wloty są prawie równoległe: ich krawężniki są łączone prosto
+A junction needs at least two arms	Skrzyżowanie potrzebuje co najmniej dwóch wlotów
+Two arms are too close together: spread them out	Dwa wloty są zbyt blisko siebie: rozsuń je
+The roadway's outline crosses itself: make the corners smaller or the arms longer	Obrys jezdni przecina sam siebie: zmniejsz narożniki lub wydłuż wloty
+A road is too short to reach its arm: make the arm longer or the corner smaller	Droga jest za krótka, by sięgnąć swojego wlotu: wydłuż wlot lub zmniejsz narożnik
+the junction's shape does not close	kształt skrzyżowania się nie zamyka
+Open a map first	Najpierw otwórz mapę
+Every arm needs a road type	Każdy wlot potrzebuje typu drogi
+A junction made to measure where roads meet: its arms, rounded corners, zebra crossings and stop lines, with every lane joined	Skrzyżowanie na miarę tam, gdzie spotykają się drogi: wloty, zaokrąglone narożniki, przejścia dla pieszych i linie zatrzymania, wszystkie pasy połączone
+1. Where	1. Gdzie
+Click the place in the view… (Esc: stop)	Kliknij miejsce w widoku… (Esc: przerwij)
+Pick another place	Wybierz inne miejsce
+Click the place on the map	Kliknij miejsce na mapie
+Click where the roads meet. Road ends near it become the junction's arms, a road running past it is cut in two, and an openMapper junction there is taken over (one made here opens to be changed)	Kliknij tam, gdzie spotykają się drogi. Pobliskie końce dróg staną się wlotami skrzyżowania, droga biegnąca obok zostanie przecięta na dwie, a skrzyżowanie openMapper w tym miejscu zostanie przejęte (zrobione tutaj otworzy się do zmiany)
+At the middle of the view	Na środku widoku
+Start at the point the view looks at, from the roads there	Zacznij w punkcie, na który patrzy widok, od tamtejszych dróg
+Pick the place where the junction goes. Its roads are found there; then set each arm and build it.	Wybierz miejsce na skrzyżowanie. Jego drogi zostaną tam znalezione; potem ustaw każdy wlot i zbuduj je.
+joined to roads on the map	połączone z drogami na mapie
+with a new road	z nową drogą
+Takes the place of the junction that is there now	Zastąpi skrzyżowanie, które jest tam teraz
+2. Arms	2. Wloty
+Each road running out of the junction. Pick one to set it; it is marked orange in the view	Każda droga wychodząca ze skrzyżowania. Wybierz wlot, aby go ustawić; w widoku jest zaznaczony na pomarańczowo
+no road type	brak typu drogi
+· road on the map	· droga na mapie
+· new road	· nowa droga
+Pick this arm to set it	Wybierz ten wlot, aby go ustawić
+Add an arm	Dodaj wlot
+A new arm halfway round the widest gap, with a new road of its neighbour's type	Nowy wlot w połowie najszerszej przerwy, z nową drogą typu sąsiada
+Spread the new arms evenly	Rozłóż nowe wloty równomiernie
+The arms with a new road spread evenly over the room the roads on the map leave	Wloty z nową drogą rozkładają się równomiernie w miejscu, które zostawiają drogi na mapie
+3. The whole junction	3. Całe skrzyżowanie
+How wide the zebra crossings are along the road	Szerokość przejść dla pieszych wzdłuż drogi
+All on	Wszystkie
+A zebra crossing on every arm	Przejście dla pieszych na każdym wlocie
+All off	Żadne
+No zebra crossings	Bez przejść dla pieszych
+Every corner	Wszystkie narożniki
+Set the kerb's radius of every corner at once	Ustaw promień krawężnika wszystkich narożników naraz
+Take back the last change made in the creator	Cofnij ostatnią zmianę w edytorze skrzyżowań
+Do again what was taken back	Ponów cofnięte
+4. Build	4. Zbuduj
+Apply the changes	Zastosuj zmiany
+Build the junction	Zbuduj skrzyżowanie
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road to go on from, the ground is brought to it. One step: Ctrl+Z takes it back	Umieszcza skrzyżowanie na mapie jako jeden obiekt z pasami i chodnikami: drogi na mapie są skracane lub przedłużane do jego wlotów, wloty bez drogi dostają drogę 20 m, teren zostaje dopasowany. Jeden krok: Ctrl+Z go cofa
+Put right what is marked red first (every arm needs a road type)	Najpierw popraw to, co zaznaczone na czerwono (każdy wlot potrzebuje typu drogi)
+Discard	Odrzuć
+Forget this junction without building it (the map stays as it is)	Porzuć to skrzyżowanie bez budowania (mapa się nie zmienia)
+In the view: yellow lines are the traffic's lanes, blue ones the footways, the dots the arms' ends.	W widoku: żółte linie to pasy ruchu, niebieskie to chodniki, kropki to końce wlotów.
+This arm goes; a road of the map it joined stays as it is	Ten wlot zostanie usunięty; droga na mapie, z którą był połączony, pozostaje bez zmian
+The way the arm leaves the junction, in degrees clockwise from north	Kierunek, w którym wlot wychodzi ze skrzyżowania, w stopniach zgodnie z ruchem wskazówek zegara od północy
+Turning an arm joined to a road bends the road's end onto it with a short piece	Obrót wlotu połączonego z drogą dogina do niego koniec drogi krótkim odcinkiem
+Drag or type the direction	Przeciągnij lub wpisz kierunek
+Turn it 15° anticlockwise	Obróć o 15° przeciwnie do ruchu wskazówek zegara
+Turn it 15° clockwise	Obróć o 15° zgodnie z ruchem wskazówek zegara
+Corner to arm	Narożnik do wlotu
+The kerb's radius round the corner between this arm and the next one clockwise	Promień krawężnika na narożniku między tym wlotem a następnym zgodnie z ruchem wskazówek zegara
+Bigger: a wider, smoother turn and longer arms; 0: a sharp corner	Większy: szerszy, łagodniejszy zakręt i dłuższe wloty; 0: ostry narożnik
+From the junction's centre to the arm's end, where its road joins	Od środka skrzyżowania do końca wlotu, gdzie dochodzi jego droga
+Shortest	Najkrótsza
+As short as its corners, crossing and stop line allow	Tak krótki, jak pozwalają narożniki, przejście i linia zatrzymania
+It is never shorter than its corners and markings need	Nigdy nie krótszy, niż potrzebują narożniki i oznakowanie
+Markings	Oznakowanie
+Zebra crossing	Przejście dla pieszych
+A zebra crossing over this arm, with a footway over it joining the corners' footways	Przejście dla pieszych przez ten wlot, z chodnikiem łączącym chodniki narożników
+A stop line across the lanes coming in	Linia zatrzymania w poprzek wjeżdżających pasów
+footways	chodniki
+kerb	krawężnik
+Joined to the road on the map: its lanes and widths are that road's, so they line up. Another road type: build the junction, then change the road's type.	Połączony z drogą na mapie: pasy i szerokości są wzięte z tej drogi, aby się zgadzały. Inny typ drogi: zbuduj skrzyżowanie, potem zmień typ drogi.
+Road type (sets the lanes, widths and footways)	Typ drogi (ustala pasy, szerokości i chodniki)
+Lanes in	Pasy: wejście
+Search road types	Szukaj typów dróg
+Words of the road type's name or folder	Słowa z nazwy lub folderu typu drogi
+No road type loaded so far fits: wait a moment, search, or make one	Żaden dotąd wczytany typ drogi nie pasuje: poczekaj chwilę, wyszukaj lub utwórz własny
+Make a road type…	Utwórz typ drogi…
+Opens the road types window, where a road of any lanes and widths is made; it then shows in this list	Otwiera okno typów dróg, w którym powstaje droga o dowolnych pasach i szerokościach; potem pojawi się na tej liście
+Built: one step, Ctrl+Z takes it back. Change it here and apply again, or close this window.	Zbudowano: jeden krok, Ctrl+Z go cofa. Zmień tutaj i zastosuj ponownie albo zamknij to okno.
+Complex junction built	Zbudowano skrzyżowanie złożone
+No road ends there: a new crossing of four arms to begin with	Nie ma tam końców dróg: na początek nowe skrzyżowanie z czterema wlotami
+A road runs past there: it is cut in two, two arms. Add the others	Tam biegnie droga: zostaje przecięta na dwie, to dwa wloty. Dodaj pozostałe
+road ends found: each is an arm	końców dróg znaleziono: każdy jest wlotem
+Show only road types with so many lanes	Pokaż tylko typy dróg z taką liczbą pasów
+Change in the junction creator…	Zmień w edytorze skrzyżowań…
+Opens this junction in the complex junction creator: its arms, corners, crossings and road types	Otwiera to skrzyżowanie w edytorze skrzyżowań złożonych: wloty, narożniki, przejścia i typy dróg
+Make it a complex junction…	Zrób z niego skrzyżowanie złożone…
+Opens the complex junction creator on the roads of this automatic junction: corners, crossings and markings of your own	Otwiera edytor skrzyżowań złożonych na drogach tego automatycznego skrzyżowania: własne narożniki, przejścia i oznakowanie
+A slip lane needs a round corner: give the corner a radius	Łącznica wymaga zaokrąglonego narożnika: ustaw narożnikowi promień
+The slip lane's corner is too small for its island: make the corner's radius bigger or the slip lane narrower	Narożnik łącznicy jest za mały dla jej wysepki: zwiększ promień narożnika lub zwęź łącznicę
+A way through crosses an island: bend it round, or move the island	Przejazd biegnie przez wysepkę: zagnij go dookoła albo przesuń wysepkę
+a lane has no lane of the road to come from or go on in	pas nie ma pasa drogi, z którego by wyjeżdżał ani na który by wjeżdżał
+A junction keeps two arms at least	Skrzyżowanie zachowuje co najmniej dwa ramiona
+An arm keeps one lane at least	Ramię zachowuje co najmniej jeden pas
+An island keeps three corners at least: delete the island instead	Wysepka zachowuje co najmniej trzy narożniki: zamiast tego usuń całą wysepkę
+Arms joined to roads on the map cannot be mirrored: mirror it before putting it on the map	Ramion połączonych z drogami mapy nie można odbić: odbij je, zanim postawisz skrzyżowanie na mapie
+Crossroads	Skrzyżowanie czterowlotowe
+Four arms at right angles	Cztery ramiona pod kątem prostym
+T junction	Skrzyżowanie w kształcie litery T
+A road ending at another that runs on	Droga kończąca się na innej, która biegnie dalej
+Y junction	Skrzyżowanie w kształcie litery Y
+Three arms, two of them at a sharp angle	Trzy ramiona, dwa z nich pod ostrym kątem
+Five arms	Pięć ramion
+Five arms at uneven angles	Pięć ramion pod nierównymi kątami
+Crossroads with turn lanes	Skrzyżowanie z pasami do skrętu
+Every arm widens to a lane of its own for turning across, with a splitter island	Każde ramię rozszerza się do osobnego pasa do skrętu w lewo przez przeciwny ruch, z wysepką rozdzielającą
+Crossroads with slip lanes	Skrzyżowanie z łącznicami
+Every corner has a slip lane cut off by an island, with a crossing over it	Każdy narożnik ma łącznicę oddzieloną wysepką, z przejściem dla pieszych przez nią
+not on the map yet	jeszcze nie na mapie
+Junction editor	Edytor skrzyżowań
+Click where the roads meet: their ends become the junction's arms	Kliknij tam, gdzie drogi się spotykają: ich końce staną się ramionami skrzyżowania
+Click where the junction goes: its arms join the roads they reach there	Kliknij, gdzie ma być skrzyżowanie: jego ramiona połączą się z drogami, do których tam sięgną
+Back to the editor (Esc)	Wróć do edytora (Esc)
+arms joined to roads there; the others get a new road	ramion połączonych z drogami w tym miejscu; pozostałe dostaną nową drogę
+A new junction: put it on the map again to join it to the roads there	Nowe skrzyżowanie: postaw je na mapie ponownie, aby połączyć je z drogami w tym miejscu
+Start again from a template, with the road type of the arm picked (Ctrl+Z takes it back)	Zacznij od nowa od szablonu, z typem drogi wybranego ramienia (Ctrl+Z cofa)
+From the map…	Z mapy…
+Click on the map where roads meet: their ends become the arms, a road running past is cut in two, a junction there is taken over (one made here opens to be changed)	Kliknij na mapie, gdzie spotykają się drogi: ich końce staną się ramionami, droga przebiegająca obok zostanie przecięta na dwie, skrzyżowanie w tym miejscu zostanie przejęte (to zrobione tutaj otworzy się do zmian)
+Move on the map…	Przestaw na mapie…
+Put on the map…	Postaw na mapie…
+Click on the map where the junction goes: each arm joins the road whose free end it reaches there (taking its direction and type), the others get a new road. Nothing is built until you build it	Kliknij na mapie, gdzie ma być skrzyżowanie: każde ramię połączy się z drogą, której wolny koniec tam sięga (przejmując jej kierunek i typ), pozostałe dostaną nową drogę. Nic nie powstaje, dopóki nie zbudujesz
+Apply on the map	Zastosuj na mapie
+Build on the map	Zbuduj na mapie
+Puts the junction on the map as one object with its lanes and footways: the roads on the map are cut back or carried on to its arms, arms with no road get a 20 m road, the ground is brought to it. One step: Ctrl+Z on the map takes it back	Stawia skrzyżowanie na mapie jako jeden obiekt z pasami i chodnikami: drogi mapy są skracane lub przedłużane do ramion, ramiona bez drogi dostają drogę o długości 20 m, teren jest dopasowywany. Jeden krok: Ctrl+Z na mapie go cofa
+Put it on the map first	Najpierw postaw je na mapie
+Put right what the line at the bottom marks red first (every arm needs a road type)	Najpierw popraw to, co na dole zaznaczono na czerwono (każde ramię potrzebuje typu drogi)
+Undo in the editor (Ctrl+Z)	Cofnij w edytorze (Ctrl+Z)
+Redo in the editor (Ctrl+Y)	Ponów w edytorze (Ctrl+Y)
+Pick and drag (V): handles reshape, islands and crossings move	Wybieranie i przeciąganie (V): uchwyty zmieniają kształt, wysepki i przejścia się przesuwają
+Draw a raised island with a kerb, corner by corner (I)	Narysuj podniesioną wysepkę z krawężnikiem, narożnik po narożniku (I)
+Draw a painted island: hatching on the road (H)	Narysuj wysepkę malowaną: kreskowanie na drodze (H)
+Draw a zebra crossing anywhere, from footway or island to footway or island (C)	Narysuj przejście dla pieszych gdziekolwiek, od chodnika lub wysepki do chodnika lub wysepki (C)
+Draw a way through from a lane coming in to a lane going out (L)	Poprowadź przejazd od pasa wjazdowego do pasa wyjazdowego (L)
+Delete what is picked (Del): a way through is taken away, a corner goes back to round	Usuń zaznaczone (Del): przejazd znika, narożnik znów jest okrągły
+Duplicate what is picked (Ctrl+D): islands, crossings, lanes, arms	Duplikuj zaznaczone (Ctrl+D): wysepki, przejścia, pasy, ramiona
+Mirror (M): the islands and crossings picked about their middle; with nothing of them picked, the whole junction east to west	Odbicie (M): zaznaczone wysepki i przejścia względem ich środka; gdy żadnych nie zaznaczono, całe skrzyżowanie ze wschodu na zachód
+2D + 3D	2D + 3D
+The plan and the junction in 3D side by side	Plan i skrzyżowanie w 3D obok siebie
+Only the plan	Tylko plan
+Only the junction in 3D	Tylko skrzyżowanie w 3D
+Show the traffic's ways through	Pokaż przejazdy ruchu
+Show the footways' paths	Pokaż ścieżki chodników
+Snap: points to a quarter metre, directions to whole degrees (Alt while dragging: the other way)	Przyciąganie: punkty do ćwierć metra, kierunki do pełnych stopni (Alt podczas przeciągania: odwrotnie)
+Back to a window	Wróć do okna
+Fill the screen	Na cały ekran
+put it on the map to build it	postaw je na mapie, aby je zbudować
+Built: one step on the map, Ctrl+Z there takes it back. Change it here and apply again, or close this window.	Zbudowano: jeden krok na mapie, Ctrl+Z tam go cofa. Zmieniaj tutaj i zastosuj ponownie albo zamknij to okno.
+No road ends there: every arm gets a new road	Żadna droga tam nie kończy się: każde ramię dostanie nową drogę
+Picked	Zaznaczono
+things picked: Del deletes them, Ctrl+D duplicates, M mirrors	obiektów zaznaczonych: Del usuwa je, Ctrl+D duplikuje, M odbija
+The junction	Skrzyżowanie
+lanes	pasów
+ · road	 · droga
+A new arm halfway round the widest gap, of its neighbour's road type	Nowe ramię w połowie najszerszej przerwy, z typem drogi sąsiada
+Spread evenly	Rozmieść równo
+The arms not joined to roads on the map spread evenly over the room the others leave	Ramiona niepołączone z drogami mapy są rozmieszczane równo na miejscu, które zostawiły pozostałe
+Turn it	Obróć
+Turn the arms not joined to roads on the map round the centre	Obróć ramiona niepołączone z drogami mapy wokół środka
+Set the kerb's radius of every round corner at once	Ustaw promień krawężnika wszystkich okrągłych narożników naraz
+How wide the zebra crossings are along the road (each arm may have its own)	Jak szerokie są przejścia dla pieszych wzdłuż drogi (każde ramię może mieć własne)
+No zebra crossings over the arms	Bez przejść dla pieszych na ramionach
+Keeps left	Ruch lewostronny
+Which side traffic keeps: the kerb's lane turns toward the kerb. A junction on the map takes the map's	Po której stronie jedzie ruch: pas przy krawężniku skręca w stronę krawężnika. Skrzyżowanie na mapie przejmuje ustawienie mapy
+All ways through as the arrows give	Wszystkie przejazdy według strzałek
+Forget the ways taken away, added and bent by hand	Zapomnij przejazdy usunięte, dodane i wygięte ręcznie
+Another arm like this one, halfway into the wider gap beside it (Ctrl+D)	Jeszcze jedno takie ramię, w połowie szerszej przerwy obok (Ctrl+D)
+Way out	Kierunek
+Drag or type; or drag the arm's end in the plan	Przeciągnij lub wpisz; albo przeciągnij koniec ramienia na planie
+Off the centre	Przesunięcie
+The arm's middle line this far right of the centre (looking out): roads that do not meet at one point	Oś ramienia przesunięta o tyle w prawo od środka (patrząc na zewnątrz): drogi, które nie spotykają się w jednym punkcie
+From the centre to the arm's end, where its road joins. It is never shorter than its corners, markings and lanes need	Od środka do końca ramienia, gdzie dołącza droga. Nigdy krócej, niż potrzebują jego narożniki, oznakowanie i pasy
+Zebra	Zebra
+A zebra crossing over this arm, joining the footways either side (drag it along the arm in the plan)	Przejście dla pieszych przez to ramię, łączące chodniki po obu stronach (przeciągaj je wzdłuż ramienia na planie)
+A stop line across the lanes coming in; the ways through begin at it	Linia zatrzymania w poprzek pasów wjazdowych; od niej zaczynają się przejazdy
+The road	Droga
+Lanes at the stop line	Pasy przy linii zatrzymania
+Pick this lane to set it	Wybierz ten pas, aby go ustawić
+Turn lane across	Pas do skrętu przez przeciwny ruch
+A lane more coming in, by the middle, for turning across the traffic; the road widens to it over the taper	Jeszcze jeden pas wjazdowy, przy środku, do skrętu przez ruch z przeciwka; droga rozszerza się do niego na odcinku przejściowym
+Turn lane by the kerb	Pas do skrętu przy krawężniku
+A lane more coming in, by the kerb, for turning toward it	Jeszcze jeden pas wjazdowy, przy krawężniku, do skrętu w jego stronę
+Lanes as the road's	Pasy jak na drodze
+Forget the lanes laid out here: the road's own run straight through	Zapomnij pasy ustawione tutaj: pasy samej drogi biegną prosto
+Held for	Utrzymane na
+As given	Jak ustawiono
+How far the lanes keep the stop line's layout past it (a turn lane's length)	Jak daleko za linią zatrzymania pasy zachowują jej układ (długość pasa do skrętu)
+Over how long the roadway turns from the stop line's lanes into the road's	Na jakiej długości jezdnia przechodzi od pasów przy linii zatrzymania do pasów drogi
+Joined to the road on the map: its type is that road's, so they line up. Another road type: build the junction, then change the road's type.	Połączone z drogą na mapie: jego typ jest typem tej drogi, więc się schodzą. Inny typ drogi: zbuduj skrzyżowanie, a potem zmień typ drogi.
+Road type	Typ drogi
+Goes	Kierunek ruchu
+In	Wjazd
+Traffic on it comes into the junction	Ruch na nim wjeżdża na skrzyżowanie
+Traffic on it leaves the junction	Ruch na nim opuszcza skrzyżowanie
+Across	Poprzecznie
+Its middle, right of the arm's middle line looking out (or drag it in the plan)	Jego środek, na prawo od osi ramienia, patrząc na zewnątrz (lub przeciągnij na planie)
+How wide it is (or drag its edge's handle in the plan)	Jak jest szeroki (lub przeciągnij uchwyt jego krawędzi na planie)
+Arrows: the ways traffic may go from it	Strzałki: dokąd ruch może jechać z tego pasa
+Back the way it came (a U-turn)	Z powrotem tam, skąd przyjechał (zawracanie)
+Turn left	W lewo
+Turn right	W prawo
+As it lies	Według położenia
+Given by where it lies: by the kerb it turns left, by the middle right, between straight on	Zależnie od położenia: przy krawężniku skręca w lewo, przy środku w prawo, pomiędzy prosto
+Given by where it lies: by the kerb it turns right, by the middle left, between straight on	Zależnie od położenia: przy krawężniku skręca w prawo, przy środku w lewo, pomiędzy prosto
+Lane on its left	Pas po lewej
+A lane like it on its left (looking out along the arm); the lanes further left move over	Taki sam pas po jego lewej (patrząc na zewnątrz wzdłuż ramienia); pasy dalej w lewo się przesuwają
+Lane on its right	Pas po prawej
+A lane like it on its right (looking out along the arm); the lanes further right move over	Taki sam pas po jego prawej (patrząc na zewnątrz wzdłuż ramienia); pasy dalej w prawo się przesuwają
+This lane goes; the roadway narrows to the others	Ten pas znika; jezdnia zwęża się do pozostałych
+The arm's settings	Ustawienia ramienia
+Pick the arm this lane belongs to	Wybierz ramię, do którego należy ten pas
+Corner between arms	Narożnik między ramionami
+Round	Okrągły
+An arc of one radius (drag its diamond in the plan)	Łuk o jednym promieniu (przeciągnij jego romb na planie)
+Free	Dowolny
+A curve drawn freely: drag where it leaves each kerb and its two handles in the plan	Krzywa rysowana dowolnie: na planie przeciągaj miejsca, w których odchodzi od każdego krawężnika, oraz jej dwa uchwyty
+Leaves this arm at	Odchodzi od tego ramienia na
+How far out from the centre the kerb leaves this arm's line	Jak daleko od środka krawężnik odchodzi od osi tego ramienia
+Meets the next at	Dochodzi do następnego na
+How far out from the centre the kerb meets the next arm's line	Jak daleko od środka krawężnik dochodzi do osi następnego ramienia
+Pull	Naciąg
+How far the curve runs on along this arm's kerb before it bends	Jak daleko krzywa biegnie wzdłuż krawężnika tego ramienia, zanim się zagnie
+How far it comes in along the next arm's kerb	Jak daleko dochodzi wzdłuż krawężnika następnego ramienia
+Slip lane	Łącznica
+With an island	Z wysepką
+Turning traffic takes a lane of its own round the corner, cut off from the junction by an island, with a zebra crossing over it	Skręcający ruch jedzie własnym pasem wokół narożnika, oddzielonym od skrzyżowania wysepką, z przejściem dla pieszych przez niego
+How wide the slip lane is	Jak szeroka jest łącznica
+The roads'	Jak dróg
+How wide the footway round this corner is; 0: none	Jak szeroki jest chodnik wokół tego narożnika; 0: brak
+crossing and stop line	przejście i linia zatrzymania
+A zebra crossing over this arm	Przejście dla pieszych przez to ramię
+At	Na
+By the corners	Przy narożnikach
+Its near edge this far out from the centre (or drag it in the plan)	Jego bliższa krawędź w takiej odległości od środka (lub przeciągnij na planie)
+The junction's	Jak skrzyżowania
+How wide it is along the road	Jak jest szerokie wzdłuż drogi
+After the crossing	Za przejściem
+This far out from the centre (or drag it in the plan); the ways through begin at it	W takiej odległości od środka (lub przeciągnij na planie); od niej zaczynają się przejazdy
+Island	Wysepka
+Raised	Podniesiona
+Raised with a kerb round it, paved like the footways; walkers may cross over it	Podniesiona, z krawężnikiem wokoło, wybrukowana jak chodniki; piesi mogą ją przechodzić
+Only painted on the road: an outline and hatching	Tylko namalowana na drodze: kontur i kreskowanie
+Rounded	Zaokrąglenie
+Its corners rounded this much	O tyle zaokrąglone narożniki
+Corner	Narożnik
+East of the centre	Na wschód od środka
+North of the centre	Na północ od środka
+corners	narożników
+drag them in the plan; Del removes the picked ones	przeciągaj je na planie; Del usuwa zaznaczone
+Its ends join the footway or island they lie on (within 3 m): drag them in the plan.	Jego końce łączą się z chodnikiem lub wysepką, na której leżą (w promieniu 3 m): przeciągaj je na planie.
+Way through	Przejazd
+This way is taken away. Draw it again with the Connect tool, or delete nothing.	Ten przejazd jest usunięty. Poprowadź go ponownie narzędziem „Przejazd".
+Given by the lane's arrows	Według strzałek pasa
+Added by hand	Dodany ręcznie
+Runs round the slip lane, along its kerb	Biegnie wokół łącznicy, wzdłuż jej krawężnika
+How far it runs on straight from the stop line before it turns	Jak daleko biegnie prosto od linii zatrzymania, zanim skręci
+How far it comes in straight to the lane out	Jak daleko dochodzi prosto do pasa wyjazdowego
+As drawn by itself	Jak narysowany sam
+Forget the bend: the smooth turn again	Zapomnij wygięcie: znów gładki skręt
+Drag its two handles in the plan to bend it (round an island, say)	Przeciągnij jego dwa uchwyty na planie, aby go wygiąć (na przykład wokół wysepki)
+Take it away	Usuń przejazd
+No traffic goes this way (Del)	Ruch tędy nie jedzie (Del)
+Click the island's corners; click the first again, double-click or press Enter to close it. Backspace: the last corner back, Esc: stop	Klikaj narożniki wysepki; kliknij pierwszy ponownie, kliknij dwukrotnie lub naciśnij Enter, aby ją zamknąć. Backspace: cofnij ostatni narożnik, Esc: przerwij
+Drag from one footway or island across the road to the other: a zebra crossing	Przeciągnij od jednego chodnika lub wysepki przez drogę do drugiego: przejście dla pieszych
+Drag from a lane coming in (at its stop line) to a lane going out: a new way through	Przeciągnij od pasa wjazdowego (przy jego linii zatrzymania) do pasa wyjazdowego: nowy przejazd
+road	droga
+back	zawracanie
+way out	kierunek
+length	długość
+off the centre	przesunięcie
+lanes hold for	pasy utrzymane na
+taper	zmiana szerokości
+across	poprzecznie
+radius	promień
+pull	naciąg
+crossing at	przejście na
+stop line at	linia zatrzymania na
+moved by	przesunięte o
+Show the whole junction (F)	Pokaż całe skrzyżowanie (F)
+Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Przeciągnij (lub prawym): obróć widok, środkowym: przesuń, kółko: powiększ
