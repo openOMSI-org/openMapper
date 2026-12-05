@@ -182,6 +182,9 @@ pub struct Texts {
 
 const EPS: f32 = 0.01;
 
+/// A profile point: x across, height, u, v per metre.
+type Point = (f32, f32, f32, f32);
+
 /// The road types of a bay (see [`Texts`]); None where the type has no roadway, or nothing
 /// beyond its kerb on that side (there is no kerb to move out).
 pub fn bay_texts(text: &str, pside: f64, depth: f64) -> Option<Texts> {
@@ -200,10 +203,10 @@ pub fn bay_texts(text: &str, pside: f64, depth: f64) -> Option<Texts> {
         match i.tag.as_str() {
             "[profile]" => groups.push((ix, Vec::new())),
             "[profilepnt]" => {
-                if let Some(g) = groups.last_mut() {
-                    if g.1.last().map(|l| *l + 1 == ix).unwrap_or(ix == g.0 + 1) {
-                        g.1.push(ix);
-                    }
+                if let Some(g) = groups.last_mut()
+                    && g.1.last().map(|l| *l + 1 == ix).unwrap_or(ix == g.0 + 1)
+                {
+                    g.1.push(ix);
                 }
             }
             _ => {}
@@ -217,8 +220,8 @@ pub fn bay_texts(text: &str, pside: f64, depth: f64) -> Option<Texts> {
     let mut drop_stretch: Vec<usize> = Vec::new();
     let mut drop_foot: Vec<usize> = Vec::new();
     let (mut footway, mut top) = (0.0f32, road_h);
-    // the roadway's profile at the kerb: its texture, the kerb's point, and u along x
-    let mut asphalt: Option<(String, (f32, f32, f32, f32), f32, (f32, f32))> = None;
+    // the roadway's profile at the kerb: its texture, the kerb's point, u along x, its x range
+    let mut asphalt: Option<(String, Point, f32, (f32, f32))> = None;
     for (pix, pts) in &groups {
         let p: Vec<(usize, (f32, f32, f32, f32))> = pts.iter().filter_map(|i| point(*i).map(|q| (*i, q))).collect();
         let keep: Vec<bool> = p.iter().map(|(_, q)| !beyond(q.0) && !(at_edge(q.0) && q.1 > road_h + 0.03)).collect();
@@ -260,8 +263,7 @@ pub fn bay_texts(text: &str, pside: f64, depth: f64) -> Option<Texts> {
     // the lanes: those beyond the kerb are the footway's
     let mut lanes: Vec<Lane> = Vec::new();
     let mut gone_paths: Vec<usize> = Vec::new();
-    let mut path_no = 0;
-    for i in items.iter().filter(|i| i.tag == "[path]") {
+    for (path_no, i) in items.iter().filter(|i| i.tag == "[path]").enumerate() {
         let v = i.values();
         if v.len() >= 5 {
             if beyond(v[1].1) {
@@ -270,7 +272,6 @@ pub fn bay_texts(text: &str, pside: f64, depth: f64) -> Option<Texts> {
                 lanes.push(Lane { x: v[1].1, y: v[2].1, width: v[3].1, direction: v[4].1 as i32 });
             }
         }
-        path_no += 1;
     }
     let lane = lanes.iter().copied().max_by(|a, b| (a.x * s).total_cmp(&(b.x * s)));
     let centre = (lo + hi) / 2.0;
@@ -328,7 +329,7 @@ pub fn bay_texts(text: &str, pside: f64, depth: f64) -> Option<Texts> {
         let (ua, ub) = if k % 2 == 0 { (u_c - half_u, u_c + half_u) } else { (u_c + half_u, u_c - half_u) };
         // (points left to right, as the roadway's: the face looks up)
         let (p, q) = if s > 0.0 { ((xa, ua), (xb, ub)) } else { ((xb, ub), (xa, ua)) };
-        add.push(Item::new("[profile]", &[tex.clone()]));
+        add.push(Item::new("[profile]", std::slice::from_ref(&tex)));
         add.push(Item::new("[profilepnt]", &[num(p.0), num(at.1), num(p.1), num(at.3)]));
         add.push(Item::new("[profilepnt]", &[num(q.0), num(at.1), num(q.1), num(at.3)]));
     }
@@ -575,7 +576,7 @@ pub fn biarc(p0: DVec2, h0: f64, p1: DVec2, h1: f64) -> Option<[Seg; 2]> {
         }
         (-b - disc.sqrt()) / (2.0 * a)
     };
-    if !(d > 0.0) || !d.is_finite() {
+    if d.is_nan() || d <= 0.0 || !d.is_finite() {
         return None;
     }
     let j = (p0 + t0 * d + p1 - t1 * d) / 2.0;

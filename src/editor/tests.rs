@@ -4477,6 +4477,37 @@ fn a_bus_bay_keeps_the_road_and_lays_the_footway_round_it() {
     }
 }
 
+/// Markings only when asked for: a dashed line laid as a marking spline along the bay; a stop
+/// asked for where the catalogue has none is left out, and said so.
+#[test]
+fn a_bus_bay_paints_markings_only_when_asked() {
+    let (ed, _a, dir, _) = lay_bay("nomarks", 5.0, false);
+    let t = &ed.doc.as_ref().unwrap().tiles[&(0, 0)].tile;
+    assert!(!t.splines.iter().any(|s| s.file.to_lowercase().contains("marks")), "no markings unless ticked");
+    let _ = std::fs::remove_dir_all(&dir);
+    let (mut assets, dir, plain, _) = pocket_fixture("marks");
+    let mut doc = flat_map(1);
+    doc.dir = dir.join("content").join("maps").join("Bay");
+    doc.tiles.get_mut(&(0, 0)).unwrap().tile.splines.push(MapSpline { file: plain, id: 1, pos: [150.0, 80.0, 0.0], heading: 0.0, length: 100.0, ..Default::default() });
+    let mut ed = Editor::default();
+    ed.content_dir = Some(dir.join("content"));
+    ed.open(doc);
+    ed.set_tool(Tool::Roads);
+    ed.bus_pocket = true;
+    ed.pocket_marks = true;
+    ed.pocket_stop = true;
+    ed.cursor = Some(DVec3::new(155.0, 130.0, 0.0));
+    ed.bay_click(&mut assets, &Library::default());
+    let t = &ed.doc.as_ref().unwrap().tiles[&(0, 0)].tile;
+    let marks: Vec<&MapSpline> = t.splines.iter().filter(|s| s.file.to_lowercase().contains("marks")).collect();
+    assert!(!marks.is_empty(), "a dashed line");
+    // (along the roadway's edge, just inside the bay, the whole bay long)
+    assert!(marks.iter().all(|s| (s.pos[0] - 153.7).abs() < 1e-6), "{:?}", marks.iter().map(|s| s.pos).collect::<Vec<_>>());
+    assert!((marks.iter().map(|s| s.length).sum::<f64>() - 50.0).abs() < 1e-6);
+    assert!(t.objects.is_empty() && ed.toasts.last().map(|m| m.error).unwrap_or(false), "no stop in the catalogue: said, none placed");
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
 /// A road drawn mirrored has its sides the other way round in its type: the bay is still cut
 /// in on the side the cursor is on, outwards.
 #[test]

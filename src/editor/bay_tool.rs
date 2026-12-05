@@ -234,22 +234,22 @@ impl Editor {
         }
         // a dashed line between the lane and the bay, painted as the junction editor paints
         // its lines: a thin spline over the asphalt
-        if self.pocket_marks {
-            if let Some(content) = self.content_dir.clone() {
-                let paint = crate::mark_spline::Paint { style: crate::mark_spline::PaintStyle::Dashed, width: 0.25, dash: 3.0, gap: 3.0, ..Default::default() };
-                let rel = match self.bay_mark.clone() {
-                    Some(r) => r,
-                    None => {
-                        crate::hot::own_change();
-                        let r = paint.write(&content).map_err(|e| e.to_string())?;
-                        self.bay_mark = Some(r.clone());
-                        r
-                    }
-                };
-                // (along the edge itself, the bay's side of it, so the road's own edge line stays seen)
-                let segs = road.parallel(from, to, edge + side.sign() * 0.2).unwrap_or_default();
-                pieces.extend(chain_of_segs(&rel, &segs, &road, false, sec.road_h as f64 + 0.012, 0.0).into_iter().map(|p| (Part::Mark, p)));
-            }
+        if self.pocket_marks
+            && let Some(content) = self.content_dir.clone()
+        {
+            let paint = crate::mark_spline::Paint { style: crate::mark_spline::PaintStyle::Dashed, width: 0.25, dash: 3.0, gap: 3.0, ..Default::default() };
+            let rel = match self.bay_mark.clone() {
+                Some(r) => r,
+                None => {
+                    crate::hot::own_change();
+                    let r = paint.write(&content).map_err(|e| e.to_string())?;
+                    self.bay_mark = Some(r.clone());
+                    r
+                }
+            };
+            // (along the edge itself, the bay's side of it, so the road's own edge line stays seen)
+            let segs = road.parallel(from, to, edge + side.sign() * 0.2).unwrap_or_default();
+            pieces.extend(chain_of_segs(&rel, &segs, &road, false, sec.road_h as f64 + 0.012, 0.0).into_iter().map(|p| (Part::Mark, p)));
         }
         // a stop on the footway beside the middle of the stop, facing the bay's traffic
         let stop = self.pocket_stop.then(|| {
@@ -294,7 +294,8 @@ impl Editor {
         }
         self.history.touch_global(doc);
         match lay(doc, &plan) {
-            Ok(stretch) => {
+            // (the bay's road and footway selected: what was laid is seen)
+            Ok(laid) => {
                 let mut note = None;
                 if let Some((pos, heading, length)) = plan.stop {
                     match &stop_file {
@@ -310,7 +311,7 @@ impl Editor {
                     }
                 }
                 self.history.commit();
-                self.set_selection(stretch.into_iter().map(|(k, id)| Sel::Spline(k, id)).collect());
+                self.set_selection(laid.into_iter().map(|(k, id)| Sel::Spline(k, id)).collect());
                 match note {
                     Some(n) => self.error(n),
                     None => self.toast(match plan.side {
@@ -368,7 +369,7 @@ impl Editor {
 }
 
 /// Lay the planned bay: the road cut at its two ends and its stretch retyped, the footway, the
-/// bus lane and the marking laid, each its own chain. The stretch's pieces.
+/// bus lane and the marking laid, each its own chain. The stretch's pieces and the footway's.
 fn lay(doc: &mut Document, plan: &BayPlan) -> Result<Vec<(TileKey, i64)>, String> {
     let (k, id) = plan.road;
     let cut = crate::pocket::cut_out(doc, k, id, plan.from, plan.to).map_err(|e| e.to_string())?;
@@ -388,6 +389,7 @@ fn lay(doc: &mut Document, plan: &BayPlan) -> Result<Vec<(TileKey, i64)>, String
             t.touch_content();
         }
     }
+    let mut made = cut.inner.clone();
     for part in [Part::Footway, Part::Lane, Part::Mark] {
         let mut prev: Option<(TileKey, i64)> = None;
         for (_, p) in plan.pieces.iter().filter(|p| p.0 == part) {
@@ -402,18 +404,21 @@ fn lay(doc: &mut Document, plan: &BayPlan) -> Result<Vec<(TileKey, i64)>, String
             let t = doc.tiles.get_mut(&key).ok_or_else(|| tr("The bay would reach off the map's tiles", "Карман вышел бы за плитки карты").to_string())?;
             t.tile.splines.push(s);
             t.touch_content();
-            if let Some((pk, pid)) = prev {
-                if let Some(t) = doc.tiles.get_mut(&pk) {
-                    if let Some(q) = t.tile.splines.iter_mut().find(|q| q.id == pid) {
-                        q.next_id = new;
-                    }
-                    t.touch_content();
+            if let Some((pk, pid)) = prev
+                && let Some(t) = doc.tiles.get_mut(&pk)
+            {
+                if let Some(q) = t.tile.splines.iter_mut().find(|q| q.id == pid) {
+                    q.next_id = new;
                 }
+                t.touch_content();
             }
             prev = Some((key, new));
+            if part == Part::Footway {
+                made.push((key, new));
+            }
         }
     }
-    Ok(cut.inner)
+    Ok(made)
 }
 
 /// A bus stop object at `pos` (its strings a stop's, named as no stop near by is).
