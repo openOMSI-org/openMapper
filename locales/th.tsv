@@ -3726,3 +3726,147 @@ A .sco hung where two wires cross: its origin where they cross, y along one of t
 How far apart masts stand along a road, and from the wire they hold	เสาตั้งห่างกันแค่ไหนตามถนน และห่างจากสายที่ยึดแค่ไหน
 Metres between masts on a straight road	ระยะเป็นเมตรระหว่างเสาบนถนนตรง
 Where your mast model's arm points	แขนของโมเดลเสาของคุณชี้ไปทางไหน
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper นำเข้าไฟล์ชนิดนี้ไม่ได้ (ใช้โฟลเดอร์, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg หรือรูปภาพ)
+A large mesh slows the game down	เมชขนาดใหญ่ทำให้เกมช้าลง
+Importing	กำลังนำเข้า
+Import:	นำเข้า:
+The import stopped unexpectedly	การนำเข้าหยุดกะทันหัน
+The file could not be read	อ่านไฟล์ไม่ได้
+ m	 ม.
+Next file	ไฟล์ถัดไป
+Go on with the next file	ไปยังไฟล์ถัดไป
+Close the import	ปิดการนำเข้า
+Reading the file	กำลังอ่านไฟล์
+Stop and close the import	หยุดและปิดการนำเข้า
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	ลากเพื่อหมุน เลื่อนล้อเพื่อเข้าใกล้ ดับเบิลคลิกเพื่อกลับมามองจากด้านหน้า หน้าที่มองจากด้านหลังจะไม่ถูกวาด เหมือนในเกม
+m	ม.
+Width (east), depth (north) and height of the object as it will come out	ความกว้าง (ตะวันออก) ความลึก (เหนือ) และความสูงของวัตถุที่จะได้
+Triangles:	สามเหลี่ยม:
+meshes:	เมช:
+materials:	วัสดุ:
+Very large: is the file in centimetres or millimetres? Choose its unit.	ใหญ่มาก: ไฟล์เป็นเซนติเมตรหรือมิลลิเมตรหรือเปล่า? เลือกหน่วยของไฟล์
+Very small: is the file in metres while the unit says less? Choose its unit.	เล็กมาก: ไฟล์เป็นเมตรแต่หน่วยที่เลือกเล็กกว่าหรือเปล่า? เลือกหน่วยของไฟล์
+Import	นำเข้า
+Write the object into the content folder and pick it to place on the map	เขียนวัตถุลงโฟลเดอร์เนื้อหาและเลือกไว้เพื่อวางบนแผนที่
+Close without importing	ปิดโดยไม่นำเข้า
+Skip	ข้าม
+Leave this file out and go on with the next	ข้ามไฟล์นี้และไปยังไฟล์ถัดไป
+the same way for the other files	ทำแบบเดียวกันกับไฟล์อื่น
+Import the files still to come at once, each with the options last used for its kind of file	นำเข้าไฟล์ที่เหลือทั้งหมดในครั้งเดียว แต่ละไฟล์ใช้ตัวเลือกล่าสุดของไฟล์ชนิดนั้น
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	ชื่อวัตถุ: โฟลเดอร์และไฟล์ของวัตถุตั้งชื่อตามนี้ (อักษรละติน ตามที่ OMSI 2 ต้องการ)
+Where in the content folder's Sceneryobjects the object goes	ตำแหน่งใน Sceneryobjects ของโฟลเดอร์เนื้อหาที่วัตถุจะไปอยู่
+Back to openMapper\\Imported	กลับเป็น openMapper\\Imported
+Collision	การชน
+buses and cars hit it	รถบัสและรถยนต์ชนได้
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	เมชของวัตถุใช้เป็นเมชการชนด้วย และวัตถุตั้งอยู่กับที่: สำหรับกำแพง ซุ้ม แผงกั้น ปิดไว้สำหรับสิ่งที่ยานพาหนะวิ่งทะลุหรือวิ่งผ่าน (ป้ายที่อยู่สูง เดคอล)
+Format	รูปแบบ
+as they are (PNG if OMSI 2 cannot read them)	ตามเดิม (PNG ถ้า OMSI 2 อ่านไม่ได้)
+DDS, compressed	DDS แบบบีบอัด
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	คัดลอกตามเดิมถ้า OMSI 2 อ่านรูปแบบนั้นได้ (.dds .bmp .tga .jpg .png) ที่เหลือเขียนเป็น PNG; หรือเป็น PNG ทั้งหมด หรือเป็น DDS แบบบีบอัดพร้อม mipmap (เล็กที่สุด โหลดเร็วที่สุดใน OMSI 2)
+Power of two	กำลังของสอง
+keep the size	คงขนาดเดิม
+nearest	ใกล้สุด
+up	ขึ้น
+down	ลง
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	ด้านละ 256, 512, 1024 ... เท็กเซล: OMSI 2 แสดงได้คมชัดที่สุด และการ์ดจอทุกรุ่นรองรับ
+Largest side	ด้านที่ยาวที่สุด
+Larger textures are brought down to this size	พื้นผิวที่ใหญ่กว่าจะถูกย่อลงเหลือขนาดนี้
+Size and axes	ขนาดและแกน
+Unit	หน่วย
+as the file says	ตามไฟล์
+metres (the file does not say)	เมตร (ไฟล์ไม่ระบุ)
+metres	เมตร
+centimetres	เซนติเมตร
+millimetres	มิลลิเมตร
+inches	นิ้ว
+feet	ฟุต
+What one unit of the file is: the size under the preview shows what comes out	หนึ่งหน่วยของไฟล์เท่ากับเท่าไร: ขนาดที่แสดงบอกผลลัพธ์ที่จะได้
+Made this many times larger after the unit	ขยายขึ้นกี่เท่าหลังแปลงหน่วย
+Scale 1	สเกล 1
+Up	ด้านบน
+as the file says (Y)	ตามไฟล์ (Y)
+as the file says (Z)	ตามไฟล์ (Z)
+Y up (glTF, Maya, most tools)	Y ขึ้น (glTF, Maya, โปรแกรมส่วนใหญ่)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z ขึ้น (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	แกนใดของไฟล์ชี้ขึ้น: โมเดลที่นอนหงายจะตั้งขึ้นเมื่อเลือกอีกแกน
+Front	ด้านหน้า
+the usual one	ตามปกติ
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	แกนที่ด้านหน้าของโมเดลหันไปในไฟล์: โมเดลจะถูกหมุนให้หันไปทางทิศใต้ เหมือนวัตถุที่วางโดยไม่หมุน (ลูกศรในตัวอย่าง)
+Origin	จุดกำเนิด
+bottom centre: stands on the ground	กึ่งกลางด้านล่าง: ตั้งบนพื้น
+centre	กึ่งกลาง
+as in the file	ตามไฟล์
+Where the object's origin is: the point that is placed where you click and that it turns about	จุดกำเนิดของวัตถุอยู่ตรงไหน: จุดที่ถูกวางตรงตำแหน่งที่คลิกและเป็นจุดหมุนของวัตถุ
+Node transforms	การแปลงโหนด
+apply	ใช้
+Each piece where the file puts it; off: every piece at the origin as it was modelled	แต่ละชิ้นอยู่ตามที่ไฟล์วางไว้; ปิด: ทุกชิ้นอยู่ที่จุดกำเนิดตามที่ถูกโมเดลไว้
+Geometry	รูปทรงเรขาคณิต
+Meshes	เมช
+one for each piece	หนึ่งอันต่อชิ้น
+all in one	รวมเป็นอันเดียว
+one for each material	หนึ่งอันต่อวัสดุ
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	ชิ้นส่วนในไฟล์กลายเป็นเมชของวัตถุอย่างไร: เมชที่แยกกันซ่อน แก้ไข และทำแอนิเมชันแยกได้; เมชเดียววาดได้เร็วที่สุด
+Normals	นอร์มอล
+from the file	จากไฟล์
+recompute smooth	คำนวณใหม่แบบเรียบ
+recompute flat	คำนวณใหม่แบบแบน
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	จากไฟล์: เรียบตรงที่นอร์มอลของไฟล์เรียบ หน้าถูกกลับให้ตรงกับนอร์มอล คำนวณใหม่: ตามลำดับจุดของหน้า เรียบไม่เกิน 60° หรือแบนทั้งหมด
+turn inside out	กลับด้านในออก
+Every face turned round: for a model that shows its inside	กลับทุกหน้า: สำหรับโมเดลที่แสดงด้านใน
+Every face drawn from both sides (OMSI draws a face only from its front)	วาดทุกหน้าทั้งสองด้าน (OMSI วาดหน้าจากด้านหน้าเท่านั้น)
+UV set	ชุด UV
+the one each texture uses	ชุดที่แต่ละพื้นผิวใช้
+The file has several texture layouts; OMSI uses one	ไฟล์มีเลย์เอาต์พื้นผิวหลายชุด; OMSI ใช้ชุดเดียว
+Vertex colours	สีจุดยอด
+as a colour texture	เป็นพื้นผิวสี
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI ไม่แสดงสีจุดยอด: หน้าที่ไม่มีพื้นผิวจะได้สีจากพื้นผิวเล็กๆ ที่สร้างจากสีที่ใช้
+in the file	ในไฟล์
+no texture	ไม่มีพื้นผิว
+transparency: auto	ความโปร่งใส: อัตโนมัติ
+cut out (leaves, fences)	ตัดขอบ (ใบไม้ รั้ว)
+see-through (glass)	โปร่งแสง (กระจก)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	เกมจัดการความโปร่งใสของวัสดุอย่างไร ([matl_alpha]): อัตโนมัติจะใช้ตามที่ไฟล์หรืออัลฟาของพื้นผิวกำหนด
+auto (from the picture)	อัตโนมัติ (จากรูปภาพ)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	เกมจัดการอัลฟาของรูปภาพอย่างไร: ตัดขอบจะวาดเท็กเซลหรือไม่วาดเลย (ขอบคม ไม่มีปัญหาการเรียงลำดับ) โปร่งแสงจะผสมสี
+Made into	สร้างเป็น
+a sign standing upright	ป้ายตั้งตรง
+a decal on the ground	เดคอลบนพื้น
+a standee cut to its outline	คัตเอาต์ตัดตามขอบรูป
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	ป้ายหรือบิลบอร์ดตั้งตรง; เดคอลวางราบบนพื้น (เส้นจราจร ฝาท่อ); คัตเอาต์ตัดตามขอบโปร่งใสของรูปภาพและมีความหนา
+Its width in metres	ความกว้างเป็นเมตร
+Its height in metres (its depth for a decal)	ความสูงเป็นเมตร (สำหรับเดคอลคือความลึก)
+keep the picture's proportions	คงสัดส่วนของรูปภาพ
+The height follows the width as the picture is:	ความสูงเปลี่ยนตามความกว้างตามสัดส่วนรูปภาพ:
+How thick the standee is	ความหนาของคัตเอาต์
+Sides	ด้าน
+seen from both sides	มองเห็นทั้งสองด้าน
+Its back shows the picture too (mirrored); off: seen from the front only	ด้านหลังก็แสดงรูปภาพด้วย (กลับด้าน); ปิด: มองเห็นจากด้านหน้าเท่านั้น
+How high its lower edge is: a billboard on its posts	ขอบล่างสูงเท่าไร: บิลบอร์ดบนเสา
+Drawing	ภาพวาด
+Lies	การวาง
+standing up, as a sign	ตั้งตรง เหมือนป้าย
+flat on the ground	ราบบนพื้น
+Standing up faces south; on the ground its top looks north	แบบตั้งตรงจะหันไปทางใต้; บนพื้นด้านบนของภาพจะหันไปทางเหนือ
+The drawing's width in metres: its height follows	ความกว้างของภาพวาดเป็นเมตร: ความสูงเปลี่ยนตาม
+Extruded this thick, holes kept, with walls round each shape; 0: flat	ยืดออกหนาเท่านี้ คงรูไว้ และมีผนังรอบแต่ละรูปทรง; 0: แบน
+the outlines too	รวมเส้นขอบด้วย
+The drawing's lines (strokes) as well as its filled shapes	เส้นของภาพวาด (stroke) นอกเหนือจากรูปทรงที่เติมสี
+Its back shows the drawing too (mirrored); off: seen from the front only	ด้านหลังก็แสดงภาพวาดด้วย (กลับด้าน); ปิด: มองเห็นจากด้านหน้าเท่านั้น
+Reading the model	กำลังอ่านโมเดล
+Texture not found:	ไม่พบพื้นผิว:
+Reading the textures	กำลังอ่านพื้นผิว
+The texture cannot be read:	อ่านพื้นผิวไม่ได้:
+The file has no meshes	ไฟล์ไม่มีเมช
+Its animation and skinning are left out: it comes in as it stands	ตัดแอนิเมชันและสกินนิงออก: นำเข้าตามท่าที่เป็นอยู่
+Materials file not found:	ไม่พบไฟล์วัสดุ:
+This is not a PLY file	นี่ไม่ใช่ไฟล์ PLY
+The PLY file has no faces (a point cloud cannot be imported)	ไฟล์ PLY ไม่มีหน้า (นำเข้าพอยต์คลาวด์ไม่ได้)
+The STL file has no triangles	ไฟล์ STL ไม่มีสามเหลี่ยม
+Its text is left out: turn it into paths (outlines) in the drawing program	ข้อความถูกตัดออก: แปลงเป็นพาธ (เส้นขอบ) ในโปรแกรมวาดภาพ
+Pictures inside the drawing are left out	รูปภาพภายในภาพวาดถูกตัดออก
+The drawing has no filled shapes or lines	ภาพวาดไม่มีรูปทรงที่เติมสีหรือเส้น
+openMapper cannot import this kind of file	openMapper นำเข้าไฟล์ชนิดนี้ไม่ได้
+Writing the textures	กำลังเขียนพื้นผิว
+Writing the meshes	กำลังเขียนเมช
+Imported:	นำเข้าแล้ว:
+front	ด้านหน้า

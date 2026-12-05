@@ -3722,3 +3722,147 @@ A .sco hung where two wires cross: its origin where they cross, y along one of t
 How far apart masts stand along a road, and from the wire they hold	立柱沿道路的间距，以及与其所托架空线的距离
 Metres between masts on a straight road	直线道路上立柱之间的距离，单位为米
 Where your mast model's arm points	你的立柱模型的悬臂指向哪里
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper 无法导入此类文件（请使用文件夹、.zip、.obj、.gltf、.glb、.fbx、.stl、.ply、.x、.o3d、.svg 或图片）
+A large mesh slows the game down	大型网格会拖慢游戏
+Importing	正在导入
+Import:	导入：
+The import stopped unexpectedly	导入意外中止
+The file could not be read	无法读取文件
+ m	 m
+Next file	下一个文件
+Go on with the next file	继续下一个文件
+Close the import	关闭导入
+Reading the file	正在读取文件
+Stop and close the import	停止并关闭导入
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	拖动可旋转，滚动可拉近，双击回到正面视角。与游戏中一样，从背面看到的面不会绘制。
+m	m
+Width (east), depth (north) and height of the object as it will come out	导入后物体的宽度（东）、深度（北）和高度
+Triangles:	三角形：
+meshes:	网格：
+materials:	材质：
+Very large: is the file in centimetres or millimetres? Choose its unit.	非常大：文件是否以厘米或毫米为单位？请选择其单位。
+Very small: is the file in metres while the unit says less? Choose its unit.	非常小：文件是否以米为单位，而单位设置得更小？请选择其单位。
+Import	导入
+Write the object into the content folder and pick it to place on the map	将物体写入内容文件夹，并选中它以放置到地图上
+Close without importing	不导入直接关闭
+Skip	跳过
+Leave this file out and go on with the next	跳过此文件并继续下一个
+the same way for the other files	其余文件也同样处理
+Import the files still to come at once, each with the options last used for its kind of file	一次性导入其余文件，每个文件使用其类型上次使用的选项
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	物体名称：其文件夹和文件以此命名（按 OMSI 2 的要求使用拉丁字母）
+Where in the content folder's Sceneryobjects the object goes	物体放在内容文件夹 Sceneryobjects 中的位置
+Back to openMapper\\Imported	恢复为 openMapper\\Imported
+Collision	碰撞
+buses and cars hit it	公交车和汽车会撞上
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	其网格同时作为碰撞网格，且物体固定不动：适用于墙、报亭、护栏。车辆会穿过或驶过的物体（高处的标志、贴花）请关闭。
+Format	格式
+as they are (PNG if OMSI 2 cannot read them)	保持原样（OMSI 2 无法读取时转为 PNG）
+DDS, compressed	DDS（压缩）
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	OMSI 2 能读取的格式（.dds .bmp .tga .jpg .png）按原样复制，其余写为 PNG；或全部写为 PNG，或写为带 mipmap 的压缩 DDS（体积最小，在 OMSI 2 中加载最快）
+Power of two	2 的幂
+keep the size	保持尺寸
+nearest	最接近
+up	向上取整
+down	向下取整
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	边长为 256、512、1024 ... 纹素：OMSI 2 显示最清晰，所有显卡都支持
+Largest side	最大边长
+Larger textures are brought down to this size	更大的纹理会缩小到此尺寸
+Size and axes	尺寸和轴
+Unit	单位
+as the file says	按文件设定
+metres (the file does not say)	米（文件未指定）
+metres	米
+centimetres	厘米
+millimetres	毫米
+inches	英寸
+feet	英尺
+What one unit of the file is: the size under the preview shows what comes out	文件的一个单位代表多少：显示的尺寸即为导入结果
+Made this many times larger after the unit	单位换算后放大的倍数
+Scale 1	缩放 1
+Up	上方
+as the file says (Y)	按文件设定（Y）
+as the file says (Z)	按文件设定（Z）
+Y up (glTF, Maya, most tools)	Y 向上（glTF、Maya 及大多数工具）
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z 向上（Blender、3ds Max、SketchUp、CAD）
+Which of the file's axes points up: a model lying on its back stands up with the other	文件的哪个轴朝上：若模型仰躺，选另一个即可立起
+Front	正面
+the usual one	常规
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	文件中模型正面朝向的轴：模型会被转为面朝南，与未旋转放置的物体一致（预览中的箭头）
+Origin	原点
+bottom centre: stands on the ground	底部中心：立于地面
+centre	中心
+as in the file	与文件相同
+Where the object's origin is: the point that is placed where you click and that it turns about	物体原点的位置：放置时对准点击处，也是旋转的中心
+Node transforms	节点变换
+apply	应用
+Each piece where the file puts it; off: every piece at the origin as it was modelled	每个部件放在文件指定的位置；关闭：所有部件按建模时的样子位于原点
+Geometry	几何体
+Meshes	网格
+one for each piece	每个部件一个
+all in one	全部合一
+one for each material	每种材质一个
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	文件的部件如何变成物体的网格：分开的网格可单独隐藏、编辑和制作动画；单个网格绘制最快
+Normals	法线
+from the file	来自文件
+recompute smooth	重新计算（平滑）
+recompute flat	重新计算（平直）
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	来自文件：文件法线平滑处即平滑，面的朝向随法线调整。重新计算：按面的绕序计算，60° 以内平滑或全部平直。
+turn inside out	内外翻转
+Every face turned round: for a model that shows its inside	翻转每个面：用于显示出内侧的模型
+Every face drawn from both sides (OMSI draws a face only from its front)	每个面都从两侧绘制（OMSI 只从正面绘制面）
+UV set	UV 集
+the one each texture uses	各纹理所用的
+The file has several texture layouts; OMSI uses one	文件有多套纹理展开；OMSI 只使用一套
+Vertex colours	顶点颜色
+as a colour texture	作为颜色纹理
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI 不显示顶点颜色：无纹理的面从由所用颜色生成的小纹理中取色
+in the file	文件中
+no texture	无纹理
+transparency: auto	透明度：自动
+cut out (leaves, fences)	镂空（树叶、栅栏）
+see-through (glass)	半透明（玻璃）
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	游戏如何处理材质的透明度（[matl_alpha]）：自动将采用文件或纹理 Alpha 的设定
+auto (from the picture)	自动（依图片）
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	游戏如何处理图片的 Alpha：镂空只决定纹素画或不画（边缘清晰，无排序问题），半透明则进行混合
+Made into	制作为
+a sign standing upright	直立标牌
+a decal on the ground	地面贴花
+a standee cut to its outline	按轮廓裁切的立牌
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	标牌或广告牌直立；贴花平铺在地面（标线、井盖）；立牌按图片的透明轮廓裁切并具有厚度
+Its width in metres	宽度（米）
+Its height in metres (its depth for a decal)	高度（米；贴花为深度）
+keep the picture's proportions	保持图片比例
+The height follows the width as the picture is:	高度按图片比例随宽度变化：
+How thick the standee is	立牌的厚度
+Sides	显示面
+seen from both sides	双面可见
+Its back shows the picture too (mirrored); off: seen from the front only	背面也显示图片（镜像）；关闭：仅正面可见
+How high its lower edge is: a billboard on its posts	下边缘的高度：如立在支柱上的广告牌
+Drawing	图形
+Lies	摆放
+standing up, as a sign	像标牌一样直立
+flat on the ground	平铺于地面
+Standing up faces south; on the ground its top looks north	直立时面朝南；平铺于地面时图形顶部朝北
+The drawing's width in metres: its height follows	图形宽度（米）：高度随之变化
+Extruded this thick, holes kept, with walls round each shape; 0: flat	按此厚度挤出，保留孔洞，每个形状周围生成侧壁；0：平面
+the outlines too	包括描边
+The drawing's lines (strokes) as well as its filled shapes	除填充形状外，还包括图形的线条（描边）
+Its back shows the drawing too (mirrored); off: seen from the front only	背面也显示图形（镜像）；关闭：仅正面可见
+Reading the model	正在读取模型
+Texture not found:	未找到纹理：
+Reading the textures	正在读取纹理
+The texture cannot be read:	无法读取纹理：
+The file has no meshes	文件中没有网格
+Its animation and skinning are left out: it comes in as it stands	动画和蒙皮将被忽略：按原有姿态导入
+Materials file not found:	未找到材质文件：
+This is not a PLY file	这不是 PLY 文件
+The PLY file has no faces (a point cloud cannot be imported)	PLY 文件中没有面（无法导入点云）
+The STL file has no triangles	STL 文件中没有三角形
+Its text is left out: turn it into paths (outlines) in the drawing program	文本将被忽略：请在绘图软件中将其转为路径（轮廓）
+Pictures inside the drawing are left out	图形中的图片将被忽略
+The drawing has no filled shapes or lines	图形中没有填充形状或线条
+openMapper cannot import this kind of file	openMapper 无法导入此类文件
+Writing the textures	正在写入纹理
+Writing the meshes	正在写入网格
+Imported:	已导入：
+front	正面

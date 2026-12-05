@@ -3724,3 +3724,147 @@ A .sco hung where two wires cross: its origin where they cross, y along one of t
 How far apart masts stand along a road, and from the wire they hold	À quelle distance les mâts se dressent le long d'une route, et du fil qu'ils portent
 Metres between masts on a straight road	Mètres entre les mâts sur une route droite
 Where your mast model's arm points	Où pointe la console de votre modèle de mât
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper ne peut pas importer ce type de fichier (utilisez un dossier, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg ou une image)
+A large mesh slows the game down	Un gros maillage ralentit le jeu
+Importing	Importation
+Import:	Importation :
+The import stopped unexpectedly	L'importation s'est arrêtée de façon inattendue
+The file could not be read	Impossible de lire le fichier
+ m	 m
+Next file	Fichier suivant
+Go on with the next file	Passer au fichier suivant
+Close the import	Fermer l'importation
+Reading the file	Lecture du fichier
+Stop and close the import	Arrêter et fermer l'importation
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Faites glisser pour le tourner, la molette pour vous rapprocher, double-cliquez pour revenir à la vue de face. Les faces vues de dos ne sont pas dessinées, comme dans le jeu.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Largeur (est), profondeur (nord) et hauteur de l'objet une fois importé
+Triangles:	Triangles :
+meshes:	maillages :
+materials:	matériaux :
+Very large: is the file in centimetres or millimetres? Choose its unit.	Très grand : le fichier serait-il en centimètres ou en millimètres ? Choisissez son unité.
+Very small: is the file in metres while the unit says less? Choose its unit.	Très petit : le fichier serait-il en mètres alors que l'unité indique moins ? Choisissez son unité.
+Import	Importer
+Write the object into the content folder and pick it to place on the map	Écrire l'objet dans le dossier de contenu et le choisir pour le placer sur la carte
+Close without importing	Fermer sans importer
+Skip	Ignorer
+Leave this file out and go on with the next	Ignorer ce fichier et passer au suivant
+the same way for the other files	de même pour les autres fichiers
+Import the files still to come at once, each with the options last used for its kind of file	Importer d'un coup les fichiers restants, chacun avec les dernières options utilisées pour son type de fichier
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Nom de l'objet : son dossier et ses fichiers portent ce nom (lettres latines, comme l'exige OMSI 2)
+Where in the content folder's Sceneryobjects the object goes	Où l'objet est placé dans Sceneryobjects du dossier de contenu
+Back to openMapper\\Imported	Revenir à openMapper\\Imported
+Collision	Collision
+buses and cars hit it	les bus et voitures le heurtent
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Ses maillages servent aussi de maillage de collision, et il reste fixe : pour les murs, kiosques, barrières. Désactivez-le pour ce que les véhicules traversent ou franchissent (panneaux en hauteur, décalques).
+Format	Format
+as they are (PNG if OMSI 2 cannot read them)	telles quelles (PNG si OMSI 2 ne peut pas les lire)
+DDS, compressed	DDS, compressées
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Copiées telles quelles quand OMSI 2 lit leur format (.dds .bmp .tga .jpg .png), les autres écrites en PNG ; ou toutes en PNG, ou en DDS compressé avec mipmaps (le plus léger, se charge le plus vite dans OMSI 2)
+Power of two	Puissance de deux
+keep the size	garder la taille
+nearest	la plus proche
+up	supérieure
+down	inférieure
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Côtés de 256, 512, 1024 ... texels : ce qu'OMSI 2 affiche le plus net et que toute carte graphique accepte
+Largest side	Plus grand côté
+Larger textures are brought down to this size	Les textures plus grandes sont réduites à cette taille
+Size and axes	Taille et axes
+Unit	Unité
+as the file says	selon le fichier
+metres (the file does not say)	mètres (non indiqué par le fichier)
+metres	mètres
+centimetres	centimètres
+millimetres	millimètres
+inches	pouces
+feet	pieds
+What one unit of the file is: the size under the preview shows what comes out	Ce que vaut une unité du fichier : la taille ci-dessous montre le résultat
+Made this many times larger after the unit	Agrandi autant de fois après la conversion d'unité
+Scale 1	Échelle 1
+Up	Haut
+as the file says (Y)	selon le fichier (Y)
+as the file says (Z)	selon le fichier (Z)
+Y up (glTF, Maya, most tools)	Y vers le haut (glTF, Maya, la plupart des outils)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z vers le haut (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Quel axe du fichier pointe vers le haut : un modèle couché sur le dos se redresse avec l'autre
+Front	Avant
+the usual one	l'habituel
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	L'axe selon lequel regarde l'avant du modèle dans le fichier : il est tourné pour regarder vers le sud, comme un objet placé sans rotation (la flèche dans l'aperçu)
+Origin	Origine
+bottom centre: stands on the ground	centre en bas : posé au sol
+centre	centre
+as in the file	comme dans le fichier
+Where the object's origin is: the point that is placed where you click and that it turns about	Où se trouve l'origine de l'objet : le point placé là où vous cliquez et autour duquel il tourne
+Node transforms	Transformations des nœuds
+apply	appliquer
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Chaque pièce là où le fichier la place ; désactivé : toutes les pièces à l'origine, telles que modélisées
+Geometry	Géométrie
+Meshes	Maillages
+one for each piece	un par pièce
+all in one	tout en un
+one for each material	un par matériau
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Comment les pièces du fichier deviennent les maillages de l'objet : séparés, ils peuvent être masqués, modifiés et animés individuellement ; un seul maillage s'affiche le plus vite
+Normals	Normales
+from the file	du fichier
+recompute smooth	recalculer lisses
+recompute flat	recalculer plates
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Du fichier : lisse là où ses normales le sont, faces retournées pour s'accorder avec elles. Recalculées : d'après le sens des faces, lisses jusqu'à 60° ou toutes plates.
+turn inside out	retourner
+Every face turned round: for a model that shows its inside	Chaque face retournée : pour un modèle qui montre son intérieur
+Every face drawn from both sides (OMSI draws a face only from its front)	Chaque face dessinée des deux côtés (OMSI ne dessine une face que de devant)
+UV set	Jeu d'UV
+the one each texture uses	celui de chaque texture
+The file has several texture layouts; OMSI uses one	Le fichier a plusieurs dépliages de texture ; OMSI n'en utilise qu'un
+Vertex colours	Couleurs des sommets
+as a colour texture	en texture de couleur
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI n'affiche pas les couleurs des sommets : les faces sans texture prennent leur couleur d'une petite texture faite des couleurs utilisées
+in the file	dans le fichier
+no texture	sans texture
+transparency: auto	transparence : auto
+cut out (leaves, fences)	découpé (feuilles, clôtures)
+see-through (glass)	translucide (verre)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Comment le jeu traite la transparence du matériau ([matl_alpha]) : auto reprend ce qu'indique le fichier ou l'alpha de la texture
+auto (from the picture)	auto (d'après l'image)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Comment le jeu traite l'alpha de l'image : découpé dessine un texel ou non (bords nets, sans problème de tri), translucide le mélange
+Made into	Devient
+a sign standing upright	un panneau debout
+a decal on the ground	un décalque au sol
+a standee cut to its outline	une silhouette découpée selon son contour
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Un panneau ou une affiche se tient debout ; un décalque est posé au sol (marquages, plaque d'égout) ; une silhouette est découpée selon le contour transparent de l'image et a une épaisseur
+Its width in metres	Sa largeur en mètres
+Its height in metres (its depth for a decal)	Sa hauteur en mètres (sa profondeur pour un décalque)
+keep the picture's proportions	garder les proportions de l'image
+The height follows the width as the picture is:	La hauteur suit la largeur selon l'image :
+How thick the standee is	Épaisseur de la silhouette
+Sides	Côtés
+seen from both sides	visible des deux côtés
+Its back shows the picture too (mirrored); off: seen from the front only	Son dos montre aussi l'image (en miroir) ; désactivé : visible de face seulement
+How high its lower edge is: a billboard on its posts	Hauteur de son bord inférieur : une affiche sur ses poteaux
+Drawing	Dessin
+Lies	Position
+standing up, as a sign	debout, comme un panneau
+flat on the ground	à plat au sol
+Standing up faces south; on the ground its top looks north	Debout, il regarde vers le sud ; au sol, son haut est tourné vers le nord
+The drawing's width in metres: its height follows	Largeur du dessin en mètres : sa hauteur suit
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Extrudé de cette épaisseur, trous conservés, avec des parois autour de chaque forme ; 0 : plat
+the outlines too	les contours aussi
+The drawing's lines (strokes) as well as its filled shapes	Les lignes du dessin (traits) en plus de ses formes remplies
+Its back shows the drawing too (mirrored); off: seen from the front only	Son dos montre aussi le dessin (en miroir) ; désactivé : visible de face seulement
+Reading the model	Lecture du modèle
+Texture not found:	Texture introuvable :
+Reading the textures	Lecture des textures
+The texture cannot be read:	Texture illisible :
+The file has no meshes	Le fichier n'a aucun maillage
+Its animation and skinning are left out: it comes in as it stands	Son animation et son skinning sont ignorés : il est importé dans sa pose de départ
+Materials file not found:	Fichier de matériaux introuvable :
+This is not a PLY file	Ce n'est pas un fichier PLY
+The PLY file has no faces (a point cloud cannot be imported)	Le fichier PLY n'a aucune face (un nuage de points ne peut pas être importé)
+The STL file has no triangles	Le fichier STL n'a aucun triangle
+Its text is left out: turn it into paths (outlines) in the drawing program	Son texte est ignoré : convertissez-le en tracés (contours) dans le logiciel de dessin
+Pictures inside the drawing are left out	Les images à l'intérieur du dessin sont ignorées
+The drawing has no filled shapes or lines	Le dessin n'a ni formes remplies ni lignes
+openMapper cannot import this kind of file	openMapper ne peut pas importer ce type de fichier
+Writing the textures	Écriture des textures
+Writing the meshes	Écriture des maillages
+Imported:	Importé :
+front	avant

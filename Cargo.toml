@@ -56,6 +56,12 @@ image = { version = "0.25", default-features = false, features = ["png", "jpeg",
 # model import: glTF / GLB, FBX (ufbx: a small C library, built with the crate)
 gltf = "1.4"
 ufbx = "0.11"
+# .svg drawings made into meshes: parsed without fonts or text (usvg), paths filled and
+# stroked into triangles (lyon)
+usvg = { version = "0.50", default-features = false }
+lyon_tessellation = "1"
+# a glTF's pictures given inline (data: URIs)
+data-url = "0.3"
 # satellite imagery, terrain heights and place search (src/geo): a small blocking client
 # the OpenStreetMap map drawn as a picture (src/osm_map.rs): shapes and the street names
 tiny-skia = { version = "0.12", default-features = false, features = ["std", "simd"] }

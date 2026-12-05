@@ -3726,3 +3726,147 @@ A .sco hung where two wires cross: its origin where they cross, y along one of t
 How far apart masts stand along a road, and from the wire they hold	A quina distància hi ha els pals al llarg d'un carrer, i del cable que sostenen
 Metres between masts on a straight road	Metres entre pals en un carrer recte
 Where your mast model's arm points	Cap a on apunta la ménsula del teu model de pal
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper no pot importar aquest tipus de fitxer (fes servir una carpeta, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg o una imatge)
+A large mesh slows the game down	Una malla gran alenteix el joc
+Importing	Importació
+Import:	Importació:
+The import stopped unexpectedly	La importació s'ha aturat inesperadament
+The file could not be read	No s'ha pogut llegir el fitxer
+ m	 m
+Next file	Fitxer següent
+Go on with the next file	Passa al fitxer següent
+Close the import	Tanca la importació
+Reading the file	Lectura del fitxer
+Stop and close the import	Atura i tanca la importació
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Arrossega per girar-lo, fes servir la roda per apropar-te, doble clic per tornar a veure'l de cara. Les cares vistes per darrere no es dibuixen, com al joc.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Amplada (est), profunditat (nord) i alçada de l'objecte tal com quedarà
+Triangles:	Triangles:
+meshes:	malles:
+materials:	materials:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Molt gran: potser el fitxer és en centímetres o mil·límetres? Tria'n la unitat.
+Very small: is the file in metres while the unit says less? Choose its unit.	Molt petit: potser el fitxer és en metres i la unitat diu menys? Tria'n la unitat.
+Import	Importa
+Write the object into the content folder and pick it to place on the map	Escriu l'objecte a la carpeta de contingut i tria'l per col·locar-lo al mapa
+Close without importing	Tanca sense importar
+Skip	Omet
+Leave this file out and go on with the next	Omet aquest fitxer i passa al següent
+the same way for the other files	igual per als altres fitxers
+Import the files still to come at once, each with the options last used for its kind of file	Importa de cop els fitxers que queden, cadascun amb les últimes opcions usades per al seu tipus de fitxer
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Nom de l'objecte: la seva carpeta i els seus fitxers es diuen així (lletres llatines, com necessita OMSI 2)
+Where in the content folder's Sceneryobjects the object goes	On va l'objecte dins de Sceneryobjects de la carpeta de contingut
+Back to openMapper\\Imported	Torna a openMapper\\Imported
+Collision	Col·lisió
+buses and cars hit it	els autobusos i cotxes hi xoquen
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Les seves malles també són la malla de col·lisió, i queda fix: per a murs, quioscos, barreres. Desactiva-ho per al que els vehicles travessen o passen per sobre (rètols alts, calcomanies).
+Format	Format
+as they are (PNG if OMSI 2 cannot read them)	tal com són (PNG si OMSI 2 no les pot llegir)
+DDS, compressed	DDS, comprimides
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Es copien tal com són si OMSI 2 en llegeix el format (.dds .bmp .tga .jpg .png), les altres s'escriuen en PNG; o totes en PNG, o en DDS comprimit amb mipmaps (el més petit, es carrega més ràpid a OMSI 2)
+Power of two	Potència de dos
+keep the size	mantén la mida
+nearest	la més propera
+up	amunt
+down	avall
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Costats de 256, 512, 1024 ... texels: el que OMSI 2 mostra més nítid i accepta qualsevol targeta gràfica
+Largest side	Costat més gran
+Larger textures are brought down to this size	Les textures més grans es redueixen a aquesta mida
+Size and axes	Mida i eixos
+Unit	Unitat
+as the file says	segons el fitxer
+metres (the file does not say)	metres (el fitxer no ho indica)
+metres	metres
+centimetres	centímetres
+millimetres	mil·límetres
+inches	polzades
+feet	peus
+What one unit of the file is: the size under the preview shows what comes out	Què és una unitat del fitxer: la mida de sota mostra el resultat
+Made this many times larger after the unit	S'amplia tantes vegades després d'aplicar la unitat
+Scale 1	Escala 1
+Up	Amunt
+as the file says (Y)	segons el fitxer (Y)
+as the file says (Z)	segons el fitxer (Z)
+Y up (glTF, Maya, most tools)	Y amunt (glTF, Maya, la majoria de programes)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z amunt (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Quin eix del fitxer apunta amunt: un model estirat d'esquena s'aixeca amb l'altre
+Front	Davant
+the usual one	l'habitual
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	L'eix cap on mira el davant del model al fitxer: es gira perquè miri al sud, com un objecte col·locat sense girar (la fletxa a la previsualització)
+Origin	Origen
+bottom centre: stands on the ground	centre inferior: recolzat a terra
+centre	centre
+as in the file	com al fitxer
+Where the object's origin is: the point that is placed where you click and that it turns about	On és l'origen de l'objecte: el punt que es col·loca on fas clic i al voltant del qual gira
+Node transforms	Transformacions dels nodes
+apply	aplica
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Cada peça on la posa el fitxer; desactivat: totes les peces a l'origen, tal com es van modelar
+Geometry	Geometria
+Meshes	Malles
+one for each piece	una per peça
+all in one	tot en una
+one for each material	una per material
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Com les peces del fitxer es converteixen en les malles de l'objecte: separades es poden amagar, editar i animar per separat; una sola malla es dibuixa més ràpid
+Normals	Normals
+from the file	del fitxer
+recompute smooth	recalcula suaus
+recompute flat	recalcula planes
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Del fitxer: suau on ho són les seves normals, cares girades perquè hi coincideixin. Recalculades: segons l'ordre de les cares, suaus fins a 60° o totes planes.
+turn inside out	inverteix
+Every face turned round: for a model that shows its inside	Cada cara invertida: per a un model que mostra el seu interior
+Every face drawn from both sides (OMSI draws a face only from its front)	Cada cara es dibuixa pels dos costats (OMSI només dibuixa una cara per davant)
+UV set	Conjunt UV
+the one each texture uses	el que fa servir cada textura
+The file has several texture layouts; OMSI uses one	El fitxer té diversos mapatges de textura; OMSI en fa servir un
+Vertex colours	Colors dels vèrtexs
+as a colour texture	com a textura de color
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI no mostra els colors dels vèrtexs: les cares sense textura prenen el color d'una petita textura feta amb els colors usats
+in the file	al fitxer
+no texture	sense textura
+transparency: auto	transparència: auto
+cut out (leaves, fences)	retallat (fulles, tanques)
+see-through (glass)	translúcid (vidre)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Com tracta el joc la transparència del material ([matl_alpha]): auto pren el que indica el fitxer o l'alfa de la textura
+auto (from the picture)	auto (segons la imatge)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Com tracta el joc l'alfa de la imatge: retallat dibuixa un texel o no (vores nítides, sense problemes d'ordenació), translúcid el barreja
+Made into	Converteix en
+a sign standing upright	un rètol vertical
+a decal on the ground	una calcomania a terra
+a standee cut to its outline	una silueta retallada pel contorn
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Un rètol o una tanca publicitària està dret; una calcomania jau a terra (marques viàries, una tapa de claveguera); una silueta es retalla pel contorn transparent de la imatge i té gruix
+Its width in metres	L'amplada en metres
+Its height in metres (its depth for a decal)	L'alçada en metres (la profunditat en una calcomania)
+keep the picture's proportions	mantén les proporcions de la imatge
+The height follows the width as the picture is:	L'alçada segueix l'amplada segons la imatge:
+How thick the standee is	Gruix de la silueta
+Sides	Costats
+seen from both sides	visible pels dos costats
+Its back shows the picture too (mirrored); off: seen from the front only	El dors també mostra la imatge (en mirall); desactivat: només es veu de cara
+How high its lower edge is: a billboard on its posts	A quina alçada és la vora inferior: una tanca publicitària sobre els pals
+Drawing	Dibuix
+Lies	Posició
+standing up, as a sign	dret, com un rètol
+flat on the ground	pla a terra
+Standing up faces south; on the ground its top looks north	Dret mira al sud; a terra la part superior mira al nord
+The drawing's width in metres: its height follows	Amplada del dibuix en metres: l'alçada la segueix
+Extruded this thick, holes kept, with walls round each shape; 0: flat	S'extrudeix amb aquest gruix, conservant els forats, amb parets al voltant de cada forma; 0: pla
+the outlines too	també els contorns
+The drawing's lines (strokes) as well as its filled shapes	Les línies del dibuix (traços) a més de les formes plenes
+Its back shows the drawing too (mirrored); off: seen from the front only	El dors també mostra el dibuix (en mirall); desactivat: només es veu de cara
+Reading the model	Lectura del model
+Texture not found:	No s'ha trobat la textura:
+Reading the textures	Lectura de les textures
+The texture cannot be read:	No es pot llegir la textura:
+The file has no meshes	El fitxer no té malles
+Its animation and skinning are left out: it comes in as it stands	L'animació i el skinning s'ometen: s'importa en la postura en què és
+Materials file not found:	No s'ha trobat el fitxer de materials:
+This is not a PLY file	No és un fitxer PLY
+The PLY file has no faces (a point cloud cannot be imported)	El fitxer PLY no té cares (un núvol de punts no es pot importar)
+The STL file has no triangles	El fitxer STL no té triangles
+Its text is left out: turn it into paths (outlines) in the drawing program	El text s'omet: converteix-lo en traçats (contorns) al programa de dibuix
+Pictures inside the drawing are left out	Les imatges dins del dibuix s'ometen
+The drawing has no filled shapes or lines	El dibuix no té formes plenes ni línies
+openMapper cannot import this kind of file	openMapper no pot importar aquest tipus de fitxer
+Writing the textures	Escriptura de les textures
+Writing the meshes	Escriptura de les malles
+Imported:	Importat:
+front	davant

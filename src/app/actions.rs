@@ -1123,9 +1123,23 @@ impl App {
 
     pub(super) fn import(&mut self, paths: Vec<PathBuf>) {
         let Some(roots) = &self.roots else { return };
+        // (a model, picture or drawing: the import dialog asks how)
+        let (asked, rest): (Vec<PathBuf>, Vec<PathBuf>) = paths.into_iter().partition(|p| crate::import3d::takes(p));
+        if !asked.is_empty() {
+            self.importer.open(asked);
+        }
+        if rest.is_empty() {
+            return;
+        }
+        let done = rest.iter().map(|p| crate::import::import(p, &roots.content)).collect();
+        self.imported(done);
+    }
+
+    /// What came in: said, the catalogue looked through again, the last object to place.
+    pub(super) fn imported(&mut self, done: Vec<anyhow::Result<crate::import::Report>>) {
         let mut placed = None;
-        for p in paths {
-            match crate::import::import(&p, &roots.content) {
+        for r in done {
+            match r {
                 Ok(r) => {
                     self.ed.toast(r.message);
                     if let Some(o) = r.objects.first() {
@@ -1313,7 +1327,7 @@ impl App {
                 }
             },
             Action::Import => {
-                let files = rfd::FileDialog::new().add_filter(tr("Mods, models and pictures", "Моды, модели и картинки"), &["zip", "obj", "gltf", "glb", "fbx", "x", "o3d", "sco", "sli", "png", "jpg", "jpeg", "webp", "bmp", "tga", "tif"]).set_title(tr("Import assets", "Импорт ассетов")).pick_files();
+                let files = rfd::FileDialog::new().add_filter(tr("Mods, models and pictures", "Моды, модели и картинки"), &["zip", "obj", "gltf", "glb", "fbx", "stl", "ply", "x", "o3d", "sco", "sli", "svg", "png", "jpg", "jpeg", "webp", "bmp", "tga", "dds", "tif", "tiff"]).set_title(tr("Import assets", "Импорт ассетов")).pick_files();
                 if let Some(f) = files {
                     self.import(f);
                 } else if let Some(d) = rfd::FileDialog::new().set_title(tr("…or choose a mod folder", "…или выберите папку мода")).pick_folder() {

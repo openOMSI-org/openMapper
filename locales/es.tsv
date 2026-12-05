@@ -3726,3 +3726,147 @@ A .sco hung where two wires cross: its origin where they cross, y along one of t
 How far apart masts stand along a road, and from the wire they hold	A qué distancia están los postes a lo largo de una calle, y del cable que sujetan
 Metres between masts on a straight road	Metros entre postes en una calle recta
 Where your mast model's arm points	Hacia dónde apunta la ménsula de tu modelo de poste
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper no puede importar este tipo de archivo (usa una carpeta, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg o una imagen)
+A large mesh slows the game down	Una malla grande ralentiza el juego
+Importing	Importando
+Import:	Importación:
+The import stopped unexpectedly	La importación se detuvo de forma inesperada
+The file could not be read	No se pudo leer el archivo
+ m	 m
+Next file	Siguiente archivo
+Go on with the next file	Pasar al siguiente archivo
+Close the import	Cerrar la importación
+Reading the file	Leyendo el archivo
+Stop and close the import	Detener y cerrar la importación
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Arrastra para girarlo, usa la rueda para acercarte, doble clic para volver a verlo de frente. Las caras vistas por detrás no se dibujan, como en el juego.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Ancho (este), profundidad (norte) y altura del objeto tal como quedará
+Triangles:	Triángulos:
+meshes:	mallas:
+materials:	materiales:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Muy grande: ¿está el archivo en centímetros o milímetros? Elige su unidad.
+Very small: is the file in metres while the unit says less? Choose its unit.	Muy pequeño: ¿está el archivo en metros y la unidad dice menos? Elige su unidad.
+Import	Importar
+Write the object into the content folder and pick it to place on the map	Escribir el objeto en la carpeta de contenido y elegirlo para colocarlo en el mapa
+Close without importing	Cerrar sin importar
+Skip	Omitir
+Leave this file out and go on with the next	Omitir este archivo y pasar al siguiente
+the same way for the other files	igual para los demás archivos
+Import the files still to come at once, each with the options last used for its kind of file	Importar de una vez los archivos restantes, cada uno con las últimas opciones usadas para su tipo de archivo
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Nombre del objeto: su carpeta y sus archivos se llaman así (letras latinas, como necesita OMSI 2)
+Where in the content folder's Sceneryobjects the object goes	Dónde va el objeto dentro de Sceneryobjects de la carpeta de contenido
+Back to openMapper\\Imported	Volver a openMapper\\Imported
+Collision	Colisión
+buses and cars hit it	autobuses y coches chocan con él
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Sus mallas son también su malla de colisión y queda fijo: para muros, quioscos, barreras. Desactívalo para lo que los vehículos atraviesan o pasan por encima (señales altas, calcomanías).
+Format	Formato
+as they are (PNG if OMSI 2 cannot read them)	tal cual (PNG si OMSI 2 no puede leerlas)
+DDS, compressed	DDS, comprimidas
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Se copian tal cual si OMSI 2 lee su formato (.dds .bmp .tga .jpg .png), las demás se escriben en PNG; o todas en PNG, o en DDS comprimido con mipmaps (lo más pequeño, carga más rápido en OMSI 2)
+Power of two	Potencia de dos
+keep the size	mantener el tamaño
+nearest	la más cercana
+up	hacia arriba
+down	hacia abajo
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Lados de 256, 512, 1024 ... texels: lo que OMSI 2 muestra más nítido y acepta cualquier tarjeta gráfica
+Largest side	Lado mayor
+Larger textures are brought down to this size	Las texturas mayores se reducen a este tamaño
+Size and axes	Tamaño y ejes
+Unit	Unidad
+as the file says	según el archivo
+metres (the file does not say)	metros (el archivo no lo indica)
+metres	metros
+centimetres	centímetros
+millimetres	milímetros
+inches	pulgadas
+feet	pies
+What one unit of the file is: the size under the preview shows what comes out	Cuánto es una unidad del archivo: el tamaño de abajo muestra el resultado
+Made this many times larger after the unit	Se amplía tantas veces tras aplicar la unidad
+Scale 1	Escala 1
+Up	Arriba
+as the file says (Y)	según el archivo (Y)
+as the file says (Z)	según el archivo (Z)
+Y up (glTF, Maya, most tools)	Y hacia arriba (glTF, Maya, la mayoría de programas)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z hacia arriba (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Qué eje del archivo apunta hacia arriba: un modelo tumbado boca arriba se pone de pie con el otro
+Front	Frente
+the usual one	el habitual
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	El eje hacia el que mira el frente del modelo en el archivo: se gira para mirar al sur, como un objeto colocado sin girar (la flecha en la vista previa)
+Origin	Origen
+bottom centre: stands on the ground	centro inferior: apoyado en el suelo
+centre	centro
+as in the file	como en el archivo
+Where the object's origin is: the point that is placed where you click and that it turns about	Dónde está el origen del objeto: el punto que se coloca donde haces clic y alrededor del cual gira
+Node transforms	Transformaciones de nodos
+apply	aplicar
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Cada pieza donde la pone el archivo; desactivado: todas las piezas en el origen, tal como se modelaron
+Geometry	Geometría
+Meshes	Mallas
+one for each piece	una por pieza
+all in one	todo en una
+one for each material	una por material
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Cómo las piezas del archivo se convierten en las mallas del objeto: separadas se pueden ocultar, editar y animar por sí solas; una sola malla se dibuja más rápido
+Normals	Normales
+from the file	del archivo
+recompute smooth	recalcular suaves
+recompute flat	recalcular planas
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Del archivo: suave donde lo son sus normales, caras giradas para coincidir con ellas. Recalculadas: según el orden de las caras, suaves hasta 60° o todas planas.
+turn inside out	invertir
+Every face turned round: for a model that shows its inside	Cada cara invertida: para un modelo que muestra su interior
+Every face drawn from both sides (OMSI draws a face only from its front)	Cada cara se dibuja por ambos lados (OMSI dibuja una cara solo por su frente)
+UV set	Conjunto UV
+the one each texture uses	el que usa cada textura
+The file has several texture layouts; OMSI uses one	El archivo tiene varios mapeados de textura; OMSI usa uno
+Vertex colours	Colores de vértice
+as a colour texture	como textura de color
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI no muestra los colores de vértice: las caras sin textura toman su color de una pequeña textura hecha con los colores usados
+in the file	en el archivo
+no texture	sin textura
+transparency: auto	transparencia: auto
+cut out (leaves, fences)	recortado (hojas, vallas)
+see-through (glass)	translúcido (cristal)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Cómo trata el juego la transparencia del material ([matl_alpha]): auto toma lo que indica el archivo o el alfa de la textura
+auto (from the picture)	auto (según la imagen)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Cómo trata el juego el alfa de la imagen: recortado dibuja un texel o no (bordes nítidos, sin problemas de orden), translúcido lo mezcla
+Made into	Convertir en
+a sign standing upright	un cartel vertical
+a decal on the ground	una calcomanía en el suelo
+a standee cut to its outline	una silueta recortada por su contorno
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Un cartel o valla publicitaria está de pie; una calcomanía está en el suelo (marcas viales, una tapa de alcantarilla); una silueta se recorta por el contorno transparente de la imagen y tiene grosor
+Its width in metres	Su ancho en metros
+Its height in metres (its depth for a decal)	Su altura en metros (su profundidad en una calcomanía)
+keep the picture's proportions	mantener las proporciones de la imagen
+The height follows the width as the picture is:	La altura sigue al ancho según la imagen:
+How thick the standee is	Grosor de la silueta
+Sides	Lados
+seen from both sides	visible por ambos lados
+Its back shows the picture too (mirrored); off: seen from the front only	Su dorso también muestra la imagen (en espejo); desactivado: solo se ve de frente
+How high its lower edge is: a billboard on its posts	A qué altura está su borde inferior: una valla publicitaria sobre sus postes
+Drawing	Dibujo
+Lies	Posición
+standing up, as a sign	de pie, como un cartel
+flat on the ground	plano en el suelo
+Standing up faces south; on the ground its top looks north	De pie mira al sur; en el suelo su parte superior mira al norte
+The drawing's width in metres: its height follows	Ancho del dibujo en metros: la altura se ajusta
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Se extruye con este grosor, conservando los huecos, con paredes alrededor de cada forma; 0: plano
+the outlines too	también los contornos
+The drawing's lines (strokes) as well as its filled shapes	Las líneas del dibujo (trazos) además de sus formas rellenas
+Its back shows the drawing too (mirrored); off: seen from the front only	Su dorso también muestra el dibujo (en espejo); desactivado: solo se ve de frente
+Reading the model	Leyendo el modelo
+Texture not found:	Textura no encontrada:
+Reading the textures	Leyendo las texturas
+The texture cannot be read:	No se puede leer la textura:
+The file has no meshes	El archivo no tiene mallas
+Its animation and skinning are left out: it comes in as it stands	Su animación y skinning se omiten: se importa en la pose en que está
+Materials file not found:	Archivo de materiales no encontrado:
+This is not a PLY file	No es un archivo PLY
+The PLY file has no faces (a point cloud cannot be imported)	El archivo PLY no tiene caras (una nube de puntos no se puede importar)
+The STL file has no triangles	El archivo STL no tiene triángulos
+Its text is left out: turn it into paths (outlines) in the drawing program	Su texto se omite: conviértelo en trazados (contornos) en el programa de dibujo
+Pictures inside the drawing are left out	Las imágenes dentro del dibujo se omiten
+The drawing has no filled shapes or lines	El dibujo no tiene formas rellenas ni líneas
+openMapper cannot import this kind of file	openMapper no puede importar este tipo de archivo
+Writing the textures	Escribiendo las texturas
+Writing the meshes	Escribiendo las mallas
+Imported:	Importado:
+front	frente

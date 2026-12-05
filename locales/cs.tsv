@@ -3726,3 +3726,147 @@ A .sco hung where two wires cross: its origin where they cross, y along one of t
 How far apart masts stand along a road, and from the wire they hold	Jak daleko od sebe stojí stožáry podél silnice a jak daleko od drátu, který drží
 Metres between masts on a straight road	Metrů mezi stožáry na přímé silnici
 Where your mast model's arm points	Kam míří rameno modelu vašeho stožáru
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper tento druh souboru neumí importovat (použijte složku, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg nebo obrázek)
+A large mesh slows the game down	Velký mesh zpomaluje hru
+Importing	Importuje se
+Import:	Import:
+The import stopped unexpectedly	Import se nečekaně zastavil
+The file could not be read	Soubor se nepodařilo přečíst
+ m	 m
+Next file	Další soubor
+Go on with the next file	Pokračovat dalším souborem
+Close the import	Zavřít import
+Reading the file	Čtení souboru
+Stop and close the import	Zastavit a zavřít import
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Tažením otočíte, kolečkem přiblížíte, dvojklik vrátí pohled zepředu. Stěny viděné zezadu se nekreslí, stejně jako ve hře.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Šířka (východ), hloubka (sever) a výška objektu po importu
+Triangles:	Trojúhelníků:
+meshes:	meshů:
+materials:	materiálů:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Velmi velký: není soubor v centimetrech či milimetrech? Zvolte jeho jednotku.
+Very small: is the file in metres while the unit says less? Choose its unit.	Velmi malý: není soubor v metrech, zatímco jednotka udává méně? Zvolte jeho jednotku.
+Import	Importovat
+Write the object into the content folder and pick it to place on the map	Zapsat objekt do složky obsahu a vybrat jej k umístění na mapu
+Close without importing	Zavřít bez importu
+Skip	Přeskočit
+Leave this file out and go on with the next	Vynechat tento soubor a pokračovat dalším
+the same way for the other files	stejně pro ostatní soubory
+Import the files still to come at once, each with the options last used for its kind of file	Importovat zbývající soubory najednou, každý s volbami naposledy použitými pro jeho druh souboru
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Název objektu: podle něj se jmenuje jeho složka a soubory (latinkou, jak potřebuje OMSI 2)
+Where in the content folder's Sceneryobjects the object goes	Kam do Sceneryobjects ve složce obsahu objekt přijde
+Back to openMapper\\Imported	Zpět na openMapper\\Imported
+Collision	Kolize
+buses and cars hit it	autobusy a auta do něj narazí
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Jeho meshe jsou zároveň kolizním meshem a objekt stojí pevně: pro zdi, stánky, zábrany. Vypněte pro to, čím nebo nad čím vozidla projíždějí (vysoko umístěné značky, obtisky).
+Format	Formát
+as they are (PNG if OMSI 2 cannot read them)	beze změny (PNG, pokud je OMSI 2 nečte)
+DDS, compressed	DDS, komprimované
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Kopírují se beze změny, pokud OMSI 2 čte jejich formát (.dds .bmp .tga .jpg .png), ostatní se zapíší jako PNG; nebo vše jako PNG, nebo jako komprimované DDS s mipmapami (nejmenší, v OMSI 2 se načítají nejrychleji)
+Power of two	Mocnina dvou
+keep the size	ponechat velikost
+nearest	nejbližší
+up	nahoru
+down	dolů
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Strany 256, 512, 1024 ... texelů: to OMSI 2 zobrazí nejostřeji a přijme to každá grafická karta
+Largest side	Nejdelší strana
+Larger textures are brought down to this size	Větší textury se zmenší na tuto velikost
+Size and axes	Velikost a osy
+Unit	Jednotka
+as the file says	podle souboru
+metres (the file does not say)	metry (soubor neuvádí)
+metres	metry
+centimetres	centimetry
+millimetres	milimetry
+inches	palce
+feet	stopy
+What one unit of the file is: the size under the preview shows what comes out	Čemu odpovídá jedna jednotka souboru: velikost ukazuje, co vznikne
+Made this many times larger after the unit	Po převodu jednotek se tolikrát zvětší
+Scale 1	Měřítko 1
+Up	Nahoru
+as the file says (Y)	podle souboru (Y)
+as the file says (Z)	podle souboru (Z)
+Y up (glTF, Maya, most tools)	Y nahoru (glTF, Maya, většina nástrojů)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z nahoru (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Která osa souboru míří nahoru: model ležící na zádech se s tou druhou postaví
+Front	Předek
+the usual one	obvyklý
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	Osa, ve které se v souboru dívá předek modelu: model se otočí předkem k jihu jako neotočený umístěný objekt (šipka v náhledu)
+Origin	Počátek
+bottom centre: stands on the ground	střed dole: stojí na zemi
+centre	střed
+as in the file	podle souboru
+Where the object's origin is: the point that is placed where you click and that it turns about	Kde je počátek objektu: bod, který se umístí tam, kam kliknete, a kolem kterého se objekt otáčí
+Node transforms	Transformace uzlů
+apply	použít
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Každá část tam, kam ji umisťuje soubor; vypnuto: každá část v počátku, jak byla vymodelována
+Geometry	Geometrie
+Meshes	Meshe
+one for each piece	jeden na každou část
+all in one	vše v jednom
+one for each material	jeden na každý materiál
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Jak se části souboru stanou meshi objektu: oddělené lze skrývat, upravovat a animovat samostatně; jeden mesh se kreslí nejrychleji
+Normals	Normály
+from the file	ze souboru
+recompute smooth	přepočítat hladké
+recompute flat	přepočítat ploché
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Ze souboru: hladké tam, kde jsou jeho normály, stěny otočené podle nich. Přepočítané: podle pořadí vrcholů stěn, hladké do 60°, nebo vše ploché.
+turn inside out	obrátit naruby
+Every face turned round: for a model that shows its inside	Každá stěna otočená: pro model, který ukazuje svůj vnitřek
+Every face drawn from both sides (OMSI draws a face only from its front)	Každá stěna kreslená z obou stran (OMSI kreslí stěnu jen z její přední strany)
+UV set	Sada UV
+the one each texture uses	ta, kterou používá textura
+The file has several texture layouts; OMSI uses one	Soubor má několik rozložení textur; OMSI používá jedno
+Vertex colours	Barvy vrcholů
+as a colour texture	jako barevná textura
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI barvy vrcholů nezobrazuje: stěny bez textury berou barvu z malé textury složené z použitých barev
+in the file	v souboru
+no texture	bez textury
+transparency: auto	průhlednost: auto
+cut out (leaves, fences)	vyřezaný (listy, ploty)
+see-through (glass)	průsvitný (sklo)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Jak hra zachází s průhledností materiálu ([matl_alpha]): auto vezme, co udává soubor nebo alfa textury
+auto (from the picture)	auto (podle obrázku)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Jak hra zachází s alfou obrázku: vyřezaný texel buď kreslí, nebo ne (ostré hrany, žádné potíže s řazením), průsvitný jej prolíná
+Made into	Vytvořit
+a sign standing upright	svislou ceduli
+a decal on the ground	obtisk na zemi
+a standee cut to its outline	figuru vyřezanou podle obrysu
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Cedule nebo billboard stojí svisle; obtisk leží na zemi (značení, kanálový poklop); figura je vyřezaná podle průhledného obrysu obrázku a má tloušťku
+Its width in metres	Šířka v metrech
+Its height in metres (its depth for a decal)	Výška v metrech (u obtisku hloubka)
+keep the picture's proportions	zachovat proporce obrázku
+The height follows the width as the picture is:	Výška se řídí šířkou podle obrázku:
+How thick the standee is	Tloušťka figury
+Sides	Strany
+seen from both sides	viditelný z obou stran
+Its back shows the picture too (mirrored); off: seen from the front only	Zezadu je obrázek vidět také (zrcadlově); vypnuto: vidět jen zepředu
+How high its lower edge is: a billboard on its posts	Výška spodního okraje: billboard na sloupcích
+Drawing	Kresba
+Lies	Poloha
+standing up, as a sign	svisle, jako cedule
+flat on the ground	naplocho na zemi
+Standing up faces south; on the ground its top looks north	Svisle hledí k jihu; na zemi míří horní okraj kresby k severu
+The drawing's width in metres: its height follows	Šířka kresby v metrech: výška se řídí jí
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Vytaženo do této tloušťky, s otvory a se stěnami kolem každého tvaru; 0: plochá
+the outlines too	i obrysy
+The drawing's lines (strokes) as well as its filled shapes	Čáry kresby (tahy), nejen vyplněné tvary
+Its back shows the drawing too (mirrored); off: seen from the front only	Zezadu je kresba vidět také (zrcadlově); vypnuto: vidět jen zepředu
+Reading the model	Čtení modelu
+Texture not found:	Textura nenalezena:
+Reading the textures	Čtení textur
+The texture cannot be read:	Texturu nelze přečíst:
+The file has no meshes	Soubor nemá žádné meshe
+Its animation and skinning are left out: it comes in as it stands	Animace a skinning vynechány: model se importuje tak, jak stojí
+Materials file not found:	Soubor materiálů nenalezen:
+This is not a PLY file	Toto není soubor PLY
+The PLY file has no faces (a point cloud cannot be imported)	Soubor PLY nemá žádné stěny (mračno bodů nelze importovat)
+The STL file has no triangles	Soubor STL nemá žádné trojúhelníky
+Its text is left out: turn it into paths (outlines) in the drawing program	Text je vynechán: převeďte jej v kreslicím programu na křivky (obrysy)
+Pictures inside the drawing are left out	Obrázky uvnitř kresby jsou vynechány
+The drawing has no filled shapes or lines	Kresba nemá žádné vyplněné tvary ani čáry
+openMapper cannot import this kind of file	openMapper tento druh souboru neumí importovat
+Writing the textures	Zápis textur
+Writing the meshes	Zápis meshů
+Imported:	Importováno:
+front	předek

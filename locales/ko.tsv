@@ -3726,3 +3726,147 @@ A .sco hung where two wires cross: its origin where they cross, y along one of t
 How far apart masts stand along a road, and from the wire they hold	도로를 따라 지주가 서는 간격과 지주가 받치는 가선에서의 거리
 Metres between masts on a straight road	직선 도로에서 지주 사이의 거리(미터)
 Where your mast model's arm points	내 지주 모델의 암이 향하는 방향
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper는 이 종류의 파일을 가져올 수 없습니다 (폴더, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg 또는 이미지를 사용하세요)
+A large mesh slows the game down	큰 메시는 게임을 느리게 합니다
+Importing	가져오는 중
+Import:	가져오기:
+The import stopped unexpectedly	가져오기가 예기치 않게 중단되었습니다
+The file could not be read	파일을 읽을 수 없습니다
+ m	 m
+Next file	다음 파일
+Go on with the next file	다음 파일로 넘어가기
+Close the import	가져오기 닫기
+Reading the file	파일을 읽는 중
+Stop and close the import	가져오기를 중지하고 닫기
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	드래그하면 회전, 스크롤하면 확대, 더블 클릭하면 다시 정면에서 봅니다. 게임과 마찬가지로 뒤에서 보이는 면은 그려지지 않습니다.
+m	m
+Width (east), depth (north) and height of the object as it will come out	가져온 뒤 오브젝트의 폭(동쪽), 깊이(북쪽), 높이
+Triangles:	삼각형:
+meshes:	메시:
+materials:	머티리얼:
+Very large: is the file in centimetres or millimetres? Choose its unit.	매우 큽니다: 파일이 센티미터나 밀리미터 단위인가요? 단위를 선택하세요.
+Very small: is the file in metres while the unit says less? Choose its unit.	매우 작습니다: 파일은 미터 단위인데 더 작은 단위로 설정되어 있나요? 단위를 선택하세요.
+Import	가져오기
+Write the object into the content folder and pick it to place on the map	오브젝트를 콘텐츠 폴더에 기록하고 맵에 놓을 수 있도록 선택합니다
+Close without importing	가져오지 않고 닫기
+Skip	건너뛰기
+Leave this file out and go on with the next	이 파일을 건너뛰고 다음으로 넘어가기
+the same way for the other files	나머지 파일도 같은 방식으로
+Import the files still to come at once, each with the options last used for its kind of file	남은 파일을 한꺼번에 가져옵니다. 각 파일은 해당 종류에 마지막으로 사용한 옵션을 씁니다
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	오브젝트 이름: 폴더와 파일 이름이 됩니다 (OMSI 2에 필요하므로 라틴 문자)
+Where in the content folder's Sceneryobjects the object goes	콘텐츠 폴더의 Sceneryobjects 안에서 오브젝트가 들어갈 위치
+Back to openMapper\\Imported	openMapper\\Imported로 되돌리기
+Collision	충돌
+buses and cars hit it	버스와 자동차가 부딪힘
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	메시가 충돌 메시도 되며 고정됩니다: 벽, 매점, 방호벽 등에 사용합니다. 차량이 통과하거나 위를 지나가는 것(높은 표지판, 데칼)에는 끄세요.
+Format	형식
+as they are (PNG if OMSI 2 cannot read them)	그대로 (OMSI 2가 읽을 수 없으면 PNG)
+DDS, compressed	DDS, 압축
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	OMSI 2가 읽을 수 있는 형식(.dds .bmp .tga .jpg .png)은 그대로 복사하고 나머지는 PNG로 기록합니다. 또는 모두 PNG로, 또는 밉맵이 포함된 압축 DDS로 (가장 작고 OMSI 2에서 가장 빨리 로드됨)
+Power of two	2의 거듭제곱
+keep the size	크기 유지
+nearest	가장 가까운 값
+up	올림
+down	내림
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	변을 256, 512, 1024 ... 텍셀로: OMSI 2에서 가장 선명하게 보이고 모든 그래픽 카드가 지원합니다
+Largest side	최대 변 길이
+Larger textures are brought down to this size	이보다 큰 텍스처는 이 크기로 줄어듭니다
+Size and axes	크기와 축
+Unit	단위
+as the file says	파일 설정대로
+metres (the file does not say)	미터 (파일에 지정 없음)
+metres	미터
+centimetres	센티미터
+millimetres	밀리미터
+inches	인치
+feet	피트
+What one unit of the file is: the size under the preview shows what comes out	파일의 1단위가 무엇인지: 표시된 크기가 결과를 보여 줍니다
+Made this many times larger after the unit	단위 환산 후 이 배수만큼 키웁니다
+Scale 1	배율 1
+Up	위쪽
+as the file says (Y)	파일 설정대로 (Y)
+as the file says (Z)	파일 설정대로 (Z)
+Y up (glTF, Maya, most tools)	Y 위쪽 (glTF, Maya, 대부분의 도구)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z 위쪽 (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	파일의 어느 축이 위를 향하는지: 누워 있는 모델은 다른 쪽을 고르면 일어섭니다
+Front	앞쪽
+the usual one	일반
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	파일에서 모델 앞면이 향하는 축: 회전 없이 놓은 오브젝트처럼 남쪽을 보도록 돌립니다 (미리보기의 화살표)
+Origin	원점
+bottom centre: stands on the ground	바닥 중앙: 지면에 섬
+centre	중심
+as in the file	파일 그대로
+Where the object's origin is: the point that is placed where you click and that it turns about	오브젝트 원점의 위치: 클릭한 곳에 놓이고 회전의 중심이 되는 점
+Node transforms	노드 변환
+apply	적용
+Each piece where the file puts it; off: every piece at the origin as it was modelled	각 부분을 파일이 지정한 위치에 둡니다. 끄면: 모든 부분이 모델링된 그대로 원점에 놓입니다
+Geometry	지오메트리
+Meshes	메시
+one for each piece	부분마다 하나
+all in one	모두 하나로
+one for each material	머티리얼마다 하나
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	파일의 부분이 오브젝트 메시가 되는 방식: 나누면 각각 숨기고 편집하고 애니메이션할 수 있고, 메시 하나는 가장 빨리 그려집니다
+Normals	노멀
+from the file	파일에서
+recompute smooth	부드럽게 재계산
+recompute flat	평면으로 재계산
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	파일에서: 파일의 노멀이 부드러운 곳은 부드럽게 하고 면 방향을 노멀에 맞춥니다. 재계산: 면의 감김 순서로 계산하며 60°까지 부드럽게 또는 모두 평면으로.
+turn inside out	안팎 뒤집기
+Every face turned round: for a model that shows its inside	모든 면을 뒤집습니다: 안쪽이 보이는 모델용
+Every face drawn from both sides (OMSI draws a face only from its front)	모든 면을 양쪽에서 그립니다 (OMSI는 면을 앞쪽에서만 그립니다)
+UV set	UV 세트
+the one each texture uses	각 텍스처가 쓰는 것
+The file has several texture layouts; OMSI uses one	파일에 UV 배치가 여러 개 있으며 OMSI는 하나만 사용합니다
+Vertex colours	정점 색상
+as a colour texture	색상 텍스처로
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI는 정점 색상을 표시하지 않습니다: 텍스처 없는 면은 사용된 색으로 만든 작은 텍스처에서 색을 가져옵니다
+in the file	파일 안
+no texture	텍스처 없음
+transparency: auto	투명도: 자동
+cut out (leaves, fences)	잘라내기 (잎, 울타리)
+see-through (glass)	반투명 (유리)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	게임이 머티리얼의 투명도를 처리하는 방식([matl_alpha]): 자동은 파일이나 텍스처의 알파를 따릅니다
+auto (from the picture)	자동 (이미지 기준)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	게임이 이미지 알파를 처리하는 방식: 잘라내기는 텍셀을 그리거나 그리지 않고(선명한 가장자리, 정렬 문제 없음), 반투명은 섞습니다
+Made into	만들 형태
+a sign standing upright	세워진 표지판
+a decal on the ground	지면의 데칼
+a standee cut to its outline	윤곽대로 자른 스탠디
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	표지판이나 광고판은 세워지고, 데칼은 지면에 놓이며(노면 표시, 맨홀), 스탠디는 이미지의 투명한 윤곽대로 잘리고 두께가 있습니다
+Its width in metres	폭(미터)
+Its height in metres (its depth for a decal)	높이(미터, 데칼은 깊이)
+keep the picture's proportions	이미지 비율 유지
+The height follows the width as the picture is:	높이가 이미지 비율대로 폭을 따릅니다:
+How thick the standee is	스탠디의 두께
+Sides	면
+seen from both sides	양면에서 보임
+Its back shows the picture too (mirrored); off: seen from the front only	뒷면에도 이미지가 보입니다(좌우 반전). 끄면: 앞에서만 보임
+How high its lower edge is: a billboard on its posts	아래쪽 가장자리의 높이: 기둥 위 광고판 등
+Drawing	그림
+Lies	놓는 방식
+standing up, as a sign	표지판처럼 세움
+flat on the ground	지면에 평평하게
+Standing up faces south; on the ground its top looks north	세우면 남쪽을 향하고, 지면에서는 그림의 위쪽이 북쪽을 향합니다
+The drawing's width in metres: its height follows	그림의 폭(미터): 높이는 자동으로 따라갑니다
+Extruded this thick, holes kept, with walls round each shape; 0: flat	이 두께로 돌출하며 구멍은 유지되고 각 도형 둘레에 벽이 생깁니다. 0: 평면
+the outlines too	윤곽선도
+The drawing's lines (strokes) as well as its filled shapes	채운 도형뿐 아니라 그림의 선(스트로크)도
+Its back shows the drawing too (mirrored); off: seen from the front only	뒷면에도 그림이 보입니다(좌우 반전). 끄면: 앞에서만 보임
+Reading the model	모델을 읽는 중
+Texture not found:	텍스처를 찾을 수 없음:
+Reading the textures	텍스처를 읽는 중
+The texture cannot be read:	텍스처를 읽을 수 없음:
+The file has no meshes	파일에 메시가 없습니다
+Its animation and skinning are left out: it comes in as it stands	애니메이션과 스키닝은 제외됩니다: 현재 자세 그대로 가져옵니다
+Materials file not found:	머티리얼 파일을 찾을 수 없음:
+This is not a PLY file	PLY 파일이 아닙니다
+The PLY file has no faces (a point cloud cannot be imported)	PLY 파일에 면이 없습니다 (포인트 클라우드는 가져올 수 없음)
+The STL file has no triangles	STL 파일에 삼각형이 없습니다
+Its text is left out: turn it into paths (outlines) in the drawing program	텍스트는 제외됩니다: 그리기 프로그램에서 패스(윤곽선)로 변환하세요
+Pictures inside the drawing are left out	그림 안의 이미지는 제외됩니다
+The drawing has no filled shapes or lines	그림에 채운 도형이나 선이 없습니다
+openMapper cannot import this kind of file	openMapper는 이 종류의 파일을 가져올 수 없습니다
+Writing the textures	텍스처를 기록하는 중
+Writing the meshes	메시를 기록하는 중
+Imported:	가져옴:
+front	앞쪽

@@ -154,6 +154,8 @@ pub struct App {
     osm: crate::ui_osm::OsmUi,
     /// Map > GPS tracks to trace.
     trace: crate::ui_trace::TraceWindow,
+    /// The import dialog of models, pictures and drawings.
+    importer: crate::import3d::dialog::Importer,
     /// Map > Check in openOMSI.
     gamecheck: crate::gamecheck::GameCheck,
     /// Getting started.
@@ -278,6 +280,7 @@ impl App {
             geo: Default::default(),
             osm: Default::default(),
             trace: Default::default(),
+            importer: Default::default(),
             gamecheck: Default::default(),
             guide: Default::default(),
             collab: Default::default(),

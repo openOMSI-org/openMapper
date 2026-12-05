@@ -3726,3 +3726,147 @@ A .sco hung where two wires cross: its origin where they cross, y along one of t
 How far apart masts stand along a road, and from the wire they hold	Các trụ đứng cách nhau bao xa dọc đường, và cách dây chúng giữ bao xa
 Metres between masts on a straight road	Số mét giữa các trụ trên đường thẳng
 Where your mast model's arm points	Tay đỡ của mô hình trụ của bạn chỉ về đâu
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper không thể nhập loại tệp này (hãy dùng thư mục, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg hoặc hình ảnh)
+A large mesh slows the game down	Lưới lớn làm trò chơi chậm đi
+Importing	Đang nhập
+Import:	Nhập:
+The import stopped unexpectedly	Quá trình nhập dừng đột ngột
+The file could not be read	Không đọc được tệp
+ m	 m
+Next file	Tệp tiếp theo
+Go on with the next file	Chuyển sang tệp tiếp theo
+Close the import	Đóng nhập
+Reading the file	Đang đọc tệp
+Stop and close the import	Dừng và đóng nhập
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Kéo để xoay, cuộn để lại gần, nhấp đúp để nhìn lại từ phía trước. Các mặt nhìn từ phía sau không được vẽ, như trong trò chơi.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Chiều rộng (đông), chiều sâu (bắc) và chiều cao của đối tượng sau khi nhập
+Triangles:	Tam giác:
+meshes:	lưới:
+materials:	vật liệu:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Rất lớn: tệp tính bằng centimet hay milimet? Hãy chọn đơn vị của nó.
+Very small: is the file in metres while the unit says less? Choose its unit.	Rất nhỏ: tệp tính bằng mét trong khi đơn vị ghi nhỏ hơn? Hãy chọn đơn vị của nó.
+Import	Nhập
+Write the object into the content folder and pick it to place on the map	Ghi đối tượng vào thư mục nội dung và chọn nó để đặt lên bản đồ
+Close without importing	Đóng mà không nhập
+Skip	Bỏ qua
+Leave this file out and go on with the next	Bỏ qua tệp này và chuyển sang tệp tiếp theo
+the same way for the other files	làm tương tự cho các tệp còn lại
+Import the files still to come at once, each with the options last used for its kind of file	Nhập ngay các tệp còn lại, mỗi tệp với tùy chọn dùng gần nhất cho loại tệp đó
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Tên đối tượng: thư mục và các tệp được đặt theo tên này (chữ Latinh, như OMSI 2 yêu cầu)
+Where in the content folder's Sceneryobjects the object goes	Nơi đối tượng được đặt trong Sceneryobjects của thư mục nội dung
+Back to openMapper\\Imported	Trở về openMapper\\Imported
+Collision	Va chạm
+buses and cars hit it	xe buýt và ô tô đâm vào nó
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Các lưới của nó cũng là lưới va chạm, và nó đứng cố định: cho tường, ki-ốt, rào chắn. Tắt cho những thứ xe đi xuyên qua hoặc đi qua bên trên (biển báo trên cao, decal).
+Format	Định dạng
+as they are (PNG if OMSI 2 cannot read them)	giữ nguyên (PNG nếu OMSI 2 không đọc được)
+DDS, compressed	DDS, nén
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Sao chép nguyên trạng nếu OMSI 2 đọc được định dạng (.dds .bmp .tga .jpg .png), còn lại ghi thành PNG; hoặc tất cả thành PNG, hoặc thành DDS nén có mipmap (nhỏ nhất, tải nhanh nhất trong OMSI 2)
+Power of two	Lũy thừa của hai
+keep the size	giữ kích thước
+nearest	gần nhất
+up	lên
+down	xuống
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Cạnh 256, 512, 1024 ... texel: OMSI 2 hiển thị sắc nét nhất và mọi card đồ họa đều nhận
+Largest side	Cạnh lớn nhất
+Larger textures are brought down to this size	Texture lớn hơn được thu nhỏ về kích thước này
+Size and axes	Kích thước và trục
+Unit	Đơn vị
+as the file says	theo tệp
+metres (the file does not say)	mét (tệp không ghi)
+metres	mét
+centimetres	centimet
+millimetres	milimet
+inches	inch
+feet	feet
+What one unit of the file is: the size under the preview shows what comes out	Một đơn vị của tệp là bao nhiêu: kích thước hiển thị cho thấy kết quả
+Made this many times larger after the unit	Phóng to bấy nhiêu lần sau khi đổi đơn vị
+Scale 1	Tỉ lệ 1
+Up	Hướng lên
+as the file says (Y)	theo tệp (Y)
+as the file says (Z)	theo tệp (Z)
+Y up (glTF, Maya, most tools)	Y hướng lên (glTF, Maya, hầu hết công cụ)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z hướng lên (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Trục nào của tệp hướng lên: mô hình nằm ngửa sẽ đứng dậy với trục kia
+Front	Mặt trước
+the usual one	thông thường
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	Trục mà mặt trước của mô hình nhìn theo trong tệp: mô hình được xoay để nhìn về phía nam, như một đối tượng đặt mà không xoay (mũi tên trong bản xem trước)
+Origin	Gốc
+bottom centre: stands on the ground	giữa đáy: đứng trên mặt đất
+centre	giữa
+as in the file	như trong tệp
+Where the object's origin is: the point that is placed where you click and that it turns about	Gốc của đối tượng ở đâu: điểm được đặt vào chỗ bạn nhấp và là tâm xoay của nó
+Node transforms	Biến đổi nút
+apply	áp dụng
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Mỗi phần ở nơi tệp đặt nó; tắt: mọi phần ở gốc như khi được dựng mô hình
+Geometry	Hình học
+Meshes	Lưới
+one for each piece	một cho mỗi phần
+all in one	tất cả trong một
+one for each material	một cho mỗi vật liệu
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Cách các phần của tệp trở thành lưới của đối tượng: lưới riêng có thể ẩn, sửa và tạo hoạt ảnh riêng; một lưới vẽ nhanh nhất
+Normals	Pháp tuyến
+from the file	từ tệp
+recompute smooth	tính lại mượt
+recompute flat	tính lại phẳng
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Từ tệp: mượt ở nơi pháp tuyến của tệp mượt, các mặt được lật cho khớp với chúng. Tính lại: theo chiều quấn của các mặt, mượt đến 60° hoặc phẳng toàn bộ.
+turn inside out	lộn trong ra ngoài
+Every face turned round: for a model that shows its inside	Mọi mặt bị lật lại: cho mô hình hiện mặt trong của nó
+Every face drawn from both sides (OMSI draws a face only from its front)	Mọi mặt được vẽ cả hai phía (OMSI chỉ vẽ một mặt từ phía trước của nó)
+UV set	Bộ UV
+the one each texture uses	bộ mà mỗi texture dùng
+The file has several texture layouts; OMSI uses one	Tệp có nhiều bố cục texture; OMSI dùng một
+Vertex colours	Màu đỉnh
+as a colour texture	thành texture màu
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI không hiển thị màu đỉnh: các mặt không có texture lấy màu từ một texture nhỏ làm từ các màu được dùng
+in the file	trong tệp
+no texture	không có texture
+transparency: auto	độ trong suốt: tự động
+cut out (leaves, fences)	cắt (lá cây, hàng rào)
+see-through (glass)	nhìn xuyên (kính)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Cách trò chơi xử lý độ trong suốt của vật liệu ([matl_alpha]): tự động lấy theo tệp hoặc alpha của texture
+auto (from the picture)	tự động (theo hình)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Cách trò chơi xử lý alpha của hình: cắt thì vẽ texel hoặc không (cạnh sắc, không lỗi sắp xếp), nhìn xuyên thì hòa trộn
+Made into	Tạo thành
+a sign standing upright	biển đứng thẳng
+a decal on the ground	decal trên mặt đất
+a standee cut to its outline	hình đứng cắt theo đường viền
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Biển hoặc bảng quảng cáo đứng thẳng; decal nằm trên mặt đất (vạch kẻ, nắp cống); hình đứng được cắt theo đường viền trong suốt của hình và có độ dày
+Its width in metres	Chiều rộng tính bằng mét
+Its height in metres (its depth for a decal)	Chiều cao tính bằng mét (với decal: chiều sâu)
+keep the picture's proportions	giữ tỉ lệ của hình
+The height follows the width as the picture is:	Chiều cao theo chiều rộng như tỉ lệ của hình:
+How thick the standee is	Độ dày của hình đứng
+Sides	Mặt
+seen from both sides	nhìn thấy cả hai mặt
+Its back shows the picture too (mirrored); off: seen from the front only	Mặt sau cũng hiện hình (lật gương); tắt: chỉ thấy từ phía trước
+How high its lower edge is: a billboard on its posts	Mép dưới cao bao nhiêu: bảng quảng cáo trên cột
+Drawing	Bản vẽ
+Lies	Tư thế
+standing up, as a sign	đứng, như biển báo
+flat on the ground	nằm phẳng trên mặt đất
+Standing up faces south; on the ground its top looks north	Khi đứng thì nhìn về phía nam; trên mặt đất thì phía trên của nó hướng về phía bắc
+The drawing's width in metres: its height follows	Chiều rộng bản vẽ tính bằng mét: chiều cao theo nó
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Đùn dày bấy nhiêu, giữ các lỗ, có thành quanh mỗi hình; 0: phẳng
+the outlines too	cả đường viền
+The drawing's lines (strokes) as well as its filled shapes	Các nét (stroke) của bản vẽ, ngoài các hình được tô
+Its back shows the drawing too (mirrored); off: seen from the front only	Mặt sau cũng hiện bản vẽ (lật gương); tắt: chỉ thấy từ phía trước
+Reading the model	Đang đọc mô hình
+Texture not found:	Không tìm thấy texture:
+Reading the textures	Đang đọc texture
+The texture cannot be read:	Không đọc được texture:
+The file has no meshes	Tệp không có lưới nào
+Its animation and skinning are left out: it comes in as it stands	Hoạt ảnh và skinning bị bỏ qua: mô hình được nhập theo tư thế hiện có
+Materials file not found:	Không tìm thấy tệp vật liệu:
+This is not a PLY file	Đây không phải tệp PLY
+The PLY file has no faces (a point cloud cannot be imported)	Tệp PLY không có mặt nào (không thể nhập đám mây điểm)
+The STL file has no triangles	Tệp STL không có tam giác nào
+Its text is left out: turn it into paths (outlines) in the drawing program	Văn bản bị bỏ qua: hãy chuyển nó thành path (đường viền) trong chương trình vẽ
+Pictures inside the drawing are left out	Hình ảnh bên trong bản vẽ bị bỏ qua
+The drawing has no filled shapes or lines	Bản vẽ không có hình tô hoặc nét nào
+openMapper cannot import this kind of file	openMapper không thể nhập loại tệp này
+Writing the textures	Đang ghi texture
+Writing the meshes	Đang ghi lưới
+Imported:	Đã nhập:
+front	mặt trước

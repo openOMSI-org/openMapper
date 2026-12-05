@@ -3726,3 +3726,147 @@ A .sco hung where two wires cross: its origin where they cross, y along one of t
 How far apart masts stand along a road, and from the wire they hold	Milyen messze állnak az oszlopok az út mentén egymástól, és a vezetéktől, amelyet tartanak
 Metres between masts on a straight road	Méter az oszlopok között egyenes úton
 Where your mast model's arm points	Merre mutat a saját oszlopmodelled konzolja
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	Az openMapper nem tud ilyen típusú fájlt importálni (használj mappát, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg fájlt vagy képet)
+A large mesh slows the game down	A nagy háló lelassítja a játékot
+Importing	Importálás
+Import:	Importálás:
+The import stopped unexpectedly	Az importálás váratlanul leállt
+The file could not be read	A fájlt nem sikerült beolvasni
+ m	 m
+Next file	Következő fájl
+Go on with the next file	Tovább a következő fájlra
+Close the import	Importálás bezárása
+Reading the file	Fájl beolvasása
+Stop and close the import	Importálás leállítása és bezárása
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Húzd a forgatáshoz, görgess a közelítéshez, dupla kattintással újra elölről látod. A hátulról látott lapok nem rajzolódnak ki, ahogy a játékban sem.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Az objektum szélessége (kelet), mélysége (észak) és magassága az importálás után
+Triangles:	Háromszögek:
+meshes:	hálók:
+materials:	anyagok:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Nagyon nagy: centiméterben vagy milliméterben van a fájl? Válaszd ki a mértékegységét.
+Very small: is the file in metres while the unit says less? Choose its unit.	Nagyon kicsi: méterben van a fájl, miközben a mértékegység kisebbet mond? Válaszd ki a mértékegységét.
+Import	Importálás
+Write the object into the content folder and pick it to place on the map	Az objektum kiírása a tartalommappába és kiválasztása a térképre helyezéshez
+Close without importing	Bezárás importálás nélkül
+Skip	Kihagyás
+Leave this file out and go on with the next	Ennek a fájlnak a kihagyása és tovább a következőre
+the same way for the other files	ugyanígy a többi fájlnál
+Import the files still to come at once, each with the options last used for its kind of file	A hátralévő fájlok azonnali importálása, mindegyik a típusához legutóbb használt beállításokkal
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Az objektum neve: a mappája és a fájljai erről kapják a nevüket (latin betűkkel, ahogy az OMSI 2 igényli)
+Where in the content folder's Sceneryobjects the object goes	A tartalommappa Sceneryobjects mappáján belül hová kerül az objektum
+Back to openMapper\\Imported	Vissza: openMapper\\Imported
+Collision	Ütközés
+buses and cars hit it	buszok és autók nekiütköznek
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	A hálói egyben az ütközési hálója is, és rögzítve áll: falakhoz, bódékhoz, korlátokhoz. Kapcsold ki annál, amin a járművek áthaladnak vagy átmennek felette (magasan lévő táblák, matricák).
+Format	Formátum
+as they are (PNG if OMSI 2 cannot read them)	ahogy vannak (PNG, ha az OMSI 2 nem tudja olvasni)
+DDS, compressed	DDS, tömörített
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Változatlanul másolva, ha az OMSI 2 olvassa a formátumukat (.dds .bmp .tga .jpg .png), a többi PNG-ként írva; vagy mind PNG-ként, vagy tömörített DDS-ként mipmapekkel (a legkisebb, leggyorsabban töltődik be az OMSI 2-ben)
+Power of two	Kettő hatványa
+keep the size	méret megtartása
+nearest	legközelebbi
+up	felfelé
+down	lefelé
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	256, 512, 1024 ... texeles oldalak: ezt mutatja az OMSI 2 a legélesebben, és minden videokártya kezeli
+Largest side	Leghosszabb oldal
+Larger textures are brought down to this size	A nagyobb textúrák erre a méretre kicsinyítődnek
+Size and axes	Méret és tengelyek
+Unit	Mértékegység
+as the file says	ahogy a fájl megadja
+metres (the file does not say)	méter (a fájl nem adja meg)
+metres	méter
+centimetres	centiméter
+millimetres	milliméter
+inches	hüvelyk
+feet	láb
+What one unit of the file is: the size under the preview shows what comes out	Mennyi a fájl egy egysége: a megjelenített méret mutatja, mi lesz az eredmény
+Made this many times larger after the unit	Ennyiszer nagyobb lesz a mértékegység után
+Scale 1	Méretarány 1
+Up	Fel
+as the file says (Y)	ahogy a fájl megadja (Y)
+as the file says (Z)	ahogy a fájl megadja (Z)
+Y up (glTF, Maya, most tools)	Y felfelé (glTF, Maya, a legtöbb program)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z felfelé (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	A fájl melyik tengelye mutat felfelé: a hátán fekvő modell a másikkal felegyenesedik
+Front	Eleje
+the usual one	a szokásos
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	A tengely, amely mentén a modell eleje néz a fájlban: dél felé fordul, ahogy egy elforgatás nélkül lehelyezett objektum (a nyíl az előnézetben)
+Origin	Origó
+bottom centre: stands on the ground	alul középen: a talajon áll
+centre	közép
+as in the file	ahogy a fájlban
+Where the object's origin is: the point that is placed where you click and that it turns about	Hol van az objektum origója: a pont, amely oda kerül, ahová kattintasz, és amely körül forog
+Node transforms	Csomóponti transzformációk
+apply	alkalmazás
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Minden darab ott, ahová a fájl teszi; kikapcsolva: minden darab az origóban, ahogy modellezték
+Geometry	Geometria
+Meshes	Hálók
+one for each piece	darabonként egy
+all in one	mind egyben
+one for each material	anyagonként egy
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Hogyan lesznek a fájl darabjaiból az objektum hálói: a különállók egyenként elrejthetők, szerkeszthetők és animálhatók; egyetlen háló rajzolódik ki a leggyorsabban
+Normals	Normálok
+from the file	a fájlból
+recompute smooth	simított újraszámolás
+recompute flat	lapos újraszámolás
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	A fájlból: sima, ahol a normáljai azok, a lapok hozzájuk igazítva. Újraszámolva: a lapok körüljárási irányából, 60°-ig simítva vagy minden lapos.
+turn inside out	kifordítás
+Every face turned round: for a model that shows its inside	Minden lap megfordítva: olyan modellhez, amely a belsejét mutatja
+Every face drawn from both sides (OMSI draws a face only from its front)	Minden lap mindkét oldalról kirajzolva (az OMSI egy lapot csak az elejéről rajzol ki)
+UV set	UV-készlet
+the one each texture uses	amelyiket az adott textúra használja
+The file has several texture layouts; OMSI uses one	A fájlban több textúrakiosztás van; az OMSI egyet használ
+Vertex colours	Csúcsszínek
+as a colour texture	színtextúraként
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	Az OMSI nem mutatja a csúcsszíneket: a textúra nélküli lapok a színüket egy, a használt színekből készült kis textúrából kapják
+in the file	a fájlban
+no texture	nincs textúra
+transparency: auto	átlátszóság: auto
+cut out (leaves, fences)	kivágott (levelek, kerítések)
+see-through (glass)	áttetsző (üveg)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Hogyan kezeli a játék az anyag átlátszóságát ([matl_alpha]): az auto azt veszi, amit a fájl vagy a textúra alfája megad
+auto (from the picture)	auto (a képből)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Hogyan kezeli a játék a kép alfáját: a kivágott vagy kirajzol egy texelt, vagy nem (éles szélek, nincs rendezési gond), az áttetsző keveri
+Made into	Legyen belőle
+a sign standing upright	álló tábla
+a decal on the ground	matrica a talajon
+a standee cut to its outline	körvonalára vágott figura
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	A tábla vagy hirdetőtábla függőlegesen áll; a matrica a talajon fekszik (útburkolati jelek, aknafedél); a figura a kép átlátszó körvonala mentén van kivágva, és vastagsága van
+Its width in metres	Szélessége méterben
+Its height in metres (its depth for a decal)	Magassága méterben (matricánál a mélysége)
+keep the picture's proportions	a kép arányainak megtartása
+The height follows the width as the picture is:	A magasság a szélességet követi a kép szerint:
+How thick the standee is	Milyen vastag a figura
+Sides	Oldalak
+seen from both sides	mindkét oldalról látható
+Its back shows the picture too (mirrored); off: seen from the front only	A hátoldala is mutatja a képet (tükrözve); kikapcsolva: csak elölről látható
+How high its lower edge is: a billboard on its posts	Milyen magasan van az alsó éle: hirdetőtábla oszlopokon
+Drawing	Rajz
+Lies	Helyzet
+standing up, as a sign	állva, mint egy tábla
+flat on the ground	a talajon fekve
+Standing up faces south; on the ground its top looks north	Állva dél felé néz; a talajon a teteje észak felé mutat
+The drawing's width in metres: its height follows	A rajz szélessége méterben: a magasság követi
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Ilyen vastagra extrudálva, a lyukak megmaradnak, minden alakzat körül fallal; 0: lapos
+the outlines too	a körvonalak is
+The drawing's lines (strokes) as well as its filled shapes	A rajz vonalai (körvonalai) is, nem csak a kitöltött alakzatai
+Its back shows the drawing too (mirrored); off: seen from the front only	A hátoldala is mutatja a rajzot (tükrözve); kikapcsolva: csak elölről látható
+Reading the model	Modell beolvasása
+Texture not found:	A textúra nem található:
+Reading the textures	Textúrák beolvasása
+The texture cannot be read:	A textúra nem olvasható:
+The file has no meshes	A fájlban nincsenek hálók
+Its animation and skinning are left out: it comes in as it stands	Az animációja és a skinningje kimarad: úgy kerül be, ahogy áll
+Materials file not found:	Az anyagfájl nem található:
+This is not a PLY file	Ez nem PLY fájl
+The PLY file has no faces (a point cloud cannot be imported)	A PLY fájlban nincsenek lapok (pontfelhő nem importálható)
+The STL file has no triangles	Az STL fájlban nincsenek háromszögek
+Its text is left out: turn it into paths (outlines) in the drawing program	A szövege kimarad: alakítsd útvonalakká (körvonalakká) a rajzprogramban
+Pictures inside the drawing are left out	A rajzban lévő képek kimaradnak
+The drawing has no filled shapes or lines	A rajzban nincsenek kitöltött alakzatok vagy vonalak
+openMapper cannot import this kind of file	Az openMapper nem tud ilyen típusú fájlt importálni
+Writing the textures	Textúrák kiírása
+Writing the meshes	Hálók kiírása
+Imported:	Importálva:
+front	eleje
