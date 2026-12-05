@@ -4,6 +4,12 @@ Releases are tagged `v<version>`; the downloads are on the
 [Releases](https://github.com/turbo-devv/openMapper/releases) page, each with the notes of its
 version from this file.
 
+## 0.3.3 - 2026-12-05
+
+### Fixed
+- **openMapper stopped when the complex junction window opened** with an arm that traffic only leaves by (a one-way street out, or every lane set to "out"): it looked for the arrows of a lane coming in where there was none. Such an arm now simply has no arrows.
+- **Ground showing through a bus bay's footway**: the footway laid along the bay's new kerb now aligns the ground to itself as the road it was taken from does.
+
 ## 0.3.2 - 2026-12-05
 
 ### Added

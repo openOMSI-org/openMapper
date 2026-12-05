@@ -443,6 +443,12 @@ fn bend(a: &Arm, ra: f64, b: &Arm, lb: f64) -> Bend {
 fn auto_arrows(gate: &[GateLane], ins: &[usize], kinds: u8, left_hand: bool) -> Vec<u8> {
     let (kerb_turn, across) = if left_hand { (arrow::LEFT, arrow::RIGHT) } else { (arrow::RIGHT, arrow::LEFT) };
     let mut out = vec![0u8; gate.len()];
+    // (an arm the traffic only leaves by, a one-way street out or lanes all turned to "out" in
+    // the editor, has no lane coming in to give an arrow; 0.3.2 took the first of none and the
+    // junction window stopped openMapper)
+    if ins.is_empty() {
+        return out;
+    }
     let n = ins.len();
     let s = arrow::STRAIGHT;
     for (r, &g) in ins.iter().enumerate() {
@@ -1054,6 +1060,18 @@ mod tests {
                 }
             }
         }
+    }
+
+    #[test]
+    fn an_arm_only_left_by_has_no_arrows() {
+        let mut j = junction(&[0.0, 90.0, 180.0, 270.0]);
+        j.arms[1].lanes = vec![
+            GateLane { x: -1.75, width: 3.5, way: Way::Out, ..Default::default() },
+            GateLane { x: 1.75, width: 3.5, way: Way::Out, ..Default::default() },
+        ];
+        let p = j.plan();
+        assert!(p.arms[1].arrows.iter().all(|a| *a == 0));
+        assert!(p.arms[0].arrows.iter().any(|a| *a != 0));
     }
 
     #[test]

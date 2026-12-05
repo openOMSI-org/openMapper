@@ -372,6 +372,9 @@ impl Editor {
 /// bus lane and the marking laid, each its own chain. The stretch's pieces and the footway's.
 fn lay(doc: &mut Document, plan: &BayPlan) -> Result<Vec<(TileKey, i64)>, String> {
     let (k, id) = plan.road;
+    // (the new footway takes the road's ground alignment: without it OMSI 2 leaves the ground
+    // as it was, and where that stood higher than the bay it showed through at the bay's sides)
+    let align = doc.spline(k, id).map(|s| (s.terrain_align, s.terrain_align_flag));
     let cut = crate::pocket::cut_out(doc, k, id, plan.from, plan.to).map_err(|e| e.to_string())?;
     // (the cut where it was planned: the new kerb starts and ends there)
     let first = cut.inner[0];
@@ -401,6 +404,12 @@ fn lay(doc: &mut Document, plan: &BayPlan) -> Result<Vec<(TileKey, i64)>, String
             s.pos[0] -= org.x;
             s.pos[1] -= org.y;
             s.prev_id = prev.map(|p| p.1).unwrap_or(0);
+            if part == Part::Footway
+                && let Some((a, f)) = align
+            {
+                s.terrain_align = a;
+                s.terrain_align_flag = f;
+            }
             let t = doc.tiles.get_mut(&key).ok_or_else(|| tr("The bay would reach off the map's tiles", "Карман вышел бы за плитки карты").to_string())?;
             t.tile.splines.push(s);
             t.touch_content();
