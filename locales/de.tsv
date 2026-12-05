@@ -3606,9 +3606,9 @@ None: the wire for openOMSI only	Keiner: Leitung nur für openOMSI
 Nothing is laid on the map: trolley.txt alone, for openOMSI	Auf der Karte wird nichts verlegt: nur trolley.txt, für openOMSI
 The wire set new wire is laid with	Der Bausatz, mit dem neue Leitung verlegt wird
 Your own models	Deine eigenen Modelle
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Nichts zeigt die Leitung auf der Karte. Erstelle einen Bausatz: openMapper erzeugt Leitung, Masten und Luftweichen für OMSI 2 und openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Nichts zeigt die Leitung auf der Karte. Erstelle einen Bausatz aus deinen eigenen Modellen von Leitung, Masten und Luftweichen.
 New set	Neuer Bausatz
-Make a wire set from a template, seen as it will be laid	Einen Bausatz aus einer Vorlage erstellen, so gesehen, wie er verlegt wird
+Make a wire set of your own models, seen as it will be laid	Einen Bausatz aus eigenen Modellen erstellen, so gesehen, wie er verlegt wird
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Diesen Bausatz ändern: Höhe, Halterungen, Teile; danach die Leitung der Karte damit neu verlegen
 Choose a set first	Zuerst einen Bausatz wählen
 its wire splines	seine Leitungs-Splines

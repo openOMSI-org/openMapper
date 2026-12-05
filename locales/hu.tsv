@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Nincs: a vezeték csak az openOMSI-nek
 Nothing is laid on the map: trolley.txt alone, for openOMSI	A térképre semmi sem kerül: csak a trolley.txt, az openOMSI-nek
 The wire set new wire is laid with	A készlet, amellyel az új vezeték épül
 Your own models	Saját modellek
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	A térképen semmi sem mutatja a vezetéket. Hozz létre egy készletet: az openMapper elkészíti a vezetéket, az oszlopokat és az elágazásokat az OMSI 2 és az openOMSI számára.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	A térképen semmi sem mutatja a vezetéket. Hozz létre egy készletet a saját vezeték-, oszlop- és elágazásmodelljeidből.
 New set	Új készlet
-Make a wire set from a template, seen as it will be laid	Készlet létrehozása sablonból, úgy látva, ahogy lefektetésre kerül
+Make a wire set of your own models, seen as it will be laid	Készlet létrehozása a saját modelljeidből, úgy látva, ahogy le lesz fektetve
 Change this set: its height, supports, pieces; then lay the map's wire again with it	A készlet módosítása: magassága, tartói, elemei; majd a térkép vezetékének újrafektetése vele
 Choose a set first	Először válassz készletet
 its wire splines	vezeték-splineja

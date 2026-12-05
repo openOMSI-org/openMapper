@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Жоқ: сым тек openOMSI үшін
 Nothing is laid on the map: trolley.txt alone, for openOMSI	Картаға ештеңе салынбайды: тек openOMSI үшін trolley.txt
 The wire set new wire is laid with	Жаңа сым салынатын жинақ
 Your own models	Өз модельдеріңіз
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Картада сымды ештеңе көрсетпейді. Сым жинағын жасаңыз: openMapper OMSI 2 және openOMSI үшін сымды, тіреулер мен айрықтарды өзі жасайды.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Картада сымды ештеңе көрсетпейді. Сым, тірек және айырғыштардың өз модельдеріңізден жинақ жасаңыз.
 New set	Жаңа жинақ
-Make a wire set from a template, seen as it will be laid	Үлгіден жинақ жасау, салынатындай көрініп тұрады
+Make a wire set of your own models, seen as it will be laid	Өз модельдеріңізден жинақ жасап, оны төселетін күйінде көру
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Осы жинақты өзгерту: биіктігін, тіреулерін, бөлшектерін; содан кейін картаның сымын онымен қайта салу
 Choose a set first	Алдымен жинақты таңдаңыз
 its wire splines	оның сым сплайндары

@@ -3606,9 +3606,9 @@ None: the wire for openOMSI only	Немає: дріт лише для openOMSI
 Nothing is laid on the map: trolley.txt alone, for openOMSI	На карту нічого не кладеться: лише trolley.txt для openOMSI
 The wire set new wire is laid with	Комплект, яким прокладається новий дріт
 Your own models	Ваші моделі
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Дріт на карті нічим не показано. Зробіть комплект: openMapper сам зробить дріт, щогли й розгалуження для OMSI 2 та openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Дріт на карті нічим не показано. Зробіть комплект із власних моделей дроту, щогл і розгалужень.
 New set	Новий комплект
-Make a wire set from a template, seen as it will be laid	Зробити комплект із шаблону і побачити його таким, яким його буде прокладено
+Make a wire set of your own models, seen as it will be laid	Зробити комплект із власних моделей і побачити його таким, яким його буде прокладено
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Змінити цей комплект: висоту, опори, вузли; потім перекласти ним дріт карти
 Choose a set first	Спершу виберіть комплект
 its wire splines	його сплайни дроту

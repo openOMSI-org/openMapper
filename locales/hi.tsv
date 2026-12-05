@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	कोई नहीं: तार सिर्�
 Nothing is laid on the map: trolley.txt alone, for openOMSI	नक्शे पर कुछ नहीं बिछता: सिर्फ़ openOMSI के लिए trolley.txt
 The wire set new wire is laid with	वह किट जिससे नया तार बिछाया जाता है
 Your own models	आपके अपने मॉडल
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	नक्शे पर तार कुछ नहीं दिखाता। किट बनाएँ: openMapper OMSI 2 और openOMSI के लिए तार, खंभे और फ़्रॉग बनाता है।
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	नक्शे पर तार कुछ नहीं दिखाता। तार, खंभों और फ्रॉग के अपने मॉडलों से किट बनाएँ।
 New set	नया किट
-Make a wire set from a template, seen as it will be laid	टेम्पलेट से किट बनाएँ, जैसा वह बिछेगा वैसा देखें
+Make a wire set of your own models, seen as it will be laid	अपने मॉडलों से किट बनाएँ, जैसा वह बिछेगा वैसा दिखेगा
 Change this set: its height, supports, pieces; then lay the map's wire again with it	इस किट को बदलें: ऊँचाई, सपोर्ट, टुकड़े; फिर नक्शे का तार इससे दोबारा बिछाएँ
 Choose a set first	पहले किट चुनें
 its wire splines	इसके तार स्प्लाइन

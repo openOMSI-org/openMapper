@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Brak: przewód tylko dla openOMSI
 Nothing is laid on the map: trolley.txt alone, for openOMSI	Nic nie jest układane na mapie: tylko trolley.txt, dla openOMSI
 The wire set new wire is laid with	Zestaw, którym układany jest nowy przewód
 Your own models	Własne modele
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Nic nie pokazuje przewodu na mapie. Zrób zestaw: openMapper sam zrobi przewód, słupy i zwrotnice dla OMSI 2 i openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Nic nie pokazuje przewodu na mapie. Zrób zestaw z własnych modeli przewodu, słupów i zwrotnic.
 New set	Nowy zestaw
-Make a wire set from a template, seen as it will be laid	Zrób zestaw z szablonu i zobacz go takim, jaki zostanie ułożony
+Make a wire set of your own models, seen as it will be laid	Zrób zestaw z własnych modeli i zobacz go tak, jak zostanie ułożony
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Zmień ten zestaw: wysokość, podpory, elementy; potem ułóż nim ponownie przewód mapy
 Choose a set first	Najpierw wybierz zestaw
 its wire splines	jego spline'y przewodu

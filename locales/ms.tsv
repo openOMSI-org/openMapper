@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Tiada: wayar untuk openOMSI sahaja
 Nothing is laid on the map: trolley.txt alone, for openOMSI	Tiada apa-apa diletakkan pada peta: trolley.txt sahaja, untuk openOMSI
 The wire set new wire is laid with	Kit yang digunakan untuk meletakkan wayar baharu
 Your own models	Model anda sendiri
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Tiada apa-apa memaparkan wayar pada peta. Buat kit: openMapper membuat wayar, tiang dan simpang wayar untuk OMSI 2 dan openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Tiada apa-apa memaparkan wayar pada peta. Buat kit daripada model wayar, tiang dan simpang wayar anda sendiri.
 New set	Kit baharu
-Make a wire set from a template, seen as it will be laid	Buat kit daripada templat, dilihat seperti ketika diletakkan
+Make a wire set of your own models, seen as it will be laid	Buat kit daripada model anda sendiri, dilihat seperti ia akan dipasang
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Ubah kit ini: ketinggian, penyokong, kepingan; kemudian letakkan semula wayar peta dengannya
 Choose a set first	Pilih kit dahulu
 its wire splines	splin wayarnya

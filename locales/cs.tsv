@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Žádná: vedení jen pro openOMSI
 Nothing is laid on the map: trolley.txt alone, for openOMSI	Na mapu se nic neklade: jen trolley.txt pro openOMSI
 The wire set new wire is laid with	Sada, kterou se pokládá nové vedení
 Your own models	Vlastní modely
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Na mapě vedení nic nezobrazuje. Vytvořte sadu: openMapper vytvoří vedení, stožáry a rozvětvení pro OMSI 2 a openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Na mapě vedení nic nezobrazuje. Vytvořte sadu z vlastních modelů vedení, stožárů a rozvětvení.
 New set	Nová sada
-Make a wire set from a template, seen as it will be laid	Vytvořit sadu ze šablony a vidět ji tak, jak bude položena
+Make a wire set of your own models, seen as it will be laid	Vytvořit sadu z vlastních modelů a vidět ji tak, jak bude položena
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Upravit tuto sadu: výšku, podpěry, díly; pak jí položit vedení mapy znovu
 Choose a set first	Nejprve zvolte sadu
 its wire splines	její spliny drátu

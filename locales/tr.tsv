@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Yok: tel yalnızca openOMSI için
 Nothing is laid on the map: trolley.txt alone, for openOMSI	Haritaya hiçbir şey döşenmez: yalnızca openOMSI için trolley.txt
 The wire set new wire is laid with	Yeni telin döşendiği set
 Your own models	Kendi modelleriniz
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Haritada teli gösteren hiçbir şey yok. Bir set oluşturun: openMapper, OMSI 2 ve openOMSI için teli, direkleri ve ayrımları yapar.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Haritada teli gösteren hiçbir şey yok. Tel, direk ve ayrımların kendi modellerinizden bir set oluşturun.
 New set	Yeni set
-Make a wire set from a template, seen as it will be laid	Bir şablondan set oluştur ve döşeneceği gibi gör
+Make a wire set of your own models, seen as it will be laid	Kendi modellerinizden bir set oluşturun, döşeneceği gibi görünür
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Bu seti değiştir: yüksekliği, destekleri, parçaları; sonra haritanın telini onunla yeniden döşe
 Choose a set first	Önce bir set seçin
 its wire splines	tel spline'ları

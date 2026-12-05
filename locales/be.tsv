@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Няма: провад толькі для open
 Nothing is laid on the map: trolley.txt alone, for openOMSI	На карту нічога не кладзецца: толькі trolley.txt для openOMSI
 The wire set new wire is laid with	Камплект, якім пракладваецца новы провад
 Your own models	Вашы мадэлі
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Провад на карце нічым не паказаны. Зрабіце камплект: openMapper сам зробіць провад, мачты і развілкі для OMSI 2 і openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Провад на карце нічым не паказаны. Зрабіце камплект са сваіх мадэляў провада, мачтаў і развілак.
 New set	Новы камплект
-Make a wire set from a template, seen as it will be laid	Зрабіць камплект з шаблона і ўбачыць яго такім, якім ён будзе пракладзены
+Make a wire set of your own models, seen as it will be laid	Зрабіць камплект са сваіх мадэляў і ўбачыць яго такім, якім ён будзе пракладзены
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Змяніць гэты камплект: вышыню, апоры, вузлы; потым перакласці ім провад карты
 Choose a set first	Спачатку абярыце камплект
 its wire splines	яго сплайны провада

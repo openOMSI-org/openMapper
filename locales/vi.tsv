@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Không có: chỉ có dây cho openOMSI
 Nothing is laid on the map: trolley.txt alone, for openOMSI	Không đặt gì lên bản đồ: chỉ có trolley.txt, cho openOMSI
 The wire set new wire is laid with	Bộ dùng để đặt dây mới
 Your own models	Mô hình của bạn
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Không có gì hiển thị dây trên bản đồ. Hãy tạo một bộ: openMapper tạo dây, trụ và chạc rẽ cho OMSI 2 và openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Không có gì hiển thị dây trên bản đồ. Hãy tạo một bộ từ các mô hình dây, trụ và chạc rẽ của riêng bạn.
 New set	Bộ mới
-Make a wire set from a template, seen as it will be laid	Tạo một bộ từ mẫu, xem như khi được đặt
+Make a wire set of your own models, seen as it will be laid	Tạo một bộ từ các mô hình của riêng bạn, xem đúng như khi được đặt
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Sửa bộ này: độ cao, giá đỡ, các chi tiết; rồi đặt lại dây của bản đồ bằng nó
 Choose a set first	Hãy chọn một bộ trước
 its wire splines	spline dây của nó

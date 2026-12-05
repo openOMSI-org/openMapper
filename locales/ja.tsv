@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	なし：openOMSI 専用の架線
 Nothing is laid on the map: trolley.txt alone, for openOMSI	マップには何も敷設されません：openOMSI 用の trolley.txt のみ
 The wire set new wire is laid with	新しい架線の敷設に使うセット
 Your own models	独自モデル
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	マップ上に架線を表示するものがありません。架線セットを作成してください：openMapper が OMSI 2 と openOMSI 用の架線、支柱、分岐金具を作成します。
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	マップ上に架線を表示するものがありません。架線・支柱・分岐の自作モデルで架線セットを作成してください。
 New set	新規セット
-Make a wire set from a template, seen as it will be laid	テンプレートから架線セットを作成し、敷設後の見た目を確認
+Make a wire set of your own models, seen as it will be laid	自作モデルで架線セットを作成し、敷設される姿で確認する
 Change this set: its height, supports, pieces; then lay the map's wire again with it	このセットを変更：高さ、支持物、部品。その後、マップの架線をこのセットで敷き直します
 Choose a set first	先にセットを選択してください
 its wire splines	そのセットの架線スプライン

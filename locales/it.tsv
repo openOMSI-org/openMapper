@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Nessuno: il filo solo per openOMSI
 Nothing is laid on the map: trolley.txt alone, for openOMSI	Sulla mappa non viene posato nulla: solo trolley.txt, per openOMSI
 The wire set new wire is laid with	Il kit con cui viene posato il nuovo filo
 Your own models	I tuoi modelli
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Nulla mostra il filo sulla mappa. Crea un kit: openMapper fa il filo, i pali e le diramazioni per OMSI 2 e openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Nulla mostra il filo sulla mappa. Crea un kit con i tuoi modelli del filo, dei pali e delle diramazioni.
 New set	Nuovo kit
-Make a wire set from a template, seen as it will be laid	Creare un kit da un modello, visto come verrà posato
+Make a wire set of your own models, seen as it will be laid	Crea un kit con i tuoi modelli, visto come sarà posato
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Modificare questo kit: altezza, sostegni, pezzi; poi posare di nuovo con esso il filo della mappa
 Choose a set first	Scegli prima un kit
 its wire splines	le sue spline del filo

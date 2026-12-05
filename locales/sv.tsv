@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Ingen: ledningen bara för openOMSI
 Nothing is laid on the map: trolley.txt alone, for openOMSI	Inget läggs på kartan: bara trolley.txt, för openOMSI
 The wire set new wire is laid with	Satsen som ny ledning läggs med
 Your own models	Egna modeller
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Inget visar ledningen på kartan. Gör en sats: openMapper gör ledningen, stolparna och luftväxlarna för OMSI 2 och openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Inget visar ledningen på kartan. Gör en sats av dina egna modeller av ledningen, stolparna och luftväxlarna.
 New set	Ny sats
-Make a wire set from a template, seen as it will be laid	Gör en sats från en mall, sedd så som den läggs
+Make a wire set of your own models, seen as it will be laid	Gör en sats av dina egna modeller, visad som den kommer att läggas
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Ändra den här satsen: höjd, stöd, delar; lägg sedan kartans ledning igen med den
 Choose a set first	Välj en sats först
 its wire splines	dess ledningssplines

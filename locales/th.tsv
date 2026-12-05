@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	ไม่มี: สายไฟสำหรั
 Nothing is laid on the map: trolley.txt alone, for openOMSI	ไม่วางอะไรบนแผนที่: มีเพียง trolley.txt สำหรับ openOMSI
 The wire set new wire is laid with	ชุดที่ใช้วางสายไฟใหม่
 Your own models	โมเดลของคุณเอง
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	ไม่มีอะไรแสดงสายไฟบนแผนที่ สร้างชุด: openMapper จะสร้างสายไฟ เสา และจุดแยกสายให้ OMSI 2 และ openOMSI
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	ไม่มีอะไรแสดงสายไฟบนแผนที่ สร้างชุดจากโมเดลสายไฟ เสา และจุดแยกของคุณเอง
 New set	ชุดใหม่
-Make a wire set from a template, seen as it will be laid	สร้างชุดจากแม่แบบ ดูตามที่จะถูกวาง
+Make a wire set of your own models, seen as it will be laid	สร้างชุดจากโมเดลของคุณเอง และดูตามที่จะวางจริง
 Change this set: its height, supports, pieces; then lay the map's wire again with it	แก้ไขชุดนี้: ความสูง ตัวรองรับ ชิ้นส่วน แล้ววางสายไฟของแผนที่ใหม่ด้วยชุดนี้
 Choose a set first	เลือกชุดก่อน
 its wire splines	สไปลน์สายไฟของมัน

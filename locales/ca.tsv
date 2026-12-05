@@ -3608,9 +3608,9 @@ None: the wire for openOMSI only	Cap: el cable només per a openOMSI
 Nothing is laid on the map: trolley.txt alone, for openOMSI	No es posa res al mapa: només trolley.txt, per a openOMSI
 The wire set new wire is laid with	El kit amb què es col·loca el cable nou
 Your own models	Els teus models
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Res no mostra el cable al mapa. Crea un kit: openMapper fa el cable, els pals i els embrancaments per a OMSI 2 i openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Res no mostra el cable al mapa. Crea un kit amb els teus propis models del cable, els pals i els embrancaments.
 New set	Kit nou
-Make a wire set from a template, seen as it will be laid	Crear un kit a partir d'una plantilla, vist tal com es col·locarà
+Make a wire set of your own models, seen as it will be laid	Crea un kit amb els teus propis models, vist tal com es col·locarà
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Canviar aquest kit: l'alçada, els suports, les peces; després tornar a posar amb ell el cable del mapa
 Choose a set first	Tria primer un kit
 its wire splines	els seus splines de cable

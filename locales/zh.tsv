@@ -3604,9 +3604,9 @@ None: the wire for openOMSI only	无：架空线仅供 openOMSI 使用
 Nothing is laid on the map: trolley.txt alone, for openOMSI	不在地图上铺设任何东西：仅为 openOMSI 生成 trolley.txt
 The wire set new wire is laid with	铺设新架空线所用的套件
 Your own models	自有模型
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	地图上没有任何东西显示架空线。请制作一个架空线套件：openMapper 会为 OMSI 2 和 openOMSI 生成架空线、立柱和分线器。
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	地图上没有任何东西显示架空线。请用你自己的架空线、立柱和分线器模型制作一个架空线套件。
 New set	新建套件
-Make a wire set from a template, seen as it will be laid	从模板制作套件，并看到它铺设后的样子
+Make a wire set of your own models, seen as it will be laid	用自己的模型制作架空线套件，并看到它铺设后的样子
 Change this set: its height, supports, pieces; then lay the map's wire again with it	修改此套件：高度、支撑、部件；然后用它重新铺设地图的架空线
 Choose a set first	请先选择一个套件
 its wire splines	其架空线样条

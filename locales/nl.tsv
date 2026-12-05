@@ -3609,9 +3609,9 @@ None: the wire for openOMSI only	Geen: draad alleen voor openOMSI
 Nothing is laid on the map: trolley.txt alone, for openOMSI	Er wordt niets op de kaart gelegd: alleen trolley.txt, voor openOMSI
 The wire set new wire is laid with	De set waarmee nieuwe draad wordt gelegd
 Your own models	Eigen modellen
-Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Niets toont de draad op de kaart. Maak een set: openMapper maakt de draad, masten en luchtwissels voor OMSI 2 en openOMSI.
+Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.	Niets toont de draad op de kaart. Maak een set van je eigen modellen van de draad, masten en luchtwissels.
 New set	Nieuwe set
-Make a wire set from a template, seen as it will be laid	Maak een set van een sjabloon, te zien zoals hij wordt gelegd
+Make a wire set of your own models, seen as it will be laid	Een set van je eigen modellen maken, getoond zoals hij gelegd wordt
 Change this set: its height, supports, pieces; then lay the map's wire again with it	Deze set wijzigen: hoogte, steunen, stukken; leg daarna de draad van de kaart opnieuw ermee
 Choose a set first	Kies eerst een set
 its wire splines	zijn draadsplines

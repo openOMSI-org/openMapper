@@ -316,11 +316,11 @@ impl TrolleyWindow {
                                         ui.label(RichText::new(crate::ui_trolley_set::summary(k, parts.profile)).small());
                                     }
                                     None => {
-                                        ui.label(RichText::new(tr("Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.", "Провод на карте ничем не показан. Сделайте комплект: openMapper сам сделает провод, опоры и стрелки для OMSI 2 и openOMSI.")).small().color(pal().text_dim));
+                                        ui.label(RichText::new(tr("Nothing shows the wire on the map. Make a wire set naming your own models of the wire, its masts and frogs.", "Провод на карте ничем не показан. Сделайте комплект из своих моделей провода, опор и стрелок.")).small().color(pal().text_dim));
                                     }
                                 }
                                 ui.horizontal(|ui| {
-                                    if ui.button(icons::labelled(Icon::AddBox, tr("New set", "Новый комплект"))).on_hover_text(tr("Make a wire set from a template, seen as it will be laid", "Сделать комплект из шаблона и увидеть его таким, каким он будет проложен")).clicked() {
+                                    if ui.button(icons::labelled(Icon::AddBox, tr("New set", "Новый комплект"))).on_hover_text(tr("Make a wire set of your own models, seen as it will be laid", "Сделать комплект из своих моделей и увидеть его таким, каким он будет проложен")).clicked() {
                                         new_set = true;
                                     }
                                     let chosen = self.kit.as_ref().and_then(|i| kits.iter().find(|k| &k.0.id() == i)).cloned();
