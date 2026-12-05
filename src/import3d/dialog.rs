@@ -383,7 +383,7 @@ fn model_ui(ui: &mut egui::Ui, cur: &mut Current, scene: &Scene) {
                 Some(_) => tr("as the file says", "как в файле"),
                 None => tr("metres (the file does not say)", "метры (файл не говорит)"),
             };
-            combo(ui, "unit", &mut o.unit, &[(Unit::Auto, auto), (Unit::M, tr("metres", "метры")), (Unit::Cm, tr("centimetres", "сантиметры")), (Unit::Mm, tr("millimetres", "миллиметры")), (Unit::Inch, tr("inches", "дюймы")), (Unit::Foot, tr("feet", "футы"))], tr("What one unit of the file is: the size below shows what comes out", "Чему равна единица файла: размер слева показывает, что получится"));
+            combo(ui, "unit", &mut o.unit, &[(Unit::Auto, auto), (Unit::M, tr("metres", "метры")), (Unit::Cm, tr("centimetres", "сантиметры")), (Unit::Mm, tr("millimetres", "миллиметры")), (Unit::Inch, tr("inches", "дюймы")), (Unit::Foot, tr("feet", "футы"))], tr("What one unit of the file is: the size under the preview shows what comes out", "Чему равна единица файла: размер слева показывает, что получится"));
         });
         prop_row(ui, tr("Scale", "Масштаб"), |ui| {
             ui.horizontal(|ui| {
