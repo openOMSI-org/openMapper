@@ -1,18 +1,20 @@
-//! What shows the trolleybus wire on the map: a **kit**, a `.cfg` file the map maker writes
-//! (by hand, or in the kit's window) naming their own content: the wire spline (`.sli`, made in
-//! Blender or anywhere, its wires at their height in its profile) and the mast, frog and section
-//! insulator objects (`.sco`), with how far apart masts stand and how far a mast is from its
-//! wire. openMapper makes no models of its own: it lays the files the kit names.
+//! What shows the trolleybus wire on the map: a **wire set** (a kit), a `.cfg` file naming the
+//! wire spline (`.sli`, its wires at their height in its profile) and the mast, frog, section
+//! insulator and crossing objects (`.sco`), with how far apart masts stand and how far a mast
+//! is from its wire. Either openMapper makes those files itself from the set's `[style]`
+//! (`trolley_style`: made again whenever the set is saved), or the set names the map maker's
+//! own content, made in Blender or anywhere.
 //!
 //! A kit is the map's (`<map>\trolley\<name>.cfg`) or shared by every map
 //! (`<content>\openMapper\trolley\<name>.cfg`).
 //!
 //! Laying wire over a road puts a copy of each road piece of the kit's wire spline on the map,
-//! moved sideways so the wire hangs over the lane, and masts beside it every so many metres;
-//! wire over a junction's lanes (or drawn by hand) is laid as short straight pieces. What a
-//! span laid is kept with it (`Span::laid`) and goes with it; the frogs and insulators are put
-//! again wherever the wire's are after every change (`Wire::marks`). All of it with the wire's
-//! file in one undo step.
+//! moved sideways so the wire hangs over the lane, and its supports along it (`trolley_style::
+//! supports`); wire over a junction's lanes (or drawn by hand) is laid as short straight
+//! pieces. What a span laid is kept with it (`Span::laid`) and goes with it, and the road it
+//! was laid over (`Span::road`), so it can be laid again when its set changes (`renew`); the
+//! frogs, insulators and crossings are put again wherever the wire has them after every change
+//! (`Wire::marks`). All of it with the wire's file in one undo step.
 
 use std::fmt::Write as _;
 use std::path::{Path, PathBuf};
@@ -26,6 +28,7 @@ use crate::history::History;
 use crate::i18n::tr;
 use crate::install::Roots;
 use crate::trolley::{RoadLane, Span, Wire};
+use crate::trolley_style::{Piece, Style, Suspension};
 
 // ------------------------------------------------------------------------------ the kit
 
@@ -38,6 +41,8 @@ pub struct KitDef {
     pub mast: String,
     pub frog: String,
     pub insulator: String,
+    /// Put where two wires cross.
+    pub crossing: String,
     /// Metres between masts along a road.
     pub step: f64,
     /// Metres from a mast's foot to the wire it holds, across the road.
@@ -45,11 +50,13 @@ pub struct KitDef {
     /// Degrees a mast is turned more (clockwise from above): 0 when its model's arm reaches
     /// along its -y, 90 along its -x, -90 along its +x.
     pub turn: f64,
+    /// What openMapper makes the files from (None: they are the map maker's own).
+    pub style: Option<Style>,
 }
 
 impl Default for KitDef {
     fn default() -> KitDef {
-        KitDef { name: String::new(), wire: String::new(), mast: String::new(), frog: String::new(), insulator: String::new(), step: 30.0, reach: 2.5, turn: 0.0 }
+        KitDef { name: String::new(), wire: String::new(), mast: String::new(), frog: String::new(), insulator: String::new(), crossing: String::new(), step: 30.0, reach: 2.5, turn: 0.0, style: None }
     }
 }
 
@@ -65,18 +72,26 @@ const HELP: &str = "# A trolleybus wire kit of openMapper (Map > Trolleybus wire
 # [mast]       an object (.sco): its origin at its foot, its arm reaching along its -y to the wire\n\
 # [frog]       an object hung where the wire branches: its origin on the wire, y along it\n\
 # [insulator]  an object hung where two sections meet: its origin on the wire, y along it\n\
+# [crossing]   an object hung where two wires cross: its origin where they cross, y along one\n\
 # [masts]      metres between masts, metres from a mast's foot to its wire, and degrees the\n\
-#              mast is turned (0: its arm along -y, 90: along -x, -90: along +x)\n\n";
+#              mast is turned (0: its arm along -y, 90: along -x, -90: along +x)\n\
+# [style]      if there, openMapper makes the files above itself from these lines, every\n\
+#              time the set is saved in its window (height, spacing, gauge in mm, suspension\n\
+#              span|bracket|none, step, stray, pole steel|concrete, pole_height, reach,\n\
+#              insulators, frog, section, crossing 1|0, wire_color and pole_color r g b)\n\n";
 
 impl KitDef {
     /// The kit as its `.cfg` file.
     pub fn text(&self) -> String {
         let mut s = String::from(HELP);
         let _ = writeln!(s, "[name]\n{}\n", self.name.replace(['\r', '\n'], " "));
-        for (key, v) in [("wire", &self.wire), ("mast", &self.mast), ("frog", &self.frog), ("insulator", &self.insulator)] {
+        for (key, v) in [("wire", &self.wire), ("mast", &self.mast), ("frog", &self.frog), ("insulator", &self.insulator), ("crossing", &self.crossing)] {
             let _ = writeln!(s, "[{key}]\n{}\n", v.trim());
         }
         let _ = writeln!(s, "[masts]\n{}\n{}\n{}", f(self.step), f(self.reach), f(self.turn));
+        if let Some(st) = &self.style {
+            let _ = write!(s, "\n[style]\n{}", st.lines());
+        }
         s
     }
 
@@ -98,6 +113,8 @@ impl KitDef {
                 "[mast]" => k.mast = first,
                 "[frog]" => k.frog = first,
                 "[insulator]" => k.insulator = first,
+                "[crossing]" => k.crossing = first,
+                "[style]" => k.style = Some(Style::parse(&b)),
                 "[masts]" => {
                     k.step = b.first().and_then(|l| l.parse().ok()).unwrap_or(30.0);
                     k.reach = b.get(1).and_then(|l| l.parse().ok()).unwrap_or(2.5);
@@ -120,7 +137,10 @@ impl KitDef {
     /// What is wrong with it: files named that are not there.
     pub fn problems(&self, roots: &Roots) -> Vec<String> {
         let mut out = Vec::new();
-        for (what, v) in [(tr("the wire spline", "сплайн провода"), &self.wire), (tr("the mast", "опора"), &self.mast), (tr("the frog", "развилка"), &self.frog), (tr("the insulator", "изолятор"), &self.insulator)] {
+        if self.style.is_some() && self.wire.trim().is_empty() {
+            return vec![tr("not saved yet: its files are made when it is saved", "ещё не сохранён: его файлы создаются при сохранении").into()];
+        }
+        for (what, v) in [(tr("the wire spline", "сплайн провода"), &self.wire), (tr("the mast", "опора"), &self.mast), (tr("the frog", "развилка"), &self.frog), (tr("the insulator", "изолятор"), &self.insulator), (tr("the crossing piece", "крестовина"), &self.crossing)] {
             if !v.trim().is_empty() && !roots.resolve(v.trim()).is_file() {
                 out.push(format!("{what}: {} {}", v.trim(), tr("is not there", "не найден")));
             }
@@ -210,12 +230,39 @@ pub fn load(roots: &Roots, map_dir: &Path, id: &str) -> Option<KitDef> {
     Some(KitDef::parse(&omsi_cfg::decode_text(&std::fs::read(r.path(roots, map_dir)).ok()?)))
 }
 
-pub fn save(roots: &Roots, map_dir: &Path, r: &KitRef, k: &KitDef) -> anyhow::Result<()> {
+/// The kit written; one openMapper makes has its files made again first. The kit as written
+/// (naming the files made).
+pub fn save(roots: &Roots, map_dir: &Path, r: &KitRef, k: &KitDef) -> anyhow::Result<KitDef> {
+    let mut k = k.clone();
+    if let Some(st) = k.style.clone() {
+        let w = crate::trolley_style::write(roots, &made_key(r, map_dir), &k.name, &st)?;
+        (k.wire, k.mast, k.frog, k.insulator, k.crossing) = (w.wire, w.mast, w.frog, w.insulator, w.crossing);
+        (k.step, k.reach, k.turn) = (st.step, st.reach, 0.0);
+    }
     let p = r.path(roots, map_dir);
     std::fs::create_dir_all(p.parent().unwrap_or(map_dir))?;
     crate::doc::safe::write_atomic(&p, k.text().replace('\n', "\r\n").as_bytes())?;
     crate::hot::own_change();
-    Ok(())
+    Ok(k)
+}
+
+/// The folder name of the files openMapper makes for a kit: a shared kit's own name, a map's
+/// kit's with the map's before it.
+pub fn made_key(r: &KitRef, map_dir: &Path) -> String {
+    let stem = crate::omsi_name::ascii_stem(&r.stem);
+    let stem = if stem.is_empty() { "kit".to_string() } else { stem };
+    match r.scope {
+        Scope::Shared => stem,
+        Scope::Map => format!("{}_{stem}", crate::omsi_name::ascii_stem(&map_dir.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default())),
+    }
+}
+
+/// The folder name of a made kit's files, read off its wire spline's path.
+fn key_of(k: &KitDef) -> Option<String> {
+    k.style.as_ref()?;
+    let w = k.wire.trim().replace('/', "\\");
+    let rest = w.strip_prefix("Splines\\openMapper\\trolley\\")?;
+    Some(rest.strip_suffix("\\wire.sli")?.to_string())
 }
 
 /// A kit moved between the map and every map (its file: the map's wire names it again).
@@ -281,11 +328,6 @@ fn simplified(pts: &[DVec3], tol: f64) -> Vec<DVec3> {
     left
 }
 
-/// Whether a file is the kit's wire spline or mast.
-fn of_kit(k: &KitDef, file: &str) -> bool {
-    [&k.wire, &k.mast].iter().any(|f| !f.trim().is_empty() && f.trim().eq_ignore_ascii_case(file.trim()))
-}
-
 /// A copy of a road piece `off` metres to its right (an arc keeps its centre, as
 /// `parallel::copy` makes them): its tile, the copy, where it starts. None where the bend is
 /// too tight for it.
@@ -308,7 +350,7 @@ fn sideways(s: &MapSpline, org: DVec2, off: f64) -> Option<(MapSpline, DVec2)> {
     Some((c, start))
 }
 
-/// How new wire is shown with a kit: its wire splines, its masts.
+/// How new wire is shown with a kit: its wire splines, its supports.
 #[derive(Clone, Copy)]
 pub struct Use<'a> {
     pub kit: &'a KitDef,
@@ -316,40 +358,34 @@ pub struct Use<'a> {
     pub masts: bool,
 }
 
-/// The wire splines and masts of a new span, their IDCodes kept in it.
-fn lay_span(doc: &mut Document, hist: &mut History, roots: &Roots, span: &mut Span, road: Option<RoadLane>, u: Use) {
-    let k = u.kit;
+/// The style supports are put with: the kit's own, or for the map maker's masts one that puts
+/// them as the kit says (every `step` m, `reach` from the wire). None: nothing to put.
+fn support_style(k: &KitDef) -> Option<Style> {
+    match &k.style {
+        Some(st) => (st.suspension != Suspension::Wires).then(|| st.clone()),
+        None => (!k.mast.trim().is_empty() && k.step >= 3.0).then(|| Style { suspension: Suspension::Bracket, step: k.step, reach: k.reach, ..Style::default() }),
+    }
+}
+
+/// The wire splines of a span: a copy of the road piece it runs over, moved over its lane, or
+/// straight pieces along its points; their IDCodes kept in it.
+fn lay_wire(doc: &mut Document, hist: &mut History, roots: &Roots, span: &mut Span, road: Option<RoadLane>, k: &KitDef) {
     let wire = k.wire.trim().to_string();
+    if wire.is_empty() {
+        return;
+    }
     // (the wire spline's wires hang `mid` right of its line and `height` over it)
-    let (mid, _, height) = k.profile(roots).unwrap_or((0.0, 0.0, 0.0));
+    let (mid, _, height) = k.style.as_ref().map(|st| (0.0, st.spacing, st.height)).or_else(|| k.profile(roots)).unwrap_or((0.0, 0.0, 0.0));
     match road {
         Some(r) => {
             let Some(sp) = doc.spline(r.tile, r.id).cloned() else { return };
-            if u.wires && !wire.is_empty() {
-                // (a copy of the road piece: the wire follows its bends, gradients and cant)
-                let base = MapSpline { file: wire.clone(), id: doc.new_id(), prev_id: 0, next_id: 0, mirror: false, terrain_align: None, terrain_align_flag: false, rules: Vec::new(), ..sp.clone() };
-                if let Some((w, at)) = sideways(&base, tile_origin(r.tile), r.x - mid) {
-                    span.laid.push(put_spline(doc, hist, w, at));
-                }
-            }
-            if u.masts && !k.mast.trim().is_empty() && k.step >= 3.0 {
-                let side = if r.x < 0.0 { -1.0 } else { 1.0 };
-                let foot_x = r.x + side * k.reach;
-                let curve = omsi_geometry::SplineCurve::from_map(&sp, tile_origin(r.tile));
-                let mut s = k.step * 0.5;
-                while s < sp.length {
-                    let foot = curve.offset_point(s, foot_x, 0.0);
-                    let over = curve.offset_point(s, r.x, 0.0);
-                    let foot = DVec3::new(foot.x, foot.y, doc.ground(foot.truncate()));
-                    // (its arm, toward its -y, reaches over the wire; the kit turns models made
-                    // the other way)
-                    let heading = crate::roads::heading_of(-(over - foot).truncate()) + k.turn;
-                    span.laid.push(put_object(doc, hist, k.mast.trim(), foot, heading));
-                    s += k.step;
-                }
+            // (a copy of the road piece: the wire follows its bends, gradients and cant)
+            let base = MapSpline { file: wire.clone(), id: doc.new_id(), prev_id: 0, next_id: 0, mirror: false, terrain_align: None, terrain_align_flag: false, rules: Vec::new(), ..sp.clone() };
+            if let Some((w, at)) = sideways(&base, tile_origin(r.tile), r.x - mid) {
+                span.laid.push(put_spline(doc, hist, w, at));
             }
         }
-        None if u.wires && !wire.is_empty() => {
+        None => {
             let pts = simplified(&span.points, 0.05);
             for w in pts.windows(2) {
                 let (a, b) = (w[0], w[1]);
@@ -368,8 +404,101 @@ fn lay_span(doc: &mut Document, hist: &mut History, roots: &Roots, span: &mut Sp
                 span.laid.push(put_spline(doc, hist, s, start));
             }
         }
-        None => {}
     }
+}
+
+/// The supports of the pairs of wires `pairs` across the road piece `road` (masts, or span
+/// wires made for the road as it needs them): their IDCodes.
+fn lay_supports(doc: &mut Document, hist: &mut History, roots: &Roots, k: &KitDef, road: RoadLane, pairs: &[f64]) -> Vec<i64> {
+    let Some(st) = support_style(k) else { return Vec::new() };
+    let Some(sp) = doc.spline(road.tile, road.id).cloned() else { return Vec::new() };
+    let curve = omsi_geometry::SplineCurve::from_map(&sp, tile_origin(road.tile));
+    let at = |s: f64| (curve.point_at(s), curve.heading_at(s));
+    let mut ids = Vec::new();
+    for put in crate::trolley_style::supports(&st, &at, sp.length, sp.radius, pairs) {
+        let file = match (&put.piece, key_of(k)) {
+            (Piece::Span { .. }, Some(key)) => {
+                let rel = crate::trolley_style::piece_rel(&key, &put.piece);
+                if !roots.resolve(&rel).is_file() && let Err(e) = crate::trolley_style::write_piece(roots, &key, &st, &put.piece) {
+                    log::warn!("{rel}: {e}");
+                    continue;
+                }
+                rel
+            }
+            (Piece::Mast, _) => k.mast.trim().to_string(),
+            _ => continue,
+        };
+        let turn = if k.style.is_none() { k.turn } else { 0.0 };
+        ids.push(put_object(doc, hist, &file, put.pos, put.heading + turn));
+    }
+    ids
+}
+
+/// The wire splines and supports of new spans (their places in `w`, and the road lane each runs
+/// over): a span wire holds every pair over its road, a mast one.
+fn lay(doc: &mut Document, hist: &mut History, roots: &Roots, w: &mut Wire, new: &[(usize, Option<RoadLane>)], u: Use) {
+    let k = u.kit;
+    let mut by_road: Vec<(RoadLane, Vec<usize>)> = Vec::new();
+    for &(i, road) in new {
+        let Some(span) = w.spans.get_mut(i) else { continue };
+        if u.wires {
+            lay_wire(doc, hist, roots, span, road, k);
+        }
+        if let Some(r) = road {
+            match by_road.iter_mut().find(|g| g.0.tile == r.tile && g.0.id == r.id) {
+                Some(g) => g.1.push(i),
+                None => by_road.push((r, vec![i])),
+            }
+        }
+    }
+    if !u.masts {
+        return;
+    }
+    let shared = support_style(k).is_some_and(|st| st.suspension == Suspension::Span);
+    for (r, spans) in by_road {
+        let groups: Vec<Vec<usize>> = if shared { vec![spans] } else { spans.into_iter().map(|i| vec![i]).collect() };
+        for g in groups {
+            let pairs: Vec<f64> = g.iter().filter_map(|i| w.spans[*i].road.map(|x| x.x)).collect();
+            let pairs = if pairs.len() == g.len() { pairs } else { vec![r.x] };
+            let ids = lay_supports(doc, hist, roots, k, r, &pairs);
+            for i in g {
+                w.spans[i].laid.extend(ids.iter().copied());
+            }
+        }
+    }
+}
+
+/// Where the supports of new spans would stand, shown before they are laid: each pole from its
+/// foot to its top.
+pub fn ghost_supports(doc: &Document, k: &KitDef, spans: &[(Span, Option<RoadLane>)]) -> Vec<(DVec3, DVec3)> {
+    let Some(st) = support_style(k) else { return Vec::new() };
+    let mut by_road: Vec<(RoadLane, Vec<f64>)> = Vec::new();
+    for r in spans.iter().filter_map(|s| s.1) {
+        match by_road.iter_mut().find(|g| g.0.tile == r.tile && g.0.id == r.id && st.suspension == Suspension::Span) {
+            Some(g) => g.1.push(r.x),
+            None => by_road.push((r, vec![r.x])),
+        }
+    }
+    let top = DVec3::Z * st.pole_height;
+    let mut out = Vec::new();
+    for (r, pairs) in by_road {
+        let Some(sp) = doc.spline(r.tile, r.id) else { continue };
+        let curve = omsi_geometry::SplineCurve::from_map(sp, tile_origin(r.tile));
+        let at = |s: f64| (curve.point_at(s), curve.heading_at(s));
+        for p in crate::trolley_style::supports(&st, &at, sp.length, sp.radius, &pairs) {
+            match p.piece {
+                Piece::Span { poles, .. } => {
+                    let right = crate::roads::right(p.heading);
+                    for side in [-1.0, 1.0] {
+                        let foot = p.pos + DVec3::new(right.x, right.y, 0.0) * poles * side;
+                        out.push((foot, foot + top));
+                    }
+                }
+                _ => out.push((p.pos, p.pos + top)),
+            }
+        }
+    }
+    out
 }
 
 /// Take away objects and splines by IDCode (what a span laid, the marks put).
@@ -388,43 +517,57 @@ fn remove(doc: &mut Document, hist: &mut History, ids: &[i64]) {
     }
 }
 
-/// The frogs and insulators put again where the wire has them now, as its kit names them;
-/// their IDCodes kept in the wire.
+/// The frogs, insulators and crossings put again where the wire has them now, as its kit
+/// names them; their IDCodes kept in the wire.
 fn put_marks(doc: &mut Document, hist: &mut History, roots: Option<&Roots>) {
     let Some(mut w) = doc.traffic.trolley.clone() else { return };
     remove(doc, hist, &w.marks);
     w.marks.clear();
     if let Some(kit) = roots.and_then(|r| w.kit.as_deref().and_then(|id| load(r, &doc.dir, id))) {
-        let js = crate::trolley::joints(&w);
-        // (the way the wire runs through a joint: along its first span there)
-        let heading = |j: &crate::trolley::Joint| {
-            let (i, far) = j.ends[0];
-            let p = &w.spans[i].points;
-            let d = if far { p[p.len() - 1] - p[p.len() - 2] } else { p[1] - p[0] };
-            crate::roads::heading_of(d.truncate())
-        };
         let mut ids = Vec::new();
-        if !kit.frog.trim().is_empty() {
-            for j in js.iter().filter(|j| j.ends.len() == 3) {
-                ids.push(put_object(doc, hist, kit.frog.trim(), j.pos, heading(j)));
-            }
-        }
-        if !kit.insulator.trim().is_empty() {
-            for (p, _, _) in crate::trolley::section_breaks(&w, &js) {
-                if let Some(j) = js.iter().find(|j| j.pos.distance(p) < 0.01) {
-                    ids.push(put_object(doc, hist, kit.insulator.trim(), p, heading(j)));
-                }
-            }
+        for (file, at, heading) in marks(&w, &kit) {
+            ids.push(put_object(doc, hist, &file, at, heading));
         }
         w.marks = ids;
     }
     doc.traffic.trolley = Some(w);
 }
 
+/// Where a kit's frogs, insulators and crossings go on a wire: (file, where, heading).
+pub fn marks(w: &Wire, kit: &KitDef) -> Vec<(String, DVec3, f64)> {
+    let js = crate::trolley::joints(w);
+    // (the way the wire runs through a joint: along its first span there)
+    let heading = |j: &crate::trolley::Joint| {
+        let (i, far) = j.ends[0];
+        let p = &w.spans[i].points;
+        let d = if far { p[p.len() - 1] - p[p.len() - 2] } else { p[1] - p[0] };
+        crate::roads::heading_of(d.truncate())
+    };
+    let mut out = Vec::new();
+    if !kit.frog.trim().is_empty() {
+        for j in js.iter().filter(|j| j.ends.len() == 3) {
+            out.push((kit.frog.trim().to_string(), j.pos, heading(j)));
+        }
+    }
+    if !kit.insulator.trim().is_empty() {
+        for (p, _, _) in crate::trolley::section_breaks(w, &js) {
+            if let Some(j) = js.iter().find(|j| j.pos.distance(p) < 0.01) {
+                out.push((kit.insulator.trim().to_string(), p, heading(j)));
+            }
+        }
+    }
+    if !kit.crossing.trim().is_empty() {
+        for (p, h) in crate::trolley::crossings(w) {
+            out.push((kit.crossing.trim().to_string(), p, h));
+        }
+    }
+    out
+}
+
 /// The map's wire made `after` in one undo step, with what shows it: the new spans (their
-/// places in `after`, and the road lane each runs over) get the kit's wire splines and masts,
-/// what spans no longer there had laid goes, the frogs and insulators stand where the wire's
-/// are.
+/// places in `after`, and the road lane each runs over) get the kit's wire splines and
+/// supports, what spans no longer there had laid goes, the frogs, insulators and crossings
+/// stand where the wire's are.
 pub fn apply(ed: &mut Editor, roots: Option<&Roots>, mut after: Option<Wire>, new: Vec<(usize, Option<RoadLane>)>, u: Option<Use>) {
     let Some(doc) = ed.doc.as_mut() else { return };
     let hist = &mut ed.history;
@@ -442,11 +585,7 @@ pub fn apply(ed: &mut Editor, roots: Option<&Roots>, mut after: Option<Wire>, ne
         remove(doc, hist, &old);
     }
     if let (Some(w), Some(roots), Some(u)) = (after.as_mut(), roots, u) {
-        for (i, road) in new {
-            if let Some(span) = w.spans.get_mut(i) {
-                lay_span(doc, hist, roots, span, road, u);
-            }
-        }
+        lay(doc, hist, roots, w, &new, u);
     }
     doc.traffic.trolley = after;
     put_marks(doc, hist, roots);
@@ -454,49 +593,69 @@ pub fn apply(ed: &mut Editor, roots: Option<&Roots>, mut after: Option<Wire>, ne
     hist.commit();
 }
 
-/// What is on the map from a kit as it was (`old`) made as it is now (`new`): its wire splines
-/// and masts take the new files, the frogs and insulators are put again. How many changed.
+/// The map's wire laid again with its kit as it is now (`new`; it was `old`): what every span
+/// laid goes and is laid again where it was (its wire splines if it had them, its supports if
+/// it had them), the wire moved up or down as much as the set's height changed, the frogs,
+/// insulators and crossings put again. One undo step; how many spans were laid again.
 pub fn renew(ed: &mut Editor, roots: &Roots, old: &KitDef, new: &KitDef) -> usize {
     let Some(doc) = ed.doc.as_mut() else { return 0 };
-    let laid: std::collections::HashSet<i64> = doc.traffic.trolley.iter().flat_map(|w| w.spans.iter().flat_map(|s| s.laid.iter().copied())).collect();
-    let mut n = 0;
-    ed.history.begin(tr("Renew the wire from its kit", "Обновить провод по комплекту"));
-    ed.history.touch_traffic(doc);
-    let keys: Vec<_> = doc.tiles.keys().copied().collect();
-    for k in keys {
-        let t = &doc.tiles[&k];
-        let ours = |id: i64, file: &str| laid.contains(&id) && of_kit(old, file);
-        if !t.tile.splines.iter().any(|s| ours(s.id, &s.file)) && !t.tile.objects.iter().any(|o| ours(o.id, &o.file)) {
+    let Some(mut w) = doc.traffic.trolley.clone() else { return 0 };
+    let hist = &mut ed.history;
+    hist.begin(tr("Lay the wire again with its wire set", "Переложить провод по комплекту"));
+    hist.touch_traffic(doc);
+    hist.touch_global(doc);
+    let dh = match (&old.style, &new.style) {
+        (Some(a), Some(b)) => b.height - a.height,
+        _ => 0.0,
+    };
+    let mut wires = Vec::new();
+    let mut supports = Vec::new();
+    for (i, sp) in w.spans.iter_mut().enumerate() {
+        if sp.laid.is_empty() {
             continue;
         }
-        ed.history.touch_tile(doc, k);
-        let t = doc.tiles.get_mut(&k).unwrap();
-        for s in t.tile.splines.iter_mut().filter(|s| laid.contains(&s.id) && s.file.eq_ignore_ascii_case(old.wire.trim())) {
-            if !new.wire.trim().is_empty() && s.file != new.wire.trim() {
-                s.file = new.wire.trim().to_string();
-                n += 1;
+        if sp.laid.iter().any(|id| doc.find_spline(*id).is_some()) {
+            wires.push((i, sp.road));
+        }
+        if sp.road.is_some() && sp.laid.iter().any(|id| doc.find_spline(*id).is_none()) {
+            supports.push((i, sp.road));
+        }
+        let ids = std::mem::take(&mut sp.laid);
+        remove(doc, hist, &ids);
+        if dh != 0.0 {
+            for p in sp.points.iter_mut() {
+                p.z += dh;
+            }
+            if let Some(r) = sp.road.as_mut() {
+                r.height += dh;
             }
         }
-        for o in t.tile.objects.iter_mut().filter(|o| laid.contains(&o.id) && o.file.eq_ignore_ascii_case(old.mast.trim())) {
-            if !new.mast.trim().is_empty() && o.file != new.mast.trim() {
-                o.file = new.mast.trim().to_string();
-                n += 1;
-            }
-        }
-        t.touch_content();
     }
-    put_marks(doc, &mut ed.history, Some(roots));
+    if dh != 0.0 {
+        for s in w.switches.iter_mut() {
+            s.pos.z += dh;
+        }
+        for i in w.insulators.iter_mut() {
+            i.pos.z += dh;
+        }
+    }
+    let n = wires.len().max(supports.len());
+    lay(doc, hist, roots, &mut w, &wires, Use { kit: new, wires: true, masts: false });
+    lay(doc, hist, roots, &mut w, &supports, Use { kit: new, wires: false, masts: true });
+    doc.traffic.trolley = Some(w);
+    put_marks(doc, hist, Some(roots));
     doc.traffic.touch(crate::traffic::File::Trolley);
-    ed.history.commit();
+    hist.commit();
     n
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+    use omsi_map::MapObject;
 
     fn kit() -> KitDef {
-        KitDef { name: "Test net".into(), wire: "Splines\\Net\\wire.sli".into(), mast: "Sceneryobjects\\Net\\mast.sco".into(), frog: "Sceneryobjects\\Net\\frog.sco".into(), insulator: String::new(), step: 30.0, reach: 2.5, turn: -90.0 }
+        KitDef { name: "Test net".into(), wire: "Splines\\Net\\wire.sli".into(), mast: "Sceneryobjects\\Net\\mast.sco".into(), frog: "Sceneryobjects\\Net\\frog.sco".into(), step: 30.0, reach: 2.5, turn: -90.0, ..Default::default() }
     }
 
     /// The map maker's own wire spline: a pair of wires 0.6 m apart, 5.6 m up, `mid` across.
@@ -568,7 +727,7 @@ mod tests {
         ed.doc = Some(doc);
         let at = |x: f64, y: f64| DVec3::new(x, y, 5.6);
         let spans = vec![
-            (Span { section: 1, points: vec![at(10.0, 48.4), at(110.0, 48.4)], ..Default::default() }, Some(RoadLane { tile: (0, 0), id: 500, x: 1.6, height: 5.6 })),
+            (Span { section: 1, points: vec![at(10.0, 48.4), at(110.0, 48.4)], road: Some(RoadLane { tile: (0, 0), id: 500, x: 1.6, height: 5.6 }), ..Default::default() }, Some(RoadLane { tile: (0, 0), id: 500, x: 1.6, height: 5.6 })),
             (Span { section: 1, points: vec![at(110.0, 48.4), at(150.0, 48.4)], ..Default::default() }, None),
             (Span { section: 2, points: vec![at(110.0, 48.4), at(130.0, 80.0)], ..Default::default() }, None),
         ];
@@ -580,7 +739,8 @@ mod tests {
         let t = &doc.tiles[&(0, 0)].tile;
         let count = |f: &str| t.objects.iter().filter(|o| o.file == f).count();
         let wires: Vec<&MapSpline> = t.splines.iter().filter(|s| s.file == k.wire).collect();
-        assert_eq!((wires.len(), count(&k.mast), count(&k.frog)), (3, 3, 1));
+        // (masts evenly along the 100 m road, none more than 30 m apart)
+        assert_eq!((wires.len(), count(&k.mast), count(&k.frog)), (3, 4, 1));
         // (the road's copy moved right by the lane's 1.6 m less the spline's own 0.4 m:
         // heading 90 is east, its right is south)
         assert!((wires[0].pos[1] - 48.8).abs() < 1e-6 && (wires[0].pos[0] - 10.0).abs() < 1e-6, "{:?}", wires[0].pos);
@@ -595,15 +755,80 @@ mod tests {
         let t = &ed.doc.as_ref().unwrap().tiles[&(0, 0)].tile;
         assert_eq!(t.objects.iter().filter(|o| o.file == k.frog).count(), 0);
         ed.undo();
-        // a kit changed: the laid masts take its new mast
+        // a kit changed: the wire is laid again, its masts the kit's new mast
         let mut k2 = k.clone();
         k2.mast = "Sceneryobjects\\Net\\frog.sco".into();
         assert_eq!(renew(&mut ed, &roots, &k, &k2), 3);
+        let t = &ed.doc.as_ref().unwrap().tiles[&(0, 0)].tile;
+        assert_eq!((t.objects.iter().filter(|o| o.file == k.mast).count(), t.objects.iter().filter(|o| o.file == k.frog).count()), (0, 5));
+        assert_eq!(t.splines.iter().filter(|s| s.file == k.wire).count(), 3);
         ed.undo();
         ed.undo();
         let doc = ed.doc.as_ref().unwrap();
         assert!(doc.traffic.trolley.is_none());
         let t = &doc.tiles[&(0, 0)].tile;
         assert!(t.objects.is_empty() && t.splines.len() == 1, "{:?}", t.objects);
+    }
+
+    /// A wire set openMapper makes: one span wire across the road holds both ways' wires, a
+    /// crossing piece where another wire crosses; made higher, the set lays the wire again,
+    /// the game's wire moved up with it, all of it one undo step.
+    #[test]
+    fn a_made_wire_set_is_laid_and_laid_again_when_it_changes() {
+        let roots = crate::doc::tests::scratch("trolley_kit_made");
+        let mut ed = Editor::default();
+        let mut doc = crate::selection::tests::flat_map(1);
+        doc.tiles.get_mut(&(0, 0)).unwrap().tile.splines.push(MapSpline { file: "Splines\\road.sli".into(), id: 500, pos: [20.0, 150.0, 0.0], heading: 90.0, length: 120.0, ..Default::default() });
+        let def = KitDef { name: "City".into(), style: Some(Style::default()), ..Default::default() };
+        assert_eq!(def.problems(&roots).len(), 1, "not saved yet");
+        let r = KitRef { scope: Scope::Map, stem: stem_of(&def.name) };
+        let k = save(&roots, &doc.dir, &r, &def).unwrap();
+        assert!(k.problems(&roots).is_empty(), "{:?}", k.problems(&roots));
+        assert_eq!(load(&roots, &doc.dir, &r.id()), Some(k.clone()));
+        let (_, spacing, height) = k.profile(&roots).expect("its wire spline is a pair of wires");
+        assert!((spacing - 0.6).abs() < 1e-6 && (height - 5.6).abs() < 1e-6);
+        ed.doc = Some(doc);
+        // the road east, its kerb lanes 1.75 m either side (heading 90: right is south)
+        let h = 5.6;
+        let east = RoadLane { tile: (0, 0), id: 500, x: 1.75, height: h };
+        let west = RoadLane { x: -1.75, ..east };
+        let spans = vec![
+            (Span { section: 1, points: vec![DVec3::new(20.0, 148.25, h), DVec3::new(140.0, 148.25, h)], road: Some(east), ..Default::default() }, Some(east)),
+            (Span { section: 1, points: vec![DVec3::new(140.0, 151.75, h), DVec3::new(20.0, 151.75, h)], road: Some(west), ..Default::default() }, Some(west)),
+            // (a wire crossing the road, drawn by hand)
+            (Span { section: 1, points: vec![DVec3::new(80.0, 100.0, h), DVec3::new(80.0, 200.0, h)], ..Default::default() }, None),
+        ];
+        let mut w = crate::trolley::or_new(None);
+        w.kit = Some(r.id());
+        let added = crate::trolley::add_spans(&mut w, spans);
+        apply(&mut ed, Some(&roots), Some(w), added, Some(Use { kit: &k, wires: true, masts: true }));
+        let objects = |ed: &Editor| ed.doc.as_ref().unwrap().tiles[&(0, 0)].tile.objects.clone();
+        let span_file = crate::trolley_style::piece_rel(&made_key(&r, &ed.doc.as_ref().unwrap().dir), &Piece::Span { poles: 4.25, pairs: vec![1.75, -1.75] });
+        let o = objects(&ed);
+        let spans_put: Vec<&MapObject> = o.iter().filter(|o| o.file == span_file).collect();
+        // (120 m of road, a span wire at most 30 m apart: four, each holding both pairs)
+        assert_eq!(spans_put.len(), 4, "{:?}", o.iter().map(|o| &o.file).collect::<Vec<_>>());
+        assert!(roots.resolve(&span_file).is_file());
+        for (i, sp) in spans_put.iter().enumerate() {
+            assert!((sp.pos[0] - (20.0 + 15.0 + 30.0 * i as f64)).abs() < 1e-6 && (sp.pos[1] - 150.0).abs() < 1e-6, "{:?}", sp.pos);
+        }
+        // (two wires crossing the third: one crossing piece where the middles cross)
+        assert_eq!(o.iter().filter(|o| o.file == k.crossing).count(), 2);
+        let w = ed.doc.as_ref().unwrap().traffic.trolley.clone().unwrap();
+        assert_eq!(w.spans[0].laid.iter().filter(|id| o.iter().any(|x| x.id == **id)).count(), 4);
+        // higher: saved and laid again, the game's wire with it
+        let higher = KitDef { style: Some(Style { height: 6.0, ..Style::default() }), ..k.clone() };
+        let k2 = save(&roots, &ed.doc.as_ref().unwrap().dir, &r, &higher).unwrap();
+        assert_eq!(renew(&mut ed, &roots, &k, &k2), 3);
+        let w2 = ed.doc.as_ref().unwrap().traffic.trolley.clone().unwrap();
+        assert!(w2.spans.iter().all(|s| s.points.iter().all(|p| (p.z - 6.0).abs() < 1e-9)));
+        assert_eq!(w2.spans[0].road.map(|r| r.height), Some(6.0));
+        assert_eq!(objects(&ed).iter().filter(|o| o.file == span_file).count(), 4);
+        let wire_splines = ed.doc.as_ref().unwrap().tiles[&(0, 0)].tile.splines.iter().filter(|s| s.file == k.wire).count();
+        assert_eq!(wire_splines, 2 + 1);
+        ed.undo();
+        assert_eq!(ed.doc.as_ref().unwrap().traffic.trolley.as_ref(), Some(&w));
+        ed.undo();
+        assert!(objects(&ed).is_empty());
     }
 }
