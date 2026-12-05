@@ -3541,3 +3541,147 @@ Branch created; now on	Cabang dibuat; sekarang di
 Branch created:	Cabang dibuat:
 New branch from here	Cabang baru dari sini
 A new branch that starts from this version	Cabang baru yang dimulai dari versi ini
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper tidak dapat mengimpor jenis file ini (gunakan folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg, atau gambar)
+A large mesh slows the game down	Mesh besar memperlambat game
+Importing	Mengimpor
+Import:	Impor:
+The import stopped unexpectedly	Impor berhenti tiba-tiba
+The file could not be read	File tidak dapat dibaca
+ m	 m
+Next file	File berikutnya
+Go on with the next file	Lanjut ke file berikutnya
+Close the import	Tutup impor
+Reading the file	Membaca file
+Stop and close the import	Hentikan dan tutup impor
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Seret untuk memutar, gulir untuk mendekat, klik dua kali untuk kembali melihat dari depan. Permukaan yang terlihat dari belakang tidak digambar, seperti di game.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Lebar (timur), kedalaman (utara), dan tinggi objek setelah diimpor
+Triangles:	Segitiga:
+meshes:	mesh:
+materials:	material:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Sangat besar: apakah file dalam sentimeter atau milimeter? Pilih satuannya.
+Very small: is the file in metres while the unit says less? Choose its unit.	Sangat kecil: apakah file dalam meter sementara satuannya lebih kecil? Pilih satuannya.
+Import	Impor
+Write the object into the content folder and pick it to place on the map	Tulis objek ke folder konten dan pilih untuk ditempatkan di peta
+Close without importing	Tutup tanpa mengimpor
+Skip	Lewati
+Leave this file out and go on with the next	Lewatkan file ini dan lanjut ke berikutnya
+the same way for the other files	dengan cara yang sama untuk file lainnya
+Import the files still to come at once, each with the options last used for its kind of file	Impor sekaligus file yang tersisa, masing-masing dengan opsi terakhir yang dipakai untuk jenis filenya
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Nama objek: folder dan filenya dinamai menurut nama ini (huruf Latin, sesuai kebutuhan OMSI 2)
+Where in the content folder's Sceneryobjects the object goes	Lokasi objek di dalam Sceneryobjects folder konten
+Back to openMapper\\Imported	Kembalikan ke openMapper\\Imported
+Collision	Tabrakan
+buses and cars hit it	bus dan mobil menabraknya
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Mesh-nya juga menjadi mesh tabrakan, dan objek berdiri tetap: untuk dinding, kios, pembatas. Matikan untuk yang dilewati atau dilintasi kendaraan (rambu tinggi, decal).
+Format	Format
+as they are (PNG if OMSI 2 cannot read them)	apa adanya (PNG jika OMSI 2 tidak bisa membacanya)
+DDS, compressed	DDS, terkompresi
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Disalin apa adanya jika OMSI 2 bisa membaca formatnya (.dds .bmp .tga .jpg .png), sisanya ditulis sebagai PNG; atau semuanya sebagai PNG, atau sebagai DDS terkompresi dengan mipmap (paling kecil, paling cepat dimuat di OMSI 2)
+Power of two	Pangkat dua
+keep the size	pertahankan ukuran
+nearest	terdekat
+up	naik
+down	turun
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Sisi 256, 512, 1024 ... texel: paling tajam ditampilkan OMSI 2 dan diterima semua kartu grafis
+Largest side	Sisi terpanjang
+Larger textures are brought down to this size	Tekstur yang lebih besar diperkecil ke ukuran ini
+Size and axes	Ukuran dan sumbu
+Unit	Satuan
+as the file says	sesuai file
+metres (the file does not say)	meter (file tidak menyebutkan)
+metres	meter
+centimetres	sentimeter
+millimetres	milimeter
+inches	inci
+feet	kaki
+What one unit of the file is: the size under the preview shows what comes out	Nilai satu satuan file: ukuran di bawah menunjukkan hasilnya
+Made this many times larger after the unit	Diperbesar sekian kali setelah konversi satuan
+Scale 1	Skala 1
+Up	Atas
+as the file says (Y)	sesuai file (Y)
+as the file says (Z)	sesuai file (Z)
+Y up (glTF, Maya, most tools)	Y ke atas (glTF, Maya, sebagian besar alat)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z ke atas (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Sumbu file mana yang mengarah ke atas: model yang telentang akan berdiri dengan sumbu lainnya
+Front	Depan
+the usual one	yang biasa
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	Sumbu arah hadap depan model di file: model diputar agar menghadap selatan, seperti objek yang ditempatkan tanpa diputar (panah di pratinjau)
+Origin	Titik asal
+bottom centre: stands on the ground	tengah bawah: berdiri di tanah
+centre	tengah
+as in the file	seperti di file
+Where the object's origin is: the point that is placed where you click and that it turns about	Letak titik asal objek: titik yang ditempatkan di tempat Anda mengklik dan menjadi poros putarnya
+Node transforms	Transformasi node
+apply	terapkan
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Setiap bagian di tempat yang ditentukan file; mati: semua bagian di titik asal seperti saat dimodelkan
+Geometry	Geometri
+Meshes	Mesh
+one for each piece	satu per bagian
+all in one	semua dalam satu
+one for each material	satu per material
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Cara bagian-bagian file menjadi mesh objek: mesh terpisah dapat disembunyikan, diedit, dan dianimasikan sendiri-sendiri; satu mesh digambar paling cepat
+Normals	Normal
+from the file	dari file
+recompute smooth	hitung ulang halus
+recompute flat	hitung ulang datar
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Dari file: halus di tempat normalnya halus, permukaan dibalik agar sesuai dengannya. Dihitung ulang: dari urutan titik permukaan, halus hingga 60° atau semuanya datar.
+turn inside out	balik luar-dalam
+Every face turned round: for a model that shows its inside	Setiap permukaan dibalik: untuk model yang memperlihatkan bagian dalamnya
+Every face drawn from both sides (OMSI draws a face only from its front)	Setiap permukaan digambar dari kedua sisi (OMSI menggambar permukaan hanya dari depannya)
+UV set	Set UV
+the one each texture uses	yang dipakai tiap tekstur
+The file has several texture layouts; OMSI uses one	File memiliki beberapa tata letak tekstur; OMSI memakai satu
+Vertex colours	Warna verteks
+as a colour texture	sebagai tekstur warna
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI tidak menampilkan warna verteks: permukaan tanpa tekstur mendapat warnanya dari tekstur kecil yang dibuat dari warna yang dipakai
+in the file	di file
+no texture	tanpa tekstur
+transparency: auto	transparansi: otomatis
+cut out (leaves, fences)	potong (daun, pagar)
+see-through (glass)	tembus pandang (kaca)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Cara game memperlakukan transparansi material ([matl_alpha]): otomatis mengikuti file atau alfa tekstur
+auto (from the picture)	otomatis (dari gambar)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Cara game memperlakukan alfa gambar: potong menggambar texel atau tidak sama sekali (tepi tajam, tanpa masalah urutan), tembus pandang memadukannya
+Made into	Jadikan
+a sign standing upright	papan tegak
+a decal on the ground	decal di tanah
+a standee cut to its outline	figur terpotong sesuai garis luarnya
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Papan atau billboard berdiri tegak; decal terbaring di tanah (marka, tutup gorong-gorong); figur dipotong sesuai garis luar gambar yang tembus pandang dan memiliki ketebalan
+Its width in metres	Lebarnya dalam meter
+Its height in metres (its depth for a decal)	Tingginya dalam meter (kedalaman untuk decal)
+keep the picture's proportions	pertahankan proporsi gambar
+The height follows the width as the picture is:	Tinggi mengikuti lebar sesuai gambar:
+How thick the standee is	Ketebalan figur
+Sides	Sisi
+seen from both sides	terlihat dari kedua sisi
+Its back shows the picture too (mirrored); off: seen from the front only	Bagian belakang juga menampilkan gambar (dicerminkan); mati: hanya terlihat dari depan
+How high its lower edge is: a billboard on its posts	Ketinggian tepi bawahnya: billboard di atas tiangnya
+Drawing	Gambar vektor
+Lies	Posisi
+standing up, as a sign	berdiri, seperti papan
+flat on the ground	rata di tanah
+Standing up faces south; on the ground its top looks north	Saat berdiri menghadap selatan; di tanah bagian atasnya mengarah ke utara
+The drawing's width in metres: its height follows	Lebar gambar vektor dalam meter: tingginya mengikuti
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Diekstrusi setebal ini, lubang dipertahankan, dengan dinding di sekeliling tiap bentuk; 0: datar
+the outlines too	garis luarnya juga
+The drawing's lines (strokes) as well as its filled shapes	Garis gambar vektor (stroke) selain bentuk yang diisi
+Its back shows the drawing too (mirrored); off: seen from the front only	Bagian belakang juga menampilkan gambar vektor (dicerminkan); mati: hanya terlihat dari depan
+Reading the model	Membaca model
+Texture not found:	Tekstur tidak ditemukan:
+Reading the textures	Membaca tekstur
+The texture cannot be read:	Tekstur tidak dapat dibaca:
+The file has no meshes	File tidak memiliki mesh
+Its animation and skinning are left out: it comes in as it stands	Animasi dan skinning-nya dilewati: model masuk dalam pose apa adanya
+Materials file not found:	File material tidak ditemukan:
+This is not a PLY file	Ini bukan file PLY
+The PLY file has no faces (a point cloud cannot be imported)	File PLY tidak memiliki permukaan (point cloud tidak dapat diimpor)
+The STL file has no triangles	File STL tidak memiliki segitiga
+Its text is left out: turn it into paths (outlines) in the drawing program	Teksnya dilewati: ubah menjadi path (garis luar) di program gambar
+Pictures inside the drawing are left out	Gambar di dalam gambar vektor dilewati
+The drawing has no filled shapes or lines	Gambar vektor tidak memiliki bentuk terisi atau garis
+openMapper cannot import this kind of file	openMapper tidak dapat mengimpor jenis file ini
+Writing the textures	Menulis tekstur
+Writing the meshes	Menulis mesh
+Imported:	Diimpor:
+front	depan

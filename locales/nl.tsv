@@ -3542,3 +3542,147 @@ Branch created; now on	Vertakking gemaakt; nu op
 Branch created:	Vertakking gemaakt:
 New branch from here	Nieuwe vertakking vanaf hier
 A new branch that starts from this version	Een nieuwe vertakking die bij deze versie begint
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper kan dit soort bestand niet importeren (gebruik een map, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg of een afbeelding)
+A large mesh slows the game down	Een grote mesh vertraagt het spel
+Importing	Importeren
+Import:	Import:
+The import stopped unexpectedly	Het importeren is onverwacht gestopt
+The file could not be read	Het bestand kon niet worden gelezen
+ m	 m
+Next file	Volgend bestand
+Go on with the next file	Doorgaan met het volgende bestand
+Close the import	Importeren sluiten
+Reading the file	Bestand lezen
+Stop and close the import	Importeren stoppen en sluiten
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Sleep om te draaien, scroll om dichterbij te komen, dubbelklik om weer van voren te kijken. Vlakken die van achteren worden gezien, worden niet getekend, net als in het spel.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Breedte (oost), diepte (noord) en hoogte van het object zoals het eruit komt
+Triangles:	Driehoeken:
+meshes:	meshes:
+materials:	materialen:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Zeer groot: is het bestand in centimeters of millimeters? Kies de eenheid.
+Very small: is the file in metres while the unit says less? Choose its unit.	Zeer klein: is het bestand in meters terwijl de eenheid minder aangeeft? Kies de eenheid.
+Import	Importeren
+Write the object into the content folder and pick it to place on the map	Het object naar de inhoudsmap schrijven en kiezen om op de kaart te plaatsen
+Close without importing	Sluiten zonder importeren
+Skip	Overslaan
+Leave this file out and go on with the next	Dit bestand overslaan en doorgaan met het volgende
+the same way for the other files	op dezelfde manier voor de andere bestanden
+Import the files still to come at once, each with the options last used for its kind of file	De resterende bestanden meteen importeren, elk met de laatst gebruikte opties voor zijn soort bestand
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	De naam van het object: de map en bestanden worden ernaar vernoemd (Latijnse letters, zoals OMSI 2 nodig heeft)
+Where in the content folder's Sceneryobjects the object goes	Waar in Sceneryobjects van de inhoudsmap het object komt
+Back to openMapper\\Imported	Terug naar openMapper\\Imported
+Collision	Botsing
+buses and cars hit it	bussen en auto's botsen ertegen
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Zijn meshes zijn ook zijn botsingsmesh, en het staat vast: voor muren, kiosken, hekken. Uit voor wat voertuigen door- of overheen rijden (hoge borden, decals).
+Format	Formaat
+as they are (PNG if OMSI 2 cannot read them)	zoals ze zijn (PNG als OMSI 2 ze niet kan lezen)
+DDS, compressed	DDS, gecomprimeerd
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Gekopieerd zoals ze zijn waar OMSI 2 hun formaat leest (.dds .bmp .tga .jpg .png), de andere als PNG geschreven; of alle als PNG, of als gecomprimeerde DDS met mipmaps (kleinst, laadt het snelst in OMSI 2)
+Power of two	Macht van twee
+keep the size	grootte behouden
+nearest	dichtstbijzijnde
+up	omhoog
+down	omlaag
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Zijden van 256, 512, 1024 ... texels: wat OMSI 2 het scherpst toont en elke grafische kaart aankan
+Largest side	Grootste zijde
+Larger textures are brought down to this size	Grotere texturen worden tot deze grootte verkleind
+Size and axes	Grootte en assen
+Unit	Eenheid
+as the file says	zoals het bestand zegt
+metres (the file does not say)	meters (het bestand zegt het niet)
+metres	meters
+centimetres	centimeters
+millimetres	millimeters
+inches	inches
+feet	voet
+What one unit of the file is: the size under the preview shows what comes out	Wat één eenheid van het bestand is: de getoonde grootte laat zien wat eruit komt
+Made this many times larger after the unit	Zoveel keer groter gemaakt na de eenheid
+Scale 1	Schaal 1
+Up	Boven
+as the file says (Y)	zoals het bestand zegt (Y)
+as the file says (Z)	zoals het bestand zegt (Z)
+Y up (glTF, Maya, most tools)	Y boven (glTF, Maya, de meeste programma's)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z boven (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Welke as van het bestand omhoog wijst: een model dat op zijn rug ligt, komt met de andere rechtop te staan
+Front	Voorkant
+the usual one	de gebruikelijke
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	De as waarlangs de voorkant van het model in het bestand kijkt: het wordt naar het zuiden gedraaid, zoals een ongedraaid geplaatst object (de pijl in het voorbeeld)
+Origin	Oorsprong
+bottom centre: stands on the ground	onderkant midden: staat op de grond
+centre	midden
+as in the file	zoals in het bestand
+Where the object's origin is: the point that is placed where you click and that it turns about	Waar de oorsprong van het object ligt: het punt dat wordt geplaatst waar je klikt en waarom het draait
+Node transforms	Knooptransformaties
+apply	toepassen
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Elk deel waar het bestand het neerzet; uit: elk deel in de oorsprong zoals het is gemodelleerd
+Geometry	Geometrie
+Meshes	Meshes
+one for each piece	één per deel
+all in one	alles in één
+one for each material	één per materiaal
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Hoe de delen van het bestand de meshes van het object worden: losse kunnen apart worden verborgen, bewerkt en geanimeerd; één mesh tekent het snelst
+Normals	Normalen
+from the file	uit het bestand
+recompute smooth	glad herberekenen
+recompute flat	vlak herberekenen
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Uit het bestand: glad waar de normalen dat zijn, vlakken gedraaid om ermee overeen te komen. Herberekend: uit de draairichting van de vlakken, glad tot 60° of alles vlak.
+turn inside out	binnenstebuiten keren
+Every face turned round: for a model that shows its inside	Elk vlak omgedraaid: voor een model dat zijn binnenkant toont
+Every face drawn from both sides (OMSI draws a face only from its front)	Elk vlak van beide kanten getekend (OMSI tekent een vlak alleen van de voorkant)
+UV set	UV-set
+the one each texture uses	die elke textuur gebruikt
+The file has several texture layouts; OMSI uses one	Het bestand heeft meerdere textuurindelingen; OMSI gebruikt er één
+Vertex colours	Vertexkleuren
+as a colour texture	als kleurtextuur
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI toont geen vertexkleuren: vlakken zonder textuur krijgen hun kleur uit een kleine textuur van de gebruikte kleuren
+in the file	in het bestand
+no texture	geen textuur
+transparency: auto	transparantie: auto
+cut out (leaves, fences)	uitgesneden (bladeren, hekken)
+see-through (glass)	doorzichtig (glas)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Hoe het spel de transparantie van het materiaal behandelt ([matl_alpha]): auto neemt wat het bestand of de alfa van de textuur aangeeft
+auto (from the picture)	auto (uit de afbeelding)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Hoe het spel de alfa van de afbeelding behandelt: uitgesneden tekent een texel wel of niet (scherpe randen, geen sorteerproblemen), doorzichtig mengt het
+Made into	Wordt
+a sign standing upright	een rechtopstaand bord
+a decal on the ground	een decal op de grond
+a standee cut to its outline	een figuur uitgesneden langs de omtrek
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Een bord of billboard staat rechtop; een decal ligt op de grond (markeringen, een putdeksel); een figuur wordt uitgesneden langs de doorzichtige omtrek van de afbeelding en heeft een dikte
+Its width in metres	De breedte in meters
+Its height in metres (its depth for a decal)	De hoogte in meters (de diepte bij een decal)
+keep the picture's proportions	verhoudingen van de afbeelding behouden
+The height follows the width as the picture is:	De hoogte volgt de breedte zoals in de afbeelding:
+How thick the standee is	Hoe dik de figuur is
+Sides	Zijden
+seen from both sides	van beide kanten zichtbaar
+Its back shows the picture too (mirrored); off: seen from the front only	De achterkant toont de afbeelding ook (gespiegeld); uit: alleen van voren zichtbaar
+How high its lower edge is: a billboard on its posts	Hoe hoog de onderrand is: een billboard op palen
+Drawing	Tekening
+Lies	Ligging
+standing up, as a sign	rechtop, als een bord
+flat on the ground	plat op de grond
+Standing up faces south; on the ground its top looks north	Rechtop kijkt het naar het zuiden; op de grond wijst de bovenkant naar het noorden
+The drawing's width in metres: its height follows	De breedte van de tekening in meters: de hoogte volgt
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Zo dik geëxtrudeerd, gaten behouden, met wanden rond elke vorm; 0: plat
+the outlines too	ook de contouren
+The drawing's lines (strokes) as well as its filled shapes	De lijnen (contouren) van de tekening, naast de gevulde vormen
+Its back shows the drawing too (mirrored); off: seen from the front only	De achterkant toont de tekening ook (gespiegeld); uit: alleen van voren zichtbaar
+Reading the model	Model lezen
+Texture not found:	Textuur niet gevonden:
+Reading the textures	Texturen lezen
+The texture cannot be read:	De textuur kan niet worden gelezen:
+The file has no meshes	Het bestand heeft geen meshes
+Its animation and skinning are left out: it comes in as it stands	Animatie en skinning worden weggelaten: het komt binnen zoals het staat
+Materials file not found:	Materiaalbestand niet gevonden:
+This is not a PLY file	Dit is geen PLY-bestand
+The PLY file has no faces (a point cloud cannot be imported)	Het PLY-bestand heeft geen vlakken (een puntenwolk kan niet worden geïmporteerd)
+The STL file has no triangles	Het STL-bestand heeft geen driehoeken
+Its text is left out: turn it into paths (outlines) in the drawing program	De tekst wordt weggelaten: zet hem om in paden (contouren) in het tekenprogramma
+Pictures inside the drawing are left out	Afbeeldingen in de tekening worden weggelaten
+The drawing has no filled shapes or lines	De tekening heeft geen gevulde vormen of lijnen
+openMapper cannot import this kind of file	openMapper kan dit soort bestand niet importeren
+Writing the textures	Texturen schrijven
+Writing the meshes	Meshes schrijven
+Imported:	Geïmporteerd:
+front	voorkant

@@ -3541,3 +3541,147 @@ Branch created; now on	Тармақ жасалды; енді мында:
 Branch created:	Тармақ жасалды:
 New branch from here	Осы жерден жаңа тармақ
 A new branch that starts from this version	Осы нұсқадан басталатын жаңа тармақ
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper мұндай файлды импорттай алмайды (қалта, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg немесе сурет қолданыңыз)
+A large mesh slows the game down	Үлкен меш ойынды баяулатады
+Importing	Импорттау
+Import:	Импорт:
+The import stopped unexpectedly	Импорт күтпеген жерден тоқтады
+The file could not be read	Файлды оқу мүмкін болмады
+ m	 м
+Next file	Келесі файл
+Go on with the next file	Келесі файлға өту
+Close the import	Импортты жабу
+Reading the file	Файлды оқу
+Stop and close the import	Импортты тоқтатып жабу
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Бұру үшін сүйреңіз, дөңгелек жақындатады, қос шерту алдыңғы көрініске қайтарады. Артынан көрінетін жақтар ойындағыдай салынбайды.
+m	м
+Width (east), depth (north) and height of the object as it will come out	Импорттан кейінгі нысанның ені (шығыс), тереңдігі (солтүстік) және биіктігі
+Triangles:	Үшбұрыштар:
+meshes:	мештер:
+materials:	материалдар:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Тым үлкен: файл сантиметрмен не миллиметрмен емес пе? Оның бірлігін таңдаңыз.
+Very small: is the file in metres while the unit says less? Choose its unit.	Тым кішкентай: файл метрмен, ал бірлік кішірек емес пе? Оның бірлігін таңдаңыз.
+Import	Импорттау
+Write the object into the content folder and pick it to place on the map	Нысанды контент қалтасына жазып, картаға орнату үшін таңдау
+Close without importing	Импорттамай жабу
+Skip	Өткізіп жіберу
+Leave this file out and go on with the next	Бұл файлды өткізіп, келесісіне өту
+the same way for the other files	қалған файлдарға да солай
+Import the files still to come at once, each with the options last used for its kind of file	Қалған файлдарды бірден импорттау, әрқайсысын өз түріне соңғы қолданылған баптаулармен
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Нысан аты: оның қалтасы мен файлдары осылай аталады (OMSI 2 талап ететіндей латын әріптерімен)
+Where in the content folder's Sceneryobjects the object goes	Нысан контент қалтасының Sceneryobjects ішінде қайда орналасады
+Back to openMapper\\Imported	openMapper\\Imported мәніне қайтару
+Collision	Соқтығысу
+buses and cars hit it	автобустар мен көліктер оған соғылады
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Оның мештері соқтығысу меші де болады, ал өзі бекітулі тұрады: қабырғалар, дүңгіршектер, қоршаулар үшін. Көліктер арқылы не үстінен өтетін нәрселер үшін өшіріңіз (биік белгілер, декальдар).
+Format	Формат
+as they are (PNG if OMSI 2 cannot read them)	сол күйінде (OMSI 2 оқи алмаса, PNG)
+DDS, compressed	DDS, сығылған
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	OMSI 2 пішімін оқитындары сол күйінде көшіріледі (.dds .bmp .tga .jpg .png), қалғандары PNG етіп жазылады; немесе бәрі PNG, немесе mip-деңгейлері бар сығылған DDS (ең аз орын алады, OMSI 2-де ең жылдам жүктеледі)
+Power of two	Екінің дәрежесі
+keep the size	өлшемін сақтау
+nearest	ең жақын
+up	жоғары
+down	төмен
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Қабырғалары 256, 512, 1024 ... тексель: OMSI 2 мұны ең анық көрсетеді, әрі кез келген бейнекарта қабылдайды
+Largest side	Ең үлкен қабырға
+Larger textures are brought down to this size	Бұдан үлкен текстуралар осы өлшемге дейін кішірейтіледі
+Size and axes	Өлшем және осьтер
+Unit	Бірлік
+as the file says	файлдағыдай
+metres (the file does not say)	метр (файлда көрсетілмеген)
+metres	метр
+centimetres	сантиметр
+millimetres	миллиметр
+inches	дюйм
+feet	фут
+What one unit of the file is: the size under the preview shows what comes out	Файлдың бір бірлігі неге тең: өлшем нәтижені көрсетеді
+Made this many times larger after the unit	Бірлік есептелгеннен кейін осынша есе үлкейтіледі
+Scale 1	Масштаб 1
+Up	Жоғары
+as the file says (Y)	файлдағыдай (Y)
+as the file says (Z)	файлдағыдай (Z)
+Y up (glTF, Maya, most tools)	Y жоғары (glTF, Maya, көп бағдарламалар)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z жоғары (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Файлдың қай осі жоғары қарайды: шалқасынан жатқан модель басқасымен тік тұрады
+Front	Алды
+the usual one	әдеттегі
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	Файлда модельдің алды қарайтын ось: модель бұрылмаған нысан сияқты алдымен оңтүстікке бұрылады (алдын ала қараудағы көрсеткі)
+Origin	Бастапқы нүкте
+bottom centre: stands on the ground	астыңғы орта: жерде тұрады
+centre	орта
+as in the file	файлдағыдай
+Where the object's origin is: the point that is placed where you click and that it turns about	Нысанның бастапқы нүктесі қайда: шерткен жерге қойылатын және нысан айнала бұрылатын нүкте
+Node transforms	Түйін түрлендірулері
+apply	қолдану
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Әр бөлік файл қойған жерде; өшірулі: барлық бөліктер модельденгендей бастапқы нүктеде
+Geometry	Геометрия
+Meshes	Мештер
+one for each piece	әр бөлікке біреуден
+all in one	бәрі біреуде
+one for each material	әр материалға біреуден
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Файл бөліктері нысан мештеріне қалай айналады: бөлектерін жеке жасыруға, өңдеуге және анимациялауға болады; бір меш ең жылдам салынады
+Normals	Нормальдар
+from the file	файлдан
+recompute smooth	тегіс етіп қайта есептеу
+recompute flat	жазық етіп қайта есептеу
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Файлдан: нормальдары тегіс жерде тегіс, жақтар соларға сай бұрылады. Қайта есептеу: жақтардың айналу ретімен, 60°-қа дейін тегіс немесе бәрі жазық.
+turn inside out	ішін сыртына айналдыру
+Every face turned round: for a model that shows its inside	Әр жақ кері бұрылады: ішкі жағын көрсететін модель үшін
+Every face drawn from both sides (OMSI draws a face only from its front)	Әр жақ екі жағынан да салынады (OMSI жақты тек алдыңғы жағынан салады)
+UV set	UV жиыны
+the one each texture uses	әр текстура қолданатыны
+The file has several texture layouts; OMSI uses one	Файлда бірнеше текстура жаймасы бар; OMSI біреуін қолданады
+Vertex colours	Төбе түстері
+as a colour texture	түсті текстура ретінде
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI төбе түстерін көрсетпейді: текстурасыз жақтар түсін қолданылған түстерден жасалған шағын текстурадан алады
+in the file	файлда
+no texture	текстурасыз
+transparency: auto	мөлдірлік: авто
+cut out (leaves, fences)	қиылған (жапырақтар, қоршаулар)
+see-through (glass)	жартылай мөлдір (әйнек)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Ойын материал мөлдірлігін қалай қабылдайды ([matl_alpha]): авто файл немесе текстура альфасы көрсеткенін алады
+auto (from the picture)	авто (сурет бойынша)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Ойын сурет альфасын қалай қабылдайды: қиылған тексельді не салады, не салмайды (айқын жиектер, сұрыптау қиындығы жоқ), жартылай мөлдір араластырады
+Made into	Жасалатыны
+a sign standing upright	тік тұрған тақта
+a decal on the ground	жердегі декаль
+a standee cut to its outline	контуры бойынша қиылған фигура
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Тақта немесе билборд тік тұрады; декаль жерде жатады (белгілер, люк); фигура суреттің мөлдір контуры бойынша қиылады және қалыңдығы болады
+Its width in metres	Ені, метрмен
+Its height in metres (its depth for a decal)	Биіктігі, метрмен (декаль үшін: тереңдігі)
+keep the picture's proportions	сурет пропорцияларын сақтау
+The height follows the width as the picture is:	Биіктік енге қарай суреттегідей өзгереді:
+How thick the standee is	Фигура қалыңдығы
+Sides	Жақтары
+seen from both sides	екі жағынан көрінеді
+Its back shows the picture too (mirrored); off: seen from the front only	Арт жағынан да сурет көрінеді (айналы); өшірулі: тек алдынан көрінеді
+How high its lower edge is: a billboard on its posts	Төменгі жиегінің биіктігі: тіректеріндегі билборд
+Drawing	Сызба
+Lies	Орналасуы
+standing up, as a sign	тік, тақта сияқты
+flat on the ground	жерге жатқызылған
+Standing up faces south; on the ground its top looks north	Тік тұрғанда оңтүстікке қарайды; жерде сызбаның жоғарғы жағы солтүстікке қарайды
+The drawing's width in metres: its height follows	Сызбаның ені, метрмен: биіктігі соған қарай өзгереді
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Осы қалыңдыққа созылады, тесіктер сақталып, әр пішіннің айналасында қабырғалар жасалады; 0: жазық
+the outlines too	контурлары да
+The drawing's lines (strokes) as well as its filled shapes	Сызбаның толтырылған пішіндерімен қатар сызықтары (штрихтар) да
+Its back shows the drawing too (mirrored); off: seen from the front only	Арт жағынан да сызба көрінеді (айналы); өшірулі: тек алдынан көрінеді
+Reading the model	Модельді оқу
+Texture not found:	Текстура табылмады:
+Reading the textures	Текстураларды оқу
+The texture cannot be read:	Текстураны оқу мүмкін емес:
+The file has no meshes	Файлда мештер жоқ
+Its animation and skinning are left out: it comes in as it stands	Анимациясы мен скиннингі алынып тасталды: модель бастапқы қалпында импортталады
+Materials file not found:	Материалдар файлы табылмады:
+This is not a PLY file	Бұл PLY файлы емес
+The PLY file has no faces (a point cloud cannot be imported)	PLY файлында жақтар жоқ (нүктелер бұлтын импорттау мүмкін емес)
+The STL file has no triangles	STL файлында үшбұрыштар жоқ
+Its text is left out: turn it into paths (outlines) in the drawing program	Мәтін алынып тасталды: оны сызба бағдарламасында жолдарға (контурларға) айналдырыңыз
+Pictures inside the drawing are left out	Сызба ішіндегі суреттер алынып тасталды
+The drawing has no filled shapes or lines	Сызбада толтырылған пішіндер немесе сызықтар жоқ
+openMapper cannot import this kind of file	openMapper мұндай файлды импорттай алмайды
+Writing the textures	Текстураларды жазу
+Writing the meshes	Мештерді жазу
+Imported:	Импортталды:
+front	алды

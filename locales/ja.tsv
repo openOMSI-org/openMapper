@@ -3541,3 +3541,147 @@ Branch created; now on	ブランチを作成しました。現在:
 Branch created:	ブランチを作成しました:
 New branch from here	ここから新しいブランチ
 A new branch that starts from this version	このバージョンから始まる新しいブランチ
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapperはこの種類のファイルをインポートできません（フォルダ、.zip、.obj、.gltf、.glb、.fbx、.stl、.ply、.x、.o3d、.svg、または画像を使用してください）
+A large mesh slows the game down	大きなメッシュはゲームを重くします
+Importing	インポート中
+Import:	インポート：
+The import stopped unexpectedly	インポートが予期せず停止しました
+The file could not be read	ファイルを読み込めませんでした
+ m	 m
+Next file	次のファイル
+Go on with the next file	次のファイルへ進む
+Close the import	インポートを閉じる
+Reading the file	ファイルを読み込み中
+Stop and close the import	インポートを中止して閉じる
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	ドラッグで回転、スクロールで拡大、ダブルクリックで正面に戻ります。ゲームと同様、裏側から見える面は描画されません。
+m	m
+Width (east), depth (north) and height of the object as it will come out	インポート後のオブジェクトの幅（東）、奥行き（北）、高さ
+Triangles:	三角形：
+meshes:	メッシュ：
+materials:	マテリアル：
+Very large: is the file in centimetres or millimetres? Choose its unit.	非常に大きい：ファイルはセンチメートルかミリメートル単位ではありませんか？単位を選んでください。
+Very small: is the file in metres while the unit says less? Choose its unit.	非常に小さい：ファイルはメートル単位なのに、より小さい単位が指定されていませんか？単位を選んでください。
+Import	インポート
+Write the object into the content folder and pick it to place on the map	オブジェクトをコンテンツフォルダに書き出し、マップに配置するために選択します
+Close without importing	インポートせずに閉じる
+Skip	スキップ
+Leave this file out and go on with the next	このファイルを飛ばして次へ進む
+the same way for the other files	他のファイルも同じ設定で
+Import the files still to come at once, each with the options last used for its kind of file	残りのファイルを一括でインポートします（それぞれ、その種類のファイルで最後に使った設定を使用）
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	オブジェクト名：フォルダとファイルの名前になります（OMSI 2 の要件によりラテン文字）
+Where in the content folder's Sceneryobjects the object goes	コンテンツフォルダの Sceneryobjects 内でオブジェクトを置く場所
+Back to openMapper\\Imported	openMapper\\Imported に戻す
+Collision	衝突
+buses and cars hit it	バスや車が衝突する
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	メッシュがそのまま衝突メッシュになり、固定されます：壁、キオスク、柵などに。車両が通り抜けたり上を通過したりするもの（高い位置の標識、デカール）ではオフにします。
+Format	フォーマット
+as they are (PNG if OMSI 2 cannot read them)	そのまま（OMSI 2 が読めない場合は PNG）
+DDS, compressed	DDS（圧縮）
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	OMSI 2 が読める形式（.dds .bmp .tga .jpg .png）はそのままコピーし、それ以外は PNG で書き出します。またはすべて PNG、またはミップマップ付きの圧縮 DDS（最も小さく、OMSI 2 で最も速く読み込まれます）
+Power of two	2のべき乗
+keep the size	サイズを維持
+nearest	最も近い
+up	切り上げ
+down	切り捨て
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	辺を 256、512、1024 … テクセルに：OMSI 2 で最も鮮明に表示され、どのグラフィックカードでも扱えます
+Largest side	最大辺
+Larger textures are brought down to this size	これより大きいテクスチャはこのサイズに縮小されます
+Size and axes	サイズと軸
+Unit	単位
+as the file says	ファイルの指定どおり
+metres (the file does not say)	メートル（ファイルに指定なし）
+metres	メートル
+centimetres	センチメートル
+millimetres	ミリメートル
+inches	インチ
+feet	フィート
+What one unit of the file is: the size under the preview shows what comes out	ファイルの1単位の大きさ：表示されるサイズで結果を確認できます
+Made this many times larger after the unit	単位換算後にこの倍率で拡大します
+Scale 1	倍率 1
+Up	上方向
+as the file says (Y)	ファイルの指定どおり（Y）
+as the file says (Z)	ファイルの指定どおり（Z）
+Y up (glTF, Maya, most tools)	Y が上（glTF、Maya、多くのツール）
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z が上（Blender、3ds Max、SketchUp、CAD）
+Which of the file's axes points up: a model lying on its back stands up with the other	ファイルのどの軸が上を向くか：仰向けに寝たモデルは、もう一方を選ぶと立ち上がります
+Front	正面
+the usual one	通常
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	ファイル内でモデルの正面が向いている軸：回転せずに置いたオブジェクトと同じく、南を向くように回転されます（プレビューの矢印）
+Origin	原点
+bottom centre: stands on the ground	底面中央：地面に立つ
+centre	中心
+as in the file	ファイルどおり
+Where the object's origin is: the point that is placed where you click and that it turns about	オブジェクトの原点の位置：クリックした場所に置かれ、回転の中心となる点
+Node transforms	ノードのトランスフォーム
+apply	適用
+Each piece where the file puts it; off: every piece at the origin as it was modelled	各パーツをファイルの指定位置に配置。オフ：すべてのパーツをモデリング時のまま原点に置きます
+Geometry	ジオメトリ
+Meshes	メッシュ
+one for each piece	パーツごとに1つ
+all in one	すべて1つに
+one for each material	マテリアルごとに1つ
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	ファイルのパーツをオブジェクトのメッシュにする方法：分けると個別に非表示・編集・アニメーションでき、1つのメッシュは最も速く描画されます
+Normals	法線
+from the file	ファイルから
+recompute smooth	スムーズで再計算
+recompute flat	フラットで再計算
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	ファイルから：ファイルの法線が滑らかな所は滑らかにし、面の向きを法線に合わせます。再計算：面の巻き順から求め、60°まで滑らか、またはすべてフラット。
+turn inside out	裏返す
+Every face turned round: for a model that shows its inside	すべての面を反転：内側が見えてしまうモデル用
+Every face drawn from both sides (OMSI draws a face only from its front)	すべての面を両側から描画（OMSI は面を表側からのみ描画します）
+UV set	UVセット
+the one each texture uses	各テクスチャが使うもの
+The file has several texture layouts; OMSI uses one	ファイルには複数のUV展開があり、OMSI はそのうち1つを使います
+Vertex colours	頂点カラー
+as a colour texture	カラーテクスチャとして
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI は頂点カラーを表示しません：テクスチャのない面は、使われている色で作った小さなテクスチャから色を得ます
+in the file	ファイル内
+no texture	テクスチャなし
+transparency: auto	透明度：自動
+cut out (leaves, fences)	切り抜き（葉、フェンス）
+see-through (glass)	半透明（ガラス）
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	ゲームでのマテリアルの透明度の扱い（[matl_alpha]）：自動ではファイルまたはテクスチャのアルファに従います
+auto (from the picture)	自動（画像から）
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	ゲームでの画像のアルファの扱い：切り抜きはテクセルを描くか描かないか（輪郭がシャープで、ソートの問題なし）、半透明はブレンドします
+Made into	作成するもの
+a sign standing upright	直立した看板
+a decal on the ground	地面のデカール
+a standee cut to its outline	輪郭で切り抜いた立て看板
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	看板やビルボードは直立し、デカールは地面に置かれ（路面標示、マンホール）、立て看板は画像の透明部分の輪郭で切り抜かれ、厚みを持ちます
+Its width in metres	幅（メートル）
+Its height in metres (its depth for a decal)	高さ（メートル、デカールでは奥行き）
+keep the picture's proportions	画像の縦横比を維持
+The height follows the width as the picture is:	高さは画像どおりに幅に連動します：
+How thick the standee is	立て看板の厚さ
+Sides	表示面
+seen from both sides	両面から見える
+Its back shows the picture too (mirrored); off: seen from the front only	裏面にも画像を表示（左右反転）。オフ：表からのみ見えます
+How high its lower edge is: a billboard on its posts	下端の高さ：支柱に載ったビルボードなど
+Drawing	図形
+Lies	向き
+standing up, as a sign	看板のように直立
+flat on the ground	地面に平置き
+Standing up faces south; on the ground its top looks north	直立時は南向き。地面では図形の上端が北を向きます
+The drawing's width in metres: its height follows	図形の幅（メートル）：高さは連動します
+Extruded this thick, holes kept, with walls round each shape; 0: flat	この厚さで押し出し、穴は保持され、各形状の周りに側面が付きます。0：平面
+the outlines too	輪郭線も
+The drawing's lines (strokes) as well as its filled shapes	塗りつぶした形状に加え、図形の線（ストローク）も
+Its back shows the drawing too (mirrored); off: seen from the front only	裏面にも図形を表示（左右反転）。オフ：表からのみ見えます
+Reading the model	モデルを読み込み中
+Texture not found:	テクスチャが見つかりません：
+Reading the textures	テクスチャを読み込み中
+The texture cannot be read:	テクスチャを読み込めません：
+The file has no meshes	ファイルにメッシュがありません
+Its animation and skinning are left out: it comes in as it stands	アニメーションとスキニングは省略されます：現在のポーズのままインポートされます
+Materials file not found:	マテリアルファイルが見つかりません：
+This is not a PLY file	これは PLY ファイルではありません
+The PLY file has no faces (a point cloud cannot be imported)	PLY ファイルに面がありません（点群はインポートできません）
+The STL file has no triangles	STL ファイルに三角形がありません
+Its text is left out: turn it into paths (outlines) in the drawing program	テキストは省略されます：描画ソフトでパス（アウトライン）に変換してください
+Pictures inside the drawing are left out	図形内の画像は省略されます
+The drawing has no filled shapes or lines	図形に塗りつぶし形状も線もありません
+openMapper cannot import this kind of file	openMapperはこの種類のファイルをインポートできません
+Writing the textures	テクスチャを書き出し中
+Writing the meshes	メッシュを書き出し中
+Imported:	インポートしました：
+front	前方

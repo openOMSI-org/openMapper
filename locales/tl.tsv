@@ -3541,3 +3541,147 @@ Branch created; now on	Nagawa ang branch; nasa ngayon
 Branch created:	Nagawa ang branch:
 New branch from here	Bagong branch mula rito
 A new branch that starts from this version	Bagong branch na nagsisimula sa bersyong ito
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	Hindi kayang i-import ng openMapper ang ganitong uri ng file (gumamit ng folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg o larawan)
+A large mesh slows the game down	Pinababagal ng malaking mesh ang laro
+Importing	Nag-i-import
+Import:	Import:
+The import stopped unexpectedly	Biglang huminto ang import
+The file could not be read	Hindi mabasa ang file
+ m	 m
+Next file	Susunod na file
+Go on with the next file	Magpatuloy sa susunod na file
+Close the import	Isara ang import
+Reading the file	Binabasa ang file
+Stop and close the import	Ihinto at isara ang import
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	I-drag para paikutin, mag-scroll para lumapit, i-double-click para muling tumingin mula sa harap. Hindi iginuguhit ang mga face na nakikita mula sa likod, gaya sa laro.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Lapad (silangan), lalim (hilaga) at taas ng object kapag na-import
+Triangles:	Mga triangle:
+meshes:	mesh:
+materials:	material:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Napakalaki: nasa sentimetro o milimetro ba ang file? Piliin ang unit nito.
+Very small: is the file in metres while the unit says less? Choose its unit.	Napakaliit: nasa metro ba ang file habang mas maliit ang sinasabi ng unit? Piliin ang unit nito.
+Import	I-import
+Write the object into the content folder and pick it to place on the map	Isulat ang object sa content folder at piliin ito para ilagay sa mapa
+Close without importing	Isara nang hindi nag-i-import
+Skip	Laktawan
+Leave this file out and go on with the next	Laktawan ang file na ito at magpatuloy sa susunod
+the same way for the other files	ganito rin para sa iba pang file
+Import the files still to come at once, each with the options last used for its kind of file	I-import nang sabay-sabay ang natitirang mga file, bawat isa gamit ang mga option na huling ginamit para sa uri nito
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Pangalan ng object: ipinapangalan dito ang folder at mga file nito (mga letrang Latin, gaya ng kailangan ng OMSI 2)
+Where in the content folder's Sceneryobjects the object goes	Kung saan sa Sceneryobjects ng content folder mapupunta ang object
+Back to openMapper\\Imported	Ibalik sa openMapper\\Imported
+Collision	Collision
+buses and cars hit it	nababangga ito ng mga bus at kotse
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Ang mga mesh nito ay collision mesh din, at nakapirmi ito: para sa pader, kiosk, harang. Patayin para sa dinaraanan o tinatawiran ng mga sasakyan (matataas na sign, decal).
+Format	Format
+as they are (PNG if OMSI 2 cannot read them)	gaya ng dati (PNG kung hindi mabasa ng OMSI 2)
+DDS, compressed	DDS, compressed
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Kinokopya nang gaya ng dati kung nababasa ng OMSI 2 ang format nila (.dds .bmp .tga .jpg .png), ang iba ay isinusulat bilang PNG; o lahat bilang PNG, o bilang compressed DDS na may mipmap (pinakamaliit, pinakamabilis mag-load sa OMSI 2)
+Power of two	Power of two
+keep the size	panatilihin ang laki
+nearest	pinakamalapit
+up	pataas
+down	pababa
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Mga gilid na 256, 512, 1024 ... texel: pinakamatalas na ipinapakita ng OMSI 2 at tinatanggap ng bawat graphics card
+Largest side	Pinakamahabang gilid
+Larger textures are brought down to this size	Pinaliliit sa laking ito ang mas malalaking texture
+Size and axes	Laki at mga axis
+Unit	Unit
+as the file says	ayon sa file
+metres (the file does not say)	metro (walang sinasabi ang file)
+metres	metro
+centimetres	sentimetro
+millimetres	milimetro
+inches	pulgada
+feet	talampakan
+What one unit of the file is: the size under the preview shows what comes out	Ano ang isang unit ng file: ipinapakita ng laki kung ano ang lalabas
+Made this many times larger after the unit	Pinalalaki nang ganito karaming beses pagkatapos ng unit
+Scale 1	Scale 1
+Up	Pataas
+as the file says (Y)	ayon sa file (Y)
+as the file says (Z)	ayon sa file (Z)
+Y up (glTF, Maya, most tools)	Y pataas (glTF, Maya, karamihan ng tool)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z pataas (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Aling axis ng file ang nakaturo pataas: tatayo sa kabila ang model na nakahiga
+Front	Harap
+the usual one	ang karaniwan
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	Ang axis na tinitingnan ng harap ng model sa file: pinaiikot ito para tumingin sa timog, gaya ng object na inilagay nang hindi pinaikot (ang arrow sa preview)
+Origin	Origin
+bottom centre: stands on the ground	gitna sa ibaba: nakatayo sa lupa
+centre	gitna
+as in the file	gaya sa file
+Where the object's origin is: the point that is placed where you click and that it turns about	Kung nasaan ang origin ng object: ang puntong inilalagay kung saan ka nag-click at pinag-iikutan nito
+Node transforms	Mga node transform
+apply	ilapat
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Bawat piraso kung saan ito inilagay ng file; naka-off: bawat piraso sa origin gaya ng pagkaka-model
+Geometry	Geometry
+Meshes	Mga mesh
+one for each piece	isa bawat piraso
+all in one	lahat sa isa
+one for each material	isa bawat material
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Paano nagiging mesh ng object ang mga piraso ng file: maaaring itago, i-edit at i-animate nang hiwalay ang magkakahiwalay; pinakamabilis iguhit ang iisang mesh
+Normals	Mga normal
+from the file	mula sa file
+recompute smooth	kalkulahin muli nang smooth
+recompute flat	kalkulahin muli nang flat
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Mula sa file: smooth kung saan smooth ang mga normal nito, iniikot ang mga face para tumugma sa mga ito. Kinalkula muli: mula sa pagkakasunod ng mga face, smooth hanggang 60° o lahat flat.
+turn inside out	baligtarin
+Every face turned round: for a model that shows its inside	Binaligtad ang bawat face: para sa model na ipinapakita ang loob nito
+Every face drawn from both sides (OMSI draws a face only from its front)	Iginuguhit ang bawat face mula sa magkabilang panig (iginuguhit lang ng OMSI ang face mula sa harap nito)
+UV set	UV set
+the one each texture uses	ang ginagamit ng bawat texture
+The file has several texture layouts; OMSI uses one	May ilang texture layout ang file; isa lang ang ginagamit ng OMSI
+Vertex colours	Mga vertex color
+as a colour texture	bilang color texture
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	Hindi ipinapakita ng OMSI ang mga vertex color: kinukuha ng mga face na walang texture ang kulay nila mula sa maliit na texture na gawa sa mga ginamit na kulay
+in the file	sa file
+no texture	walang texture
+transparency: auto	transparency: auto
+cut out (leaves, fences)	cut out (dahon, bakod)
+see-through (glass)	see-through (salamin)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Paano tinatrato ng laro ang transparency ng material ([matl_alpha]): kinukuha ng auto ang sinasabi ng file o ng alpha ng texture
+auto (from the picture)	auto (mula sa larawan)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Paano tinatrato ng laro ang alpha ng larawan: ang cut out ay iginuguhit o hindi ang texel (matatalas na gilid, walang problema sa sorting), ang see-through ay hinahalo ito
+Made into	Gawing
+a sign standing upright	sign na nakatayo
+a decal on the ground	decal sa lupa
+a standee cut to its outline	standee na ginupit sa balangkas nito
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Nakatayo ang sign o billboard; nakalatag sa lupa ang decal (marka sa kalsada, manhole); ginugupit ang standee sa see-through na balangkas ng larawan at may kapal ito
+Its width in metres	Lapad nito sa metro
+Its height in metres (its depth for a decal)	Taas nito sa metro (lalim nito para sa decal)
+keep the picture's proportions	panatilihin ang proporsyon ng larawan
+The height follows the width as the picture is:	Sinusundan ng taas ang lapad ayon sa larawan:
+How thick the standee is	Gaano kakapal ang standee
+Sides	Mga panig
+seen from both sides	nakikita mula sa magkabilang panig
+Its back shows the picture too (mirrored); off: seen from the front only	Ipinapakita rin ng likod nito ang larawan (naka-mirror); naka-off: nakikita lang mula sa harap
+How high its lower edge is: a billboard on its posts	Gaano kataas ang ibabang gilid nito: billboard sa mga poste
+Drawing	Drawing
+Lies	Pagkakalagay
+standing up, as a sign	nakatayo, gaya ng sign
+flat on the ground	nakalatag sa lupa
+Standing up faces south; on the ground its top looks north	Nakaharap sa timog kapag nakatayo; sa lupa, nakaturo sa hilaga ang itaas nito
+The drawing's width in metres: its height follows	Lapad ng drawing sa metro: sumusunod dito ang taas
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Ini-extrude sa ganitong kapal, nananatili ang mga butas, may pader sa paligid ng bawat hugis; 0: patag
+the outlines too	pati ang mga outline
+The drawing's lines (strokes) as well as its filled shapes	Ang mga linya (stroke) ng drawing bukod sa mga hugis na may fill
+Its back shows the drawing too (mirrored); off: seen from the front only	Ipinapakita rin ng likod nito ang drawing (naka-mirror); naka-off: nakikita lang mula sa harap
+Reading the model	Binabasa ang model
+Texture not found:	Hindi nakita ang texture:
+Reading the textures	Binabasa ang mga texture
+The texture cannot be read:	Hindi mabasa ang texture:
+The file has no meshes	Walang mesh ang file
+Its animation and skinning are left out: it comes in as it stands	Iniwan ang animation at skinning nito: papasok ito sa kasalukuyang tindig nito
+Materials file not found:	Hindi nakita ang materials file:
+This is not a PLY file	Hindi ito PLY file
+The PLY file has no faces (a point cloud cannot be imported)	Walang face ang PLY file (hindi maaaring i-import ang point cloud)
+The STL file has no triangles	Walang triangle ang STL file
+Its text is left out: turn it into paths (outlines) in the drawing program	Iniwan ang text nito: gawin itong path (outline) sa drawing program
+Pictures inside the drawing are left out	Iniwan ang mga larawan sa loob ng drawing
+The drawing has no filled shapes or lines	Walang hugis na may fill o linya ang drawing
+openMapper cannot import this kind of file	Hindi kayang i-import ng openMapper ang ganitong uri ng file
+Writing the textures	Isinusulat ang mga texture
+Writing the meshes	Isinusulat ang mga mesh
+Imported:	Na-import:
+front	harap

@@ -3539,3 +3539,147 @@ Branch created; now on	Гілку створено; тепер на
 Branch created:	Гілку створено:
 New branch from here	Нова гілка звідси
 A new branch that starts from this version	Нова гілка, що починається з цієї версії
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper не може імпортувати такий файл (підходять тека, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg або зображення)
+A large mesh slows the game down	Великий меш сповільнює гру
+Importing	Імпорт
+Import:	Імпорт:
+The import stopped unexpectedly	Імпорт несподівано перервався
+The file could not be read	Не вдалося прочитати файл
+ m	 м
+Next file	Наступний файл
+Go on with the next file	Перейти до наступного файлу
+Close the import	Закрити імпорт
+Reading the file	Читання файлу
+Stop and close the import	Зупинити й закрити імпорт
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Тягніть, щоб повернути, колесо наближає, подвійне клацання повертає вигляд спереду. Грані, видимі з виворіту, не малюються, як і в грі.
+m	м
+Width (east), depth (north) and height of the object as it will come out	Ширина (схід), глибина (північ) і висота об'єкта після імпорту
+Triangles:	Трикутників:
+meshes:	мешів:
+materials:	матеріалів:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Дуже великий: можливо, файл у сантиметрах чи міліметрах? Виберіть одиницю.
+Very small: is the file in metres while the unit says less? Choose its unit.	Дуже малий: можливо, файл у метрах, а одиниця менша? Виберіть одиницю.
+Import	Імпортувати
+Write the object into the content folder and pick it to place on the map	Записати об'єкт у теку контенту й вибрати його для встановлення на карту
+Close without importing	Закрити без імпорту
+Skip	Пропустити
+Leave this file out and go on with the next	Пропустити цей файл і перейти до наступного
+the same way for the other files	так само для решти файлів
+Import the files still to come at once, each with the options last used for its kind of file	Одразу імпортувати решту файлів, кожен із налаштуваннями, використаними останніми для його типу
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Ім'я об'єкта: за ним називаються його тека й файли (латиницею, як потрібно OMSI 2)
+Where in the content folder's Sceneryobjects the object goes	Куди в Sceneryobjects теки контенту ляже об'єкт
+Back to openMapper\\Imported	Повернути openMapper\\Imported
+Collision	Зіткнення
+buses and cars hit it	автобуси й машини в нього врізаються
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Його меші слугують і сіткою зіткнень, і він закріплений: для стін, кіосків, огорож. Вимкніть для того, крізь що проїжджають (високі знаки, декалі).
+Format	Формат
+as they are (PNG if OMSI 2 cannot read them)	як є (PNG, якщо OMSI 2 їх не читає)
+DDS, compressed	DDS, стиснені
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Копіюються як є, якщо OMSI 2 читає їхній формат (.dds .bmp .tga .jpg .png), решта записується в PNG; або всі в PNG, або в стиснений DDS із міп-рівнями (найменше місця, найшвидше вантажиться в OMSI 2)
+Power of two	Степінь двійки
+keep the size	залишити розмір
+nearest	найближча
+up	вгору
+down	вниз
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Сторони 256, 512, 1024 ... текселів: так OMSI 2 показує найчіткіше, і це прийме будь-яка відеокарта
+Largest side	Найбільша сторона
+Larger textures are brought down to this size	Текстури, більші за цей розмір, зменшуються до нього
+Size and axes	Розмір і осі
+Unit	Одиниця
+as the file says	як у файлі
+metres (the file does not say)	метри (файл не вказує)
+metres	метри
+centimetres	сантиметри
+millimetres	міліметри
+inches	дюйми
+feet	фути
+What one unit of the file is: the size under the preview shows what comes out	Чому дорівнює одиниця файлу: розмір показує, що вийде
+Made this many times larger after the unit	Збільшується в стільки разів після перерахунку одиниць
+Scale 1	Масштаб 1
+Up	Вгору
+as the file says (Y)	як у файлі (Y)
+as the file says (Z)	як у файлі (Z)
+Y up (glTF, Maya, most tools)	Y вгору (glTF, Maya, більшість програм)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z вгору (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Яка вісь файлу дивиться вгору: модель, що лежить на спині, стане з іншою
+Front	Перед
+the usual one	звичайний
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	Вісь, уздовж якої у файлі дивиться перед моделі: модель повертається передом на південь, як неповернутий об'єкт (стрілка в перегляді)
+Origin	Початок
+bottom centre: stands on the ground	низ по центру: стоїть на землі
+centre	центр
+as in the file	як у файлі
+Where the object's origin is: the point that is placed where you click and that it turns about	Де початок координат об'єкта: точка, що ставиться в місце клацання і навколо якої він обертається
+Node transforms	Трансформації вузлів
+apply	застосувати
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Кожна частина там, куди її ставить файл; вимкнено: усі частини в початку координат, як змодельовані
+Geometry	Геометрія
+Meshes	Меші
+one for each piece	по одному на частину
+all in one	усе в одному
+one for each material	по одному на матеріал
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Як частини файлу стають мешами об'єкта: окремі можна ховати, редагувати й анімувати поодинці; один меш малюється найшвидше
+Normals	Нормалі
+from the file	з файлу
+recompute smooth	перерахувати гладкі
+recompute flat	перерахувати пласкі
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	З файлу: гладко там, де гладкі його нормалі, грані розвернуті за ними. Перерахувати: за обходом граней, гладко до 60° або все пласко.
+turn inside out	вивернути
+Every face turned round: for a model that shows its inside	Кожна грань розвернута: для моделі, що показує виворіт
+Every face drawn from both sides (OMSI draws a face only from its front)	Кожна грань видима з обох боків (OMSI малює грань лише з лицьового боку)
+UV set	UV-набір
+the one each texture uses	той, що в текстури
+The file has several texture layouts; OMSI uses one	У файлі кілька розгорток; OMSI використовує одну
+Vertex colours	Кольори вершин
+as a colour texture	як кольорова текстура
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI не показує кольори вершин: грані без текстури беруть колір із маленької текстури з використаних кольорів
+in the file	у файлі
+no texture	без текстури
+transparency: auto	прозорість: авто
+cut out (leaves, fences)	вирізний (листя, паркани)
+see-through (glass)	напівпрозорий (скло)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Як гра розуміє прозорість матеріалу ([matl_alpha]): авто бере те, що каже файл або альфа текстури
+auto (from the picture)	авто (за зображенням)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Як гра розуміє альфу зображення: вирізний або малює тексель, або ні (чіткі краї, без проблем сортування), напівпрозорий змішує
+Made into	Зробити
+a sign standing upright	вертикальну табличку
+a decal on the ground	декаль на землі
+a standee cut to its outline	фігуру за контуром
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Табличка чи білборд стоять вертикально; декаль лежить на землі (розмітка, люк); фігуру вирізано за прозорим контуром зображення, і вона має товщину
+Its width in metres	Ширина в метрах
+Its height in metres (its depth for a decal)	Висота в метрах (для декалі: глибина)
+keep the picture's proportions	зберігати пропорції зображення
+The height follows the width as the picture is:	Висота йде за шириною, як у зображення:
+How thick the standee is	Товщина фігури
+Sides	Сторони
+seen from both sides	видно з обох боків
+Its back shows the picture too (mirrored); off: seen from the front only	Зі зворотного боку теж видно зображення (дзеркально); вимкнено: видно лише спереду
+How high its lower edge is: a billboard on its posts	Висота нижнього краю: білборд на стовпах
+Drawing	Малюнок
+Lies	Положення
+standing up, as a sign	стоячи, як табличка
+flat on the ground	на землі
+Standing up faces south; on the ground its top looks north	Стоячи дивиться на південь; на землі верх малюнка дивиться на північ
+The drawing's width in metres: its height follows	Ширина малюнка в метрах: висота йде за нею
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Видавлюється на цю товщину зі збереженням отворів і стінками навколо фігур; 0: плаский
+the outlines too	і обведення
+The drawing's lines (strokes) as well as its filled shapes	Лінії малюнка (обведення), а не лише залиті фігури
+Its back shows the drawing too (mirrored); off: seen from the front only	Зі зворотного боку теж видно малюнок (дзеркально); вимкнено: видно лише спереду
+Reading the model	Читання моделі
+Texture not found:	Текстуру не знайдено:
+Reading the textures	Читання текстур
+The texture cannot be read:	Текстура не читається:
+The file has no meshes	У файлі немає мешів
+Its animation and skinning are left out: it comes in as it stands	Анімацію та скінінг пропущено: модель імпортується у вихідній позі
+Materials file not found:	Файл матеріалів не знайдено:
+This is not a PLY file	Це не файл PLY
+The PLY file has no faces (a point cloud cannot be imported)	У файлі PLY немає граней (хмару точок не можна імпортувати)
+The STL file has no triangles	У файлі STL немає трикутників
+Its text is left out: turn it into paths (outlines) in the drawing program	Текст пропущено: перетворіть його на криві (контури) в графічному редакторі
+Pictures inside the drawing are left out	Зображення всередині малюнка пропущено
+The drawing has no filled shapes or lines	У малюнку немає залитих фігур чи ліній
+openMapper cannot import this kind of file	openMapper не може імпортувати такий файл
+Writing the textures	Запис текстур
+Writing the meshes	Запис мешів
+Imported:	Імпортовано:
+front	перед

@@ -3541,3 +3541,147 @@ Branch created; now on	ब्रांच बनाई गई; अब इस प
 Branch created:	ब्रांच बनाई गई:
 New branch from here	यहाँ से नई ब्रांच
 A new branch that starts from this version	इस संस्करण से शुरू होने वाली नई ब्रांच
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper इस तरह की फ़ाइल इम्पोर्ट नहीं कर सकता (फ़ोल्डर, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg या तस्वीर इस्तेमाल करें)
+A large mesh slows the game down	बड़ा मेश गेम को धीमा कर देता है
+Importing	इम्पोर्ट हो रहा है
+Import:	इम्पोर्ट:
+The import stopped unexpectedly	इम्पोर्ट अचानक रुक गया
+The file could not be read	फ़ाइल पढ़ी नहीं जा सकी
+ m	 m
+Next file	अगली फ़ाइल
+Go on with the next file	अगली फ़ाइल पर जाएँ
+Close the import	इम्पोर्ट बंद करें
+Reading the file	फ़ाइल पढ़ी जा रही है
+Stop and close the import	रोकें और इम्पोर्ट बंद करें
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	घुमाने के लिए खींचें, पास आने के लिए स्क्रॉल करें, फिर से सामने से देखने के लिए डबल-क्लिक करें। पीछे से दिखने वाले फ़ेस नहीं बनाए जाते, जैसे गेम में।
+m	m
+Width (east), depth (north) and height of the object as it will come out	बनने वाले ऑब्जेक्ट की चौड़ाई (पूर्व), गहराई (उत्तर) और ऊँचाई
+Triangles:	त्रिभुज:
+meshes:	मेश:
+materials:	मटीरियल:
+Very large: is the file in centimetres or millimetres? Choose its unit.	बहुत बड़ा: क्या फ़ाइल सेंटीमीटर या मिलीमीटर में है? उसकी इकाई चुनें।
+Very small: is the file in metres while the unit says less? Choose its unit.	बहुत छोटा: क्या फ़ाइल मीटर में है जबकि इकाई कम बताती है? उसकी इकाई चुनें।
+Import	इम्पोर्ट करें
+Write the object into the content folder and pick it to place on the map	ऑब्जेक्ट को कंटेंट फ़ोल्डर में लिखें और मैप पर रखने के लिए उसे चुनें
+Close without importing	इम्पोर्ट किए बिना बंद करें
+Skip	छोड़ें
+Leave this file out and go on with the next	इस फ़ाइल को छोड़कर अगली पर जाएँ
+the same way for the other files	बाकी फ़ाइलों के लिए भी ऐसे ही
+Import the files still to come at once, each with the options last used for its kind of file	बाकी फ़ाइलें एक साथ इम्पोर्ट करें, हर एक उसके प्रकार के लिए पिछली बार इस्तेमाल हुई सेटिंग्स के साथ
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	ऑब्जेक्ट का नाम: उसका फ़ोल्डर और फ़ाइलें इसी नाम पर होती हैं (लैटिन अक्षरों में, जैसा OMSI 2 को चाहिए)
+Where in the content folder's Sceneryobjects the object goes	कंटेंट फ़ोल्डर के Sceneryobjects में ऑब्जेक्ट कहाँ जाएगा
+Back to openMapper\\Imported	वापस openMapper\\Imported
+Collision	टक्कर
+buses and cars hit it	बसें और कारें इससे टकराती हैं
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	इसके मेश ही इसका टक्कर मेश भी हैं, और यह अपनी जगह स्थिर रहता है: दीवारों, कियोस्क, बैरियर के लिए। जिनके आर-पार या ऊपर से वाहन गुज़रते हैं (ऊँचे साइन, डिकल), उनके लिए बंद रखें।
+Format	फ़ॉर्मेट
+as they are (PNG if OMSI 2 cannot read them)	जैसे हैं वैसे (PNG, अगर OMSI 2 उन्हें नहीं पढ़ सकता)
+DDS, compressed	DDS, कंप्रेस्ड
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	जिनका फ़ॉर्मेट OMSI 2 पढ़ता है (.dds .bmp .tga .jpg .png) वे जैसे हैं वैसे कॉपी होते हैं, बाकी PNG में लिखे जाते हैं; या सभी PNG में, या mipmap के साथ कंप्रेस्ड DDS में (सबसे छोटा, OMSI 2 में सबसे तेज़ लोड)
+Power of two	दो की घात
+keep the size	आकार रखें
+nearest	निकटतम
+up	ऊपर
+down	नीचे
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	256, 512, 1024 ... टेक्सल की भुजाएँ: OMSI 2 इन्हें सबसे साफ़ दिखाता है और हर ग्राफ़िक्स कार्ड इन्हें लेता है
+Largest side	सबसे बड़ी भुजा
+Larger textures are brought down to this size	बड़े टेक्सचर इस आकार तक छोटे किए जाते हैं
+Size and axes	आकार और अक्ष
+Unit	इकाई
+as the file says	जैसा फ़ाइल में है
+metres (the file does not say)	मीटर (फ़ाइल नहीं बताती)
+metres	मीटर
+centimetres	सेंटीमीटर
+millimetres	मिलीमीटर
+inches	इंच
+feet	फ़ुट
+What one unit of the file is: the size under the preview shows what comes out	फ़ाइल की एक इकाई क्या है: दिखाया गया आकार बताता है कि क्या बनेगा
+Made this many times larger after the unit	इकाई के बाद इतने गुना बड़ा किया जाता है
+Scale 1	स्केल 1
+Up	ऊपर
+as the file says (Y)	जैसा फ़ाइल में है (Y)
+as the file says (Z)	जैसा फ़ाइल में है (Z)
+Y up (glTF, Maya, most tools)	Y ऊपर (glTF, Maya, अधिकांश टूल)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z ऊपर (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	फ़ाइल का कौन-सा अक्ष ऊपर की ओर है: पीठ के बल लेटा मॉडल दूसरे अक्ष से खड़ा हो जाता है
+Front	सामने
+the usual one	सामान्य
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	फ़ाइल में मॉडल का अगला हिस्सा जिस अक्ष की ओर देखता है: उसे दक्षिण की ओर घुमाया जाता है, जैसे बिना घुमाए रखा गया ऑब्जेक्ट (प्रीव्यू में तीर)
+Origin	मूल बिंदु
+bottom centre: stands on the ground	नीचे बीच में: ज़मीन पर खड़ा
+centre	बीच
+as in the file	जैसा फ़ाइल में है
+Where the object's origin is: the point that is placed where you click and that it turns about	ऑब्जेक्ट का मूल बिंदु कहाँ है: वह बिंदु जो क्लिक की जगह पर रखा जाता है और जिसके चारों ओर यह घूमता है
+Node transforms	नोड ट्रांसफ़ॉर्म
+apply	लागू करें
+Each piece where the file puts it; off: every piece at the origin as it was modelled	हर हिस्सा वहीं जहाँ फ़ाइल उसे रखती है; बंद: हर हिस्सा मूल बिंदु पर, जैसे मॉडल किया गया था
+Geometry	ज्यामिति
+Meshes	मेश
+one for each piece	हर हिस्से के लिए एक
+all in one	सब एक में
+one for each material	हर मटीरियल के लिए एक
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	फ़ाइल के हिस्से ऑब्जेक्ट के मेश कैसे बनते हैं: अलग-अलग मेश अलग से छिपाए, बदले और एनिमेट किए जा सकते हैं; एक मेश सबसे तेज़ ड्रॉ होता है
+Normals	नॉर्मल
+from the file	फ़ाइल से
+recompute smooth	स्मूद फिर से गिनें
+recompute flat	फ़्लैट फिर से गिनें
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	फ़ाइल से: जहाँ उसके नॉर्मल स्मूद हैं वहाँ स्मूद, फ़ेस उनके अनुसार घुमाए जाते हैं। फिर से गिनें: फ़ेस के क्रम से, 60° तक स्मूद या सब फ़्लैट।
+turn inside out	अंदर से बाहर पलटें
+Every face turned round: for a model that shows its inside	हर फ़ेस पलटा जाता है: उस मॉडल के लिए जो अपना अंदरूनी हिस्सा दिखाता है
+Every face drawn from both sides (OMSI draws a face only from its front)	हर फ़ेस दोनों ओर से बनाया जाता है (OMSI फ़ेस को सिर्फ़ सामने से बनाता है)
+UV set	UV सेट
+the one each texture uses	जो हर टेक्सचर इस्तेमाल करता है
+The file has several texture layouts; OMSI uses one	फ़ाइल में कई टेक्सचर लेआउट हैं; OMSI एक ही इस्तेमाल करता है
+Vertex colours	वर्टेक्स रंग
+as a colour texture	रंग टेक्सचर के रूप में
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI वर्टेक्स रंग नहीं दिखाता: बिना टेक्सचर वाले फ़ेस अपना रंग इस्तेमाल हुए रंगों से बने एक छोटे टेक्सचर से लेते हैं
+in the file	फ़ाइल में
+no texture	कोई टेक्सचर नहीं
+transparency: auto	पारदर्शिता: ऑटो
+cut out (leaves, fences)	कटआउट (पत्ते, बाड़)
+see-through (glass)	पारदर्शी (काँच)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	गेम मटीरियल की पारदर्शिता को कैसे लेता है ([matl_alpha]): ऑटो वही लेता है जो फ़ाइल या टेक्सचर का अल्फ़ा बताता है
+auto (from the picture)	ऑटो (तस्वीर से)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	गेम तस्वीर के अल्फ़ा को कैसे लेता है: कटआउट टेक्सल को बनाता है या नहीं (तीखे किनारे, सॉर्टिंग की कोई समस्या नहीं), पारदर्शी उसे मिलाता है
+Made into	बनाएँ
+a sign standing upright	सीधा खड़ा साइन
+a decal on the ground	ज़मीन पर डिकल
+a standee cut to its outline	आउटलाइन से कटा स्टैंडी
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	साइन या बिलबोर्ड खड़ा रहता है; डिकल ज़मीन पर लेटा रहता है (मार्किंग, मैनहोल); स्टैंडी तस्वीर की पारदर्शी आउटलाइन से कटा होता है और उसकी मोटाई होती है
+Its width in metres	मीटर में इसकी चौड़ाई
+Its height in metres (its depth for a decal)	मीटर में इसकी ऊँचाई (डिकल के लिए गहराई)
+keep the picture's proportions	तस्वीर का अनुपात बनाए रखें
+The height follows the width as the picture is:	ऊँचाई चौड़ाई के साथ तस्वीर के अनुपात में बदलती है:
+How thick the standee is	स्टैंडी कितना मोटा है
+Sides	पक्ष
+seen from both sides	दोनों ओर से दिखे
+Its back shows the picture too (mirrored); off: seen from the front only	इसकी पीठ पर भी तस्वीर दिखती है (उलटी); बंद: सिर्फ़ सामने से दिखती है
+How high its lower edge is: a billboard on its posts	इसका निचला किनारा कितना ऊँचा है: खंभों पर बिलबोर्ड
+Drawing	ड्रॉइंग
+Lies	स्थिति
+standing up, as a sign	खड़ा, साइन की तरह
+flat on the ground	ज़मीन पर सपाट
+Standing up faces south; on the ground its top looks north	खड़ा होने पर दक्षिण की ओर देखता है; ज़मीन पर इसका ऊपरी भाग उत्तर की ओर होता है
+The drawing's width in metres: its height follows	मीटर में ड्रॉइंग की चौड़ाई: ऊँचाई उसके अनुसार बदलती है
+Extruded this thick, holes kept, with walls round each shape; 0: flat	इतनी मोटाई तक एक्सट्रूड, छेद बने रहते हैं, हर आकृति के चारों ओर दीवारें; 0: सपाट
+the outlines too	आउटलाइन भी
+The drawing's lines (strokes) as well as its filled shapes	ड्रॉइंग की रेखाएँ (स्ट्रोक) भी, सिर्फ़ भरी हुई आकृतियाँ नहीं
+Its back shows the drawing too (mirrored); off: seen from the front only	इसकी पीठ पर भी ड्रॉइंग दिखती है (उलटी); बंद: सिर्फ़ सामने से दिखती है
+Reading the model	मॉडल पढ़ा जा रहा है
+Texture not found:	टेक्सचर नहीं मिला:
+Reading the textures	टेक्सचर पढ़े जा रहे हैं
+The texture cannot be read:	टेक्सचर पढ़ा नहीं जा सकता:
+The file has no meshes	फ़ाइल में कोई मेश नहीं है
+Its animation and skinning are left out: it comes in as it stands	इसका एनिमेशन और स्किनिंग छोड़ दिए गए: यह जिस मुद्रा में है उसी में आता है
+Materials file not found:	मटीरियल फ़ाइल नहीं मिली:
+This is not a PLY file	यह PLY फ़ाइल नहीं है
+The PLY file has no faces (a point cloud cannot be imported)	PLY फ़ाइल में कोई फ़ेस नहीं है (पॉइंट क्लाउड इम्पोर्ट नहीं हो सकता)
+The STL file has no triangles	STL फ़ाइल में कोई त्रिभुज नहीं है
+Its text is left out: turn it into paths (outlines) in the drawing program	इसका टेक्स्ट छोड़ दिया गया: ड्रॉइंग प्रोग्राम में इसे पाथ (आउटलाइन) में बदलें
+Pictures inside the drawing are left out	ड्रॉइंग के अंदर की तस्वीरें छोड़ दी गईं
+The drawing has no filled shapes or lines	ड्रॉइंग में कोई भरी हुई आकृति या रेखा नहीं है
+openMapper cannot import this kind of file	openMapper इस तरह की फ़ाइल इम्पोर्ट नहीं कर सकता
+Writing the textures	टेक्सचर लिखे जा रहे हैं
+Writing the meshes	मेश लिखे जा रहे हैं
+Imported:	इम्पोर्ट हुआ:
+front	सामने

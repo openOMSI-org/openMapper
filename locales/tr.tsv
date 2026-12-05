@@ -3541,3 +3541,147 @@ Branch created; now on	Dal oluşturuldu; şimdi:
 Branch created:	Dal oluşturuldu:
 New branch from here	Buradan yeni dal
 A new branch that starts from this version	Bu sürümden başlayan yeni bir dal
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper bu tür dosyayı içe aktaramaz (klasör, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg veya bir resim kullanın)
+A large mesh slows the game down	Büyük bir ağ oyunu yavaşlatır
+Importing	İçe aktarılıyor
+Import:	İçe aktarma:
+The import stopped unexpectedly	İçe aktarma beklenmedik şekilde durdu
+The file could not be read	Dosya okunamadı
+ m	 m
+Next file	Sonraki dosya
+Go on with the next file	Sonraki dosyaya geç
+Close the import	İçe aktarmayı kapat
+Reading the file	Dosya okunuyor
+Stop and close the import	Durdur ve içe aktarmayı kapat
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Döndürmek için sürükleyin, yaklaşmak için kaydırın, yeniden önden bakmak için çift tıklayın. Arkadan görülen yüzler, oyundaki gibi çizilmez.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Nesnenin içe aktarıldıktan sonraki genişliği (doğu), derinliği (kuzey) ve yüksekliği
+Triangles:	Üçgen:
+meshes:	ağ:
+materials:	malzeme:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Çok büyük: dosya santimetre ya da milimetre cinsinden mi? Birimini seçin.
+Very small: is the file in metres while the unit says less? Choose its unit.	Çok küçük: dosya metre cinsindeyken birim daha küçüğünü mü söylüyor? Birimini seçin.
+Import	İçe aktar
+Write the object into the content folder and pick it to place on the map	Nesneyi içerik klasörüne yaz ve haritaya yerleştirmek için seç
+Close without importing	İçe aktarmadan kapat
+Skip	Atla
+Leave this file out and go on with the next	Bu dosyayı dışarıda bırak ve sonrakine geç
+the same way for the other files	diğer dosyalar için de aynı şekilde
+Import the files still to come at once, each with the options last used for its kind of file	Kalan dosyaları tek seferde içe aktar, her birini kendi dosya türü için en son kullanılan seçeneklerle
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Nesnenin adı: klasörü ve dosyaları bu adı alır (OMSI 2'nin istediği gibi Latin harfleriyle)
+Where in the content folder's Sceneryobjects the object goes	Nesnenin içerik klasörünün Sceneryobjects içinde nereye konacağı
+Back to openMapper\\Imported	openMapper\\Imported olarak sıfırla
+Collision	Çarpışma
+buses and cars hit it	otobüsler ve arabalar ona çarpar
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Ağları aynı zamanda çarpışma ağıdır ve sabit durur: duvarlar, büfeler, bariyerler için. Araçların içinden ya da üstünden geçtiği şeyler için kapatın (yüksekteki tabelalar, çıkartmalar).
+Format	Biçim
+as they are (PNG if OMSI 2 cannot read them)	olduğu gibi (OMSI 2 okuyamıyorsa PNG)
+DDS, compressed	DDS, sıkıştırılmış
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	OMSI 2'nin biçimini okuyabildiği dokular olduğu gibi kopyalanır (.dds .bmp .tga .jpg .png), diğerleri PNG olarak yazılır; ya da hepsi PNG olarak veya mipmap'li sıkıştırılmış DDS olarak (en küçük, OMSI 2'de en hızlı yüklenen)
+Power of two	İkinin kuvveti
+keep the size	boyutu koru
+nearest	en yakın
+up	yukarı
+down	aşağı
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	256, 512, 1024 ... tekselli kenarlar: OMSI 2'nin en keskin gösterdiği ve her ekran kartının kabul ettiği boyutlar
+Largest side	En uzun kenar
+Larger textures are brought down to this size	Daha büyük dokular bu boyuta küçültülür
+Size and axes	Boyut ve eksenler
+Unit	Birim
+as the file says	dosyada yazdığı gibi
+metres (the file does not say)	metre (dosya belirtmiyor)
+metres	metre
+centimetres	santimetre
+millimetres	milimetre
+inches	inç
+feet	fit
+What one unit of the file is: the size under the preview shows what comes out	Dosyanın bir biriminin ne olduğu: aşağıdaki boyut sonucu gösterir
+Made this many times larger after the unit	Birim dönüşümünden sonra bu kadar kat büyütülür
+Scale 1	Ölçek 1
+Up	Yukarı
+as the file says (Y)	dosyada yazdığı gibi (Y)
+as the file says (Z)	dosyada yazdığı gibi (Z)
+Y up (glTF, Maya, most tools)	Y yukarı (glTF, Maya, çoğu araç)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z yukarı (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Dosyanın hangi ekseninin yukarıyı gösterdiği: sırtüstü yatan bir model diğeriyle ayağa kalkar
+Front	Ön
+the usual one	olağan olan
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	Modelin önünün dosyada baktığı eksen: döndürülmeden yerleştirilen bir nesne gibi güneye bakacak şekilde çevrilir (önizlemedeki ok)
+Origin	Orijin
+bottom centre: stands on the ground	alt orta: zeminde durur
+centre	orta
+as in the file	dosyadaki gibi
+Where the object's origin is: the point that is placed where you click and that it turns about	Nesnenin orijininin nerede olduğu: tıkladığınız yere konan ve nesnenin etrafında döndüğü nokta
+Node transforms	Düğüm dönüşümleri
+apply	uygula
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Her parça dosyanın koyduğu yerde; kapalı: her parça modellendiği gibi orijinde
+Geometry	Geometri
+Meshes	Ağlar
+one for each piece	her parça için bir tane
+all in one	hepsi bir arada
+one for each material	her malzeme için bir tane
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Dosyanın parçalarının nesnenin ağlarına nasıl dönüştüğü: ayrı olanlar tek tek gizlenebilir, düzenlenebilir ve canlandırılabilir; tek ağ en hızlı çizilir
+Normals	Normaller
+from the file	dosyadan
+recompute smooth	yumuşak olarak yeniden hesapla
+recompute flat	düz olarak yeniden hesapla
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Dosyadan: normallerinin yumuşak olduğu yerde yumuşak, yüzler onlarla uyuşacak şekilde çevrilir. Yeniden hesaplanan: yüzlerin sarım yönünden, 60°'ye kadar yumuşak ya da tümü düz.
+turn inside out	içini dışına çevir
+Every face turned round: for a model that shows its inside	Her yüz ters çevrilir: içini gösteren bir model için
+Every face drawn from both sides (OMSI draws a face only from its front)	Her yüz iki taraftan da çizilir (OMSI bir yüzü yalnızca önünden çizer)
+UV set	UV seti
+the one each texture uses	her dokunun kullandığı
+The file has several texture layouts; OMSI uses one	Dosyada birkaç doku yerleşimi var; OMSI birini kullanır
+Vertex colours	Köşe renkleri
+as a colour texture	renk dokusu olarak
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI köşe renklerini göstermez: dokusuz yüzler rengini, kullanılan renklerden yapılan küçük bir dokudan alır
+in the file	dosyada
+no texture	doku yok
+transparency: auto	saydamlık: otomatik
+cut out (leaves, fences)	kesik (yapraklar, çitler)
+see-through (glass)	yarı saydam (cam)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Oyunun malzemenin saydamlığını nasıl ele aldığı ([matl_alpha]): otomatik, dosyanın ya da doku alfasının söylediğini alır
+auto (from the picture)	otomatik (resimden)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Oyunun resmin alfasını nasıl ele aldığı: kesik bir tekseli ya çizer ya çizmez (keskin kenarlar, sıralama sorunu yok), yarı saydam karıştırır
+Made into	Dönüştür
+a sign standing upright	dik duran bir tabela
+a decal on the ground	zeminde bir çıkartma
+a standee cut to its outline	dış hattına göre kesilmiş bir figür
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	Tabela ya da reklam panosu dik durur; çıkartma zeminde yatar (yol çizgileri, rögar kapağı); figür resmin saydam dış hattına göre kesilir ve bir kalınlığı vardır
+Its width in metres	Metre cinsinden genişliği
+Its height in metres (its depth for a decal)	Metre cinsinden yüksekliği (çıkartmada derinliği)
+keep the picture's proportions	resmin oranlarını koru
+The height follows the width as the picture is:	Yükseklik, resimdeki gibi genişliği izler:
+How thick the standee is	Figürün kalınlığı
+Sides	Taraflar
+seen from both sides	iki taraftan da görünür
+Its back shows the picture too (mirrored); off: seen from the front only	Arkası da resmi gösterir (aynalanmış); kapalı: yalnızca önden görünür
+How high its lower edge is: a billboard on its posts	Alt kenarının yüksekliği: direkleri üzerinde bir reklam panosu
+Drawing	Çizim
+Lies	Konum
+standing up, as a sign	dik, tabela gibi
+flat on the ground	zeminde yatay
+Standing up faces south; on the ground its top looks north	Dik durunca güneye bakar; zeminde üstü kuzeye bakar
+The drawing's width in metres: its height follows	Çizimin metre cinsinden genişliği: yüksekliği onu izler
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Bu kalınlıkta ekstrüde edilir, delikler korunur, her şeklin çevresinde duvarlarla; 0: düz
+the outlines too	dış çizgiler de
+The drawing's lines (strokes) as well as its filled shapes	Dolgulu şekillerin yanı sıra çizimin çizgileri (konturları)
+Its back shows the drawing too (mirrored); off: seen from the front only	Arkası da çizimi gösterir (aynalanmış); kapalı: yalnızca önden görünür
+Reading the model	Model okunuyor
+Texture not found:	Doku bulunamadı:
+Reading the textures	Dokular okunuyor
+The texture cannot be read:	Doku okunamıyor:
+The file has no meshes	Dosyada ağ yok
+Its animation and skinning are left out: it comes in as it stands	Animasyon ve skinning atlanır: durduğu haliyle içe aktarılır
+Materials file not found:	Malzeme dosyası bulunamadı:
+This is not a PLY file	Bu bir PLY dosyası değil
+The PLY file has no faces (a point cloud cannot be imported)	PLY dosyasında yüz yok (nokta bulutu içe aktarılamaz)
+The STL file has no triangles	STL dosyasında üçgen yok
+Its text is left out: turn it into paths (outlines) in the drawing program	Metin atlanır: çizim programında onu yollara (dış hatlara) dönüştürün
+Pictures inside the drawing are left out	Çizimin içindeki resimler atlanır
+The drawing has no filled shapes or lines	Çizimde dolgulu şekil ya da çizgi yok
+openMapper cannot import this kind of file	openMapper bu tür dosyayı içe aktaramaz
+Writing the textures	Dokular yazılıyor
+Writing the meshes	Ağlar yazılıyor
+Imported:	İçe aktarıldı:
+front	ön

@@ -3541,3 +3541,147 @@ Branch created; now on	Gren skapad; nu på
 Branch created:	Gren skapad:
 New branch from here	Ny gren härifrån
 A new branch that starts from this version	En ny gren som börjar vid den här versionen
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper kan inte importera den här sortens fil (använd en mapp, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg eller en bild)
+A large mesh slows the game down	En stor mesh gör spelet långsammare
+Importing	Importerar
+Import:	Import:
+The import stopped unexpectedly	Importen avbröts oväntat
+The file could not be read	Filen kunde inte läsas
+ m	 m
+Next file	Nästa fil
+Go on with the next file	Fortsätt med nästa fil
+Close the import	Stäng importen
+Reading the file	Läser filen
+Stop and close the import	Avbryt och stäng importen
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	Dra för att vrida, scrolla för att komma närmare, dubbelklicka för att se framifrån igen. Ytor som ses bakifrån ritas inte, precis som i spelet.
+m	m
+Width (east), depth (north) and height of the object as it will come out	Bredd (öster), djup (norr) och höjd för objektet som det blir
+Triangles:	Trianglar:
+meshes:	meshar:
+materials:	material:
+Very large: is the file in centimetres or millimetres? Choose its unit.	Mycket stort: är filen i centimeter eller millimeter? Välj dess enhet.
+Very small: is the file in metres while the unit says less? Choose its unit.	Mycket litet: är filen i meter medan enheten säger mindre? Välj dess enhet.
+Import	Importera
+Write the object into the content folder and pick it to place on the map	Skriv objektet till innehållsmappen och välj det för att placera det på kartan
+Close without importing	Stäng utan att importera
+Skip	Hoppa över
+Leave this file out and go on with the next	Hoppa över den här filen och fortsätt med nästa
+the same way for the other files	på samma sätt för de andra filerna
+Import the files still to come at once, each with the options last used for its kind of file	Importera de återstående filerna direkt, var och en med de alternativ som senast användes för dess filtyp
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	Objektets namn: dess mapp och filer namnges efter det (latinska bokstäver, som OMSI 2 kräver)
+Where in the content folder's Sceneryobjects the object goes	Var i innehållsmappens Sceneryobjects objektet hamnar
+Back to openMapper\\Imported	Tillbaka till openMapper\\Imported
+Collision	Kollision
+buses and cars hit it	bussar och bilar krockar med det
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	Dess meshar är också dess kollisionsmesh, och det står fast: för väggar, kiosker, avspärrningar. Av för sådant som fordon kör igenom eller över (högt placerade skyltar, dekaler).
+Format	Format
+as they are (PNG if OMSI 2 cannot read them)	som de är (PNG om OMSI 2 inte kan läsa dem)
+DDS, compressed	DDS, komprimerad
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	Kopieras som de är där OMSI 2 läser deras format (.dds .bmp .tga .jpg .png), övriga skrivs som PNG; eller alla som PNG, eller som komprimerad DDS med mipmaps (minst, laddas snabbast i OMSI 2)
+Power of two	Tvåpotens
+keep the size	behåll storleken
+nearest	närmaste
+up	uppåt
+down	nedåt
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	Sidor på 256, 512, 1024 ... texlar: det som OMSI 2 visar skarpast och som alla grafikkort klarar
+Largest side	Största sida
+Larger textures are brought down to this size	Större texturer skalas ned till den här storleken
+Size and axes	Storlek och axlar
+Unit	Enhet
+as the file says	som filen anger
+metres (the file does not say)	meter (filen anger inte)
+metres	meter
+centimetres	centimeter
+millimetres	millimeter
+inches	tum
+feet	fot
+What one unit of the file is: the size under the preview shows what comes out	Vad en enhet i filen är: den visade storleken visar vad som blir resultatet
+Made this many times larger after the unit	Görs så många gånger större efter enheten
+Scale 1	Skala 1
+Up	Upp
+as the file says (Y)	som filen anger (Y)
+as the file says (Z)	som filen anger (Z)
+Y up (glTF, Maya, most tools)	Y upp (glTF, Maya, de flesta verktyg)
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z upp (Blender, 3ds Max, SketchUp, CAD)
+Which of the file's axes points up: a model lying on its back stands up with the other	Vilken av filens axlar som pekar uppåt: en modell som ligger på rygg ställer sig upp med den andra
+Front	Framsida
+the usual one	den vanliga
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	Axeln som modellens framsida tittar längs i filen: den vrids så att den tittar söderut, som ett ovridet placerat objekt (pilen i förhandsvisningen)
+Origin	Origo
+bottom centre: stands on the ground	nederkant mitt: står på marken
+centre	mitt
+as in the file	som i filen
+Where the object's origin is: the point that is placed where you click and that it turns about	Var objektets origo ligger: punkten som placeras där du klickar och som det vrids kring
+Node transforms	Nodtransformationer
+apply	tillämpa
+Each piece where the file puts it; off: every piece at the origin as it was modelled	Varje del där filen placerar den; av: varje del i origo som den modellerades
+Geometry	Geometri
+Meshes	Meshar
+one for each piece	en för varje del
+all in one	allt i en
+one for each material	en för varje material
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	Hur filens delar blir objektets meshar: separata kan döljas, redigeras och animeras var för sig; en enda mesh ritas snabbast
+Normals	Normaler
+from the file	från filen
+recompute smooth	beräkna om mjuka
+recompute flat	beräkna om platta
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	Från filen: mjukt där dess normaler är det, ytor vända så att de stämmer med dem. Omberäknade: från ytornas varvriktning, mjukt upp till 60° eller allt platt.
+turn inside out	vänd ut och in
+Every face turned round: for a model that shows its inside	Varje yta vänd: för en modell som visar sin insida
+Every face drawn from both sides (OMSI draws a face only from its front)	Varje yta ritas från båda sidor (OMSI ritar en yta bara från dess framsida)
+UV set	UV-uppsättning
+the one each texture uses	den som varje textur använder
+The file has several texture layouts; OMSI uses one	Filen har flera texturlayouter; OMSI använder en
+Vertex colours	Vertexfärger
+as a colour texture	som färgtextur
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI visar inte vertexfärger: ytor utan textur får sin färg från en liten textur gjord av de använda färgerna
+in the file	i filen
+no texture	ingen textur
+transparency: auto	transparens: auto
+cut out (leaves, fences)	utskuren (löv, staket)
+see-through (glass)	genomskinlig (glas)
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	Hur spelet hanterar materialets transparens ([matl_alpha]): auto tar det som filen eller texturens alfa anger
+auto (from the picture)	auto (från bilden)
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	Hur spelet hanterar bildens alfa: utskuren ritar en texel eller inte (skarpa kanter, inga sorteringsproblem), genomskinlig blandar den
+Made into	Görs till
+a sign standing upright	en upprätt skylt
+a decal on the ground	en dekal på marken
+a standee cut to its outline	en figur utskuren efter konturen
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	En skylt eller reklamtavla står upprätt; en dekal ligger på marken (vägmarkeringar, ett brunnslock); en figur skärs ut efter bildens genomskinliga kontur och har en tjocklek
+Its width in metres	Bredd i meter
+Its height in metres (its depth for a decal)	Höjd i meter (djup för en dekal)
+keep the picture's proportions	behåll bildens proportioner
+The height follows the width as the picture is:	Höjden följer bredden som i bilden:
+How thick the standee is	Hur tjock figuren är
+Sides	Sidor
+seen from both sides	syns från båda sidor
+Its back shows the picture too (mirrored); off: seen from the front only	Baksidan visar också bilden (spegelvänd); av: syns bara framifrån
+How high its lower edge is: a billboard on its posts	Hur högt nederkanten sitter: en reklamtavla på stolpar
+Drawing	Teckning
+Lies	Läge
+standing up, as a sign	stående, som en skylt
+flat on the ground	platt på marken
+Standing up faces south; on the ground its top looks north	Stående tittar den söderut; på marken pekar dess överkant norrut
+The drawing's width in metres: its height follows	Teckningens bredd i meter: höjden följer
+Extruded this thick, holes kept, with walls round each shape; 0: flat	Extruderas så här tjockt, hål behålls, med väggar runt varje form; 0: platt
+the outlines too	konturerna också
+The drawing's lines (strokes) as well as its filled shapes	Teckningens linjer (konturer) såväl som dess fyllda former
+Its back shows the drawing too (mirrored); off: seen from the front only	Baksidan visar också teckningen (spegelvänd); av: syns bara framifrån
+Reading the model	Läser modellen
+Texture not found:	Textur hittades inte:
+Reading the textures	Läser texturerna
+The texture cannot be read:	Texturen kan inte läsas:
+The file has no meshes	Filen har inga meshar
+Its animation and skinning are left out: it comes in as it stands	Dess animation och skinning utelämnas: den importeras som den står
+Materials file not found:	Materialfil hittades inte:
+This is not a PLY file	Detta är inte en PLY-fil
+The PLY file has no faces (a point cloud cannot be imported)	PLY-filen har inga ytor (ett punktmoln kan inte importeras)
+The STL file has no triangles	STL-filen har inga trianglar
+Its text is left out: turn it into paths (outlines) in the drawing program	Dess text utelämnas: gör om den till banor (konturer) i ritprogrammet
+Pictures inside the drawing are left out	Bilder inuti teckningen utelämnas
+The drawing has no filled shapes or lines	Teckningen har inga fyllda former eller linjer
+openMapper cannot import this kind of file	openMapper kan inte importera den här sortens fil
+Writing the textures	Skriver texturerna
+Writing the meshes	Skriver mesharna
+Imported:	Importerat:
+front	framsida

@@ -3537,3 +3537,147 @@ Branch created; now on	分支已建立；現在位於
 Branch created:	分支已建立：
 New branch from here	從這裡新增分支
 A new branch that starts from this version	從此版本開始的新分支
+openMapper cannot import this kind of file (use a folder, .zip, .obj, .gltf, .glb, .fbx, .stl, .ply, .x, .o3d, .svg or a picture)	openMapper 無法匯入此類檔案（請使用資料夾、.zip、.obj、.gltf、.glb、.fbx、.stl、.ply、.x、.o3d、.svg 或圖片）
+A large mesh slows the game down	大型網格會拖慢遊戲
+Importing	正在匯入
+Import:	匯入：
+The import stopped unexpectedly	匯入意外中止
+The file could not be read	無法讀取檔案
+ m	 m
+Next file	下一個檔案
+Go on with the next file	繼續下一個檔案
+Close the import	關閉匯入
+Reading the file	正在讀取檔案
+Stop and close the import	停止並關閉匯入
+Drag to turn it, scroll to come closer, double-click to look again from the front. Faces seen from behind are not drawn, as in the game.	拖曳可旋轉，捲動可拉近，按兩下回到正面視角。與遊戲中相同，從背面看到的面不會繪製。
+m	m
+Width (east), depth (north) and height of the object as it will come out	匯入後物件的寬度（東）、深度（北）與高度
+Triangles:	三角形：
+meshes:	網格：
+materials:	材質：
+Very large: is the file in centimetres or millimetres? Choose its unit.	非常大：檔案是否以公分或公釐為單位？請選擇其單位。
+Very small: is the file in metres while the unit says less? Choose its unit.	非常小：檔案是否以公尺為單位，而單位設得較小？請選擇其單位。
+Import	匯入
+Write the object into the content folder and pick it to place on the map	將物件寫入內容資料夾，並選取它以放置到地圖上
+Close without importing	不匯入直接關閉
+Skip	略過
+Leave this file out and go on with the next	略過此檔案並繼續下一個
+the same way for the other files	其餘檔案也以相同方式處理
+Import the files still to come at once, each with the options last used for its kind of file	一次匯入其餘檔案，每個檔案沿用該類型上次使用的選項
+The object's name: its folder and files are named after it (Latin letters, as OMSI 2 needs)	物件名稱：其資料夾和檔案以此命名（依 OMSI 2 要求使用拉丁字母）
+Where in the content folder's Sceneryobjects the object goes	物件放在內容資料夾 Sceneryobjects 中的位置
+Back to openMapper\\Imported	還原為 openMapper\\Imported
+Collision	碰撞
+buses and cars hit it	巴士和汽車會撞上
+Its meshes are its collision mesh too, and it stands fixed: for walls, kiosks, barriers. Off for what vehicles pass through or over (signs high up, decals).	其網格同時作為碰撞網格，且物件固定不動：適用於牆、書報攤、護欄。車輛會穿過或駛過的物件（高處的標誌、貼花）請關閉。
+Format	格式
+as they are (PNG if OMSI 2 cannot read them)	維持原樣（OMSI 2 無法讀取時轉為 PNG）
+DDS, compressed	DDS（壓縮）
+Copied as they are where OMSI 2 reads their format (.dds .bmp .tga .jpg .png), the others written as PNG; or all as PNG, or as compressed DDS with mipmaps (smallest, loads fastest in OMSI 2)	OMSI 2 能讀取的格式（.dds .bmp .tga .jpg .png）按原樣複製，其餘寫成 PNG；或全部寫成 PNG，或寫成含 mipmap 的壓縮 DDS（檔案最小，在 OMSI 2 中載入最快）
+Power of two	2 的次方
+keep the size	保持尺寸
+nearest	最接近
+up	向上取整
+down	向下取整
+Sides of 256, 512, 1024 ... texels: what OMSI 2 shows sharpest and every graphics card takes	邊長為 256、512、1024 ... 紋素：OMSI 2 顯示最清晰，所有顯示卡都支援
+Largest side	最大邊長
+Larger textures are brought down to this size	較大的貼圖會縮小到此尺寸
+Size and axes	尺寸與軸向
+Unit	單位
+as the file says	依檔案設定
+metres (the file does not say)	公尺（檔案未指定）
+metres	公尺
+centimetres	公分
+millimetres	公釐
+inches	英吋
+feet	英呎
+What one unit of the file is: the size under the preview shows what comes out	檔案的一個單位代表多少：顯示的尺寸即為匯入結果
+Made this many times larger after the unit	單位換算後放大的倍數
+Scale 1	縮放 1
+Up	上方
+as the file says (Y)	依檔案設定（Y）
+as the file says (Z)	依檔案設定（Z）
+Y up (glTF, Maya, most tools)	Y 朝上（glTF、Maya 及大多數工具）
+Z up (Blender, 3ds Max, SketchUp, CAD)	Z 朝上（Blender、3ds Max、SketchUp、CAD）
+Which of the file's axes points up: a model lying on its back stands up with the other	檔案的哪個軸朝上：若模型仰躺，改選另一個即可立起
+Front	正面
+the usual one	一般
+The axis the model's front looks along in the file: it is turned to look south, as an object placed unturned does (the arrow in the preview)	檔案中模型正面朝向的軸：模型會轉為面朝南，與未旋轉放置的物件一致（預覽中的箭頭）
+Origin	原點
+bottom centre: stands on the ground	底部中心：立於地面
+centre	中心
+as in the file	與檔案相同
+Where the object's origin is: the point that is placed where you click and that it turns about	物件原點的位置：放置時對準點擊處，也是旋轉的中心
+Node transforms	節點變換
+apply	套用
+Each piece where the file puts it; off: every piece at the origin as it was modelled	每個部件放在檔案指定的位置；關閉：所有部件依建模時的樣子位於原點
+Geometry	幾何
+Meshes	網格
+one for each piece	每個部件一個
+all in one	全部合併
+one for each material	每種材質一個
+How the file's pieces become the object's meshes: separate ones can be hidden, edited and animated on their own; one mesh draws fastest	檔案的部件如何變成物件的網格：分開的網格可個別隱藏、編輯和製作動畫；單一網格繪製最快
+Normals	法線
+from the file	來自檔案
+recompute smooth	重新計算（平滑）
+recompute flat	重新計算（平面）
+From the file: smooth where its normals are, faces turned to agree with them. Recomputed: from the faces as they wind, smooth up to 60° or all flat.	來自檔案：檔案法線平滑處即平滑，面的朝向依法線調整。重新計算：依面的繞序計算，60° 以內平滑或全部平面。
+turn inside out	內外翻轉
+Every face turned round: for a model that shows its inside	翻轉每個面：用於顯示出內側的模型
+Every face drawn from both sides (OMSI draws a face only from its front)	每個面都從兩側繪製（OMSI 只從正面繪製面）
+UV set	UV 集
+the one each texture uses	各貼圖所用的
+The file has several texture layouts; OMSI uses one	檔案有多套貼圖展開；OMSI 只使用一套
+Vertex colours	頂點顏色
+as a colour texture	作為顏色貼圖
+OMSI does not show vertex colours: untextured faces get their colour from a small texture made of the colours used	OMSI 不顯示頂點顏色：無貼圖的面從以所用顏色產生的小貼圖中取色
+in the file	檔案中
+no texture	無貼圖
+transparency: auto	透明度：自動
+cut out (leaves, fences)	鏤空（樹葉、圍欄）
+see-through (glass)	半透明（玻璃）
+How the game treats the material's transparency ([matl_alpha]): auto takes what the file or the texture's alpha says	遊戲如何處理材質的透明度（[matl_alpha]）：自動會採用檔案或貼圖 Alpha 的設定
+auto (from the picture)	自動（依圖片）
+How the game treats the picture's alpha: cut out draws a texel or not (sharp edges, no sorting trouble), see-through blends it	遊戲如何處理圖片的 Alpha：鏤空只決定紋素畫或不畫（邊緣清晰，無排序問題），半透明則進行混合
+Made into	製作為
+a sign standing upright	直立標牌
+a decal on the ground	地面貼花
+a standee cut to its outline	依輪廓裁切的立牌
+A sign or billboard stands up; a decal lies on the ground (markings, a manhole); a standee is cut to the picture's see-through outline and has a thickness	標牌或廣告看板直立；貼花平鋪於地面（標線、人孔蓋）；立牌依圖片的透明輪廓裁切並具有厚度
+Its width in metres	寬度（公尺）
+Its height in metres (its depth for a decal)	高度（公尺；貼花為深度）
+keep the picture's proportions	保持圖片比例
+The height follows the width as the picture is:	高度依圖片比例隨寬度變化：
+How thick the standee is	立牌的厚度
+Sides	顯示面
+seen from both sides	雙面可見
+Its back shows the picture too (mirrored); off: seen from the front only	背面也顯示圖片（鏡像）；關閉：僅正面可見
+How high its lower edge is: a billboard on its posts	下緣的高度：如立在支柱上的廣告看板
+Drawing	圖形
+Lies	擺放
+standing up, as a sign	像標牌一樣直立
+flat on the ground	平鋪於地面
+Standing up faces south; on the ground its top looks north	直立時面朝南；平鋪於地面時圖形頂部朝北
+The drawing's width in metres: its height follows	圖形寬度（公尺）：高度隨之變化
+Extruded this thick, holes kept, with walls round each shape; 0: flat	依此厚度擠出，保留孔洞，每個形狀周圍產生側壁；0：平面
+the outlines too	包括描邊
+The drawing's lines (strokes) as well as its filled shapes	除填色形狀外，也包括圖形的線條（描邊）
+Its back shows the drawing too (mirrored); off: seen from the front only	背面也顯示圖形（鏡像）；關閉：僅正面可見
+Reading the model	正在讀取模型
+Texture not found:	找不到貼圖：
+Reading the textures	正在讀取貼圖
+The texture cannot be read:	無法讀取貼圖：
+The file has no meshes	檔案中沒有網格
+Its animation and skinning are left out: it comes in as it stands	動畫和蒙皮將被略過：依原有姿態匯入
+Materials file not found:	找不到材質檔案：
+This is not a PLY file	這不是 PLY 檔案
+The PLY file has no faces (a point cloud cannot be imported)	PLY 檔案中沒有面（無法匯入點雲）
+The STL file has no triangles	STL 檔案中沒有三角形
+Its text is left out: turn it into paths (outlines) in the drawing program	文字將被略過：請在繪圖軟體中將其轉為路徑（外框）
+Pictures inside the drawing are left out	圖形中的圖片將被略過
+The drawing has no filled shapes or lines	圖形中沒有填色形狀或線條
+openMapper cannot import this kind of file	openMapper 無法匯入此類檔案
+Writing the textures	正在寫入貼圖
+Writing the meshes	正在寫入網格
+Imported:	已匯入：
+front	正面
