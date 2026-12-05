@@ -4435,3 +4435,20 @@ stop line at	vạch dừng tại
 moved by	dời
 Show the whole junction (F)	Hiện cả nút giao (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Kéo (hoặc kéo chuột phải): xoay góc nhìn, kéo chuột giữa: dịch chuyển, con lăn: thu phóng
+Export UV layout	Xuất bố cục UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Đã ghi bố cục UV; một phần hình nằm ngoài ảnh ("Khớp một lần" sẽ đặt nó lên ảnh đúng một lần)
+UV layout written	Đã ghi bố cục UV
+Export UV grid	Xuất lưới UV
+UV grid written	Đã ghi lưới UV
+UV grid	Lưới UV
+No texture: the UV grid, whose named cells show how a texture would lie	Không có texture: lưới UV, các ô có tên cho thấy texture sẽ nằm thế nào
+Grid size	Kích thước lưới
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Ảnh lưới UV, số pixel mỗi cạnh: ô A1 đến H8, từ 2048 là A1 đến P16
+UV layout	Bố cục UV
+The size of the pictures exported, pixels a side	Kích thước ảnh xuất ra, số pixel mỗi cạnh
+Over the grid	Trên lưới
+The layout drawn over the UV grid, else on a clear ground	Vẽ bố cục lên trên lưới UV, nếu không thì trên nền trong suốt
+Export UV layout…	Xuất bố cục UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Các tam giác của hình được vẽ ở chỗ chúng nằm trên texture, dạng PNG hoặc SVG: vẽ texture lên trên trong trình sửa ảnh bất kỳ rồi chọn lại bằng "Chọn…" (bấm "Khớp một lần" trước để hình phủ ảnh đúng một lần)
+Export UV grid…	Xuất lưới UV…
+The UV grid itself as a PNG picture	Chính lưới UV dưới dạng ảnh PNG

@@ -4435,3 +4435,20 @@ stop line at	megállóvonal itt:
 moved by	eltolva ennyivel:
 Show the whole junction (F)	Az egész csomópont mutatása (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Húzás (vagy jobb gombbal): a nézet forgatása, középső gombbal: eltolás, görgő: nagyítás
+Export UV layout	UV-elrendezés exportálása
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV-elrendezés kiírva; az alakzat egy része a képen kívül esik (az „Illesztés egyszer” egyszer ráfekteti)
+UV layout written	UV-elrendezés kiírva
+Export UV grid	UV-rács exportálása
+UV grid written	UV-rács kiírva
+UV grid	UV-rács
+No texture: the UV grid, whose named cells show how a texture would lie	Textúra nélkül: az UV-rács, amelynek feliratozott cellái mutatják, hogyan feküdne a textúra
+Grid size	Rácsméret
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Az UV-rács képe, pixel oldalanként: cellák A1-től H8-ig, 2048-tól A1-től P16-ig
+UV layout	UV-elrendezés
+The size of the pictures exported, pixels a side	Az exportált képek mérete, pixel oldalanként
+Over the grid	A rács fölött
+The layout drawn over the UV grid, else on a clear ground	Az elrendezés az UV-rácsra rajzolva, különben átlátszó háttérre
+Export UV layout…	UV-elrendezés exportálása…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Az alakzat háromszögei oda rajzolva, ahol a textúrán fekszenek, PNG vagy SVG formátumban: fess rá textúrát bármelyik képszerkesztőben, és rendeld vissza a „Választás…” gombbal (előbb az „Illesztés egyszer”, hogy az alakzat pontosan egyszer fedje le a képet)
+Export UV grid…	UV-rács exportálása…
+The UV grid itself as a PNG picture	Maga az UV-rács PNG-képként

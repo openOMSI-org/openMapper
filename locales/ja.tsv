@@ -4435,3 +4435,20 @@ stop line at	停止線位置
 moved by	移動量
 Show the whole junction (F)	交差点全体を表示 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	ドラッグ（または右ドラッグ）：視点を回転、中ボタンドラッグ：移動、ホイール：ズーム
+Export UV layout	UV配置をエクスポート
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV配置を書き出しました。シェイプの一部が画像の外にあります（「1回分に合わせる」で画像上にちょうど1回分で収まります）
+UV layout written	UV配置を書き出しました
+Export UV grid	UVグリッドをエクスポート
+UV grid written	UVグリッドを書き出しました
+UV grid	UVグリッド
+No texture: the UV grid, whose named cells show how a texture would lie	テクスチャなし：UVグリッドの名前付きセルで、テクスチャがどう貼られるかを示します
+Grid size	グリッドサイズ
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UVグリッド画像の一辺のピクセル数：セルはA1〜H8、2048以上ではA1〜P16
+UV layout	UV配置
+The size of the pictures exported, pixels a side	エクスポートする画像の一辺のピクセル数
+Over the grid	グリッドの上に
+The layout drawn over the UV grid, else on a clear ground	配置をUVグリッドの上に描画します。オフなら透明な背景に描画します
+Export UV layout…	UV配置をエクスポート…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	シェイプの三角形を、テクスチャ上の位置にPNGまたはSVGで描きます。任意の画像エディタでその上にテクスチャを描き、「選択…」で選び直してください（先に「1回分に合わせる」を使うと、シェイプが画像をちょうど1回分で覆います）
+Export UV grid…	UVグリッドをエクスポート…
+The UV grid itself as a PNG picture	UVグリッドそのものをPNG画像で

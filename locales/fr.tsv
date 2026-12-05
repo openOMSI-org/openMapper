@@ -4433,3 +4433,20 @@ stop line at	ligne d'arrêt à
 moved by	décalé de
 Show the whole junction (F)	Afficher tout le carrefour (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Glisser (ou clic droit) : tourner la vue, clic milieu : déplacer, molette : zoom
+Export UV layout	Exporter la disposition UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Disposition UV écrite ; une partie de la forme est hors de l'image (« Ajuster une fois » l'y pose une fois)
+UV layout written	Disposition UV écrite
+Export UV grid	Exporter la grille UV
+UV grid written	Grille UV écrite
+UV grid	Grille UV
+No texture: the UV grid, whose named cells show how a texture would lie	Sans texture : la grille UV, dont les cases nommées montrent comment une texture se poserait
+Grid size	Taille de la grille
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	L'image de la grille UV, en pixels de côté : cases A1 à H8, A1 à P16 à partir de 2048
+UV layout	Disposition UV
+The size of the pictures exported, pixels a side	La taille des images exportées, en pixels de côté
+Over the grid	Sur la grille
+The layout drawn over the UV grid, else on a clear ground	La disposition dessinée sur la grille UV, sinon sur fond transparent
+Export UV layout…	Exporter la disposition UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Les triangles de la forme dessinés là où ils se trouvent sur la texture, en PNG ou SVG : peignez une texture par-dessus dans n'importe quel éditeur d'images et réattribuez-la avec « Choisir… » (« Ajuster une fois » d'abord, pour que la forme couvre l'image exactement une fois)
+Export UV grid…	Exporter la grille UV…
+The UV grid itself as a PNG picture	La grille UV elle-même en image PNG

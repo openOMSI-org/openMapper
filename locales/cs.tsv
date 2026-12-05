@@ -4435,3 +4435,20 @@ stop line at	zastavovací čára na
 moved by	posunuto o
 Show the whole junction (F)	Zobrazit celou křižovatku (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Tažení (nebo pravým): otáčení pohledu, prostředním: posun, kolečko: přiblížení
+Export UV layout	Exportovat rozložení UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Rozložení UV zapsáno; část tvaru leží mimo obrázek („Přizpůsobit jednou“ ho na něj jednou položí)
+UV layout written	Rozložení UV zapsáno
+Export UV grid	Exportovat mřížku UV
+UV grid written	Mřížka UV zapsána
+UV grid	Mřížka UV
+No texture: the UV grid, whose named cells show how a texture would lie	Bez textury: mřížka UV, jejíž pojmenovaná pole ukazují, jak by textura ležela
+Grid size	Velikost mřížky
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Obrázek mřížky UV, v pixelech na stranu: pole A1 až H8, od 2048 A1 až P16
+UV layout	Rozložení UV
+The size of the pictures exported, pixels a side	Velikost exportovaných obrázků, v pixelech na stranu
+Over the grid	Přes mřížku
+The layout drawn over the UV grid, else on a clear ground	Rozložení nakreslené přes mřížku UV, jinak na průhledném pozadí
+Export UV layout…	Exportovat rozložení UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Trojúhelníky tvaru nakreslené tam, kde leží na textuře, jako PNG nebo SVG: namalujte přes ně texturu v libovolném editoru obrázků a přiřaďte ji zpět tlačítkem „Vybrat…“ (nejdřív „Přizpůsobit jednou“, aby tvar pokryl obrázek právě jednou)
+Export UV grid…	Exportovat mřížku UV…
+The UV grid itself as a PNG picture	Samotná mřížka UV jako obrázek PNG

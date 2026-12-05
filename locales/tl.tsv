@@ -4435,3 +4435,20 @@ stop line at	stop line sa
 moved by	inilipat ng
 Show the whole junction (F)	Ipakita ang buong junction (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Mag-drag (o right drag): ikot ng view, middle drag: pan, wheel: zoom
+Export UV layout	I-export ang UV layout
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Naisulat ang UV layout; nasa labas ng larawan ang bahagi ng hugis (ilalatag ito ng "Iayon nang isang beses" sa larawan nang isang beses)
+UV layout written	Naisulat ang UV layout
+Export UV grid	I-export ang UV grid
+UV grid written	Naisulat ang UV grid
+UV grid	UV grid
+No texture: the UV grid, whose named cells show how a texture would lie	Walang texture: ang UV grid, na ipinapakita ng mga may-pangalang cell nito kung paano lalapat ang isang texture
+Grid size	Laki ng grid
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Ang larawan ng UV grid, pixel bawat gilid: mga cell A1 hanggang H8, A1 hanggang P16 mula 2048
+UV layout	UV layout
+The size of the pictures exported, pixels a side	Ang laki ng mga ine-export na larawan, pixel bawat gilid
+Over the grid	Sa ibabaw ng grid
+The layout drawn over the UV grid, else on a clear ground	Iginuguhit ang layout sa ibabaw ng UV grid, kung hindi ay sa transparent na background
+Export UV layout…	I-export ang UV layout…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Ang mga triangle ng hugis, iginuhit kung saan sila nakalatag sa texture, bilang PNG o SVG: magpinta ng texture sa ibabaw nito sa anumang image editor at piliin itong muli gamit ang "Pumili…" (unahin ang "Iayon nang isang beses" para matakpan ng hugis ang larawan nang isang beses)
+Export UV grid…	I-export ang UV grid…
+The UV grid itself as a PNG picture	Ang UV grid mismo bilang PNG na larawan

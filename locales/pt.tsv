@@ -4435,3 +4435,20 @@ stop line at	linha de retenção em
 moved by	deslocado
 Show the whole junction (F)	Mostrar todo o cruzamento (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrastar (ou botão direito): girar a vista, botão do meio: deslocar, roda: zoom
+Export UV layout	Exportar layout UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Layout UV gravado; parte da forma fica fora da imagem ("Ajustar uma vez" a coloca sobre ela uma vez)
+UV layout written	Layout UV gravado
+Export UV grid	Exportar grade UV
+UV grid written	Grade UV gravada
+UV grid	Grade UV
+No texture: the UV grid, whose named cells show how a texture would lie	Sem textura: a grade UV, cujas células nomeadas mostram como uma textura ficaria
+Grid size	Tamanho da grade
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	A imagem da grade UV, em pixels por lado: células de A1 a H8, de A1 a P16 a partir de 2048
+UV layout	Layout UV
+The size of the pictures exported, pixels a side	O tamanho das imagens exportadas, em pixels por lado
+Over the grid	Sobre a grade
+The layout drawn over the UV grid, else on a clear ground	O layout desenhado sobre a grade UV; senão, sobre fundo transparente
+Export UV layout…	Exportar layout UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Os triângulos da forma desenhados onde ficam na textura, em PNG ou SVG: pinte uma textura sobre eles em qualquer editor de imagens e escolha-a de volta com "Escolher…" (antes, "Ajustar uma vez" faz a forma cobrir a imagem uma vez)
+Export UV grid…	Exportar grade UV…
+The UV grid itself as a PNG picture	A própria grade UV como imagem PNG

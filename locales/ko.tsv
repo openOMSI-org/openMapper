@@ -4435,3 +4435,20 @@ stop line at	정지선 위치
 moved by	이동량
 Show the whole junction (F)	교차로 전체 보기 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	드래그(또는 오른쪽 드래그): 시점 회전, 가운데 버튼 드래그: 이동, 휠: 확대/축소
+Export UV layout	UV 레이아웃 내보내기
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV 레이아웃을 저장했습니다. 셰이프 일부가 그림 밖에 있습니다("한 번에 맞추기"로 그림 위에 한 번 맞춰 놓을 수 있습니다)
+UV layout written	UV 레이아웃을 저장했습니다
+Export UV grid	UV 격자 내보내기
+UV grid written	UV 격자를 저장했습니다
+UV grid	UV 격자
+No texture: the UV grid, whose named cells show how a texture would lie	텍스처 없음: 이름 붙은 칸으로 텍스처가 어떻게 놓일지 보여 주는 UV 격자
+Grid size	격자 크기
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV 격자 그림의 한 변 픽셀 수: 칸은 A1~H8, 2048부터는 A1~P16
+UV layout	UV 레이아웃
+The size of the pictures exported, pixels a side	내보낼 그림의 한 변 픽셀 수
+Over the grid	격자 위에
+The layout drawn over the UV grid, else on a clear ground	레이아웃을 UV 격자 위에 그립니다. 끄면 투명한 바탕에 그립니다
+Export UV layout…	UV 레이아웃 내보내기…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	셰이프의 삼각형을 텍스처 위 위치 그대로 PNG 또는 SVG로 그립니다. 아무 이미지 편집기에서 그 위에 텍스처를 그리고 "선택…"으로 다시 지정하세요(먼저 "한 번에 맞추기"를 하면 셰이프가 그림을 정확히 한 번 덮습니다)
+Export UV grid…	UV 격자 내보내기…
+The UV grid itself as a PNG picture	UV 격자 자체를 PNG 그림으로

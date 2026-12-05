@@ -4435,3 +4435,20 @@ stop line at	garisan henti pada
 moved by	dialih sebanyak
 Show the whole junction (F)	Tunjuk seluruh simpang (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Seret (atau seret kanan): putar pandangan, seret tengah: anjak, roda: zum
+Export UV layout	Eksport susun atur UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Susun atur UV ditulis; sebahagian bentuk terletak di luar gambar ("Muat sekali" meletakkannya pada gambar sekali)
+UV layout written	Susun atur UV ditulis
+Export UV grid	Eksport grid UV
+UV grid written	Grid UV ditulis
+UV grid	Grid UV
+No texture: the UV grid, whose named cells show how a texture would lie	Tiada tekstur: grid UV, yang sel bernamanya menunjukkan bagaimana tekstur akan terletak
+Grid size	Saiz grid
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Gambar grid UV, piksel setiap sisi: sel A1 hingga H8, A1 hingga P16 mulai 2048
+UV layout	Susun atur UV
+The size of the pictures exported, pixels a side	Saiz gambar yang dieksport, piksel setiap sisi
+Over the grid	Di atas grid
+The layout drawn over the UV grid, else on a clear ground	Susun atur dilukis di atas grid UV, jika tidak pada latar lutsinar
+Export UV layout…	Eksport susun atur UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Segi tiga bentuk dilukis di tempat ia terletak pada tekstur, sebagai PNG atau SVG: cat tekstur di atasnya dalam mana-mana editor imej dan pilih semula dengan "Pilih…" (terlebih dahulu "Muat sekali" menjadikan bentuk meliputi gambar sekali)
+Export UV grid…	Eksport grid UV…
+The UV grid itself as a PNG picture	Grid UV itu sendiri sebagai gambar PNG

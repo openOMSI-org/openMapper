@@ -4431,3 +4431,20 @@ stop line at	停止线位置
 moved by	移动量
 Show the whole junction (F)	显示整个路口 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	拖动（或右键拖动）：旋转视角，中键拖动：平移，滚轮：缩放
+Export UV layout	导出 UV 布局
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV 布局已写入；形状有一部分在图片之外（“铺满一次”可将其恰好铺到图片上一次）
+UV layout written	UV 布局已写入
+Export UV grid	导出 UV 栅格
+UV grid written	UV 栅格已写入
+UV grid	UV 栅格
+No texture: the UV grid, whose named cells show how a texture would lie	无纹理：UV 栅格，以带名称的格子显示纹理的铺放方式
+Grid size	栅格大小
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV 栅格图片的边长像素：格子 A1 到 H8，2048 起为 A1 到 P16
+UV layout	UV 布局
+The size of the pictures exported, pixels a side	导出图片的边长像素
+Over the grid	叠加在栅格上
+The layout drawn over the UV grid, else on a clear ground	在 UV 栅格上绘制布局，否则绘制在透明背景上
+Export UV layout…	导出 UV 布局…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	将形状的三角形按其在纹理上的位置绘制为 PNG 或 SVG：在任意图像编辑器中在其上绘制纹理，再用“选择…”选回来（先点“铺满一次”，使形状恰好覆盖图片一次）
+Export UV grid…	导出 UV 栅格…
+The UV grid itself as a PNG picture	UV 栅格本身，PNG 图片

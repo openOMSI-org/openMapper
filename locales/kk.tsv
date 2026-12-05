@@ -4435,3 +4435,20 @@ stop line at	тоқтау сызығы орны
 moved by	жылжу
 Show the whole junction (F)	Бүкіл қиылысты көрсету (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Сүйреу (немесе оң жақпен): көріністі бұру, ортаңғы сүйреу: жылжыту, дөңгелек: масштаб
+Export UV layout	UV орналасуын экспорттау
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV орналасуы жазылды; пішіннің бір бөлігі суреттен тыс жатыр («Бір рет сыйғызу» оны суретке бір рет төсейді)
+UV layout written	UV орналасуы жазылды
+Export UV grid	UV торын экспорттау
+UV grid written	UV торы жазылды
+UV grid	UV торы
+No texture: the UV grid, whose named cells show how a texture would lie	Текстурасыз: UV торы, оның белгіленген ұяшықтары текстураның қалай жататынын көрсетеді
+Grid size	Тор өлшемі
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV торының суреті, бір жағындағы пиксель саны: A1-ден H8-ге дейінгі ұяшықтар, 2048-ден бастап A1-ден P16-ға дейін
+UV layout	UV орналасуы
+The size of the pictures exported, pixels a side	Экспортталатын суреттердің өлшемі, бір жағындағы пиксель саны
+Over the grid	Тордың үстінен
+The layout drawn over the UV grid, else on a clear ground	Орналасу UV торының үстіне салынады, әйтпесе мөлдір фонға
+Export UV layout…	UV орналасуын экспорттау…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Пішіннің үшбұрыштары текстурада жатқан жерлерінде, PNG немесе SVG түрінде: кез келген кескін редакторында олардың үстіне текстура салып, оны «Таңдау…» батырмасымен қайта тағайындаңыз (алдымен «Бір рет сыйғызу», сонда пішін суретті дәл бір рет жабады)
+Export UV grid…	UV торын экспорттау…
+The UV grid itself as a PNG picture	UV торының өзі PNG суреті ретінде

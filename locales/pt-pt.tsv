@@ -4435,3 +4435,20 @@ stop line at	linha de paragem em
 moved by	deslocado
 Show the whole junction (F)	Mostrar todo o cruzamento (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrastar (ou botão direito): girar a vista, botão do meio: deslocar, roda: zoom
+Export UV layout	Exportar layout UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Layout UV escrito; parte da forma fica fora da imagem («Ajustar uma vez» coloca-a sobre ela uma vez)
+UV layout written	Layout UV escrito
+Export UV grid	Exportar grelha UV
+UV grid written	Grelha UV escrita
+UV grid	Grelha UV
+No texture: the UV grid, whose named cells show how a texture would lie	Sem textura: a grelha UV, cujas células com nome mostram como uma textura ficaria
+Grid size	Tamanho da grelha
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	A imagem da grelha UV, em píxeis por lado: células de A1 a H8, de A1 a P16 a partir de 2048
+UV layout	Layout UV
+The size of the pictures exported, pixels a side	O tamanho das imagens exportadas, em píxeis por lado
+Over the grid	Sobre a grelha
+The layout drawn over the UV grid, else on a clear ground	O layout desenhado sobre a grelha UV; caso contrário, sobre fundo transparente
+Export UV layout…	Exportar layout UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Os triângulos da forma desenhados onde assentam na textura, em PNG ou SVG: pinte uma textura por cima num editor de imagem qualquer e volte a escolhê-la com «Escolher…» (antes, «Ajustar uma vez» faz a forma cobrir a imagem uma vez)
+Export UV grid…	Exportar grelha UV…
+The UV grid itself as a PNG picture	A própria grelha UV como imagem PNG

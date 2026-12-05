@@ -4435,3 +4435,20 @@ stop line at	línea de detención en
 moved by	desplazado
 Show the whole junction (F)	Mostrar todo el cruce (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrastrar (o con el botón derecho): girar la vista, botón central: desplazar, rueda: zoom
+Export UV layout	Exportar esquema UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Esquema UV escrito; parte de la forma queda fuera de la imagen («Ajustar una vez» la pone sobre ella una vez)
+UV layout written	Esquema UV escrito
+Export UV grid	Exportar cuadrícula UV
+UV grid written	Cuadrícula UV escrita
+UV grid	Cuadrícula UV
+No texture: the UV grid, whose named cells show how a texture would lie	Sin textura: la cuadrícula UV, cuyas celdas con nombre muestran cómo quedaría una textura
+Grid size	Tamaño de la cuadrícula
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	La imagen de la cuadrícula UV, en píxeles por lado: celdas de A1 a H8, de A1 a P16 desde 2048
+UV layout	Esquema UV
+The size of the pictures exported, pixels a side	El tamaño de las imágenes exportadas, en píxeles por lado
+Over the grid	Sobre la cuadrícula
+The layout drawn over the UV grid, else on a clear ground	El esquema dibujado sobre la cuadrícula UV; si no, sobre fondo transparente
+Export UV layout…	Exportar esquema UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Los triángulos de la forma dibujados donde quedan en la textura, en PNG o SVG: pinta una textura encima en cualquier editor de imágenes y vuelve a asignarla con «Elegir…» (antes, «Ajustar una vez» hace que la forma cubra la imagen exactamente una vez)
+Export UV grid…	Exportar cuadrícula UV…
+The UV grid itself as a PNG picture	La propia cuadrícula UV como imagen PNG

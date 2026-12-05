@@ -4436,3 +4436,20 @@ stop line at	stopstreep op
 moved by	verschoven met
 Show the whole junction (F)	Het hele kruispunt tonen (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Slepen (of rechts slepen): de weergave draaien, middelste knop slepen: verschuiven, wiel: zoomen
+Export UV layout	UV-layout exporteren
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV-layout geschreven; een deel van de vorm ligt buiten de afbeelding ("Eén keer inpassen" legt hem er één keer op)
+UV layout written	UV-layout geschreven
+Export UV grid	UV-raster exporteren
+UV grid written	UV-raster geschreven
+UV grid	UV-raster
+No texture: the UV grid, whose named cells show how a texture would lie	Geen textuur: het UV-raster, waarvan de benoemde vakken laten zien hoe een textuur zou liggen
+Grid size	Rastergrootte
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	De afbeelding van het UV-raster, pixels per zijde: vakken A1 tot H8, vanaf 2048 A1 tot P16
+UV layout	UV-layout
+The size of the pictures exported, pixels a side	De grootte van de geëxporteerde afbeeldingen, pixels per zijde
+Over the grid	Over het raster
+The layout drawn over the UV grid, else on a clear ground	De layout over het UV-raster getekend, anders op een transparante achtergrond
+Export UV layout…	UV-layout exporteren…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	De driehoeken van de vorm getekend waar ze op de textuur liggen, als PNG of SVG: schilder er in een willekeurig beeldbewerkingsprogramma een textuur overheen en wijs die weer toe met "Kiezen…" ("Eén keer inpassen" laat de vorm eerst de afbeelding precies één keer bedekken)
+Export UV grid…	UV-raster exporteren…
+The UV grid itself as a PNG picture	Het UV-raster zelf als PNG-afbeelding

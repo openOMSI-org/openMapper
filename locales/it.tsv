@@ -4435,3 +4435,20 @@ stop line at	linea di arresto a
 moved by	spostato di
 Show the whole junction (F)	Mostra tutto l'incrocio (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Trascina (o col tasto destro): ruota la vista, tasto centrale: sposta, rotella: zoom
+Export UV layout	Esporta layout UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Layout UV scritto; parte della forma è fuori dall'immagine ("Adatta una volta" ve la posa una volta)
+UV layout written	Layout UV scritto
+Export UV grid	Esporta griglia UV
+UV grid written	Griglia UV scritta
+UV grid	Griglia UV
+No texture: the UV grid, whose named cells show how a texture would lie	Nessuna texture: la griglia UV, le cui celle con nome mostrano come si poserebbe una texture
+Grid size	Dimensione griglia
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	L'immagine della griglia UV, in pixel per lato: celle da A1 a H8, da A1 a P16 da 2048
+UV layout	Layout UV
+The size of the pictures exported, pixels a side	La dimensione delle immagini esportate, in pixel per lato
+Over the grid	Sopra la griglia
+The layout drawn over the UV grid, else on a clear ground	Il layout disegnato sopra la griglia UV, altrimenti su fondo trasparente
+Export UV layout…	Esporta layout UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	I triangoli della forma disegnati dove si trovano sulla texture, in PNG o SVG: dipingi sopra una texture in qualsiasi editor di immagini e riassegnala con "Scegli…" (prima, "Adatta una volta" fa coprire alla forma l'immagine esattamente una volta)
+Export UV grid…	Esporta griglia UV…
+The UV grid itself as a PNG picture	La griglia UV stessa come immagine PNG

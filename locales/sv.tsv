@@ -4435,3 +4435,20 @@ stop line at	stopplinje vid
 moved by	flyttad med
 Show the whole junction (F)	Visa hela korsningen (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Dra (eller högerdra): vrid vyn, mittendrag: panorera, hjul: zooma
+Export UV layout	Exportera UV-layout
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV-layout skriven; en del av formen ligger utanför bilden (”Anpassa en gång” lägger den på bilden en gång)
+UV layout written	UV-layout skriven
+Export UV grid	Exportera UV-rutnät
+UV grid written	UV-rutnät skrivet
+UV grid	UV-rutnät
+No texture: the UV grid, whose named cells show how a texture would lie	Ingen textur: UV-rutnätet, vars namngivna rutor visar hur en textur skulle ligga
+Grid size	Rutnätsstorlek
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV-rutnätets bild, pixlar per sida: rutor A1 till H8, från 2048 A1 till P16
+UV layout	UV-layout
+The size of the pictures exported, pixels a side	Storleken på de exporterade bilderna, pixlar per sida
+Over the grid	Över rutnätet
+The layout drawn over the UV grid, else on a clear ground	Layouten ritad över UV-rutnätet, annars på genomskinlig bakgrund
+Export UV layout…	Exportera UV-layout…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Formens trianglar ritade där de ligger på texturen, som PNG eller SVG: måla en textur över den i valfritt bildprogram och välj tillbaka den med ”Välj…” (”Anpassa en gång” först får formen att täcka bilden exakt en gång)
+Export UV grid…	Exportera UV-rutnät…
+The UV grid itself as a PNG picture	Själva UV-rutnätet som PNG-bild

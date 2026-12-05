@@ -4435,3 +4435,20 @@ stop line at	स्टॉप लाइन यहाँ
 moved by	खिसका
 Show the whole junction (F)	पूरा जंक्शन दिखाएँ (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	खींचें (या दायाँ बटन खींचें): व्यू घुमाएँ, बीच का बटन खींचें: खिसकाएँ, व्हील: ज़ूम
+Export UV layout	UV लेआउट एक्सपोर्ट करें
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV लेआउट लिखा गया; आकृति का कुछ हिस्सा तस्वीर के बाहर है ("एक बार फ़िट करें" उसे तस्वीर पर एक बार बिछा देता है)
+UV layout written	UV लेआउट लिखा गया
+Export UV grid	UV ग्रिड एक्सपोर्ट करें
+UV grid written	UV ग्रिड लिखी गई
+UV grid	UV ग्रिड
+No texture: the UV grid, whose named cells show how a texture would lie	बिना टेक्सचर: UV ग्रिड, जिसके नाम वाले खाने दिखाते हैं कि टेक्सचर कैसे बिछेगा
+Grid size	ग्रिड का आकार
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	UV ग्रिड की तस्वीर, हर तरफ़ पिक्सेल: खाने A1 से H8 तक, 2048 से A1 से P16 तक
+UV layout	UV लेआउट
+The size of the pictures exported, pixels a side	एक्सपोर्ट की गई तस्वीरों का आकार, हर तरफ़ पिक्सेल
+Over the grid	ग्रिड के ऊपर
+The layout drawn over the UV grid, else on a clear ground	लेआउट UV ग्रिड के ऊपर बनता है, नहीं तो पारदर्शी पृष्ठभूमि पर
+Export UV layout…	UV लेआउट एक्सपोर्ट करें…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	आकृति के त्रिभुज वहीं बने हुए जहाँ वे टेक्सचर पर पड़ते हैं, PNG या SVG में: किसी भी इमेज एडिटर में इनके ऊपर टेक्सचर पेंट करें और "चुनें…" से उसे वापस चुनें (पहले "एक बार फ़िट करें" से आकृति तस्वीर को एक बार ढक लेती है)
+Export UV grid…	UV ग्रिड एक्सपोर्ट करें…
+The UV grid itself as a PNG picture	खुद UV ग्रिड, PNG तस्वीर के रूप में

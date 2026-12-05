@@ -4433,3 +4433,20 @@ stop line at	стоп-лінія на
 moved by	зсув на
 Show the whole junction (F)	Показати все перехрестя (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Тягти (або правою кнопкою): обертати вигляд, середня кнопка: зсув, колесо: масштаб
+Export UV layout	Експорт розгортки UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Розгортку UV записано; частина форми поза зображенням («Вписати один раз» покладе її на зображення один раз)
+UV layout written	Розгортку UV записано
+Export UV grid	Експорт UV-сітки
+UV grid written	UV-сітку записано
+UV grid	UV-сітка
+No texture: the UV grid, whose named cells show how a texture would lie	Без текстури: UV-сітка, за підписаними клітинками видно, як ляже текстура
+Grid size	Розмір сітки
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Зображення UV-сітки, пікселів на бік: клітинки від A1 до H8, з 2048 від A1 до P16
+UV layout	Розгортка UV
+The size of the pictures exported, pixels a side	Розмір експортованих зображень, пікселів на бік
+Over the grid	Поверх сітки
+The layout drawn over the UV grid, else on a clear ground	Розгортка поверх UV-сітки, інакше на прозорому тлі
+Export UV layout…	Експорт розгортки UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Трикутники форми там, де вони лежать на текстурі, у PNG або SVG: намалюйте по них текстуру в будь-якому редакторі й призначте її назад кнопкою «Вибрати…» (спершу «Вписати один раз», щоб форма покрила зображення один раз)
+Export UV grid…	Експорт UV-сітки…
+The UV grid itself as a PNG picture	Сама UV-сітка зображенням PNG

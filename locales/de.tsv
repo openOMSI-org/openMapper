@@ -4433,3 +4433,20 @@ stop line at	Haltelinie bei
 moved by	verschoben um
 Show the whole junction (F)	Ganze Kreuzung zeigen (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Ziehen (oder rechts ziehen): Ansicht drehen, mittlere Taste: verschieben, Rad: zoomen
+Export UV layout	UV-Layout exportieren
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	UV-Layout geschrieben; ein Teil der Form liegt außerhalb des Bildes („Einmal einpassen“ legt sie einmal darauf)
+UV layout written	UV-Layout geschrieben
+Export UV grid	UV-Raster exportieren
+UV grid written	UV-Raster geschrieben
+UV grid	UV-Raster
+No texture: the UV grid, whose named cells show how a texture would lie	Keine Textur: das UV-Raster, dessen beschriftete Felder zeigen, wie eine Textur liegen würde
+Grid size	Rastergröße
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Das Bild des UV-Rasters, Pixel je Seite: Felder A1 bis H8, ab 2048 A1 bis P16
+UV layout	UV-Layout
+The size of the pictures exported, pixels a side	Die Größe der exportierten Bilder, Pixel je Seite
+Over the grid	Über dem Raster
+The layout drawn over the UV grid, else on a clear ground	Das Layout über dem UV-Raster gezeichnet, sonst auf transparentem Grund
+Export UV layout…	UV-Layout exportieren…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Die Dreiecke der Form dort gezeichnet, wo sie auf der Textur liegen, als PNG oder SVG: In einem beliebigen Bildeditor eine Textur darüber malen und sie mit „Auswählen…“ wieder zuweisen („Einmal einpassen“ lässt die Form das Bild vorher genau einmal bedecken)
+Export UV grid…	UV-Raster exportieren…
+The UV grid itself as a PNG picture	Das UV-Raster selbst als PNG-Bild

@@ -4435,3 +4435,20 @@ stop line at	linia zatrzymania na
 moved by	przesunięte o
 Show the whole junction (F)	Pokaż całe skrzyżowanie (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Przeciągnij (lub prawym): obróć widok, środkowym: przesuń, kółko: powiększ
+Export UV layout	Eksportuj układ UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Układ UV zapisany; część kształtu leży poza obrazem („Dopasuj raz” kładzie go na nim raz)
+UV layout written	Układ UV zapisany
+Export UV grid	Eksportuj siatkę UV
+UV grid written	Siatka UV zapisana
+UV grid	Siatka UV
+No texture: the UV grid, whose named cells show how a texture would lie	Bez tekstury: siatka UV, której podpisane pola pokazują, jak leżałaby tekstura
+Grid size	Rozmiar siatki
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Obraz siatki UV, w pikselach na bok: pola od A1 do H8, od 2048 od A1 do P16
+UV layout	Układ UV
+The size of the pictures exported, pixels a side	Rozmiar eksportowanych obrazów, w pikselach na bok
+Over the grid	Na siatce
+The layout drawn over the UV grid, else on a clear ground	Układ narysowany na siatce UV, w przeciwnym razie na przezroczystym tle
+Export UV layout…	Eksportuj układ UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Trójkąty kształtu narysowane tam, gdzie leżą na teksturze, jako PNG lub SVG: namaluj na nich teksturę w dowolnym edytorze grafiki i przypisz ją z powrotem przyciskiem „Wybierz…” (najpierw „Dopasuj raz”, by kształt pokrył obraz dokładnie raz)
+Export UV grid…	Eksportuj siatkę UV…
+The UV grid itself as a PNG picture	Sama siatka UV jako obraz PNG

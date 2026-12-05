@@ -4435,3 +4435,20 @@ stop line at	línia de detenció a
 moved by	desplaçat
 Show the whole junction (F)	Mostra tot el creuament (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrossega (o amb el botó dret): gira la vista, botó central: desplaça, roda: zoom
+Export UV layout	Exporta l'esquema UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Esquema UV escrit; part de la forma queda fora de la imatge («Ajusta una vegada» l'hi posa una vegada)
+UV layout written	Esquema UV escrit
+Export UV grid	Exporta la quadrícula UV
+UV grid written	Quadrícula UV escrita
+UV grid	Quadrícula UV
+No texture: the UV grid, whose named cells show how a texture would lie	Sense textura: la quadrícula UV, amb cel·les amb nom que mostren com quedaria una textura
+Grid size	Mida de la quadrícula
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	La imatge de la quadrícula UV, en píxels per costat: cel·les d'A1 a H8, d'A1 a P16 a partir de 2048
+UV layout	Esquema UV
+The size of the pictures exported, pixels a side	La mida de les imatges exportades, en píxels per costat
+Over the grid	Sobre la quadrícula
+The layout drawn over the UV grid, else on a clear ground	L'esquema dibuixat sobre la quadrícula UV; si no, sobre fons transparent
+Export UV layout…	Exporta l'esquema UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Els triangles de la forma dibuixats on queden a la textura, en PNG o SVG: pinta-hi una textura per sobre amb qualsevol editor d'imatges i torna-la a assignar amb «Tria…» (abans, «Ajusta una vegada» fa que la forma cobreixi la imatge exactament una vegada)
+Export UV grid…	Exporta la quadrícula UV…
+The UV grid itself as a PNG picture	La mateixa quadrícula UV com a imatge PNG

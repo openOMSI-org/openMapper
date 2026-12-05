@@ -4435,3 +4435,20 @@ stop line at	เส้นหยุดที่
 moved by	ย้ายไป
 Show the whole junction (F)	แสดงทางแยกทั้งหมด (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	ลาก (หรือลากด้วยปุ่มขวา): หมุนมุมมอง, ลากปุ่มกลาง: เลื่อน, ลูกกลิ้ง: ซูม
+Export UV layout	ส่งออกเลย์เอาต์ UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	เขียนเลย์เอาต์ UV แล้ว; บางส่วนของรูปทรงอยู่นอกภาพ ("พอดีหนึ่งรอบ" จะวางรูปทรงลงบนภาพพอดีหนึ่งรอบ)
+UV layout written	เขียนเลย์เอาต์ UV แล้ว
+Export UV grid	ส่งออกตาราง UV
+UV grid written	เขียนตาราง UV แล้ว
+UV grid	ตาราง UV
+No texture: the UV grid, whose named cells show how a texture would lie	ไม่มีพื้นผิว: ตาราง UV ที่มีชื่อกำกับแต่ละช่อง แสดงว่าพื้นผิวจะวางอย่างไร
+Grid size	ขนาดตาราง
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	ภาพตาราง UV จำนวนพิกเซลต่อด้าน: ช่อง A1 ถึง H8 ตั้งแต่ 2048 เป็น A1 ถึง P16
+UV layout	เลย์เอาต์ UV
+The size of the pictures exported, pixels a side	ขนาดของภาพที่ส่งออก จำนวนพิกเซลต่อด้าน
+Over the grid	ทับบนตาราง
+The layout drawn over the UV grid, else on a clear ground	วาดเลย์เอาต์ทับบนตาราง UV ไม่เช่นนั้นวาดบนพื้นโปร่งใส
+Export UV layout…	ส่งออกเลย์เอาต์ UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	สามเหลี่ยมของรูปทรงวาดตรงตำแหน่งที่อยู่บนพื้นผิว เป็น PNG หรือ SVG: วาดพื้นผิวทับในโปรแกรมแก้ไขภาพใดก็ได้ แล้วเลือกกลับด้วย "เลือก…" (กด "พอดีหนึ่งรอบ" ก่อนเพื่อให้รูปทรงคลุมภาพพอดีหนึ่งรอบ)
+Export UV grid…	ส่งออกตาราง UV…
+The UV grid itself as a PNG picture	ตาราง UV เอง เป็นภาพ PNG

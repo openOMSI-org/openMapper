@@ -4435,3 +4435,20 @@ stop line at	стоп-лінія на
 moved by	зрушана на
 Show the whole junction (F)	Паказаць усё скрыжаванне (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Цягнуць (або правай кнопкай): круціць выгляд, сярэдняй: зрух, колца: маштаб
+Export UV layout	Экспарт разгорткі UV
+UV layout written; part of the shape lies outside the picture (Fit once lays it on it once)	Разгортка UV запісана; частка формы па-за малюнкам («Упісаць адзін раз» пакладзе яе на малюнак адзін раз)
+UV layout written	Разгортка UV запісана
+Export UV grid	Экспарт UV-сеткі
+UV grid written	UV-сетка запісана
+UV grid	UV-сетка
+No texture: the UV grid, whose named cells show how a texture would lie	Без тэкстуры: UV-сетка, па падпісаных клетках відаць, як ляжа тэкстура
+Grid size	Памер сеткі
+The UV grid's picture, pixels a side: cells A1 to H8, A1 to P16 from 2048	Малюнак UV-сеткі, пікселяў на бок: клеткі ад A1 да H8, з 2048 ад A1 да P16
+UV layout	Разгортка UV
+The size of the pictures exported, pixels a side	Памер экспартаваных малюнкаў, пікселяў на бок
+Over the grid	Па-над сеткай
+The layout drawn over the UV grid, else on a clear ground	Разгортка па-над UV-сеткай, інакш на празрыстым фоне
+Export UV layout…	Экспарт разгорткі UV…
+The shape's triangles drawn where they lie on the texture, as PNG or SVG: paint a texture over it in any image editor and choose it back with Choose… (Fit once first makes the shape cover the picture once)	Трохвугольнікі формы там, дзе яны ляжаць на тэкстуры, у PNG або SVG: намалюйце па іх тэкстуру ў любым рэдактары і прызначце яе назад кнопкай «Абраць…» (спачатку «Упісаць адзін раз», каб форма пакрыла малюнак адзін раз)
+Export UV grid…	Экспарт UV-сеткі…
+The UV grid itself as a PNG picture	Сама UV-сетка малюнкам PNG
