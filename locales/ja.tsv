@@ -4668,3 +4668,143 @@ Delete preset	プリセットを削除
 goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	はopenMapperのごみ箱（content/openMapper/bin/presets）へ移動され、そこから元に戻せます。
 Move the preset to the bin	プリセットをごみ箱へ移動
 Keep the preset	プリセットを残す
+N	北
+Painted paving	ペイントした舗装
+Verges and lawns	路肩と芝生
+Squares and car parks	広場と駐車場
+Pavements and footpaths	歩道と小道
+Carriageways	車道
+Rail and tram tracks	鉄道と路面電車の線路
+Tram and trolleybus wires	路面電車とトロリーバスの架線
+Bus lines' ways	系統の経路
+Stop names	停留所名
+Street names	通りの名前
+Legend	凡例
+Scale bar	縮尺バー
+North arrow	方位記号
+Title	タイトル
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	アスファルト、石畳、砂利でペイントした地面：一部のマップが道路を敷かずに地形へペイントして描く通りや中庭
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	湖と川：タイルの水面より地面が低い場所と、水のテクスチャを使ったスプライン
+The grass strips of roads and objects (verges, central reservations, lawns)	道路やオブジェクトの草地帯（路肩、中央分離帯、芝生）
+Paved ground with no traffic lanes: squares, car parks, yards	車線のない舗装地：広場、駐車場、中庭
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	道路やオブジェクトのプロファイルどおりに敷かれた歩道、縁石、小道
+The carriageways at their real width, from the roads' profiles and the junction and street objects	実際の幅で描く車道：道路のプロファイルと、交差点や街路のオブジェクトから
+Each track's centre line, where its rail path runs	各線路の中心線（レールの経路が通る位置）
+Footprints of the houses: the roofs of the map's objects seen from above	家の輪郭：上から見たマップのオブジェクトの屋根
+Each tree as a crown of its size	各樹木をその大きさの樹冠で描きます
+Overhead wires: wire splines and openOMSI's trolleybus spans	架線：架線スプラインとopenOMSIのトロリーバス架線スパン
+Each line's way along the roads, in its own colour	道路に沿った各系統の経路を、それぞれの色で
+The edges of the map's tiles	マップのタイルの境界
+A dot at every bus stop	各停留所に点を1つ
+Each stop's name, once for the stops on both sides of a road	各停留所の名前（道路の両側にある停留所は1回だけ）
+The names street signs carry, written along their streets	道路標識に書かれた名前を、その通りに沿って表示
+The key of the lines' colours and the layers shown	系統の色と表示中のレイヤーの凡例
+A bar of a round length and the scale (1:N)	きりのよい長さのバーと縮尺（1:N）
+An arrow pointing north	北を指す矢印
+The map's name above the plan	平面図の上に表示するマップ名
+None (transparent)	なし（透明）
+Solid colour	単色
+Tile fill	タイルの塗りつぶし
+Fit to the area	範囲に合わせる
+Portrait	縦
+Landscape	横
+Sans serif	サンセリフ
+Serif	セリフ
+Condensed	コンデンス
+Monospace	等幅
+Detailed plan	詳細な平面図
+Clean schematic	すっきりした略図
+Transit map	路線図
+Blueprint	青写真
+Print-friendly	印刷向け
+Plan of the map	マップの平面図
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	上から見たマップを、作られたとおりに描きます：歩道を含めた実際の幅の各道路、オブジェクトでできた交差点や街路、家、水、線路、系統、停留所。種類ごとにレイヤーを分けたSVG、またはPNGとして保存します。
+Area and page	範囲とページ
+Background	背景
+Line colours	系統の色
+Style	スタイル
+A style that comes with openMapper	openMapperに付属のスタイル
+A style you saved	保存したスタイル
+Start from a ready style: every setting below changes to it (the area stays)	既成のスタイルから始めます：下の設定がすべてそのスタイルの値に変わります（範囲はそのまま）
+Name of your style	スタイル名
+The name the style is saved under	スタイルを保存する名前
+Save style	スタイルを保存
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	この設定を自分のスタイルとして保存し、以後リストに表示します（同じ名前のスタイルは置き換えられます）
+Delete this style of yours from the list	この自分のスタイルをリストから削除
+Save SVG…	SVGを保存…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	平面図をSVG図面として保存します：各レイヤーが個別のグループになり、InkscapeやIllustratorで編集できます。サイズは用紙上の実寸です
+Save PNG…	PNGを保存…
+Save the plan as a picture at the resolution beside	平面図を横の解像度で画像として保存
+Dots per inch of the PNG: 96 for a screen, 300 for print	PNGの1インチあたりのドット数：画面用なら96、印刷用なら300
+Page	ページ
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	用紙上のページサイズと縮尺、PNGの長辺のピクセル数（最大14000：それより大きいページは解像度を下げて作成）
+Whole map	マップ全体
+Every tile of the map	マップのすべてのタイル
+Pick no tile (the whole map is shown until you pick one)	タイルを選択しない（選ぶまではマップ全体を表示）
+Forget the rectangle (the whole map is shown until you draw one)	長方形を解除（描くまではマップ全体を表示）
+Paper	用紙
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	ページのサイズ：縮尺どおりの範囲の大きさ、または平面図を収める用紙サイズ
+Orientation	向き
+Which way the paper lies; Automatic turns it to suit the area	用紙の向き。「自動」なら範囲に合わせて回転します
+Automatic (1:5000)	自動（1:5000）
+Fit to the paper	用紙に合わせる
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	オン：範囲が用紙いっぱいに広がります（「範囲に合わせる」なら1:5000）。オフ：指定した縮尺で、ページは範囲の中央に置かれます
+Common scales	よく使う縮尺
+Margin	余白
+The empty border round the plan	平面図の周りの空白
+The map's name	マップ名
+The words above the plan (the map's name when left empty)	平面図の上に表示する文字（空欄ならマップ名）
+No background: the plan on a transparent page, to lay over something else	背景なし：透明なページに平面図を描き、ほかのものに重ねられます
+The paper's colour all over, the tiles not marked	全体を用紙の色にし、タイルは区別しません
+The paper's colour, and the map's tiles filled with a colour of their own	用紙の色に加え、マップのタイルを専用の色で塗ります
+The paper's colour (also the halo round the words)	用紙の色（文字の周りの縁取りにも使います）
+The colour the tiles are filled with	タイルを塗る色
+The colour of the tiles' edges	タイルの境界線の色
+Only the map's tiles	マップのタイルのみ
+Fill the tiles the map has; where it has none stays paper	マップにあるタイルを塗ります。タイルのない場所は用紙のままです
+The whole rectangle	長方形全体
+Fill every tile of the rectangle round the map, the gaps too	マップを囲む長方形のすべてのタイルを、抜けている所も含めて塗ります
+Fill colour	塗りの色
+Edge colour	縁の色
+Edge width on paper (0: none)	用紙上の縁の太さ（0：なし）
+Line colour	線の色
+Line width on paper	用紙上の線の太さ
+Text colour	文字の色
+The legend's panel	凡例の背景
+Its words and edge	その文字と枠
+Edge width on paper	用紙上の縁の太さ
+The smallest a tree is drawn (bigger crowns at their size)	樹木を描く最小サイズ（それより大きい樹冠は実寸）
+The dot's size on paper	用紙上の点の大きさ
+Text size in points	文字サイズ（ポイント）
+One edge round all the carriageways	全車道に共通の輪郭
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	オン：車道の輪郭をすべての車道の下に描くので、区間と交差点が継ぎ目なくつながります。オフ：区間ごとに輪郭を描きます
+A line's colour (taken in turn)	系統の色（順番に使用）
+Colour of line	この色の系統
+Default colours	既定の色
+Give the lines the twenty colours they start with	系統の色を最初の20色に戻します
+Font	フォント
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	SVGで指定する書体（プレビューとPNGはエディター自身のフォントを使用）
+Stop names in bold	停留所名を太字に
+Write the stops' names in bold letters	停留所名を太字で書きます
+Leave out labels that overlap	重なるラベルを省く
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	オン：すでに書かれた名前（や停留所）を覆う名前は、ずらすか省きます。オフ：すべての名前を書きます
+The plan as it will be saved	保存される状態の平面図
+The whole map: pick tiles or drag a rectangle to say what goes on the page	マップ全体：タイルを選ぶか長方形をドラッグして、ページに載せる部分を決めます
+Look closer at the page (scroll to move about)	ページを拡大して見る（スクロールで移動）
+Read the map again	マップを再読み込み
+Read the map again for its plan (after editing it with the window open)	平面図用にマップを読み直します（ウィンドウを開いたままマップを編集した後に）
+Reading the map's roads, objects and houses…	マップの道路、オブジェクト、家を読み込み中…
+Opening…	開いています…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	マップ全体がページに載ります。一部を選ぶには「タイル」か「長方形」を選んでください。
+Click tiles to add them to the plan or take them away.	タイルをクリックして平面図に追加したり外したりします。
+Drag a rectangle round what goes on the page.	ページに載せる部分を長方形でドラッグして囲みます。
+Click a tile to pick it or let it go	クリックでタイルを選択・解除
+Drag to draw the rectangle	ドラッグで長方形を描く
+The whole map	マップ全体
+Only the tiles you pick: click them on the Map area tab of the preview	選んだタイルだけ：プレビューの「マップ範囲」タブでクリックします
+A rectangle you draw: drag it out on the Map area tab of the preview	自分で描く長方形：プレビューの「マップ範囲」タブでドラッグします
+Tiles picked:	選択中のタイル：
+Drag a rectangle on the Map area tab	「マップ範囲」タブで長方形をドラッグ
+Plan scale	平面図の縮尺
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	平面図がマップの何分の1か（1:1000なら1メートルが用紙上で1ミリメートル、1:5000ならその5分の1）
+Map area	マップ範囲

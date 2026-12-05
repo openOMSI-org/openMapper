@@ -4668,3 +4668,143 @@ Delete preset	Hapus preset
 goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	masuk ke bin openMapper (content/openMapper/bin/presets), dan bisa diambil kembali dari sana.
 Move the preset to the bin	Pindahkan preset ke bin
 Keep the preset	Pertahankan preset
+N	U
+Painted paving	Perkerasan yang dicat
+Verges and lawns	Bahu jalan dan halaman rumput
+Squares and car parks	Alun-alun dan tempat parkir
+Pavements and footpaths	Trotoar dan jalan setapak
+Carriageways	Jalur kendaraan
+Rail and tram tracks	Rel kereta dan trem
+Tram and trolleybus wires	Kabel trem dan bus troli
+Bus lines' ways	Rute jalur
+Stop names	Nama halte
+Street names	Nama jalan
+Legend	Legenda
+Scale bar	Skala batang
+North arrow	Panah utara
+Title	Judul
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Tanah yang dicat aspal, batu bulat, atau kerikil: jalan dan halaman yang oleh beberapa peta dicat di permukaan tanah alih-alih dibuat dengan jalan
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Danau dan sungai: tempat tanah berada di bawah air tile, dan spline yang dipasang dengan tekstur air
+The grass strips of roads and objects (verges, central reservations, lawns)	Jalur rumput pada jalan dan objek (bahu jalan, median, halaman rumput)
+Paved ground with no traffic lanes: squares, car parks, yards	Tanah berperkerasan tanpa lajur lalu lintas: alun-alun, tempat parkir, halaman
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Trotoar, tepi jalan, dan jalan setapak, sebagaimana dibentuk oleh profil jalan dan objek
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Jalur kendaraan dengan lebar sebenarnya, dari profil jalan serta objek persimpangan dan jalan
+Each track's centre line, where its rail path runs	Garis tengah setiap rel, tempat jalur relnya lewat
+Footprints of the houses: the roofs of the map's objects seen from above	Tapak rumah: atap objek peta dilihat dari atas
+Each tree as a crown of its size	Setiap pohon sebagai tajuk seukuran aslinya
+Overhead wires: wire splines and openOMSI's trolleybus spans	Kabel listrik atas: spline kabel dan bentangan bus troli openOMSI
+Each line's way along the roads, in its own colour	Rute setiap jalur di sepanjang jalan, dengan warnanya sendiri
+The edges of the map's tiles	Tepi tile peta
+A dot at every bus stop	Titik di setiap halte bus
+Each stop's name, once for the stops on both sides of a road	Nama setiap halte, sekali untuk halte di kedua sisi jalan
+The names street signs carry, written along their streets	Nama pada papan nama jalan, ditulis di sepanjang jalannya
+The key of the lines' colours and the layers shown	Keterangan warna jalur dan lapisan yang ditampilkan
+A bar of a round length and the scale (1:N)	Batang dengan panjang bulat dan skalanya (1:N)
+An arrow pointing north	Panah yang menunjuk ke utara
+The map's name above the plan	Nama peta di atas denah
+None (transparent)	Tidak ada (transparan)
+Solid colour	Warna solid
+Tile fill	Isi tile
+Fit to the area	Sesuai area
+Portrait	Potret
+Landscape	Lanskap
+Sans serif	Sans serif
+Serif	Serif
+Condensed	Sempit
+Monospace	Monospace
+Detailed plan	Denah terperinci
+Clean schematic	Skema bersih
+Transit map	Peta transportasi
+Blueprint	Cetak biru
+Print-friendly	Ramah cetak
+Plan of the map	Denah peta
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	Peta dilihat dari atas, sesuai yang dibangun: setiap jalan selebar aslinya beserta trotoarnya, persimpangan dan jalan dari objek, rumah, air, rel, jalur, dan halte. Disimpan sebagai SVG dengan satu lapisan untuk setiap jenis, atau sebagai PNG.
+Area and page	Area dan halaman
+Background	Latar belakang
+Line colours	Warna jalur
+Style	Gaya
+A style that comes with openMapper	Gaya bawaan openMapper
+A style you saved	Gaya yang Anda simpan
+Start from a ready style: every setting below changes to it (the area stays)	Mulai dari gaya siap pakai: semua pengaturan di bawah berubah mengikutinya (area tetap)
+Name of your style	Nama gaya Anda
+The name the style is saved under	Nama untuk menyimpan gaya
+Save style	Simpan gaya
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Simpan pengaturan ini sebagai gaya Anda sendiri, yang mulai sekarang tersedia di daftar (gaya dengan nama yang sama diganti)
+Delete this style of yours from the list	Hapus gaya Anda ini dari daftar
+Save SVG…	Simpan SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Simpan denah sebagai gambar SVG: setiap lapisan menjadi grup tersendiri untuk diedit di Inkscape atau Illustrator, dengan ukurannya di kertas
+Save PNG…	Simpan PNG…
+Save the plan as a picture at the resolution beside	Simpan denah sebagai gambar dengan resolusi di sebelahnya
+Dots per inch of the PNG: 96 for a screen, 300 for print	Titik per inci PNG: 96 untuk layar, 300 untuk cetak
+Page	Halaman
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	Ukuran halaman di kertas dan skalanya; sisi terpanjang PNG dalam piksel (paling banyak 14000: halaman yang lebih besar dibuat dengan resolusi lebih rendah)
+Whole map	Seluruh peta
+Every tile of the map	Semua tile peta
+Pick no tile (the whole map is shown until you pick one)	Jangan pilih tile (seluruh peta ditampilkan sampai Anda memilih satu)
+Forget the rectangle (the whole map is shown until you draw one)	Lupakan persegi panjang (seluruh peta ditampilkan sampai Anda menggambar satu)
+Paper	Kertas
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	Ukuran halaman: sebesar area pada skala tersebut, atau ukuran kertas tempat denah dimuatkan
+Orientation	Orientasi
+Which way the paper lies; Automatic turns it to suit the area	Arah kertas; Otomatis memutarnya agar sesuai dengan area
+Automatic (1:5000)	Otomatis (1:5000)
+Fit to the paper	Muat ke kertas
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Aktif: area memenuhi kertas (dengan "Sesuai area": 1:5000). Nonaktif: skala yang Anda tentukan, halaman di tengah area
+Common scales	Skala umum
+Margin	Margin
+The empty border round the plan	Batas kosong di sekeliling denah
+The map's name	Nama peta
+The words above the plan (the map's name when left empty)	Teks di atas denah (nama peta jika dikosongkan)
+No background: the plan on a transparent page, to lay over something else	Tanpa latar belakang: denah di halaman transparan, untuk ditumpuk di atas hal lain
+The paper's colour all over, the tiles not marked	Warna kertas di mana-mana, tile tidak ditandai
+The paper's colour, and the map's tiles filled with a colour of their own	Warna kertas, dan tile peta diisi dengan warnanya sendiri
+The paper's colour (also the halo round the words)	Warna kertas (juga halo di sekitar tulisan)
+The colour the tiles are filled with	Warna isi tile
+The colour of the tiles' edges	Warna tepi tile
+Only the map's tiles	Hanya tile peta
+Fill the tiles the map has; where it has none stays paper	Isi tile yang dimiliki peta; tempat tanpa tile tetap kertas
+The whole rectangle	Seluruh persegi panjang
+Fill every tile of the rectangle round the map, the gaps too	Isi setiap tile dalam persegi panjang di sekitar peta, termasuk celahnya
+Fill colour	Warna isi
+Edge colour	Warna tepi
+Edge width on paper (0: none)	Lebar tepi di kertas (0: tanpa tepi)
+Line colour	Warna garis
+Line width on paper	Lebar garis di kertas
+Text colour	Warna teks
+The legend's panel	Panel legenda
+Its words and edge	Teks dan bingkainya
+Edge width on paper	Lebar tepi di kertas
+The smallest a tree is drawn (bigger crowns at their size)	Ukuran terkecil pohon digambar (tajuk yang lebih besar sesuai ukurannya)
+The dot's size on paper	Ukuran titik di kertas
+Text size in points	Ukuran teks dalam poin
+One edge round all the carriageways	Satu tepi di sekeliling semua jalur kendaraan
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Aktif: tepi jalur kendaraan digambar di bawah semuanya, sehingga potongan dan persimpangan menyatu tanpa sambungan. Nonaktif: setiap potongan punya tepinya sendiri
+A line's colour (taken in turn)	Warna jalur (dipakai bergiliran)
+Colour of line	Warna jalur
+Default colours	Warna bawaan
+Give the lines the twenty colours they start with	Kembalikan dua puluh warna awal jalur
+Font	Font
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	Jenis huruf yang diminta SVG (pratinjau dan PNG memakai font editor sendiri)
+Stop names in bold	Nama halte tebal
+Write the stops' names in bold letters	Tulis nama halte dengan huruf tebal
+Leave out labels that overlap	Hilangkan label yang bertumpuk
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Aktif: nama yang akan menutupi nama yang sudah ditulis (atau halte) digeser atau dihilangkan. Nonaktif: semua nama ditulis
+The plan as it will be saved	Denah seperti yang akan disimpan
+The whole map: pick tiles or drag a rectangle to say what goes on the page	Seluruh peta: pilih tile atau seret persegi panjang untuk menentukan apa yang masuk ke halaman
+Look closer at the page (scroll to move about)	Lihat halaman lebih dekat (gulir untuk berpindah)
+Read the map again	Baca ulang peta
+Read the map again for its plan (after editing it with the window open)	Baca ulang peta untuk denahnya (setelah mengeditnya saat jendela terbuka)
+Reading the map's roads, objects and houses…	Membaca jalan, objek, dan rumah peta…
+Opening…	Membuka…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	Seluruh peta masuk ke halaman. Pilih "Tile" atau "Persegi panjang" untuk mengambil sebagian.
+Click tiles to add them to the plan or take them away.	Klik tile untuk menambahkannya ke denah atau mengeluarkannya.
+Drag a rectangle round what goes on the page.	Seret persegi panjang di sekitar apa yang masuk ke halaman.
+Click a tile to pick it or let it go	Klik tile untuk memilih atau melepasnya
+Drag to draw the rectangle	Seret untuk menggambar persegi panjang
+The whole map	Seluruh peta
+Only the tiles you pick: click them on the Map area tab of the preview	Hanya tile yang Anda pilih: klik tile tersebut di tab Area peta pada pratinjau
+A rectangle you draw: drag it out on the Map area tab of the preview	Persegi panjang yang Anda gambar: seret di tab Area peta pada pratinjau
+Tiles picked:	Tile dipilih:
+Drag a rectangle on the Map area tab	Seret persegi panjang di tab Area peta
+Plan scale	Skala denah
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Berapa kali denah lebih kecil daripada peta (1:1000: satu meter menjadi satu milimeter di kertas; 1:5000: seperlima milimeter)
+Map area	Area peta

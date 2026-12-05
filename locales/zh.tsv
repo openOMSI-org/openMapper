@@ -4664,3 +4664,143 @@ Delete preset	删除预设
 goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	将移入 openMapper 回收站（content/openMapper/bin/presets），可从那里取回。
 Move the preset to the bin	将预设移入回收站
 Keep the preset	保留预设
+N	北
+Painted paving	涂绘铺面
+Verges and lawns	路肩和草坪
+Squares and car parks	广场和停车场
+Pavements and footpaths	人行道和小径
+Carriageways	车行道
+Rail and tram tracks	铁路和有轨电车轨道
+Tram and trolleybus wires	有轨电车和无轨电车架空线
+Bus lines' ways	公交线路走向
+Stop names	站点名称
+Street names	街道名称
+Legend	图例
+Scale bar	比例尺
+North arrow	指北针
+Title	标题
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	用沥青、石块或碎石涂绘的地面：有些地图不铺设道路，而是在地形上涂绘出街道和院子
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	湖泊和河流：地面低于图块水面之处，以及使用水面纹理的Spline线
+The grass strips of roads and objects (verges, central reservations, lawns)	道路和物体的草带（路肩、中央分隔带、草坪）
+Paved ground with no traffic lanes: squares, car parks, yards	没有车道的铺装地面：广场、停车场、院子
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	按道路和物体的剖面铺设的人行道、路缘和小径
+The carriageways at their real width, from the roads' profiles and the junction and street objects	按真实宽度绘制的车行道，取自道路剖面以及路口和街道物体
+Each track's centre line, where its rail path runs	每条轨道的中心线，即其轨道路径经过之处
+Footprints of the houses: the roofs of the map's objects seen from above	房屋轮廓：从上方看到的地图物体的屋顶
+Each tree as a crown of its size	每棵树画成与其大小相符的树冠
+Overhead wires: wire splines and openOMSI's trolleybus spans	架空线：导线Spline线和 openOMSI 的无轨电车架空线线段
+Each line's way along the roads, in its own colour	每条线路沿道路的走向，用各自的颜色
+The edges of the map's tiles	地图图块的边界
+A dot at every bus stop	每个站点上的一个点
+Each stop's name, once for the stops on both sides of a road	每个站点的名称，道路两侧的站点只写一次
+The names street signs carry, written along their streets	路牌上的名称，沿各自的街道书写
+The key of the lines' colours and the layers shown	线路颜色和所显示图层的说明
+A bar of a round length and the scale (1:N)	一段整数长度的标尺及比例（1:N）
+An arrow pointing north	指向北方的箭头
+The map's name above the plan	平面图上方的地图名称
+None (transparent)	无（透明）
+Solid colour	纯色
+Tile fill	图块填充
+Fit to the area	适应区域
+Portrait	纵向
+Landscape	横向
+Sans serif	无衬线
+Serif	衬线
+Condensed	窄体
+Monospace	等宽
+Detailed plan	详细平面图
+Clean schematic	简洁示意图
+Transit map	公交线路图
+Blueprint	蓝图
+Print-friendly	适合打印
+Plan of the map	地图平面图
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	从上方看到的地图，按实际构造呈现：每条道路按其宽度连同人行道、由物体组成的路口和街道、房屋、水体、轨道、线路和站点。保存为每类内容各占一个图层的 SVG，或保存为 PNG。
+Area and page	区域和页面
+Background	背景
+Line colours	线路颜色
+Style	样式
+A style that comes with openMapper	openMapper 自带的样式
+A style you saved	你保存的样式
+Start from a ready style: every setting below changes to it (the area stays)	从现成样式开始：下方所有设置都改为该样式的设置（区域保持不变）
+Name of your style	你的样式名称
+The name the style is saved under	保存样式所用的名称
+Save style	保存样式
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	将这些设置保存为你自己的样式，以后会出现在列表中（同名样式会被替换）
+Delete this style of yours from the list	从列表中删除你的这个样式
+Save SVG…	保存 SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	将平面图保存为 SVG 图纸：每个图层各为一组，可在 Inkscape 或 Illustrator 中编辑，尺寸与纸面一致
+Save PNG…	保存 PNG…
+Save the plan as a picture at the resolution beside	按旁边的分辨率将平面图保存为图片
+Dots per inch of the PNG: 96 for a screen, 300 for print	PNG 的每英寸点数：屏幕用 96，打印用 300
+Page	页面
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	页面在纸上的尺寸和比例；PNG 长边的像素数（最多 14000：更大的页面会以较低的分辨率生成）
+Whole map	整张地图
+Every tile of the map	地图的所有图块
+Pick no tile (the whole map is shown until you pick one)	不选图块（选取之前显示整张地图）
+Forget the rectangle (the whole map is shown until you draw one)	清除矩形（画出之前显示整张地图）
+Paper	纸张
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	页面尺寸：按比例与区域一样大，或者是平面图要适配的纸张尺寸
+Orientation	方向
+Which way the paper lies; Automatic turns it to suit the area	纸张的摆放方向；“自动”会根据区域旋转纸张
+Automatic (1:5000)	自动（1:5000）
+Fit to the paper	适应纸张
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	开：区域铺满纸张（选“适应区域”时为 1:5000）。关：使用你给定的比例，页面以区域为中心
+Common scales	常用比例
+Margin	页边距
+The empty border round the plan	平面图四周的空白边
+The map's name	地图名称
+The words above the plan (the map's name when left empty)	平面图上方的文字（留空时为地图名称）
+No background: the plan on a transparent page, to lay over something else	无背景：平面图位于透明页面上，便于叠加到其他内容上
+The paper's colour all over, the tiles not marked	整页为纸张颜色，不标出图块
+The paper's colour, and the map's tiles filled with a colour of their own	纸张颜色，地图图块另以自己的颜色填充
+The paper's colour (also the halo round the words)	纸张颜色（也是文字周围光晕的颜色）
+The colour the tiles are filled with	图块的填充颜色
+The colour of the tiles' edges	图块边线的颜色
+Only the map's tiles	仅地图的图块
+Fill the tiles the map has; where it has none stays paper	填充地图已有的图块；没有图块的地方保持纸张颜色
+The whole rectangle	整个矩形
+Fill every tile of the rectangle round the map, the gaps too	填充地图外接矩形中的所有图块，包括空缺处
+Fill colour	填充颜色
+Edge colour	边线颜色
+Edge width on paper (0: none)	纸上的边线宽度（0：无）
+Line colour	线条颜色
+Line width on paper	纸上的线条宽度
+Text colour	文字颜色
+The legend's panel	图例底板
+Its words and edge	其文字和边框
+Edge width on paper	纸上的边线宽度
+The smallest a tree is drawn (bigger crowns at their size)	树木绘制的最小尺寸（更大的树冠按实际大小）
+The dot's size on paper	点在纸上的大小
+Text size in points	文字大小（磅）
+One edge round all the carriageways	所有车行道共用一条轮廓
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	开：车行道的轮廓画在所有路段之下，路段与路口无缝衔接。关：每段各有自己的轮廓
+A line's colour (taken in turn)	线路的颜色（依次使用）
+Colour of line	此颜色的线路
+Default colours	默认颜色
+Give the lines the twenty colours they start with	恢复线路最初的二十种颜色
+Font	字体
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	SVG 指定的字体（预览和 PNG 使用编辑器自身的字体）
+Stop names in bold	站点名称加粗
+Write the stops' names in bold letters	用粗体书写站点名称
+Leave out labels that overlap	省略重叠的标注
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	开：会遮住已写名称（或站点）的名称会被移开或省略。关：写出所有名称
+The plan as it will be saved	将要保存的平面图
+The whole map: pick tiles or drag a rectangle to say what goes on the page	整张地图：选取图块或拖出矩形，决定页面上包含哪些内容
+Look closer at the page (scroll to move about)	放大查看页面（滚动以移动）
+Read the map again	重新读取地图
+Read the map again for its plan (after editing it with the window open)	为平面图重新读取地图（在窗口打开时编辑过地图之后）
+Reading the map's roads, objects and houses…	正在读取地图的道路、物体和房屋…
+Opening…	正在打开…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	整张地图都放在页面上。选择“图块”或“矩形”来选取其中一部分。
+Click tiles to add them to the plan or take them away.	点击图块，将其加入平面图或移除。
+Drag a rectangle round what goes on the page.	围绕要放到页面上的内容拖出一个矩形。
+Click a tile to pick it or let it go	点击图块以选取或取消选取
+Drag to draw the rectangle	拖动以画出矩形
+The whole map	整张地图
+Only the tiles you pick: click them on the Map area tab of the preview	仅你选取的图块：在预览的“地图区域”选项卡上点击它们
+A rectangle you draw: drag it out on the Map area tab of the preview	你画出的矩形：在预览的“地图区域”选项卡上拖出它
+Tiles picked:	已选取图块：
+Drag a rectangle on the Map area tab	在“地图区域”选项卡上拖出一个矩形
+Plan scale	平面图比例
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	平面图比地图缩小多少倍（1:1000：1 米在纸上即 1 毫米；1:5000：即五分之一毫米）
+Map area	地图区域

@@ -4668,3 +4668,143 @@ Delete preset	Hazır ayarı sil
 goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	openMapper çöp kutusuna gider (content/openMapper/bin/presets), oradan geri alınabilir.
 Move the preset to the bin	Hazır ayarı çöp kutusuna taşı
 Keep the preset	Hazır ayarı sakla
+N	K
+Painted paving	Boyalı kaplama
+Verges and lawns	Banketler ve çimenlikler
+Squares and car parks	Meydanlar ve otoparklar
+Pavements and footpaths	Kaldırımlar ve yaya yolları
+Carriageways	Taşıt yolları
+Rail and tram tracks	Demiryolu ve tramvay rayları
+Tram and trolleybus wires	Tramvay ve troleybüs telleri
+Bus lines' ways	Hatların güzergâhları
+Stop names	Durak adları
+Street names	Sokak adları
+Legend	Lejant
+Scale bar	Ölçek çubuğu
+North arrow	Kuzey oku
+Title	Başlık
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Asfalt, parke taşı ya da çakılla boyanmış zemin: bazı haritaların yol döşemek yerine araziye boyadığı sokaklar ve avlular
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Göller ve nehirler: zeminin karonun suyunun altında kaldığı yerler ve su dokusuyla döşenmiş spline'lar
+The grass strips of roads and objects (verges, central reservations, lawns)	Yolların ve nesnelerin çim şeritleri (banketler, orta refüjler, çimenlikler)
+Paved ground with no traffic lanes: squares, car parks, yards	Trafik şeridi olmayan kaplamalı zemin: meydanlar, otoparklar, avlular
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Yolların ve nesnelerin profillerinin döşediği kaldırımlar, kaldırım kenarları ve yaya yolları
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Gerçek genişliğindeki taşıt yolları: yolların profillerinden, kavşak ve sokak nesnelerinden
+Each track's centre line, where its rail path runs	Her rayın orta çizgisi, ray yolunun geçtiği yer
+Footprints of the houses: the roofs of the map's objects seen from above	Evlerin taban izleri: haritadaki nesnelerin yukarıdan görülen çatıları
+Each tree as a crown of its size	Her ağaç kendi boyutunda bir taç olarak
+Overhead wires: wire splines and openOMSI's trolleybus spans	Havai hatlar: tel spline'ları ve openOMSI'nin troleybüs açıklıkları
+Each line's way along the roads, in its own colour	Her hattın yollar boyunca güzergâhı, kendi renginde
+The edges of the map's tiles	Harita karolarının kenarları
+A dot at every bus stop	Her otobüs durağında bir nokta
+Each stop's name, once for the stops on both sides of a road	Her durağın adı, yolun iki yanındaki duraklar için bir kez
+The names street signs carry, written along their streets	Sokak tabelalarındaki adlar, kendi sokakları boyunca yazılır
+The key of the lines' colours and the layers shown	Hat renklerinin ve gösterilen katmanların açıklaması
+A bar of a round length and the scale (1:N)	Yuvarlak uzunlukta bir çubuk ve ölçek (1:N)
+An arrow pointing north	Kuzeyi gösteren bir ok
+The map's name above the plan	Planın üstünde haritanın adı
+None (transparent)	Yok (saydam)
+Solid colour	Düz renk
+Tile fill	Karo dolgusu
+Fit to the area	Alana sığdır
+Portrait	Dikey
+Landscape	Yatay
+Sans serif	Tırnaksız
+Serif	Tırnaklı
+Condensed	Dar
+Monospace	Eş aralıklı
+Detailed plan	Ayrıntılı plan
+Clean schematic	Sade şema
+Transit map	Ulaşım haritası
+Blueprint	Teknik çizim
+Print-friendly	Baskıya uygun
+Plan of the map	Haritanın planı
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	Haritanın yukarıdan görünüşü, kurulduğu hâliyle: her yol kendi genişliğinde ve kaldırımlarıyla, nesnelerden yapılmış kavşaklar ve sokaklar, evler, su, raylar, hatlar ve duraklar. Her tür için ayrı bir katmanla SVG olarak ya da PNG olarak kaydedilir.
+Area and page	Alan ve sayfa
+Background	Arka plan
+Line colours	Hat renkleri
+Style	Stil
+A style that comes with openMapper	openMapper ile gelen bir stil
+A style you saved	Kaydettiğiniz bir stil
+Start from a ready style: every setting below changes to it (the area stays)	Hazır bir stille başlayın: aşağıdaki tüm ayarlar ona göre değişir (alan aynı kalır)
+Name of your style	Stilinizin adı
+The name the style is saved under	Stilin kaydedileceği ad
+Save style	Stili kaydet
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Bu ayarları kendi stiliniz olarak saklayın, bundan sonra listede sunulur (aynı adlı stilin yerine geçer)
+Delete this style of yours from the list	Bu stilinizi listeden silin
+Save SVG…	SVG kaydet…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Planı SVG çizimi olarak kaydet: her katman Inkscape ya da Illustrator'da düzenlemek için ayrı bir grup, kâğıttaki boyutunda
+Save PNG…	PNG kaydet…
+Save the plan as a picture at the resolution beside	Planı yanındaki çözünürlükte bir resim olarak kaydet
+Dots per inch of the PNG: 96 for a screen, 300 for print	PNG'nin inç başına nokta sayısı: ekran için 96, baskı için 300
+Page	Sayfa
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	Sayfanın kâğıttaki boyutu ve ölçeği; PNG'nin uzun kenarı piksel olarak (en çok 14000: daha büyük bir sayfa daha düşük çözünürlükte yapılır)
+Whole map	Tüm harita
+Every tile of the map	Haritanın her karosu
+Pick no tile (the whole map is shown until you pick one)	Hiç karo seçme (bir tane seçene kadar tüm harita gösterilir)
+Forget the rectangle (the whole map is shown until you draw one)	Dikdörtgeni unut (bir tane çizene kadar tüm harita gösterilir)
+Paper	Kâğıt
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	Sayfanın boyutu: ölçekte alan kadar büyük ya da planın sığdırıldığı bir kâğıt boyutu
+Orientation	Yön
+Which way the paper lies; Automatic turns it to suit the area	Kâğıdın nasıl durduğu; Otomatik onu alana göre çevirir
+Automatic (1:5000)	Otomatik (1:5000)
+Fit to the paper	Kâğıda sığdır
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Açık: alan kâğıdı doldurur ("Alana sığdır" ile: 1:5000). Kapalı: verdiğiniz ölçek, sayfa alanın ortasında
+Common scales	Yaygın ölçekler
+Margin	Kenar boşluğu
+The empty border round the plan	Planın çevresindeki boş kenar
+The map's name	Haritanın adı
+The words above the plan (the map's name when left empty)	Planın üstündeki yazı (boş bırakılırsa haritanın adı)
+No background: the plan on a transparent page, to lay over something else	Arka plan yok: plan saydam bir sayfada, başka bir şeyin üstüne koymak için
+The paper's colour all over, the tiles not marked	Her yerde kâğıdın rengi, karolar işaretlenmez
+The paper's colour, and the map's tiles filled with a colour of their own	Kâğıdın rengi ve kendi rengiyle doldurulmuş harita karoları
+The paper's colour (also the halo round the words)	Kâğıdın rengi (yazıların çevresindeki hale de)
+The colour the tiles are filled with	Karoların doldurulduğu renk
+The colour of the tiles' edges	Karo kenarlarının rengi
+Only the map's tiles	Yalnızca haritanın karoları
+Fill the tiles the map has; where it has none stays paper	Haritanın sahip olduğu karoları doldur; karo olmayan yerler kâğıt kalır
+The whole rectangle	Tüm dikdörtgen
+Fill every tile of the rectangle round the map, the gaps too	Haritayı çevreleyen dikdörtgenin her karosunu, boşluklar dahil doldur
+Fill colour	Dolgu rengi
+Edge colour	Kenar rengi
+Edge width on paper (0: none)	Kâğıtta kenar kalınlığı (0: yok)
+Line colour	Çizgi rengi
+Line width on paper	Kâğıtta çizgi kalınlığı
+Text colour	Metin rengi
+The legend's panel	Lejantın paneli
+Its words and edge	Yazıları ve çerçevesi
+Edge width on paper	Kâğıtta kenar kalınlığı
+The smallest a tree is drawn (bigger crowns at their size)	Bir ağacın çizildiği en küçük boyut (daha büyük taçlar kendi boyutunda)
+The dot's size on paper	Noktanın kâğıttaki boyutu
+Text size in points	Punto cinsinden metin boyutu
+One edge round all the carriageways	Tüm taşıt yollarının çevresinde tek kenar
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Açık: taşıt yollarının kenarı hepsinin altına çizilir, böylece parçalar ve kavşaklar dikişsiz birleşir. Kapalı: her parçanın kendi kenarı olur
+A line's colour (taken in turn)	Bir hattın rengi (sırayla verilir)
+Colour of line	Hattın rengi
+Default colours	Varsayılan renkler
+Give the lines the twenty colours they start with	Hatlara başlangıçtaki yirmi rengi geri ver
+Font	Yazı tipi
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	SVG'nin istediği yazı tipi (önizleme ve PNG düzenleyicinin kendi yazı tipini kullanır)
+Stop names in bold	Durak adları kalın
+Write the stops' names in bold letters	Durak adlarını kalın harflerle yaz
+Leave out labels that overlap	Üst üste binen etiketleri çıkar
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Açık: önceden yazılmış bir adı (ya da bir durağı) örtecek ad kaydırılır veya çıkarılır. Kapalı: her ad yazılır
+The plan as it will be saved	Kaydedileceği hâliyle plan
+The whole map: pick tiles or drag a rectangle to say what goes on the page	Tüm harita: sayfaya neyin gireceğini belirlemek için karo seçin ya da dikdörtgen sürükleyin
+Look closer at the page (scroll to move about)	Sayfaya yakından bakın (gezinmek için kaydırın)
+Read the map again	Haritayı yeniden oku
+Read the map again for its plan (after editing it with the window open)	Plan için haritayı yeniden oku (pencere açıkken düzenledikten sonra)
+Reading the map's roads, objects and houses…	Haritanın yolları, nesneleri ve evleri okunuyor…
+Opening…	Açılıyor…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	Sayfaya tüm harita girer. Bir kısmını almak için "Karolar" ya da "Dikdörtgen" seçin.
+Click tiles to add them to the plan or take them away.	Plana eklemek ya da çıkarmak için karolara tıklayın.
+Drag a rectangle round what goes on the page.	Sayfaya girecek olanın çevresine bir dikdörtgen sürükleyin.
+Click a tile to pick it or let it go	Bir karoya tıklamak onu seçer ya da seçimi kaldırır
+Drag to draw the rectangle	Dikdörtgeni çizmek için sürükleyin
+The whole map	Tüm harita
+Only the tiles you pick: click them on the Map area tab of the preview	Yalnızca seçtiğiniz karolar: önizlemenin Harita alanı sekmesinde üzerlerine tıklayın
+A rectangle you draw: drag it out on the Map area tab of the preview	Çizdiğiniz bir dikdörtgen: önizlemenin Harita alanı sekmesinde sürükleyerek çizin
+Tiles picked:	Seçilen karolar:
+Drag a rectangle on the Map area tab	Harita alanı sekmesinde bir dikdörtgen sürükleyin
+Plan scale	Plan ölçeği
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Planın haritadan kaç kat küçük olduğu (1:1000: bir metre kâğıtta bir milimetre olur; 1:5000: bir milimetrenin beşte biri)
+Map area	Harita alanı

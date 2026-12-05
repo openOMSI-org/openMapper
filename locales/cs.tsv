@@ -4668,3 +4668,143 @@ Delete preset	Smazat předvolbu
 goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	se přesune do koše openMapper (content/openMapper/bin/presets), odkud ji lze vzít zpět.
 Move the preset to the bin	Přesunout předvolbu do koše
 Keep the preset	Ponechat předvolbu
+N	S
+Painted paving	Malovaný povrch
+Verges and lawns	Krajnice a trávníky
+Squares and car parks	Náměstí a parkoviště
+Pavements and footpaths	Chodníky a stezky
+Carriageways	Vozovky
+Rail and tram tracks	Železniční a tramvajové koleje
+Tram and trolleybus wires	Tramvajové a trolejbusové vedení
+Bus lines' ways	Trasy autobusových linek
+Stop names	Názvy zastávek
+Street names	Názvy ulic
+Legend	Legenda
+Scale bar	Grafické měřítko
+North arrow	Severka
+Title	Nadpis
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Terén pomalovaný asfaltem, dlažbou nebo štěrkem: ulice a dvory, které některé mapy místo silnic malují na terén
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Jezera a řeky: kde terén leží pod vodou dlaždice, a spliny s texturou vody
+The grass strips of roads and objects (verges, central reservations, lawns)	Travnaté pruhy silnic a objektů (krajnice, středové pásy, trávníky)
+Paved ground with no traffic lanes: squares, car parks, yards	Zpevněné plochy bez jízdních pruhů: náměstí, parkoviště, dvory
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Chodníky, obrubníky a stezky, jak je pokládají profily silnic a objektů
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Vozovky ve skutečné šířce, podle profilů silnic a objektů křižovatek a ulic
+Each track's centre line, where its rail path runs	Osa každé koleje, kudy vede její kolejová dráha
+Footprints of the houses: the roofs of the map's objects seen from above	Půdorysy domů: střechy objektů mapy shora
+Each tree as a crown of its size	Každý strom jako koruna své velikosti
+Overhead wires: wire splines and openOMSI's trolleybus spans	Trolejové vedení: spliny vedení a trolejbusová pole openOMSI
+Each line's way along the roads, in its own colour	Trasa každé linky po silnicích, vlastní barvou
+The edges of the map's tiles	Hranice dlaždic mapy
+A dot at every bus stop	Tečka u každé zastávky
+Each stop's name, once for the stops on both sides of a road	Název každé zastávky, jednou pro zastávky na obou stranách silnice
+The names street signs carry, written along their streets	Názvy z uličních cedulí, psané podél jejich ulic
+The key of the lines' colours and the layers shown	Vysvětlivky barev linek a zobrazených vrstev
+A bar of a round length and the scale (1:N)	Úsečka zaokrouhlené délky a měřítko (1:N)
+An arrow pointing north	Šipka ukazující na sever
+The map's name above the plan	Název mapy nad plánem
+None (transparent)	Žádné (průhledné)
+Solid colour	Jednolitá barva
+Tile fill	Výplň dlaždic
+Fit to the area	Podle oblasti
+Portrait	Na výšku
+Landscape	Na šířku
+Sans serif	Bezpatkové
+Serif	Patkové
+Condensed	Zúžené
+Monospace	Neproporcionální
+Detailed plan	Podrobný plán
+Clean schematic	Čisté schéma
+Transit map	Mapa dopravy
+Blueprint	Technický výkres
+Print-friendly	Pro tisk
+Plan of the map	Plán mapy
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	Mapa shora, tak jak je postavená: každá silnice ve své šířce s chodníky, křižovatky a ulice z objektů, domy, voda, koleje, linky a zastávky. Ukládá se jako SVG s vrstvou pro každý druh prvků, nebo jako PNG.
+Area and page	Oblast a stránka
+Background	Pozadí
+Line colours	Barvy linek
+Style	Styl
+A style that comes with openMapper	Styl dodávaný s openMapper
+A style you saved	Styl, který jste uložili
+Start from a ready style: every setting below changes to it (the area stays)	Začít od hotového stylu: všechna nastavení níže se změní podle něj (oblast zůstane)
+Name of your style	Název vašeho stylu
+The name the style is saved under	Název, pod kterým se styl uloží
+Save style	Uložit styl
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Uložit tato nastavení jako vlastní styl, od teď nabízený v seznamu (styl se stejným názvem se nahradí)
+Delete this style of yours from the list	Odebrat tento váš styl ze seznamu
+Save SVG…	Uložit SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Uložit plán jako kresbu SVG: každá vrstva jako vlastní skupina k úpravám v programu Inkscape nebo Illustrator, ve velikosti na papíře
+Save PNG…	Uložit PNG…
+Save the plan as a picture at the resolution beside	Uložit plán jako obrázek v rozlišení uvedeném vedle
+Dots per inch of the PNG: 96 for a screen, 300 for print	Body na palec pro PNG: 96 pro obrazovku, 300 pro tisk
+Page	Stránka
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	Velikost stránky na papíře a měřítko; delší strana PNG v pixelech (nejvýše 14000: větší stránka se vytvoří v nižším rozlišení)
+Whole map	Celá mapa
+Every tile of the map	Všechny dlaždice mapy
+Pick no tile (the whole map is shown until you pick one)	Nevybrat žádnou dlaždici (dokud žádnou nevyberete, zobrazí se celá mapa)
+Forget the rectangle (the whole map is shown until you draw one)	Zapomenout obdélník (dokud nenakreslíte nový, zobrazí se celá mapa)
+Paper	Papír
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	Velikost stránky: tak velká jako oblast v daném měřítku, nebo formát papíru, do kterého se plán vejde
+Orientation	Orientace
+Which way the paper lies; Automatic turns it to suit the area	Jak leží papír; „Automaticky“ ho otočí podle oblasti
+Automatic (1:5000)	Automaticky (1:5000)
+Fit to the paper	Přizpůsobit papíru
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Zapnuto: oblast vyplní papír (s volbou „Podle oblasti“: 1:5000). Vypnuto: zadané měřítko, stránka vystředěná na oblast
+Common scales	Běžná měřítka
+Margin	Okraj
+The empty border round the plan	Prázdný okraj kolem plánu
+The map's name	Název mapy
+The words above the plan (the map's name when left empty)	Text nad plánem (když zůstane prázdný, název mapy)
+No background: the plan on a transparent page, to lay over something else	Bez pozadí: plán na průhledné stránce, k položení přes něco jiného
+The paper's colour all over, the tiles not marked	Barva papíru všude, dlaždice nejsou vyznačené
+The paper's colour, and the map's tiles filled with a colour of their own	Barva papíru a dlaždice mapy vyplněné vlastní barvou
+The paper's colour (also the halo round the words)	Barva papíru (i lem kolem nápisů)
+The colour the tiles are filled with	Barva výplně dlaždic
+The colour of the tiles' edges	Barva hranic dlaždic
+Only the map's tiles	Jen dlaždice mapy
+Fill the tiles the map has; where it has none stays paper	Vyplnit dlaždice, které mapa má; kde žádné nejsou, zůstane papír
+The whole rectangle	Celý obdélník
+Fill every tile of the rectangle round the map, the gaps too	Vyplnit všechny dlaždice obdélníku kolem mapy, i mezery
+Fill colour	Barva výplně
+Edge colour	Barva obrysu
+Edge width on paper (0: none)	Tloušťka obrysu na papíře (0: žádný)
+Line colour	Barva čáry
+Line width on paper	Tloušťka čáry na papíře
+Text colour	Barva textu
+The legend's panel	Pozadí legendy
+Its words and edge	Její text a rámeček
+Edge width on paper	Tloušťka obrysu na papíře
+The smallest a tree is drawn (bigger crowns at their size)	Nejmenší velikost kresleného stromu (větší koruny ve své velikosti)
+The dot's size on paper	Velikost tečky na papíře
+Text size in points	Velikost textu v bodech
+One edge round all the carriageways	Společný obrys všech vozovek
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Zapnuto: obrys vozovek se kreslí pod všemi najednou, takže úseky a křižovatky na sebe navazují bez švů. Vypnuto: každý úsek má vlastní obrys
+A line's colour (taken in turn)	Barva linky (berou se postupně)
+Colour of line	Barva linky
+Default colours	Výchozí barvy
+Give the lines the twenty colours they start with	Vrátit linkám dvacet výchozích barev
+Font	Písmo
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	Písmo, které SVG požaduje (náhled a PNG používají písmo editoru)
+Stop names in bold	Názvy zastávek tučně
+Write the stops' names in bold letters	Psát názvy zastávek tučným písmem
+Leave out labels that overlap	Vynechat překrývající se popisky
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Zapnuto: název, který by zakryl už napsaný (nebo zastávku), se posune nebo vynechá. Vypnuto: píší se všechny
+The plan as it will be saved	Plán tak, jak bude uložen
+The whole map: pick tiles or drag a rectangle to say what goes on the page	Celá mapa: vyberte dlaždice nebo natáhněte obdélník a určete, co bude na stránce
+Look closer at the page (scroll to move about)	Prohlédnout stránku zblízka (kolečkem se posouváte)
+Read the map again	Znovu načíst mapu
+Read the map again for its plan (after editing it with the window open)	Znovu načíst mapu pro plán (po úpravách při otevřeném okně)
+Reading the map's roads, objects and houses…	Načítání silnic, objektů a domů mapy…
+Opening…	Otevírání…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	Na stránku jde celá mapa. Vyberte „Dlaždice“ nebo „Obdélník“, chcete-li jen její část.
+Click tiles to add them to the plan or take them away.	Klikáním na dlaždice je přidáte do plánu nebo odeberete.
+Drag a rectangle round what goes on the page.	Natáhněte obdélník kolem toho, co má být na stránce.
+Click a tile to pick it or let it go	Kliknutím na dlaždici ji vyberete nebo zrušíte výběr
+Drag to draw the rectangle	Tažením nakreslíte obdélník
+The whole map	Celá mapa
+Only the tiles you pick: click them on the Map area tab of the preview	Jen dlaždice, které vyberete: klikejte na ně na kartě „Oblast mapy“ v náhledu
+A rectangle you draw: drag it out on the Map area tab of the preview	Obdélník, který nakreslíte: natáhněte ho na kartě „Oblast mapy“ v náhledu
+Tiles picked:	Vybráno dlaždic:
+Drag a rectangle on the Map area tab	Natáhněte obdélník na kartě „Oblast mapy“
+Plan scale	Měřítko plánu
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Kolikrát je plán menší než mapa (1:1000: metr je na papíře milimetr; 1:5000: pětina milimetru)
+Map area	Oblast mapy

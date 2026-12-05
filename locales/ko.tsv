@@ -4668,3 +4668,143 @@ Delete preset	프리셋 삭제
 goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	openMapper 휴지통(content/openMapper/bin/presets)으로 이동하며, 거기서 되돌릴 수 있습니다.
 Move the preset to the bin	프리셋을 휴지통으로 이동
 Keep the preset	프리셋 유지
+N	북
+Painted paving	칠한 포장
+Verges and lawns	갓길과 잔디
+Squares and car parks	광장과 주차장
+Pavements and footpaths	보도와 오솔길
+Carriageways	차도
+Rail and tram tracks	철도와 트램 선로
+Tram and trolleybus wires	트램과 트롤리버스 가선
+Bus lines' ways	노선 경로
+Stop names	정류장 이름
+Street names	거리 이름
+Legend	범례
+Scale bar	축척 막대
+North arrow	방위표
+Title	제목
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	아스팔트, 돌포장, 자갈로 칠한 땅: 일부 맵이 도로를 놓는 대신 지형에 칠해서 만든 거리와 마당
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	호수와 강: 타일의 수면보다 땅이 낮은 곳, 그리고 물 텍스처를 입힌 스플라인
+The grass strips of roads and objects (verges, central reservations, lawns)	도로와 오브젝트의 잔디 띠(갓길, 중앙분리대, 잔디밭)
+Paved ground with no traffic lanes: squares, car parks, yards	차로가 없는 포장된 땅: 광장, 주차장, 마당
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	도로와 오브젝트의 프로파일대로 놓인 보도, 연석, 오솔길
+The carriageways at their real width, from the roads' profiles and the junction and street objects	실제 폭으로 그린 차도: 도로의 프로파일과 교차로·거리 오브젝트에서 가져옵니다
+Each track's centre line, where its rail path runs	각 선로의 중심선(레일 경로가 지나는 곳)
+Footprints of the houses: the roofs of the map's objects seen from above	집의 윤곽: 위에서 본 맵 오브젝트의 지붕
+Each tree as a crown of its size	각 나무를 그 크기의 수관으로 표시
+Overhead wires: wire splines and openOMSI's trolleybus spans	가선: 전선 스플라인과 openOMSI의 트롤리버스 가선 스팬
+Each line's way along the roads, in its own colour	도로를 따라가는 각 노선의 경로를 노선별 색으로 표시
+The edges of the map's tiles	맵 타일의 경계
+A dot at every bus stop	모든 정류장에 점 하나
+Each stop's name, once for the stops on both sides of a road	각 정류장 이름(도로 양쪽 정류장은 한 번만)
+The names street signs carry, written along their streets	도로 표지판의 이름을 그 거리를 따라 표시
+The key of the lines' colours and the layers shown	노선 색과 표시된 레이어의 범례
+A bar of a round length and the scale (1:N)	딱 떨어지는 길이의 막대와 축척(1:N)
+An arrow pointing north	북쪽을 가리키는 화살표
+The map's name above the plan	평면도 위에 표시할 맵 이름
+None (transparent)	없음(투명)
+Solid colour	단색
+Tile fill	타일 채우기
+Fit to the area	영역에 맞춤
+Portrait	세로
+Landscape	가로
+Sans serif	산세리프
+Serif	세리프
+Condensed	좁은 글꼴
+Monospace	고정폭
+Detailed plan	상세 평면도
+Clean schematic	깔끔한 개략도
+Transit map	교통 노선도
+Blueprint	청사진
+Print-friendly	인쇄용
+Plan of the map	맵 평면도
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	위에서 본 맵을 만든 그대로 보여 줍니다: 보도를 포함한 실제 폭의 각 도로, 오브젝트로 만든 교차로와 거리, 집, 물, 선로, 노선, 정류장. 종류마다 레이어를 나눈 SVG나 PNG로 저장합니다.
+Area and page	영역과 페이지
+Background	배경
+Line colours	노선 색상
+Style	스타일
+A style that comes with openMapper	openMapper에 포함된 스타일
+A style you saved	저장한 스타일
+Start from a ready style: every setting below changes to it (the area stays)	준비된 스타일로 시작: 아래 설정이 모두 그 스타일 값으로 바뀝니다(영역은 그대로)
+Name of your style	스타일 이름
+The name the style is saved under	스타일을 저장할 이름
+Save style	스타일 저장
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	이 설정을 내 스타일로 저장해 앞으로 목록에 표시합니다(이름이 같은 스타일은 대체됩니다)
+Delete this style of yours from the list	내 스타일을 목록에서 삭제
+Save SVG…	SVG 저장…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	평면도를 SVG 도면으로 저장: 레이어마다 별도 그룹이라 Inkscape나 Illustrator에서 편집할 수 있고, 크기는 종이 위 실제 크기입니다
+Save PNG…	PNG 저장…
+Save the plan as a picture at the resolution beside	옆의 해상도로 평면도를 이미지로 저장
+Dots per inch of the PNG: 96 for a screen, 300 for print	PNG의 인치당 도트 수: 화면용은 96, 인쇄용은 300
+Page	페이지
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	종이 위 페이지 크기와 축척, PNG 긴 변의 픽셀 수(최대 14000: 더 큰 페이지는 더 낮은 해상도로 만듭니다)
+Whole map	맵 전체
+Every tile of the map	맵의 모든 타일
+Pick no tile (the whole map is shown until you pick one)	타일 선택 안 함(고르기 전까지 맵 전체 표시)
+Forget the rectangle (the whole map is shown until you draw one)	직사각형 지우기(그리기 전까지 맵 전체 표시)
+Paper	용지
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	페이지 크기: 축척에 맞춘 영역 크기, 또는 평면도를 맞춰 넣을 용지 크기
+Orientation	방향
+Which way the paper lies; Automatic turns it to suit the area	용지를 놓는 방향. "자동"은 영역에 맞게 돌립니다
+Automatic (1:5000)	자동(1:5000)
+Fit to the paper	용지에 맞춤
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	켬: 영역이 용지를 채웁니다("영역에 맞춤"이면 1:5000). 끔: 지정한 축척을 쓰고, 페이지는 영역 가운데에 놓입니다
+Common scales	자주 쓰는 축척
+Margin	여백
+The empty border round the plan	평면도 둘레의 빈 테두리
+The map's name	맵 이름
+The words above the plan (the map's name when left empty)	평면도 위의 문구(비워 두면 맵 이름)
+No background: the plan on a transparent page, to lay over something else	배경 없음: 투명한 페이지 위의 평면도로, 다른 것 위에 겹칠 수 있습니다
+The paper's colour all over, the tiles not marked	전체를 종이 색으로, 타일은 표시하지 않음
+The paper's colour, and the map's tiles filled with a colour of their own	종이 색에 더해 맵 타일을 별도의 색으로 채움
+The paper's colour (also the halo round the words)	종이 색(글자 둘레의 테두리 색이기도 함)
+The colour the tiles are filled with	타일을 채울 색
+The colour of the tiles' edges	타일 경계선 색
+Only the map's tiles	맵 타일만
+Fill the tiles the map has; where it has none stays paper	맵에 있는 타일을 채웁니다. 타일이 없는 곳은 종이 그대로입니다
+The whole rectangle	직사각형 전체
+Fill every tile of the rectangle round the map, the gaps too	맵을 둘러싼 직사각형의 모든 타일을 빈 곳까지 채웁니다
+Fill colour	채우기 색
+Edge colour	테두리 색
+Edge width on paper (0: none)	종이 위 테두리 두께(0: 없음)
+Line colour	선 색
+Line width on paper	종이 위 선 두께
+Text colour	글자 색
+The legend's panel	범례 배경
+Its words and edge	글자와 테두리
+Edge width on paper	종이 위 테두리 두께
+The smallest a tree is drawn (bigger crowns at their size)	나무를 그리는 최소 크기(더 큰 수관은 실제 크기)
+The dot's size on paper	종이 위 점 크기
+Text size in points	글자 크기(포인트)
+One edge round all the carriageways	모든 차도에 하나의 윤곽선
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	켬: 차도 윤곽선을 모든 차도 아래에 그려 구간과 교차로가 이음매 없이 이어집니다. 끔: 구간마다 따로 윤곽선이 있습니다
+A line's colour (taken in turn)	노선 색(차례로 사용)
+Colour of line	이 색의 노선
+Default colours	기본 색상
+Give the lines the twenty colours they start with	노선을 처음의 스무 가지 색으로 되돌립니다
+Font	글꼴
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	SVG가 지정하는 서체(미리보기와 PNG는 편집기 자체 글꼴 사용)
+Stop names in bold	정류장 이름 굵게
+Write the stops' names in bold letters	정류장 이름을 굵은 글씨로 씁니다
+Leave out labels that overlap	겹치는 라벨 생략
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	켬: 이미 쓴 이름(또는 정류장)을 가릴 이름은 옮기거나 생략합니다. 끔: 모든 이름을 씁니다
+The plan as it will be saved	저장될 모습의 평면도
+The whole map: pick tiles or drag a rectangle to say what goes on the page	맵 전체: 타일을 고르거나 직사각형을 드래그해 페이지에 들어갈 부분을 정하세요
+Look closer at the page (scroll to move about)	페이지 확대해서 보기(스크롤로 이동)
+Read the map again	맵 다시 읽기
+Read the map again for its plan (after editing it with the window open)	평면도를 위해 맵을 다시 읽습니다(창을 연 채로 맵을 편집한 뒤)
+Reading the map's roads, objects and houses…	맵의 도로, 오브젝트, 집을 읽는 중…
+Opening…	여는 중…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	맵 전체가 페이지에 들어갑니다. 일부만 고르려면 "타일"이나 "직사각형"을 선택하세요.
+Click tiles to add them to the plan or take them away.	타일을 클릭해 평면도에 넣거나 뺍니다.
+Drag a rectangle round what goes on the page.	페이지에 넣을 부분을 직사각형으로 드래그해 둘러싸세요.
+Click a tile to pick it or let it go	타일을 클릭해 선택하거나 해제
+Drag to draw the rectangle	드래그해서 직사각형 그리기
+The whole map	맵 전체
+Only the tiles you pick: click them on the Map area tab of the preview	고른 타일만: 미리보기의 "맵 영역" 탭에서 클릭하세요
+A rectangle you draw: drag it out on the Map area tab of the preview	직접 그리는 직사각형: 미리보기의 "맵 영역" 탭에서 드래그하세요
+Tiles picked:	선택한 타일:
+Drag a rectangle on the Map area tab	"맵 영역" 탭에서 직사각형을 드래그하세요
+Plan scale	평면도 축척
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	평면도가 맵보다 몇 배 작은지(1:1000: 1미터가 종이 위에서 1밀리미터, 1:5000: 그 5분의 1)
+Map area	맵 영역

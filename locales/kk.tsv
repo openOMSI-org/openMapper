@@ -4668,3 +4668,143 @@ Delete preset	Пресетті жою
 goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	openMapper себетіне жылжиды (content/openMapper/bin/presets), ол жерден оны қайтаруға болады.
 Move the preset to the bin	Пресетті себетке жылжыту
 Keep the preset	Пресетті қалдыру
+N	С
+Painted paving	Боялған жабын
+Verges and lawns	Жол жиектері мен көгалдар
+Squares and car parks	Алаңдар мен тұрақтар
+Pavements and footpaths	Тротуарлар мен жаяу жолдар
+Carriageways	Жүріс бөліктері
+Rail and tram tracks	Темір жол және трамвай рельстері
+Tram and trolleybus wires	Трамвай және троллейбус сымдары
+Bus lines' ways	Желілердің бағыттары
+Stop names	Аялдама атаулары
+Street names	Көше атаулары
+Legend	Шартты белгілер
+Scale bar	Масштаб сызғышы
+North arrow	Солтүстік көрсеткісі
+Title	Тақырып
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Асфальтпен, тас төсенішпен немесе қиыршық таспен боялған жер: кейбір карталар жол салудың орнына жерге бояумен салатын көшелер мен аулалар
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Көлдер мен өзендер: жер тайл суынан төмен жатқан жерлер және су текстурасымен салынған сплайндар
+The grass strips of roads and objects (verges, central reservations, lawns)	Жолдар мен нысандардың шөп жолақтары (жол жиектері, бөлгіш жолақтар, көгалдар)
+Paved ground with no traffic lanes: squares, car parks, yards	Қозғалыс жолақтары жоқ төселген жер: алаңдар, тұрақтар, аулалар
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Жолдар мен нысандардың профильдері салатын тротуарлар, жиектер мен жаяу жолдар
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Нақты еніндегі жүріс бөліктері: жол профильдерінен, қиылыс және көше нысандарынан
+Each track's centre line, where its rail path runs	Әр рельстің ось сызығы, оның рельс жолы өтетін жерде
+Footprints of the houses: the roofs of the map's objects seen from above	Үйлердің контурлары: карта нысандарының жоғарыдан көрінген шатырлары
+Each tree as a crown of its size	Әр ағаш өз өлшеміндегі кронасымен
+Overhead wires: wire splines and openOMSI's trolleybus spans	Байланыс желісі: сым сплайндары және openOMSI троллейбус желісінің аралықтары
+Each line's way along the roads, in its own colour	Әр желінің жолдар бойымен өтетін бағыты, өз түсімен
+The edges of the map's tiles	Карта тайлдарының шекаралары
+A dot at every bus stop	Әр автобус аялдамасында бір нүкте
+Each stop's name, once for the stops on both sides of a road	Әр аялдаманың атауы, жолдың екі жағындағы аялдамаларға бір рет
+The names street signs carry, written along their streets	Көше тақтайшаларындағы атаулар, өз көшелерінің бойымен жазылған
+The key of the lines' colours and the layers shown	Желі түстері мен көрсетілген қабаттардың түсіндірмесі
+A bar of a round length and the scale (1:N)	Бүтін ұзындықтағы сызғыш және масштаб (1:N)
+An arrow pointing north	Солтүстікті көрсететін көрсеткі
+The map's name above the plan	Жоспардың үстіндегі карта атауы
+None (transparent)	Жоқ (мөлдір)
+Solid colour	Тұтас түс
+Tile fill	Тайлдарды толтыру
+Fit to the area	Аумақ өлшемі бойынша
+Portrait	Кітаптық
+Landscape	Альбомдық
+Sans serif	Серифсіз
+Serif	Серифті
+Condensed	Сығылған
+Monospace	Біркелкі енді
+Detailed plan	Толық жоспар
+Clean schematic	Таза схема
+Transit map	Көлік схемасы
+Blueprint	Сызба
+Print-friendly	Басып шығаруға
+Plan of the map	Карта жоспары
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	Картаның жоғарыдан көрінісі, қалай салынған болса, солай: әр жол өз енімен және тротуарларымен, нысандардан жасалған қиылыстар мен көшелер, үйлер, су, рельстер, желілер мен аялдамалар. Әр түрге бөлек қабаты бар SVG ретінде немесе PNG ретінде сақталады.
+Area and page	Аумақ және бет
+Background	Фон
+Line colours	Желі түстері
+Style	Стиль
+A style that comes with openMapper	openMapper-мен бірге келетін стиль
+A style you saved	Сіз сақтаған стиль
+Start from a ready style: every setting below changes to it (the area stays)	Дайын стильден бастау: төмендегі барлық баптаулар соған ауысады (аумақ өзгермейді)
+Name of your style	Стиліңіздің атауы
+The name the style is saved under	Стиль сақталатын атау
+Save style	Стильді сақтау
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Осы баптауларды өз стиліңіз ретінде сақтау, ол бұдан былай тізімде болады (аттас стиль ауыстырылады)
+Delete this style of yours from the list	Осы стиліңізді тізімнен жою
+Save SVG…	SVG сақтау…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Жоспарды SVG сызбасы ретінде сақтау: әр қабат Inkscape немесе Illustrator-да өңдеуге арналған жеке топ, қағаздағы өлшемінде
+Save PNG…	PNG сақтау…
+Save the plan as a picture at the resolution beside	Жоспарды жанындағы ажыратымдылықпен сурет ретінде сақтау
+Dots per inch of the PNG: 96 for a screen, 300 for print	PNG-нің дюймдегі нүкте саны: экран үшін 96, басып шығару үшін 300
+Page	Бет
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	Беттің қағаздағы өлшемі мен масштабы; PNG-нің ұзын жағы пиксельмен (ең көбі 14000: үлкенірек бет төменірек ажыратымдылықпен жасалады)
+Whole map	Бүкіл карта
+Every tile of the map	Картаның барлық тайлдары
+Pick no tile (the whole map is shown until you pick one)	Тайл таңдамау (біреуін таңдағанша бүкіл карта көрсетіледі)
+Forget the rectangle (the whole map is shown until you draw one)	Тікбұрышты ұмыту (жаңасын сызғанша бүкіл карта көрсетіледі)
+Paper	Қағаз
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	Беттің өлшемі: масштабтағы аумақтың өлшеміндей немесе жоспар сыйғызылатын қағаз форматы
+Orientation	Бағдар
+Which way the paper lies; Automatic turns it to suit the area	Қағаздың қалай жататыны; «Автоматты» оны аумаққа қарай бұрады
+Automatic (1:5000)	Автоматты (1:5000)
+Fit to the paper	Қағазға сыйғызу
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Қосулы: аумақ қағазды толтырады («Аумақ өлшемі бойынша» кезінде: 1:5000). Өшірулі: сіз берген масштаб, бет аумақтың ортасында
+Common scales	Жиі қолданылатын масштабтар
+Margin	Шет өрістері
+The empty border round the plan	Жоспардың айналасындағы бос жиек
+The map's name	Карта атауы
+The words above the plan (the map's name when left empty)	Жоспардың үстіндегі мәтін (бос қалдырылса, карта атауы)
+No background: the plan on a transparent page, to lay over something else	Фонсыз: жоспар мөлдір бетте, басқа нәрсенің үстіне салу үшін
+The paper's colour all over, the tiles not marked	Барлық жерде қағаз түсі, тайлдар белгіленбейді
+The paper's colour, and the map's tiles filled with a colour of their own	Қағаз түсі, ал карта тайлдары өз түсімен толтырылады
+The paper's colour (also the halo round the words)	Қағаз түсі (жазулар айналасындағы ореол да)
+The colour the tiles are filled with	Тайлдар толтырылатын түс
+The colour of the tiles' edges	Тайл шекараларының түсі
+Only the map's tiles	Тек карта тайлдары
+Fill the tiles the map has; where it has none stays paper	Картада бар тайлдарды толтыру; тайл жоқ жер қағаз болып қалады
+The whole rectangle	Бүкіл тікбұрыш
+Fill every tile of the rectangle round the map, the gaps too	Картаны қамтитын тікбұрыштың барлық тайлдарын, бос орындарымен қоса толтыру
+Fill colour	Толтыру түсі
+Edge colour	Контур түсі
+Edge width on paper (0: none)	Қағаздағы контур қалыңдығы (0: жоқ)
+Line colour	Сызық түсі
+Line width on paper	Қағаздағы сызық қалыңдығы
+Text colour	Мәтін түсі
+The legend's panel	Шартты белгілер фоны
+Its words and edge	Оның мәтіні мен рамкасы
+Edge width on paper	Қағаздағы контур қалыңдығы
+The smallest a tree is drawn (bigger crowns at their size)	Ағаштың ең кіші сызылатын өлшемі (үлкен кроналар өз өлшемінде)
+The dot's size on paper	Қағаздағы нүкте өлшемі
+Text size in points	Мәтін өлшемі пунктпен
+One edge round all the carriageways	Барлық жүріс бөліктеріне ортақ контур
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Қосулы: жүріс бөлігінің контуры бәрінің астына сызылады, сондықтан бөліктер мен қиылыстар тігіссіз жалғасады. Өшірулі: әр бөліктің өз контуры бар
+A line's colour (taken in turn)	Желі түсі (кезекпен беріледі)
+Colour of line	Желінің түсі
+Default colours	Әдепкі түстер
+Give the lines the twenty colours they start with	Желілерге бастапқы жиырма түсін қайтару
+Font	Қаріп
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	SVG сұрайтын қаріп (алдын ала қарау мен PNG өңдегіштің өз қарпін пайдаланады)
+Stop names in bold	Аялдама атаулары жуан қаріппен
+Write the stops' names in bold letters	Аялдама атауларын жуан әріптермен жазу
+Leave out labels that overlap	Қабаттасқан жазуларды алып тастау
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Қосулы: бұрын жазылған жазуды (немесе аялдаманы) жабатын атау жылжытылады немесе алынып тасталады. Өшірулі: барлық атау жазылады
+The plan as it will be saved	Жоспар сақталатын түрінде
+The whole map: pick tiles or drag a rectangle to say what goes on the page	Бүкіл карта: бетке не түсетінін көрсету үшін тайлдарды таңдаңыз немесе тікбұрыш созып сызыңыз
+Look closer at the page (scroll to move about)	Бетті жақыннан қарау (жылжу үшін айналдырыңыз)
+Read the map again	Картаны қайта оқу
+Read the map again for its plan (after editing it with the window open)	Жоспар үшін картаны қайта оқу (терезе ашық тұрғанда өңдегеннен кейін)
+Reading the map's roads, objects and houses…	Картаның жолдары, нысандары мен үйлері оқылуда…
+Opening…	Ашылуда…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	Бетке бүкіл карта түседі. Оның бір бөлігін алу үшін «Тайлдар» немесе «Тікбұрыш» таңдаңыз.
+Click tiles to add them to the plan or take them away.	Тайлдарды жоспарға қосу немесе алып тастау үшін оларды басыңыз.
+Drag a rectangle round what goes on the page.	Бетке түсетін нәрсенің айналасына тікбұрыш созып сызыңыз.
+Click a tile to pick it or let it go	Тайлды басу оны таңдайды немесе таңдаудан шығарады
+Drag to draw the rectangle	Тікбұрыш сызу үшін сүйреңіз
+The whole map	Бүкіл карта
+Only the tiles you pick: click them on the Map area tab of the preview	Тек сіз таңдаған тайлдар: оларды алдын ала қараудың «Карта аумағы» қойындысында басыңыз
+A rectangle you draw: drag it out on the Map area tab of the preview	Сіз сызатын тікбұрыш: оны алдын ала қараудың «Карта аумағы» қойындысында созып сызыңыз
+Tiles picked:	Таңдалған тайлдар:
+Drag a rectangle on the Map area tab	«Карта аумағы» қойындысында тікбұрыш созып сызыңыз
+Plan scale	Жоспар масштабы
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Жоспар картадан неше есе кіші (1:1000: метр қағазда миллиметр болады; 1:5000: миллиметрдің бестен бірі)
+Map area	Карта аумағы

@@ -144,6 +144,7 @@ mod ui_mesh;
 mod ui_shape;
 mod ui_minimap;
 mod ui_merge;
+mod ui_plan;
 mod ui_osm;
 mod ui_outliner;
 mod ui_path_rules;

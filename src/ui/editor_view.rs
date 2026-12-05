@@ -74,6 +74,7 @@ pub fn editor(root: &mut egui::Ui, st: &mut UiState, u: EditorUi, actions: &mut 
     st.groups.window(&ctx, ed, lib, actions);
     history_window(&ctx, st, ed, actions);
     st.merge.window(&ctx, ed, lib);
+    st.plan.window(&ctx, ed);
     crate::ui_palette::window(&ctx, st, ed, actions);
     st.vcs.window(&ctx, ed, actions);
     if let Some(doc) = &ed.doc {

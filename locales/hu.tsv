@@ -4668,3 +4668,143 @@ Delete preset	Készlet törlése
 goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	az openMapper kukájába kerül (content/openMapper/bin/presets), ahonnan visszavehető.
 Move the preset to the bin	A készlet áthelyezése a kukába
 Keep the preset	A készlet megtartása
+N	É
+Painted paving	Festett burkolat
+Verges and lawns	Útpadkák és gyepek
+Squares and car parks	Terek és parkolók
+Pavements and footpaths	Járdák és gyalogutak
+Carriageways	Úttestek
+Rail and tram tracks	Vasúti és villamossínek
+Tram and trolleybus wires	Villamos- és trolibusz-felsővezeték
+Bus lines' ways	Buszjáratok útvonalai
+Stop names	Megállónevek
+Street names	Utcanevek
+Legend	Jelmagyarázat
+Scale bar	Aránymérték
+North arrow	Északjel
+Title	Cím
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Aszfalttal, macskakővel vagy kaviccsal festett talaj: utcák és udvarok, amelyeket egyes térképek utak helyett a terepre festenek
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Tavak és folyók: ahol a talaj a csempe vize alatt van, valamint a víztextúrás spline-ok
+The grass strips of roads and objects (verges, central reservations, lawns)	Az utak és objektumok füves sávjai (padkák, középső elválasztósávok, gyepek)
+Paved ground with no traffic lanes: squares, car parks, yards	Burkolt területek forgalmi sávok nélkül: terek, parkolók, udvarok
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Járdák, szegélyek és gyalogutak, ahogy az utak és objektumok profiljai lerakják őket
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Az úttestek valós szélességben, az utak profiljaiból és a csomópont- és utcaobjektumokból
+Each track's centre line, where its rail path runs	Minden vágány tengelye, ott, ahol a sínpályája halad
+Footprints of the houses: the roofs of the map's objects seen from above	A házak alaprajza: a térkép objektumainak tetői felülről
+Each tree as a crown of its size	Minden fa a saját méretű koronájaként
+Overhead wires: wire splines and openOMSI's trolleybus spans	Felsővezetékek: vezeték-spline-ok és az openOMSI trolibusz-vezetékszakaszai
+Each line's way along the roads, in its own colour	Minden járat útvonala az utakon, a saját színével
+The edges of the map's tiles	A térkép csempéinek határai
+A dot at every bus stop	Egy pont minden megállónál
+Each stop's name, once for the stops on both sides of a road	Minden megálló neve, az út két oldalán álló megállóknál csak egyszer
+The names street signs carry, written along their streets	Az utcanévtáblák nevei, az utcájuk mentén kiírva
+The key of the lines' colours and the layers shown	A járatok színeinek és a látható rétegeknek a magyarázata
+A bar of a round length and the scale (1:N)	Kerek hosszúságú vonal és a méretarány (1:N)
+An arrow pointing north	Északra mutató nyíl
+The map's name above the plan	A térkép neve a rajz fölött
+None (transparent)	Nincs (átlátszó)
+Solid colour	Egyszínű
+Tile fill	Csempekitöltés
+Fit to the area	Igazítás a területhez
+Portrait	Álló
+Landscape	Fekvő
+Sans serif	Talpatlan
+Serif	Talpas
+Condensed	Keskeny
+Monospace	Fix szélességű
+Detailed plan	Részletes rajz
+Clean schematic	Letisztult séma
+Transit map	Közlekedési térkép
+Blueprint	Tervrajz
+Print-friendly	Nyomtatásbarát
+Plan of the map	Térképrajz
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	A térkép felülről, ahogy meg van építve: minden út a saját szélességében a járdáival, az objektumokból álló csomópontok és utcák, házak, víz, sínek, a járatok és a megállók. SVG-ként menthető, minden elemfajtának külön réteggel, vagy PNG-ként.
+Area and page	Terület és oldal
+Background	Háttér
+Line colours	Járatszínek
+Style	Stílus
+A style that comes with openMapper	Az openMapper beépített stílusa
+A style you saved	Egy általad mentett stílus
+Start from a ready style: every setting below changes to it (the area stays)	Indulj egy kész stílusból: minden alábbi beállítás arra vált (a terület marad)
+Name of your style	A stílusod neve
+The name the style is saved under	A név, amelyen a stílus mentésre kerül
+Save style	Stílus mentése
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Ezeknek a beállításoknak a mentése saját stílusként, amely ezentúl megjelenik a listában (az azonos nevű lecserélődik)
+Delete this style of yours from the list	Ennek a saját stílusnak a törlése a listából
+Save SVG…	SVG mentése…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	A rajz mentése SVG-ként: minden réteg külön csoportban, az Inkscape vagy az Illustrator programban szerkeszthetően, papíron mért méretben
+Save PNG…	PNG mentése…
+Save the plan as a picture at the resolution beside	A rajz mentése képként a mellette megadott felbontásban
+Dots per inch of the PNG: 96 for a screen, 300 for print	A PNG pont/hüvelyk értéke: képernyőre 96, nyomtatáshoz 300
+Page	Oldal
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	Az oldal mérete papíron és a méretarány; a PNG hosszabbik oldala pixelben (legfeljebb 14000: a nagyobb oldal kisebb felbontással készül)
+Whole map	Teljes térkép
+Every tile of the map	A térkép összes csempéje
+Pick no tile (the whole map is shown until you pick one)	Egy csempe se legyen kiválasztva (amíg nem választasz, a teljes térkép látszik)
+Forget the rectangle (the whole map is shown until you draw one)	A téglalap elvetése (amíg nem rajzolsz újat, a teljes térkép látszik)
+Paper	Papír
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	Az oldal mérete: akkora, mint a terület a méretarányban, vagy egy papírméret, amelyre a rajz illeszkedik
+Orientation	Tájolás
+Which way the paper lies; Automatic turns it to suit the area	Hogyan áll a papír; az „Automatikus” a területhez fordítja
+Automatic (1:5000)	Automatikus (1:5000)
+Fit to the paper	Igazítás a papírhoz
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Be: a terület kitölti a papírt („Igazítás a területhez” esetén: 1:5000). Ki: a megadott méretarány, az oldal a terület közepére igazítva
+Common scales	Gyakori méretarányok
+Margin	Margó
+The empty border round the plan	Az üres sáv a rajz körül
+The map's name	A térkép neve
+The words above the plan (the map's name when left empty)	A rajz fölötti szöveg (üresen hagyva a térkép neve)
+No background: the plan on a transparent page, to lay over something else	Nincs háttér: a rajz átlátszó oldalon, hogy valami másra lehessen rátenni
+The paper's colour all over, the tiles not marked	A papír színe mindenhol, a csempék nincsenek jelölve
+The paper's colour, and the map's tiles filled with a colour of their own	A papír színe, a térkép csempéi pedig saját színnel kitöltve
+The paper's colour (also the halo round the words)	A papír színe (a feliratok körüli szegély is)
+The colour the tiles are filled with	A csempék kitöltőszíne
+The colour of the tiles' edges	A csempék határának színe
+Only the map's tiles	Csak a térkép csempéi
+Fill the tiles the map has; where it has none stays paper	A térkép meglévő csempéinek kitöltése; ahol nincs csempe, ott papír marad
+The whole rectangle	A teljes téglalap
+Fill every tile of the rectangle round the map, the gaps too	A térképet körülvevő téglalap összes csempéjének kitöltése, a hézagokat is beleértve
+Fill colour	Kitöltőszín
+Edge colour	Körvonal színe
+Edge width on paper (0: none)	Körvonal vastagsága papíron (0: nincs)
+Line colour	Vonal színe
+Line width on paper	Vonalvastagság papíron
+Text colour	Szöveg színe
+The legend's panel	Jelmagyarázat háttere
+Its words and edge	Szövege és kerete
+Edge width on paper	Körvonal vastagsága papíron
+The smallest a tree is drawn (bigger crowns at their size)	A legkisebb méret, amellyel egy fa megjelenik (a nagyobb koronák a saját méretükben)
+The dot's size on paper	A pont mérete papíron
+Text size in points	Szövegméret pontban
+One edge round all the carriageways	Közös körvonal az összes úttest körül
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Be: az úttestek körvonala mindegyik alá rajzolódik, így a szakaszok és a csomópontok varrat nélkül illeszkednek. Ki: minden szakasznak saját körvonala van
+A line's colour (taken in turn)	Egy járat színe (sorban kiosztva)
+Colour of line	Járat színe:
+Default colours	Alapértelmezett színek
+Give the lines the twenty colours they start with	A járatok visszakapják a húsz kezdő színüket
+Font	Betűtípus
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	Az SVG-ben megadott betűtípus (az előnézet és a PNG a szerkesztő saját betűtípusát használja)
+Stop names in bold	Megállónevek félkövéren
+Write the stops' names in bold letters	A megállók nevei félkövér betűvel
+Leave out labels that overlap	Átfedő feliratok kihagyása
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Be: az a név, amely eltakarna egy már kiírtat (vagy egy megállót), elmozdul vagy kimarad. Ki: minden név kiíródik
+The plan as it will be saved	A rajz úgy, ahogy el lesz mentve
+The whole map: pick tiles or drag a rectangle to say what goes on the page	A teljes térkép: válassz csempéket vagy húzz ki egy téglalapot, hogy megadd, mi kerüljön az oldalra
+Look closer at the page (scroll to move about)	Az oldal közelebbi megtekintése (görgetéssel mozoghatsz)
+Read the map again	Térkép újraolvasása
+Read the map again for its plan (after editing it with the window open)	A térkép újraolvasása a rajzhoz (ha nyitott ablak mellett szerkesztetted)
+Reading the map's roads, objects and houses…	A térkép útjainak, objektumainak és házainak beolvasása…
+Opening…	Megnyitás…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	A teljes térkép kerül az oldalra. Válaszd a „Csempék” vagy a „Téglalap” lehetőséget, ha csak egy részét akarod.
+Click tiles to add them to the plan or take them away.	Kattints a csempékre, hogy hozzáadd őket a rajzhoz, vagy kivedd őket.
+Drag a rectangle round what goes on the page.	Húzz ki egy téglalapot aköré, ami az oldalra kerül.
+Click a tile to pick it or let it go	Kattints egy csempére a kiválasztásához vagy elengedéséhez
+Drag to draw the rectangle	Húzással rajzold meg a téglalapot
+The whole map	A teljes térkép
+Only the tiles you pick: click them on the Map area tab of the preview	Csak a kiválasztott csempék: kattints rájuk az előnézet „Térképterület” lapján
+A rectangle you draw: drag it out on the Map area tab of the preview	Egy általad rajzolt téglalap: húzd ki az előnézet „Térképterület” lapján
+Tiles picked:	Kiválasztott csempék:
+Drag a rectangle on the Map area tab	Húzz ki egy téglalapot a „Térképterület” lapon
+Plan scale	A rajz méretaránya
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Hányszor kisebb a rajz a térképnél (1:1000: egy méter a papíron egy milliméter; 1:5000: annak ötöde)
+Map area	Térképterület

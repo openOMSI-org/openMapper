@@ -257,6 +257,8 @@ pub struct UiState {
     pub palette: crate::ui_palette::Palette,
     /// Map > Tiles from another map.
     pub merge: crate::ui_merge::MergeWindow,
+    /// File > Export a plan of the map.
+    pub plan: crate::ui_plan::PlanWindow,
     pub object_cat: Option<Category>,
     pub spline_cat: Option<Category>,
     pub new_map: Option<crate::ui_newmap::NewMapForm>,
@@ -346,6 +348,7 @@ impl Default for UiState {
             views: Default::default(),
             palette: Default::default(),
             merge: Default::default(),
+            plan: Default::default(),
             object_cat: None,
             spline_cat: None,
             new_map: None,

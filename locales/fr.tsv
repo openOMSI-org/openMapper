@@ -4666,3 +4666,143 @@ Delete preset	Supprimer le préréglage
 goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	va dans la corbeille d'openMapper (content/openMapper/bin/presets), d'où il peut être récupéré.
 Move the preset to the bin	Mettre le préréglage à la corbeille
 Keep the preset	Garder le préréglage
+N	N
+Painted paving	Revêtement peint
+Verges and lawns	Accotements et pelouses
+Squares and car parks	Places et parkings
+Pavements and footpaths	Trottoirs et sentiers
+Carriageways	Chaussées
+Rail and tram tracks	Voies ferrées et de tram
+Tram and trolleybus wires	Caténaires de tram et de trolleybus
+Bus lines' ways	Parcours des lignes de bus
+Stop names	Noms des arrêts
+Street names	Noms des rues
+Legend	Légende
+Scale bar	Barre d'échelle
+North arrow	Flèche du nord
+Title	Titre
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Sol peint d'asphalte, de pavés ou de gravier : les rues et les cours que certaines cartes peignent sur le terrain au lieu de poser des routes
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Lacs et rivières : là où le sol est sous l'eau d'une tuile, et les splines posés avec une texture d'eau
+The grass strips of roads and objects (verges, central reservations, lawns)	Les bandes d'herbe des routes et des objets (accotements, terre-pleins centraux, pelouses)
+Paved ground with no traffic lanes: squares, car parks, yards	Sol revêtu sans voies de circulation : places, parkings, cours
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Trottoirs, bordures et sentiers, tels que les posent les profils des routes et des objets
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Les chaussées à leur vraie largeur, d'après les profils des routes et les objets de carrefour et de rue
+Each track's centre line, where its rail path runs	L'axe de chaque voie, là où passe son chemin de rail
+Footprints of the houses: the roofs of the map's objects seen from above	Emprises des maisons : les toits des objets de la carte vus d'en haut
+Each tree as a crown of its size	Chaque arbre comme une couronne de sa taille
+Overhead wires: wire splines and openOMSI's trolleybus spans	Caténaires : splines de fil et tronçons de trolleybus d'openOMSI
+Each line's way along the roads, in its own colour	Le parcours de chaque ligne le long des routes, dans sa propre couleur
+The edges of the map's tiles	Les bords des tuiles de la carte
+A dot at every bus stop	Un point à chaque arrêt de bus
+Each stop's name, once for the stops on both sides of a road	Le nom de chaque arrêt, une seule fois pour les arrêts des deux côtés d'une route
+The names street signs carry, written along their streets	Les noms des plaques de rue, écrits le long de leurs rues
+The key of the lines' colours and the layers shown	La clé des couleurs des lignes et des couches affichées
+A bar of a round length and the scale (1:N)	Une barre d'une longueur ronde et l'échelle (1:N)
+An arrow pointing north	Une flèche pointant vers le nord
+The map's name above the plan	Le nom de la carte au-dessus du plan
+None (transparent)	Aucun (transparent)
+Solid colour	Couleur unie
+Tile fill	Remplissage des tuiles
+Fit to the area	Ajusté à la zone
+Portrait	Portrait
+Landscape	Paysage
+Sans serif	Sans empattement
+Serif	Avec empattement
+Condensed	Étroite
+Monospace	Chasse fixe
+Detailed plan	Plan détaillé
+Clean schematic	Schéma épuré
+Transit map	Plan de réseau
+Blueprint	Bleu d'architecte
+Print-friendly	Pour l'impression
+Plan of the map	Plan de la carte
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	La carte vue d'en haut, telle qu'elle est construite : chaque route à sa largeur avec ses trottoirs, les carrefours et les rues faits d'objets, les maisons, l'eau, les voies, les lignes et les arrêts. Enregistrée en SVG avec une couche pour chaque type d'élément, ou en PNG.
+Area and page	Zone et page
+Background	Fond
+Line colours	Couleurs des lignes
+Style	Style
+A style that comes with openMapper	Un style fourni avec openMapper
+A style you saved	Un style que vous avez enregistré
+Start from a ready style: every setting below changes to it (the area stays)	Partir d'un style prêt : tous les réglages ci-dessous prennent les siens (la zone reste)
+Name of your style	Nom de votre style
+The name the style is saved under	Le nom sous lequel le style est enregistré
+Save style	Enregistrer le style
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Garder ces réglages comme votre propre style, proposé désormais dans la liste (un style du même nom est remplacé)
+Delete this style of yours from the list	Supprimer ce style personnel de la liste
+Save SVG…	Enregistrer en SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Enregistrer le plan comme dessin SVG : chaque couche dans son propre groupe, à modifier dans Inkscape ou Illustrator, à sa taille sur papier
+Save PNG…	Enregistrer en PNG…
+Save the plan as a picture at the resolution beside	Enregistrer le plan comme image à la résolution indiquée à côté
+Dots per inch of the PNG: 96 for a screen, 300 for print	Points par pouce du PNG : 96 pour un écran, 300 pour l'impression
+Page	Page
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	La taille de la page sur papier et son échelle ; le plus grand côté du PNG en pixels (14000 au plus : une page plus grande est rendue à une résolution plus basse)
+Whole map	Carte entière
+Every tile of the map	Toutes les tuiles de la carte
+Pick no tile (the whole map is shown until you pick one)	Ne choisir aucune tuile (la carte entière est affichée tant que vous n'en choisissez pas)
+Forget the rectangle (the whole map is shown until you draw one)	Oublier le rectangle (la carte entière est affichée tant que vous n'en tracez pas)
+Paper	Papier
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	La taille de la page : aussi grande que la zone à l'échelle, ou un format de papier dans lequel le plan est ajusté
+Orientation	Orientation
+Which way the paper lies; Automatic turns it to suit the area	Le sens du papier ; Automatique le tourne selon la zone
+Automatic (1:5000)	Automatique (1:5000)
+Fit to the paper	Ajuster au papier
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Activé : la zone remplit le papier (avec Ajusté à la zone : 1:5000). Désactivé : l'échelle que vous donnez, la page centrée sur la zone
+Common scales	Échelles courantes
+Margin	Marge
+The empty border round the plan	La bordure vide autour du plan
+The map's name	Nom de la carte
+The words above the plan (the map's name when left empty)	Le texte au-dessus du plan (le nom de la carte s'il est laissé vide)
+No background: the plan on a transparent page, to lay over something else	Pas de fond : le plan sur une page transparente, à superposer à autre chose
+The paper's colour all over, the tiles not marked	La couleur du papier partout, les tuiles non marquées
+The paper's colour, and the map's tiles filled with a colour of their own	La couleur du papier, et les tuiles de la carte remplies d'une couleur à elles
+The paper's colour (also the halo round the words)	La couleur du papier (aussi le halo autour des textes)
+The colour the tiles are filled with	La couleur de remplissage des tuiles
+The colour of the tiles' edges	La couleur des bords des tuiles
+Only the map's tiles	Seulement les tuiles de la carte
+Fill the tiles the map has; where it has none stays paper	Remplir les tuiles que la carte possède ; là où elle n'en a pas, le papier reste
+The whole rectangle	Le rectangle entier
+Fill every tile of the rectangle round the map, the gaps too	Remplir toutes les tuiles du rectangle autour de la carte, les trous aussi
+Fill colour	Couleur de remplissage
+Edge colour	Couleur du contour
+Edge width on paper (0: none)	Épaisseur du contour sur papier (0 : aucun)
+Line colour	Couleur du trait
+Line width on paper	Épaisseur du trait sur papier
+Text colour	Couleur du texte
+The legend's panel	Le fond de la légende
+Its words and edge	Son texte et son cadre
+Edge width on paper	Épaisseur du contour sur papier
+The smallest a tree is drawn (bigger crowns at their size)	La plus petite taille à laquelle un arbre est dessiné (les couronnes plus grandes à leur taille)
+The dot's size on paper	La taille du point sur papier
+Text size in points	Taille du texte en points
+One edge round all the carriageways	Un seul contour autour de toutes les chaussées
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Activé : le contour des chaussées est dessiné sous toutes, pour que tronçons et carrefours se raccordent sans couture. Désactivé : chaque tronçon a son propre contour
+A line's colour (taken in turn)	La couleur d'une ligne (prise à tour de rôle)
+Colour of line	Couleur de la ligne
+Default colours	Couleurs par défaut
+Give the lines the twenty colours they start with	Redonner aux lignes leurs vingt couleurs de départ
+Font	Police
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	La police demandée par le SVG (l'aperçu et le PNG utilisent celle de l'éditeur)
+Stop names in bold	Noms des arrêts en gras
+Write the stops' names in bold letters	Écrire les noms des arrêts en gras
+Leave out labels that overlap	Omettre les étiquettes qui se chevauchent
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Activé : un nom qui en couvrirait un déjà écrit (ou un arrêt) est déplacé ou omis. Désactivé : tous les noms sont écrits
+The plan as it will be saved	Le plan tel qu'il sera enregistré
+The whole map: pick tiles or drag a rectangle to say what goes on the page	La carte entière : choisissez des tuiles ou tracez un rectangle pour dire ce qui va sur la page
+Look closer at the page (scroll to move about)	Regarder la page de plus près (faire défiler pour se déplacer)
+Read the map again	Relire la carte
+Read the map again for its plan (after editing it with the window open)	Relire la carte pour son plan (après l'avoir modifiée avec la fenêtre ouverte)
+Reading the map's roads, objects and houses…	Lecture des routes, objets et maisons de la carte…
+Opening…	Ouverture…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	La carte entière va sur la page. Choisissez Tuiles ou Rectangle pour en prendre une partie.
+Click tiles to add them to the plan or take them away.	Cliquez sur des tuiles pour les ajouter au plan ou les retirer.
+Drag a rectangle round what goes on the page.	Tracez un rectangle autour de ce qui va sur la page.
+Click a tile to pick it or let it go	Cliquez sur une tuile pour la choisir ou la relâcher
+Drag to draw the rectangle	Glissez pour tracer le rectangle
+The whole map	La carte entière
+Only the tiles you pick: click them on the Map area tab of the preview	Seulement les tuiles que vous choisissez : cliquez dessus dans l'onglet Zone de la carte de l'aperçu
+A rectangle you draw: drag it out on the Map area tab of the preview	Un rectangle que vous tracez : étirez-le dans l'onglet Zone de la carte de l'aperçu
+Tiles picked:	Tuiles choisies :
+Drag a rectangle on the Map area tab	Tracez un rectangle dans l'onglet Zone de la carte
+Plan scale	Échelle du plan
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Combien de fois le plan est plus petit que la carte (1:1000 : un mètre fait un millimètre sur papier ; 1:5000 : un cinquième de millimètre)
+Map area	Zone de la carte
