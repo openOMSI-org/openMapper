@@ -78,9 +78,12 @@ impl Editor {
         let c = self.cursor?;
         let at = if self.snap_grid { self.snap_point(c.truncate()) } else { c.truncate() };
         let turn = p.turn;
-        if !self.shift_held && !p.ends.is_empty() {
+        // (a piece left out for its missing file catches nothing)
+        let gone = |e: &&place::End| p.leave_out_missing && p.tile.splines.get(e.index).is_some_and(|s| p.missing.iter().any(|m| m.eq_ignore_ascii_case(&s.file)));
+        let ends: Vec<place::End> = p.ends.iter().filter(|e| !gone(e)).cloned().collect();
+        if !self.shift_held && !ends.is_empty() {
             let catches: Vec<(DVec3, f64)> = place::map_free_ends(doc, at, p.radius + place::REACH, &Default::default()).into_iter().map(|e| (e.0, e.1)).collect();
-            if let Some(pose) = place::catch(&p.ends, at, turn, &catches) {
+            if let Some(pose) = place::catch(&ends, at, turn, &catches) {
                 return Some(pose);
             }
         }
