@@ -3541,3 +3541,160 @@ Branch created; now on	Rama creada; ahora en
 Branch created:	Rama creada:
 New branch from here	Rama nueva desde aquí
 A new branch that starts from this version	Una rama nueva que empieza en esta versión
+not saved yet: its files are made when it is saved	aún no guardado: sus archivos se crean al guardar
+the crossing piece	el cruce
+Lay the wire again with its wire set	Volver a colocar el cable con su kit
+Straight	Recta
+A two-way street wired both ways, a section insulator in one wire	Una calle de doble sentido con cable en ambos sentidos, un aislador de sección en uno de ellos
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Una curva en ángulo recto: los soportes están más juntos para que el cable siga sobre el carril
+A branch leaving the line: a frog where the wire splits	Una ramificación que sale de la línea: un desvío donde el cable se divide
+Two wired streets crossing: a crossing piece where the wires cross	Dos calles con cable que se cruzan: un cruce donde se cruzan los cables
+A T junction: right turns in and out, a frog at each	Un cruce en T: giros a la derecha de entrada y salida, un desvío en cada uno
+Drag: turn · scroll: nearer · double-click: back	Arrastrar: girar · rueda: acercar · doble clic: volver
+Masts with arms	Postes con ménsulas
+Span wires	Cables transversales
+Wires only	Solo cables
+A mast at the kerb beside each pair of wires, its arm reaching over them	Un poste junto al bordillo al lado de cada par de cables, con su ménsula sobre ellos
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Dos postes a los lados de la calle con un cable entre ellos; cada par de cables sobre la calle cuelga de él
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Solo los cables, nada los sujeta (bajo un puente, o con postes que ya están en el mapa)
+steel tube	tubo de acero
+concrete	hormigón
+City span wires	Cables transversales urbanos
+Poles either side of the street, a wire across it every 30 m; the usual city line	Postes a ambos lados de la calle, un cable de lado a lado cada 30 m; la línea urbana habitual
+Side masts with arms	Postes laterales con ménsulas
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Un poste de acero verde junto al bordillo, con su ménsula sobre los cables; calles anchas o tranquilas
+Concrete masts	Postes de hormigón
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Postes cuadrados grises de hormigón con ménsulas, cable algo más alto; afueras y cocheras
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Los cables con sus desvíos y aisladores, sin nada que los sujete: bajo puentes, o sobre postes que el mapa ya tiene
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	La red aérea bajo la que circulan los trolebuses. openMapper coloca en el mapa sus splines de cable, postes y desvíos, que muestra OMSI 2, y escribe trolley.txt junto al mapa, con el que circulan los trolebuses de openOMSI.
+Make the map's wire with its first section; then lay it over roads	Crear la red del mapa con su primera sección; después colocarla sobre las calles
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Un mapa hecho para OMSI 2 que ya dibuja su cable con splines (un par de hilos finos): un vano a lo largo de cada uno, como los lee openOMSI
+The wire set and laying the wire	El kit y la colocación del cable
+Stretches fed by one substation, and the insulators between them	Tramos alimentados por una subestación, y los aisladores entre ellos
+The pieces of wire laid: picked in the view or in the list	Los trozos de cable colocados: se eligen en la vista o en la lista
+How each frog is set: by current, indicator, radio or fixed	Cómo se acciona cada desvío: por corriente, intermitente, radio o fijo
+Pick	Elegir
+Wire set	Kit
+The chosen set on a straight street, as it will be laid	El kit elegido en una calle recta, tal como se colocará
+None: the wire for openOMSI only	Ninguno: el cable solo para openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	No se coloca nada en el mapa: solo trolley.txt, para openOMSI
+The wire set new wire is laid with	El kit con el que se coloca el cable nuevo
+Your own models	Tus propios modelos
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Nada muestra el cable en el mapa. Crea un kit: openMapper hace el cable, los postes y los desvíos para OMSI 2 y openOMSI.
+New set	Kit nuevo
+Make a wire set from a template, seen as it will be laid	Crear un kit a partir de una plantilla, visto tal como se colocará
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Cambiar este kit: su altura, soportes y piezas; después volver a colocar con él el cable del mapa
+Choose a set first	Elige primero un kit
+its wire splines	sus splines de cable
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Colocar el spline de cable del kit a lo largo del cable nuevo (lo dibuja OMSI 2)
+its supports	sus soportes
+Put the set's masts or span wires along roads	Poner los postes o cables transversales del kit a lo largo de las calles
+The set has no supports	El kit no tiene soportes
+Along roads	A lo largo de calles
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Sobre el carril junto al bordillo de las calles, siguiendo sus curvas: haz clic en calles en la vista, o coloca sobre las calles seleccionadas
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Sobre los carriles marcados de un cruce: los giros que salen de la línea o se unen a ella reciben desvíos
+By hand	A mano
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Dibuja un vano punto a punto; si empieza o termina en medio de un vano, se ramifica con un desvío
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Los desvíos, aisladores de sección y cruces se ponen solos donde el cable los tiene.
+The wire set's height: change it in the set	La altura del kit: se cambia en el kit
+Which lanes of a road get the wire: both ways, or one	Qué carriles de una calle reciben el cable: ambos sentidos, o uno
+Click roads in the view	Clic en calles en la vista
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Mientras esté activado, la calle bajo el cursor muestra el cable que recibiría (azul claro); un clic lo coloca sobre toda la calle, hasta sus cruces
+Lay the wire over the roads selected now (shown light blue in the view)	Colocar el cable sobre las calles seleccionadas ahora (en azul claro en la vista)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Marca los carriles del cruce seleccionado sobre los que pasa el cable. Tres vanos que se juntan hacen un desvío.
+Shown white in the view	Se muestra en blanco en la vista
+Lay the wire over the lanes ticked	Colocar el cable sobre los carriles marcados
+Tick lanes first	Marca carriles primero
+Select one junction in the view to lay the wire over its lanes.	Selecciona un cruce en la vista para colocar el cable sobre sus carriles.
+Draw a span	Dibujar un vano
+Lay the span drawn	Colocar el vano dibujado
+A span needs two points	Un vano necesita dos puntos
+Leave the span undrawn	Dejar el vano sin dibujar
+The line's nominal voltage (600 V in most cities)	La tensión nominal de la línea (600 V en la mayoría de las ciudades)
+The distance between the two wires the game's poles run on	La distancia entre los dos cables por los que corren las pértigas del juego
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Se elimina todo lo colocado; trolley.txt se elimina en el próximo guardado, y el juego vuelve a leer los splines de cable del mapa (deshacer lo recupera)
+The section's name (its substation, say)	El nombre de la sección (su subestación, por ejemplo)
+A substation feeds it; off: a dead section	Una subestación la alimenta; desactivado: una sección sin corriente
+Delete the section (no span is in it)	Eliminar la sección (no hay ningún vano en ella)
+A new section; choose it under Lay for the wire laid next	Una sección nueva; elígela en Colocar para el cable que se coloque a continuación
+How long the dead stretch is	Cuánto mide el tramo sin corriente
+pieces laid with	piezas colocadas con
+Change the wire set it is laid with	Cambiar el kit con el que está colocado
+This span's own distance between the wires, not the network's	La distancia propia de este vano entre los cables, no la de la red
+The view goes to the span	La vista va al vano
+The span goes, with the wire splines and supports laid for it	El vano se elimina, con los splines de cable y soportes colocados para él
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Elige un vano en la vista (Elegir), selecciona un poste o cable colocado para él, o elígelo en la lista.
+Pick it and go there	Elegirlo e ir allí
+The view goes to the switch	La vista va a la aguja
+Spans laid again:	Vanos recolocados:
+Wire set saved:	Kit guardado:
+The section (substation) the wire is in	La sección (subestación) en la que está el cable
+A switch display on the map shows the switch of its name	Un indicador de aguja en el mapa muestra la aguja de su nombre
+What sets the switch as a bus comes	Qué acciona la aguja cuando llega un autobús
+Where the contact plate that reads the bus is	Dónde está el contacto que lee el autobús
+The current that counts as power on: the bus takes the branch	La corriente que cuenta como con tensión: el autobús toma el ramal
+Power on (or the indicator) goes straight, coasting takes the branch	Con tensión (o con el intermitente) sigue recto, sin tracción toma el ramal
+Only buses sending on this channel set it	Solo la accionan los autobuses que emiten en este canal
+How far from the frog a bus's request is heard	A qué distancia del desvío se oye la petición de un autobús
+A route code a bus sends	Un código de línea que envía un autobús
+The way that route takes	El camino que toma esa línea
+Add a route code and the way it takes	Añadir un código de línea y el camino que toma
+What the set is called in the lists	Cómo se llama el kit en las listas
+The name is the set's file: make a copy to rename it	El nombre es el archivo del kit: haz una copia para renombrarlo
+Kept in the map's folder: only this map lists it	Guardado en la carpeta del mapa: solo este mapa lo lista
+Kept in the content folder: every map can use it	Guardado en la carpeta de contenido: todos los mapas pueden usarlo
+The set's .cfg file as text, to change it by hand	El archivo .cfg del kit como texto, para cambiarlo a mano
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper hace el spline de cable y los postes, desvíos, aisladores y cruces a partir de los números de abajo, para OMSI 2 y openOMSI
+My own models	Mis propios modelos
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Indica tu propio spline de cable y tus objetos, hechos en Blender o donde sea y puestos en la carpeta de contenido
+The wire	El cable
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Los cables sobre la calle, en su centro; el cable de trolebús cuelga a 5,5 o 6 m de altura
+Between the wires	Entre los cables
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	La distancia entre el cable positivo y el negativo (0,6 m casi en todas partes; los autobuses de openOMSI toman de aquí la apertura de sus pértigas)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	El grosor de un cable tal como se dibuja (un hilo de contacto de 100 mm² tiene unos 12 mm)
+The wire's colour: copper brown, or grey for old wire	El color del cable: marrón cobre, o gris para cable viejo
+What holds it	Qué lo sujeta
+Metres between supports on a straight road	Metros entre soportes en una calle recta
+On bends	En curvas
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	En una curva los soportes están tan juntos que un cable recto entre dos se aparta del carril como mucho esta distancia (más juntos en curvas cerradas)
+within	como máximo
+Poles	Postes
+What the poles are made of	De qué están hechos los postes
+The poles' kind	El tipo de postes
+Pole height	Altura de los postes
+From the road to the pole's top; it stands at least a little over the arm or span wire	Desde la calle hasta la punta del poste; queda al menos un poco por encima de la ménsula o del cable transversal
+From the wires	Desde los cables
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Desde el pie del poste hasta el centro del par de cables más cercano, a través de la calle (el poste está en la acera)
+Pole colour	Color de los postes
+The poles' and arms' colour	El color de los postes y ménsulas
+Insulators on the hangers and arms	Aisladores en las péndolas y ménsulas
+Dark insulators in every hanger, arm and span wire, as real ones have	Aisladores oscuros en cada péndola, ménsula y cable transversal, como los reales
+Pieces where the wire meets	Piezas donde se juntan los cables
+Frogs	Desvíos
+Hung where three spans meet: the wire branches	Se cuelgan donde se juntan tres vanos: el cable se ramifica
+Section insulators	Aisladores de sección
+Hung where two sections meet: the dead stretch between two substations	Se cuelgan donde se juntan dos secciones: el tramo sin corriente entre dos subestaciones
+Crossing pieces	Cruces
+Hung where two wires cross without meeting	Se cuelgan donde dos cables se cruzan sin tocarse
+They are put by themselves wherever the wire has them, and again after every change.	Se ponen solos dondequiera que el cable los tenga, y de nuevo tras cada cambio.
+frog	desvío
+frogs	desvíos
+section insulator	aislador de sección
+section insulators	aisladores de sección
+crossing piece	cruce
+crossing pieces	cruces
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Tus propios modelos no se dibujan aquí: los postes grises muestran dónde estarán tus postes, los cables dónde los tiene tu spline de cable.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Escribir el kit y crear sus archivos (el spline de cable, los postes y las piezas) en la carpeta de contenido
+Write the set's file	Escribir el archivo del kit
+Nothing changed	Nada ha cambiado
+Save and lay the map's wire again	Guardar y volver a colocar el cable del mapa
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Guardar y volver a colocar en el mapa todo lo que colocó este kit tal como está ahora (altura, soportes y piezas), en un solo paso de deshacer
+The map's wire is not laid with this set	El cable del mapa no está colocado con este kit
+Back to the set as it was saved	Volver al kit tal como estaba guardado
+A new set from this one (to rename it, or change it apart)	Un kit nuevo a partir de este (para renombrarlo o cambiarlo aparte)
+The set's .cfg file in the file manager	El archivo .cfg del kit en el gestor de archivos
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Tus propios modelos (hechos en Blender o donde sea, puestos en la carpeta de contenido) que muestran el cable en el mapa.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Un .sco colgado donde se cruzan dos cables: su origen donde se cruzan, el eje y a lo largo de uno de ellos
+How far apart masts stand along a road, and from the wire they hold	A qué distancia están los postes a lo largo de una calle, y del cable que sujetan
+Metres between masts on a straight road	Metros entre postes en una calle recta
+Where your mast model's arm points	Hacia dónde apunta la ménsula de tu modelo de poste

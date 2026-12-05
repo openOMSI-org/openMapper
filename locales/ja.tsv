@@ -3541,3 +3541,160 @@ Branch created; now on	ブランチを作成しました。現在:
 Branch created:	ブランチを作成しました:
 New branch from here	ここから新しいブランチ
 A new branch that starts from this version	このバージョンから始まる新しいブランチ
+not saved yet: its files are made when it is saved	まだ保存されていません：ファイルは保存時に作成されます
+the crossing piece	交差金具
+Lay the wire again with its wire set	架線をセットに合わせて敷き直す
+Straight	直線
+A two-way street wired both ways, a section insulator in one wire	両方向に架線を張った双方向の道路。片方の架線にセクションインシュレーターあり
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	直角カーブ：支柱の間隔が狭くなり、架線が車線の上に保たれます
+A branch leaving the line: a frog where the wire splits	本線からの分岐：架線が分かれる所に分岐金具
+Two wired streets crossing: a crossing piece where the wires cross	架線のある2本の道路の交差：架線が交わる所に交差金具
+A T junction: right turns in and out, a frog at each	T字路：右折の出入り、それぞれに分岐金具
+Drag: turn · scroll: nearer · double-click: back	ドラッグ：回転 · スクロール：近づける · ダブルクリック：元に戻す
+Masts with arms	腕金付き支柱
+Span wires	スパンワイヤ
+Wires only	架線のみ
+A mast at the kerb beside each pair of wires, its arm reaching over them	各架線ペアの隣の縁石際に支柱を立て、腕金が架線の上に伸びます
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	道路を横切る2本のポールとその間のワイヤ。道路上のすべての架線ペアがそこから吊られます
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	架線のみで、支えるものはありません（橋の下、または支柱が既にマップにある場合）
+steel tube	鋼管
+concrete	コンクリート
+City span wires	市街地スパンワイヤ
+Poles either side of the street, a wire across it every 30 m; the usual city line	通りの両側にポール、30 m ごとに道路を横切るワイヤ。標準的な市街地の架線
+Side masts with arms	側方腕金付き支柱
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	縁石際の緑色の鋼製支柱で、腕金が架線の上に出ます。広い通りや静かな通り向け
+Concrete masts	コンクリート支柱
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	腕金付きの灰色の角形コンクリート柱で、架線は少し高め。郊外と車庫向け
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	分岐金具と絶縁器付きの架線のみで、支えるものはありません：橋の下、またはマップに既に支柱がある場合
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	トロリーバスが走る架空線です。openMapper は架線スプライン、支柱、分岐金具をマップに配置し（OMSI 2 が表示します）、マップの隣に trolley.txt を書き出します（openOMSI のトロリーバスはこれで走ります）。
+Make the map's wire with its first section; then lay it over roads	最初のセクションとともにマップの架線を作成し、その後道路の上に敷設します
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	架線がすでにスプライン（細い架線のペア）で描かれている OMSI 2 用マップ：openOMSI の読み方に合わせ、各スプラインに沿ってスパンを作成
+The wire set and laying the wire	セットと架線の敷設
+Stretches fed by one substation, and the insulators between them	1つの変電所から給電される区間と、その間の絶縁器
+The pieces of wire laid: picked in the view or in the list	敷設済みの架線の部品：ビューまたはリストから選択
+How each frog is set: by current, indicator, radio or fixed	各分岐金具の切り替え方式：電流、ウインカー、無線、または固定
+Pick	選択
+Wire set	架線セット
+The chosen set on a straight street, as it will be laid	選択したセットを直線道路に敷設した様子
+None: the wire for openOMSI only	なし：openOMSI 専用の架線
+Nothing is laid on the map: trolley.txt alone, for openOMSI	マップには何も敷設されません：openOMSI 用の trolley.txt のみ
+The wire set new wire is laid with	新しい架線の敷設に使うセット
+Your own models	独自モデル
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	マップ上に架線を表示するものがありません。架線セットを作成してください：openMapper が OMSI 2 と openOMSI 用の架線、支柱、分岐金具を作成します。
+New set	新規セット
+Make a wire set from a template, seen as it will be laid	テンプレートから架線セットを作成し、敷設後の見た目を確認
+Change this set: its height, supports, pieces; then lay the map's wire again with it	このセットを変更：高さ、支持物、部品。その後、マップの架線をこのセットで敷き直します
+Choose a set first	先にセットを選択してください
+its wire splines	そのセットの架線スプライン
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	新しい架線に沿ってセットの架線スプラインを敷設（OMSI 2 が描画）
+its supports	そのセットの支持物
+Put the set's masts or span wires along roads	セットの支柱またはスパンワイヤを道路沿いに配置
+The set has no supports	このセットには支持物がありません
+Along roads	道路沿い
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	カーブに沿って道路の縁石側の車線上に敷設：ビューで道路をクリックするか、選択中の道路の上に敷設
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	チェックした交差点の車線上に敷設：線から出入りする曲がり部には分岐金具が付きます
+By hand	手動
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	スパンを点ごとに描画。スパンの途中から始めるか終えると、分岐金具付きで分岐します
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	分岐金具、セクションインシュレーター、交差金具は、架線にある箇所に自動で配置されます。
+The wire set's height: change it in the set	架線セットの高さ：セットで変更します
+Which lanes of a road get the wire: both ways, or one	道路のどの車線に架線を張るか：両方向、または片方
+Click roads in the view	ビューで道路をクリック
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	オンの間、カーソル下の道路に張られる架線が水色で表示されます。クリックすると交差点までの道路全体に敷設します
+Lay the wire over the roads selected now (shown light blue in the view)	現在選択中の道路の上に架線を敷設（ビューでは水色）
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	架線を通す選択中の交差点の車線にチェックを入れてください。3つのスパンが合流すると分岐金具になります。
+Shown white in the view	ビューでは白で表示
+Lay the wire over the lanes ticked	チェックした車線の上に架線を敷設
+Tick lanes first	先に車線にチェックを入れてください
+Select one junction in the view to lay the wire over its lanes.	車線上に架線を敷設するには、ビューで交差点を1つ選択してください。
+Draw a span	スパンを描画
+Lay the span drawn	描いたスパンを敷設
+A span needs two points	スパンには2点が必要です
+Leave the span undrawn	スパンの描画をやめる
+The line's nominal voltage (600 V in most cities)	路線の公称電圧（多くの都市で 600 V）
+The distance between the two wires the game's poles run on	ゲームのポールが走る2本の架線の間隔
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	敷設したものすべてが削除されます。trolley.txt は次回の保存時に削除され、ゲームはマップの架線スプラインを再び読み込みます（元に戻すで復元）
+The section's name (its substation, say)	セクション名（たとえば変電所名）
+A substation feeds it; off: a dead section	変電所から給電されます。オフ：無電区間
+Delete the section (no span is in it)	セクションを削除（スパンが含まれていません）
+A new section; choose it under Lay for the wire laid next	新しいセクション。次に敷設する架線には「敷設」で選択してください
+How long the dead stretch is	無電区間の長さ
+pieces laid with	個の部品を敷設したセット：
+Change the wire set it is laid with	敷設に使ったセットを変更
+This span's own distance between the wires, not the network's	このスパン独自の架線間隔（路線全体の値ではありません）
+The view goes to the span	ビューがスパンに移動します
+The span goes, with the wire splines and supports laid for it	スパンを削除します。そのために敷設した架線スプラインと支持物も削除されます
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	ビューでスパンを選択（「選択」）、そのために敷設した支柱か架線を選択、またはリストから選んでください。
+Pick it and go there	選択してそこへ移動
+The view goes to the switch	ビューがポイントに移動します
+Spans laid again:	敷き直したスパン：
+Wire set saved:	架線セットを保存しました：
+The section (substation) the wire is in	架線が属するセクション（変電所）
+A switch display on the map shows the switch of its name	マップ上のポイント表示器が同じ名前のポイントを表示します
+What sets the switch as a bus comes	バスが来たときにポイントを切り替えるもの
+Where the contact plate that reads the bus is	バスを検知する接触板の位置
+The current that counts as power on: the bus takes the branch	通電とみなす電流：バスは分岐側に進みます
+Power on (or the indicator) goes straight, coasting takes the branch	通電（またはウインカー）で直進、惰行で分岐側
+Only buses sending on this channel set it	このチャンネルで送信するバスだけが切り替えます
+How far from the frog a bus's request is heard	分岐金具から何 m 離れたバスの要求を受信するか
+A route code a bus sends	バスが送信する路線コード
+The way that route takes	その路線が進む方向
+Add a route code and the way it takes	路線コードとその進路を追加
+What the set is called in the lists	リストでのセットの表示名
+The name is the set's file: make a copy to rename it	名前はセットのファイル名です：名前を変えるにはコピーを作成してください
+Kept in the map's folder: only this map lists it	マップのフォルダーに保存：このマップだけに表示されます
+Kept in the content folder: every map can use it	コンテンツフォルダーに保存：すべてのマップで使えます
+The set's .cfg file as text, to change it by hand	セットの .cfg ファイルをテキストで表示。手作業で変更できます
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper が下の数値から、OMSI 2 と openOMSI 用の架線スプライン、支柱、分岐金具、絶縁器、交差金具を作成します
+My own models	自作モデル
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Blender などで作成してコンテンツフォルダーに入れた、独自の架線スプラインとオブジェクトを指定
+The wire	架線
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	道路上の架線（中央部）。トロリーバスの架線は高さ 5.5～6 m に張られます
+Between the wires	架線の間隔
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	プラス線とマイナス線の間隔（ほぼどこでも 0.6 m。openOMSI のバスはこれからポールの開きを決めます）
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	描画される架線の太さ（100 mm² のトロリー線で約 12 mm）
+The wire's colour: copper brown, or grey for old wire	架線の色：銅色の茶、または古い架線用の灰色
+What holds it	支持方法
+Metres between supports on a straight road	直線道路での支持物の間隔（m）
+On bends	カーブ
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	カーブでは、2本の支持物の間の直線の架線が車線からずれる距離がこの値以内になるよう、支持物が密に立ちます（急カーブではさらに密）
+within	以内
+Poles	ポール
+What the poles are made of	ポールの材質
+The poles' kind	ポールの種類
+Pole height	ポールの高さ
+From the road to the pole's top; it stands at least a little over the arm or span wire	道路面からポール先端まで。腕金またはスパンワイヤより少なくとも少し高く立ちます
+From the wires	架線から
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	ポールの根元から道路を横切って最も近い架線ペアの中央まで（ポールは歩道上に立ちます）
+Pole colour	ポールの色
+The poles' and arms' colour	ポールと腕金の色
+Insulators on the hangers and arms	吊り金具と腕金の絶縁器
+Dark insulators in every hanger, arm and span wire, as real ones have	本物と同じ、すべての吊り金具、腕金、スパンワイヤに暗色の絶縁器
+Pieces where the wire meets	架線の接合部品
+Frogs	分岐金具
+Hung where three spans meet: the wire branches	スパンが3本合流する所に取り付け：架線が分岐します
+Section insulators	セクションインシュレーター
+Hung where two sections meet: the dead stretch between two substations	2つのセクションが接する所に取り付け：2つの変電所の間の無電区間
+Crossing pieces	交差金具
+Hung where two wires cross without meeting	2本の架線が接せず交差する所に取り付け
+They are put by themselves wherever the wire has them, and again after every change.	架線にある箇所に自動で配置され、変更のたびに配置し直されます。
+frog	分岐金具
+frogs	分岐金具
+section insulator	セクションインシュレーター
+section insulators	セクションインシュレーター
+crossing piece	交差金具
+crossing pieces	交差金具
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	独自モデルはここには描画されません：灰色の柱は独自の支柱が立つ位置、架線は独自の架線スプラインが通る位置を示します。
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	セットを書き込み、そのファイル（架線スプライン、支柱、部品）をコンテンツフォルダーに作成
+Write the set's file	セットのファイルを書き込む
+Nothing changed	変更はありません
+Save and lay the map's wire again	保存してマップの架線を敷き直す
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	保存後、このセットがマップに敷設したものすべてを現在のセット（高さ、支持物、部品）で敷き直します。元に戻すは1回で済みます
+The map's wire is not laid with this set	マップの架線はこのセットで敷設されていません
+Back to the set as it was saved	保存済みの状態にセットを戻す
+A new set from this one (to rename it, or change it apart)	このセットから新規セットを作成（名前変更や別途変更のため）
+The set's .cfg file in the file manager	セットの .cfg ファイルをファイルマネージャーで表示
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	マップ上に架線を表示する独自モデル（Blender などで作成してコンテンツフォルダーに入れたもの）。
+A .sco hung where two wires cross: its origin where they cross, y along one of them	2本の架線が交差する所に取り付ける .sco：原点は交差点、y はどちらかの架線に沿う
+How far apart masts stand along a road, and from the wire they hold	道路沿いの支柱の間隔と、支える架線からの距離
+Metres between masts on a straight road	直線道路での支柱の間隔（m）
+Where your mast model's arm points	自作支柱モデルの腕金が向く方向

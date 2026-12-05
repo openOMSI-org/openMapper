@@ -3541,3 +3541,160 @@ Branch created; now on	Ramo criado; agora em
 Branch created:	Ramo criado:
 New branch from here	Novo ramo a partir daqui
 A new branch that starts from this version	Um novo ramo que começa nesta versão
+not saved yet: its files are made when it is saved	ainda não guardado: seus ficheiros são criados ao guardar
+the crossing piece	o cruzamento de fios
+Lay the wire again with its wire set	Assentar o fio de novo com seu kit
+Straight	Reta
+A two-way street wired both ways, a section insulator in one wire	Uma rua de dois sentidos com fios nos dois sentidos, um isolador de secção em um dos fios
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Uma curva em ângulo reto: os postes ficam mais próximos, para o fio se manter sobre a faixa
+A branch leaving the line: a frog where the wire splits	Um ramal saindo da linha: um desvio onde o fio se divide
+Two wired streets crossing: a crossing piece where the wires cross	Duas ruas com fios que se cruzam: um cruzamento de fios onde os fios se cruzam
+A T junction: right turns in and out, a frog at each	Um entroncamento em T: viragens à direita de ida e volta, um desvio em cada
+Drag: turn · scroll: nearer · double-click: back	Arraste: girar · roda do rato: aproximar · duplo clique: voltar
+Masts with arms	Postes com braços
+Span wires	Cabos transversais
+Wires only	Só os fios
+A mast at the kerb beside each pair of wires, its arm reaching over them	Um poste no lancil ao lado de cada par de fios, com o braço sobre eles
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Dois postes dos lados da faixa de rodagem com um cabo entre eles; todo par de fios sobre a faixa de rodagem fica pendurado nele
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Só os fios, sem nada que os sustente (sob uma ponte, ou com postes já no mapa)
+steel tube	tubo de aço
+concrete	concreto
+City span wires	Cabos transversais urbanos
+Poles either side of the street, a wire across it every 30 m; the usual city line	Postes dos dois lados da rua, um cabo atravessando a cada 30 m; a linha urbana comum
+Side masts with arms	Postes laterais com braços
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Um poste de aço verde no lancil, com o braço sobre os fios; ruas largas ou calmas
+Concrete masts	Postes de concreto
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Postes quadrados de concreto cinzento com braços, fio um pouco mais alto; subúrbios e depósitos
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Os fios com seus desvios e isoladores, sem nada que os sustente: sob pontes ou sobre postes que o mapa já tem
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	A rede aérea sob a qual os troleicarros circulam. O openMapper coloca no mapa os splines de fio, os postes e os desvios, que o OMSI 2 mostra, e grava o trolley.txt ao lado do mapa, que os troleicarros do openOMSI usam.
+Make the map's wire with its first section; then lay it over roads	Criar a rede do mapa com a primeira secção; depois assentá-la sobre as estradas
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Um mapa feito para o OMSI 2 que já desenha seu fio com splines (um par de fios finos): um vão ao longo de cada um, como o openOMSI os lê
+The wire set and laying the wire	O kit e o assentamento do fio
+Stretches fed by one substation, and the insulators between them	Trechos alimentados por uma subestação e os isoladores entre eles
+The pieces of wire laid: picked in the view or in the list	Os trechos de fio assentes: escolhidos na vista ou na lista
+How each frog is set: by current, indicator, radio or fixed	Como cada desvio é comutado: por corrente, indicador de mudança de direção, rádio ou fixo
+Pick	Escolher
+Wire set	Kit
+The chosen set on a straight street, as it will be laid	O kit escolhido numa rua reta, como será assentado
+None: the wire for openOMSI only	Nenhum: fio só para o openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Nada é colocado no mapa: só o trolley.txt, para o openOMSI
+The wire set new wire is laid with	O kit com que o fio novo é assentado
+Your own models	Seus modelos
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Nada mostra o fio no mapa. Crie um kit: o openMapper faz o fio, os postes e os desvios para o OMSI 2 e o openOMSI.
+New set	Novo kit
+Make a wire set from a template, seen as it will be laid	Criar um kit a partir de um modelo, visto como será assentado
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Alterar este kit: altura, suportes, peças; depois assentar de novo o fio do mapa com ele
+Choose a set first	Escolha um kit primeiro
+its wire splines	seus splines de fio
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Assentar o spline de fio do kit ao longo do fio novo (o OMSI 2 o desenha)
+its supports	seus suportes
+Put the set's masts or span wires along roads	Colocar os postes ou cabos transversais do kit ao longo das estradas
+The set has no supports	O kit não tem suportes
+Along roads	Ao longo das estradas
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Sobre a faixa da borda das estradas, seguindo suas curvas: clique nas estradas na vista, ou assente sobre as estradas selecionadas
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Sobre as faixas marcadas de um cruzamento: viragens que saem da linha ou entram nela recebem desvios
+By hand	À mão
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Desenhe um vão ponto a ponto; iniciado ou terminado no meio de um vão, ele se ramifica com um desvio
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Desvios, isoladores de secção e cruzamentos de fios são colocados automaticamente onde o fio os tem.
+The wire set's height: change it in the set	A altura do kit: altere no kit
+Which lanes of a road get the wire: both ways, or one	Sobre quais faixas da estrada vai o fio: nos dois sentidos, ou em um
+Click roads in the view	Clique nas estradas na vista
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Enquanto ativado, a estrada sob o cursor mostra o fio que receberia (azul-claro); um clique o assenta sobre a estrada inteira, até seus cruzamentos
+Lay the wire over the roads selected now (shown light blue in the view)	Assentar o fio sobre as estradas selecionadas agora (azul-claro na vista)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Marque as faixas do cruzamento selecionado sobre as quais o fio passa. Três vãos que se encontram formam um desvio.
+Shown white in the view	Mostrada em branco na vista
+Lay the wire over the lanes ticked	Assentar o fio sobre as faixas marcadas
+Tick lanes first	Marque as faixas primeiro
+Select one junction in the view to lay the wire over its lanes.	Selecione um cruzamento na vista para assentar o fio sobre suas faixas.
+Draw a span	Desenhar um vão
+Lay the span drawn	Assentar o vão desenhado
+A span needs two points	Um vão precisa de dois pontos
+Leave the span undrawn	Cancelar o desenho do vão
+The line's nominal voltage (600 V in most cities)	A tensão nominal da linha (600 V na maioria das cidades)
+The distance between the two wires the game's poles run on	A distância entre os dois fios por onde correm as hastes no jogo
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Tudo o que foi assentado é removido; o trolley.txt é removido na próxima gravação, e o jogo volta a ler os splines de fio do mapa (desfazer traz tudo de volta)
+The section's name (its substation, say)	O nome da secção (por exemplo, sua subestação)
+A substation feeds it; off: a dead section	Uma subestação a alimenta; desligado: secção sem tensão
+Delete the section (no span is in it)	Eliminar a secção (não há vão nela)
+A new section; choose it under Lay for the wire laid next	Uma nova secção; escolha-a em Assentar para o próximo fio
+How long the dead stretch is	Comprimento do trecho sem tensão
+pieces laid with	peças assentes com
+Change the wire set it is laid with	Alterar o kit com que ele é assentado
+This span's own distance between the wires, not the network's	A distância própria entre os fios deste vão, não a da rede
+The view goes to the span	A vista vai para o vão
+The span goes, with the wire splines and supports laid for it	O vão é eliminado, com os splines de fio e os suportes assentes para ele
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Escolha um vão na vista (Escolher), selecione um poste ou fio assentado para ele, ou escolha-o na lista.
+Pick it and go there	Escolher e ir até ele
+The view goes to the switch	A vista vai para o desvio
+Spans laid again:	Vãos assentes de novo:
+Wire set saved:	Kit guardado:
+The section (substation) the wire is in	A secção (subestação) a que o fio pertence
+A switch display on the map shows the switch of its name	Um painel de desvio no mapa mostra o desvio de mesmo nome
+What sets the switch as a bus comes	O que comuta o desvio quando um troleicarro se aproxima
+Where the contact plate that reads the bus is	Onde fica a placa de contato que lê o troleicarro
+The current that counts as power on: the bus takes the branch	A corrente que conta como ligada: o troleicarro pega o ramal
+Power on (or the indicator) goes straight, coasting takes the branch	Com corrente (ou com o indicador de mudança de direção) segue reto, em inércia pega o ramal
+Only buses sending on this channel set it	Só os troleicarros que transmitem neste canal o comutam
+How far from the frog a bus's request is heard	A que distância do desvio o pedido de um troleicarro é ouvido
+A route code a bus sends	Um código de linha que um troleicarro envia
+The way that route takes	O caminho que essa linha toma
+Add a route code and the way it takes	Adicionar um código de linha e o caminho que ele toma
+What the set is called in the lists	Como o kit se chama nas listas
+The name is the set's file: make a copy to rename it	O nome é o ficheiro do kit: faça uma cópia para renomeá-lo
+Kept in the map's folder: only this map lists it	Está na pasta do mapa: só este mapa o lista
+Kept in the content folder: every map can use it	Está na pasta de conteúdo: todos os mapas podem usá-lo
+The set's .cfg file as text, to change it by hand	O ficheiro .cfg do kit como texto, para alterá-lo à mão
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	O openMapper faz o spline de fio e os postes, desvios, isoladores e cruzamentos de fios a partir dos números abaixo, para o OMSI 2 e o openOMSI
+My own models	Meus modelos
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Indique seu spline de fio e seus objetos, feitos no Blender ou onde quiser e colocados na pasta de conteúdo
+The wire	O fio
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Os fios sobre a estrada, no meio; o fio de troleicarro fica de 5,5 a 6 m de altura
+Between the wires	Entre os fios
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	A distância entre o fio positivo e o negativo (0,6 m quase em toda parte; os autocarros do openOMSI tiram daí a abertura de suas hastes)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	A espessura do fio como desenhada (um fio de contato de 100 mm² tem cerca de 12 mm)
+The wire's colour: copper brown, or grey for old wire	A cor do fio: castanho-cobre, ou cinzento para fio velho
+What holds it	O que o sustenta
+Metres between supports on a straight road	Metros entre suportes numa estrada reta
+On bends	Nas curvas
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	Numa curva os suportes ficam tão próximos que um fio reto entre dois se afasta da faixa no máximo isto (mais perto em curvas mais fechadas)
+within	até
+Poles	Postes
+What the poles are made of	De que são feitos os postes
+The poles' kind	O tipo dos postes
+Pole height	Altura dos postes
+From the road to the pole's top; it stands at least a little over the arm or span wire	Da estrada ao topo do poste; ele fica pelo menos um pouco acima do braço ou do cabo transversal
+From the wires	Dos fios
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Do pé do poste ao meio do par de fios mais próximo, através da estrada (o poste fica na passeio)
+Pole colour	Cor dos postes
+The poles' and arms' colour	A cor dos postes e braços
+Insulators on the hangers and arms	Isoladores nos pendurais e braços
+Dark insulators in every hanger, arm and span wire, as real ones have	Isoladores escuros em cada pendural, braço e cabo transversal, como os reais têm
+Pieces where the wire meets	Peças onde o fio se encontra
+Frogs	Desvios
+Hung where three spans meet: the wire branches	Pendurados onde três vãos se encontram: o fio se ramifica
+Section insulators	Isoladores de secção
+Hung where two sections meet: the dead stretch between two substations	Pendurados onde duas secções se encontram: o trecho sem tensão entre duas subestações
+Crossing pieces	Cruzamentos de fios
+Hung where two wires cross without meeting	Pendurados onde dois fios se cruzam sem se encontrar
+They are put by themselves wherever the wire has them, and again after every change.	São colocados automaticamente onde o fio os tem, e de novo após cada alteração.
+frog	desvio
+frogs	desvios
+section insulator	isolador de secção
+section insulators	isoladores de secção
+crossing piece	cruzamento de fios
+crossing pieces	cruzamentos de fios
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Seus modelos não são desenhados aqui: os postes cinzento mostram onde ficarão seus postes, e os fios onde seu spline de fio os tem.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Gravar o kit e criar seus ficheiros (o spline de fio, os postes e as peças) na pasta de conteúdo
+Write the set's file	Gravar o ficheiro do kit
+Nothing changed	Nada mudou
+Save and lay the map's wire again	Guardar e assentar o fio do mapa de novo
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Guardar e depois assentar de novo tudo o que este kit assentou no mapa, como o kit está agora (altura, suportes e peças), num só passo de desfazer
+The map's wire is not laid with this set	O fio do mapa não foi assentado com este kit
+Back to the set as it was saved	Voltar ao kit como foi guardado
+A new set from this one (to rename it, or change it apart)	Um novo kit a partir deste (para renomeá-lo, ou alterá-lo à parte)
+The set's .cfg file in the file manager	O ficheiro .cfg do kit no gestor de ficheiros
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Seus modelos (feitos no Blender ou onde quiser, colocados na pasta de conteúdo) que mostram o fio no mapa.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Um .sco pendurado onde dois fios se cruzam: sua origem onde se cruzam, y ao longo de um deles
+How far apart masts stand along a road, and from the wire they hold	A que distância os postes ficam ao longo de uma estrada, e do fio que sustentam
+Metres between masts on a straight road	Metros entre postes numa estrada reta
+Where your mast model's arm points	Para onde aponta o braço do seu modelo de poste

@@ -3539,3 +3539,160 @@ Branch created; now on	Branche créée ; maintenant sur
 Branch created:	Branche créée :
 New branch from here	Nouvelle branche à partir d'ici
 A new branch that starts from this version	Une nouvelle branche qui part de cette version
+not saved yet: its files are made when it is saved	pas encore enregistré : ses fichiers sont créés à l'enregistrement
+the crossing piece	le croisement
+Lay the wire again with its wire set	Reposer la caténaire avec son kit
+Straight	Droite
+A two-way street wired both ways, a section insulator in one wire	Une rue à double sens avec caténaire dans les deux sens, un isolateur de section dans un fil
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Un virage à angle droit : les supports sont plus rapprochés, pour que le fil reste au-dessus de la voie
+A branch leaving the line: a frog where the wire splits	Un embranchement quittant la ligne : un embranchement là où le fil se sépare
+Two wired streets crossing: a crossing piece where the wires cross	Deux rues à caténaire qui se croisent : un croisement là où les fils se croisent
+A T junction: right turns in and out, a frog at each	Un carrefour en T : tournes à droite dans les deux sens, un embranchement à chacun
+Drag: turn · scroll: nearer · double-click: back	Glisser : tourner · molette : rapprocher · double-clic : revenir
+Masts with arms	Mâts à console
+Span wires	Suspensions transversales
+Wires only	Fils seuls
+A mast at the kerb beside each pair of wires, its arm reaching over them	Un mât au bord du trottoir à côté de chaque paire de fils, sa console passant au-dessus
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Deux poteaux de part et d'autre de la route avec un câble entre eux ; chaque paire de fils au-dessus de la route y est suspendue
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Les fils seuls, rien ne les porte (sous un pont, ou avec des mâts déjà sur la carte)
+steel tube	tube d'acier
+concrete	béton
+City span wires	Suspensions transversales urbaines
+Poles either side of the street, a wire across it every 30 m; the usual city line	Des poteaux de chaque côté de la rue, un câble en travers tous les 30 m ; la ligne urbaine habituelle
+Side masts with arms	Mâts latéraux à console
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Un mât d'acier vert au bord du trottoir, sa console au-dessus des fils ; rues larges ou calmes
+Concrete masts	Mâts en béton
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Poteaux carrés gris en béton avec consoles, un fil un peu plus haut ; banlieues et dépôts
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Les fils avec leurs embranchements et isolateurs, sans rien pour les porter : sous les ponts, ou au-dessus de mâts que la carte a déjà
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	La caténaire sous laquelle roulent les trolleybus. openMapper pose sur la carte ses splines de fil, ses mâts et ses embranchements, que montre OMSI 2, et écrit trolley.txt à côté de la carte, sur lequel roulent les trolleybus d'openOMSI.
+Make the map's wire with its first section; then lay it over roads	Créer la caténaire de la carte avec sa première section ; puis la poser sur les routes
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Une carte faite pour OMSI 2 qui dessine déjà sa caténaire avec des splines (une paire de fils fins) : un tronçon le long de chacun, comme openOMSI les lit
+The wire set and laying the wire	Le kit et la pose de la caténaire
+Stretches fed by one substation, and the insulators between them	Les tronçons alimentés par une sous-station, et les isolateurs entre eux
+The pieces of wire laid: picked in the view or in the list	Les morceaux de caténaire posés : à choisir dans la vue ou dans la liste
+How each frog is set: by current, indicator, radio or fixed	Comment chaque embranchement est réglé : par le courant, le clignotant, la radio ou fixe
+Pick	Choisir
+Wire set	Kit
+The chosen set on a straight street, as it will be laid	Le kit choisi sur une rue droite, tel qu'il sera posé
+None: the wire for openOMSI only	Aucun : la caténaire pour openOMSI seulement
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Rien n'est posé sur la carte : trolley.txt seul, pour openOMSI
+The wire set new wire is laid with	Le kit avec lequel la nouvelle caténaire est posée
+Your own models	Vos propres modèles
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Rien ne montre la caténaire sur la carte. Créez un kit : openMapper fait la caténaire, les mâts et les embranchements pour OMSI 2 et openOMSI.
+New set	Nouveau kit
+Make a wire set from a template, seen as it will be laid	Créer un kit à partir d'un modèle, vu tel qu'il sera posé
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Modifier ce kit : sa hauteur, ses supports, ses pièces ; puis reposer avec lui la caténaire de la carte
+Choose a set first	Choisissez d'abord un kit
+its wire splines	ses splines de fil
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Poser le spline de fil du kit le long de la nouvelle caténaire (OMSI 2 le dessine)
+its supports	ses supports
+Put the set's masts or span wires along roads	Placer les mâts ou suspensions transversales du kit le long des routes
+The set has no supports	Le kit n'a pas de supports
+Along roads	Le long des routes
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Au-dessus de la voie de bordure des routes, en suivant leurs virages : cliquez des routes dans la vue, ou posez sur les routes sélectionnées
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Au-dessus des voies cochées d'un carrefour : les virages qui quittent ou rejoignent la ligne reçoivent des embranchements
+By hand	À la main
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Dessinez un tronçon point par point ; commencé ou terminé au milieu d'un tronçon, il bifurque avec un embranchement
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Les embranchements, isolateurs de section et croisements se placent d'eux-mêmes là où la caténaire en a.
+The wire set's height: change it in the set	La hauteur du kit : à changer dans le kit
+Which lanes of a road get the wire: both ways, or one	Les voies d'une route qui reçoivent la caténaire : dans les deux sens, ou un seul
+Click roads in the view	Cliquer des routes dans la vue
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Tant que c'est activé, la route sous le curseur montre la caténaire qu'elle recevrait (bleu clair) ; un clic la pose sur toute la route, jusqu'aux carrefours
+Lay the wire over the roads selected now (shown light blue in the view)	Poser la caténaire sur les routes sélectionnées maintenant (en bleu clair dans la vue)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Cochez les voies du carrefour sélectionné au-dessus desquelles passe la caténaire. Trois tronçons qui se rejoignent font un embranchement.
+Shown white in the view	Affiché en blanc dans la vue
+Lay the wire over the lanes ticked	Poser la caténaire sur les voies cochées
+Tick lanes first	Cochez d'abord des voies
+Select one junction in the view to lay the wire over its lanes.	Sélectionnez un carrefour dans la vue pour poser la caténaire sur ses voies.
+Draw a span	Dessiner un tronçon
+Lay the span drawn	Poser le tronçon dessiné
+A span needs two points	Un tronçon demande deux points
+Leave the span undrawn	Abandonner le tronçon en cours
+The line's nominal voltage (600 V in most cities)	La tension nominale de la ligne (600 V dans la plupart des villes)
+The distance between the two wires the game's poles run on	La distance entre les deux fils sur lesquels roulent les perches du jeu
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Tout ce qui est posé disparaît ; trolley.txt disparaît à la prochaine sauvegarde, et le jeu relit les splines de fil de la carte (annuler le rétablit)
+The section's name (its substation, say)	Le nom de la section (sa sous-station, par exemple)
+A substation feeds it; off: a dead section	Une sous-station l'alimente ; désactivé : une section hors tension
+Delete the section (no span is in it)	Supprimer la section (aucun tronçon n'y est)
+A new section; choose it under Lay for the wire laid next	Une nouvelle section ; choisissez-la sous Pose pour la caténaire posée ensuite
+How long the dead stretch is	La longueur du tronçon hors tension
+pieces laid with	pièces posées avec
+Change the wire set it is laid with	Changer le kit avec lequel il est posé
+This span's own distance between the wires, not the network's	La distance propre à ce tronçon entre les fils, pas celle du réseau
+The view goes to the span	La vue va au tronçon
+The span goes, with the wire splines and supports laid for it	Le tronçon disparaît, avec les splines de fil et supports posés pour lui
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Choisissez un tronçon dans la vue (Choisir), sélectionnez un mât ou un fil posé pour lui, ou choisissez-le dans la liste.
+Pick it and go there	Le choisir et y aller
+The view goes to the switch	La vue va à l'aiguillage
+Spans laid again:	Tronçons reposés :
+Wire set saved:	Kit enregistré :
+The section (substation) the wire is in	La section (sous-station) dans laquelle se trouve le fil
+A switch display on the map shows the switch of its name	Un afficheur d'aiguillage sur la carte montre l'aiguillage de son nom
+What sets the switch as a bus comes	Ce qui règle l'aiguillage quand un bus arrive
+Where the contact plate that reads the bus is	Où se trouve le contact qui lit le bus
+The current that counts as power on: the bus takes the branch	Le courant qui compte comme sous tension : le bus prend l'embranchement
+Power on (or the indicator) goes straight, coasting takes the branch	Sous tension (ou avec le clignotant) tout droit, en roue libre l'embranchement
+Only buses sending on this channel set it	Seuls les bus émettant sur ce canal le règlent
+How far from the frog a bus's request is heard	À quelle distance de l'embranchement la demande d'un bus est entendue
+A route code a bus sends	Un code de ligne qu'envoie un bus
+The way that route takes	Le chemin que prend cette ligne
+Add a route code and the way it takes	Ajouter un code de ligne et le chemin qu'elle prend
+What the set is called in the lists	Le nom du kit dans les listes
+The name is the set's file: make a copy to rename it	Le nom est le fichier du kit : faites une copie pour le renommer
+Kept in the map's folder: only this map lists it	Conservé dans le dossier de la carte : seule cette carte le liste
+Kept in the content folder: every map can use it	Conservé dans le dossier de contenu : toutes les cartes peuvent l'utiliser
+The set's .cfg file as text, to change it by hand	Le fichier .cfg du kit en texte, pour le modifier à la main
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper fait le spline de fil et les mâts, embranchements, isolateurs et croisements à partir des nombres ci-dessous, pour OMSI 2 et openOMSI
+My own models	Mes propres modèles
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Indiquez votre propre spline de fil et vos objets, faits dans Blender ou ailleurs et placés dans le dossier de contenu
+The wire	Le fil
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Les fils au-dessus de la route, en leur milieu ; le fil de trolleybus pend à 5,5 à 6 m de haut
+Between the wires	Entre les fils
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	La distance entre le fil positif et le fil négatif (0,6 m presque partout ; les bus d'openOMSI en tirent l'écartement de leurs perches)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	L'épaisseur d'un fil telle que dessinée (un fil de contact de 100 mm² fait environ 12 mm)
+The wire's colour: copper brown, or grey for old wire	La couleur du fil : brun cuivre, ou gris pour un vieux fil
+What holds it	Ce qui le porte
+Metres between supports on a straight road	Mètres entre les supports sur une route droite
+On bends	Dans les virages
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	Dans un virage, les supports sont assez rapprochés pour qu'un fil droit entre deux s'écarte de la voie d'au plus cette distance (plus près dans les virages serrés)
+within	au plus
+Poles	Poteaux
+What the poles are made of	De quoi sont faits les poteaux
+The poles' kind	Le type des poteaux
+Pole height	Hauteur des poteaux
+From the road to the pole's top; it stands at least a little over the arm or span wire	De la route au sommet du poteau ; il dépasse au moins un peu la console ou la suspension transversale
+From the wires	Depuis les fils
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Du pied d'un poteau au milieu de la paire de fils la plus proche, en travers de la route (le poteau se trouve sur le trottoir)
+Pole colour	Couleur des poteaux
+The poles' and arms' colour	La couleur des poteaux et des consoles
+Insulators on the hangers and arms	Isolateurs sur les suspensions et consoles
+Dark insulators in every hanger, arm and span wire, as real ones have	Des isolateurs sombres dans chaque suspension, console et suspension transversale, comme les vrais
+Pieces where the wire meets	Pièces là où les fils se rejoignent
+Frogs	Embranchements
+Hung where three spans meet: the wire branches	Suspendus là où trois tronçons se rejoignent : le fil bifurque
+Section insulators	Isolateurs de section
+Hung where two sections meet: the dead stretch between two substations	Suspendus là où deux sections se rejoignent : le tronçon hors tension entre deux sous-stations
+Crossing pieces	Croisements
+Hung where two wires cross without meeting	Suspendus là où deux fils se croisent sans se rejoindre
+They are put by themselves wherever the wire has them, and again after every change.	Ils se placent d'eux-mêmes partout où la caténaire en a, et de nouveau après chaque modification.
+frog	embranchement
+frogs	embranchements
+section insulator	isolateur de section
+section insulators	isolateurs de section
+crossing piece	croisement
+crossing pieces	croisements
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Vos propres modèles ne sont pas dessinés ici : les poteaux gris montrent où se dresseront vos mâts, les fils où votre spline de fil les met.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Écrire le kit et créer ses fichiers (le spline de fil, les mâts et les pièces) dans le dossier de contenu
+Write the set's file	Écrire le fichier du kit
+Nothing changed	Rien n'a changé
+Save and lay the map's wire again	Enregistrer et reposer la caténaire de la carte
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Enregistrer, puis reposer tout ce que ce kit a posé sur la carte tel que le kit est maintenant (hauteur, supports et pièces), en une seule étape d'annulation
+The map's wire is not laid with this set	La caténaire de la carte n'est pas posée avec ce kit
+Back to the set as it was saved	Revenir au kit tel qu'il a été enregistré
+A new set from this one (to rename it, or change it apart)	Un nouveau kit à partir de celui-ci (pour le renommer, ou le modifier à part)
+The set's .cfg file in the file manager	Le fichier .cfg du kit dans le gestionnaire de fichiers
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Vos propres modèles (faits dans Blender ou ailleurs, placés dans le dossier de contenu) qui montrent la caténaire sur la carte.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Un .sco suspendu là où deux fils se croisent : son origine là où ils se croisent, y le long de l'un d'eux
+How far apart masts stand along a road, and from the wire they hold	À quelle distance les mâts se dressent le long d'une route, et du fil qu'ils portent
+Metres between masts on a straight road	Mètres entre les mâts sur une route droite
+Where your mast model's arm points	Où pointe la console de votre modèle de mât

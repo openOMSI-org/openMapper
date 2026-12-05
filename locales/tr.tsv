@@ -3541,3 +3541,160 @@ Branch created; now on	Dal oluşturuldu; şimdi:
 Branch created:	Dal oluşturuldu:
 New branch from here	Buradan yeni dal
 A new branch that starts from this version	Bu sürümden başlayan yeni bir dal
+not saved yet: its files are made when it is saved	henüz kaydedilmedi: dosyaları kaydedilirken oluşturulur
+the crossing piece	kesişme parçası
+Lay the wire again with its wire set	Teli setine göre yeniden döşe
+Straight	Düz
+A two-way street wired both ways, a section insulator in one wire	İki yönde telli çift yönlü bir cadde, tellerden birinde bir bölüm izolatörü
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Dik açılı bir viraj: direkler daha sık durur, tel şeridin üzerinde kalsın diye
+A branch leaving the line: a frog where the wire splits	Hattan ayrılan bir kol: telin ayrıldığı yerde bir ayrım
+Two wired streets crossing: a crossing piece where the wires cross	Telli iki caddenin kesişmesi: tellerin kesiştiği yerde bir kesişme parçası
+A T junction: right turns in and out, a frog at each	T kavşağı: gidiş ve dönüşte sağa dönüşler, her birinde bir ayrım
+Drag: turn · scroll: nearer · double-click: back	Sürükle: döndür · tekerlek: yaklaştır · çift tıklama: geri
+Masts with arms	Konsollu direkler
+Span wires	Enine askı telleri
+Wires only	Yalnızca teller
+A mast at the kerb beside each pair of wires, its arm reaching over them	Her tel çiftinin yanında kaldırım kenarında bir direk, konsolu tellerin üzerine uzanır
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Yolun iki yanında iki direk ve aralarında bir tel; yol üzerindeki her tel çifti ona asılır
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Yalnızca teller, onları tutan bir şey yok (köprü altında ya da haritada direkler zaten varsa)
+steel tube	çelik boru
+concrete	beton
+City span wires	Şehir enine askı telleri
+Poles either side of the street, a wire across it every 30 m; the usual city line	Caddenin iki yanında direkler, her 30 m'de karşıdan karşıya bir tel; olağan şehir hattı
+Side masts with arms	Yan konsollu direkler
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Kaldırım kenarında yeşil çelik bir direk, konsolu tellerin üzerinde; geniş ya da sakin caddeler
+Concrete masts	Beton direkler
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Konsollu gri kare beton direkler, tel biraz daha yüksekte; banliyöler ve garajlar
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Ayrımları ve izolatörleri olan teller, onları tutan bir şey olmadan: köprü altlarında ya da haritada zaten bulunan direklerin üzerinde
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Troleybüslerin altında çalıştığı havai hat. openMapper haritaya OMSI 2'nin gösterdiği tel spline'larını, direkleri ve ayrımları döşer, harita yanına da openOMSI troleybüslerinin çalıştığı trolley.txt dosyasını yazar.
+Make the map's wire with its first section; then lay it over roads	Haritanın hattını ilk bölümüyle oluştur; sonra yolların üzerine döşe
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Teli zaten spline'larla çizilmiş (bir çift ince tel) bir OMSI 2 haritası: her biri boyunca, openOMSI'nin okuduğu gibi bir hat parçası
+The wire set and laying the wire	Set ve telin döşenmesi
+Stretches fed by one substation, and the insulators between them	Tek bir trafo merkezinden beslenen kesimler ve aralarındaki izolatörler
+The pieces of wire laid: picked in the view or in the list	Döşenen tel parçaları: görünümde ya da listede seçilir
+How each frog is set: by current, indicator, radio or fixed	Her ayrımın nasıl ayarlandığı: akımla, sinyalle, telsizle ya da sabit
+Pick	Seç
+Wire set	Set
+The chosen set on a straight street, as it will be laid	Seçilen set düz bir caddede, döşeneceği gibi
+None: the wire for openOMSI only	Yok: tel yalnızca openOMSI için
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Haritaya hiçbir şey döşenmez: yalnızca openOMSI için trolley.txt
+The wire set new wire is laid with	Yeni telin döşendiği set
+Your own models	Kendi modelleriniz
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Haritada teli gösteren hiçbir şey yok. Bir set oluşturun: openMapper, OMSI 2 ve openOMSI için teli, direkleri ve ayrımları yapar.
+New set	Yeni set
+Make a wire set from a template, seen as it will be laid	Bir şablondan set oluştur ve döşeneceği gibi gör
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Bu seti değiştir: yüksekliği, destekleri, parçaları; sonra haritanın telini onunla yeniden döşe
+Choose a set first	Önce bir set seçin
+its wire splines	tel spline'ları
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Setin tel spline'ını yeni telin boyunca döşe (OMSI 2 çizer)
+its supports	destekleri
+Put the set's masts or span wires along roads	Setin direklerini ya da enine askı tellerini yollar boyunca koy
+The set has no supports	Sette destek yok
+Along roads	Yollar boyunca
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Yolların kenar şeridinin üzerine, virajları izleyerek: görünümde yollara tıklayın ya da seçili yolların üzerine döşeyin
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	İşaretlediğiniz kavşak şeritlerinin üzerine: hattan ayrılan ya da hatta katılan dönüşler ayrım alır
+By hand	Elle
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Bir hat parçasını nokta nokta çizin; bir hat parçasının ortasında başlar ya da biterse bir ayrımla oradan ayrılır
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Ayrımlar, bölüm izolatörleri ve kesişme parçaları, telde bulundukları yerlere kendiliğinden konur.
+The wire set's height: change it in the set	Setin yüksekliği: sette değiştirilir
+Which lanes of a road get the wire: both ways, or one	Yolun hangi şeritleri tel alır: iki yön ya da bir
+Click roads in the view	Görünümde yollara tıklayın
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Açıkken imlecin altındaki yol alacağı teli gösterir (açık mavi); bir tıklama onu yolun tamamı boyunca kavşaklara kadar döşer
+Lay the wire over the roads selected now (shown light blue in the view)	Teli şu an seçili yolların üzerine döşe (görünümde açık mavi)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Teli geçeceği seçili kavşağın şeritlerini işaretleyin. Buluşan üç hat parçası bir ayrım oluşturur.
+Shown white in the view	Görünümde beyaz gösterilir
+Lay the wire over the lanes ticked	Teli işaretli şeritlerin üzerine döşe
+Tick lanes first	Önce şeritleri işaretleyin
+Select one junction in the view to lay the wire over its lanes.	Teli şeritlerinin üzerine döşemek için görünümde bir kavşak seçin.
+Draw a span	Hat parçası çiz
+Lay the span drawn	Çizilen hat parçasını döşe
+A span needs two points	Bir hat parçası için iki nokta gerekir
+Leave the span undrawn	Hat parçası çizmekten vazgeç
+The line's nominal voltage (600 V in most cities)	Hattın nominal gerilimi (çoğu şehirde 600 V)
+The distance between the two wires the game's poles run on	Oyundaki tijlerin üzerinde gittiği iki telin arası
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Döşenen her şey silinir; trolley.txt bir sonraki kaydetmede silinir ve oyun haritanın tel spline'larını yeniden okur (geri al hepsini geri getirir)
+The section's name (its substation, say)	Bölümün adı (örneğin trafo merkezinin)
+A substation feeds it; off: a dead section	Bir trafo merkezi besler; kapalı: akımsız bölüm
+Delete the section (no span is in it)	Bölümü sil (içinde hat parçası yok)
+A new section; choose it under Lay for the wire laid next	Yeni bir bölüm; sonraki döşenecek tel için Döşeme altından seçin
+How long the dead stretch is	Akımsız kesimin uzunluğu
+pieces laid with	parça şu setle döşendi:
+Change the wire set it is laid with	Döşendiği seti değiştir
+This span's own distance between the wires, not the network's	Bu hat parçasının kendi tel aralığı, ağınkinden farklı
+The view goes to the span	Görünüm hat parçasına gider
+The span goes, with the wire splines and supports laid for it	Hat parçası, onun için döşenen tel spline'ları ve desteklerle birlikte silinir
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Görünümde bir hat parçası seçin (Seç), onun için döşenmiş bir direk ya da tel seçin ya da listeden seçin.
+Pick it and go there	Seç ve oraya git
+The view goes to the switch	Görünüm makasa gider
+Spans laid again:	Yeniden döşenen hat parçaları:
+Wire set saved:	Set kaydedildi:
+The section (substation) the wire is in	Telin içinde bulunduğu bölüm (trafo merkezi)
+A switch display on the map shows the switch of its name	Haritadaki makas göstergesi, aynı adlı makası gösterir
+What sets the switch as a bus comes	Bir troleybüs geldiğinde makası ne ayarlar
+Where the contact plate that reads the bus is	Troleybüsü algılayan kontak plakasının yeri
+The current that counts as power on: the bus takes the branch	Akım var sayılan akım: troleybüs kola girer
+Power on (or the indicator) goes straight, coasting takes the branch	Akımla (ya da sinyalle) düz, akımsız kola
+Only buses sending on this channel set it	Yalnızca bu kanaldan gönderen troleybüsler ayarlar
+How far from the frog a bus's request is heard	Bir troleybüsün isteği ayrımdan ne kadar uzakta duyulur
+A route code a bus sends	Troleybüsün gönderdiği hat kodu
+The way that route takes	Bu hattın gittiği yön
+Add a route code and the way it takes	Bir hat kodu ve gittiği yönü ekle
+What the set is called in the lists	Setin listelerde adı
+The name is the set's file: make a copy to rename it	Ad, setin dosyasıdır: adını değiştirmek için kopya oluşturun
+Kept in the map's folder: only this map lists it	Harita klasöründe saklanır: yalnızca bu harita listeler
+Kept in the content folder: every map can use it	İçerik klasöründe saklanır: her harita kullanabilir
+The set's .cfg file as text, to change it by hand	Setin .cfg dosyası metin olarak, elle değiştirmek için
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper tel spline'ını, direkleri, ayrımları, izolatörleri ve kesişme parçalarını aşağıdaki sayılardan yapar, OMSI 2 ve openOMSI için
+My own models	Kendi modellerim
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Blender'da ya da başka yerde yapılıp içerik klasörüne konmuş kendi tel spline'ınızı ve nesnelerinizi belirtin
+The wire	Tel
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Yol üzerindeki teller, ortalarında; troleybüs teli 5,5 ile 6 m yükseklikte asılıdır
+Between the wires	Teller arası
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Artı ve eksi tel arasındaki uzaklık (hemen her yerde 0,6 m; openOMSI otobüsleri tijlerinin açıklığını bundan alır)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Telin çizilen kalınlığı (100 mm²'lik bir kontak teli yaklaşık 12 mm)
+The wire's colour: copper brown, or grey for old wire	Telin rengi: bakır kahverengi ya da eski tel için gri
+What holds it	Neyle tutulur
+Metres between supports on a straight road	Düz yolda destekler arası metre
+On bends	Virajlarda
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	Virajda destekler öyle sık durur ki aralarındaki düz tel şeritten en fazla bu kadar sapar (daha dar virajlarda daha sık)
+within	en fazla
+Poles	Direkler
+What the poles are made of	Direklerin neyden yapıldığı
+The poles' kind	Direklerin türü
+Pole height	Direk yüksekliği
+From the road to the pole's top; it stands at least a little over the arm or span wire	Yoldan direğin tepesine; konsolun ya da enine askı telinin en az biraz üzerinde durur
+From the wires	Tellerden
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Direğin dibinden yolun karşısındaki en yakın tel çiftinin ortasına (direk kaldırımda durur)
+Pole colour	Direk rengi
+The poles' and arms' colour	Direklerin ve konsolların rengi
+Insulators on the hangers and arms	Askılardaki ve konsollardaki izolatörler
+Dark insulators in every hanger, arm and span wire, as real ones have	Her askıda, konsolda ve enine askı telinde, gerçeklerindeki gibi koyu izolatörler
+Pieces where the wire meets	Telin üzerindeki parçalar
+Frogs	Ayrımlar
+Hung where three spans meet: the wire branches	Üç hat parçasının buluştuğu yere asılır: tel dallanır
+Section insulators	Bölüm izolatörleri
+Hung where two sections meet: the dead stretch between two substations	İki bölümün buluştuğu yere asılır: iki trafo merkezi arasındaki akımsız kesim
+Crossing pieces	Kesişme parçaları
+Hung where two wires cross without meeting	İki telin birleşmeden kesiştiği yere asılır
+They are put by themselves wherever the wire has them, and again after every change.	Telde bulundukları her yerde kendiliğinden konur ve her değişiklikten sonra yeniden.
+frog	ayrım
+frogs	ayrım
+section insulator	bölüm izolatörü
+section insulators	bölüm izolatörü
+crossing piece	kesişme parçası
+crossing pieces	kesişme parçası
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Kendi modelleriniz burada çizilmez: gri direkler direklerinizin nereye duracağını, teller tel spline'ınızın nerede olduğunu gösterir.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Seti yaz ve dosyalarını (tel spline'ı, direkler ve parçalar) içerik klasöründe oluştur
+Write the set's file	Setin dosyasını yaz
+Nothing changed	Hiçbir şey değişmedi
+Save and lay the map's wire again	Kaydet ve haritanın telini yeniden döşe
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Kaydet, sonra bu setin haritada döşediği her şeyi setin şimdiki haliyle (yükseklik, destekler ve parçalar) tek geri alma adımıyla yeniden döşe
+The map's wire is not laid with this set	Haritanın teli bu setle döşenmemiş
+Back to the set as it was saved	Seti kaydedildiği haline döndür
+A new set from this one (to rename it, or change it apart)	Bundan yeni bir set (adını değiştirmek ya da ayrı değiştirmek için)
+The set's .cfg file in the file manager	Setin .cfg dosyası dosya yöneticisinde
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Teli haritada gösteren kendi modelleriniz (Blender'da ya da başka yerde yapılıp içerik klasörüne konmuş).
+A .sco hung where two wires cross: its origin where they cross, y along one of them	İki telin kesiştiği yere asılan bir .sco: orijini kesiştikleri yerde, y birinin boyunca
+How far apart masts stand along a road, and from the wire they hold	Direklerin yol boyunca birbirinden ve tuttukları telden ne kadar uzakta durduğu
+Metres between masts on a straight road	Düz yolda direkler arası metre
+Where your mast model's arm points	Kendi direk modelinizin konsolunun nereye baktığı

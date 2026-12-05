@@ -3541,3 +3541,160 @@ Branch created; now on	Галіна створана; цяпер на
 Branch created:	Галіна створана:
 New branch from here	Новая галіна адсюль
 A new branch that starts from this version	Новая галіна, што пачынаецца з гэтай версіі
+not saved yet: its files are made when it is saved	яшчэ не захавана: яго файлы ствараюцца пры захаванні
+the crossing piece	крыжавіна
+Lay the wire again with its wire set	Перакласці провад па камплекце
+Straight	Прамая
+A two-way street wired both ways, a section insulator in one wire	Двухбаковая вуліца з правадамі ў абодва бакі, секцыйны ізалятар у адным з іх
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Паварот пад прамым вуглом: апоры стаяць часцей, каб провад трымаўся над паласой
+A branch leaving the line: a frog where the wire splits	Адгалінаванне ад лініі: развілка там, дзе провад расходзіцца
+Two wired streets crossing: a crossing piece where the wires cross	Скрыжаванне дзвюх вуліц з правадамі: крыжавіна там, дзе правады перасякаюцца
+A T junction: right turns in and out, a frog at each	Т-вобразнае скрыжаванне: правыя павароты туды і назад, развілка на кожным
+Drag: turn · scroll: nearer · double-click: back	Цягніце: павярнуць · кола: бліжэй · двайны клік: як было
+Masts with arms	Мачты з кранштэйнамі
+Span wires	Папярэчыны
+Wires only	Толькі правады
+A mast at the kerb beside each pair of wires, its arm reaching over them	Мачта ля бардзюра побач з кожнай парай правадоў, яе кранштэйн цягнецца над імі
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Дзве апоры праз дарогу з тросам паміж імі; усе пары правадоў над дарогай падвешаны да яго
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Толькі правады, без апор (пад мостам або пры мачтах, што ўжо стаяць на карце)
+steel tube	сталёвая труба
+concrete	бетонная
+City span wires	Гарадскія папярэчыны
+Poles either side of the street, a wire across it every 30 m; the usual city line	Апоры па абодва бакі вуліцы, трос упоперак праз кожныя 30 м; звычайная гарадская лінія
+Side masts with arms	Бакавыя мачты з кранштэйнамі
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Зялёная сталёвая мачта ля бардзюра з кранштэйнам над правадамі; шырокія ці ціхія вуліцы
+Concrete masts	Бетонныя мачты
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Шэрыя квадратныя бетонныя слупы з кранштэйнамі, провад крыху вышэй; ускраіны і дэпо
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Правады з развілкамі і ізалятарамі без апор: пад мастамі або пры мачтах, што ўжо стаяць на карце
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Кантактная сетка, пад якой ездзяць тралейбусы. openMapper кладзе на карту сплайны провада, мачты і развілкі, якія паказвае OMSI 2, і піша побач з картай trolley.txt, паводле якога ездзяць тралейбусы openOMSI.
+Make the map's wire with its first section; then lay it over roads	Стварыць сетку карты з першай секцыяй; потым пракласці яе над дарогамі
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Карта для OMSI 2, на якой провад ужо намаляваны сплайнамі (пара тонкіх правадоў): пралёт уздоўж кожнага, як іх чытае openOMSI
+The wire set and laying the wire	Камплект і пракладванне провада
+Stretches fed by one substation, and the insulators between them	Участкі ад адной падстанцыі і ізалятары паміж імі
+The pieces of wire laid: picked in the view or in the list	Пракладзеныя кавалкі провада: выбіраюцца ў акне выгляду або ў спісе
+How each frog is set: by current, indicator, radio or fixed	Як пераводзіцца кожная стрэлка: токам, указальнікам павароту, па радыё ці нерухомая
+Pick	Выбар
+Wire set	Камплект
+The chosen set on a straight street, as it will be laid	Выбраны камплект на прамой вуліцы, як ён будзе пракладзены
+None: the wire for openOMSI only	Няма: провад толькі для openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	На карту нічога не кладзецца: толькі trolley.txt для openOMSI
+The wire set new wire is laid with	Камплект, якім пракладваецца новы провад
+Your own models	Вашы мадэлі
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Провад на карце нічым не паказаны. Зрабіце камплект: openMapper сам зробіць провад, мачты і развілкі для OMSI 2 і openOMSI.
+New set	Новы камплект
+Make a wire set from a template, seen as it will be laid	Зрабіць камплект з шаблона і ўбачыць яго такім, якім ён будзе пракладзены
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Змяніць гэты камплект: вышыню, апоры, вузлы; потым перакласці ім провад карты
+Choose a set first	Спачатку абярыце камплект
+its wire splines	яго сплайны провада
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Класці сплайн провада камплекта ўздоўж новага провада (яго малюе OMSI 2)
+its supports	яго апоры
+Put the set's masts or span wires along roads	Ставіць мачты або папярэчыны камплекта ўздоўж дарог
+The set has no supports	У камплекце няма апор
+Along roads	Уздоўж дарог
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Над крайняй паласой дарог, па іх выгінах: пстрыкайце дарогі ў акне выгляду або пракладзіце над вылучанымі
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Над адзначанымі паласамі скрыжавання: павароты з лініі і на яе атрымліваюць развілкі
+By hand	Уручную
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Намалюйце пралёт па кропках; пачаты або скончаны на сярэдзіне пралёта, ён адгаліноўваецца з развілкай
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Развілкі, секцыйныя ізалятары і крыжавіны ставяцца самі там, дзе яны ёсць на праводзе.
+The wire set's height: change it in the set	Вышыня камплекта: змяняецца ў камплекце
+Which lanes of a road get the wire: both ways, or one	Над якімі паласамі дарогі провад: у абодва бакі або ў адзін
+Click roads in the view	Пстрыкайце дарогі ў акне выгляду
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Пакуль уключана, дарога пад курсорам паказвае провад, які атрымае (блакітным); пстрычка пракладае яго над усёй дарогай да скрыжаванняў
+Lay the wire over the roads selected now (shown light blue in the view)	Пракласці провад над выдзеленымі зараз дарогамі (блакітным у акне выгляду)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Адзначце паласы выбранага скрыжавання, над якімі пройдзе провад. Тры пралёты, што сыходзяцца, ствараюць развілку.
+Shown white in the view	Паказана белым у акне выгляду
+Lay the wire over the lanes ticked	Пракласці провад над адзначанымі паласамі
+Tick lanes first	Спачатку адзначце паласы
+Select one junction in the view to lay the wire over its lanes.	Абярыце адно скрыжаванне ў акне выгляду, каб пракласці провад над яго паласамі.
+Draw a span	Намаляваць пралёт
+Lay the span drawn	Пракласці намаляваны пралёт
+A span needs two points	Для пралёта трэба дзве кропкі
+Leave the span undrawn	Адмяніць маляванне пралёта
+The line's nominal voltage (600 V in most cities)	Намінальнае напружанне сеткі (у большасці гарадоў 600 В)
+The distance between the two wires the game's poles run on	Адлегласць паміж двума правадамі, па якіх ідуць штангі ў гульні
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Усё пракладзенае выдаляецца; trolley.txt будзе выдалены пры захаванні, і гульня зноў возьме правады са сплайнаў карты (адмена ўсё верне)
+The section's name (its substation, say)	Назва секцыі (напрыклад, яе падстанцыі)
+A substation feeds it; off: a dead section	Яе сілкуе падстанцыя; выключана: секцыя без току
+Delete the section (no span is in it)	Выдаліць секцыю (у ёй няма пралётаў)
+A new section; choose it under Lay for the wire laid next	Новая секцыя; абярыце яе ў «Пракладванні» для наступнага провада
+How long the dead stretch is	Даўжыня ўчастка без току
+pieces laid with	частак пракладзена камплектам
+Change the wire set it is laid with	Змяніць камплект, якім ён пракладзены
+This span's own distance between the wires, not the network's	Свая адлегласць паміж правадамі ў гэтага пралёта, а не сеткі
+The view goes to the span	Выгляд пераходзіць да пралёта
+The span goes, with the wire splines and supports laid for it	Пралёт выдаляецца разам з пракладзенымі для яго сплайнамі провада і апорамі
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Абярыце пралёт у акне выгляду («Выбар»), вылучыце пракладзеную для яго мачту або провад або абярыце яго ў спісе.
+Pick it and go there	Выбраць і перайсці да яго
+The view goes to the switch	Выгляд пераходзіць да стрэлкі
+Spans laid again:	Пралётаў пераложана:
+Wire set saved:	Камплект захаваны:
+The section (substation) the wire is in	Секцыя (падстанцыя), да якой адносіцца провад
+A switch display on the map shows the switch of its name	Табло стрэлкі на карце паказвае стрэлку з гэтай назвай
+What sets the switch as a bus comes	Што пераводзіць стрэлку, калі падыходзіць тралейбус
+Where the contact plate that reads the bus is	Дзе стаіць кантакт, які счытвае тралейбус
+The current that counts as power on: the bus takes the branch	Ток, які лічыцца «пад токам»: тралейбус ідзе на адгалінаванне
+Power on (or the indicator) goes straight, coasting takes the branch	З токам (або з указальнікам) прама, без току на адгалінаванне
+Only buses sending on this channel set it	Яе пераводзяць толькі тралейбусы, што перадаюць на гэтым канале
+How far from the frog a bus's request is heard	На якой адлегласці ад развілкі чутны запыт тралейбуса
+A route code a bus sends	Код маршруту, які перадае тралейбус
+The way that route takes	Куды ідзе гэты маршрут
+Add a route code and the way it takes	Дадаць код маршруту і яго кірунак
+What the set is called in the lists	Як камплект называецца ў спісах
+The name is the set's file: make a copy to rename it	Назва: гэта файл камплекта; каб перайменаваць, зрабіце копію
+Kept in the map's folder: only this map lists it	Захоўваецца ў папцы карты: бачны толькі на гэтай карце
+Kept in the content folder: every map can use it	Захоўваецца ў папцы кантэнту: даступны ўсім картам
+The set's .cfg file as text, to change it by hand	Файл .cfg камплекта як тэкст, каб змяняць яго ўручную
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper сам робіць сплайн провада, мачты, развілкі, ізалятары і крыжавіны па лічбах ніжэй, для OMSI 2 і openOMSI
+My own models	Мае мадэлі
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Укажыце свае сплайн провада і аб'екты, зробленыя ў Blender або дзе заўгодна і пакладзеныя ў папку кантэнту
+The wire	Провад
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Правады над дарогай (па іх сярэдзіне); тралейбусны провад вісіць на вышыні 5,5–6 м
+Between the wires	Паміж правадамі
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Адлегласць паміж плюсавым і мінусавым правадамі (амаль усюды 0,6 м; аўтобусы openOMSI бяруць з яе развод сваіх штангаў)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Таўшчыня провада на карце (кантактны провад 100 мм² каля 12 мм)
+The wire's colour: copper brown, or grey for old wire	Колер провада: медна-карычневы або шэры для старога провада
+What holds it	Чым трымаецца
+Metres between supports on a straight road	Метраў паміж апорамі на прамой дарозе
+On bends	На паваротах
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	На паваротах апоры стаяць так часта, каб прамы провад паміж імі адыходзіў ад паласы не далей за гэта (на крутых паваротах часцей)
+within	не далей
+Poles	Апоры
+What the poles are made of	З чаго апоры
+The poles' kind	Выгляд апор
+Pole height	Вышыня апор
+From the road to the pole's top; it stands at least a little over the arm or span wire	Ад дарогі да верху апоры; яна хоць трохі вышэй за кранштэйн або папярэчыну
+From the wires	Ад правадоў
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Ад асновы апоры да сярэдзіны бліжэйшай пары правадоў упоперак дарогі (апора стаіць на тратуары)
+Pole colour	Колер апор
+The poles' and arms' colour	Колер апор і кранштэйнаў
+Insulators on the hangers and arms	Ізалятары на падвесах і кранштэйнах
+Dark insulators in every hanger, arm and span wire, as real ones have	Цёмныя ізалятары ў кожным падвесе, кранштэйне і папярэчыне, як у сапраўдных
+Pieces where the wire meets	Вузлы на праводзе
+Frogs	Развілкі
+Hung where three spans meet: the wire branches	Вешаюцца там, дзе сыходзяцца тры пралёты: провад галінуецца
+Section insulators	Секцыйныя ізалятары
+Hung where two sections meet: the dead stretch between two substations	Вешаюцца на стыку дзвюх секцый: мёртвы ўчастак паміж падстанцыямі
+Crossing pieces	Крыжавіны
+Hung where two wires cross without meeting	Вешаюцца там, дзе два правады перасякаюцца, не злучаючыся
+They are put by themselves wherever the wire has them, and again after every change.	Яны ставяцца самі ўсюды, дзе яны ёсць на праводзе, і нанова пасля кожнай змены.
+frog	развілка
+frogs	развілак
+section insulator	секцыйны ізалятар
+section insulators	секцыйных ізалятараў
+crossing piece	крыжавіна
+crossing pieces	крыжавін
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Вашы мадэлі тут не малююцца: шэрыя слупы паказваюць, дзе стануць вашы мачты, правады: дзе іх ставіць ваш сплайн провада.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Запісаць камплект і зрабіць яго файлы (сплайн провада, мачты і вузлы) у папцы кантэнту
+Write the set's file	Запісаць файл камплекта
+Nothing changed	Нічога не зменена
+Save and lay the map's wire again	Захаваць і перакласці провад карты
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Захаваць, потым перакласці на карце ўсё, што пракладзена гэтым камплектам, як ён цяпер ёсць (вышыня, апоры, вузлы), адным крокам адмены
+The map's wire is not laid with this set	Провад карты пракладзены не гэтым камплектам
+Back to the set as it was saved	Вярнуць камплект, як ён быў захаваны
+A new set from this one (to rename it, or change it apart)	Новы камплект з гэтага (каб перайменаваць або змяняць асобна)
+The set's .cfg file in the file manager	Файл .cfg камплекта ў файлавым менеджары
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Вашы мадэлі (зробленыя ў Blender або дзе заўгодна і пакладзеныя ў папку кантэнту), якімі сетка паказваецца на карце.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	.sco там, дзе перасякаюцца два правады: пачатак каардынат у кропцы перасячэння, y уздоўж аднаго з іх
+How far apart masts stand along a road, and from the wire they hold	Як часта стаяць мачты ўздоўж дарогі і як далёка ад свайго провада
+Metres between masts on a straight road	Метраў паміж мачтамі на прамой дарозе
+Where your mast model's arm points	Куды накіраваны кранштэйн вашай мадэлі мачты

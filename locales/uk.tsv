@@ -3539,3 +3539,160 @@ Branch created; now on	Гілку створено; тепер на
 Branch created:	Гілку створено:
 New branch from here	Нова гілка звідси
 A new branch that starts from this version	Нова гілка, що починається з цієї версії
+not saved yet: its files are made when it is saved	ще не збережено: його файли створюються під час збереження
+the crossing piece	хрестовина
+Lay the wire again with its wire set	Перекласти дріт за комплектом
+Straight	Пряма
+A two-way street wired both ways, a section insulator in one wire	Двостороння вулиця з проводами в обидва боки, секційний ізолятор в одному з них
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Поворот під прямим кутом: опори стоять частіше, щоб дріт тримався над смугою
+A branch leaving the line: a frog where the wire splits	Відгалуження від лінії: розгалуження там, де дріт розходиться
+Two wired streets crossing: a crossing piece where the wires cross	Перетин двох вулиць із проводами: хрестовина там, де дроти перетинаються
+A T junction: right turns in and out, a frog at each	Т-подібне перехрестя: праві повороти туди й назад, розгалуження на кожному
+Drag: turn · scroll: nearer · double-click: back	Тягніть: повернути · колесо: ближче · подвійний клац: як було
+Masts with arms	Щогли з кронштейнами
+Span wires	Поперечини
+Wires only	Лише дроти
+A mast at the kerb beside each pair of wires, its arm reaching over them	Щогла біля бордюру поруч із кожною парою дротів, її кронштейн тягнеться над ними
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Дві опори через дорогу з тросом між ними; усі пари дротів над дорогою підвішені до нього
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Лише дроти, без опор (під мостом або за наявності щогл, що вже стоять на карті)
+steel tube	сталева труба
+concrete	бетонна
+City span wires	Міські поперечини
+Poles either side of the street, a wire across it every 30 m; the usual city line	Опори по обидва боки вулиці, трос упоперек через кожні 30 м; звична міська лінія
+Side masts with arms	Бічні щогли з кронштейнами
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Зелена сталева щогла біля бордюру з кронштейном над дротами; широкі або тихі вулиці
+Concrete masts	Бетонні щогли
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Сірі квадратні бетонні стовпи з кронштейнами, дріт трохи вище; околиці й депо
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Дроти з розгалуженнями та ізоляторами без опор: під мостами або за наявності щогл, що вже стоять на карті
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Контактна мережа, під якою їздять тролейбуси. openMapper кладе на карту сплайни дроту, щогли й розгалуження, які показує OMSI 2, і пише поруч із картою trolley.txt, за яким їздять тролейбуси openOMSI.
+Make the map's wire with its first section; then lay it over roads	Створити мережу карти з першою секцією; потім прокласти її над дорогами
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Карта для OMSI 2, на якій дріт уже намальовано сплайнами (пара тонких дротів): проліт уздовж кожного, як їх читає openOMSI
+The wire set and laying the wire	Комплект і прокладання дроту
+Stretches fed by one substation, and the insulators between them	Ділянки від однієї підстанції та ізолятори між ними
+The pieces of wire laid: picked in the view or in the list	Прокладені шматки дроту: вибираються у вікні виду або в списку
+How each frog is set: by current, indicator, radio or fixed	Як переводиться кожна стрілка: струмом, покажчиком повороту, по радіо чи нерухома
+Pick	Вибір
+Wire set	Комплект
+The chosen set on a straight street, as it will be laid	Вибраний комплект на прямій вулиці, як його буде прокладено
+None: the wire for openOMSI only	Немає: дріт лише для openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	На карту нічого не кладеться: лише trolley.txt для openOMSI
+The wire set new wire is laid with	Комплект, яким прокладається новий дріт
+Your own models	Ваші моделі
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Дріт на карті нічим не показано. Зробіть комплект: openMapper сам зробить дріт, щогли й розгалуження для OMSI 2 та openOMSI.
+New set	Новий комплект
+Make a wire set from a template, seen as it will be laid	Зробити комплект із шаблону і побачити його таким, яким його буде прокладено
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Змінити цей комплект: висоту, опори, вузли; потім перекласти ним дріт карти
+Choose a set first	Спершу виберіть комплект
+its wire splines	його сплайни дроту
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Класти сплайн дроту комплекту вздовж нового дроту (його малює OMSI 2)
+its supports	його опори
+Put the set's masts or span wires along roads	Ставити щогли або поперечини комплекту вздовж доріг
+The set has no supports	У комплекті немає опор
+Along roads	Уздовж доріг
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Над крайньою смугою доріг, за їхніми вигинами: клацайте дороги у вікні виду або прокладіть над виділеними
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Над позначеними смугами перехрестя: повороти з лінії та на неї отримують розгалуження
+By hand	Вручну
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Намалюйте проліт за точками; розпочатий або закінчений на середині прольоту, він відгалужується з розгалуженням
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Розгалуження, секційні ізолятори й хрестовини ставляться самі там, де вони є на дроті.
+The wire set's height: change it in the set	Висота комплекту: змінюється в комплекті
+Which lanes of a road get the wire: both ways, or one	Над якими смугами дороги дріт: в обидва боки чи в один
+Click roads in the view	Клацайте дороги у вікні виду
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Поки ввімкнено, дорога під курсором показує дріт, який отримає (блакитним); клац прокладає його над усією дорогою до перехресть
+Lay the wire over the roads selected now (shown light blue in the view)	Прокласти дріт над виділеними зараз дорогами (блакитним у вікні виду)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Позначте смуги вибраного перехрестя, над якими пройде дріт. Три прольоти, що сходяться, утворюють розгалуження.
+Shown white in the view	Показано білим у вікні виду
+Lay the wire over the lanes ticked	Прокласти дріт над позначеними смугами
+Tick lanes first	Спершу позначте смуги
+Select one junction in the view to lay the wire over its lanes.	Виберіть одне перехрестя у вікні виду, щоб прокласти дріт над його смугами.
+Draw a span	Намалювати проліт
+Lay the span drawn	Прокласти намальований проліт
+A span needs two points	Для прольоту потрібні дві точки
+Leave the span undrawn	Скасувати малювання прольоту
+The line's nominal voltage (600 V in most cities)	Номінальна напруга мережі (у більшості міст 600 В)
+The distance between the two wires the game's poles run on	Відстань між двома дротами, по яких ідуть штанги в грі
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Усе прокладене видаляється; trolley.txt буде видалено під час збереження, і гра знову візьме дроти зі сплайнів карти (скасування все поверне)
+The section's name (its substation, say)	Назва секції (наприклад, її підстанції)
+A substation feeds it; off: a dead section	Її живить підстанція; вимкнено: секція без струму
+Delete the section (no span is in it)	Видалити секцію (у ній немає прольотів)
+A new section; choose it under Lay for the wire laid next	Нова секція; виберіть її в «Прокладанні» для наступного дроту
+How long the dead stretch is	Довжина ділянки без струму
+pieces laid with	частин прокладено комплектом
+Change the wire set it is laid with	Змінити комплект, яким його прокладено
+This span's own distance between the wires, not the network's	Власна відстань між дротами в цього прольоту, а не мережі
+The view goes to the span	Вид переходить до прольоту
+The span goes, with the wire splines and supports laid for it	Проліт видаляється разом із прокладеними для нього сплайнами дроту та опорами
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Виберіть проліт у вікні виду («Вибір»), виділіть прокладену для нього щоглу або дріт чи виберіть його в списку.
+Pick it and go there	Вибрати й перейти до нього
+The view goes to the switch	Вид переходить до стрілки
+Spans laid again:	Прольотів перекладено:
+Wire set saved:	Комплект збережено:
+The section (substation) the wire is in	Секція (підстанція), до якої належить дріт
+A switch display on the map shows the switch of its name	Табло стрілки на карті показує стрілку з цією назвою
+What sets the switch as a bus comes	Що переводить стрілку, коли підходить тролейбус
+Where the contact plate that reads the bus is	Де стоїть контакт, який зчитує тролейбус
+The current that counts as power on: the bus takes the branch	Струм, що вважається «під струмом»: тролейбус іде на відгалуження
+Power on (or the indicator) goes straight, coasting takes the branch	Зі струмом (або з покажчиком) прямо, без струму на відгалуження
+Only buses sending on this channel set it	Її переводять лише тролейбуси, що передають на цьому каналі
+How far from the frog a bus's request is heard	З якої відстані від розгалуження чутно запит тролейбуса
+A route code a bus sends	Код маршруту, який передає тролейбус
+The way that route takes	Куди йде цей маршрут
+Add a route code and the way it takes	Додати код маршруту та його напрямок
+What the set is called in the lists	Як комплект називається в списках
+The name is the set's file: make a copy to rename it	Назва: це файл комплекту; щоб перейменувати, зробіть копію
+Kept in the map's folder: only this map lists it	Зберігається в теці карти: видно лише на цій карті
+Kept in the content folder: every map can use it	Зберігається в теці контенту: доступний усім картам
+The set's .cfg file as text, to change it by hand	Файл .cfg комплекту як текст, щоб змінювати його вручну
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper сам робить сплайн дроту, щогли, розгалуження, ізолятори та хрестовини за числами нижче, для OMSI 2 та openOMSI
+My own models	Мої моделі
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Вкажіть свої сплайн дроту й об'єкти, зроблені в Blender чи деінде і покладені в теку контенту
+The wire	Дріт
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Дроти над дорогою (за їхньою серединою); тролейбусний дріт висить на висоті 5,5–6 м
+Between the wires	Між дротами
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Відстань між плюсовим і мінусовим дротом (майже скрізь 0,6 м; автобуси openOMSI беруть із неї розведення своїх штанг)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Товщина дроту на карті (контактний дріт 100 мм² близько 12 мм)
+The wire's colour: copper brown, or grey for old wire	Колір дроту: мідно-коричневий або сірий для старого дроту
+What holds it	Чим тримається
+Metres between supports on a straight road	Метрів між опорами на прямій дорозі
+On bends	На поворотах
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	На повороті опори стоять так часто, щоб прямий дріт між ними відходив від смуги не далі за це (на крутих поворотах частіше)
+within	не далі
+Poles	Опори
+What the poles are made of	З чого опори
+The poles' kind	Вид опор
+Pole height	Висота опор
+From the road to the pole's top; it stands at least a little over the arm or span wire	Від дороги до верху опори; вона хоч трохи вища за кронштейн або поперечину
+From the wires	Від дротів
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Від основи опори до середини найближчої пари дротів упоперек дороги (опора стоїть на тротуарі)
+Pole colour	Колір опор
+The poles' and arms' colour	Колір опор і кронштейнів
+Insulators on the hangers and arms	Ізолятори на підвісах і кронштейнах
+Dark insulators in every hanger, arm and span wire, as real ones have	Темні ізолятори в кожному підвісі, кронштейні та поперечині, як у справжніх
+Pieces where the wire meets	Вузли на дроті
+Frogs	Розгалуження
+Hung where three spans meet: the wire branches	Вішаються там, де сходяться три прольоти: дріт розгалужується
+Section insulators	Секційні ізолятори
+Hung where two sections meet: the dead stretch between two substations	Вішаються на стику двох секцій: мертва ділянка між підстанціями
+Crossing pieces	Хрестовини
+Hung where two wires cross without meeting	Вішаються там, де два дроти перетинаються, не з'єднуючись
+They are put by themselves wherever the wire has them, and again after every change.	Вони ставляться самі всюди, де вони є на дроті, і заново після кожної зміни.
+frog	розгалуження
+frogs	розгалужень
+section insulator	секційний ізолятор
+section insulators	секційних ізоляторів
+crossing piece	хрестовина
+crossing pieces	хрестовин
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Ваші моделі тут не малюються: сірі стовпи показують, де стануть ваші щогли, дроти: де їх ставить ваш сплайн дроту.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Записати комплект і зробити його файли (сплайн дроту, щогли та вузли) у теці контенту
+Write the set's file	Записати файл комплекту
+Nothing changed	Нічого не змінено
+Save and lay the map's wire again	Зберегти й перекласти дріт карти
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Зберегти, потім перекласти на карті все, що прокладено цим комплектом, як він тепер є (висота, опори, вузли), одним кроком скасування
+The map's wire is not laid with this set	Дріт карти прокладено не цим комплектом
+Back to the set as it was saved	Повернути комплект, як він був збережений
+A new set from this one (to rename it, or change it apart)	Новий комплект із цього (щоб перейменувати або змінювати окремо)
+The set's .cfg file in the file manager	Файл .cfg комплекту у файловому менеджері
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Ваші моделі (зроблені в Blender чи деінде і покладені в теку контенту), якими мережа показується на карті.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	.sco там, де перетинаються два дроти: початок координат у точці перетину, y уздовж одного з них
+How far apart masts stand along a road, and from the wire they hold	Як часто стоять щогли вздовж дороги і як далеко від свого дроту
+Metres between masts on a straight road	Метрів між щоглами на прямій дорозі
+Where your mast model's arm points	Куди спрямований кронштейн вашої моделі щогли

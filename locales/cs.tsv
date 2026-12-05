@@ -3541,3 +3541,160 @@ Branch created; now on	Větev vytvořena; nyní na
 Branch created:	Větev vytvořena:
 New branch from here	Nová větev odsud
 A new branch that starts from this version	Nová větev začínající touto verzí
+not saved yet: its files are made when it is saved	ještě neuloženo: jeho soubory se vytvoří při uložení
+the crossing piece	křížení
+Lay the wire again with its wire set	Položit vedení znovu podle jeho sady
+Straight	Přímá
+A two-way street wired both ways, a section insulator in one wire	Obousměrná ulice s vedením v obou směrech, v jednom z drátů je úsekový dělič
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Pravoúhlá zatáčka: stožáry stojí blíž, aby vedení zůstalo nad pruhem
+A branch leaving the line: a frog where the wire splits	Odbočka z trati: rozvětvení tam, kde se vedení dělí
+Two wired streets crossing: a crossing piece where the wires cross	Dvě křižující se ulice s vedením: křížení tam, kde se vedení kříží
+A T junction: right turns in and out, a frog at each	Křižovatka do T: pravé odbočky tam i zpět, na každé rozvětvení
+Drag: turn · scroll: nearer · double-click: back	Tažení: otočit · kolečko: přiblížit · dvojklik: zpět
+Masts with arms	Stožáry s rameny
+Span wires	Příčná lana
+Wires only	Jen vedení
+A mast at the kerb beside each pair of wires, its arm reaching over them	Stožár u obrubníku vedle každé dvojice drátů, jeho rameno sahá nad ně
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Dva sloupy přes silnici s lanem mezi nimi; každá dvojice drátů nad silnicí na něm visí
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Samotné dráty, nic je nedrží (pod mostem nebo když na mapě už stožáry stojí)
+steel tube	ocelová trubka
+concrete	beton
+City span wires	Městská příčná lana
+Poles either side of the street, a wire across it every 30 m; the usual city line	Sloupy po obou stranách ulice, lano přes ni každých 30 m; obvyklé městské vedení
+Side masts with arms	Boční stožáry s rameny
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Zelený ocelový stožár u obrubníku, rameno nad dráty; široké nebo klidné ulice
+Concrete masts	Betonové stožáry
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Šedé hranaté betonové sloupy s rameny, drát o něco výš; předměstí a depa
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Dráty s rozvětveními a izolátory a nic, co by je drželo: pod mosty nebo nad stožáry, které na mapě už jsou
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Trolejbusové vedení, pod kterým jezdí trolejbusy. openMapper klade na mapu spliny drátu, stožáry a rozvětvení, které zobrazuje OMSI 2, a vedle mapy zapisuje trolley.txt, podle kterého jezdí trolejbusy openOMSI.
+Make the map's wire with its first section; then lay it over roads	Vytvořit vedení mapy s první sekcí; pak ho položit nad silnice
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Mapa pro OMSI 2, která už má vedení nakreslené spliny (dvojice tenkých drátů): podél každého jeden úsek, jak je čte openOMSI
+The wire set and laying the wire	Sada a pokládka vedení
+Stretches fed by one substation, and the insulators between them	Úseky napájené z jedné měnírny a izolátory mezi nimi
+The pieces of wire laid: picked in the view or in the list	Položené kusy vedení: vybírají se v pohledu nebo v seznamu
+How each frog is set: by current, indicator, radio or fixed	Jak se každé rozvětvení přestavuje: proudem, směrovkou, rádiem, nebo je pevné
+Pick	Výběr
+Wire set	Sada
+The chosen set on a straight street, as it will be laid	Zvolená sada na přímé ulici, jak bude položena
+None: the wire for openOMSI only	Žádná: vedení jen pro openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Na mapu se nic neklade: jen trolley.txt pro openOMSI
+The wire set new wire is laid with	Sada, kterou se pokládá nové vedení
+Your own models	Vlastní modely
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Na mapě vedení nic nezobrazuje. Vytvořte sadu: openMapper vytvoří vedení, stožáry a rozvětvení pro OMSI 2 a openOMSI.
+New set	Nová sada
+Make a wire set from a template, seen as it will be laid	Vytvořit sadu ze šablony a vidět ji tak, jak bude položena
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Upravit tuto sadu: výšku, podpěry, díly; pak jí položit vedení mapy znovu
+Choose a set first	Nejprve zvolte sadu
+its wire splines	její spliny drátu
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Položit spline drátu sady podél nového vedení (kreslí ho OMSI 2)
+its supports	její podpěry
+Put the set's masts or span wires along roads	Postavit stožáry nebo příčná lana sady podél silnic
+The set has no supports	Sada nemá žádné podpěry
+Along roads	Podél silnic
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Nad krajním pruhem silnic, podle jejich zatáček: klikejte na silnice v pohledu, nebo položte nad vybranými
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Nad pruhy křižovatky, které zaškrtnete: odbočky z trati a na ni dostanou rozvětvení
+By hand	Ručně
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Nakreslete úsek bod po bodu; začatý nebo ukončený uprostřed úseku z něj odbočí s rozvětvením
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Rozvětvení, úsekové děliče a křížení se umísťují samy tam, kde je vedení má.
+The wire set's height: change it in the set	Výška sady: mění se v sadě
+Which lanes of a road get the wire: both ways, or one	Nad kterými pruhy silnice vede drát: v obou směrech, nebo v jednom
+Click roads in the view	Klikejte na silnice v pohledu
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Když je zapnuto, silnice pod kurzorem ukáže vedení, které by dostala (světle modře); klik ho položí nad celou silnici až ke křižovatkám
+Lay the wire over the roads selected now (shown light blue in the view)	Položit vedení nad právě vybrané silnice (v pohledu světle modře)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Zaškrtněte pruhy vybrané křižovatky, nad kterými vedení povede. Tři stýkající se úseky tvoří rozvětvení.
+Shown white in the view	V pohledu zobrazeno bíle
+Lay the wire over the lanes ticked	Položit vedení nad zaškrtnuté pruhy
+Tick lanes first	Nejprve zaškrtněte pruhy
+Select one junction in the view to lay the wire over its lanes.	Vyberte v pohledu jednu křižovatku, nad jejímiž pruhy se má vedení položit.
+Draw a span	Nakreslit úsek
+Lay the span drawn	Položit nakreslený úsek
+A span needs two points	Úsek potřebuje dva body
+Leave the span undrawn	Zrušit kreslení úseku
+The line's nominal voltage (600 V in most cities)	Jmenovité napětí sítě (600 V ve většině měst)
+The distance between the two wires the game's poles run on	Vzdálenost mezi dvěma dráty, po kterých jedou sběrače ve hře
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Odstraní se vše položené; trolley.txt se odstraní při dalším uložení a hra znovu převezme spliny drátu mapy (zpět vše vrátí)
+The section's name (its substation, say)	Název sekce (třeba její měnírny)
+A substation feeds it; off: a dead section	Napájí ji měnírna; vypnuto: sekce bez proudu
+Delete the section (no span is in it)	Smazat sekci (nejsou v ní žádné úseky)
+A new section; choose it under Lay for the wire laid next	Nová sekce; vyberte ji v Pokládce pro vedení, které se položí příště
+How long the dead stretch is	Jak dlouhý je úsek bez proudu
+pieces laid with	dílů položeno sadou
+Change the wire set it is laid with	Změnit sadu, kterou je položen
+This span's own distance between the wires, not the network's	Vlastní vzdálenost mezi dráty tohoto úseku, ne celé sítě
+The view goes to the span	Pohled přejde k úseku
+The span goes, with the wire splines and supports laid for it	Úsek se smaže spolu se spliny drátu a podpěrami, které pro něj byly položeny
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Vyberte úsek v pohledu (Výběr), vyberte stožár nebo drát položený pro něj, nebo ho zvolte v seznamu.
+Pick it and go there	Vybrat a přejít k němu
+The view goes to the switch	Pohled přejde k výhybce
+Spans laid again:	Úseků položeno znovu:
+Wire set saved:	Sada uložena:
+The section (substation) the wire is in	Sekce (měnírna), do které vedení patří
+A switch display on the map shows the switch of its name	Tablo výhybky na mapě ukazuje výhybku téhož názvu
+What sets the switch as a bus comes	Co přestavuje výhybku, když přijíždí trolejbus
+Where the contact plate that reads the bus is	Kde je kontaktní deska, která trolejbus snímá
+The current that counts as power on: the bus takes the branch	Proud, který se považuje za zapnutý: trolejbus jede do odbočky
+Power on (or the indicator) goes straight, coasting takes the branch	S proudem (nebo se směrovkou) rovně, bez proudu do odbočky
+Only buses sending on this channel set it	Přestavují ji jen trolejbusy vysílající na tomto kanálu
+How far from the frog a bus's request is heard	Z jaké vzdálenosti od rozvětvení je slyšet požadavek trolejbusu
+A route code a bus sends	Kód trasy, který trolejbus vysílá
+The way that route takes	Kudy tato trasa vede
+Add a route code and the way it takes	Přidat kód trasy a směr, kterým vede
+What the set is called in the lists	Jak se sada jmenuje v seznamech
+The name is the set's file: make a copy to rename it	Název je soubor sady: pro přejmenování vytvořte kopii
+Kept in the map's folder: only this map lists it	Uloženo ve složce mapy: uvádí ji jen tato mapa
+Kept in the content folder: every map can use it	Uloženo ve složce obsahu: může ji použít každá mapa
+The set's .cfg file as text, to change it by hand	Soubor .cfg sady jako text, pro ruční úpravy
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper vytvoří spline drátu, stožáry, rozvětvení, izolátory a křížení podle čísel níže, pro OMSI 2 a openOMSI
+My own models	Mé vlastní modely
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Uveďte vlastní spline drátu a objekty, vytvořené v Blenderu nebo jinde a vložené do složky obsahu
+The wire	Drát
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Dráty nad silnicí, uprostřed; trolejbusový drát visí 5,5 až 6 m vysoko
+Between the wires	Mezi dráty
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Vzdálenost mezi kladným a záporným drátem (téměř všude 0,6 m; autobusy openOMSI podle ní určují rozvěr svých sběračů)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Tloušťka drátu, jak je vykreslen (trolejový drát 100 mm² má asi 12 mm)
+The wire's colour: copper brown, or grey for old wire	Barva drátu: měděně hnědá, nebo šedá pro starý drát
+What holds it	Čím je držen
+Metres between supports on a straight road	Metrů mezi podpěrami na přímé silnici
+On bends	V zatáčkách
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	V zatáčce stojí podpěry tak blízko, že se přímý drát mezi dvěma odchýlí od pruhu nejvýše o tuto hodnotu (v ostřejších zatáčkách blíž)
+within	nejvýše
+Poles	Sloupy
+What the poles are made of	Z čeho jsou sloupy
+The poles' kind	Druh sloupů
+Pole height	Výška sloupů
+From the road to the pole's top; it stands at least a little over the arm or span wire	Od silnice k vrcholu sloupu; stojí alespoň o kousek nad ramenem nebo příčným lanem
+From the wires	Od drátů
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Od paty sloupu ke středu nejbližší dvojice drátů napříč silnicí (sloup stojí na chodníku)
+Pole colour	Barva sloupů
+The poles' and arms' colour	Barva sloupů a ramen
+Insulators on the hangers and arms	Izolátory na závěsech a ramenech
+Dark insulators in every hanger, arm and span wire, as real ones have	Tmavé izolátory v každém závěsu, rameni a příčném laně, jako u skutečných
+Pieces where the wire meets	Díly na vedení
+Frogs	Rozvětvení
+Hung where three spans meet: the wire branches	Zavěšují se tam, kde se stýkají tři úseky: vedení se větví
+Section insulators	Úsekové děliče
+Hung where two sections meet: the dead stretch between two substations	Zavěšují se tam, kde se stýkají dvě sekce: úsek bez proudu mezi dvěma měnírnami
+Crossing pieces	Křížení
+Hung where two wires cross without meeting	Zavěšují se tam, kde se dva dráty kříží bez spojení
+They are put by themselves wherever the wire has them, and again after every change.	Umísťují se samy všude, kde je vedení má, a znovu po každé změně.
+frog	rozvětvení
+frogs	rozvětvení
+section insulator	úsekový dělič
+section insulators	úsekových děličů
+crossing piece	křížení
+crossing pieces	křížení
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Vaše vlastní modely se tu nekreslí: šedé sloupy ukazují, kde budou stát vaše stožáry, dráty tam, kde je má váš spline drátu.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Zapsat sadu a vytvořit její soubory (spline drátu, stožáry a díly) ve složce obsahu
+Write the set's file	Zapsat soubor sady
+Nothing changed	Nic se nezměnilo
+Save and lay the map's wire again	Uložit a položit vedení mapy znovu
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Uložit, pak znovu položit na mapě vše, co tato sada položila, tak jak sada nyní vypadá (výška, podpěry a díly), jedním krokem zpět
+The map's wire is not laid with this set	Vedení mapy není položeno touto sadou
+Back to the set as it was saved	Vrátit sadu do podoby, v jaké byla uložena
+A new set from this one (to rename it, or change it apart)	Nová sada z této (pro přejmenování nebo samostatné úpravy)
+The set's .cfg file in the file manager	Soubor .cfg sady ve správci souborů
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Vaše vlastní modely (vytvořené v Blenderu nebo jinde, vložené do složky obsahu), které zobrazují vedení na mapě.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	.sco zavěšené tam, kde se dva dráty kříží: jeho počátek v místě křížení, y podél jednoho z nich
+How far apart masts stand along a road, and from the wire they hold	Jak daleko od sebe stojí stožáry podél silnice a jak daleko od drátu, který drží
+Metres between masts on a straight road	Metrů mezi stožáry na přímé silnici
+Where your mast model's arm points	Kam míří rameno modelu vašeho stožáru

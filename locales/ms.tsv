@@ -3541,3 +3541,160 @@ Branch created; now on	Cabang dicipta; kini di
 Branch created:	Cabang dicipta:
 New branch from here	Cabang baharu dari sini
 A new branch that starts from this version	Cabang baharu yang bermula dari versi ini
+not saved yet: its files are made when it is saved	belum disimpan: failnya dibuat apabila disimpan
+the crossing piece	persilangan wayar
+Lay the wire again with its wire set	Letak semula wayar dengan kitnya
+Straight	Lurus
+A two-way street wired both ways, a section insulator in one wire	Jalan dua hala dengan wayar dua arah, satu penebat seksyen dalam salah satu wayar
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Selekoh tepat: tiang berdiri lebih rapat supaya wayar kekal di atas lorong
+A branch leaving the line: a frog where the wire splits	Cabang yang keluar dari laluan: simpang wayar di tempat wayar berpecah
+Two wired streets crossing: a crossing piece where the wires cross	Dua jalan berwayar bersilang: persilangan wayar di tempat wayar bersilang
+A T junction: right turns in and out, a frog at each	Simpang T: belok kanan masuk dan keluar, masing-masing dengan simpang wayar
+Drag: turn · scroll: nearer · double-click: back	Seret: putar · tatal: dekatkan · klik dua kali: kembali
+Masts with arms	Tiang dengan lengan
+Span wires	Wayar silang jalan
+Wires only	Wayar sahaja
+A mast at the kerb beside each pair of wires, its arm reaching over them	Satu tiang di tepi jalan di sebelah setiap pasang wayar, lengannya menjulur di atas wayar
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Dua tiang di seberang jalan dengan wayar di antaranya; setiap pasang wayar di atas jalan digantung padanya
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Wayar sahaja, tiada yang menyokong (di bawah jambatan, atau apabila peta sudah ada tiang)
+steel tube	tiub keluli
+concrete	konkrit
+City span wires	Wayar silang jalan bandar
+Poles either side of the street, a wire across it every 30 m; the usual city line	Tiang di kedua-dua belah jalan, satu wayar merentasinya setiap 30 m; laluan bandar biasa
+Side masts with arms	Tiang tepi dengan lengan
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Tiang keluli hijau di tepi jalan, lengannya di atas wayar; jalan lebar atau sunyi
+Concrete masts	Tiang konkrit
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Tiang konkrit segi empat kelabu dengan lengan, wayar sedikit lebih tinggi; pinggir bandar dan depoh
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Wayar dengan simpang wayar dan penebatnya tanpa penyokong: di bawah jambatan, atau di atas tiang yang sudah ada pada peta
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Wayar atas yang dilalui bas troli. openMapper meletakkan splin wayar, tiang dan simpang wayar pada peta, yang dipaparkan OMSI 2, dan menulis trolley.txt di sebelah peta, yang digunakan bas troli openOMSI.
+Make the map's wire with its first section; then lay it over roads	Buat wayar peta dengan seksyen pertamanya; kemudian letakkan di atas jalan
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Peta yang dibuat untuk OMSI 2 yang sudah melukis wayarnya dengan splin (sepasang wayar nipis): satu rentang di sepanjang setiap satu, seperti yang dibaca openOMSI
+The wire set and laying the wire	Kit dan peletakan wayar
+Stretches fed by one substation, and the insulators between them	Bahagian yang dibekalkan oleh satu pencawang, dan penebat di antaranya
+The pieces of wire laid: picked in the view or in the list	Kepingan wayar yang diletakkan: pilih dalam paparan atau dalam senarai
+How each frog is set: by current, indicator, radio or fixed	Cara setiap simpang wayar ditetapkan: dengan arus, penunjuk, radio atau tetap
+Pick	Pilih
+Wire set	Kit
+The chosen set on a straight street, as it will be laid	Kit yang dipilih pada jalan lurus, seperti ketika diletakkan
+None: the wire for openOMSI only	Tiada: wayar untuk openOMSI sahaja
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Tiada apa-apa diletakkan pada peta: trolley.txt sahaja, untuk openOMSI
+The wire set new wire is laid with	Kit yang digunakan untuk meletakkan wayar baharu
+Your own models	Model anda sendiri
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Tiada apa-apa memaparkan wayar pada peta. Buat kit: openMapper membuat wayar, tiang dan simpang wayar untuk OMSI 2 dan openOMSI.
+New set	Kit baharu
+Make a wire set from a template, seen as it will be laid	Buat kit daripada templat, dilihat seperti ketika diletakkan
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Ubah kit ini: ketinggian, penyokong, kepingan; kemudian letakkan semula wayar peta dengannya
+Choose a set first	Pilih kit dahulu
+its wire splines	splin wayarnya
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Letakkan splin wayar kit di sepanjang wayar baharu (OMSI 2 melukisnya)
+its supports	penyokongnya
+Put the set's masts or span wires along roads	Letakkan tiang atau wayar silang jalan kit di sepanjang jalan
+The set has no supports	Kit tidak mempunyai penyokong
+Along roads	Di sepanjang jalan
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Di atas lorong tepi jalan, mengikut selekohnya: klik jalan dalam paparan, atau letakkan di atas jalan yang dipilih
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Di atas lorong simpang yang anda tandakan: belokan yang keluar atau menyertai laluan mendapat simpang wayar
+By hand	Manual
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Lukis rentang titik demi titik; dimulakan atau ditamatkan di tengah rentang, ia bercabang dengan simpang wayar
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Simpang wayar, penebat seksyen dan persilangan wayar diletakkan sendiri di tempat wayar mempunyainya.
+The wire set's height: change it in the set	Ketinggian kit: ubah dalam kit
+Which lanes of a road get the wire: both ways, or one	Lorong jalan yang mana mendapat wayar: kedua-dua arah, atau satu
+Click roads in the view	Klik jalan dalam paparan
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Apabila dihidupkan, jalan di bawah kursor menunjukkan wayar yang akan didapatinya (biru muda); satu klik meletakkannya di atas seluruh jalan, hingga ke simpangnya
+Lay the wire over the roads selected now (shown light blue in the view)	Letakkan wayar di atas jalan yang dipilih sekarang (ditunjukkan biru muda dalam paparan)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Tandakan lorong simpang terpilih yang dilalui wayar. Tiga rentang yang bertemu membentuk simpang wayar.
+Shown white in the view	Ditunjukkan putih dalam paparan
+Lay the wire over the lanes ticked	Letakkan wayar di atas lorong yang ditandakan
+Tick lanes first	Tandakan lorong dahulu
+Select one junction in the view to lay the wire over its lanes.	Pilih satu simpang dalam paparan untuk meletakkan wayar di atas lorongnya.
+Draw a span	Lukis rentang
+Lay the span drawn	Letakkan rentang yang dilukis
+A span needs two points	Rentang memerlukan dua titik
+Leave the span undrawn	Batalkan lukisan rentang
+The line's nominal voltage (600 V in most cities)	Voltan nominal laluan (600 V di kebanyakan bandar)
+The distance between the two wires the game's poles run on	Jarak antara dua wayar yang dilalui tiang sesentuh dalam permainan
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Semua yang diletakkan dibuang; trolley.txt dibuang pada simpanan seterusnya, dan permainan membaca semula splin wayar peta (buat asal mengembalikannya)
+The section's name (its substation, say)	Nama seksyen (pencawangnya, sebagai contoh)
+A substation feeds it; off: a dead section	Sebuah pencawang membekalkannya; mati: seksyen tanpa kuasa
+Delete the section (no span is in it)	Padam seksyen (tiada rentang di dalamnya)
+A new section; choose it under Lay for the wire laid next	Seksyen baharu; pilih di bawah Letak untuk wayar yang diletakkan seterusnya
+How long the dead stretch is	Panjang bahagian tanpa kuasa
+pieces laid with	kepingan diletakkan dengan
+Change the wire set it is laid with	Tukar kit yang digunakan untuk meletakkannya
+This span's own distance between the wires, not the network's	Jarak antara wayar milik rentang ini sendiri, bukan milik rangkaian
+The view goes to the span	Paparan pergi ke rentang
+The span goes, with the wire splines and supports laid for it	Rentang dipadam, bersama splin wayar dan penyokong yang diletakkan untuknya
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Pilih rentang dalam paparan (Pilih), pilih tiang atau wayar yang diletakkan untuknya, atau pilihnya dalam senarai.
+Pick it and go there	Pilih dan pergi ke sana
+The view goes to the switch	Paparan pergi ke suis
+Spans laid again:	Rentang diletakkan semula:
+Wire set saved:	Kit disimpan:
+The section (substation) the wire is in	Seksyen (pencawang) tempat wayar berada
+A switch display on the map shows the switch of its name	Papan suis pada peta menunjukkan suis dengan namanya
+What sets the switch as a bus comes	Apa yang menetapkan suis apabila bas tiba
+Where the contact plate that reads the bus is	Di mana plat sesentuh yang membaca bas berada
+The current that counts as power on: the bus takes the branch	Arus yang dikira sebagai berkuasa: bas mengambil cabang
+Power on (or the indicator) goes straight, coasting takes the branch	Berkuasa (atau penunjuk) terus ke hadapan, meluncur mengambil cabang
+Only buses sending on this channel set it	Hanya bas yang menghantar pada saluran ini menetapkannya
+How far from the frog a bus's request is heard	Sejauh mana dari simpang wayar permintaan bas didengar
+A route code a bus sends	Kod laluan yang dihantar bas
+The way that route takes	Arah yang diambil laluan itu
+Add a route code and the way it takes	Tambah kod laluan dan arah yang diambilnya
+What the set is called in the lists	Nama kit dalam senarai
+The name is the set's file: make a copy to rename it	Nama ialah fail kit: buat salinan untuk menamakannya semula
+Kept in the map's folder: only this map lists it	Disimpan dalam folder peta: hanya peta ini menyenaraikannya
+Kept in the content folder: every map can use it	Disimpan dalam folder kandungan: setiap peta boleh menggunakannya
+The set's .cfg file as text, to change it by hand	Fail .cfg kit sebagai teks, untuk diubah secara manual
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper membuat splin wayar, tiang, simpang wayar, penebat dan persilangan wayar daripada nombor di bawah, untuk OMSI 2 dan openOMSI
+My own models	Model saya sendiri
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Namakan splin wayar dan objek anda sendiri, dibuat dalam Blender atau di mana-mana dan diletakkan dalam folder kandungan
+The wire	Wayar
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Wayar di atas jalan, di tengahnya; wayar bas troli tergantung pada ketinggian 5.5 hingga 6 m
+Between the wires	Antara wayar
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Jarak antara wayar positif dan negatif (0.6 m hampir di mana-mana; bas openOMSI mengambil sebaran tiang sesentuhnya daripadanya)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Ketebalan wayar seperti yang dilukis (wayar sesentuh 100 mm² kira-kira 12 mm)
+The wire's colour: copper brown, or grey for old wire	Warna wayar: coklat tembaga, atau kelabu untuk wayar lama
+What holds it	Apa yang menyokongnya
+Metres between supports on a straight road	Meter antara penyokong pada jalan lurus
+On bends	Pada selekoh
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	Pada selekoh, penyokong berdiri begitu rapat sehingga wayar lurus di antara dua penyokong tersasar daripada lorong paling jauh sekian (lebih rapat pada selekoh yang lebih tajam)
+within	dalam lingkungan
+Poles	Tiang
+What the poles are made of	Tiang diperbuat daripada apa
+The poles' kind	Jenis tiang
+Pole height	Ketinggian tiang
+From the road to the pole's top; it stands at least a little over the arm or span wire	Dari jalan ke puncak tiang; ia berdiri sekurang-kurangnya sedikit di atas lengan atau wayar silang jalan
+From the wires	Dari wayar
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Dari kaki tiang ke tengah pasangan wayar terdekat, merentasi jalan (tiang berdiri di laluan pejalan kaki)
+Pole colour	Warna tiang
+The poles' and arms' colour	Warna tiang dan lengan
+Insulators on the hangers and arms	Penebat pada penggantung dan lengan
+Dark insulators in every hanger, arm and span wire, as real ones have	Penebat gelap pada setiap penggantung, lengan dan wayar silang jalan, seperti yang sebenar
+Pieces where the wire meets	Kepingan di tempat wayar bertemu
+Frogs	Simpang wayar
+Hung where three spans meet: the wire branches	Digantung di tempat tiga rentang bertemu: wayar bercabang
+Section insulators	Penebat seksyen
+Hung where two sections meet: the dead stretch between two substations	Digantung di tempat dua seksyen bertemu: bahagian mati antara dua pencawang
+Crossing pieces	Persilangan wayar
+Hung where two wires cross without meeting	Digantung di tempat dua wayar bersilang tanpa bertemu
+They are put by themselves wherever the wire has them, and again after every change.	Ia diletakkan sendiri di mana-mana wayar mempunyainya, dan sekali lagi selepas setiap perubahan.
+frog	simpang wayar
+frogs	simpang wayar
+section insulator	penebat seksyen
+section insulators	penebat seksyen
+crossing piece	persilangan wayar
+crossing pieces	persilangan wayar
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Model anda sendiri tidak dilukis di sini: tiang kelabu menunjukkan di mana tiang anda akan berdiri, wayar di mana splin wayar anda mempunyainya.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Tulis kit dan buat failnya (splin wayar, tiang dan kepingan) dalam folder kandungan
+Write the set's file	Tulis fail kit
+Nothing changed	Tiada apa-apa berubah
+Save and lay the map's wire again	Simpan dan letakkan semula wayar peta
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Simpan, kemudian letakkan semula semua yang diletakkan kit ini pada peta mengikut keadaan kit sekarang (ketinggian, penyokong dan kepingan), dalam satu langkah buat asal
+The map's wire is not laid with this set	Wayar peta tidak diletakkan dengan kit ini
+Back to the set as it was saved	Kembali kepada kit seperti yang disimpan
+A new set from this one (to rename it, or change it apart)	Kit baharu daripada kit ini (untuk menamakannya semula, atau mengubahnya secara berasingan)
+The set's .cfg file in the file manager	Fail .cfg kit dalam pengurus fail
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Model anda sendiri (dibuat dalam Blender atau di mana-mana, diletakkan dalam folder kandungan) yang memaparkan wayar pada peta.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Satu .sco digantung di tempat dua wayar bersilang: asalnya di tempat ia bersilang, y di sepanjang salah satu wayar
+How far apart masts stand along a road, and from the wire they hold	Sejauh mana tiang berdiri di sepanjang jalan, dan dari wayar yang disokongnya
+Metres between masts on a straight road	Meter antara tiang pada jalan lurus
+Where your mast model's arm points	Ke mana lengan model tiang anda menghala

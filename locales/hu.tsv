@@ -3541,3 +3541,160 @@ Branch created; now on	Ág létrehozva; most ezen:
 Branch created:	Ág létrehozva:
 New branch from here	Új ág innen
 A new branch that starts from this version	Új ág, amely ebből a verzióból indul
+not saved yet: its files are made when it is saved	még nincs mentve: a fájljai mentéskor készülnek el
+the crossing piece	a keresztezési elem
+Lay the wire again with its wire set	Vezeték újrafektetése a készletével
+Straight	Egyenes
+A two-way street wired both ways, a section insulator in one wire	Kétirányú utca mindkét irányban vezetékkel, az egyikben szakaszszigetelővel
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Derékszögű kanyar: az oszlopok sűrűbben állnak, hogy a vezeték a sáv felett maradjon
+A branch leaving the line: a frog where the wire splits	Leágazás a vonalról: elágazás ott, ahol a vezeték szétválik
+Two wired streets crossing: a crossing piece where the wires cross	Két vezetékes utca keresztezése: keresztezési elem ott, ahol a vezetékek keresztezik egymást
+A T junction: right turns in and out, a frog at each	T alakú csomópont: jobbra be- és kifordulás, mindegyiken egy elágazás
+Drag: turn · scroll: nearer · double-click: back	Húzás: forgatás · görgő: közelítés · dupla kattintás: vissza
+Masts with arms	Konzolos oszlopok
+Span wires	Keresztfeszítések
+Wires only	Csak vezetékek
+A mast at the kerb beside each pair of wires, its arm reaching over them	Oszlop a járdaszegélynél minden vezetékpár mellett, a konzolja a vezetékek fölé nyúlik
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Két oszlop az út két oldalán, köztük egy huzal; az út feletti minden vezetékpár erről lóg
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Csak a vezetékek, semmi sem tartja őket (híd alatt, vagy ha a térképen már állnak oszlopok)
+steel tube	acélcső
+concrete	beton
+City span wires	Városi keresztfeszítések
+Poles either side of the street, a wire across it every 30 m; the usual city line	Oszlopok az utca két oldalán, egy huzal rajta át minden 30 m-ként; a szokásos városi vezeték
+Side masts with arms	Oldalsó konzolos oszlopok
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Zöld acéloszlop a szegélynél, a konzolja a vezetékek felett; széles vagy csendes utcák
+Concrete masts	Beton oszlopok
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Szürke, négyzetes beton oszlopok konzollal, kicsit magasabb vezetékkel; külvárosok és kocsiszínek
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	A vezetékek elágazásokkal és szigetelőkkel, és semmi, ami tartaná őket: hidak alatt, vagy a térképen már álló oszlopok felett
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	A trolibuszok felsővezetéke. Az openMapper a térképre fekteti a vezeték-splineokat, az oszlopokat és az elágazásokat, amelyeket az OMSI 2 megjelenít, és a térkép mellé írja a trolley.txt fájlt, amely alapján az openOMSI trolibuszai közlekednek.
+Make the map's wire with its first section; then lay it over roads	A térkép vezetékének létrehozása az első szekcióval; majd fektetés az utak fölé
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Már splineokkal megrajzolt vezetékű OMSI 2 térkép (egy pár vékony vezeték): mindegyik mentén egy szakasz, ahogy az openOMSI olvassa
+The wire set and laying the wire	A készlet és a vezeték fektetése
+Stretches fed by one substation, and the insulators between them	Egy alállomás által táplált szakaszok és a köztük lévő szigetelők
+The pieces of wire laid: picked in the view or in the list	A lefektetett vezetékdarabok: a nézetben vagy a listában választhatók
+How each frog is set: by current, indicator, radio or fixed	Hogyan áll át az egyes elágazás: árammal, indexszel, rádióval, vagy rögzített
+Pick	Kijelölés
+Wire set	Készlet
+The chosen set on a straight street, as it will be laid	A kiválasztott készlet egyenes utcán, ahogy lefektetésre kerül
+None: the wire for openOMSI only	Nincs: a vezeték csak az openOMSI-nek
+Nothing is laid on the map: trolley.txt alone, for openOMSI	A térképre semmi sem kerül: csak a trolley.txt, az openOMSI-nek
+The wire set new wire is laid with	A készlet, amellyel az új vezeték épül
+Your own models	Saját modellek
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	A térképen semmi sem mutatja a vezetéket. Hozz létre egy készletet: az openMapper elkészíti a vezetéket, az oszlopokat és az elágazásokat az OMSI 2 és az openOMSI számára.
+New set	Új készlet
+Make a wire set from a template, seen as it will be laid	Készlet létrehozása sablonból, úgy látva, ahogy lefektetésre kerül
+Change this set: its height, supports, pieces; then lay the map's wire again with it	A készlet módosítása: magassága, tartói, elemei; majd a térkép vezetékének újrafektetése vele
+Choose a set first	Először válassz készletet
+its wire splines	vezeték-splineja
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	A készlet vezeték-splineját az új vezeték mentén fekteti (az OMSI 2 rajzolja)
+its supports	tartói
+Put the set's masts or span wires along roads	A készlet oszlopait vagy keresztfeszítéseit az utak mentén állítja fel
+The set has no supports	A készletnek nincsenek tartói
+Along roads	Utak mentén
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Az utak szélső sávja felett, a kanyarokat követve: kattints az utakra a nézetben, vagy fektesd a kijelöltekre
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Az általad bejelölt csomóponti sávok felett: a vonalról kiágazó vagy oda csatlakozó kanyarok elágazást kapnak
+By hand	Kézzel
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Szakasz rajzolása pontról pontra; ha egy szakasz közepén kezded vagy fejezed be, elágazással leágazik
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Az elágazások, szakaszszigetelők és keresztezési elemek maguktól kerülnek oda, ahol a vezetéknek vannak.
+The wire set's height: change it in the set	A készlet magassága: a készletben módosítható
+Which lanes of a road get the wire: both ways, or one	Az út mely sávjai kapnak vezetéket: mindkét irány, vagy egy
+Click roads in the view	Kattints az utakra a nézetben
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Bekapcsolva a kurzor alatti út megmutatja a vezetéket, amelyet kapna (világoskék); a kattintás az egész út felett lefekteti a csomópontokig
+Lay the wire over the roads selected now (shown light blue in the view)	A vezeték lefektetése a most kijelölt utak felett (világoskékkel a nézetben)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Jelöld be a kijelölt csomópont sávjait, amelyek felett a vezeték halad. Három találkozó szakasz elágazást alkot.
+Shown white in the view	Fehéren látszik a nézetben
+Lay the wire over the lanes ticked	A vezeték lefektetése a bejelölt sávok felett
+Tick lanes first	Előbb jelölj be sávokat
+Select one junction in the view to lay the wire over its lanes.	Jelölj ki egy csomópontot a nézetben, hogy a sávjai felett vezetéket fektess.
+Draw a span	Szakasz rajzolása
+Lay the span drawn	A megrajzolt szakasz lefektetése
+A span needs two points	A szakaszhoz két pont kell
+Leave the span undrawn	A szakasz rajzolásának elvetése
+The line's nominal voltage (600 V in most cities)	A hálózat névleges feszültsége (a legtöbb városban 600 V)
+The distance between the two wires the game's poles run on	A két vezeték távolsága, amelyeken a játékban az áramszedők futnak
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Minden lefektetett törlődik; a trolley.txt a következő mentéskor törlődik, és a játék újra a térkép vezeték-splinejait veszi (a visszavonás visszahozza)
+The section's name (its substation, say)	A szekció neve (például az alállomásáé)
+A substation feeds it; off: a dead section	Alállomás táplálja; kikapcsolva: áram nélküli szekció
+Delete the section (no span is in it)	A szekció törlése (nincs benne szakasz)
+A new section; choose it under Lay for the wire laid next	Új szekció; válaszd ki a Fektetésnél a következőnek lefektetett vezetékhez
+How long the dead stretch is	Milyen hosszú az áram nélküli szakasz
+pieces laid with	darab lefektetve ezzel:
+Change the wire set it is laid with	A készlet módosítása, amellyel le van fektetve
+This span's own distance between the wires, not the network's	Ennek a szakasznak saját vezetéktávolsága, nem a hálózaté
+The view goes to the span	A nézet a szakaszra ugrik
+The span goes, with the wire splines and supports laid for it	A szakasz törlődik a hozzá fektetett vezeték-splineokkal és tartókkal együtt
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Válassz szakaszt a nézetben (Kijelölés), jelölj ki hozzá fektetett oszlopot vagy vezetéket, vagy válaszd a listában.
+Pick it and go there	Kijelölés és odaugrás
+The view goes to the switch	A nézet a váltóra ugrik
+Spans laid again:	Újrafektetett szakaszok:
+Wire set saved:	Készlet mentve:
+The section (substation) the wire is in	A szekció (alállomás), amelyben a vezeték van
+A switch display on the map shows the switch of its name	A térképen lévő váltójelző az ugyanilyen nevű váltót mutatja
+What sets the switch as a bus comes	Mi állítja át a váltót, ha trolibusz érkezik
+Where the contact plate that reads the bus is	Hol van az érintkezőlap, amely a trolibuszt érzékeli
+The current that counts as power on: the bus takes the branch	Az áram, amely bekapcsoltnak számít: a trolibusz a leágazásra megy
+Power on (or the indicator) goes straight, coasting takes the branch	Árammal (vagy indexszel) egyenesen, gurulva a leágazásra
+Only buses sending on this channel set it	Csak az ezen a csatornán adó trolibuszok állítják át
+How far from the frog a bus's request is heard	Milyen messziről hallatszik az elágazásnál a trolibusz kérése
+A route code a bus sends	A trolibusz által küldött járatkód
+The way that route takes	Merre megy ez a járat
+Add a route code and the way it takes	Járatkód és az útvonala hozzáadása
+What the set is called in the lists	Hogy hívják a készletet a listákban
+The name is the set's file: make a copy to rename it	A név a készlet fájlja: átnevezéshez készíts másolatot
+Kept in the map's folder: only this map lists it	A térkép mappájában tárolva: csak ez a térkép listázza
+Kept in the content folder: every map can use it	A tartalommappában tárolva: minden térkép használhatja
+The set's .cfg file as text, to change it by hand	A készlet .cfg fájlja szövegként, kézi módosításhoz
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	Az openMapper az alábbi számokból elkészíti a vezeték-splinet, az oszlopokat, elágazásokat, szigetelőket és keresztezési elemeket, az OMSI 2 és az openOMSI számára
+My own models	Saját modelljeim
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Add meg a saját vezeték-splineodat és objektumaidat, amelyeket Blenderben vagy máshol készítettél, és a tartalommappába tettél
+The wire	A vezeték
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Az út feletti vezetékek, középen; a trolibuszvezeték 5,5–6 m magasan lóg
+Between the wires	A vezetékek között
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	A pozitív és a negatív vezeték távolsága (szinte mindenhol 0,6 m; az openOMSI buszai ebből veszik az áramszedők szétterülését)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	A vezeték megrajzolt vastagsága (a 100 mm²-es felsővezeték kb. 12 mm)
+The wire's colour: copper brown, or grey for old wire	A vezeték színe: rézbarna, vagy szürke a régi vezetékhez
+What holds it	Mi tartja
+Metres between supports on a straight road	Méter a tartók között egyenes úton
+On bends	Kanyarokban
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	Kanyarban a tartók olyan sűrűn állnak, hogy a kettő közötti egyenes vezeték legfeljebb ennyire tér el a sávtól (szűkebb kanyarban sűrűbben)
+within	legfeljebb
+Poles	Oszlopok
+What the poles are made of	Miből vannak az oszlopok
+The poles' kind	Az oszlopok fajtája
+Pole height	Az oszlopok magassága
+From the road to the pole's top; it stands at least a little over the arm or span wire	Az úttól az oszlop tetejéig; legalább kicsivel a konzol vagy a keresztfeszítés felett áll
+From the wires	A vezetékektől
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Az oszlop talpától a legközelebbi vezetékpár közepéig, az úton át (az oszlop a járdán áll)
+Pole colour	Az oszlopok színe
+The poles' and arms' colour	Az oszlopok és konzolok színe
+Insulators on the hangers and arms	Szigetelők a felfüggesztéseken és konzolokon
+Dark insulators in every hanger, arm and span wire, as real ones have	Sötét szigetelők minden felfüggesztésben, konzolon és keresztfeszítésen, mint a valódiakon
+Pieces where the wire meets	Elemek a vezetéken
+Frogs	Elágazások
+Hung where three spans meet: the wire branches	Ott lógnak, ahol három szakasz találkozik: a vezeték elágazik
+Section insulators	Szakaszszigetelők
+Hung where two sections meet: the dead stretch between two substations	Ott lógnak, ahol két szekció találkozik: az áram nélküli szakasz két alállomás között
+Crossing pieces	Keresztezési elemek
+Hung where two wires cross without meeting	Ott lógnak, ahol két vezeték találkozás nélkül keresztezi egymást
+They are put by themselves wherever the wire has them, and again after every change.	Maguktól kerülnek oda, ahol a vezetéknek vannak, és minden módosítás után újra.
+frog	elágazás
+frogs	elágazás
+section insulator	szakaszszigetelő
+section insulators	szakaszszigetelő
+crossing piece	keresztezési elem
+crossing pieces	keresztezési elem
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	A saját modelljeid itt nem látszanak: a szürke oszlopok mutatják, hol állnak majd az oszlopaid, a vezetékek pedig ahol a vezeték-splineodnak vannak.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	A készlet kiírása és fájljainak (vezeték-spline, oszlopok és elemek) elkészítése a tartalommappában
+Write the set's file	A készlet fájljának kiírása
+Nothing changed	Semmi sem változott
+Save and lay the map's wire again	Mentés és a térkép vezetékének újrafektetése
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Mentés, majd mindennek újrafektetése a térképen, amit ez a készlet fektetett, a készlet mostani állapotával (magasság, tartók és elemek), egy visszavonási lépésben
+The map's wire is not laid with this set	A térkép vezetéke nem ezzel a készlettel van lefektetve
+Back to the set as it was saved	Vissza a készlethez, ahogy mentve volt
+A new set from this one (to rename it, or change it apart)	Új készlet ebből (átnevezéshez, vagy külön módosításhoz)
+The set's .cfg file in the file manager	A készlet .cfg fájlja a fájlkezelőben
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	A saját modelljeid (Blenderben vagy máshol készítve, a tartalommappába téve), amelyek a vezetéket mutatják a térképen.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Egy .sco, amely ott lóg, ahol két vezeték keresztezi egymást: origója a keresztezésnél, y az egyik mentén
+How far apart masts stand along a road, and from the wire they hold	Milyen messze állnak az oszlopok az út mentén egymástól, és a vezetéktől, amelyet tartanak
+Metres between masts on a straight road	Méter az oszlopok között egyenes úton
+Where your mast model's arm points	Merre mutat a saját oszlopmodelled konzolja

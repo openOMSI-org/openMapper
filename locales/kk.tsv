@@ -3541,3 +3541,160 @@ Branch created; now on	Тармақ жасалды; енді мында:
 Branch created:	Тармақ жасалды:
 New branch from here	Осы жерден жаңа тармақ
 A new branch that starts from this version	Осы нұсқадан басталатын жаңа тармақ
+not saved yet: its files are made when it is saved	әлі сақталмаған: оның файлдары сақтау кезінде жасалады
+the crossing piece	айқасу бөлшегі
+Lay the wire again with its wire set	Сымды өз жинағы бойынша қайта салу
+Straight	Түзу
+A two-way street wired both ways, a section insulator in one wire	Екі бағытта сым тартылған екі жақты көше, сымдардың біреуінде секциялық оқшаулағыш
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Тікбұрышты бұрылыс: тіреулер жиірек тұрады, сондықтан сым жолақ үстінде қалады
+A branch leaving the line: a frog where the wire splits	Желіден тарамдалу: сым екіге бөлінетін жерде айрық
+Two wired streets crossing: a crossing piece where the wires cross	Сым тартылған екі көшенің қиылысы: сымдар қиылысатын жерде айқасу бөлшегі
+A T junction: right turns in and out, a frog at each	Т-тәрізді қиылыс: оңға бұрылыстар екі бағытта, әрқайсысында айрық
+Drag: turn · scroll: nearer · double-click: back	Сүйреу: бұру · дөңгелек: жақындату · қос шерту: бастапқы қалпы
+Masts with arms	Кронштейнді тіреулер
+Span wires	Көлденең арқандар
+Wires only	Тек сымдар
+A mast at the kerb beside each pair of wires, its arm reaching over them	Әр сым жұбының қасында жиекте тіреу, оның кронштейні сымдар үстіне созылады
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Жол арқылы екі бағана, олардың арасында арқан; жол үстіндегі барлық сым жұптары соған ілінеді
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Тек сымдар, оларды ештеңе ұстамайды (көпір астында немесе картада тіреулер бұрыннан тұрса)
+steel tube	болат құбыр
+concrete	бетон
+City span wires	Қалалық көлденең арқандар
+Poles either side of the street, a wire across it every 30 m; the usual city line	Көшенің екі жағында бағаналар, жол арқылы әр 30 м сайын арқан; әдеттегі қалалық желі
+Side masts with arms	Кронштейнді бүйір тіреулер
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Жиекте жасыл болат тіреу, кронштейні сымдар үстінде; кең немесе тыныш көшелер
+Concrete masts	Бетон тіреулер
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Кронштейнді сұр төртбұрышты бетон бағаналар, сым сәл биігірек; қала шеті мен депо
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Айрықтары мен оқшаулағыштары бар сымдар, оларды ештеңе ұстамайды: көпір астында немесе картада тіреулер тұрған жерде
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Троллейбустар жүретін ауа сымдары. openMapper картаға сым сплайндарын, тіреулер мен айрықтарды салады (оларды OMSI 2 көрсетеді) және карта қасына trolley.txt жазады, онымен openOMSI троллейбустары жүреді.
+Make the map's wire with its first section; then lay it over roads	Картаның сым желісін бірінші секциясымен жасау; содан кейін оны жолдар үстіне салу
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	OMSI 2 үшін жасалған, сымы сплайндармен (жұқа сым жұбы) салынған карта: әр сплайн бойымен openOMSI оқитындай аралық
+The wire set and laying the wire	Жинақ және сым салу
+Stretches fed by one substation, and the insulators between them	Бір қосалқы станциядан қоректенетін учаскелер және олардың арасындағы оқшаулағыштар
+The pieces of wire laid: picked in the view or in the list	Салынған сым бөліктері: көріністе немесе тізімде таңдалады
+How each frog is set: by current, indicator, radio or fixed	Әр айрық қалай ауыстырылады: токпен, бұру көрсеткішімен, радиомен немесе қозғалмайды
+Pick	Таңдау
+Wire set	Сым жинағы
+The chosen set on a straight street, as it will be laid	Таңдалған жинақ түзу көшеде, салынатындай
+None: the wire for openOMSI only	Жоқ: сым тек openOMSI үшін
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Картаға ештеңе салынбайды: тек openOMSI үшін trolley.txt
+The wire set new wire is laid with	Жаңа сым салынатын жинақ
+Your own models	Өз модельдеріңіз
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Картада сымды ештеңе көрсетпейді. Сым жинағын жасаңыз: openMapper OMSI 2 және openOMSI үшін сымды, тіреулер мен айрықтарды өзі жасайды.
+New set	Жаңа жинақ
+Make a wire set from a template, seen as it will be laid	Үлгіден жинақ жасау, салынатындай көрініп тұрады
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Осы жинақты өзгерту: биіктігін, тіреулерін, бөлшектерін; содан кейін картаның сымын онымен қайта салу
+Choose a set first	Алдымен жинақты таңдаңыз
+its wire splines	оның сым сплайндары
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Жинақтың сым сплайнын жаңа сым бойымен салу (оны OMSI 2 салады)
+its supports	оның тіреулері
+Put the set's masts or span wires along roads	Жинақтың тіреулерін немесе көлденең арқандарын жолдар бойымен қою
+The set has no supports	Жинақта тіреулер жоқ
+Along roads	Жолдар бойымен
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Жолдардың шеткі жолағы үстінен, иілістерімен: көріністе жолдарды басыңыз немесе таңдалған жолдар үстіне салыңыз
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Белгілеген қиылыс жолақтары үстінен: желіден шығатын немесе оған қосылатын бұрылыстарда айрықтар болады
+By hand	Қолмен
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Аралықты нүктелер бойынша салыңыз; аралықтың ортасынан басталса немесе аяқталса, ол айрықпен тарамдалады
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Айрықтар, секциялық оқшаулағыштар және айқасу бөлшектері сымда болған жерде өздігінен қойылады.
+The wire set's height: change it in the set	Жинақтың биіктігі: жинақта өзгертіледі
+Which lanes of a road get the wire: both ways, or one	Жолдың қай жолақтары сым алады: екі бағытта немесе біреуінде
+Click roads in the view	Көріністе жолдарды басыңыз
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Қосулы кезде меңзер астындағы жол алатын сымды көрсетеді (көгілдір); басу оны бүкіл жол бойына, қиылыстарға дейін салады
+Lay the wire over the roads selected now (shown light blue in the view)	Қазір таңдалған жолдар үстіне сымды салу (көріністе көгілдір)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Сым өтетін таңдалған қиылыстың жолақтарын белгілеңіз. Түйісетін үш аралық айрық жасайды.
+Shown white in the view	Көріністе ақ түспен көрсетілген
+Lay the wire over the lanes ticked	Белгіленген жолақтар үстіне сым салу
+Tick lanes first	Алдымен жолақтарды белгілеңіз
+Select one junction in the view to lay the wire over its lanes.	Жолақтары үстіне сым салу үшін көріністе бір қиылысты таңдаңыз.
+Draw a span	Аралық салу
+Lay the span drawn	Салынған аралықты орналастыру
+A span needs two points	Аралыққа екі нүкте керек
+Leave the span undrawn	Аралықты салмау
+The line's nominal voltage (600 V in most cities)	Желінің номиналды кернеуі (көп қалаларда 600 В)
+The distance between the two wires the game's poles run on	Ойын штангалары жүретін екі сымның арасы
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Салынған бәрі жойылады; trolley.txt келесі сақтауда жойылады, ойын карта сплайндарынан сымды қайта алады (болдырмау оны қайтарады)
+The section's name (its substation, say)	Секция атауы (мысалы, оның қосалқы станциясы)
+A substation feeds it; off: a dead section	Оны қосалқы станция қоректендіреді; өшірулі: тоқсыз секция
+Delete the section (no span is in it)	Секцияны жою (ішінде аралық жоқ)
+A new section; choose it under Lay for the wire laid next	Жаңа секция; келесі салынатын сым үшін оны «Салу» астында таңдаңыз
+How long the dead stretch is	Тоқсыз учаскенің ұзындығы
+pieces laid with	бөлік салынған, жинақ:
+Change the wire set it is laid with	Оны салған сым жинағын өзгерту
+This span's own distance between the wires, not the network's	Осы аралықтың сымдар арасындағы өз қашықтығы, желінікі емес
+The view goes to the span	Көрініс аралыққа ауысады
+The span goes, with the wire splines and supports laid for it	Аралық жойылады, оған салынған сым сплайндары мен тіреулермен бірге
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Көріністе аралықты таңдаңыз («Таңдау»), оған салынған тіреуді немесе сымды белгілеңіз немесе тізімнен таңдаңыз.
+Pick it and go there	Таңдап, соған өту
+The view goes to the switch	Көрініс бұрмалағышқа ауысады
+Spans laid again:	Қайта салынған аралықтар:
+Wire set saved:	Сым жинағы сақталды:
+The section (substation) the wire is in	Сым орналасқан секция (қосалқы станция)
+A switch display on the map shows the switch of its name	Картадағы бұрмалағыш табло осы атты бұрмалағышты көрсетеді
+What sets the switch as a bus comes	Троллейбус келгенде бұрмалағышты не ауыстырады
+Where the contact plate that reads the bus is	Троллейбусты оқитын контакт тақтасы қайда тұр
+The current that counts as power on: the bus takes the branch	Ток бар деп саналатын ток: троллейбус тармаққа кетеді
+Power on (or the indicator) goes straight, coasting takes the branch	Токпен (немесе бұру көрсеткішімен) тура, токсыз жүрісте тармаққа
+Only buses sending on this channel set it	Оны тек осы арнада жіберетін троллейбустар ауыстырады
+How far from the frog a bus's request is heard	Троллейбус сұрауы айрықтан қандай қашықтықта естіледі
+A route code a bus sends	Троллейбус жіберетін маршрут коды
+The way that route takes	Сол маршрут жүретін бағыт
+Add a route code and the way it takes	Маршрут кодын және оның бағытын қосу
+What the set is called in the lists	Жинақ тізімдерде қалай аталады
+The name is the set's file: make a copy to rename it	Атау жинақ файлы болып табылады: атын өзгерту үшін көшірме жасаңыз
+Kept in the map's folder: only this map lists it	Карта қалтасында сақталады: тек осы картада көрінеді
+Kept in the content folder: every map can use it	Контент қалтасында сақталады: кез келген карта пайдалана алады
+The set's .cfg file as text, to change it by hand	Жинақтың .cfg файлы мәтін ретінде, қолмен өзгерту үшін
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper сым сплайнын, тіреулерді, айрықтарды, оқшаулағыштарды және айқасу бөлшектерін төмендегі сандар бойынша OMSI 2 және openOMSI үшін өзі жасайды
+My own models	Менің модельдерім
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Blender-де немесе басқа жерде жасалған және контент қалтасына салынған өз сым сплайныңыз бен нысандарыңызды көрсетіңіз
+The wire	Сым
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Жол үстіндегі сымдар, олардың ортасында; троллейбус сымы 5,5–6 м биіктікте ілінеді
+Between the wires	Сымдар арасы
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Оң және теріс сым арасындағы қашықтық (барлық жерде дерлік 0,6 м; openOMSI автобустары штангаларының ашылуын осыдан алады)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Картадағы сым қалыңдығы (100 мм² контакт сымы шамамен 12 мм)
+The wire's colour: copper brown, or grey for old wire	Сым түсі: мыс-қоңыр немесе ескі сым үшін сұр
+What holds it	Оны не ұстайды
+Metres between supports on a straight road	Түзу жолда тіреулер арасы, метр
+On bends	Бұрылыстарда
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	Бұрылыста тіреулер сонша жиі тұрады, олардың арасындағы түзу сым жолақтан ең көбі осыншаға ауытқиды (тік бұрылыстарда жиірек)
+within	дейін
+Poles	Бағаналар
+What the poles are made of	Бағаналар неден жасалған
+The poles' kind	Бағана түрі
+Pole height	Бағана биіктігі
+From the road to the pole's top; it stands at least a little over the arm or span wire	Жолдан бағана басына дейін; ол кронштейннен немесе көлденең арқаннан кемінде аздап биік тұрады
+From the wires	Сымдардан
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Бағана табанынан жол арқылы ең жақын сым жұбының ортасына дейін (бағана тротуарда тұрады)
+Pole colour	Бағана түсі
+The poles' and arms' colour	Бағаналар мен кронштейндердің түсі
+Insulators on the hangers and arms	Аспалар мен кронштейндердегі оқшаулағыштар
+Dark insulators in every hanger, arm and span wire, as real ones have	Әр аспада, кронштейнде және көлденең арқанда нағыздардағыдай қара оқшаулағыштар
+Pieces where the wire meets	Сымдар түйісетін жердегі бөлшектер
+Frogs	Айрықтар
+Hung where three spans meet: the wire branches	Үш аралық түйісетін жерге ілінеді: сым тарамдалады
+Section insulators	Секциялық оқшаулағыштар
+Hung where two sections meet: the dead stretch between two substations	Екі секция түйісетін жерге ілінеді: екі қосалқы станция арасындағы тоқсыз учаске
+Crossing pieces	Айқасу бөлшектері
+Hung where two wires cross without meeting	Екі сым түйіспей қиылысатын жерге ілінеді
+They are put by themselves wherever the wire has them, and again after every change.	Олар сымда болған жерде өздігінен қойылады және әр өзгерістен кейін қайта.
+frog	айрық
+frogs	айрық
+section insulator	секциялық оқшаулағыш
+section insulators	секциялық оқшаулағыш
+crossing piece	айқасу бөлшегі
+crossing pieces	айқасу бөлшегі
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Өз модельдеріңіз мұнда салынбайды: сұр бағаналар өз тіреулеріңіз тұратын жерді, сымдар өз сым сплайныңыз орналастыратын жерді көрсетеді.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Жинақты жазып, оның файлдарын (сым сплайнын, тіреулер мен бөлшектерді) контент қалтасында жасау
+Write the set's file	Жинақ файлын жазу
+Nothing changed	Ештеңе өзгерген жоқ
+Save and lay the map's wire again	Сақтап, картаның сымын қайта салу
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Сақтау, содан кейін осы жинақ картаға салған бәрін жинақтың қазіргі күйімен (биіктігі, тіреулері, бөлшектері) бір болдырмау қадамымен қайта салу
+The map's wire is not laid with this set	Картаның сымы бұл жинақпен салынбаған
+Back to the set as it was saved	Жинақты сақталған қалпына қайтару
+A new set from this one (to rename it, or change it apart)	Осыдан жаңа жинақ (атын өзгерту немесе бөлек өзгерту үшін)
+The set's .cfg file in the file manager	Жинақтың .cfg файлы файл менеджерінде
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Картада сымды көрсететін өз модельдеріңіз (Blender-де немесе басқа жерде жасалған, контент қалтасына салынған).
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Екі сым қиылысатын жерге ілінетін .sco: оның бас нүктесі қиылысу нүктесінде, y олардың біреуі бойымен
+How far apart masts stand along a road, and from the wire they hold	Тіреулер жол бойында қаншалықты жиі тұрады және ұстап тұрған сымынан қаншалықты қашық
+Metres between masts on a straight road	Түзу жолда тіреулер арасы, метр
+Where your mast model's arm points	Тіреу моделіңіздің кронштейні қайда бағытталған

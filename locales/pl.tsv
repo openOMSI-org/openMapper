@@ -3541,3 +3541,160 @@ Branch created; now on	Gałąź utworzona; teraz na
 Branch created:	Gałąź utworzona:
 New branch from here	Nowa gałąź stąd
 A new branch that starts from this version	Nowa gałąź zaczynająca się od tej wersji
+not saved yet: its files are made when it is saved	jeszcze niezapisany: jego pliki powstają przy zapisie
+the crossing piece	krzyżownica
+Lay the wire again with its wire set	Ułóż przewód ponownie według jego zestawu
+Straight	Prosta
+A two-way street wired both ways, a section insulator in one wire	Ulica dwukierunkowa z przewodami w obu kierunkach, izolator sekcyjny w jednym z nich
+A right-angle bend: the supports stand closer, so the wire keeps over the lane	Zakręt pod kątem prostym: słupy stoją gęściej, aby przewód trzymał się nad pasem
+A branch leaving the line: a frog where the wire splits	Odgałęzienie od linii: zwrotnica tam, gdzie przewód się rozdziela
+Two wired streets crossing: a crossing piece where the wires cross	Skrzyżowanie dwóch ulic z przewodami: krzyżownica tam, gdzie przewody się krzyżują
+A T junction: right turns in and out, a frog at each	Skrzyżowanie w kształcie T: skręty w prawo tam i z powrotem, zwrotnica na każdym
+Drag: turn · scroll: nearer · double-click: back	Przeciągnij: obrót · kółko: bliżej · dwuklik: z powrotem
+Masts with arms	Słupy z wysięgnikami
+Span wires	Liny poprzeczne
+Wires only	Tylko przewody
+A mast at the kerb beside each pair of wires, its arm reaching over them	Słup przy krawężniku obok każdej pary przewodów, jego wysięgnik sięga nad nie
+Two poles across the road with a wire between them; every pair of wires over the road hangs from it	Dwa słupy po obu stronach jezdni z liną między nimi; każda para przewodów nad jezdnią wisi na niej
+The wires alone, nothing holds them (under a bridge, or with masts already on the map)	Same przewody, nic ich nie trzyma (pod mostem lub przy słupach już stojących na mapie)
+steel tube	rura stalowa
+concrete	beton
+City span wires	Miejskie liny poprzeczne
+Poles either side of the street, a wire across it every 30 m; the usual city line	Słupy po obu stronach ulicy, lina w poprzek co 30 m; zwykła linia miejska
+Side masts with arms	Słupy boczne z wysięgnikami
+A green steel mast at the kerb, its arm over the wires; wide or quiet streets	Zielony stalowy słup przy krawężniku, wysięgnik nad przewodami; szerokie lub spokojne ulice
+Concrete masts	Słupy betonowe
+Grey square concrete posts with arms, a little higher wire; suburbs and depots	Szare kwadratowe słupy betonowe z wysięgnikami, przewód nieco wyżej; przedmieścia i zajezdnie
+The wires with their frogs and insulators and nothing holding them: under bridges, or over masts the map has	Przewody ze swoimi zwrotnicami i izolatorami, bez niczego, co je trzyma: pod mostami lub nad słupami, które są już na mapie
+The overhead wire trolleybuses run under. openMapper lays its wire splines, masts and frogs on the map, which OMSI 2 shows, and writes trolley.txt beside the map, which openOMSI's trolleybuses run on.	Sieć trakcyjna, pod którą jeżdżą trolejbusy. openMapper układa na mapie spline'y przewodu, słupy i zwrotnice, które pokazuje OMSI 2, i zapisuje obok mapy trolley.txt, według którego jeżdżą trolejbusy openOMSI.
+Make the map's wire with its first section; then lay it over roads	Utwórz sieć mapy z pierwszą sekcją; potem ułóż ją nad drogami
+A map made for OMSI 2 already drawing its wire with splines (a pair of thin wires): a span along each, as openOMSI reads them	Mapa zrobiona dla OMSI 2, która już rysuje swój przewód spline'ami (para cienkich przewodów): przęsło wzdłuż każdego, tak jak czyta je openOMSI
+The wire set and laying the wire	Zestaw i układanie przewodu
+Stretches fed by one substation, and the insulators between them	Odcinki zasilane z jednej podstacji i izolatory między nimi
+The pieces of wire laid: picked in the view or in the list	Ułożone kawałki przewodu: wybierane w widoku lub na liście
+How each frog is set: by current, indicator, radio or fixed	Jak ustawiana jest każda zwrotnica: prądem, kierunkowskazem, radiem lub na stałe
+Pick	Wybór
+Wire set	Zestaw
+The chosen set on a straight street, as it will be laid	Wybrany zestaw na prostej ulicy, tak jak zostanie ułożony
+None: the wire for openOMSI only	Brak: przewód tylko dla openOMSI
+Nothing is laid on the map: trolley.txt alone, for openOMSI	Nic nie jest układane na mapie: tylko trolley.txt, dla openOMSI
+The wire set new wire is laid with	Zestaw, którym układany jest nowy przewód
+Your own models	Własne modele
+Nothing shows the wire on the map. Make a wire set: openMapper makes the wire, masts and frogs for OMSI 2 and openOMSI.	Nic nie pokazuje przewodu na mapie. Zrób zestaw: openMapper sam zrobi przewód, słupy i zwrotnice dla OMSI 2 i openOMSI.
+New set	Nowy zestaw
+Make a wire set from a template, seen as it will be laid	Zrób zestaw z szablonu i zobacz go takim, jaki zostanie ułożony
+Change this set: its height, supports, pieces; then lay the map's wire again with it	Zmień ten zestaw: wysokość, podpory, elementy; potem ułóż nim ponownie przewód mapy
+Choose a set first	Najpierw wybierz zestaw
+its wire splines	jego spline'y przewodu
+Lay the set's wire spline along the new wire (OMSI 2 draws it)	Układaj spline przewodu zestawu wzdłuż nowego przewodu (rysuje go OMSI 2)
+its supports	jego podpory
+Put the set's masts or span wires along roads	Stawiaj słupy lub liny poprzeczne zestawu wzdłuż dróg
+The set has no supports	Zestaw nie ma podpór
+Along roads	Wzdłuż dróg
+Over the kerb lane of roads, following their bends: click roads in the view, or lay over the roads selected	Nad skrajnym pasem dróg, wzdłuż ich zakrętów: klikaj drogi w widoku lub ułóż nad zaznaczonymi drogami
+Over the lanes of a junction you tick: turns that leave or join the line get frogs	Nad zaznaczonymi pasami skrzyżowania: skręty opuszczające linię lub dołączające do niej dostają zwrotnice
+By hand	Ręcznie
+Draw a span point by point; started or ended on a span's middle it branches off with a frog	Narysuj przęsło punkt po punkcie; rozpoczęte lub zakończone w połowie przęsła odgałęzia się ze zwrotnicą
+Frogs, section insulators and crossing pieces are put by themselves where the wire has them.	Zwrotnice, izolatory sekcyjne i krzyżownice stawiane są same tam, gdzie je ma przewód.
+The wire set's height: change it in the set	Wysokość zestawu: zmień ją w zestawie
+Which lanes of a road get the wire: both ways, or one	Nad którymi pasami drogi biegnie przewód: w obu kierunkach lub w jednym
+Click roads in the view	Klikaj drogi w widoku
+While on, the road under the cursor shows the wire it would get (light blue); a click lays it over the whole road, up to its junctions	Gdy włączone, droga pod kursorem pokazuje przewód, który dostanie (jasnoniebieski); klik układa go nad całą drogą, aż do skrzyżowań
+Lay the wire over the roads selected now (shown light blue in the view)	Ułóż przewód nad drogami zaznaczonymi teraz (jasnoniebieski w widoku)
+Tick the lanes of the selected junction the wire goes over. Three spans meeting make a frog.	Zaznacz pasy wybranego skrzyżowania, nad którymi pójdzie przewód. Trzy schodzące się przęsła tworzą zwrotnicę.
+Shown white in the view	Pokazana na biało w widoku
+Lay the wire over the lanes ticked	Ułóż przewód nad zaznaczonymi pasami
+Tick lanes first	Najpierw zaznacz pasy
+Select one junction in the view to lay the wire over its lanes.	Wybierz jedno skrzyżowanie w widoku, aby ułożyć przewód nad jego pasami.
+Draw a span	Narysuj przęsło
+Lay the span drawn	Ułóż narysowane przęsło
+A span needs two points	Przęsło potrzebuje dwóch punktów
+Leave the span undrawn	Porzuć rysowanie przęsła
+The line's nominal voltage (600 V in most cities)	Napięcie znamionowe linii (600 V w większości miast)
+The distance between the two wires the game's poles run on	Odległość między dwoma przewodami, po których jadą odbieraki w grze
+Everything laid goes; trolley.txt goes with the next save, and the game reads the map's wire splines again (undo brings it back)	Wszystko ułożone znika; trolley.txt znika przy następnym zapisie, a gra znów czyta spline'y przewodu mapy (cofnięcie to przywraca)
+The section's name (its substation, say)	Nazwa sekcji (np. jej podstacji)
+A substation feeds it; off: a dead section	Zasila ją podstacja; wyłączone: sekcja bez napięcia
+Delete the section (no span is in it)	Usuń sekcję (nie ma w niej przęseł)
+A new section; choose it under Lay for the wire laid next	Nowa sekcja; wybierz ją w „Układaniu" dla następnego układanego przewodu
+How long the dead stretch is	Jak długi jest odcinek bez napięcia
+pieces laid with	elementów ułożonych zestawem
+Change the wire set it is laid with	Zmień zestaw, którym jest ułożone
+This span's own distance between the wires, not the network's	Własna odległość między przewodami tego przęsła, a nie sieci
+The view goes to the span	Widok przechodzi do przęsła
+The span goes, with the wire splines and supports laid for it	Przęsło znika wraz ze spline'ami przewodu i podporami ułożonymi dla niego
+Pick a span in the view (Pick), select a mast or wire laid for it, or choose it in the list.	Wybierz przęsło w widoku („Wybór"), zaznacz ułożony dla niego słup lub przewód albo wybierz je z listy.
+Pick it and go there	Wybierz i przejdź do niego
+The view goes to the switch	Widok przechodzi do zwrotnicy
+Spans laid again:	Przęsła ułożone ponownie:
+Wire set saved:	Zestaw zapisany:
+The section (substation) the wire is in	Sekcja (podstacja), w której jest przewód
+A switch display on the map shows the switch of its name	Tablica zwrotnicy na mapie pokazuje zwrotnicę o tej nazwie
+What sets the switch as a bus comes	Co przestawia zwrotnicę, gdy nadjeżdża autobus
+Where the contact plate that reads the bus is	Gdzie stoi styk odczytujący autobus
+The current that counts as power on: the bus takes the branch	Prąd uznawany za włączony: autobus skręca w odgałęzienie
+Power on (or the indicator) goes straight, coasting takes the branch	Z prądem (lub z kierunkowskazem) prosto, jazda na wybiegu wybiera odgałęzienie
+Only buses sending on this channel set it	Przestawiają ją tylko autobusy nadające na tym kanale
+How far from the frog a bus's request is heard	Z jakiej odległości od zwrotnicy słychać żądanie autobusu
+A route code a bus sends	Kod trasy, który nadaje autobus
+The way that route takes	Dokąd prowadzi ta trasa
+Add a route code and the way it takes	Dodaj kod trasy i kierunek, w którym prowadzi
+What the set is called in the lists	Jak zestaw nazywa się na listach
+The name is the set's file: make a copy to rename it	Nazwa to plik zestawu: zrób kopię, aby ją zmienić
+Kept in the map's folder: only this map lists it	Zapisany w folderze mapy: widzi go tylko ta mapa
+Kept in the content folder: every map can use it	Zapisany w folderze zawartości: może go użyć każda mapa
+The set's .cfg file as text, to change it by hand	Plik .cfg zestawu jako tekst, do ręcznej zmiany
+openMapper makes the wire spline and the masts, frogs, insulators and crossing pieces from the numbers below, for OMSI 2 and openOMSI	openMapper sam robi spline przewodu oraz słupy, zwrotnice, izolatory i krzyżownice według liczb poniżej, dla OMSI 2 i openOMSI
+My own models	Moje modele
+Name your own wire spline and objects, made in Blender or anywhere and put into the content folder	Podaj własny spline przewodu i obiekty, zrobione w Blenderze lub gdziekolwiek i wrzucone do folderu zawartości
+The wire	Przewód
+The wires over the road, at their middle; trolleybus wire hangs 5.5 to 6 m high	Przewody nad drogą, w ich środku; przewód trolejbusowy wisi na wysokości 5,5–6 m
+Between the wires	Między przewodami
+The distance between the positive and the negative wire (0.6 m almost everywhere; openOMSI's buses take their poles' spread from it)	Odległość między przewodem dodatnim a ujemnym (prawie wszędzie 0,6 m; autobusy openOMSI biorą z niej rozstaw swoich odbieraków)
+A wire's thickness as drawn (a contact wire of 100 mm² is about 12 mm)	Grubość przewodu na rysunku (przewód jezdny 100 mm² ma około 12 mm)
+The wire's colour: copper brown, or grey for old wire	Kolor przewodu: miedziano-brązowy lub szary dla starego przewodu
+What holds it	Na czym wisi
+Metres between supports on a straight road	Metry między podporami na prostej drodze
+On bends	Na zakrętach
+On a bend the supports stand so close that a straight wire between two strays at most this far off the lane (closer on tighter bends)	Na zakręcie podpory stoją tak gęsto, że prosty przewód między dwiema odbiega od pasa co najwyżej tak daleko (gęściej na ciaśniejszych zakrętach)
+within	w granicach
+Poles	Słupy
+What the poles are made of	Z czego są słupy
+The poles' kind	Rodzaj słupów
+Pole height	Wysokość słupów
+From the road to the pole's top; it stands at least a little over the arm or span wire	Od drogi do szczytu słupa; stoi co najmniej trochę nad wysięgnikiem lub liną poprzeczną
+From the wires	Od przewodów
+From a pole's foot to the middle of the nearest pair of wires, across the road (the pole stands on the footway)	Od podstawy słupa do środka najbliższej pary przewodów, w poprzek drogi (słup stoi na chodniku)
+Pole colour	Kolor słupów
+The poles' and arms' colour	Kolor słupów i wysięgników
+Insulators on the hangers and arms	Izolatory na wieszakach i wysięgnikach
+Dark insulators in every hanger, arm and span wire, as real ones have	Ciemne izolatory w każdym wieszaku, wysięgniku i linie poprzecznej, jak w prawdziwych
+Pieces where the wire meets	Elementy tam, gdzie przewód się spotyka
+Frogs	Zwrotnice
+Hung where three spans meet: the wire branches	Wieszane tam, gdzie schodzą się trzy przęsła: przewód się rozgałęzia
+Section insulators	Izolatory sekcyjne
+Hung where two sections meet: the dead stretch between two substations	Wieszane na styku dwóch sekcji: odcinek bez napięcia między dwiema podstacjami
+Crossing pieces	Krzyżownice
+Hung where two wires cross without meeting	Wieszane tam, gdzie dwa przewody krzyżują się bez łączenia
+They are put by themselves wherever the wire has them, and again after every change.	Stawiane są same wszędzie tam, gdzie je ma przewód, i od nowa po każdej zmianie.
+frog	zwrotnica
+frogs	zwrotnic
+section insulator	izolator sekcyjny
+section insulators	izolatorów sekcyjnych
+crossing piece	krzyżownica
+crossing pieces	krzyżownic
+Your own models are not drawn here: the grey posts show where your masts will stand, the wires where your wire spline has them.	Własne modele nie są tu rysowane: szare słupy pokazują, gdzie staną twoje słupy, przewody tam, gdzie ma je twój spline przewodu.
+Write the set and make its files (the wire spline, the masts and pieces) in the content folder	Zapisz zestaw i zrób jego pliki (spline przewodu, słupy i elementy) w folderze zawartości
+Write the set's file	Zapisz plik zestawu
+Nothing changed	Nic nie zmieniono
+Save and lay the map's wire again	Zapisz i ułóż przewód mapy ponownie
+Save, then lay everything this set laid on the map again as the set now is (its height, supports and pieces), in one undo step	Zapisz, potem ułóż ponownie na mapie wszystko, co ułożył ten zestaw, tak jak zestaw wygląda teraz (wysokość, podpory i elementy), w jednym kroku cofania
+The map's wire is not laid with this set	Przewód mapy nie jest ułożony tym zestawem
+Back to the set as it was saved	Wróć do zestawu, jaki był zapisany
+A new set from this one (to rename it, or change it apart)	Nowy zestaw z tego (aby zmienić nazwę lub zmieniać osobno)
+The set's .cfg file in the file manager	Plik .cfg zestawu w menedżerze plików
+Your own models (made in Blender or anywhere, put into the content folder) that show the wire on the map.	Własne modele (zrobione w Blenderze lub gdziekolwiek, wrzucone do folderu zawartości), którymi sieć jest pokazana na mapie.
+A .sco hung where two wires cross: its origin where they cross, y along one of them	Plik .sco wieszany tam, gdzie krzyżują się dwa przewody: początek układu w miejscu skrzyżowania, y wzdłuż jednego z nich
+How far apart masts stand along a road, and from the wire they hold	Jak gęsto stoją słupy wzdłuż drogi i jak daleko od przewodu, który trzymają
+Metres between masts on a straight road	Metry między słupami na prostej drodze
+Where your mast model's arm points	Dokąd wskazuje wysięgnik twojego modelu słupa
