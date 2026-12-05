@@ -3539,3 +3539,31 @@ Branch created; now on	Гілку створено; тепер на
 Branch created:	Гілку створено:
 New branch from here	Нова гілка звідси
 A new branch that starts from this version	Нова гілка, що починається з цієї версії
+There is no content folder to write the bay's road types into	Немає теки вмісту, куди записати типи доріг кишені
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	З цього боку дороги немає бордюру з тротуаром, які можна відсунути: кишеня робиться за бордюром
+A road type of the bay could not be read	Не вдалося прочитати тип дороги кишені
+There is a bay here already	Тут уже є кишеня
+The road changes its type where the bay would be: put the bay where the road is all one type	Там, де була б кишеня, дорога змінює тип: поставте кишеню там, де тип один
+The road bends too tightly here for a bay of that size	Дорога тут надто круто вигинається для кишені такого розміру
+The bay would reach off the map's tiles	Кишеня вийшла б за тайли карти
+Point at a road, on the side the bay is to be	Наведіть на дорогу, з того боку, де потрібна кишеня
+Bus bay	Автобусна кишеня
+No bus stop in the catalogue: the bay is laid without one	У каталозі немає зупинки: кишеню зроблено без неї
+Bus bay laid on the right of the road	Автобусну кишеню зроблено праворуч від дороги
+Bus bay laid on the left of the road	Автобусну кишеню зроблено ліворуч від дороги
+The road could not be cut where the bay starts and ends	Не вдалося розрізати дорогу там, де починається й закінчується кишеня
+Bus Bay Tool	Інструмент «Автобусна кишеня»
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Увімкніть і наведіть на дорогу: кишеня показується з того боку дороги, де курсор, її зупинка - там, де курсор уздовж дороги; натисніть, щоб її зробити. Бордюр відсувається назовні, ніколи всередину проїжджої частини; дорога поруч лишається свого типу, а одне скасування прибирає всю кишеню. Інструмент працює, доки ви його не вимкнете
+Stop length	Довжина зупинки
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Довжина ділянки кишені на повну глибину, де стоїть автобус (зчленованому потрібно 20 м)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	На скільки бордюр і тротуар відсуваються від краю дороги; сама проїжджа частина не змінюється
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	На якому протязі вздовж дороги бордюр відходить на глибину кишені, де автобуси в'їжджають
+Taper out	Виїзд
+How long along the road the kerb takes to come back, where buses leave	На якому протязі вздовж дороги бордюр повертається, де автобуси виїжджають
+Untick "Both tapers alike" to give it its own length	Зніміть «Обидва переходи однакові», щоб задати свою довжину
+Both tapers alike	Обидва переходи однакові
+The taper out is as long as the taper in	Виїзд такої самої довжини, як і в'їзд
+Lay markings	Нанести розмітку
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Переривчаста лінія вздовж краю дороги між смугою і кишенею, покладена сплайном розмітки поверх асфальту (без галочки розмітки немає)
+Put a bus stop at it	Поставити зупинку
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Зупинка на тротуарі біля середини кишені, завдовжки з зупинку, за напрямком руху в кишені (обрана в каталозі, інакше перша з нього)

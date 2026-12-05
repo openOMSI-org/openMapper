@@ -3541,3 +3541,31 @@ Branch created; now on	Cabang dicipta; kini di
 Branch created:	Cabang dicipta:
 New branch from here	Cabang baharu dari sini
 A new branch that starts from this version	Cabang baharu yang bermula dari versi ini
+There is no content folder to write the bay's road types into	Tiada folder kandungan untuk menulis jenis jalan teluk bas
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Sebelah jalan ini tiada kerb dan laluan pejalan kaki untuk dianjak: teluk bas dibuat di belakang kerb
+A road type of the bay could not be read	Jenis jalan teluk bas tidak dapat dibaca
+There is a bay here already	Sudah ada teluk bas di sini
+The road changes its type where the bay would be: put the bay where the road is all one type	Jalan bertukar jenis di tempat teluk bas akan berada: letakkan teluk bas di tempat jalan hanya satu jenis
+The road bends too tightly here for a bay of that size	Jalan di sini melengkung terlalu tajam untuk teluk bas sebesar itu
+The bay would reach off the map's tiles	Teluk bas akan melangkaui jubin peta
+Point at a road, on the side the bay is to be	Tuding pada jalan, di sebelah tempat teluk bas dikehendaki
+Bus bay	Teluk bas
+No bus stop in the catalogue: the bay is laid without one	Tiada perhentian bas dalam katalog: teluk bas dibuat tanpa perhentian
+Bus bay laid on the right of the road	Teluk bas dibuat di sebelah kanan jalan
+Bus bay laid on the left of the road	Teluk bas dibuat di sebelah kiri jalan
+The road could not be cut where the bay starts and ends	Jalan tidak dapat dipotong di tempat teluk bas bermula dan berakhir
+Bus Bay Tool	Alat Teluk Bas
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Tandakan, kemudian tuding pada jalan: teluk bas ditunjukkan di sebelah jalan tempat kursor berada, perhentiannya di tempat kursor sepanjang jalan; klik untuk membuatnya. Kerb beralih ke luar, tidak sekali-kali ke jalan raya; jalan di sebelahnya kekal dengan jenisnya, dan satu buat asal menghapuskan seluruh teluk bas. Alat kekal aktif, teluk demi teluk, sehingga anda menyahtandakannya
+Stop length	Panjang perhentian
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Sepanjang mana bahagian pada kedalaman penuh teluk bas, tempat bas berhenti (bas bersendi memerlukan 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Sejauh mana kerb dan laluan pejalan kaki beralih dari tepi jalan; jalan raya itu sendiri tidak berubah
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Sepanjang mana di sepanjang jalan kerb beralih ke kedalaman teluk bas, tempat bas masuk
+Taper out	Tirus keluar
+How long along the road the kerb takes to come back, where buses leave	Sepanjang mana di sepanjang jalan kerb kembali, tempat bas keluar
+Untick "Both tapers alike" to give it its own length	Nyahtanda "Kedua-dua tirus sama" untuk memberinya panjang sendiri
+Both tapers alike	Kedua-dua tirus sama
+The taper out is as long as the taper in	Tirus keluar sama panjang dengan tirus masuk
+Lay markings	Buat penanda
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Garisan putus-putus di sepanjang tepi jalan antara lorong dan teluk bas, diletakkan sebagai splin penanda di atas asfalt (tiada jika tidak ditanda)
+Put a bus stop at it	Letak perhentian bas di situ
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Perhentian bas di laluan pejalan kaki bersebelahan tengah teluk bas, sepanjang perhentian, menghadap trafik teluk (perhentian yang dipilih dalam katalog, jika tidak yang pertama)

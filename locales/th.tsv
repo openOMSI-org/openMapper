@@ -3541,3 +3541,31 @@ Branch created; now on	สร้างสาขาแล้ว ตอนนี�
 Branch created:	สร้างสาขาแล้ว:
 New branch from here	สาขาใหม่จากตรงนี้
 A new branch that starts from this version	สาขาใหม่ที่เริ่มจากเวอร์ชันนี้
+There is no content folder to write the bay's road types into	ไม่มีโฟลเดอร์เนื้อหาสำหรับเขียนประเภทถนนของช่องจอดรถบัส
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	ถนนด้านนี้ไม่มีขอบทางและทางเท้าให้เลื่อนออก: ช่องจอดรถบัสทำโดยเว้าเข้าไปหลังขอบทาง
+A road type of the bay could not be read	อ่านประเภทถนนของช่องจอดรถบัสไม่ได้
+There is a bay here already	ที่นี่มีช่องจอดรถบัสอยู่แล้ว
+The road changes its type where the bay would be: put the bay where the road is all one type	ถนนเปลี่ยนประเภทตรงที่ช่องจอดรถบัสจะอยู่: ให้วางช่องจอดรถบัสในที่ที่ถนนมีประเภทเดียว
+The road bends too tightly here for a bay of that size	ถนนตรงนี้โค้งแคบเกินไปสำหรับช่องจอดรถบัสขนาดนี้
+The bay would reach off the map's tiles	ช่องจอดรถบัสจะล้นออกนอกไทล์ของแผนที่
+Point at a road, on the side the bay is to be	ชี้ไปที่ถนนด้านที่ต้องการช่องจอดรถบัส
+Bus bay	ช่องจอดรถบัส
+No bus stop in the catalogue: the bay is laid without one	ไม่มีป้ายรถบัสในแค็ตตาล็อก: สร้างช่องจอดรถบัสโดยไม่มีป้าย
+Bus bay laid on the right of the road	สร้างช่องจอดรถบัสทางขวาของถนนแล้ว
+Bus bay laid on the left of the road	สร้างช่องจอดรถบัสทางซ้ายของถนนแล้ว
+The road could not be cut where the bay starts and ends	ตัดถนนตรงจุดเริ่มและจุดสิ้นสุดของช่องจอดรถบัสไม่ได้
+Bus Bay Tool	เครื่องมือช่องจอดรถบัส
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	ติ๊กเลือก แล้วชี้ไปที่ถนน: ช่องจอดรถบัสจะแสดงที่ด้านของถนนที่เคอร์เซอร์อยู่ และป้ายของช่องอยู่ตรงตำแหน่งเคอร์เซอร์ตามแนวถนน คลิกเพื่อสร้าง ขอบทางจะเลื่อนออกด้านนอก ไม่เข้าไปในผิวจราจร ถนนข้างเคียงยังคงประเภทเดิม และการเลิกทำครั้งเดียวจะเอาช่องจอดรถบัสทั้งช่องออก เครื่องมือจะเปิดอยู่ ช่องแล้วช่องเล่า จนกว่าจะเอาเครื่องหมายออก
+Stop length	ความยาวป้าย
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	ช่วงที่ลึกเต็มที่ของช่องจอดรถบัส ซึ่งเป็นที่รถบัสจอด ยาวเท่าใด (รถบัสพ่วงต้องใช้ 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	ขอบทางและทางเท้าเลื่อนออกจากขอบถนนไกลเท่าใด ส่วนผิวจราจรเองไม่เปลี่ยน
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	ตามแนวถนน ขอบทางใช้ระยะเท่าใดในการเลื่อนออกไปถึงความลึกของช่องจอดรถบัส ตรงที่รถบัสเข้า
+Taper out	ช่วงเรียวขาออก
+How long along the road the kerb takes to come back, where buses leave	ตามแนวถนน ขอบทางใช้ระยะเท่าใดในการกลับเข้ามา ตรงที่รถบัสออก
+Untick "Both tapers alike" to give it its own length	เอาเครื่องหมายออกจาก "ช่วงเรียวทั้งสองเท่ากัน" เพื่อกำหนดความยาวของตัวเอง
+Both tapers alike	ช่วงเรียวทั้งสองเท่ากัน
+The taper out is as long as the taper in	ช่วงเรียวขาออกยาวเท่ากับช่วงเรียวขาเข้า
+Lay markings	วางเครื่องหมายจราจร
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	เส้นประตามขอบถนนระหว่างเลนกับช่องจอดรถบัส วางเป็นสไปลน์เครื่องหมายเหนือแอสฟัลต์ (ไม่มีถ้าไม่ติ๊ก)
+Put a bus stop at it	วางป้ายรถบัสที่นี่
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	ป้ายรถบัสบนทางเท้าข้างกึ่งกลางช่องจอดรถบัส ยาวเท่าป้าย หันไปทางการจราจรของช่อง (ป้ายที่เลือกในแค็ตตาล็อก ไม่เช่นนั้นป้ายแรก)

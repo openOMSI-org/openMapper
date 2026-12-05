@@ -3539,3 +3539,31 @@ Branch created; now on	Branche créée ; maintenant sur
 Branch created:	Branche créée :
 New branch from here	Nouvelle branche à partir d'ici
 A new branch that starts from this version	Une nouvelle branche qui part de cette version
+There is no content folder to write the bay's road types into	Il n'y a pas de dossier de contenu où écrire les types de route de l'encoche de bus
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Ce côté de la route n'a ni bordure ni trottoir à reculer : une encoche de bus se fait derrière une bordure
+A road type of the bay could not be read	Un type de route de l'encoche de bus n'a pas pu être lu
+There is a bay here already	Il y a déjà une encoche de bus ici
+The road changes its type where the bay would be: put the bay where the road is all one type	La route change de type à l'endroit de l'encoche : placez l'encoche là où la route est d'un seul type
+The road bends too tightly here for a bay of that size	La route est trop courbée ici pour une encoche de bus de cette taille
+The bay would reach off the map's tiles	L'encoche de bus dépasserait les tuiles de la carte
+Point at a road, on the side the bay is to be	Pointez une route, du côté où l'encoche de bus doit être
+Bus bay	Encoche de bus
+No bus stop in the catalogue: the bay is laid without one	Aucun arrêt de bus dans le catalogue : l'encoche de bus est posée sans arrêt
+Bus bay laid on the right of the road	Encoche de bus posée à droite de la route
+Bus bay laid on the left of the road	Encoche de bus posée à gauche de la route
+The road could not be cut where the bay starts and ends	La route n'a pas pu être coupée là où l'encoche de bus commence et finit
+Bus Bay Tool	Outil Encoche de bus
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Cochez-le puis pointez une route : l'encoche de bus s'affiche du côté de la route où se trouve le curseur, son arrêt là où se trouve le curseur le long de la route ; cliquez pour la poser. La bordure recule vers l'extérieur, jamais dans la chaussée ; la route voisine garde son type, et une seule annulation retire toute l'encoche de bus. L'outil reste actif, encoche après encoche, jusqu'à ce que vous le décochiez
+Stop length	Longueur de l'arrêt
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Longueur du tronçon à pleine profondeur de l'encoche de bus, où s'arrête un bus (un bus articulé a besoin de 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	De combien la bordure et le trottoir reculent par rapport au bord de la route ; la chaussée elle-même ne change pas
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Sur quelle longueur le long de la route la bordure recule jusqu'à la profondeur de l'encoche de bus, là où les bus entrent
+Taper out	Effilement de sortie
+How long along the road the kerb takes to come back, where buses leave	Sur quelle longueur le long de la route la bordure revient, là où les bus sortent
+Untick "Both tapers alike" to give it its own length	Décochez « Effilements identiques » pour lui donner sa propre longueur
+Both tapers alike	Effilements identiques
+The taper out is as long as the taper in	L'effilement de sortie a la même longueur que celui d'entrée
+Lay markings	Tracer le marquage
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Une ligne discontinue le long du bord de la route entre la voie et l'encoche de bus, posée comme spline de marquage sur l'asphalte (aucune si ce n'est pas coché)
+Put a bus stop at it	Ajouter un arrêt de bus
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Un arrêt de bus sur le trottoir à côté du milieu de l'encoche de bus, de la longueur de l'arrêt, face à la circulation de l'encoche (l'arrêt choisi dans le catalogue, sinon le premier)

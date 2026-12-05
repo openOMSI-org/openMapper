@@ -3539,3 +3539,31 @@ Branch created; now on	Zweig angelegt; jetzt auf
 Branch created:	Zweig angelegt:
 New branch from here	Neuer Zweig von hier
 A new branch that starts from this version	Ein neuer Zweig, der bei dieser Version beginnt
+There is no content folder to write the bay's road types into	Es gibt keinen Inhaltsordner, in den die Straßentypen der Busbucht geschrieben werden könnten
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Auf dieser Straßenseite gibt es keinen Bordstein mit Gehweg zum Verschieben: Eine Busbucht wird hinter einem Bordstein angelegt
+A road type of the bay could not be read	Ein Straßentyp der Busbucht konnte nicht gelesen werden
+There is a bay here already	Hier gibt es bereits eine Busbucht
+The road changes its type where the bay would be: put the bay where the road is all one type	Dort, wo die Busbucht läge, wechselt die Straße ihren Typ: Setze die Busbucht dorthin, wo die Straße durchgehend einen Typ hat
+The road bends too tightly here for a bay of that size	Die Straße biegt hier zu eng für eine Busbucht dieser Größe ab
+The bay would reach off the map's tiles	Die Busbucht würde über die Kacheln der Karte hinausreichen
+Point at a road, on the side the bay is to be	Zeige auf eine Straße, auf der Seite, auf der die Busbucht entstehen soll
+Bus bay	Busbucht
+No bus stop in the catalogue: the bay is laid without one	Keine Haltestelle im Katalog: Die Busbucht wird ohne eine angelegt
+Bus bay laid on the right of the road	Busbucht rechts der Straße angelegt
+Bus bay laid on the left of the road	Busbucht links der Straße angelegt
+The road could not be cut where the bay starts and ends	Die Straße konnte dort, wo die Busbucht beginnt und endet, nicht aufgetrennt werden
+Bus Bay Tool	Busbucht-Werkzeug
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Aktiviere es und zeige dann auf eine Straße: Die Busbucht erscheint auf der Straßenseite, auf der der Cursor steht, ihre Haltestelle dort, wo der Cursor entlang der Straße steht; klicke, um sie anzulegen. Der Bordstein wird nach außen verschoben, nie in die Fahrbahn hinein; die Straße daneben behält ihren Typ, und ein Rückgängig entfernt die ganze Busbucht. Das Werkzeug bleibt aktiv, Bucht für Bucht, bis du es deaktivierst
+Stop length	Haltelänge
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Wie lang der Abschnitt in voller Tiefe der Busbucht ist, auf dem ein Bus steht (ein Gelenkbus braucht 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Wie weit Bordstein und Gehweg vom Fahrbahnrand nach außen rücken; die Fahrbahn selbst bleibt unverändert
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Wie lang entlang der Straße der Bordstein braucht, um auf die Tiefe der Busbucht auszuweichen, dort, wo die Busse einfahren
+Taper out	Auslauf
+How long along the road the kerb takes to come back, where buses leave	Wie lang entlang der Straße der Bordstein braucht, um zurückzukehren, dort, wo die Busse ausfahren
+Untick "Both tapers alike" to give it its own length	Deaktiviere „Beide Verjüngungen gleich“, um ihr eine eigene Länge zu geben
+Both tapers alike	Beide Verjüngungen gleich
+The taper out is as long as the taper in	Der Auslauf ist so lang wie die Einfahrtsverjüngung
+Lay markings	Markierungen anlegen
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Eine gestrichelte Linie am Fahrbahnrand zwischen Spur und Busbucht, als Markierungs-Spline über dem Asphalt angelegt (ohne Häkchen gibt es keine)
+Put a bus stop at it	Haltestelle dazusetzen
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Eine Haltestelle auf dem Gehweg neben der Mitte der Busbucht, so lang wie die Haltestelle, in Fahrtrichtung der Busbucht (die im Katalog gewählte Haltestelle, sonst die erste dort)

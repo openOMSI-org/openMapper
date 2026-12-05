@@ -58,8 +58,6 @@ pub(super) fn style_options(doc: &Document, styles: &crate::road_maker::Styles, 
     o
 }
 
-/// A bus pocket's taper: metres cut back each side per metre the width changes (1:6 over both).
-pub(super) const POCKET_TAPER: f64 = 3.0;
 
 /// How much wider (half width, m) the road of one arm is than the other's, if the roads
 /// differ enough to need a taper between them.

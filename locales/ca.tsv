@@ -3541,3 +3541,31 @@ Branch created; now on	Branca creada; ara a
 Branch created:	Branca creada:
 New branch from here	Branca nova des d'aquí
 A new branch that starts from this version	Una branca nova que comença en aquesta versió
+There is no content folder to write the bay's road types into	No hi ha cap carpeta de contingut on escriure els tipus de carretera de la baia d'autobús
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Aquest costat de la carretera no té vorada ni vorera que es puguin apartar: la baia d'autobús es fa darrere d'una vorada
+A road type of the bay could not be read	No s'ha pogut llegir un tipus de carretera de la baia d'autobús
+There is a bay here already	Aquí ja hi ha una baia d'autobús
+The road changes its type where the bay would be: put the bay where the road is all one type	La carretera canvia de tipus on seria la baia d'autobús: posa la baia on la carretera sigui d'un sol tipus
+The road bends too tightly here for a bay of that size	La carretera fa aquí una corba massa tancada per a una baia d'autobús d'aquesta mida
+The bay would reach off the map's tiles	La baia d'autobús sortiria de les tessel·les del mapa
+Point at a road, on the side the bay is to be	Assenyala una carretera, pel costat on vols la baia d'autobús
+Bus bay	Baia d'autobús
+No bus stop in the catalogue: the bay is laid without one	No hi ha cap parada al catàleg: la baia d'autobús es fa sense parada
+Bus bay laid on the right of the road	Baia d'autobús feta a la dreta de la carretera
+Bus bay laid on the left of the road	Baia d'autobús feta a l'esquerra de la carretera
+The road could not be cut where the bay starts and ends	No s'ha pogut tallar la carretera on comença i acaba la baia d'autobús
+Bus Bay Tool	Eina Baia d'autobús
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Activa-la i assenyala una carretera: la baia d'autobús es mostra al costat de la carretera on és el cursor, la seva parada on és el cursor al llarg de la carretera; fes clic per fer-la. La vorada s'aparta cap enfora, mai cap a la calçada; la carretera del costat conserva el seu tipus, i un sol desfés treu tota la baia d'autobús. Continua activa, baia rere baia, fins que la desactivis
+Stop length	Longitud de la parada
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Quant fa el tram a tota la profunditat de la baia d'autobús, on s'atura un autobús (un autobús articulat en necessita 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Quant s'aparten la vorada i la vorera de la vora de la carretera; la calçada en si no canvia
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Quant triga la vorada, al llarg de la carretera, a apartar-se fins a la profunditat de la baia d'autobús, on entren els autobusos
+Taper out	Estretiment de sortida
+How long along the road the kerb takes to come back, where buses leave	Quant triga la vorada, al llarg de la carretera, a tornar, on surten els autobusos
+Untick "Both tapers alike" to give it its own length	Desactiva «Tots dos estretiments iguals» per donar-li una longitud pròpia
+Both tapers alike	Tots dos estretiments iguals
+The taper out is as long as the taper in	L'estretiment de sortida fa la mateixa longitud que el d'entrada
+Lay markings	Marca la senyalització
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Una línia discontínua al llarg de la vora de la carretera entre el carril i la baia d'autobús, col·locada com a spline de senyalització sobre l'asfalt (cap si no està activat)
+Put a bus stop at it	Posa-hi una parada
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Una parada d'autobús a la vorera al costat del centre de la baia d'autobús, de la longitud de la parada, de cara al trànsit de la baia (la parada triada al catàleg, si no la primera)

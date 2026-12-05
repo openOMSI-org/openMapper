@@ -3541,3 +3541,31 @@ Branch created; now on	ब्रांच बनाई गई; अब इस प
 Branch created:	ब्रांच बनाई गई:
 New branch from here	यहाँ से नई ब्रांच
 A new branch that starts from this version	इस संस्करण से शुरू होने वाली नई ब्रांच
+There is no content folder to write the bay's road types into	बस बे के सड़क प्रकार लिखने के लिए कोई कंटेंट फ़ोल्डर नहीं है
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	सड़क की इस तरफ़ हटाने लायक कर्ब और फ़ुटपाथ नहीं है: बस बे कर्ब के पीछे बनाई जाती है
+A road type of the bay could not be read	बस बे का एक सड़क प्रकार पढ़ा नहीं जा सका
+There is a bay here already	यहाँ पहले से बस बे है
+The road changes its type where the bay would be: put the bay where the road is all one type	जहाँ बस बे होती, वहाँ सड़क अपना प्रकार बदलती है: बस बे वहाँ रखें जहाँ सड़क का एक ही प्रकार हो
+The road bends too tightly here for a bay of that size	यहाँ सड़क इतने आकार की बस बे के लिए बहुत तीखा मुड़ती है
+The bay would reach off the map's tiles	बस बे नक़्शे की टाइलों से बाहर चली जाती
+Point at a road, on the side the bay is to be	सड़क पर इशारा करें, उस तरफ़ जहाँ बस बे चाहिए
+Bus bay	बस बे
+No bus stop in the catalogue: the bay is laid without one	कैटलॉग में कोई बस स्टॉप नहीं है: बस बे बिना स्टॉप के बनाई गई
+Bus bay laid on the right of the road	बस बे सड़क के दाईं ओर बनाई गई
+Bus bay laid on the left of the road	बस बे सड़क के बाईं ओर बनाई गई
+The road could not be cut where the bay starts and ends	जहाँ बस बे शुरू और ख़त्म होती है, वहाँ सड़क काटी नहीं जा सकी
+Bus Bay Tool	बस बे टूल
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	इसे चालू करें, फिर सड़क पर इशारा करें: बस बे सड़क की उस तरफ़ दिखती है जहाँ कर्सर है, उसका स्टॉप सड़क के साथ वहाँ जहाँ कर्सर है; बनाने के लिए क्लिक करें। कर्ब बाहर की ओर हटता है, कभी सड़क के भीतर नहीं; बगल की सड़क अपना प्रकार रखती है, और एक पूर्ववत पूरी बस बे हटा देता है। यह बस बे दर बस बे चालू रहता है, जब तक आप इसे बंद नहीं करते
+Stop length	स्टॉप की लंबाई
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	बस बे की पूरी गहराई वाला हिस्सा कितना लंबा है, जहाँ बस खड़ी होती है (आर्टिकुलेटेड बस को 20 m चाहिए)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	कर्ब और फ़ुटपाथ सड़क के किनारे से कितना बाहर हटते हैं; सड़क का मार्ग जैसा है वैसा रहता है
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	सड़क के साथ कर्ब कितनी दूरी में बस बे की गहराई तक बाहर हटता है, जहाँ बसें अंदर आती हैं
+Taper out	टेपर बाहर
+How long along the road the kerb takes to come back, where buses leave	सड़क के साथ कर्ब कितनी दूरी में वापस आता है, जहाँ बसें बाहर निकलती हैं
+Untick "Both tapers alike" to give it its own length	अपनी लंबाई देने के लिए "दोनों टेपर समान" को अनचेक करें
+Both tapers alike	दोनों टेपर समान
+The taper out is as long as the taper in	बाहर का टेपर अंदर के टेपर जितना लंबा है
+Lay markings	मार्किंग बिछाएँ
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	लेन और बस बे के बीच सड़क के किनारे के साथ एक टूटी रेखा, डामर के ऊपर मार्किंग स्प्लाइन के रूप में बिछाई गई (टिक न हो तो नहीं)
+Put a bus stop at it	वहाँ बस स्टॉप रखें
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	बस बे के बीच के पास फ़ुटपाथ पर एक बस स्टॉप, स्टॉप जितना लंबा, बे के यातायात की ओर मुख किए हुए (कैटलॉग में चुना गया स्टॉप, नहीं तो उसका पहला)

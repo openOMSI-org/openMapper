@@ -385,7 +385,8 @@ pub(super) fn catalogue_of(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor,
     let avail = ui.available_height();
     let searching = !st.search.trim().is_empty();
     Frame::new().fill(pal().field).stroke(Stroke::new(1.0, pal().border)).show(ui, |ui| {
-        ui.set_min_height(avail - 6.0);
+        // (tall tool options above can leave no room at all)
+        ui.set_min_height((avail - 6.0).max(0.0));
         ui.set_width(ui.available_width());
         if items.is_empty() {
             // (an empty list says why, and what to do)

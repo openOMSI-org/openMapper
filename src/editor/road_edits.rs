@@ -390,6 +390,10 @@ impl Editor {
 
     pub(super) fn plan_road(&mut self, assets: &mut Assets) {
         self.road_plan = None;
+        self.bay_plan = None;
+        if self.bus_pocket && !self.drawing_paths() {
+            return self.plan_bay(assets);
+        }
         let Some(c) = self.cursor else { return };
         // (an end pulls the cursor only from close by: aimed at a road a little way from its
         // end, the road is joined there, not bent round to the end)

@@ -1099,51 +1099,39 @@ pub fn fork_options(ui: &mut egui::Ui, ed: &mut Editor) {
 }
 
 pub fn pocket_options(ui: &mut egui::Ui, ed: &mut Editor) {
-    let r = check(ui, &mut ed.bus_pocket, icons::labelled(Icon::Road, tr("Bus Pocket Tool", "Инструмент «Автобусный карман»")));
+    let r = check(ui, &mut ed.bus_pocket, icons::labelled(Icon::Road, tr("Bus Bay Tool", "Инструмент «Автобусный карман»")));
     if r.changed() && ed.bus_pocket {
         ed.fork_tool = false;
     }
-    r.on_hover_text(tr("Tick it, then press on a road: a bus pocket is laid there, on the kerb the road's own traffic keeps to. It stays on, pocket after pocket, until you untick it", "Включите и нажимайте на дорогу: там появится автобусный карман, со стороны бордюра, к которому прижимается движение дороги. Инструмент работает, пока вы его не выключите"));
+    r.on_hover_text(tr("Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it", "Включите и наведите на дорогу: карман показывается с той стороны дороги, где курсор, его остановка - там, где курсор вдоль дороги; нажмите, чтобы его сделать. Бордюр отодвигается наружу, никогда не внутрь проезжей части; дорога рядом остаётся своего типа, а одна отмена убирает весь карман. Инструмент работает, пока вы его не выключите"));
     if !ed.bus_pocket {
         return;
     }
     egui::Frame::new().inner_margin(Margin { left: 18, ..Default::default() }).show(ui, |ui| {
-        ui.horizontal(|ui| {
-            ui.label(tr("Full width over", "Полная ширина на"));
-            ui.add(egui::DragValue::new(&mut ed.pocket_len).range(4.0..=80.0).speed(0.5).suffix(" m"));
-        });
-        ui.horizontal(|ui| {
-            ui.label(tr("Bay width", "Ширина кармана"));
-            if ed.pocket_width <= 0.0 {
-                ed.pocket_width = 3.0;
-            }
-            ui.add(egui::DragValue::new(&mut ed.pocket_width).range(1.5..=6.0).speed(0.05).suffix(" m")).on_hover_text(tr("How much wider the road is along the bay, on the kerb its traffic keeps to; the other side stays as it is", "На сколько дорога шире у кармана, со стороны бордюра её полосы движения; другая сторона не меняется"));
-        });
-        check(ui, &mut ed.pocket_metres, tr("Tapers in metres", "Переходы в метрах")).on_hover_text(tr("Give the length of each taper in metres instead of a ratio", "Задавать длину каждого перехода в метрах, а не отношением"));
-        ui.horizontal(|ui| {
-            ui.label(tr("Taper in", "Вход"));
-            if ed.pocket_metres {
-                ui.add(egui::DragValue::new(&mut ed.pocket_in_m).range(12.0..=60.0).speed(0.5).suffix(" m"));
-            } else {
-                ui.add(egui::DragValue::new(&mut ed.pocket_taper_in).range(1.0..=12.0).speed(0.1).suffix(" :1")).on_hover_text(tr("Metres of road the bay takes to open per metre it widens (more: gentler)", "Сколько метров дороги уходит на раскрытие кармана на метр ширины (больше: положе)"));
-            }
+        egui::Grid::new("bus bay").num_columns(2).spacing(Vec2::new(6.0, 4.0)).show(ui, |ui| {
+            prop_row(ui, tr("Stop length", "Длина остановки"), |ui| {
+                ui.add(egui::DragValue::new(&mut ed.pocket_len).range(4.0..=80.0).speed(0.5).suffix(" m")).on_hover_text(tr("How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)", "Длина участка кармана на полную глубину, где стоит автобус (сочленённому нужно 20 м)"));
+            });
+            prop_row(ui, tr("Depth", "Глубина"), |ui| {
+                ui.add(egui::DragValue::new(&mut ed.pocket_width).range(1.5..=6.0).speed(0.05).suffix(" m")).on_hover_text(tr("How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is", "На сколько бордюр и тротуар отодвигаются от края дороги; сама проезжая часть не меняется"));
+            });
+            prop_row(ui, tr("Taper in", "Въезд"), |ui| {
+                ui.add(egui::DragValue::new(&mut ed.pocket_in_m).range(5.0..=60.0).speed(0.5).suffix(" m")).on_hover_text(tr("How long along the road the kerb takes to move out to the bay's depth, where buses come in", "На каком протяжении вдоль дороги бордюр отходит на глубину кармана, там где автобусы въезжают"));
+            });
             if ed.pocket_alike {
-                ed.pocket_taper_out = ed.pocket_taper_in;
                 ed.pocket_out_m = ed.pocket_in_m;
             }
-            ui.add_enabled_ui(!ed.pocket_alike, |ui| {
-                ui.label(tr("out", "выход"));
-                if ed.pocket_metres {
-                    ui.add(egui::DragValue::new(&mut ed.pocket_out_m).range(12.0..=60.0).speed(0.5).suffix(" m"));
-                } else {
-                    ui.add(egui::DragValue::new(&mut ed.pocket_taper_out).range(1.0..=12.0).speed(0.1).suffix(" :1"));
-                }
+            prop_row(ui, tr("Taper out", "Выезд"), |ui| {
+                ui.add_enabled(!ed.pocket_alike, egui::DragValue::new(&mut ed.pocket_out_m).range(5.0..=60.0).speed(0.5).suffix(" m")).on_hover_text(tr("How long along the road the kerb takes to come back, where buses leave", "На каком протяжении вдоль дороги бордюр возвращается, там где автобусы выезжают")).on_disabled_hover_text(tr("Untick \"Both tapers alike\" to give it its own length", "Снимите «Оба перехода одинаковые», чтобы задать свою длину"));
             });
         });
-        check(ui, &mut ed.pocket_alike, tr("Both ends alike", "Оба конца одинаковые"));
+        check(ui, &mut ed.pocket_alike, tr("Both tapers alike", "Оба перехода одинаковые")).on_hover_text(tr("The taper out is as long as the taper in", "Выезд такой же длины, как въезд"));
         check(ui, &mut ed.pocket_fit, tr("Slide the bay to where it fits", "Сдвигать карман туда, где он помещается")).on_hover_text(tr("Near the end of a road or a junction there is no room for the taper at both ends: the bay is moved along the road to where there is", "У конца дороги или перекрёстка нет места для перехода с обеих сторон: карман сдвигается вдоль дороги туда, где место есть"));
-        ui.label(RichText::new(tr("A bay always gets a taper at both ends; where one cannot be laid nothing is changed.", "Карман всегда получает переход с обеих сторон; если один уложить нельзя, ничего не меняется.")).small().color(pal().text_dim));
-        ui.label(RichText::new(tr("The stretch is cut out of the road and given the bay along its kerb, its ends tapering to the road's width. The road's own type is widened: nothing to pick.", "Участок вырезается из дороги и получает карман вдоль бордюра, концы сужаются до ширины дороги. Тип дороги расширяется сам: выбирать ничего не нужно.")).small().color(pal().text_dim));
+        check(ui, &mut ed.pocket_marks, tr("Lay markings", "Нанести разметку")).on_hover_text(tr("A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)", "Прерывистая линия вдоль края дороги между полосой и карманом, уложенная сплайном разметки поверх асфальта (без галочки разметки нет)"));
+        check(ui, &mut ed.pocket_stop, tr("Put a bus stop at it", "Поставить остановку")).on_hover_text(tr("A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)", "Остановка на тротуаре у середины кармана, длиной с остановку, по ходу движения в кармане (выбранная в каталоге, иначе первая из него)"));
+        if let Some(why) = ed.bay_problem() {
+            ui.label(RichText::new(why).small().color(pal().error));
+        }
     });
 }
 

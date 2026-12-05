@@ -3541,3 +3541,31 @@ Branch created; now on	Dal oluşturuldu; şimdi:
 Branch created:	Dal oluşturuldu:
 New branch from here	Buradan yeni dal
 A new branch that starts from this version	Bu sürümden başlayan yeni bir dal
+There is no content folder to write the bay's road types into	Otobüs cebinin yol türlerinin yazılacağı bir içerik klasörü yok
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Yolun bu tarafında kaydırılabilecek kaldırım kenarı ve kaldırım yok: otobüs cebi kaldırım kenarının arkasına açılır
+A road type of the bay could not be read	Otobüs cebinin bir yol türü okunamadı
+There is a bay here already	Burada zaten bir otobüs cebi var
+The road changes its type where the bay would be: put the bay where the road is all one type	Otobüs cebinin olacağı yerde yol türü değişiyor: cebi yolun tek türde olduğu yere koyun
+The road bends too tightly here for a bay of that size	Yol burada bu boyutta bir otobüs cebi için fazla sert kıvrılıyor
+The bay would reach off the map's tiles	Otobüs cebi haritanın karolarının dışına taşardı
+Point at a road, on the side the bay is to be	Otobüs cebinin istendiği tarafta bir yolu gösterin
+Bus bay	Otobüs cebi
+No bus stop in the catalogue: the bay is laid without one	Katalogda durak yok: otobüs cebi duraksız yapıldı
+Bus bay laid on the right of the road	Otobüs cebi yolun sağına yapıldı
+Bus bay laid on the left of the road	Otobüs cebi yolun soluna yapıldı
+The road could not be cut where the bay starts and ends	Yol, otobüs cebinin başladığı ve bittiği yerden kesilemedi
+Bus Bay Tool	Otobüs Cebi Aracı
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	İşaretleyin, sonra bir yolu gösterin: otobüs cebi imlecin bulunduğu yol tarafında, durağı ise imlecin yol boyunca bulunduğu yerde gösterilir; yapmak için tıklayın. Kaldırım kenarı dışarı kayar, asla yol kısmına doğru değil; yandaki yol türünü korur ve tek bir geri alma tüm otobüs cebini kaldırır. Siz işareti kaldırana kadar, cep cep açık kalır
+Stop length	Durak uzunluğu
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Otobüsün durduğu, otobüs cebinin tam derinlikteki kesiminin uzunluğu (körüklü otobüs için 20 m gerekir)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Kaldırım kenarı ve kaldırımın yolun kenarından ne kadar dışarı kaydığı; yolun kendisi olduğu gibi kalır
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Otobüslerin girdiği yerde kaldırım kenarının yol boyunca otobüs cebinin derinliğine kayması ne kadar sürer
+Taper out	Çıkış daralması
+How long along the road the kerb takes to come back, where buses leave	Otobüslerin çıktığı yerde kaldırım kenarının yol boyunca geri dönmesi ne kadar sürer
+Untick "Both tapers alike" to give it its own length	Kendi uzunluğunu vermek için "İki daralma aynı" işaretini kaldırın
+Both tapers alike	İki daralma aynı
+The taper out is as long as the taper in	Çıkış daralması, giriş daralmasıyla aynı uzunlukta
+Lay markings	Yol çizgilerini çiz
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Şerit ile otobüs cebi arasında yolun kenarı boyunca kesikli bir çizgi, asfaltın üzerine işaretleme spline'ı olarak döşenir (işaretlenmezse yok)
+Put a bus stop at it	Buraya durak koy
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Otobüs cebinin ortasının yanında kaldırım üzerinde, durak uzunluğunda, cebin trafiğine dönük bir durak (katalogda seçilen durak, yoksa ilki)

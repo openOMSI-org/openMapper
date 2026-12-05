@@ -3541,3 +3541,31 @@ Branch created; now on	Cabang dibuat; sekarang di
 Branch created:	Cabang dibuat:
 New branch from here	Cabang baru dari sini
 A new branch that starts from this version	Cabang baru yang dimulai dari versi ini
+There is no content folder to write the bay's road types into	Tidak ada folder konten untuk menulis tipe jalan teluk bus
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Sisi jalan ini tidak punya tepi jalan dan trotoar yang bisa digeser: teluk bus dibuat di balik tepi jalan
+A road type of the bay could not be read	Tipe jalan teluk bus tidak bisa dibaca
+There is a bay here already	Sudah ada teluk bus di sini
+The road changes its type where the bay would be: put the bay where the road is all one type	Jalan berganti tipe di tempat teluk bus akan berada: taruh teluk bus di tempat jalan bertipe satu
+The road bends too tightly here for a bay of that size	Jalan di sini menikung terlalu tajam untuk teluk bus seukuran itu
+The bay would reach off the map's tiles	Teluk bus akan melewati tile peta
+Point at a road, on the side the bay is to be	Arahkan ke jalan, di sisi tempat teluk bus akan dibuat
+Bus bay	Teluk bus
+No bus stop in the catalogue: the bay is laid without one	Tidak ada halte di katalog: teluk bus dibuat tanpa halte
+Bus bay laid on the right of the road	Teluk bus dibuat di sisi kanan jalan
+Bus bay laid on the left of the road	Teluk bus dibuat di sisi kiri jalan
+The road could not be cut where the bay starts and ends	Jalan tidak bisa dipotong di tempat teluk bus dimulai dan berakhir
+Bus Bay Tool	Alat Teluk Bus
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Centang, lalu arahkan ke jalan: teluk bus ditampilkan di sisi jalan tempat kursor berada, halte-nya di tempat kursor sepanjang jalan; klik untuk membuatnya. Tepi jalan bergeser ke luar, tidak pernah ke badan jalan; jalan di sebelahnya tetap bertipe sama, dan satu kali urungkan menghapus seluruh teluk bus. Alat tetap aktif, teluk demi teluk, sampai Anda menghapus centangnya
+Stop length	Panjang halte
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Sepanjang apa bagian pada kedalaman penuh teluk bus, tempat bus berhenti (bus gandeng butuh 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Seberapa jauh tepi jalan dan trotoar bergeser dari tepi jalan; badan jalan itu sendiri tidak berubah
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Sepanjang apa di sepanjang jalan tepi jalan bergeser ke kedalaman teluk bus, tempat bus masuk
+Taper out	Runcing keluar
+How long along the road the kerb takes to come back, where buses leave	Sepanjang apa di sepanjang jalan tepi jalan kembali, tempat bus keluar
+Untick "Both tapers alike" to give it its own length	Hapus centang "Kedua runcing sama" agar panjangnya bisa diatur sendiri
+Both tapers alike	Kedua runcing sama
+The taper out is as long as the taper in	Runcing keluar sama panjang dengan runcing masuk
+Lay markings	Buat marka
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Garis putus-putus di sepanjang tepi jalan antara lajur dan teluk bus, dipasang sebagai spline marka di atas aspal (tidak ada jika tidak dicentang)
+Put a bus stop at it	Taruh halte di sini
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Halte di trotoar di samping bagian tengah teluk bus, sepanjang halte, menghadap lalu lintas teluk (halte yang dipilih di katalog, jika tidak yang pertama)

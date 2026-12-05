@@ -3541,3 +3541,31 @@ Branch created; now on	ブランチを作成しました。現在:
 Branch created:	ブランチを作成しました:
 New branch from here	ここから新しいブランチ
 A new branch that starts from this version	このバージョンから始まる新しいブランチ
+There is no content folder to write the bay's road types into	バスベイの道路タイプを書き込むコンテンツフォルダがありません
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	道路のこちら側には、動かせる縁石と歩道がありません。バスベイは縁石の後ろに切り込んで作ります
+A road type of the bay could not be read	バスベイの道路タイプを読み込めませんでした
+There is a bay here already	ここにはすでにバスベイがあります
+The road changes its type where the bay would be: put the bay where the road is all one type	バスベイを置く場所で道路のタイプが変わっています。道路が同じタイプの場所にバスベイを置いてください
+The road bends too tightly here for a bay of that size	この大きさのバスベイには、ここの道路のカーブは急すぎます
+The bay would reach off the map's tiles	バスベイがマップのタイルからはみ出します
+Point at a road, on the side the bay is to be	バスベイを置く側の道路を指してください
+Bus bay	バスベイ
+No bus stop in the catalogue: the bay is laid without one	カタログにバス停がありません。バスベイはバス停なしで作られます
+Bus bay laid on the right of the road	道路の右側にバスベイを作りました
+Bus bay laid on the left of the road	道路の左側にバスベイを作りました
+The road could not be cut where the bay starts and ends	バスベイの始点と終点で道路を分割できませんでした
+Bus Bay Tool	バスベイツール
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	オンにして道路を指すと、カーソルのある側の道路にバスベイが、道路沿いのカーソル位置にそのバス停が表示されます。クリックで作成します。縁石は外側へ動き、車道側には決して入りません。隣の道路は元のタイプのままで、元に戻すを1回行うとバスベイ全体が取り除かれます。オフにするまで、バスベイを続けて作れます
+Stop length	停留長
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	バスが停まる、バスベイの全深さの区間の長さ（連節バスは20 m必要）
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	縁石と歩道を道路の端からどれだけ外側へ動かすか。車道そのものは変わりません
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	バスが入る側で、縁石がバスベイの深さまで外へ動くのに道路沿いでどれだけの長さを使うか
+Taper out	出口の先細り
+How long along the road the kerb takes to come back, where buses leave	バスが出る側で、縁石が戻るのに道路沿いでどれだけの長さを使うか
+Untick "Both tapers alike" to give it its own length	独自の長さを設定するには、「両方の先細りを同じにする」のチェックを外してください
+Both tapers alike	両方の先細りを同じにする
+The taper out is as long as the taper in	出口の先細りは入口の先細りと同じ長さになります
+Lay markings	路面標示を引く
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	車線とバスベイの間の道路の端に沿った破線で、アスファルトの上に標示スプラインとして敷設されます（チェックなしでは引かれません）
+Put a bus stop at it	バス停を置く
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	バスベイの中央の横の歩道に置くバス停。バス停の長さで、バスベイの交通の向きに向きます（カタログで選んだバス停、なければ最初のもの）

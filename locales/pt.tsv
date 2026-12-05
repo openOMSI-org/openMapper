@@ -3541,3 +3541,31 @@ Branch created; now on	Ramo criado; agora em
 Branch created:	Ramo criado:
 New branch from here	Novo ramo a partir daqui
 A new branch that starts from this version	Um novo ramo que começa nesta versão
+There is no content folder to write the bay's road types into	Não há pasta de conteúdo onde gravar os tipos de estrada da baia de ônibus
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Este lado da estrada não tem meio-fio nem calçada para afastar: a baia de ônibus é feita atrás de um meio-fio
+A road type of the bay could not be read	Não foi possível ler um tipo de estrada da baia de ônibus
+There is a bay here already	Já há uma baia de ônibus aqui
+The road changes its type where the bay would be: put the bay where the road is all one type	A estrada muda de tipo onde ficaria a baia de ônibus: ponha a baia onde a estrada seja de um só tipo
+The road bends too tightly here for a bay of that size	A estrada faz aqui uma curva fechada demais para uma baia de ônibus desse tamanho
+The bay would reach off the map's tiles	A baia de ônibus ultrapassaria os blocos do mapa
+Point at a road, on the side the bay is to be	Aponte para uma estrada, no lado em que a baia de ônibus deve ficar
+Bus bay	Baia de ônibus
+No bus stop in the catalogue: the bay is laid without one	Nenhum ponto de ônibus no catálogo: a baia de ônibus é feita sem ele
+Bus bay laid on the right of the road	Baia de ônibus feita à direita da estrada
+Bus bay laid on the left of the road	Baia de ônibus feita à esquerda da estrada
+The road could not be cut where the bay starts and ends	Não foi possível cortar a estrada onde a baia de ônibus começa e termina
+Bus Bay Tool	Ferramenta Baia de ônibus
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Marque e aponte para uma estrada: a baia de ônibus aparece no lado da estrada em que está o cursor, o seu ponto onde o cursor está ao longo da estrada; clique para fazê-la. O meio-fio se afasta para fora, nunca para a pista; a estrada ao lado mantém o seu tipo, e um único desfazer remove a baia de ônibus inteira. Ela continua ativa, baia após baia, até você desmarcar
+Stop length	Comprimento do ponto
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Quanto mede o trecho na profundidade total da baia de ônibus, onde o ônibus para (um ônibus articulado precisa de 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Quanto o meio-fio e a calçada se afastam da borda da estrada; a pista em si não muda
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Em que extensão ao longo da estrada o meio-fio se afasta até a profundidade da baia de ônibus, onde os ônibus entram
+Taper out	Afunilamento de saída
+How long along the road the kerb takes to come back, where buses leave	Em que extensão ao longo da estrada o meio-fio volta, onde os ônibus saem
+Untick "Both tapers alike" to give it its own length	Desmarque "Os dois afunilamentos iguais" para dar a ele um comprimento próprio
+Both tapers alike	Os dois afunilamentos iguais
+The taper out is as long as the taper in	O afunilamento de saída tem o mesmo comprimento que o de entrada
+Lay markings	Fazer marcações
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Uma linha tracejada ao longo da borda da estrada entre a faixa e a baia de ônibus, feita como spline de marcação sobre o asfalto (nenhuma se isto não estiver marcado)
+Put a bus stop at it	Pôr um ponto de ônibus
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Um ponto de ônibus na calçada ao lado do meio da baia de ônibus, com o comprimento do ponto, voltado para o tráfego da baia (o ponto escolhido no catálogo, senão o primeiro)

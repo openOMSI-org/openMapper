@@ -575,9 +575,8 @@ pub struct Editor {
     /// The Roads tool builds roundabouts: a click on the centre, then on the ring (or a
     /// drag out to it).
     pub roundabout: bool,
-    /// The Roads tool's bus pocket tool: a click on a road lays a pocket there, until it is
-    /// switched off. The road type of the pocket (one made with a pocket lane) and the length
-    /// of the bay where it is full width (m).
+    /// The Roads tool's bus bay tool: over a road it shows the bay on the cursor's side, a
+    /// click lays it there, until it is switched off (`editor/bay_tool.rs`).
     pub bus_pocket: bool,
     /// The Roads tool's fork tool: a click on a road's free end splits it in two there
     /// (`crate::fork`), until it is switched off; and how.
@@ -587,23 +586,25 @@ pub struct Editor {
     /// use those that fit.
     pub custom_layouts: Option<Vec<crate::cjunction::Layout>>,
     pub use_custom: bool,
-    pub pocket_type: Option<String>,
+    /// The bay's stop: how long the stretch a bus stands in is (m).
     pub pocket_len: f64,
-    /// The taper into and out of a bay: metres of road per metre the width changes, and
-    /// whether the two ends are kept alike. Both ends are always tapered (never a step).
-    pub pocket_taper_in: f64,
-    pub pocket_taper_out: f64,
+    /// The tapers into and out of a bay along the road (m), and whether the two are alike.
     pub pocket_alike: bool,
-    /// The tapers given as their length in metres (else as a ratio), and those lengths.
-    pub pocket_metres: bool,
     pub pocket_in_m: f64,
     pub pocket_out_m: f64,
-    /// The width of the bay (m, 0: as the road type has it): a road type made in the road
-    /// maker is written again with this pocket lane.
+    /// How far the kerb moves out (m).
     pub pocket_width: f32,
     /// Shift the bay along the road to where it fits, if the click is too near a road's end
     /// for the tapers.
     pub pocket_fit: bool,
+    /// A dashed line between the lane and the bay, and a bus stop in it.
+    pub pocket_marks: bool,
+    pub pocket_stop: bool,
+    /// The bay under the cursor; the road types of bays made (by road type, side and depth);
+    /// the marking's type.
+    bay_plan: Option<Result<bay_tool::BayPlan, String>>,
+    bay_types: std::collections::HashMap<String, Result<bay_tool::BayTypes, String>>,
+    bay_mark: Option<String>,
     ring_centre: Option<DVec3>,
     /// Roads keep their height (bridges, embankments): an even gradient from end to end,
     /// the ground left as it is.
@@ -888,16 +889,17 @@ impl Default for Editor {
             fork: Default::default(),
             custom_layouts: None,
             use_custom: true,
-            pocket_type: None,
             pocket_len: 20.0,
-            pocket_taper_in: POCKET_TAPER,
-            pocket_taper_out: POCKET_TAPER,
             pocket_alike: true,
-            pocket_metres: false,
-            pocket_in_m: 18.0,
-            pocket_out_m: 18.0,
-            pocket_width: 0.0,
+            pocket_in_m: 15.0,
+            pocket_out_m: 15.0,
+            pocket_width: 3.0,
             pocket_fit: true,
+            pocket_marks: false,
+            pocket_stop: false,
+            bay_plan: None,
+            bay_types: std::collections::HashMap::new(),
+            bay_mark: None,
             ring_centre: None,
             keep_height: false,
             snap_grid: false,
@@ -1859,6 +1861,7 @@ pub use shapes::*;
 mod tests;
 
 // (Editor's methods, by what they do)
+mod bay_tool;
 mod clicks;
 mod clipboard;
 mod drawing;

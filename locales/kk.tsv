@@ -3541,3 +3541,31 @@ Branch created; now on	Тармақ жасалды; енді мында:
 Branch created:	Тармақ жасалды:
 New branch from here	Осы жерден жаңа тармақ
 A new branch that starts from this version	Осы нұсқадан басталатын жаңа тармақ
+There is no content folder to write the bay's road types into	Автобус қалтасының жол түрлерін жазатын мазмұн қалтасы жоқ
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Жолдың бұл жағында шетке жылжытуға болатын жиек пен жаяу жол жоқ: автобус қалтасы жиектің артында жасалады
+A road type of the bay could not be read	Автобус қалтасының жол түрін оқу мүмкін болмады
+There is a bay here already	Мұнда автобус қалтасы бұрыннан бар
+The road changes its type where the bay would be: put the bay where the road is all one type	Автобус қалтасы болатын жерде жол түрін өзгертеді: автобус қалтасын жолдың түрі біреу болатын жерге қойыңыз
+The road bends too tightly here for a bay of that size	Жол мұнда осындай өлшемді автобус қалтасы үшін тым тік иіледі
+The bay would reach off the map's tiles	Автобус қалтасы картаның тайлдарынан шығып кетер еді
+Point at a road, on the side the bay is to be	Автобус қалтасы керек жағындағы жолды көрсетіңіз
+Bus bay	Автобус қалтасы
+No bus stop in the catalogue: the bay is laid without one	Каталогта аялдама жоқ: автобус қалтасы аялдамасыз жасалды
+Bus bay laid on the right of the road	Автобус қалтасы жолдың оң жағына жасалды
+Bus bay laid on the left of the road	Автобус қалтасы жолдың сол жағына жасалды
+The road could not be cut where the bay starts and ends	Автобус қалтасы басталатын және аяқталатын жерде жолды кесу мүмкін болмады
+Bus Bay Tool	«Автобус қалтасы» құралы
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Қосып, жолды көрсетіңіз: автобус қалтасы курсор тұрған жол жағында көрсетіледі, оның аялдамасы - курсор жол бойымен тұрған жерде; жасау үшін басыңыз. Жиек сыртқа қарай жылжиды, ешқашан жүру бөлігіне қарай емес; жанындағы жол өз түрін сақтайды, ал бір болдырмау бүкіл автобус қалтасын алып тастайды. Құрал сіз өшіргенше жұмыс істейді
+Stop length	Аялдама ұзындығы
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Автобус тұратын, автобус қалтасының толық тереңдігіндегі бөлік қаншалықты ұзын (сүйемелді автобусқа 20 м керек)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Жиек пен жаяу жол жол шетінен қаншаға шеттейді; жүру бөлігінің өзі өзгермейді
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Автобустар кіретін жерде жиек автобус қалтасының тереңдігіне дейін жол бойымен қанша жерде шетке шығады
+Taper out	Шығу тарылтуы
+How long along the road the kerb takes to come back, where buses leave	Автобустар шығатын жерде жиек жол бойымен қанша жерде қайтып оралады
+Untick "Both tapers alike" to give it its own length	Өз ұзындығын беру үшін «Екі тарылту бірдей» құсбелгісін алып тастаңыз
+Both tapers alike	Екі тарылту бірдей
+The taper out is as long as the taper in	Шығу тарылтуының ұзындығы кіру тарылтуымен бірдей
+Lay markings	Таңбалау салу
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Жолақ пен автобус қалтасының арасында жол шеті бойымен асфальт үстіне таңбалау сплайнымен салынатын үзік сызық (құсбелгісіз таңбалау болмайды)
+Put a bus stop at it	Аялдама қою
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Автобус қалтасының ортасына жақын жаяу жолдағы аялдама, аялдама ұзындығындай, қалтадағы қозғалыс бағытымен (каталогта таңдалған, әйтпесе біріншісі)

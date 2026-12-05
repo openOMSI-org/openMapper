@@ -3541,3 +3541,31 @@ Branch created; now on	Ág létrehozva; most ezen:
 Branch created:	Ág létrehozva:
 New branch from here	Új ág innen
 A new branch that starts from this version	Új ág, amely ebből a verzióból indul
+There is no content folder to write the bay's road types into	Nincs tartalommappa, ahová az autóbuszöböl útjait ki lehetne írni
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Az út ezen az oldalán nincs szegély és járda, amit el lehetne tolni: az autóbuszöblöt a szegély mögé vágják
+A road type of the bay could not be read	Az autóbuszöböl egyik útjának típusát nem sikerült beolvasni
+There is a bay here already	Itt már van autóbuszöböl
+The road changes its type where the bay would be: put the bay where the road is all one type	Az út típust vált ott, ahol az autóbuszöböl lenne: az öblöt oda tedd, ahol az út egy típusú
+The road bends too tightly here for a bay of that size	Az út itt túl szűken kanyarodik ekkora autóbuszöbölhöz
+The bay would reach off the map's tiles	Az autóbuszöböl túllógna a térkép csempéin
+Point at a road, on the side the bay is to be	Mutass egy útra, azon az oldalon, ahol az autóbuszöblöt szeretnéd
+Bus bay	Autóbuszöböl
+No bus stop in the catalogue: the bay is laid without one	Nincs megálló a katalógusban: az autóbuszöböl megálló nélkül készül
+Bus bay laid on the right of the road	Autóbuszöböl készült az út jobb oldalán
+Bus bay laid on the left of the road	Autóbuszöböl készült az út bal oldalán
+The road could not be cut where the bay starts and ends	Nem sikerült elvágni az utat ott, ahol az autóbuszöböl kezdődik és véget ér
+Bus Bay Tool	Autóbuszöböl eszköz
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Pipáld be, majd mutass egy útra: az autóbuszöböl azon az oldalon jelenik meg, ahol a kurzor van, a megállója ott, ahol a kurzor az út mentén áll; kattintással elkészül. A szegély kifelé tolódik, soha nem a kocsipályába; a mellette lévő út megtartja a típusát, és egyetlen visszavonás eltávolítja az egész autóbuszöblöt. Addig marad bekapcsolva, öböl öböl után, amíg ki nem pipálod
+Stop length	Megálló hossza
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Milyen hosszú az autóbuszöböl teljes mélységű szakasza, ahol a busz áll (egy csuklós busznak 20 m kell)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Mennyire tolódik ki a szegély és a járda az út szélétől; maga a kocsipálya változatlan marad
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Milyen hosszan tolódik ki az út mentén a szegély az autóbuszöböl mélységére, ahol a buszok behajtanak
+Taper out	Kihajtási szűkítés
+How long along the road the kerb takes to come back, where buses leave	Milyen hosszan tér vissza az út mentén a szegély, ahol a buszok kihajtanak
+Untick "Both tapers alike" to give it its own length	Szedd ki a pipát a „Mindkét szűkítés egyforma” elől, hogy saját hosszt adhass neki
+Both tapers alike	Mindkét szűkítés egyforma
+The taper out is as long as the taper in	A kihajtási szűkítés ugyanolyan hosszú, mint a behajtási
+Lay markings	Burkolati jelek felfestése
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Szaggatott vonal az út szélén a sáv és az autóbuszöböl között, burkolatjel-splineként az aszfalt fölé fektetve (pipa nélkül nincs)
+Put a bus stop at it	Megálló elhelyezése
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Megálló a járdán az autóbuszöböl közepe mellett, a megálló hosszával, az öböl forgalma felé nézve (a katalógusban kiválasztott megálló, különben az első)

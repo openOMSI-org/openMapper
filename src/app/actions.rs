@@ -704,7 +704,8 @@ impl App {
         }
     }
 
-    /// `OPENMAPPER_POCKET`: a bus pocket laid on the sample's ring (a check of the bay tool).
+    /// `OPENMAPPER_POCKET`: a bus bay laid on the sample's ring (a check of the bay tool), on
+    /// the side of the road the point is on.
     pub(super) fn demo_pocket(&mut self, at: &str) {
         let v: Vec<f64> = at.split(',').filter_map(|x| x.trim().parse().ok()).collect();
         let Some(doc) = self.ed.doc.as_ref() else { return };
@@ -717,7 +718,7 @@ impl App {
         let p = centre + DVec2::new(v.first().copied().unwrap_or(0.0), v.get(1).copied().unwrap_or(-70.0));
         let z = self.ed.doc.as_ref().map(|d| d.ground(p)).unwrap_or(0.0);
         self.ed.hover_point(assets, &self.lib, DVec3::new(p.x, p.y, z));
-        self.ed.pocket_click(assets);
+        self.ed.bay_click(assets, &self.lib);
         for t in &self.ed.toasts {
             log::info!("pocket check: toast ({}) {}", t.error, t.text);
         }
@@ -732,9 +733,13 @@ impl App {
                 }
             }
         }
-        self.cam.jump_to(DVec3::new(p.x + 14.0, p.y - 6.0, 0.0), 95.0);
-        self.cam.yaw = 0.0;
-        self.cam.pitch = 80.0;
+        // (from `OPENMAPPER_POCKET_VIEW=<distance>,<pitch>,<yaw>[,<dx>,<dy>]` if given: the
+        // view's middle that far from the point)
+        let view: Vec<f64> = std::env::var("OPENMAPPER_POCKET_VIEW").unwrap_or_default().split(',').filter_map(|x| x.trim().parse().ok()).collect();
+        let look = p + DVec2::new(view.get(3).copied().unwrap_or(0.0), view.get(4).copied().unwrap_or(0.0));
+        self.cam.jump_to(DVec3::new(look.x, look.y, z), view.first().copied().unwrap_or(95.0));
+        self.cam.pitch = view.get(1).copied().unwrap_or(80.0);
+        self.cam.yaw = view.get(2).copied().unwrap_or(0.0);
         self.save();
     }
 

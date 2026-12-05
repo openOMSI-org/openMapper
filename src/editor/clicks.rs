@@ -226,7 +226,7 @@ impl Editor {
                 });
                 self.drag = Drag::Brush;
             }
-            Tool::Roads if self.bus_pocket && !self.drawing_paths() => self.pocket_click(assets),
+            Tool::Roads if self.bus_pocket && !self.drawing_paths() => self.bay_click(assets, lib),
             Tool::Roads if self.fork_tool && !self.drawing_paths() => self.fork_click(assets),
             Tool::Roads if self.roundabout && !self.drawing_paths() => self.ring_click(assets),
             Tool::Roads => self.road_click(assets, lib),

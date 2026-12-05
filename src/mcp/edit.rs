@@ -235,7 +235,11 @@ impl Server {
             "roundabout" => e.roundabout = flag()?,
             "bus_pocket" => e.bus_pocket = flag()?,
             "pocket_len" => e.pocket_len = num()?.max(1.0),
-            "pocket_width" => e.pocket_width = num()?.max(0.5) as f32,
+            "pocket_width" | "pocket_depth" => e.pocket_width = num()?.clamp(1.5, 6.0) as f32,
+            "pocket_taper_in" => e.pocket_in_m = num()?.clamp(5.0, 60.0),
+            "pocket_taper_out" => e.pocket_out_m = num()?.clamp(5.0, 60.0),
+            "pocket_marks" => e.pocket_marks = flag()?,
+            "pocket_stop" => e.pocket_stop = flag()?,
             "plant_brush" => e.plant_brush = flag()?,
             "plant_erase" => e.plant_erase = flag()?,
             "plant_area" => e.plant_area = flag()?,
@@ -945,21 +949,35 @@ impl Server {
     pub fn bus_pocket(&mut self, a: Args) -> Done {
         let p = self.point(a.get("at").ok_or("`at` is needed")?)?;
         self.ed.set_tool(Tool::Roads);
-        if let Some(t) = a.str("type") {
-            let rel = self.resolve(t, Some(true))?;
-            self.wait_spline(&rel)?;
-            self.ed.pocket_type = Some(rel);
-        }
         if let Some(l) = a.f64("length") {
-            self.ed.pocket_len = l.max(1.0);
+            self.ed.pocket_len = l.clamp(4.0, 80.0);
         }
-        if let Some(w) = a.f64("width") {
-            self.ed.pocket_width = w.max(0.5) as f32;
+        if let Some(w) = a.f64("depth").or(a.f64("width")) {
+            self.ed.pocket_width = w.clamp(1.5, 6.0) as f32;
         }
+        let taper = (a.f64("taper_in"), a.f64("taper_out"));
+        if let Some(t) = taper.0 {
+            self.ed.pocket_in_m = t.clamp(5.0, 60.0);
+        }
+        if let Some(t) = taper.1 {
+            self.ed.pocket_out_m = t.clamp(5.0, 60.0);
+        }
+        self.ed.pocket_alike = taper.1.is_none() || taper.0 == taper.1;
+        if let Some(m) = a.bool("markings") {
+            self.ed.pocket_marks = m;
+        }
+        if let Some(s) = a.bool("stop") {
+            self.ed.pocket_stop = s;
+        }
+        let mark = self.ed.history.mark();
         self.ed.bus_pocket = true;
         self.hover(p);
-        self.ed.pocket_click(&mut self.assets);
+        self.ed.bay_click(&mut self.assets, &self.lib);
         self.ed.bus_pocket = false;
+        if self.ed.history.mark() == mark {
+            let why = self.ed.toasts.last().map(|t| t.text.clone()).unwrap_or_else(|| "no bay was laid".into());
+            return Err(why.into());
+        }
         Ok(json!({}))
     }
 

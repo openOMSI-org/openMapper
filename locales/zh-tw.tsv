@@ -3537,3 +3537,31 @@ Branch created; now on	分支已建立；現在位於
 Branch created:	分支已建立：
 New branch from here	從這裡新增分支
 A new branch that starts from this version	從此版本開始的新分支
+There is no content folder to write the bay's road types into	沒有內容資料夾可寫入公車停靠灣的道路類型
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	道路這一側沒有可外移的路緣和行人路：公車停靠灣要做在路緣後面
+A road type of the bay could not be read	無法讀取公車停靠灣的一個道路類型
+There is a bay here already	這裡已經有公車停靠灣
+The road changes its type where the bay would be: put the bay where the road is all one type	公車停靠灣所在位置道路類型發生變化：請把公車停靠灣放在道路類型一致的地方
+The road bends too tightly here for a bay of that size	這裡的道路彎得太急，容不下這種大小的公車停靠灣
+The bay would reach off the map's tiles	公車停靠灣會超出地圖的圖塊
+Point at a road, on the side the bay is to be	請指向一條道路，位於要放公車停靠灣的那一側
+Bus bay	公車停靠灣
+No bus stop in the catalogue: the bay is laid without one	目錄中沒有站牌：公車停靠灣不帶站牌建立
+Bus bay laid on the right of the road	已在道路右側建立公車停靠灣
+Bus bay laid on the left of the road	已在道路左側建立公車停靠灣
+The road could not be cut where the bay starts and ends	無法在公車停靠灣起訖處切開道路
+Bus Bay Tool	公車停靠灣工具
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	勾選後指向一條道路：公車停靠灣顯示在游標所在的道路一側，其站牌位於游標沿道路的位置；點擊即可建立。路緣向外移動，絕不會移進車道；旁邊的道路保持原有類型，一次復原即可移除整個公車停靠灣。它會一直開啟，一個接一個地建立，直到你取消勾選
+Stop length	站牌長度
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	停靠灣全深度路段（公車停靠處）的長度（鉸接公車需要 20 m）
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	路緣和行人路從道路邊緣外移多遠；車道本身保持不變
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	沿道路方向，路緣外移到停靠灣深度需要多長，即公車駛入處
+Taper out	出口錐化
+How long along the road the kerb takes to come back, where buses leave	沿道路方向，路緣折回需要多長，即公車駛出處
+Untick "Both tapers alike" to give it its own length	取消勾選「兩端錐化相同」可單獨設定其長度
+Both tapers alike	兩端錐化相同
+The taper out is as long as the taper in	出口錐化與入口錐化一樣長
+Lay markings	鋪設標線
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	沿道路邊緣、在行車線與公車停靠灣之間的一條虛線，作為標線 Spline 鋪設在瀝青之上（不勾選則沒有）
+Put a bus stop at it	放置站牌
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	停靠灣中部旁行人路上的一個站牌，長度與站牌相同，朝向停靠灣內的車流（目錄中選定的站牌，否則取其中第一個）

@@ -3542,3 +3542,31 @@ Branch created; now on	Vertakking gemaakt; nu op
 Branch created:	Vertakking gemaakt:
 New branch from here	Nieuwe vertakking vanaf hier
 A new branch that starts from this version	Een nieuwe vertakking die bij deze versie begint
+There is no content folder to write the bay's road types into	Er is geen inhoudsmap om de wegtypen van de bushaven in te schrijven
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Deze kant van de weg heeft geen stoeprand met trottoir om te verschuiven: een bushaven wordt achter een stoeprand aangelegd
+A road type of the bay could not be read	Een wegtype van de bushaven kon niet worden gelezen
+There is a bay here already	Hier is al een bushaven
+The road changes its type where the bay would be: put the bay where the road is all one type	De weg verandert van type waar de bushaven zou komen: leg de bushaven waar de weg van één type is
+The road bends too tightly here for a bay of that size	De weg buigt hier te scherp voor een bushaven van die grootte
+The bay would reach off the map's tiles	De bushaven zou buiten de tegels van de kaart komen
+Point at a road, on the side the bay is to be	Wijs een weg aan, aan de kant waar de bushaven moet komen
+Bus bay	Bushaven
+No bus stop in the catalogue: the bay is laid without one	Geen halte in de catalogus: de bushaven wordt zonder aangelegd
+Bus bay laid on the right of the road	Bushaven rechts van de weg aangelegd
+Bus bay laid on the left of the road	Bushaven links van de weg aangelegd
+The road could not be cut where the bay starts and ends	De weg kon niet worden doorgesneden waar de bushaven begint en eindigt
+Bus Bay Tool	Bushaven-gereedschap
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Vink het aan en wijs een weg aan: de bushaven wordt getoond aan de kant van de weg waar de cursor is, de halte waar de cursor langs de weg is; klik om hem aan te leggen. De stoeprand schuift naar buiten, nooit het wegdek in; de weg ernaast behoudt zijn type en één keer ongedaan maken haalt de hele bushaven weg. Het blijft aan, bushaven na bushaven, tot je het uitvinkt
+Stop length	Haltelengte
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Hoe lang het stuk op volle diepte van de bushaven is, waar een bus staat (een gelede bus heeft 20 m nodig)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Hoe ver de stoeprand en het trottoir van de wegrand af schuiven; het wegdek zelf blijft zoals het is
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Hoe lang langs de weg de stoeprand erover doet om naar de diepte van de bushaven te schuiven, waar bussen binnenrijden
+Taper out	Versmalling uit
+How long along the road the kerb takes to come back, where buses leave	Hoe lang langs de weg de stoeprand erover doet om terug te keren, waar bussen vertrekken
+Untick "Both tapers alike" to give it its own length	Vink "Beide versmallingen gelijk" uit om een eigen lengte in te stellen
+Both tapers alike	Beide versmallingen gelijk
+The taper out is as long as the taper in	De versmalling uit is even lang als de versmalling in
+Lay markings	Markeringen aanbrengen
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Een onderbroken lijn langs de wegrand tussen de rijstrook en de bushaven, aangelegd als markeringsspline over het asfalt (geen als dit niet is aangevinkt)
+Put a bus stop at it	Een halte erbij zetten
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Een halte op het trottoir naast het midden van de bushaven, zo lang als de halte, gericht op het verkeer van de bushaven (de halte gekozen in de catalogus, anders de eerste)

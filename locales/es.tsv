@@ -3541,3 +3541,31 @@ Branch created; now on	Rama creada; ahora en
 Branch created:	Rama creada:
 New branch from here	Rama nueva desde aquí
 A new branch that starts from this version	Una rama nueva que empieza en esta versión
+There is no content folder to write the bay's road types into	No hay carpeta de contenido donde escribir los tipos de carretera de la bahía de autobús
+This side of the road has no kerb and footway to move out: a bay is cut in behind a kerb	Este lado de la carretera no tiene bordillo ni acera que apartar: la bahía de autobús se hace detrás de un bordillo
+A road type of the bay could not be read	No se pudo leer un tipo de carretera de la bahía de autobús
+There is a bay here already	Aquí ya hay una bahía de autobús
+The road changes its type where the bay would be: put the bay where the road is all one type	La carretera cambia de tipo donde estaría la bahía de autobús: pon la bahía donde la carretera sea de un solo tipo
+The road bends too tightly here for a bay of that size	La carretera se curva demasiado aquí para una bahía de autobús de ese tamaño
+The bay would reach off the map's tiles	La bahía de autobús se saldría de los tiles del mapa
+Point at a road, on the side the bay is to be	Apunta a una carretera, en el lado donde irá la bahía de autobús
+Bus bay	Bahía de autobús
+No bus stop in the catalogue: the bay is laid without one	No hay ninguna parada en el catálogo: la bahía de autobús se hace sin parada
+Bus bay laid on the right of the road	Bahía de autobús hecha a la derecha de la carretera
+Bus bay laid on the left of the road	Bahía de autobús hecha a la izquierda de la carretera
+The road could not be cut where the bay starts and ends	No se pudo cortar la carretera donde empieza y acaba la bahía de autobús
+Bus Bay Tool	Herramienta Bahía de autobús
+Tick it, then point at a road: the bay is shown on the side of the road the cursor is on, its stop where the cursor is along the road; press to lay it. The kerb moves out, never into the roadway; the road beside it keeps its type, and one undo takes the whole bay away. It stays on, bay after bay, until you untick it	Márcala y apunta a una carretera: la bahía de autobús se muestra en el lado de la carretera donde está el cursor, su parada donde está el cursor a lo largo de la carretera; haz clic para crearla. El bordillo se aparta hacia fuera, nunca hacia la calzada; la carretera de al lado conserva su tipo, y un solo deshacer quita toda la bahía de autobús. Sigue activa, bahía tras bahía, hasta que la desmarques
+Stop length	Longitud de la parada
+How long the stretch at the bay's full depth is, where a bus stands (an articulated bus needs 20 m)	Cuánto mide el tramo a toda la profundidad de la bahía de autobús, donde se detiene un autobús (un autobús articulado necesita 20 m)
+How far the kerb and the footway move out from the road's edge; the roadway itself stays as it is	Cuánto se apartan el bordillo y la acera del borde de la carretera; la calzada en sí no cambia
+How long along the road the kerb takes to move out to the bay's depth, where buses come in	Cuánto tarda el bordillo a lo largo de la carretera en apartarse hasta la profundidad de la bahía de autobús, donde entran los autobuses
+Taper out	Estrechar salida
+How long along the road the kerb takes to come back, where buses leave	Cuánto tarda el bordillo a lo largo de la carretera en volver, donde salen los autobuses
+Untick "Both tapers alike" to give it its own length	Desmarca «Ambos estrechamientos iguales» para darle su propia longitud
+Both tapers alike	Ambos estrechamientos iguales
+The taper out is as long as the taper in	El estrechamiento de salida mide lo mismo que el de entrada
+Lay markings	Trazar marcas viales
+A dashed line along the road's edge between the lane and the bay, laid as a marking spline over the asphalt (none unless this is ticked)	Una línea discontinua a lo largo del borde de la carretera entre el carril y la bahía de autobús, colocada como spline de marcas sobre el asfalto (ninguna si no está marcado)
+Put a bus stop at it	Poner una parada de autobús
+A bus stop on the footway beside the middle of the bay, as long as the stop, facing the bay's traffic (the stop chosen in the catalogue, else the first one there)	Una parada de autobús en la acera junto al centro de la bahía de autobús, de la longitud de la parada, de cara al tráfico de la bahía (la parada elegida en el catálogo, si no la primera)

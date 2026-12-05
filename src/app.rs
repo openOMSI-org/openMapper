@@ -352,7 +352,9 @@ impl App {
         self.ed.content_dir = Some(roots.content.clone());
         self.ed.road_styles = crate::road_maker::Styles::load(&roots.content);
         self.ed.asphalt = crate::junction::asphalt_texture(&roots.omsi);
-        self.recover = crate::doc::autosave::pending(&roots.content);
+        // (a picture taken by a script offers no autosave: it would cover the view, and is
+        // left for the person to answer next time)
+        self.recover = if std::env::var_os("OPENMAPPER_SHOT").is_some() { None } else { crate::doc::autosave::pending(&roots.content) };
         if let Some(g) = &mut self.gfx {
             g.renderer.roots = vec![roots.content.clone(), roots.omsi.clone()];
         }
