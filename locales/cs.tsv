@@ -4435,3 +4435,34 @@ stop line at	zastavovací čára na
 moved by	posunuto o
 Show the whole junction (F)	Zobrazit celou křižovatku (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Tažení (nebo pravým): otáčení pohledu, prostředním: posun, kolečko: přiblížení
+Span wire	Příčné lano
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Soubor .sco napříč silnicí: počátek uprostřed silnice, y podél silnice; staví se místo stožárů, jedno pro všechny dráty nad silnicí
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Žádný spline drátu: samotný drát se na mapě nezobrazuje (openOMSI přesto jezdí podle trolley.txt)
+No mast and no span wire: nothing holds the wire	Žádný stožár ani příčné lano: nic drát nedrží
+No frog: nothing is hung where the wire branches	Žádná výhybka: tam, kde se drát větví, nic nevisí
+No insulator: nothing is hung where two sections meet	Žádný izolátor: tam, kde se stýkají dvě sekce, nic nevisí
+No crossing piece: nothing is hung where two wires cross	Žádné křížení: tam, kde se dráty kříží, nic nevisí
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Vaše vlastní modely (vytvořené v Blenderu nebo jinde a vložené do složky obsahu) zobrazují drát na mapě. Vyberte soubor pro každou část; prázdná část se nestaví.
+The set's files	Soubory sady
+Not in the set yet	Zatím není v sadě
+Parts left empty are simply not put on the map	Prázdné části se prostě na mapu nestaví
+Where supports stand	Kde stojí podpěry
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Jak stojí váš stožár: jak daleko od svého drátu jej drží a kam míří rameno jeho modelu
+A span wire stands in the road's middle: masts are not put	Příčné lano stojí uprostřed silnice: stožáry se nestaví
+none: not put	žádný: nestaví se
+chosen	vybráno
+not there	nenalezeno
+choose…	vybrat…
+Leave this part out of the set	Odebrat tuto část ze sady
+search the catalogue	hledat v katalogu
+The content's spline types: type part of a name or a folder	Typy splinů obsahu: zadejte část názvu nebo složky
+The content's objects: type part of a name or a folder	Objekty obsahu: zadejte část názvu nebo složky
+Close the catalogue	Zavřít katalog
+The catalogue is still being read…	Katalog se ještě načítá…
+Reading the models… the grey posts stand where they will be	Načítají se modely… šedé sloupky stojí tam, kde budou
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Uložit a pak znovu položit na mapu vše, co tato sada položila, s jejími nynějšími soubory (spline drátu, podpěry a části), jedním krokem zpět
+no wire spline	žádný spline drátu
+the wire spline is no pair of wires	spline drátu není dvojice drátů
+masts	stožáry
+span wires	příčná lana
+nothing holds it	nic ho nedrží

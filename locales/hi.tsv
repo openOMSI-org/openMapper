@@ -4435,3 +4435,34 @@ stop line at	स्टॉप लाइन यहाँ
 moved by	खिसका
 Show the whole junction (F)	पूरा जंक्शन दिखाएँ (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	खींचें (या दायाँ बटन खींचें): व्यू घुमाएँ, बीच का बटन खींचें: खिसकाएँ, व्हील: ज़ूम
+Span wire	आड़ा तार
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	सड़क के आर-पार .sco: मूल बिंदु सड़क के बीच में, y सड़क के साथ; खंभों की जगह लगता है, सड़क के ऊपर के सभी तारों के लिए एक
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	कोई तार स्प्लाइन नहीं: नक्शे पर तार स्वयं नहीं दिखता (openOMSI फिर भी trolley.txt पर चलता है)
+No mast and no span wire: nothing holds the wire	न खंभा, न आड़ा तार: तार को कुछ थामे नहीं है
+No frog: nothing is hung where the wire branches	कोई फ़्रॉग नहीं: जहाँ तार शाखा बनाता है, वहाँ कुछ नहीं टँगा
+No insulator: nothing is hung where two sections meet	कोई इंसुलेटर नहीं: जहाँ दो सेक्शन मिलते हैं, वहाँ कुछ नहीं टँगा
+No crossing piece: nothing is hung where two wires cross	कोई क्रॉसिंग पीस नहीं: जहाँ दो तार एक-दूसरे को काटते हैं, वहाँ कुछ नहीं टँगा
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	नक्शे पर तार आपके अपने मॉडल दिखाते हैं (Blender या कहीं भी बनाए गए और कंटेंट फ़ोल्डर में रखे गए)। हर हिस्से के लिए फ़ाइल चुनें; खाली छोड़ा हिस्सा नहीं लगाया जाता।
+The set's files	किट की फ़ाइलें
+Not in the set yet	अभी किट में नहीं
+Parts left empty are simply not put on the map	खाली छोड़े हिस्से बस नक्शे पर नहीं लगाए जाते
+Where supports stand	सहारे कहाँ खड़े होते हैं
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	आपका खंभा कैसे खड़ा होता है: अपने तार से कितनी दूर थामता है और उसके मॉडल की भुजा किस ओर जाती है
+A span wire stands in the road's middle: masts are not put	आड़ा तार सड़क के बीच में खड़ा होता है: खंभे नहीं लगाए जाते
+none: not put	कोई नहीं: नहीं लगाया जाता
+chosen	चुना गया
+not there	नहीं मिला
+choose…	चुनें…
+Leave this part out of the set	इस हिस्से को किट से हटाएँ
+search the catalogue	कैटलॉग में खोजें
+The content's spline types: type part of a name or a folder	कंटेंट के स्प्लाइन प्रकार: नाम या फ़ोल्डर का कुछ हिस्सा लिखें
+The content's objects: type part of a name or a folder	कंटेंट के ऑब्जेक्ट: नाम या फ़ोल्डर का कुछ हिस्सा लिखें
+Close the catalogue	कैटलॉग बंद करें
+The catalogue is still being read…	कैटलॉग अभी पढ़ा जा रहा है…
+Reading the models… the grey posts stand where they will be	मॉडल पढ़े जा रहे हैं… धूसर खंभे वहीं खड़े हैं जहाँ वे लगेंगे
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	सहेजें, फिर इस किट से नक्शे पर बिछाई हर चीज़ को उसकी मौजूदा फ़ाइलों (तार स्प्लाइन, सहारे और हिस्से) के साथ दोबारा बिछाएँ, एक अनडू स्टेप में
+no wire spline	कोई तार स्प्लाइन नहीं
+the wire spline is no pair of wires	तार स्प्लाइन तारों की जोड़ी नहीं है
+masts	खंभे
+span wires	आड़े तार
+nothing holds it	कुछ नहीं थामे

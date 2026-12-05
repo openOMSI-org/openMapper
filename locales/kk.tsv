@@ -4435,3 +4435,34 @@ stop line at	тоқтау сызығы орны
 moved by	жылжу
 Show the whole junction (F)	Бүкіл қиылысты көрсету (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Сүйреу (немесе оң жақпен): көріністі бұру, ортаңғы сүйреу: жылжыту, дөңгелек: масштаб
+Span wire	Көлденең сым
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Жолды көлденең кесіп өтетін .sco: координат басы жолдың ортасында, y жол бойымен; діңгектердің орнына қойылады, жол үстіндегі барлық сымға біреу
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Сым сплайны жоқ: сымның өзі картада көрсетілмейді (openOMSI бәрібір trolley.txt бойынша жүреді)
+No mast and no span wire: nothing holds the wire	Діңгек те, көлденең сым да жоқ: сымды ештеңе ұстамайды
+No frog: nothing is hung where the wire branches	Айрық жоқ: сым тармақталатын жерде ештеңе ілінбейді
+No insulator: nothing is hung where two sections meet	Оқшаулағыш жоқ: екі секция түйіскен жерде ештеңе ілінбейді
+No crossing piece: nothing is hung where two wires cross	Айқасу бөлшегі жоқ: сымдар қиылысатын жерде ештеңе ілінбейді
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Сымды картада өз модельдеріңіз көрсетеді (Blender-де немесе кез келген жерде жасалып, мазмұн қалтасына салынған). Әр бөлікке файл таңдаңыз; бос қалған бөлік қойылмайды.
+The set's files	Жинақ файлдары
+Not in the set yet	Жинақта әлі жоқ
+Parts left empty are simply not put on the map	Бос қалған бөліктер картаға жай ғана қойылмайды
+Where supports stand	Тіректер қайда тұрады
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Діңгегіңіз қалай тұрады: өз сымынан қаншалықты алыс ұстайды және моделінің иіні қай жаққа қарайды
+A span wire stands in the road's middle: masts are not put	Көлденең сым жолдың ортасында тұрады: діңгектер қойылмайды
+none: not put	жоқ: қойылмайды
+chosen	таңдалды
+not there	табылмады
+choose…	таңдау…
+Leave this part out of the set	Бұл бөлікті жинақтан алып тастау
+search the catalogue	каталогтан іздеу
+The content's spline types: type part of a name or a folder	Мазмұн сплайн түрлері: атының немесе қалтаның бір бөлігін теріңіз
+The content's objects: type part of a name or a folder	Мазмұн нысандары: атының немесе қалтаның бір бөлігін теріңіз
+Close the catalogue	Каталогты жабу
+The catalogue is still being read…	Каталог әлі оқылуда…
+Reading the models… the grey posts stand where they will be	Модельдер оқылуда… сұр бағаналар олар тұратын жерде тұр
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Сақтау, содан кейін осы жинақ картаға салған барлығын оның қазіргі файлдарымен (сым сплайны, тіректер, тораптар) бір болдырмау қадамымен қайта салу
+no wire spline	сым сплайны жоқ
+the wire spline is no pair of wires	сым сплайны жұп сым емес
+masts	діңгектер
+span wires	көлденең сымдар
+nothing holds it	ештеңе ұстамайды

@@ -4435,3 +4435,34 @@ stop line at	durma çizgisi yeri
 moved by	kayma miktarı
 Show the whole junction (F)	Tüm kavşağı göster (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Sürükle (veya sağ tuşla): görünümü döndür, orta tuşla: kaydır, tekerlek: yakınlaştır
+Span wire	Enine askı teli
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Yolun karşısına bir .sco: başlangıç noktası yolun ortasında, y yol boyunca; direklerin yerine konur, yolun üstündeki tüm teller için tek bir tane
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Tel spline'ı yok: telin kendisi haritada gösterilmez (openOMSI yine de trolley.txt'ye göre gider)
+No mast and no span wire: nothing holds the wire	Ne direk ne enine askı teli var: teli hiçbir şey tutmuyor
+No frog: nothing is hung where the wire branches	Ayrım yok: telin dallandığı yerde hiçbir şey asılı değil
+No insulator: nothing is hung where two sections meet	İzolatör yok: iki bölümün buluştuğu yerde hiçbir şey asılı değil
+No crossing piece: nothing is hung where two wires cross	Kesişme parçası yok: iki telin kesiştiği yerde hiçbir şey asılı değil
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Teli haritada kendi modelleriniz gösterir (Blender'da ya da başka yerde yapılıp içerik klasörüne konmuş). Her parça için bir dosya seçin; boş bırakılan parça konmaz.
+The set's files	Setin dosyaları
+Not in the set yet	Sette henüz yok
+Parts left empty are simply not put on the map	Boş bırakılan parçalar haritaya konmaz
+Where supports stand	Desteklerin durduğu yer
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Direğiniz nasıl durur: telini ne kadar uzakta tutar ve modelinin konsolu hangi yöne uzanır
+A span wire stands in the road's middle: masts are not put	Enine askı teli yolun ortasında durur: direkler konmaz
+none: not put	yok: konmaz
+chosen	seçildi
+not there	bulunamadı
+choose…	seç…
+Leave this part out of the set	Bu parçayı setten çıkar
+search the catalogue	katalogda ara
+The content's spline types: type part of a name or a folder	İçeriğin spline türleri: bir adın ya da klasörün bir kısmını yazın
+The content's objects: type part of a name or a folder	İçeriğin nesneleri: bir adın ya da klasörün bir kısmını yazın
+Close the catalogue	Kataloğu kapat
+The catalogue is still being read…	Katalog hâlâ okunuyor…
+Reading the models… the grey posts stand where they will be	Modeller okunuyor… gri direkler olacakları yerde duruyor
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Kaydet, sonra bu setin haritaya döşediği her şeyi setin şimdiki dosyalarıyla (tel spline'ı, destekler ve parçalar) yeniden döşe, tek bir geri alma adımında
+no wire spline	tel spline'ı yok
+the wire spline is no pair of wires	tel spline'ı bir tel çifti değil
+masts	direkler
+span wires	enine askı telleri
+nothing holds it	hiçbir şey tutmuyor

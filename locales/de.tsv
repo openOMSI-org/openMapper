@@ -4433,3 +4433,34 @@ stop line at	Haltelinie bei
 moved by	verschoben um
 Show the whole junction (F)	Ganze Kreuzung zeigen (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Ziehen (oder rechts ziehen): Ansicht drehen, mittlere Taste: verschieben, Rad: zoomen
+Span wire	Querseil
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Ein .sco quer über die Straße: Ursprung in der Straßenmitte, y entlang der Straße; wird anstelle von Masten gesetzt, eines für alle Leitungen über der Straße
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Kein Fahrdraht-Spline: Von der Leitung wird auf der Karte nichts gezeigt (openOMSI fährt trotzdem nach trolley.txt)
+No mast and no span wire: nothing holds the wire	Weder Mast noch Querseil: Nichts hält die Leitung
+No frog: nothing is hung where the wire branches	Keine Luftweiche: Dort, wo sich die Leitung verzweigt, hängt nichts
+No insulator: nothing is hung where two sections meet	Kein Isolator: Dort, wo zwei Abschnitte aufeinandertreffen, hängt nichts
+No crossing piece: nothing is hung where two wires cross	Kein Kreuzungsstück: Dort, wo sich zwei Leitungen kreuzen, hängt nichts
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Ihre eigenen Modelle (in Blender oder sonstwo erstellt und in den Content-Ordner gelegt) zeigen die Leitung auf der Karte. Wählen Sie für jedes Teil eine Datei; ein leeres Teil wird nicht gesetzt.
+The set's files	Dateien des Bausatzes
+Not in the set yet	Noch nicht im Bausatz
+Parts left empty are simply not put on the map	Leere Teile werden einfach nicht auf der Karte gesetzt
+Where supports stand	Wo die Stützen stehen
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Wie Ihr Mast steht: wie weit von seiner Leitung entfernt er sie hält und wohin der Ausleger seines Modells zeigt
+A span wire stands in the road's middle: masts are not put	Ein Querseil steht in der Straßenmitte: Masten werden nicht gesetzt
+none: not put	keins: nicht gesetzt
+chosen	gewählt
+not there	nicht gefunden
+choose…	wählen…
+Leave this part out of the set	Dieses Teil aus dem Bausatz entfernen
+search the catalogue	im Katalog suchen
+The content's spline types: type part of a name or a folder	Die Spline-Typen des Contents: einen Teil des Namens oder eines Ordners eingeben
+The content's objects: type part of a name or a folder	Die Objekte des Contents: einen Teil des Namens oder eines Ordners eingeben
+Close the catalogue	Katalog schließen
+The catalogue is still being read…	Der Katalog wird noch gelesen…
+Reading the models… the grey posts stand where they will be	Die Modelle werden gelesen… die grauen Pfosten stehen dort, wo sie später stehen werden
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Speichern und dann alles, was dieser Bausatz auf der Karte verlegt hat, mit seinen jetzigen Dateien neu verlegen (Fahrdraht-Spline, Stützen und Teile), in einem Rückgängig-Schritt
+no wire spline	kein Fahrdraht-Spline
+the wire spline is no pair of wires	der Fahrdraht-Spline ist kein Drahtpaar
+masts	Masten
+span wires	Querseile
+nothing holds it	nichts hält sie

@@ -4435,3 +4435,34 @@ stop line at	linha de retenção em
 moved by	deslocado
 Show the whole junction (F)	Mostrar todo o cruzamento (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrastar (ou botão direito): girar a vista, botão do meio: deslocar, roda: zoom
+Span wire	Cabo transversal
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Um .sco atravessado na estrada: origem no meio da estrada, y ao longo dela; é colocado no lugar dos postes, um para todos os fios sobre a estrada
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Sem spline do fio: nada do fio é mostrado no mapa (o openOMSI ainda circula pelo trolley.txt)
+No mast and no span wire: nothing holds the wire	Nem poste nem cabo transversal: nada sustenta o fio
+No frog: nothing is hung where the wire branches	Sem desvio: nada fica pendurado onde o fio se ramifica
+No insulator: nothing is hung where two sections meet	Sem isolador: nada fica pendurado onde duas seções se encontram
+No crossing piece: nothing is hung where two wires cross	Sem peça de cruzamento: nada fica pendurado onde dois fios se cruzam
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Seus próprios modelos (feitos no Blender ou em qualquer lugar e colocados na pasta de conteúdo) mostram o fio no mapa. Escolha um arquivo para cada parte; uma parte deixada vazia não é colocada.
+The set's files	Arquivos do kit
+Not in the set yet	Ainda não está no kit
+Parts left empty are simply not put on the map	Partes deixadas vazias simplesmente não são colocadas no mapa
+Where supports stand	Onde ficam os suportes
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Como fica o seu poste: a que distância do seu fio ele o sustenta e para onde aponta o braço do seu modelo
+A span wire stands in the road's middle: masts are not put	Um cabo transversal fica no meio da estrada: postes não são colocados
+none: not put	nenhum: não colocado
+chosen	escolhido
+not there	não encontrado
+choose…	escolher…
+Leave this part out of the set	Tirar esta parte do kit
+search the catalogue	procurar no catálogo
+The content's spline types: type part of a name or a folder	Os tipos de spline do conteúdo: digite parte de um nome ou de uma pasta
+The content's objects: type part of a name or a folder	Os objetos do conteúdo: digite parte de um nome ou de uma pasta
+Close the catalogue	Fechar o catálogo
+The catalogue is still being read…	O catálogo ainda está sendo lido…
+Reading the models… the grey posts stand where they will be	Lendo os modelos… os postes cinzentos ficam onde estarão
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Salvar e depois assentar de novo no mapa tudo o que este kit assentou, com os arquivos atuais dele (o spline do fio, os suportes e as peças), em um único passo de desfazer
+no wire spline	sem spline do fio
+the wire spline is no pair of wires	o spline do fio não é um par de fios
+masts	postes
+span wires	cabos transversais
+nothing holds it	nada o sustenta

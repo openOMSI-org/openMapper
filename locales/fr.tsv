@@ -4433,3 +4433,34 @@ stop line at	ligne d'arrêt à
 moved by	décalé de
 Show the whole junction (F)	Afficher tout le carrefour (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Glisser (ou clic droit) : tourner la vue, clic milieu : déplacer, molette : zoom
+Span wire	Suspension transversale
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Un .sco en travers de la route : origine au milieu de la route, y le long de la route ; posé à la place des mâts, un seul pour tous les fils au-dessus de la route
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Pas de spline de fil : rien du fil n'est montré sur la carte (openOMSI roule quand même d'après trolley.txt)
+No mast and no span wire: nothing holds the wire	Ni mât ni suspension transversale : rien ne tient le fil
+No frog: nothing is hung where the wire branches	Pas d'embranchement : rien n'est suspendu là où le fil se ramifie
+No insulator: nothing is hung where two sections meet	Pas d'isolateur : rien n'est suspendu là où deux sections se rejoignent
+No crossing piece: nothing is hung where two wires cross	Pas de croisement : rien n'est suspendu là où deux fils se croisent
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Vos propres modèles (faits dans Blender ou ailleurs, placés dans le dossier du contenu) montrent le fil sur la carte. Choisissez un fichier pour chaque pièce ; une pièce laissée vide n'est pas posée.
+The set's files	Fichiers du kit
+Not in the set yet	Pas encore dans le kit
+Parts left empty are simply not put on the map	Les pièces laissées vides ne sont tout simplement pas posées sur la carte
+Where supports stand	Où se dressent les supports
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Comment se dresse votre mât : à quelle distance de son fil il le tient et vers où va la console de son modèle
+A span wire stands in the road's middle: masts are not put	Une suspension transversale se dresse au milieu de la route : les mâts ne sont pas posés
+none: not put	aucun : non posé
+chosen	choisi
+not there	introuvable
+choose…	choisir…
+Leave this part out of the set	Retirer cette pièce du kit
+search the catalogue	rechercher dans le catalogue
+The content's spline types: type part of a name or a folder	Les types de spline du contenu : saisissez une partie d'un nom ou d'un dossier
+The content's objects: type part of a name or a folder	Les objets du contenu : saisissez une partie d'un nom ou d'un dossier
+Close the catalogue	Fermer le catalogue
+The catalogue is still being read…	Le catalogue est encore en cours de lecture…
+Reading the models… the grey posts stand where they will be	Lecture des modèles… les poteaux gris se dressent là où ils seront
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Enregistrer, puis reposer sur la carte tout ce que ce kit y a posé, avec ses fichiers actuels (sa spline de fil, ses supports et ses pièces), en une seule étape d'annulation
+no wire spline	pas de spline de fil
+the wire spline is no pair of wires	la spline de fil n'est pas une paire de fils
+masts	mâts
+span wires	suspensions transversales
+nothing holds it	rien ne la tient

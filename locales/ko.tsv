@@ -4435,3 +4435,34 @@ stop line at	정지선 위치
 moved by	이동량
 Show the whole junction (F)	교차로 전체 보기 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	드래그(또는 오른쪽 드래그): 시점 회전, 가운데 버튼 드래그: 이동, 휠: 확대/축소
+Span wire	횡단 지지선
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	도로를 가로지르는 .sco: 원점은 도로 한가운데, y는 도로 방향. 지주 대신 놓으며, 도로 위 모든 가선에 하나만 씁니다
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	가선 스플라인 없음: 가선 자체는 맵에 표시되지 않습니다(openOMSI는 그래도 trolley.txt로 달립니다)
+No mast and no span wire: nothing holds the wire	지주도 횡단 지지선도 없음: 가선을 받치는 것이 없습니다
+No frog: nothing is hung where the wire branches	분기 장치 없음: 가선이 갈라지는 곳에 아무것도 걸리지 않습니다
+No insulator: nothing is hung where two sections meet	절연기 없음: 두 구간이 만나는 곳에 아무것도 걸리지 않습니다
+No crossing piece: nothing is hung where two wires cross	교차 장치 없음: 가선이 교차하는 곳에 아무것도 걸리지 않습니다
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	맵의 가선은 직접 만든 모델(Blender 등에서 만들어 콘텐츠 폴더에 넣은 것)로 표시됩니다. 부품마다 파일을 고르세요. 비워 둔 부품은 놓이지 않습니다.
+The set's files	키트의 파일
+Not in the set yet	아직 키트에 없음
+Parts left empty are simply not put on the map	비워 둔 부품은 맵에 놓이지 않을 뿐입니다
+Where supports stand	지지물이 서는 곳
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	지주가 서는 방식: 자기 가선에서 얼마나 떨어져 받치는지, 모델의 암이 어느 쪽으로 뻗는지
+A span wire stands in the road's middle: masts are not put	횡단 지지선은 도로 한가운데 섭니다: 지주는 놓이지 않습니다
+none: not put	없음: 놓지 않음
+chosen	선택됨
+not there	찾을 수 없음
+choose…	고르기…
+Leave this part out of the set	이 부품을 키트에서 빼기
+search the catalogue	카탈로그 검색
+The content's spline types: type part of a name or a folder	콘텐츠의 스플라인 유형: 이름이나 폴더의 일부를 입력하세요
+The content's objects: type part of a name or a folder	콘텐츠의 오브젝트: 이름이나 폴더의 일부를 입력하세요
+Close the catalogue	카탈로그 닫기
+The catalogue is still being read…	카탈로그를 아직 읽는 중…
+Reading the models… the grey posts stand where they will be	모델을 읽는 중… 회색 기둥이 놓일 자리에 서 있습니다
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	저장한 다음, 이 키트로 맵에 깐 모든 것을 현재 파일(가선 스플라인, 지지물, 부품)로 다시 깝니다(실행 취소 한 번으로 되돌림)
+no wire spline	가선 스플라인 없음
+the wire spline is no pair of wires	가선 스플라인이 전선 한 쌍이 아님
+masts	지주
+span wires	횡단 지지선
+nothing holds it	받치는 것이 없음

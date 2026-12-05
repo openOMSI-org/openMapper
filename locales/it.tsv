@@ -4435,3 +4435,34 @@ stop line at	linea di arresto a
 moved by	spostato di
 Show the whole junction (F)	Mostra tutto l'incrocio (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Trascina (o col tasto destro): ruota la vista, tasto centrale: sposta, rotella: zoom
+Span wire	Tesata trasversale
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Un .sco attraverso la strada: origine al centro della strada, y lungo la strada; si pone al posto dei pali, una sola per tutti i fili sopra la strada
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Nessuna spline del filo: del filo non si vede nulla sulla mappa (openOMSI continua a circolare secondo trolley.txt)
+No mast and no span wire: nothing holds the wire	Né palo né tesata trasversale: niente regge il filo
+No frog: nothing is hung where the wire branches	Nessuna diramazione: dove il filo si dirama non è appeso nulla
+No insulator: nothing is hung where two sections meet	Nessun isolatore: dove si incontrano due sezioni non è appeso nulla
+No crossing piece: nothing is hung where two wires cross	Nessun pezzo di incrocio: dove si incrociano due fili non è appeso nulla
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	I tuoi modelli (fatti in Blender o altrove e messi nella cartella del contenuto) mostrano il filo sulla mappa. Scegli un file per ogni parte; una parte lasciata vuota non viene posta.
+The set's files	File del kit
+Not in the set yet	Non ancora nel kit
+Parts left empty are simply not put on the map	Le parti lasciate vuote semplicemente non vengono poste sulla mappa
+Where supports stand	Dove stanno i sostegni
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Come sta il tuo palo: a che distanza dal suo filo lo regge e verso dove punta la mensola del suo modello
+A span wire stands in the road's middle: masts are not put	Una tesata trasversale sta al centro della strada: i pali non vengono posti
+none: not put	nessuno: non posto
+chosen	scelto
+not there	non trovato
+choose…	scegli…
+Leave this part out of the set	Togli questa parte dal kit
+search the catalogue	cerca nel catalogo
+The content's spline types: type part of a name or a folder	I tipi di spline del contenuto: scrivi parte di un nome o di una cartella
+The content's objects: type part of a name or a folder	Gli oggetti del contenuto: scrivi parte di un nome o di una cartella
+Close the catalogue	Chiudi il catalogo
+The catalogue is still being read…	Il catalogo è ancora in lettura…
+Reading the models… the grey posts stand where they will be	Lettura dei modelli… i pali grigi stanno dove saranno
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Salva, poi riposa sulla mappa tutto ciò che questo kit aveva posato, con i suoi file attuali (la sua spline del filo, i sostegni e i pezzi), in un unico passo di annullamento
+no wire spline	nessuna spline del filo
+the wire spline is no pair of wires	la spline del filo non è una coppia di fili
+masts	pali
+span wires	tesate trasversali
+nothing holds it	nulla lo regge

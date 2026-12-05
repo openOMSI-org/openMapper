@@ -4435,3 +4435,34 @@ stop line at	línia de detenció a
 moved by	desplaçat
 Show the whole junction (F)	Mostra tot el creuament (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrossega (o amb el botó dret): gira la vista, botó central: desplaça, roda: zoom
+Span wire	Cable transversal
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Un .sco a través de la carretera: origen al mig de la carretera, y al llarg d'ella; es posa en lloc dels pals, un per a tots els cables sobre la carretera
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Sense spline de cable: del cable no es mostra res al mapa (openOMSI continua circulant segons trolley.txt)
+No mast and no span wire: nothing holds the wire	Ni pal ni cable transversal: res no subjecta el cable
+No frog: nothing is hung where the wire branches	Sense embrancament: no penja res on el cable es ramifica
+No insulator: nothing is hung where two sections meet	Sense aïllador: no penja res on es troben dues seccions
+No crossing piece: nothing is hung where two wires cross	Sense peça de creuament: no penja res on es creuen dos cables
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Els vostres propis models (fets amb Blender o on sigui i posats a la carpeta de contingut) mostren el cable al mapa. Trieu un fitxer per a cada part; una part deixada buida no es posa.
+The set's files	Fitxers del kit
+Not in the set yet	Encara no és al kit
+Parts left empty are simply not put on the map	Les parts deixades buides simplement no es posen al mapa
+Where supports stand	On es planten els suports
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Com es planta el vostre pal: a quina distància del seu cable el subjecta i cap on apunta la ménsula del seu model
+A span wire stands in the road's middle: masts are not put	Un cable transversal es planta al mig de la carretera: no es posen pals
+none: not put	cap: no es posa
+chosen	triat
+not there	no trobat
+choose…	tria…
+Leave this part out of the set	Treu aquesta part del kit
+search the catalogue	cerca al catàleg
+The content's spline types: type part of a name or a folder	Els tipus de spline del contingut: escriviu part d'un nom o d'una carpeta
+The content's objects: type part of a name or a folder	Els objectes del contingut: escriviu part d'un nom o d'una carpeta
+Close the catalogue	Tanca el catàleg
+The catalogue is still being read…	El catàleg encara s'està llegint…
+Reading the models… the grey posts stand where they will be	S'estan llegint els models… els pals grisos són on seran
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Desa i torna a posar al mapa tot el que aquest kit hi va posar, amb els seus fitxers actuals (el seu spline de cable, suports i peces), en un sol pas de desfer
+no wire spline	sense spline de cable
+the wire spline is no pair of wires	el spline de cable no és un parell de cables
+masts	pals
+span wires	cables transversals
+nothing holds it	res no el subjecta

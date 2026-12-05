@@ -4435,3 +4435,34 @@ stop line at	megállóvonal itt:
 moved by	eltolva ennyivel:
 Show the whole junction (F)	Az egész csomópont mutatása (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Húzás (vagy jobb gombbal): a nézet forgatása, középső gombbal: eltolás, görgő: nagyítás
+Span wire	Keresztfeszítés
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	Egy .sco az úton keresztben: az origó az út közepén, az y az út mentén; az oszlopok helyett kerül ki, egy az út feletti összes vezetékhez
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Nincs vezeték-spline: magából a vezetékből semmi sem látszik a térképen (az openOMSI így is a trolley.txt szerint közlekedik)
+No mast and no span wire: nothing holds the wire	Se oszlop, se keresztfeszítés: semmi sem tartja a vezetéket
+No frog: nothing is hung where the wire branches	Nincs váltó: ott, ahol a vezeték elágazik, nem lóg semmi
+No insulator: nothing is hung where two sections meet	Nincs szigetelő: ott, ahol két szakasz találkozik, nem lóg semmi
+No crossing piece: nothing is hung where two wires cross	Nincs keresztezési elem: ott, ahol két vezeték keresztezi egymást, nem lóg semmi
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	A vezetéket a térképen a saját modelljeid mutatják (Blenderben vagy bárhol készítve, a tartalommappába téve). Válassz fájlt minden alkatrészhez; az üresen hagyott alkatrész nem kerül ki.
+The set's files	A készlet fájljai
+Not in the set yet	Még nincs a készletben
+Parts left empty are simply not put on the map	Az üresen hagyott alkatrészek egyszerűen nem kerülnek a térképre
+Where supports stand	Hol állnak a tartók
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Hogyan áll az oszlopod: milyen messze tartja a vezetékétől, és merre nyúlik a modelljének konzolja
+A span wire stands in the road's middle: masts are not put	A keresztfeszítés az út közepén áll: oszlopok nem kerülnek ki
+none: not put	nincs: nem kerül ki
+chosen	kiválasztva
+not there	nem található
+choose…	választ…
+Leave this part out of the set	Ennek az alkatrésznek a kivétele a készletből
+search the catalogue	keresés a katalógusban
+The content's spline types: type part of a name or a folder	A tartalom spline-típusai: írd be egy név vagy mappa egy részét
+The content's objects: type part of a name or a folder	A tartalom objektumai: írd be egy név vagy mappa egy részét
+Close the catalogue	Katalógus bezárása
+The catalogue is still being read…	A katalógust még olvassa…
+Reading the models… the grey posts stand where they will be	A modellek olvasása… a szürke oszlopok ott állnak, ahol majd lesznek
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Mentés, majd mindennek újrafektetése a térképen, amit ez a készlet fektetett, a mostani fájljaival (vezeték-spline, tartók és elemek), egyetlen visszavonási lépésben
+no wire spline	nincs vezeték-spline
+the wire spline is no pair of wires	a vezeték-spline nem vezetékpár
+masts	oszlopok
+span wires	keresztfeszítések
+nothing holds it	semmi sem tartja

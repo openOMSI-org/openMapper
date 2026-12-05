@@ -4430,3 +4430,34 @@ stop line at	停止線位置
 moved by	移動量
 Show the whole junction (F)	顯示整個路口 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	拖動（或右鍵拖動）：旋轉視角，中鍵拖動：平移，滾輪：縮放
+Span wire	橫向拉線
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	橫跨道路的 .sco：原點在道路中間，y 沿道路方向；代替電線桿放置，道路上方所有電線共用一個
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	沒有電線Spline：地圖上不會顯示電線本身（openOMSI 仍依 trolley.txt 行駛）
+No mast and no span wire: nothing holds the wire	沒有電線桿也沒有橫向拉線：電線無物支撐
+No frog: nothing is hung where the wire branches	沒有分線器：電線分岔處不會掛任何東西
+No insulator: nothing is hung where two sections meet	沒有絕緣器：兩個分段相接處不會掛任何東西
+No crossing piece: nothing is hung where two wires cross	沒有交叉件：電線交叉處不會掛任何東西
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	地圖上的電線由你自己的模型顯示（用 Blender 或其他方式製作，放入內容資料夾）。為每個部件選取一個檔案；留空的部件不會放置。
+The set's files	套件的檔案
+Not in the set yet	套件中暫無
+Parts left empty are simply not put on the map	留空的部件不會放到地圖上
+Where supports stand	支撐物的位置
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	你的電線桿如何擺放：離它所托的電線多遠，以及模型的懸臂伸向哪一側
+A span wire stands in the road's middle: masts are not put	橫向拉線位於道路中間：不放置電線桿
+none: not put	無：不放置
+chosen	已選取
+not there	找不到
+choose…	選取…
+Leave this part out of the set	將此部件從套件中移除
+search the catalogue	搜尋目錄
+The content's spline types: type part of a name or a folder	內容中的Spline類型：輸入名稱或資料夾的一部分
+The content's objects: type part of a name or a folder	內容中的物件：輸入名稱或資料夾的一部分
+Close the catalogue	關閉目錄
+The catalogue is still being read…	目錄仍在讀取中…
+Reading the models… the grey posts stand where they will be	正在讀取模型… 灰色柱子立在它們將來的位置
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	儲存，然後用目前的檔案（電線Spline、支撐物和部件）重新鋪設此套件在地圖上鋪設的全部內容，作為一步復原
+no wire spline	沒有電線Spline
+the wire spline is no pair of wires	電線Spline不是一對電線
+masts	電線桿
+span wires	橫向拉線
+nothing holds it	無物支撐

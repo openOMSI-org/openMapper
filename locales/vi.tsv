@@ -4435,3 +4435,34 @@ stop line at	vạch dừng tại
 moved by	dời
 Show the whole junction (F)	Hiện cả nút giao (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Kéo (hoặc kéo chuột phải): xoay góc nhìn, kéo chuột giữa: dịch chuyển, con lăn: thu phóng
+Span wire	Dây căng ngang
+A .sco across the road: its origin in the road's middle, y along the road; put instead of masts, one for all the wires over the road	.sco đặt ngang đường: gốc ở giữa đường, y dọc theo đường; đặt thay cho cột, một cái cho mọi dây phía trên đường
+No wire spline: nothing of the wire is shown on the map (openOMSI still runs on trolley.txt)	Không có spline dây: bản thân dây không hiển thị trên bản đồ (openOMSI vẫn chạy theo trolley.txt)
+No mast and no span wire: nothing holds the wire	Không có cột lẫn dây căng ngang: không có gì giữ dây
+No frog: nothing is hung where the wire branches	Không có chạc rẽ: chỗ dây rẽ nhánh không treo gì cả
+No insulator: nothing is hung where two sections meet	Không có bộ cách điện: chỗ hai đoạn nối nhau không treo gì cả
+No crossing piece: nothing is hung where two wires cross	Không có chi tiết giao cắt: chỗ hai dây giao nhau không treo gì cả
+Your own models (made in Blender or anywhere, put into the content folder) show the wire on the map. Choose a file for each part; a part left empty is not put.	Dây trên bản đồ được hiển thị bằng mô hình của riêng bạn (làm trong Blender hoặc nơi khác, đặt vào thư mục nội dung). Hãy chọn tệp cho từng bộ phận; bộ phận để trống sẽ không được đặt.
+The set's files	Các tệp của bộ
+Not in the set yet	Chưa có trong bộ
+Parts left empty are simply not put on the map	Các bộ phận để trống chỉ đơn giản là không được đặt lên bản đồ
+Where supports stand	Nơi đặt giá đỡ
+How your mast stands: how far from the wire it holds, and which way its model's arm reaches	Cách cột của bạn đứng: giữ cách dây của nó bao xa, và tay đòn của mô hình hướng về phía nào
+A span wire stands in the road's middle: masts are not put	Dây căng ngang đứng giữa đường: không đặt cột
+none: not put	không: không đặt
+chosen	đã chọn
+not there	không tìm thấy
+choose…	chọn…
+Leave this part out of the set	Bỏ bộ phận này khỏi bộ
+search the catalogue	tìm trong danh mục
+The content's spline types: type part of a name or a folder	Các loại spline của nội dung: gõ một phần tên hoặc thư mục
+The content's objects: type part of a name or a folder	Các đối tượng của nội dung: gõ một phần tên hoặc thư mục
+Close the catalogue	Đóng danh mục
+The catalogue is still being read…	Danh mục vẫn đang được đọc…
+Reading the models… the grey posts stand where they will be	Đang đọc các mô hình… các trụ xám đứng đúng nơi chúng sẽ đặt
+Save, then lay everything this set laid on the map again with its files as they now are (its wire spline, supports and pieces), in one undo step	Lưu, rồi đặt lại trên bản đồ mọi thứ mà bộ này đã đặt, với các tệp hiện tại của nó (spline dây, giá đỡ và các chi tiết), trong một bước hoàn tác
+no wire spline	không có spline dây
+the wire spline is no pair of wires	spline dây không phải một cặp dây
+masts	cột
+span wires	dây căng ngang
+nothing holds it	không có gì giữ
