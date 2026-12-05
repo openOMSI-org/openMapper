@@ -339,6 +339,10 @@ impl App {
                 self.road_types.mark_canvas_sample();
             }
         }
+        // OPENMAPPER_PLAN=1: the plan's window open (screenshots)
+        if std::env::var_os("OPENMAPPER_PLAN").is_some() {
+            self.ui.plan.show();
+        }
         // OPENMAPPER_PALETTE=<text>: the command search open with that typed
         if let Ok(q) = std::env::var("OPENMAPPER_PALETTE") {
             self.ui.palette.show_with(&q);
@@ -1228,17 +1232,8 @@ impl App {
                 }
             }
             Action::ExportPlan => {
-                if let Some(doc) = &self.ed.doc {
-                    let name = doc.dir.file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_else(|| "map".into());
-                    if let Some(out) = rfd::FileDialog::new().add_filter("SVG", &["svg"]).set_file_name(format!("{name} plan.svg")).set_title(tr("Export a plan of the map", "Экспорт плана карты")).save_file() {
-                        match std::fs::write(&out, crate::plan::svg(doc, &self.lib, &omsi_cfg::content_roots())) {
-                            Ok(()) => {
-                                self.ed.toast(format!("{} {}", tr("Plan saved:", "План сохранён:"), out.display()));
-                                reveal(&out);
-                            }
-                            Err(e) => self.ed.error(format!("{}: {e}", out.display())),
-                        }
-                    }
+                if self.ed.doc.is_some() {
+                    self.ui.plan.show();
                 }
             }
             Action::MergeTiles => {
