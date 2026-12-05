@@ -13,6 +13,7 @@ use glam::{DVec2, DVec3};
 
 use super::geom::{bez_pts, inside, Plan, PlanLink};
 use super::{Arm, Junction, Lane, Way};
+use crate::i18n::tr;
 use crate::roads::{self, Seg};
 
 /// One `[path]` of the junction object (its frame: the centre the origin, heights over the
@@ -29,6 +30,12 @@ pub struct PathRec {
     pub direction: i32,
     /// 2 left, 3 right (OMSI's blinker).
     pub blinker: i32,
+    /// The paths (their places in the list) it blocks while a vehicle or a walker is on it.
+    pub blocks: Vec<usize>,
+    /// The traffic light (its place among the object's) a vehicle waits at before it.
+    pub light: Option<usize>,
+    /// The way through it is part of (its place in the plan's), and whether it is its first.
+    pub link: Option<(usize, bool)>,
 }
 
 #[cfg(test)]
@@ -132,7 +139,7 @@ fn car(segs: Vec<Seg>, z0: f64, z1: f64, width: f64, blinker: i32) -> Vec<PathRe
         .map(|s| {
             let a = z0 + (z1 - z0) * acc / total;
             acc += s.length;
-            PathRec { seg: s, z0: a, z1: z0 + (z1 - z0) * acc / total, kind: 0, width, direction: 0, blinker }
+            PathRec { seg: s, z0: a, z1: z0 + (z1 - z0) * acc / total, kind: 0, width, direction: 0, blinker, blocks: Vec::new(), light: None, link: None }
         })
         .collect()
 }
@@ -140,7 +147,21 @@ fn car(segs: Vec<Seg>, z0: f64, z1: f64, width: f64, blinker: i32) -> Vec<PathRe
 impl Junction {
     /// The roadway's height (over its surface at the centre) at `p`.
     pub fn rise(&self, p: DVec2) -> f64 {
-        self.slope[0] * p.x + self.slope[1] * p.y
+        let plane = self.slope[0] * p.x + self.slope[1] * p.y;
+        if self.arms.iter().all(|a| a.grade == 0.0) {
+            return plane;
+        }
+        // (each arm climbs at its grade from the centre out; between arms the heights blend by
+        // how near each arm's line is, so on an arm's roadway its own grade is all there is)
+        let (mut num, mut den) = (0.0, 0.0);
+        for a in &self.arms {
+            let (t, x) = a.local(p);
+            let d = if t > 0.0 { x.abs() } else { (p - a.at(0.0, 0.0)).length() };
+            let w = 1.0 / (d.powi(4) + 0.01);
+            num += w * a.grade * t.max(0.0);
+            den += w;
+        }
+        plane + if den > 0.0 { num / den } else { 0.0 }
     }
 
     /// Where a lane of arm `i` ends (its height over the surface at the centre).
@@ -155,7 +176,238 @@ impl Junction {
     pub fn paths(&self, plan: &Plan) -> Vec<PathRec> {
         let mut out = self.car_paths(plan);
         out.extend(self.walk_paths(plan));
+        out.extend(self.tram_paths(plan));
+        self.rule(plan, &mut out);
         out
+    }
+
+    /// The tram's ways: from each track coming in to the tracks going out of the other arms
+    /// (straight on only, unless trams turn), as rails: OMSI's paths of kind 2.
+    pub fn tram_ways(&self, plan: &Plan) -> Vec<TramWay> {
+        let n = self.arms.len();
+        let mut out = Vec::new();
+        if plan.arms.len() != n {
+            return out;
+        }
+        let tracks = |i: usize, w: Way| -> Vec<&Lane> {
+            let mut v: Vec<&Lane> = self.arms[i].profile.lanes.iter().filter(|l| l.kind == 2 && (l.way == w || l.way == Way::Both)).collect();
+            v.sort_by(|a, b| a.x.total_cmp(&b.x));
+            v
+        };
+        for i in 0..n {
+            for k in (0..n).filter(|k| *k != i) {
+                let turn = roads::signed_deg(self.arms[k].heading - self.arms[i].heading - 180.0);
+                if turn.abs() > 150.0 || (!self.tram_turns && turn.abs() > 30.0) {
+                    continue;
+                }
+                let (ins, outs) = (tracks(i, Way::In), tracks(k, Way::Out));
+                for (r, a) in ins.iter().enumerate() {
+                    let Some(b) = outs.get(r.min(outs.len().saturating_sub(1))) else { continue };
+                    // (a single track both ways is laid once)
+                    let both = a.way == Way::Both && b.way == Way::Both;
+                    if both && k < i {
+                        continue;
+                    }
+                    let (pa, pb) = (&plan.arms[i], &plan.arms[k]);
+                    let (aa, bb) = (&self.arms[i], &self.arms[k]);
+                    let p0 = aa.at(pa.reach, a.x);
+                    let p3 = bb.at(pb.reach, b.x);
+                    let (d0, d3) = (-aa.dir(), bb.dir());
+                    let l = super::geom::pull(p0, d0, p3, d3);
+                    let ctrl = [p0, p0 + d0 * l, p3 - d3 * l, p3];
+                    let blinker = if turn > 30.0 { 3 } else if turn < -30.0 { 2 } else { 0 };
+                    out.push(TramWay { ctrl, pts: bez_pts(&ctrl, 0.5), from: i, to: k, both, blinker, z: (a.z - aa.profile.road_z, b.z - bb.profile.road_z) });
+                }
+            }
+        }
+        out
+    }
+
+    fn tram_paths(&self, plan: &Plan) -> Vec<PathRec> {
+        let mut out = Vec::new();
+        for w in self.tram_ways(plan) {
+            let (h0, h1) = (roads::norm_deg(self.arms[w.from].heading + 180.0), self.arms[w.to].heading);
+            let (p0, p1) = (w.ctrl[0], w.ctrl[3]);
+            let mut recs = car(smooth(&w.pts, h0, h1), self.rise(p0) + w.z.0, self.rise(p1) + w.z.1, 2.5, w.blinker);
+            for r in &mut recs {
+                r.kind = 2;
+                r.direction = if w.both { 2 } else { 0 };
+            }
+            out.extend(recs);
+        }
+        out
+    }
+
+    /// The arms whose lanes in have a light, in the lights' order (with [`Control::Lights`]).
+    pub fn light_arms(&self, plan: &Plan) -> Vec<usize> {
+        if self.control != super::Control::Lights {
+            return Vec::new();
+        }
+        (0..self.arms.len()).filter(|i| plan.arms.get(*i).is_some_and(|ap| ap.gate.iter().any(|g| g.way == Way::In && g.kind != super::LaneKind::Cycle))).collect()
+    }
+
+    /// The light program's stages as they run: the person's, else opposite arms together and
+    /// every other arm alone, twenty seconds each.
+    pub fn stages_now(&self) -> Vec<super::Stage> {
+        if !self.stages.is_empty() {
+            return self.stages.clone();
+        }
+        let n = self.arms.len();
+        let mut done = vec![false; n];
+        let mut out = Vec::new();
+        for i in 0..n {
+            if done[i] {
+                continue;
+            }
+            done[i] = true;
+            let mut arms = vec![self.arms[i].id];
+            if let Some(k) = (i + 1..n).find(|k| !done[*k] && roads::signed_deg(self.arms[*k].heading - self.arms[i].heading - 180.0).abs() < 35.0) {
+                done[k] = true;
+                arms.push(self.arms[k].id);
+            }
+            out.push(super::Stage { arms, secs: 20.0 });
+        }
+        out
+    }
+
+    /// Each light's phases over the cycle, as OMSI runs them: (state, seconds), the states the
+    /// crossing editor's (0 red, 3 red and yellow, 6 green, 9 yellow).
+    pub fn light_phases(&self, plan: &Plan) -> Vec<Vec<(i32, f64)>> {
+        let stages = self.stages_now();
+        let m = stages.len();
+        let (yellow, all_red) = (self.yellow.max(0.0), self.all_red.max(0.0));
+        let red_yellow = all_red.min(1.0);
+        self.light_arms(plan)
+            .into_iter()
+            .map(|i| {
+                let id = self.arms[i].id;
+                let on = |s: usize| stages[s % m.max(1)].arms.contains(&id);
+                let mut v: Vec<(i32, f64)> = Vec::new();
+                let mut push = |st: i32, secs: f64| {
+                    if secs <= 1e-6 {
+                        return;
+                    }
+                    match v.last_mut() {
+                        Some(last) if last.0 == st => last.1 += secs,
+                        _ => v.push((st, secs)),
+                    }
+                };
+                for (s, st) in stages.iter().enumerate() {
+                    let (now, next) = (on(s), on(s + 1));
+                    push(if now { 6 } else { 0 }, st.secs.max(1.0));
+                    match (now, next) {
+                        (true, true) => push(6, yellow + all_red),
+                        (true, false) => {
+                            push(9, yellow);
+                            push(0, all_red);
+                        }
+                        (false, true) => {
+                            push(0, yellow + all_red - red_yellow);
+                            push(3, red_yellow);
+                        }
+                        (false, false) => push(0, yellow + all_red),
+                    }
+                }
+                v
+            })
+            .collect()
+    }
+
+    /// Who gives way to whom, and which light each way waits at: the ways through that cross
+    /// or run into the same lane block each other (the one that goes first blocks the one that
+    /// gives way; equals block each other), walkers on a zebra block the cars that cross it.
+    fn rule(&self, plan: &Plan, out: &mut [PathRec]) {
+        use super::Control;
+        let lights = self.light_arms(plan);
+        let stages = self.stages_now();
+        let kerb_blinker = if self.left_hand { 2 } else { 3 };
+        // (each way's paths, and its first)
+        let mut of: Vec<Vec<usize>> = vec![Vec::new(); plan.links.len()];
+        for (k, r) in out.iter().enumerate() {
+            if let Some((l, _)) = r.link {
+                of[l].push(k);
+            }
+        }
+        for (l, link) in plan.links.iter().enumerate() {
+            if let (Some(&first), Some(li)) = (of[l].first(), lights.iter().position(|a| *a == link.from.0)) {
+                out[first].light = Some(li);
+            }
+        }
+        let rank = |l: &super::geom::PlanLink| -> i32 {
+            let across = l.blinker != 0 && l.blinker != kerb_blinker;
+            match self.control {
+                Control::Open => 0,
+                Control::Lights => i32::from(!across),
+                Control::Priority => (if self.major.contains(&self.arms[l.from.0].id) { 2 } else { 0 }) + i32::from(!across),
+            }
+        };
+        let green_together = |a: usize, b: usize| -> bool {
+            if self.control != Control::Lights {
+                return true;
+            }
+            let (ia, ib) = (self.arms[a].id, self.arms[b].id);
+            stages.iter().any(|s| s.arms.contains(&ia) && s.arms.contains(&ib))
+        };
+        let n = plan.links.len();
+        for a in 0..n {
+            for b in a + 1..n {
+                let (la, lb) = (&plan.links[a], &plan.links[b]);
+                if la.from == lb.from || !green_together(la.from.0, lb.from.0) {
+                    continue;
+                }
+                let merge = la.to == lb.to;
+                if !merge && !crosses(&la.pts, &lb.pts) {
+                    continue;
+                }
+                let (ra, rb) = (rank(la), rank(lb));
+                let mut block = |hi: usize, lo: usize| {
+                    if let Some(&first) = of[lo].first() {
+                        for &k in &of[hi] {
+                            if !out[k].blocks.contains(&first) {
+                                out[k].blocks.push(first);
+                            }
+                        }
+                    }
+                };
+                if ra >= rb {
+                    block(a, b);
+                }
+                if rb >= ra {
+                    block(b, a);
+                }
+            }
+        }
+        // (walkers on the road part of a zebra block the cars' paths that cross it)
+        let walks: Vec<usize> = (0..out.len()).filter(|k| out[*k].kind == 1 && (out[*k].z0 - self.rise(out[*k].seg.start)).abs() < 0.03).collect();
+        for w in walks {
+            let wl = [out[w].seg.start, out[w].seg.end()];
+            let hit: Vec<usize> = (0..out.len()).filter(|k| out[*k].kind == 0 && crosses(&wl, &seg_pts(&out[*k].seg))).collect();
+            for k in hit {
+                if !out[w].blocks.contains(&k) {
+                    out[w].blocks.push(k);
+                }
+            }
+        }
+    }
+
+    /// The `[traffic_lights_group]` and `[traffic_light]`s of the object (with lights).
+    pub fn light_lines(&self, plan: &Plan) -> String {
+        let phases = self.light_phases(plan);
+        if phases.is_empty() {
+            return String::new();
+        }
+        let arms = self.light_arms(plan);
+        let lights = phases
+            .iter()
+            .zip(&arms)
+            .map(|(ph, i)| omsi_scenery::TrafficLight {
+                name: format!("{} {}", tr("Arm", "Въезд"), i + 1),
+                phases: ph.iter().map(|(st, secs)| omsi_scenery::TrafficLightPhase { state: *st, duration: *secs as f32 }).collect(),
+                approach_dist: Some(60.0),
+            })
+            .collect();
+        let cycle: f64 = phases[0].iter().map(|p| p.1).sum();
+        crate::crossing_edit::Crossing { lights, cycle: Some(cycle as f32), ..Default::default() }.section()
     }
 
     /// Where a slip lane's way leaves its lane in (arm, gate lane, t) and joins its lane out.
@@ -249,7 +501,12 @@ impl Junction {
                 }
             }
             let (p0, p1) = (pts[0], *pts.last().unwrap());
-            out.extend(car(smooth(&pts, h0, h1), self.rise(p0) + za, self.rise(p1) + zb, l.width, l.blinker));
+            let mut recs = car(smooth(&pts, h0, h1), self.rise(p0) + za, self.rise(p1) + zb, l.width, l.blinker);
+            let li = plan.links.iter().position(|x| std::ptr::eq(x, l)).unwrap_or(0);
+            for (q, r) in recs.iter_mut().enumerate() {
+                r.link = Some((li, q == 0));
+            }
+            out.extend(recs);
         }
         out
     }
@@ -415,7 +672,14 @@ impl Junction {
         for p in paths {
             let g = &p.seg;
             let grad = if g.length > 0.01 { (p.z1 - p.z0) / g.length } else { 0.0 };
-            let _ = write!(s, "[path]\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n\n", num(g.start.x), num(g.start.y), num(p.z0), num(g.heading), num(g.radius), num(g.length), num(grad), num(grad), p.kind, num(p.width), p.direction, p.blinker);
+            let _ = write!(s, "[path]\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n{}\n", num(g.start.x), num(g.start.y), num(p.z0), num(g.heading), num(g.radius), num(g.length), num(grad), num(grad), p.kind, num(p.width), p.direction, p.blinker);
+            for b in &p.blocks {
+                let _ = write!(s, "[blockpath]\n{b}\n0\n");
+            }
+            if let Some(l) = p.light {
+                let _ = write!(s, "[use_traffic_light]\n{l}\n");
+            }
+            s.push('\n');
         }
         s
     }
@@ -441,6 +705,45 @@ fn middle_of(ring: &[DVec2]) -> DVec2 {
     let mut xs: Vec<f64> = (0..n).filter_map(|i| { let (p, q) = (ring[i], ring[(i + 1) % n]); ((p.y > y) != (q.y > y)).then(|| p.x + (q.x - p.x) * (y - p.y) / (q.y - p.y)) }).collect();
     xs.sort_by(|a, b| a.total_cmp(b));
     xs.chunks(2).filter(|w| w.len() == 2).max_by(|a, b| (a[1] - a[0]).total_cmp(&(b[1] - b[0]))).map(|w| DVec2::new((w[0] + w[1]) / 2.0, y)).unwrap_or(centre)
+}
+
+/// A tram's way through the junction: from arm `from`'s track at its end to arm `to`'s.
+#[derive(Debug, Clone)]
+pub struct TramWay {
+    pub ctrl: [DVec2; 4],
+    pub pts: Vec<DVec2>,
+    pub from: usize,
+    pub to: usize,
+    /// One track used both ways.
+    pub both: bool,
+    pub blinker: i32,
+    /// The rails' heights over the road's line at each end.
+    pub z: (f64, f64),
+}
+
+/// A path's line as points about a metre apart.
+fn seg_pts(s: &Seg) -> Vec<DVec2> {
+    let n = (s.length.ceil() as usize).clamp(1, 200);
+    (0..=n).map(|k| s.point(s.length * k as f64 / n as f64)).collect()
+}
+
+/// Whether two lines cross (not at a shared end: ways that leave or reach the same place).
+fn crosses(a: &[DVec2], b: &[DVec2]) -> bool {
+    let near = |p: DVec2, q: DVec2| (p - q).length() < 0.3;
+    if a.is_empty() || b.is_empty() {
+        return false;
+    }
+    let ends = [a[0], a[a.len() - 1], b[0], b[b.len() - 1]];
+    for u in a.windows(2) {
+        for v in b.windows(2) {
+            if let Some(p) = super::geom::seg_cross(u[0], u[1], v[0], v[1])
+                && !ends.iter().any(|e| near(*e, p))
+            {
+                return true;
+            }
+        }
+    }
+    false
 }
 
 /// The nearest point to `p` on any of the footways `lines`, no further than `max`: (the
@@ -518,7 +821,7 @@ fn footpath(points: &[DVec3]) -> Vec<PathRec> {
     keep.windows(2)
         .filter_map(|w| {
             let d = w[1].truncate() - w[0].truncate();
-            (d.length() > 1e-3).then(|| PathRec { seg: Seg { start: w[0].truncate(), heading: roads::heading_of(d), length: d.length(), radius: 0.0 }, z0: w[0].z, z1: w[1].z, kind: 1, width: 1.5, direction: 2, blinker: 0 })
+            (d.length() > 1e-3).then(|| PathRec { seg: Seg { start: w[0].truncate(), heading: roads::heading_of(d), length: d.length(), radius: 0.0 }, z0: w[0].z, z1: w[1].z, kind: 1, width: 1.5, direction: 2, blinker: 0, blocks: Vec::new(), light: None, link: None })
         })
         .collect()
 }
@@ -624,5 +927,131 @@ pub(crate) mod tests {
         assert_eq!(starts_at(-5.25, 3), 1);
         let text = Junction::path_lines(&paths);
         assert_eq!(text.matches("[path]").count(), paths.len());
+    }
+    fn cross4() -> Junction {
+        let mut j = junction(&[0.0, 90.0, 180.0, 270.0]);
+        for a in &mut j.arms {
+            a.crosswalk = false;
+        }
+        j
+    }
+
+    /// The way through from arm `from` to arm `to` (counted round) and its paths.
+    fn way(plan: &Plan, paths: &[PathRec], from: usize, to: usize) -> Vec<usize> {
+        let l = plan.links.iter().position(|l| l.from.0 == from && l.to.0 == to).expect("the way");
+        (0..paths.len()).filter(|k| paths[*k].link.map(|x| x.0) == Some(l)).collect()
+    }
+
+    #[test]
+    fn the_main_road_goes_first_and_turning_across_gives_way() {
+        let mut j = cross4();
+        j.control = super::super::Control::Priority;
+        j.major = vec![j.arms[0].id, j.arms[2].id];
+        let plan = j.plan();
+        let paths = j.paths(&plan);
+        let blocks = |a: &[usize], b: &[usize]| a.iter().any(|k| paths[*k].blocks.contains(&b[0]));
+        // north–south is the main road: straight on from the south (arm 2 to 0) and from the
+        // east (arm 1 to 3) cross; the main road blocks the side road, not the other way
+        let (main, side) = (way(&plan, &paths, 2, 0), way(&plan, &paths, 1, 3));
+        assert!(blocks(&main, &side) && !blocks(&side, &main));
+        // on the main road, the left turn from the north (to the east, arm 1) gives way to
+        // straight on from the south
+        let left = way(&plan, &paths, 0, 1);
+        assert!(blocks(&main, &left) && !blocks(&left, &main));
+        // nobody first: crossing ways block each other
+        j.control = super::super::Control::Open;
+        let paths = j.paths(&plan);
+        let blocks = |a: &[usize], b: &[usize]| a.iter().any(|k| paths[*k].blocks.contains(&b[0]));
+        assert!(blocks(&main, &side) && blocks(&side, &main));
+        let text = Junction::path_lines(&paths);
+        assert!(text.contains("[blockpath]"));
+    }
+
+    #[test]
+    fn traffic_lights_run_their_stages_in_one_cycle() {
+        let mut j = cross4();
+        j.control = super::super::Control::Lights;
+        let plan = j.plan();
+        let stages = j.stages_now();
+        assert_eq!(stages.len(), 2, "opposite arms together: {stages:?}");
+        let phases = j.light_phases(&plan);
+        assert_eq!(phases.len(), 4);
+        let cycle: f64 = phases[0].iter().map(|p| p.1).sum();
+        for (i, ph) in phases.iter().enumerate() {
+            assert!((ph.iter().map(|p| p.1).sum::<f64>() - cycle).abs() < 1e-9, "light {i}: one cycle");
+            let green: f64 = ph.iter().filter(|p| p.0 == 6).map(|p| p.1).sum();
+            assert!((green - 20.0).abs() < 1e-9, "light {i}: green as long as its stage ({green})");
+            assert!(ph.iter().any(|p| p.0 == 9) && ph.iter().any(|p| p.0 == 3));
+        }
+        // the arms green together never block each other straight on; a way waits at its arm's light
+        let paths = j.paths(&plan);
+        let ns = way(&plan, &paths, 0, 2);
+        assert_eq!(paths[ns[0]].light, Some(0));
+        let ew = way(&plan, &paths, 1, 3);
+        assert!(!ns.iter().any(|k| paths[*k].blocks.contains(&ew[0])), "never green together: no blocking");
+        assert!(j.light_lines(&plan).matches("[phase]").count() >= 16);
+    }
+
+    #[test]
+    fn climbing_arms_bus_and_cycle_lanes_and_tram_tracks_still_join() {
+        let mut j = junction(&[0.0, 95.0, 180.0, 265.0]);
+        j.arms[0].grade = 0.05;
+        j.arms[2].grade = -0.03;
+        // a tram track each way down the north–south road
+        for k in [0, 2] {
+            j.arms[k].profile.lanes.push(Lane { x: -1.2, z: 0.1, width: 2.5, kind: 2, way: Way::In });
+            j.arms[k].profile.lanes.push(Lane { x: 1.2, z: 0.1, width: 2.5, kind: 2, way: Way::Out });
+        }
+        // a cycle lane and a bus lane on the east arm
+        let east = j.arms[1].id;
+        let lanes = j.arms[1].own_lanes();
+        let w = lanes[0].width;
+        lanes.push(super::super::GateLane { id: 20, x: -3.5 - w, width: 1.8, way: Way::In, kind: super::super::LaneKind::Cycle, ..Default::default() });
+        lanes[0].kind = super::super::LaneKind::Bus;
+        let _ = east;
+        let plan = j.plan();
+        assert!(plan.problems.is_empty(), "{:?}", plan.problems);
+        let paths = j.paths(&plan);
+        check_joined(&j, &plan, &paths);
+        assert!(!plan.links.iter().any(|l| plan.arms[l.from.0].gate[l.from.1].id == 20), "no car's way from the cycle lane");
+        let tris = j.triangles(&plan);
+        assert!(tris.iter().any(|t| t.stuff == super::super::mesh::Stuff::Tint(super::super::mesh::CYCLE_GREEN)));
+        assert!(tris.iter().any(|t| t.stuff == super::super::mesh::Stuff::Tint(super::super::mesh::BUS_RED)));
+        assert!(tris.iter().any(|t| t.stuff == super::super::mesh::Stuff::Rail));
+        // the trams' ways: kind 2, from a track's end to another's, pieces joined
+        let trams: Vec<&PathRec> = paths.iter().filter(|p| p.kind == 2).collect();
+        assert!(!trams.is_empty());
+        let ends: Vec<DVec3> = j.arms.iter().enumerate().flat_map(|(i, a)| a.profile.lanes.iter().filter(|l| l.kind == 2).map(move |l| (i, *l))).map(|(i, l)| j.lane_end(&plan, i, &l)).collect();
+        for p in &trams {
+            let s_ok = ends.iter().any(|e| near(*e, p.start())) || trams.iter().any(|q| near(q.end(), p.start()));
+            let e_ok = ends.iter().any(|e| near(*e, p.end())) || trams.iter().any(|q| near(q.start(), p.end()));
+            assert!(s_ok && e_ok, "a loose tram path {:?}", p.seg);
+        }
+        // the climbing arm's end is as high as its grade takes it, and the surface there with it
+        let e = j.arms[0].at(plan.arms[0].reach, 0.0);
+        assert!((j.rise(e) - 0.05 * plan.arms[0].reach).abs() < 0.01);
+        let top = tris.iter().filter(|t| t.stuff == super::super::mesh::Stuff::Asphalt).flat_map(|t| t.p).filter(|p| (p.truncate() - j.arms[0].at(plan.arms[0].reach, plan.arms[0].mouth_kerb.0)).length() < 1e-6).map(|p| p.z).next().unwrap();
+        assert!((top - j.rise(j.arms[0].at(plan.arms[0].reach, plan.arms[0].mouth_kerb.0))).abs() < 1e-9);
+    }
+
+    #[test]
+    fn kerbs_come_down_where_a_crossing_meets_the_footway() {
+        let mut j = junction(&[0.0, 90.0, 180.0, 270.0]);
+        j.arms[0].length = Some(40.0);
+        let plan = j.plan();
+        let tris = j.triangles(&plan);
+        let (c0, c1) = plan.arms[0].crosswalk.unwrap();
+        // the kerb's top along the north arm's right side, by the crossing and well before it
+        let kerb_top = |t: f64| -> f64 {
+            let p = j.arms[0].at(t, plan.arms[0].gate_kerb.1);
+            tris.iter().filter(|x| matches!(x.stuff, super::super::mesh::Stuff::Walk(_))).flat_map(|x| x.p).filter(|q| (q.truncate() - p).length() < 0.8).map(|q| q.z).fold(f64::NAN, f64::min)
+        };
+        assert!(kerb_top((c0 + c1) / 2.0) < 0.05, "lowered: {}", kerb_top((c0 + c1) / 2.0));
+        assert!(kerb_top(c1 + 4.0) > 0.12, "full height away from it: {}", kerb_top(c1 + 4.0));
+        j.dropped_kerbs = false;
+        let tris = j.triangles(&plan);
+        let p = j.arms[0].at((c0 + c1) / 2.0, plan.arms[0].gate_kerb.1);
+        let low = tris.iter().filter(|x| matches!(x.stuff, super::super::mesh::Stuff::Walk(_))).flat_map(|x| x.p).filter(|q| (q.truncate() - p).length() < 0.8).map(|q| q.z).fold(f64::NAN, f64::min);
+        assert!(low > 0.12);
     }
 }

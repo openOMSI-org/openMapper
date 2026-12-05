@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	क्लिक: चुने गए फ़�
 Click: the whole shape wears it (the main texture)	क्लिक: पूरी आकृति इसे पहनती है (मुख्य टेक्सचर)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	आकृति के टेक्सचर में कोई तस्वीर या टेक्सचर जोड़ें (वह ऑब्जेक्ट के पास कॉपी होता है); चुने गए फ़ेस उसे पाते हैं
 Take the picked texture away: what wore it wears the main texture	चुना गया टेक्सचर हटाएँ: जो उसे पहने था वह मुख्य टेक्सचर पहनेगा
+Give the junction a name first	पहले जंक्शन को एक नाम दें
+T junction on a main road	मुख्य सड़क पर T जंक्शन
+The road running through goes first; the side road gives way	सीधी जाने वाली सड़क पहले जाती है; बगल की सड़क रास्ता देती है
+Crossroads with traffic lights	ट्रैफ़िक लाइट वाला चौराहा
+Turn lanes on every arm and lights in two stages, opposite arms together	हर आर्म पर मोड़ की लेन और दो चरणों में लाइटें, आमने-सामने के आर्म साथ-साथ
+not saved	सेव नहीं हुआ
+No junction saved yet	अभी कोई जंक्शन सेव नहीं है
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	पहले सेव किया जंक्शन खोलें ताकि उसे बदल सकें (मैप पर उसकी सभी कॉपियाँ साथ बदल जाएँगी), या मैप की सड़कों से एक लें
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	जंक्शन को कंटेंट फ़ोल्डर में अपने एक ऑब्जेक्ट के रूप में सेव करें (Ctrl+S): उसकी सतहें, हर लेन और फ़ुटपाथ का पाथ, उसकी लाइटें और वे बिंदु जहाँ सड़कें उससे जुड़ती हैं। वह ऑब्जेक्ट कैटलॉग में दिखता है और किसी भी ऑब्जेक्ट की तरह जितनी बार चाहें रखा जा सकता है; दोबारा सेव करने पर सभी कॉपियाँ बदल जाती हैं
+Save it under another name: a junction of its own	दूसरे नाम से सेव करें: अलग अपना जंक्शन
+Place on the map	मैप पर रखें
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	सेव करें, फिर "ऑब्जेक्ट" टूल से कॉपियाँ रखें: हर कॉपी पास की सड़कों के सिरों से चिपकती है और उनकी ओर घूम जाती है
+Click on the map to place the junction: it clicks onto the road ends near it	जंक्शन रखने के लिए मैप पर क्लिक करें: यह पास की सड़कों के सिरों से चिपक जाएगा
+Build into the roads	सड़कों में जोड़ें
+One junction made for one place: the roads there are cut back or carried on to it	एक जगह के लिए बना जंक्शन: वहाँ की सड़कें उस तक छोटी या लंबी कर दी जाती हैं
+Instead of a saved object: build this junction into the roads at one place on the map	सेव किए ऑब्जेक्ट की जगह: इस जंक्शन को मैप पर एक जगह सड़कों में जोड़ें
+Junction saved	जंक्शन सेव हुआ
+Save the junction	जंक्शन सेव करें
+Its name (the object's file is named after it):	उसका नाम (ऑब्जेक्ट की फ़ाइल इसी नाम से बनती है):
+Letters, digits, spaces; it shows in the objects' catalogue	अक्षर, अंक, स्पेस; कैटलॉग में वह इसी नाम से दिखेगा
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	इस नाम का जंक्शन पहले से सेव है: सेव करने पर वह और मैप पर उसकी सभी कॉपियाँ बदल जाएँगी
+Save it under this name	इस नाम से सेव करें
+Do not save	सेव न करें
+Could not read the junction	जंक्शन पढ़ा नहीं जा सका
+Change this junction (every copy)…	इस जंक्शन को बदलें (सभी कॉपियाँ)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	सेव किए जंक्शन को जंक्शन संपादक में खोलता है: दोबारा सेव करने पर मैप पर उसकी सभी कॉपियाँ बदल जाती हैं
+name it to save it	सेव करने के लिए नाम दें
+The name it is saved under and shows by in the objects' catalogue	वह नाम जिससे यह सेव होता है और कैटलॉग में दिखता है
+Surfaces and kerbs	सतहें और कर्ब
+Roadway	सड़क का तल
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	सड़क के तल की तस्वीर: कोई भी टेक्सचर फ़ाइल (सेव करते समय जंक्शन के पास कॉपी होती है); खाली: संपादक का जंक्शन डामर
+Kerbs lowered at crossings	क्रॉसिंग पर कर्ब नीचे
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	जहाँ ज़ेब्रा क्रॉसिंग फ़ुटपाथ से मिलती है, वहाँ कर्ब सड़क के लगभग बराबर नीचे आ जाता है, दोनों ओर ढलान के साथ, प्रैम और व्हीलचेयर के लिए
+Trams turn too	ट्रामें भी मुड़ती हैं
+Tram tracks run from every arm with track into every other; off: only straight on	ट्राम ट्रैक हर पटरी वाले आर्म से बाकी सभी पटरी वाले आर्म तक जाते हैं; बंद: सिर्फ़ सीधे
+as given	डिफ़ॉल्ट
+Back to the picture given	डिफ़ॉल्ट तस्वीर पर लौटें
+Who goes first	पहले कौन जाए
+Nobody	कोई नहीं
+No signs or lights: ways that cross block each other, who comes first goes first	कोई संकेत या लाइट नहीं: जो रास्ते कटते हैं वे एक-दूसरे को रोकते हैं, जो पहले आता है वह पहले जाता है
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	नीचे चिह्नित आर्म मुख्य सड़क हैं: उनका ट्रैफ़िक पहले जाता है, बाकी रास्ता देते हैं; सामने से कटकर मुड़ने वाले सीधे जाने वालों को रास्ता देते हैं
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	हर आर्म की आने वाली लेन के लिए अपनी लाइट, नीचे के चरणों में हरी; सामने से कटकर मुड़ने वाले सीधे जाने वालों को रास्ता देते हैं। जंक्शन के पास रखे सिग्नल हेड अपना सिग्नल इसी से लेते हैं
+Main road:	मुख्य:
+This arm is part of the main road	यह आर्म मुख्य सड़क का हिस्सा है
+Tick the arms of the main road	मुख्य सड़क के आर्म चिह्नित करें
+Stage	चरण
+This arm's lanes in have green in this stage	इस आर्म की आने वाली लेन को इस चरण में हरी लाइट मिलती है
+How long its green lasts	इसकी हरी लाइट कितनी देर रहती है
+Remove this stage	यह चरण हटाएँ
+Another stage at the end of the cycle	चक्र के अंत में एक और चरण
+Opposite arms together	आमने-सामने के आर्म साथ
+Back to the program given: arms facing each other green together, every other arm alone	डिफ़ॉल्ट प्रोग्राम पर लौटें: आमने-सामने के आर्म साथ हरे, बाकी हर आर्म अकेला
+How long the yellow shows after green	हरे के बाद पीली लाइट कितनी देर जलती है
+Red all round	सबके लिए लाल
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	चरणों के बीच सबके लिए लाल, ताकि जंक्शन खाली हो जाए (आख़िरी सेकंड: लाल के साथ पीली, अगले के लिए)
+An arm has green in no stage: its traffic never goes	किसी आर्म को किसी भी चरण में हरी लाइट नहीं मिली: उसका ट्रैफ़िक कभी नहीं चलेगा
+Climbs	चढ़ाई
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	आर्म केंद्र से बाहर की ओर कितना चढ़ता है (− उतरता है): अलग-अलग ऊँचाई के आर्म। जहाँ सड़क जुड़ती है, उसका सिरा उतना ऊँचा होता है
+A lane for all traffic	सभी ट्रैफ़िक के लिए लेन
+Buses	बसें
+A bus lane: its surface red by the stop line	बस लेन: स्टॉप लाइन के पास उसकी सतह लाल
+Bicycles	साइकिलें
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	साइकिल लेन: उसकी सतह हरी; उसके साथ कारों का कोई पाथ नहीं चलता (OMSI में साइकिल सवार नहीं हैं)
+How high the kerb round this corner stands over the road; 0: level	इस कोने का कर्ब सड़क से कितना ऊँचा है; 0: बराबर
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	सड़क पर बिछी दूसरी सतह का टुकड़ा: कोबलस्टोन, रंगीन खाना, ट्राम की पटरी का बेड
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	उसकी ऊपरी सतह की तस्वीर: कोई भी टेक्सचर फ़ाइल (सेव करते समय जंक्शन के पास कॉपी होती है); खाली: फ़ुटपाथ जैसा
+main road	मुख्य
+give way	रास्ता दें
+never green	कभी हरा नहीं
+green in stage	हरा, चरण

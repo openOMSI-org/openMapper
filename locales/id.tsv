@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	Klik: berikan ke permukaan terpilih
 Click: the whole shape wears it (the main texture)	Klik: seluruh bentuk memakainya (tekstur utama)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Tambahkan gambar atau tekstur ke tekstur bentuk (disalin ke samping objek); permukaan terpilih mendapatkannya
 Take the picked texture away: what wore it wears the main texture	Hapus tekstur terpilih: yang memakainya akan memakai tekstur utama
+Give the junction a name first	Beri nama persimpangan dulu
+T junction on a main road	Pertigaan di jalan utama
+The road running through goes first; the side road gives way	Jalan yang lurus lewat dulu; jalan samping memberi jalan
+Crossroads with traffic lights	Perempatan dengan lampu lalu lintas
+Turn lanes on every arm and lights in two stages, opposite arms together	Lajur belok di setiap lengan dan lampu dua fase, lengan berhadapan bersamaan
+not saved	belum disimpan
+No junction saved yet	Belum ada persimpangan tersimpan
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Buka persimpangan yang disimpan sebelumnya untuk mengubahnya (semua salinan di peta ikut berubah), atau ambil dari jalan di peta
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Simpan persimpangan sebagai satu objek tersendiri di folder konten (Ctrl+S): permukaan, jalur setiap lajur dan trotoar, lampunya, dan titik tempat jalan terhubung. Ia muncul di katalog objek dan diletakkan seperti objek lain, sebanyak yang Anda mau; disimpan lagi, semua salinan ikut berubah
+Save it under another name: a junction of its own	Simpan dengan nama lain: persimpangan tersendiri
+Place on the map	Letakkan di peta
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Simpan, lalu letakkan salinan dengan alat Objek: masing-masing menempel ke ujung jalan di dekatnya dan berputar menyesuaikan
+Click on the map to place the junction: it clicks onto the road ends near it	Klik peta untuk meletakkan persimpangan: ia menempel ke ujung jalan di dekatnya
+Build into the roads	Tanam ke jalan
+One junction made for one place: the roads there are cut back or carried on to it	Satu persimpangan dibuat untuk satu tempat: jalan di sana dipotong atau diperpanjang sampai ke sana
+Instead of a saved object: build this junction into the roads at one place on the map	Sebagai ganti objek tersimpan: tanam persimpangan ini ke jalan di satu tempat di peta
+Junction saved	Persimpangan disimpan
+Save the junction	Simpan persimpangan
+Its name (the object's file is named after it):	Namanya (file objek dinamai sesuai nama ini):
+Letters, digits, spaces; it shows in the objects' catalogue	Huruf, angka, spasi; muncul di katalog objek
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Persimpangan dengan nama ini sudah tersimpan: menyimpan akan menggantinya beserta semua salinannya di peta
+Save it under this name	Simpan dengan nama ini
+Do not save	Jangan simpan
+Could not read the junction	Tidak dapat membaca persimpangan
+Change this junction (every copy)…	Ubah persimpangan ini (semua salinan)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Membuka persimpangan tersimpan di editor persimpangan: disimpan lagi, semua salinannya di peta ikut berubah
+name it to save it	beri nama untuk menyimpan
+The name it is saved under and shows by in the objects' catalogue	Nama penyimpanannya dan tampil di katalog objek
+Surfaces and kerbs	Permukaan dan tepi jalan
+Roadway	Badan jalan
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Gambar badan jalan: file tekstur apa pun (disalin di samping persimpangan saat disimpan); kosong: aspal persimpangan editor
+Kerbs lowered at crossings	Tepi jalan diturunkan di penyeberangan
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Di tempat penyeberangan zebra bertemu trotoar, tepi jalan turun hampir rata dengan jalan, dengan tanjakan di kedua sisi, untuk kereta bayi dan kursi roda
+Trams turn too	Trem juga berbelok
+Tram tracks run from every arm with track into every other; off: only straight on	Rel trem berjalan dari setiap lengan yang berrel ke setiap lengan berrel lainnya; mati: hanya lurus
+as given	bawaan
+Back to the picture given	Kembali ke gambar bawaan
+Who goes first	Siapa jalan dulu
+Nobody	Tidak ada
+No signs or lights: ways that cross block each other, who comes first goes first	Tanpa rambu atau lampu: jalur yang berpotongan saling menghalangi, siapa datang dulu jalan dulu
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Lengan yang dicentang di bawah adalah jalan utama: lalu lintasnya jalan dulu, yang lain memberi jalan; yang berbelok memotong memberi jalan kepada yang lurus
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Satu lampu untuk lajur masuk tiap lengan, hijau pada fase di bawah; yang berbelok memotong memberi jalan kepada yang lurus. Kepala lampu sinyal yang diletakkan dekat persimpangan mengambil sinyal dari lampu ini
+Main road:	Jalan utama:
+This arm is part of the main road	Lengan ini bagian dari jalan utama
+Tick the arms of the main road	Centang lengan jalan utama
+Stage	Fase
+This arm's lanes in have green in this stage	Lajur masuk lengan ini hijau pada fase ini
+How long its green lasts	Berapa lama hijaunya
+Remove this stage	Hapus fase ini
+Another stage at the end of the cycle	Fase lain di akhir siklus
+Opposite arms together	Lengan berhadapan bersamaan
+Back to the program given: arms facing each other green together, every other arm alone	Kembali ke program bawaan: lengan yang saling berhadapan hijau bersamaan, lengan lain sendiri-sendiri
+How long the yellow shows after green	Berapa lama kuning menyala setelah hijau
+Red all round	Merah semua
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Antar fase, merah untuk semua agar persimpangan kosong (detik terakhir: merah dan kuning untuk fase berikutnya)
+An arm has green in no stage: its traffic never goes	Ada lengan yang tidak hijau di fase mana pun: lalu lintasnya tidak pernah jalan
+Climbs	Tanjakan
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Seberapa menanjak lengan ke arah luar dari pusat (− menurun): lengan berbeda ketinggian. Ujungnya, tempat jalan terhubung, setinggi itu
+A lane for all traffic	Lajur untuk semua kendaraan
+Buses	Bus
+A bus lane: its surface red by the stop line	Lajur bus: permukaannya merah di garis henti
+Bicycles	Sepeda
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Lajur sepeda: permukaannya hijau; tidak ada jalur mobil sepanjang lajur ini (OMSI tidak punya pesepeda)
+How high the kerb round this corner stands over the road; 0: level	Setinggi apa tepi jalan di sudut ini di atas jalan; 0: rata
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Petak permukaan lain di atas jalan: batu bulat, kotak berwarna, dasar rel trem
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Gambar permukaan atasnya: file tekstur apa pun (disalin di samping persimpangan saat disimpan); kosong: seperti trotoar
+main road	jalan utama
+give way	beri jalan
+never green	tak pernah hijau
+green in stage	hijau di fase

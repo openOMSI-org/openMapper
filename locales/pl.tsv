@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	Klik: nadaj ją zaznaczonym ścianom
 Click: the whole shape wears it (the main texture)	Klik: cały kształt ją nosi (główna tekstura)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Dodaj obrazek lub teksturę do tekstur kształtu (zostanie skopiowana obok obiektu); dostaną ją zaznaczone ściany
 Take the picked texture away: what wore it wears the main texture	Usuń zaznaczoną teksturę: to, co ją nosiło, dostanie główną
+Give the junction a name first	Najpierw nadaj skrzyżowaniu nazwę
+T junction on a main road	Skrzyżowanie w kształcie litery T na drodze głównej
+The road running through goes first; the side road gives way	Droga przelotowa jedzie pierwsza; boczna ustępuje pierwszeństwa
+Crossroads with traffic lights	Skrzyżowanie z sygnalizacją świetlną
+Turn lanes on every arm and lights in two stages, opposite arms together	Pasy do skrętu na każdym ramieniu i światła w dwóch fazach, ramiona przeciwległe razem
+not saved	nie zapisano
+No junction saved yet	Brak zapisanych skrzyżowań
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Otwórz zapisane wcześniej skrzyżowanie, aby je zmienić (wszystkie kopie na mapach zmienią się razem z nim), albo weź je z dróg na mapie
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Zapisz skrzyżowanie jako jeden obiekt w folderze zawartości (Ctrl+S): jego powierzchnie, ścieżki wszystkich pasów i chodników, światła oraz punkty, w których dołączają drogi. Pojawi się w katalogu obiektów i stawia się je jak każdy obiekt, dowolną liczbę razy; po ponownym zapisaniu zmieniają się wszystkie kopie
+Save it under another name: a junction of its own	Zapisz pod inną nazwą: osobne skrzyżowanie
+Place on the map	Postaw na mapie
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Zapisz, a potem stawiaj kopie narzędziem Obiekty: każda zatrzaskuje się na końcach dróg w pobliżu, obrócona do nich
+Click on the map to place the junction: it clicks onto the road ends near it	Kliknij na mapie, aby postawić skrzyżowanie: zatrzaśnie się na końcach dróg w pobliżu
+Build into the roads	Wbuduj w drogi
+One junction made for one place: the roads there are cut back or carried on to it	Skrzyżowanie zrobione dla jednego miejsca: drogi tam są skracane lub przedłużane do niego
+Instead of a saved object: build this junction into the roads at one place on the map	Zamiast zapisanego obiektu: wbuduj skrzyżowanie w drogi w jednym miejscu mapy
+Junction saved	Skrzyżowanie zapisane
+Save the junction	Zapisz skrzyżowanie
+Its name (the object's file is named after it):	Jego nazwa (od niej nazwany jest plik obiektu):
+Letters, digits, spaces; it shows in the objects' catalogue	Litery, cyfry, spacje; tak będzie się nazywać w katalogu obiektów
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Skrzyżowanie o tej nazwie jest już zapisane: zapis zastąpi je i wszystkie jego kopie na mapach
+Save it under this name	Zapisz pod tą nazwą
+Do not save	Nie zapisuj
+Could not read the junction	Nie udało się odczytać skrzyżowania
+Change this junction (every copy)…	Zmień to skrzyżowanie (wszystkie kopie)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Otwiera zapisane skrzyżowanie w edytorze skrzyżowań: po ponownym zapisie zmienią się wszystkie jego kopie na mapach
+name it to save it	nadaj nazwę, aby zapisać
+The name it is saved under and shows by in the objects' catalogue	Nazwa, pod którą jest zapisane i widoczne w katalogu obiektów
+Surfaces and kerbs	Nawierzchnie i krawężniki
+Roadway	Jezdnia
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Obraz jezdni: dowolny plik tekstury (kopiowany obok skrzyżowania przy zapisie); brak: asfalt skrzyżowań edytora
+Kerbs lowered at crossings	Krawężniki obniżone przy przejściach
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Tam, gdzie przejście dla pieszych dochodzi do chodnika, krawężnik obniża się prawie do jezdni, z pochylnią po obu stronach, dla wózków dziecięcych i inwalidzkich
+Trams turn too	Tramwaje też skręcają
+Tram tracks run from every arm with track into every other; off: only straight on	Tory tramwajowe biegną z każdego ramienia z torami na wszystkie pozostałe; wył.: tylko prosto
+as given	domyślna
+Back to the picture given	Wróć do domyślnego obrazu
+Who goes first	Kto jedzie pierwszy
+Nobody	Nikt
+No signs or lights: ways that cross block each other, who comes first goes first	Bez znaków i świateł: przecinające się drogi blokują się nawzajem, kto pierwszy, ten jedzie
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Zaznaczone poniżej ramiona to droga główna: jej ruch jedzie pierwszy, pozostałe ustępują; skręcający przez przeciwny ruch ustępuje jadącym prosto
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Osobne światło dla pasów wjazdowych każdego ramienia, zielone w fazach poniżej; skręcający przez przeciwny ruch ustępuje jadącym prosto. Sygnalizatory ustawione blisko skrzyżowania biorą z niego światło
+Main road:	Droga główna:
+This arm is part of the main road	To ramię jest częścią drogi głównej
+Tick the arms of the main road	Zaznacz ramiona drogi głównej
+Stage	Faza
+This arm's lanes in have green in this stage	Pasy wjazdowe tego ramienia mają w tej fazie zielone
+How long its green lasts	Jak długo trwa jego zielone
+Remove this stage	Usuń tę fazę
+Another stage at the end of the cycle	Jeszcze jedna faza na końcu cyklu
+Opposite arms together	Ramiona przeciwległe razem
+Back to the program given: arms facing each other green together, every other arm alone	Wróć do programu domyślnego: ramiona naprzeciw siebie mają zielone razem, każde inne osobno
+How long the yellow shows after green	Jak długo świeci żółte po zielonym
+Red all round	Czerwone dla wszystkich
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Między fazami czerwone dla wszystkich, aby skrzyżowanie się opróżniło (ostatnia sekunda: czerwone z żółtym dla następnych)
+An arm has green in no stage: its traffic never goes	Ramię nie ma zielonego w żadnej fazie: jego ruch nigdy nie ruszy
+Climbs	Wznosi się
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	O ile ramię wznosi się od środka na zewnątrz (− opada): ramiona na różnych wysokościach. Jego koniec, gdzie dołącza droga, jest o tyle wyżej
+A lane for all traffic	Pas dla całego ruchu
+Buses	Autobusy
+A bus lane: its surface red by the stop line	Pas autobusowy: nawierzchnia czerwona przy linii zatrzymania
+Bicycles	Rowery
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Pas rowerowy: nawierzchnia zielona; żadna trasa samochodów po nim nie biegnie (w OMSI nie ma rowerzystów)
+How high the kerb round this corner stands over the road; 0: level	Jak wysoko krawężnik wokół tego narożnika stoi nad jezdnią; 0: równo
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Płat innej nawierzchni położony na drodze: kostka brukowa, kolorowe pole, torowisko tramwajowe
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Obraz jego wierzchu: dowolny plik tekstury (kopiowany obok skrzyżowania przy zapisie); brak: jak chodników
+main road	główna
+give way	ustępuje
+never green	nigdy zielone
+green in stage	zielone w fazie

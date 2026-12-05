@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	클릭: 선택한 면에 적용
 Click: the whole shape wears it (the main texture)	클릭: 셰이프 전체에 사용(기본 텍스처)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	그림이나 텍스처를 셰이프의 텍스처에 추가(오브젝트 옆에 복사됨). 선택한 면이 그것을 받습니다
 Take the picked texture away: what wore it wears the main texture	선택한 텍스처 제거: 그것을 쓰던 곳은 기본 텍스처를 씁니다
+Give the junction a name first	먼저 교차로에 이름을 지정하세요
+T junction on a main road	간선도로의 T자 교차로
+The road running through goes first; the side road gives way	직진하는 도로가 먼저 가고, 샛길은 양보합니다
+Crossroads with traffic lights	신호등이 있는 사거리
+Turn lanes on every arm and lights in two stages, opposite arms together	모든 접속부에 회전 차선, 신호등은 2단계로 마주 보는 접속부가 함께
+not saved	저장 안 됨
+No junction saved yet	저장된 교차로가 아직 없습니다
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	이전에 저장한 교차로를 열어 변경하거나(지도의 모든 사본이 함께 바뀝니다), 지도의 도로에서 가져오기
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	교차로를 하나의 오브젝트로 콘텐츠 폴더에 저장 (Ctrl+S): 표면, 모든 차선과 보도의 경로, 신호등, 도로가 접속하는 지점. 오브젝트 카탈로그에 표시되며 다른 오브젝트처럼 원하는 만큼 배치할 수 있습니다. 다시 저장하면 모든 사본이 바뀝니다
+Save it under another name: a junction of its own	다른 이름으로 저장: 별도의 교차로
+Place on the map	지도에 배치
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	저장한 뒤 '오브젝트' 도구로 사본을 배치: 각각 가까운 도로 끝에 방향을 맞춰 붙습니다
+Click on the map to place the junction: it clicks onto the road ends near it	지도를 클릭해 교차로를 배치: 가까운 도로 끝에 붙습니다
+Build into the roads	도로에 포함
+One junction made for one place: the roads there are cut back or carried on to it	한 곳 전용 교차로: 그곳의 도로가 잘리거나 교차로까지 연장됩니다
+Instead of a saved object: build this junction into the roads at one place on the map	저장된 오브젝트 대신: 지도의 한 곳에서 교차로를 도로에 포함
+Junction saved	교차로를 저장했습니다
+Save the junction	교차로 저장
+Its name (the object's file is named after it):	이름 (오브젝트 파일 이름이 됩니다):
+Letters, digits, spaces; it shows in the objects' catalogue	문자, 숫자, 공백. 오브젝트 카탈로그에 이 이름으로 표시됩니다
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	이 이름의 교차로가 이미 저장되어 있습니다: 저장하면 그 교차로와 지도의 모든 사본이 교체됩니다
+Save it under this name	이 이름으로 저장
+Do not save	저장 안 함
+Could not read the junction	교차로를 읽을 수 없습니다
+Change this junction (every copy)…	이 교차로 변경 (모든 사본)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	저장된 교차로를 교차로 편집기에서 엽니다: 다시 저장하면 지도의 모든 사본이 바뀝니다
+name it to save it	저장하려면 이름을 지정하세요
+The name it is saved under and shows by in the objects' catalogue	저장되는 이름이며 오브젝트 카탈로그에 표시됩니다
+Surfaces and kerbs	표면과 연석
+Roadway	차도
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	차도 텍스처: 임의의 파일 (저장 시 교차로 옆에 복사됩니다). 없음: 편집기의 교차로 아스팔트
+Kerbs lowered at crossings	횡단보도의 연석 낮춤
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	횡단보도가 보도와 만나는 곳에서는 연석이 도로 높이 가까이 내려가고 양쪽에 경사로가 생깁니다 (유모차와 휠체어용)
+Trams turn too	트램도 회전
+Tram tracks run from every arm with track into every other; off: only straight on	선로가 있는 각 접속부에서 다른 모든 접속부로 선로가 이어집니다. 끔: 직진만
+as given	기본값
+Back to the picture given	기본 텍스처로 되돌리기
+Who goes first	누가 먼저 가나
+Nobody	없음
+No signs or lights: ways that cross block each other, who comes first goes first	표지도 신호등도 없음: 교차하는 경로는 서로 막고, 먼저 온 쪽이 먼저 갑니다
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	아래에서 체크한 접속부가 주도로: 그 교통이 먼저 가고 나머지는 양보합니다. 맞은편을 가로질러 회전하는 차는 직진 차에 양보합니다
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	각 접속부의 진입 차선마다 신호등, 아래 단계에서 녹색. 맞은편을 가로질러 회전하는 차는 직진 차에 양보합니다. 근처에 놓은 신호등 헤드는 여기서 신호를 받습니다
+Main road:	주도로:
+This arm is part of the main road	이 접속부는 주도로의 일부
+Tick the arms of the main road	주도로의 접속부를 체크하세요
+Stage	단계
+This arm's lanes in have green in this stage	이 접속부의 진입 차선은 이 단계에서 녹색
+How long its green lasts	녹색이 지속되는 시간
+Remove this stage	이 단계 제거
+Another stage at the end of the cycle	주기 끝에 단계 추가
+Opposite arms together	맞은편 함께
+Back to the program given: arms facing each other green together, every other arm alone	기본 프로그램으로 되돌리기: 마주 보는 접속부는 함께 녹색, 나머지는 하나씩
+How long the yellow shows after green	녹색 뒤 황색이 켜지는 시간
+Red all round	전방향 적색
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	단계 사이에 모두 적색으로 두어 교차로를 비웁니다 (마지막 1초: 다음 방향의 적색과 황색)
+An arm has green in no stage: its traffic never goes	어떤 단계에서도 녹색이 없는 접속부가 있습니다: 그 교통은 가지 못합니다
+Climbs	경사
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	접속부가 중심에서 바깥으로 올라가는 정도 (−는 내려감): 높이가 다른 접속부. 도로가 접속하는 끝이 그만큼 높아집니다
+A lane for all traffic	모든 교통용 차선
+Buses	버스
+A bus lane: its surface red by the stop line	버스 차선: 정지선 근처를 빨갛게 칠함
+Bicycles	자전거
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	자전거 차선: 초록색으로 칠함. 차량 경로는 지나지 않음 (OMSI에는 자전거 타는 사람이 없습니다)
+How high the kerb round this corner stands over the road; 0: level	이 모서리 둘레의 연석이 도로 위로 솟은 높이. 0: 같은 높이
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	도로 위에 까는 다른 표면 조각: 돌바닥, 색 구역, 트램 궤도 바닥
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	윗면 텍스처: 임의의 파일 (저장 시 교차로 옆에 복사됩니다). 없음: 보도와 같음
+main road	주도로
+give way	양보
+never green	녹색 없음
+green in stage	녹색 단계

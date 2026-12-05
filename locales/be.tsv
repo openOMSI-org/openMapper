@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	Клік: даць яе выбраным гр
 Click: the whole shape wears it (the main texture)	Клік: уся форма носіць яе (асноўная тэкстура)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Дадаць карцінку або тэкстуру да тэкстур формы (яна капіюецца да аб'екта); выбраныя грані атрымаюць яе
 Take the picked texture away: what wore it wears the main texture	Прыбраць выбраную тэкстуру: тое, што яе насіла, атрымае асноўную
+Give the junction a name first	Спачатку дайце скрыжаванню назву
+T junction on a main road	Т-вобразнае скрыжаванне на галоўнай дарозе
+The road running through goes first; the side road gives way	Скразная дарога едзе першай; другарадная саступае
+Crossroads with traffic lights	Скрыжаванне са святлафорамі
+Turn lanes on every arm and lights in two stages, opposite arms together	Паласы павароту на кожным уездзе і святлафоры ў дзве фазы, сустрэчныя разам
+not saved	не захавана
+No junction saved yet	Пакуль няма захаваных скрыжаванняў
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Адкрыць захаванае раней скрыжаванне, каб змяніць яго (усе копіі на картах зменяцца разам з ім), або ўзяць з дарог карты
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Захаваць скрыжаванне адным аб'ектам у тэчцы кантэнту (Ctrl+S): паверхні, шляхі ўсіх палос і тратуараў, святлафоры і пункты, дзе да яго далучаюцца дарогі. Яно з'явіцца ў каталогу аб'ектаў і ставіцца як любы аб'ект, колькі заўгодна разоў; пры паўторным захаванні мяняюцца ўсе копіі
+Save it under another name: a junction of its own	Захаваць пад іншай назвай: асобнае скрыжаванне
+Place on the map	Паставіць на карту
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Захаваць і ставіць копіі інструментам «Аб'екты»: кожная прыскокваецца да канцоў дарог побач, павярнуўшыся да іх
+Click on the map to place the junction: it clicks onto the road ends near it	Пстрыкніце на карце, каб паставіць скрыжаванне: яно прыскочыць да канцоў дарог побач
+Build into the roads	Убудаваць у дарогі
+One junction made for one place: the roads there are cut back or carried on to it	Скрыжаванне для аднаго месца: дарогі там абразаюцца або падаўжаюцца да яго
+Instead of a saved object: build this junction into the roads at one place on the map	Замест захаванага аб'екта: убудаваць скрыжаванне ў дарогі ў адным месцы карты
+Junction saved	Скрыжаванне захавана
+Save the junction	Захаваць скрыжаванне
+Its name (the object's file is named after it):	Яго назва (па ёй названы файл аб'екта):
+Letters, digits, spaces; it shows in the objects' catalogue	Літары, лічбы, прабелы; так яно будзе называцца ў каталогу аб'ектаў
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Скрыжаванне з такой назвай ужо захавана: захаванне заменіць яго і ўсе яго копіі на картах
+Save it under this name	Захаваць пад гэтай назвай
+Do not save	Не захоўваць
+Could not read the junction	Не ўдалося прачытаць скрыжаванне
+Change this junction (every copy)…	Змяніць гэта скрыжаванне (усе копіі)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Адкрывае захаванае скрыжаванне ў рэдактары скрыжаванняў: пасля захавання зменяцца ўсе яго копіі на картах
+name it to save it	назавіце, каб захаваць
+The name it is saved under and shows by in the objects' catalogue	Назва, пад якой яно захоўваецца і бачна ў каталогу аб'ектаў
+Surfaces and kerbs	Пакрыцці і бардзюры
+Roadway	Праезная частка
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Тэкстура праезнай часткі: любы файл (капіюецца да скрыжавання пры захаванні); без яе: асфальт скрыжаванняў рэдактара
+Kerbs lowered at crossings	Бардзюры панізяны ля пераходаў
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Дзе пераход падыходзіць да тратуара, бардзюр апускаецца амаль да дарогі, з пандусам па баках, для калясак
+Trams turn too	Трамваі таксама паварочваюць
+Tram tracks run from every arm with track into every other; off: only straight on	Трамвайныя шляхі ідуць ад кожнага ўезда са шляхамі на ўсе астатнія; выкл.: толькі прама
+as given	па змаўчанні
+Back to the picture given	Вярнуць тэкстуру па змаўчанні
+Who goes first	Хто едзе першым
+Nobody	Ніхто
+No signs or lights: ways that cross block each other, who comes first goes first	Без знакаў і святлафораў: шляхі, што перасякаюцца, блакуюць адзін аднаго, хто першы, той і едзе
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Адзначаныя ніжэй уезды: галоўная дарога, яе рух едзе першым, астатнія саступаюць; тыя, хто паварочвае праз сустрэчны рух, саступаюць тым, хто едзе прама
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Свой святлафор для ўязных палос кожнага ўезда, зялёны ў фазах ніжэй; тыя, хто паварочвае праз сустрэчны рух, саступаюць тым, хто едзе прама. Святлафоры, пастаўленыя побач са скрыжаваннем, бяруць сігнал ад яго
+Main road:	Галоўная:
+This arm is part of the main road	Гэты ўезд: частка галоўнай дарогі
+Tick the arms of the main road	Адзначце ўезды галоўнай дарогі
+Stage	Фаза
+This arm's lanes in have green in this stage	Уязныя паласы гэтага ўезда ў гэтай фазе ідуць на зялёны
+How long its green lasts	Колькі доўжыцца яго зялёны
+Remove this stage	Прыбраць гэтую фазу
+Another stage at the end of the cycle	Яшчэ адна фаза ў канцы цыкла
+Opposite arms together	Сустрэчныя разам
+Back to the program given: arms facing each other green together, every other arm alone	Вярнуць праграму па змаўчанні: сустрэчныя ўезды на зялёны разам, астатнія па адным
+How long the yellow shows after green	Колькі гарыць жоўты пасля зялёнага
+Red all round	Чырвоны для ўсіх
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Паміж фазамі чырвоны для ўсіх, каб скрыжаванне вызвалілася (апошняя секунда: чырвоны з жоўтым для наступных)
+An arm has green in no stage: its traffic never goes	Ва ўезда няма зялёнага ні ў адной фазе: яго рух ніколі не паедзе
+Climbs	Пад'ём
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Наколькі ўезд падымаецца ад цэнтра вонкі (− апускаецца): уезды на розных вышынях. Яго канец, дзе далучаецца дарога, на столькі вышэй
+A lane for all traffic	Паласа для ўсяго руху
+Buses	Аўтобусы
+A bus lane: its surface red by the stop line	Аўтобусная паласа: ля стоп-лініі пафарбавана ў чырвоны
+Bicycles	Веласіпеды
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Веласіпедная паласа: пафарбавана ў зялёны; шляхі машын па ёй не ідуць (у OMSI няма веласіпедыстаў)
+How high the kerb round this corner stands over the road; 0: level	Вышыня бардзюра на гэтым куце над дарогай; 0: нарыўні
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Участак іншага пакрыцця на дарозе: брукаванка, каляровая зона, трамвайнае палатно
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Тэкстура яго паверхні: любы файл (капіюецца да скрыжавання пры захаванні); без яе: як у тратуараў
+main road	галоўная
+give way	саступае
+never green	няма зялёнага
+green in stage	зялёны ў фазе

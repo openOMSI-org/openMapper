@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	Clic: dalla alle facce scelte
 Click: the whole shape wears it (the main texture)	Clic: l'intera forma la indossa (la texture principale)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Aggiungi un'immagine o una texture alle texture della forma (viene copiata accanto all'oggetto); le facce scelte la ricevono
 Take the picked texture away: what wore it wears the main texture	Elimina la texture scelta: ciò che la indossava indossa la texture principale
+Give the junction a name first	Dai prima un nome all'incrocio
+T junction on a main road	Incrocio a T su una strada principale
+The road running through goes first; the side road gives way	La strada che prosegue passa per prima; la laterale dà la precedenza
+Crossroads with traffic lights	Incrocio con semafori
+Turn lanes on every arm and lights in two stages, opposite arms together	Corsie di svolta su ogni accesso e semafori in due fasi, accessi opposti insieme
+not saved	non salvato
+No junction saved yet	Ancora nessun incrocio salvato
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Apri un incrocio salvato in precedenza, per modificarlo (tutte le copie sulle mappe cambiano con lui), o prendine uno dalle strade della mappa
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Salva l'incrocio come un oggetto a sé nella cartella dei contenuti (Ctrl+S): le sue superfici, il percorso di ogni corsia e di ogni marciapiede, i suoi semafori e i punti in cui vi si collegano le strade. Compare nel catalogo degli oggetti e si posiziona come qualsiasi oggetto, quante volte vuoi; salvato di nuovo, tutte le copie cambiano
+Save it under another name: a junction of its own	Salva con un altro nome: un incrocio a sé
+Place on the map	Posiziona sulla mappa
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Salvalo, poi posiziona copie con lo strumento Oggetti: ognuna si aggancia alle estremità di strada vicine, girata verso di esse
+Click on the map to place the junction: it clicks onto the road ends near it	Clicca sulla mappa per posizionare l'incrocio: si aggancia alle estremità di strada vicine
+Build into the roads	Integra nelle strade
+One junction made for one place: the roads there are cut back or carried on to it	Un incrocio fatto per un solo luogo: le strade lì vengono accorciate o prolungate fino a esso
+Instead of a saved object: build this junction into the roads at one place on the map	Invece di un oggetto salvato: integra questo incrocio nelle strade in un punto della mappa
+Junction saved	Incrocio salvato
+Save the junction	Salva l'incrocio
+Its name (the object's file is named after it):	Il suo nome (il file dell'oggetto prende questo nome):
+Letters, digits, spaces; it shows in the objects' catalogue	Lettere, cifre, spazi; è il nome che avrà nel catalogo degli oggetti
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Esiste già un incrocio salvato con questo nome: salvando lo sostituisci, con tutte le sue copie sulle mappe
+Save it under this name	Salva con questo nome
+Do not save	Non salvare
+Could not read the junction	Impossibile leggere l'incrocio
+Change this junction (every copy)…	Modifica questo incrocio (tutte le copie)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Apre l'incrocio salvato nell'editor di incroci: salvato di nuovo, tutte le sue copie sulle mappe cambiano
+name it to save it	dagli un nome per salvarlo
+The name it is saved under and shows by in the objects' catalogue	Il nome con cui viene salvato e compare nel catalogo degli oggetti
+Surfaces and kerbs	Superfici e cordoli
+Roadway	Carreggiata
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Texture della carreggiata: qualsiasi file di texture (copiato accanto all'incrocio al salvataggio); nessuna: l'asfalto degli incroci dell'editor
+Kerbs lowered at crossings	Cordoli abbassati agli attraversamenti
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Dove un attraversamento pedonale incontra il marciapiede, il cordolo scende quasi al livello della strada, con una rampa per lato, per passeggini e sedie a rotelle
+Trams turn too	Anche i tram svoltano
+Tram tracks run from every arm with track into every other; off: only straight on	I binari vanno da ogni accesso con binari a tutti gli altri; disattivato: solo dritto
+as given	predefinita
+Back to the picture given	Torna alla texture predefinita
+Who goes first	Chi passa per primo
+Nobody	Nessuno
+No signs or lights: ways that cross block each other, who comes first goes first	Niente segnali né semafori: i percorsi che si incrociano si bloccano a vicenda, chi arriva prima passa prima
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Gli accessi spuntati qui sotto sono la strada principale: il loro traffico passa per primo, gli altri danno la precedenza; chi svolta attraversando dà la precedenza a chi va dritto
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Un semaforo per le corsie in entrata di ogni accesso, verde nelle fasi qui sotto; chi svolta attraversando dà la precedenza a chi va dritto. Le lanterne semaforiche posizionate vicino all'incrocio prendono il segnale da esso
+Main road:	Principale:
+This arm is part of the main road	Questo accesso fa parte della strada principale
+Tick the arms of the main road	Spunta gli accessi della strada principale
+Stage	Fase
+This arm's lanes in have green in this stage	Le corsie in entrata di questo accesso hanno il verde in questa fase
+How long its green lasts	Quanto dura il suo verde
+Remove this stage	Rimuovi questa fase
+Another stage at the end of the cycle	Un'altra fase alla fine del ciclo
+Opposite arms together	Accessi opposti insieme
+Back to the program given: arms facing each other green together, every other arm alone	Torna al programma predefinito: gli accessi uno di fronte all'altro col verde insieme, ogni altro da solo
+How long the yellow shows after green	Quanto dura il giallo dopo il verde
+Red all round	Rosso per tutti
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Tra le fasi, rosso per tutti perché l'incrocio si liberi (ultimo secondo: rosso e giallo per i successivi)
+An arm has green in no stage: its traffic never goes	Un accesso non ha il verde in nessuna fase: il suo traffico non passa mai
+Climbs	Pendenza
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Di quanto sale l'accesso allontanandosi dal centro (− scende): accessi ad altezze diverse. La sua estremità, dove si collega la strada, è più alta di tanto
+A lane for all traffic	Una corsia per tutto il traffico
+Buses	Bus
+A bus lane: its surface red by the stop line	Una corsia per bus: la sua superficie è rossa presso la linea di arresto
+Bicycles	Biciclette
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Una corsia ciclabile: superficie verde; nessun percorso di auto la segue (OMSI non ha ciclisti)
+How high the kerb round this corner stands over the road; 0: level	Altezza del cordolo attorno a questo angolo sopra la strada; 0: a filo
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Una zona di altra superficie posata sulla strada: pavé, una zona colorata, la sede del tram
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Texture della sua faccia superiore: qualsiasi file di texture (copiato accanto all'incrocio al salvataggio); nessuna: quella dei marciapiedi
+main road	principale
+give way	dai precedenza
+never green	mai verde
+green in stage	verde nella fase

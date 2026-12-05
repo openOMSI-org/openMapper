@@ -7,7 +7,7 @@
 
 use glam::DVec2;
 
-use super::{arrow, Arm, Free, GateLane, Junction, Lane, LinkKey, Way};
+use super::{arrow, Arm, Free, GateLane, Junction, Lane, LaneKind, LinkKey, Way};
 use crate::i18n::tr;
 use crate::roads::{self, Seg};
 
@@ -162,6 +162,9 @@ pub enum Source {
 pub struct PlanIsland {
     pub pts: Vec<DVec2>,
     pub raised: bool,
+    /// A patch of another surface on the road (not raised), and the picture of its top.
+    pub area: bool,
+    pub surface: Option<String>,
     pub source: Source,
 }
 
@@ -504,7 +507,7 @@ impl Junction {
         // lane goes on in comes from the nearest)
         let way = |w: Way| move |l: &Lane| l.way == w || l.way == Way::Both;
         let mut pairs: Vec<(usize, usize)> = Vec::new();
-        for (g, gl) in gate.iter().enumerate() {
+        for (g, gl) in gate.iter().enumerate().filter(|(_, g)| g.kind != LaneKind::Cycle) {
             let near = mouth.iter().enumerate().filter(|(_, m)| way(gl.way)(m)).min_by(|p, q| (p.1.x - gl.x).abs().total_cmp(&(q.1.x - gl.x).abs()));
             if let Some((m, _)) = near {
                 pairs.push((g, m));
@@ -514,7 +517,7 @@ impl Junction {
             if pairs.iter().any(|p| p.1 == m) {
                 continue;
             }
-            let near = gate.iter().enumerate().filter(|(_, g)| way(g.way)(ml)).min_by(|p, q| (p.1.x - ml.x).abs().total_cmp(&(q.1.x - ml.x).abs()));
+            let near = gate.iter().enumerate().filter(|(_, g)| g.kind != LaneKind::Cycle && way(g.way)(ml)).min_by(|p, q| (p.1.x - ml.x).abs().total_cmp(&(q.1.x - ml.x).abs()));
             if let Some((g, _)) = near {
                 pairs.push((g, m));
             }
@@ -607,10 +610,10 @@ impl Junction {
                 kinds |= turn_kind(self, i, k).0;
             }
             let kerb = if self.left_hand { -1.0 } else { 1.0 };
-            let mut ins: Vec<usize> = (0..ap.gate.len()).filter(|g| ap.gate[*g].way == Way::In).collect();
+            let mut ins: Vec<usize> = (0..ap.gate.len()).filter(|g| ap.gate[*g].way == Way::In && ap.gate[*g].kind != LaneKind::Cycle).collect();
             ins.sort_by(|a, b| (ap.gate[*a].x * kerb).total_cmp(&(ap.gate[*b].x * kerb)));
             let auto = auto_arrows(&ap.gate, &ins, kinds, self.left_hand);
-            ap.arrows = ap.gate.iter().enumerate().map(|(g, l)| if l.way == Way::In { l.arrows.unwrap_or(auto[g]) } else { 0 }).collect();
+            ap.arrows = ap.gate.iter().enumerate().map(|(g, l)| if l.way == Way::In && l.kind != LaneKind::Cycle { l.arrows.unwrap_or(auto[g]) } else { 0 }).collect();
         }
         // the corners: down one arm's kerb, round the bend, out along the next one's
         for (k, b) in bends.iter().enumerate() {
@@ -651,7 +654,8 @@ impl Junction {
                 }
                 along.push(s);
             }
-            plan.corners.push(Corner { kerb, outer, along, walk: (wa, wb), kerb_h: (a.profile.kerb, bb.profile.kerb), ta: b.ta, tb: b.tb, bend: (bend_start, bend_end), ctrl: b.ctrl, mid: b.mid });
+            let kerb_h = a.corner_kerb.map(|h| (h, h)).unwrap_or((a.profile.kerb, bb.profile.kerb));
+            plan.corners.push(Corner { kerb, outer, along, walk: (wa, wb), kerb_h, ta: b.ta, tb: b.tb, bend: (bend_start, bend_end), ctrl: b.ctrl, mid: b.mid });
         }
         // the roadway: across each arm's end, then its corner round to the next
         for (k, arm) in self.arms.iter().enumerate() {
@@ -674,7 +678,7 @@ impl Junction {
         let n = self.arms.len();
         for isl in &self.islands {
             if isl.pts.len() >= 3 {
-                plan.islands.push(PlanIsland { pts: rounded(&isl.pts, isl.round), raised: isl.raised, source: Source::Drawn(isl.id) });
+                plan.islands.push(PlanIsland { pts: rounded(&isl.pts, isl.round), raised: isl.raised, area: !isl.raised && isl.area, surface: isl.surface.clone(), source: Source::Drawn(isl.id) });
             }
         }
         for c in &self.crossings {
@@ -723,7 +727,7 @@ impl Junction {
                 ring.extend(ts.iter().rev().map(|t| a.at(*t, edges(*t).1)));
                 dedup_ring(&mut ring);
                 if ring.len() >= 3 {
-                    plan.islands.push(PlanIsland { pts: rounded(&ring, 0.4), raised: true, source: Source::Splitter(a.id) });
+                    plan.islands.push(PlanIsland { pts: rounded(&ring, 0.4), raised: true, area: false, surface: None, source: Source::Splitter(a.id) });
                 }
             }
         }
@@ -782,7 +786,7 @@ impl Junction {
                             let u = (kerb_pt - far).normalize();
                             plan.crossings.push(PlanCrossing { a: far - u * 1.2, b: kerb_pt + u * 1.0, width: self.crosswalk_width });
                         }
-                        plan.islands.push(PlanIsland { pts: rounded(&ring, 0.6), raised: true, source: Source::Slip(a.id) });
+                        plan.islands.push(PlanIsland { pts: rounded(&ring, 0.6), raised: true, area: false, surface: None, source: Source::Slip(a.id) });
                     } else {
                         plan.problems.push(small);
                     }
@@ -799,7 +803,7 @@ impl Junction {
         let mut keys: Vec<(LinkKey, bool)> = Vec::new();
         for i in 0..n {
             let ap = &plan.arms[i];
-            let mut ins: Vec<usize> = (0..ap.gate.len()).filter(|g| ap.gate[*g].way == Way::In).collect();
+            let mut ins: Vec<usize> = (0..ap.gate.len()).filter(|g| ap.gate[*g].way == Way::In && ap.gate[*g].kind != LaneKind::Cycle).collect();
             ins.sort_by(|a, b| (ap.gate[*a].x * kerb).total_cmp(&(ap.gate[*b].x * kerb)));
             for k in 0..n {
                 let (kind, _) = turn_kind(self, i, k);
@@ -809,7 +813,7 @@ impl Junction {
                 let lanes: Vec<usize> = ins.iter().copied().filter(|g| ap.arrows[*g] & kind != 0).collect();
                 let bp = &plan.arms[k];
                 // (lanes out, the one by the kerb first: going out, the arm's right is the kerb's side)
-                let mut outs: Vec<usize> = (0..bp.gate.len()).filter(|g| bp.gate[*g].way == Way::Out).collect();
+                let mut outs: Vec<usize> = (0..bp.gate.len()).filter(|g| bp.gate[*g].way == Way::Out && bp.gate[*g].kind != LaneKind::Cycle).collect();
                 outs.sort_by(|a, b| (bp.gate[*b].x * kerb).total_cmp(&(bp.gate[*a].x * kerb)));
                 if lanes.is_empty() || outs.is_empty() {
                     continue;
@@ -845,7 +849,7 @@ impl Junction {
                 Some((i, g))
             };
             let (Some(from), Some(to)) = (find(key.from), find(key.to)) else { continue };
-            if plan.arms[from.0].gate[from.1].way != Way::In || plan.arms[to.0].gate[to.1].way != Way::Out {
+            if plan.arms[from.0].gate[from.1].way != Way::In || plan.arms[to.0].gate[to.1].way != Way::Out || plan.arms[from.0].gate[from.1].kind == LaneKind::Cycle || plan.arms[to.0].gate[to.1].kind == LaneKind::Cycle {
                 continue;
             }
             let (a, b) = (&self.arms[from.0], &self.arms[to.0]);
@@ -893,7 +897,7 @@ impl Junction {
         }
         for (i, ap) in plan.arms.iter().enumerate() {
             for (g, l) in ap.gate.iter().enumerate() {
-                if !ap.pairs.iter().any(|p| p.0 == g) {
+                if l.kind != LaneKind::Cycle && !ap.pairs.iter().any(|p| p.0 == g) {
                     let w = format!("{} {}: {}", tr("Arm", "Въезд"), i + 1, tr("a lane has no lane of the road to come from or go on in", "у полосы нет полосы дороги, откуда она идёт или куда"));
                     if !plan.warnings.contains(&w) {
                         plan.warnings.push(w);

@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	Click: ibigay ito sa mga napiling face
 Click: the whole shape wears it (the main texture)	Click: suot ito ng buong hugis (ang pangunahing texture)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Magdagdag ng larawan o texture sa mga texture ng hugis (kokopyahin ito sa tabi ng object); makukuha ito ng mga napiling face
 Take the picked texture away: what wore it wears the main texture	Alisin ang napiling texture: ang nagsuot nito ay magsusuot ng pangunahing texture
+Give the junction a name first	Bigyan muna ng pangalan ang junction
+T junction on a main road	T junction sa pangunahing kalsada
+The road running through goes first; the side road gives way	Ang kalsadang tuloy-tuloy ang unang dumadaan; magbibigay-daan ang katabing kalsada
+Crossroads with traffic lights	Sangandaan na may mga traffic light
+Turn lanes on every arm and lights in two stages, opposite arms together	Mga turn lane sa bawat arm at ilaw sa dalawang yugto, magkasabay ang magkaharap na arm
+not saved	hindi pa na-save
+No junction saved yet	Wala pang naka-save na junction
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Buksan ang junction na na-save dati para baguhin ito (magbabago ang lahat ng kopya sa mga mapa), o kumuha ng isa mula sa mga kalsada sa mapa
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	I-save ang junction bilang isang sariling object sa content folder (Ctrl+S): ang mga ibabaw nito, ang path ng bawat lane at footway, ang mga ilaw, at ang mga puntong kinakabitan ng mga kalsada. Lalabas ito sa catalogue ng mga object at ilalagay tulad ng ibang object, kahit ilang beses; kapag na-save ulit, magbabago ang lahat ng kopya
+Save it under another name: a junction of its own	I-save sa ibang pangalan: sariling junction
+Place on the map	Ilagay sa mapa
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	I-save, saka maglagay ng mga kopya gamit ang Objects tool: kakapit ang bawat isa sa mga dulo ng kalsadang malapit at iikot para magkatugma
+Click on the map to place the junction: it clicks onto the road ends near it	Mag-click sa mapa para ilagay ang junction: kakapit ito sa mga dulo ng kalsadang malapit
+Build into the roads	Itayo sa mga kalsada
+One junction made for one place: the roads there are cut back or carried on to it	Isang junction na ginawa para sa isang lugar: puputulin o hahabaan ang mga kalsada roon hanggang dito
+Instead of a saved object: build this junction into the roads at one place on the map	Kapalit ng naka-save na object: itayo ang junction na ito sa mga kalsada sa isang lugar sa mapa
+Junction saved	Na-save ang junction
+Save the junction	I-save ang junction
+Its name (the object's file is named after it):	Pangalan nito (ito ang ipapangalan sa file ng object):
+Letters, digits, spaces; it shows in the objects' catalogue	Mga letra, numero, espasyo; lalabas ito sa catalogue ng mga object
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	May naka-save nang junction na may ganitong pangalan: papalitan ito ng pag-save, pati ang lahat ng kopya nito sa mga mapa
+Save it under this name	I-save sa pangalang ito
+Do not save	Huwag i-save
+Could not read the junction	Hindi mabasa ang junction
+Change this junction (every copy)…	Baguhin ang junction na ito (lahat ng kopya)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Binubuksan ang naka-save na junction sa junction editor: kapag na-save ulit, magbabago ang lahat ng kopya nito sa mga mapa
+name it to save it	pangalanan para ma-save
+The name it is saved under and shows by in the objects' catalogue	Ang pangalang ipinang-save dito at ipinapakita sa catalogue ng mga object
+Surfaces and kerbs	Mga ibabaw at kerb
+Roadway	Daanan
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Larawan ng daanan: anumang texture file (kinokopya sa tabi ng junction kapag na-save); wala: ang aspalto ng junction ng editor
+Kerbs lowered at crossings	Ibinabang kerb sa mga tawiran
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Kung saan nagtatagpo ang tawiran at footway, bumababa ang kerb halos kapantay ng kalsada, na may ramp sa magkabilang gilid, para sa mga stroller at wheelchair
+Trams turn too	Lumiliko rin ang mga tram
+Tram tracks run from every arm with track into every other; off: only straight on	Dumadaan ang mga riles ng tram mula sa bawat arm na may riles papunta sa bawat isa pang arm na may riles; naka-off: diretso lang
+as given	default
+Back to the picture given	Ibalik sa default na larawan
+Who goes first	Sino ang mauuna
+Nobody	Wala
+No signs or lights: ways that cross block each other, who comes first goes first	Walang karatula o ilaw: nagbabarahan ang mga daang nagsasalubong, ang unang dumating ang unang dadaan
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Ang mga arm na may tsek sa ibaba ang pangunahing kalsada: mauuna ang trapiko nila, magbibigay-daan ang iba; ang lumiliko nang tumatawid ay magbibigay-daan sa dumidiretso
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	May sariling ilaw ang mga lane papasok ng bawat arm, berde sa mga yugto sa ibaba; ang lumiliko nang tumatawid ay magbibigay-daan sa dumidiretso. Ang mga signal head na inilagay malapit sa junction ay kukuha ng ilaw mula rito
+Main road:	Pangunahing kalsada:
+This arm is part of the main road	Bahagi ng pangunahing kalsada ang arm na ito
+Tick the arms of the main road	Lagyan ng tsek ang mga arm ng pangunahing kalsada
+Stage	Yugto
+This arm's lanes in have green in this stage	Berde ang mga lane papasok ng arm na ito sa yugtong ito
+How long its green lasts	Gaano katagal ang berde nito
+Remove this stage	Alisin ang yugtong ito
+Another stage at the end of the cycle	Isa pang yugto sa dulo ng cycle
+Opposite arms together	Magkasabay ang magkaharap na arm
+Back to the program given: arms facing each other green together, every other arm alone	Ibalik sa default na programa: magkasabay na berde ang magkaharap na arm, mag-isa ang bawat ibang arm
+How long the yellow shows after green	Gaano katagal ang dilaw pagkatapos ng berde
+Red all round	Pula para sa lahat
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Sa pagitan ng mga yugto, pula para sa lahat para malinis ang junction (huling segundo: pula at dilaw para sa susunod)
+An arm has green in no stage: its traffic never goes	May arm na walang berde sa anumang yugto: hindi kailanman dadaan ang trapiko nito
+Climbs	Pag-akyat
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Gaano umaakyat ang arm palabas mula sa gitna (− bumababa): mga arm na magkaiba ang taas. Ang dulo nito, kung saan nakakabit ang kalsada, ay ganoon kataas
+A lane for all traffic	Lane para sa lahat ng trapiko
+Buses	Mga bus
+A bus lane: its surface red by the stop line	Bus lane: pula ang ibabaw nito sa stop line
+Bicycles	Mga bisikleta
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Bike lane: berde ang ibabaw; walang daan ng kotse na dumadaan dito (walang siklista sa OMSI)
+How high the kerb round this corner stands over the road; 0: level	Gaano kataas ang kerb sa sulok na ito sa ibabaw ng kalsada; 0: patag
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Isang patse ng ibang ibabaw na nakalatag sa kalsada: cobblestone, may kulay na kahon, track bed ng tram
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Larawan ng ibabaw nito: anumang texture file (kinokopya sa tabi ng junction kapag na-save); wala: gaya ng sa mga footway
+main road	pangunahing kalsada
+give way	magbigay-daan
+never green	hindi kailanman berde
+green in stage	berde sa yugto

@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	Басу: оны таңдалған жақт�
 Click: the whole shape wears it (the main texture)	Басу: бүкіл пішін оны киеді (негізгі текстура)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Пішін текстураларына сурет немесе текстура қосу (ол нысанның жанына көшіріледі); таңдалған жақтар оны алады
 Take the picked texture away: what wore it wears the main texture	Таңдалған текстураны алып тастау: оны кигендердің бәрі негізгі текстураны киеді
+Give the junction a name first	Алдымен қиылысқа ат беріңіз
+T junction on a main road	Негізгі жолдағы Т-тәрізді қиылыс
+The road running through goes first; the side road gives way	Өтіп кететін жол бірінші жүреді; қосалқы жол жол береді
+Crossroads with traffic lights	Бағдаршамдары бар айқас қиылыс
+Turn lanes on every arm and lights in two stages, opposite arms together	Әр кіреберісте бұрылу жолақтары және екі фазалы бағдаршамдар, қарсы кіреберістер бірге
+not saved	сақталмаған
+No junction saved yet	Әзірге сақталған қиылыс жоқ
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Бұрын сақталған қиылысты өзгерту үшін ашу (картадағы барлық көшірмелер онымен бірге өзгереді) немесе картадағы жолдардан алу
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Қиылысты мазмұн қалтасына бір нысан ретінде сақтау (Ctrl+S): беттері, барлық жолақтар мен жаяу жолдардың жолдары, бағдаршамдар және жолдар оған қосылатын нүктелер. Ол нысандар каталогында пайда болады және кез келген нысан сияқты қанша рет болса да қойылады; қайта сақтағанда барлық көшірмелер өзгереді
+Save it under another name: a junction of its own	Басқа атпен сақтау: жеке қиылыс
+Place on the map	Картаға қою
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Сақтап, «Нысандар» құралымен көшірмелерін қою: әрқайсысы жақын жол ұштарына бұрылып жабысады
+Click on the map to place the junction: it clicks onto the road ends near it	Қиылысты қою үшін картаны басыңыз: ол жақын жол ұштарына жабысады
+Build into the roads	Жолдарға кірістіру
+One junction made for one place: the roads there are cut back or carried on to it	Бір орынға арналған қиылыс: ондағы жолдар қысқартылады немесе оған дейін ұзартылады
+Instead of a saved object: build this junction into the roads at one place on the map	Сақталған нысанның орнына: қиылысты картаның бір орнындағы жолдарға кірістіру
+Junction saved	Қиылыс сақталды
+Save the junction	Қиылысты сақтау
+Its name (the object's file is named after it):	Оның атауы (нысан файлы осы атпен аталады):
+Letters, digits, spaces; it shows in the objects' catalogue	Әріптер, сандар, бос орындар; нысандар каталогында осылай аталады
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Мұндай атпен қиылыс сақталған: сақтау оны және оның картадағы барлық көшірмелерін ауыстырады
+Save it under this name	Осы атпен сақтау
+Do not save	Сақтамау
+Could not read the junction	Қиылысты оқу мүмкін болмады
+Change this junction (every copy)…	Осы қиылысты өзгерту (барлық көшірмелер)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Сақталған қиылысты редакторда ашады: сақтағаннан кейін оның картадағы барлық көшірмелері өзгереді
+name it to save it	сақтау үшін ат беріңіз
+The name it is saved under and shows by in the objects' catalogue	Ол сақталатын және нысандар каталогында көрінетін атау
+Surfaces and kerbs	Беттер мен жиектер
+Roadway	Жүріс бөлігі
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Жүріс бөлігінің текстурасы: кез келген файл (сақтау кезінде қиылыстың жанына көшіріледі); онсыз: редактордың қиылыс асфальты
+Kerbs lowered at crossings	Жиектер өткелдерде төмендетілген
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Жаяу жүргінші өткелі жаяу жолға тоғысатын жерде жиек жолға дейін дерлік түседі, екі жағында пандус болады, арбалар мен мүгедектер арбасы үшін
+Trams turn too	Трамвайлар бұрылады
+Tram tracks run from every arm with track into every other; off: only straight on	Трамвай жолдары жолы бар әр кіреберістен барлық басқаларына барады; өшірулі: тек тіке
+as given	әдепкі
+Back to the picture given	Әдепкі текстураға қайтару
+Who goes first	Кім бірінші жүреді
+Nobody	Ешкім
+No signs or lights: ways that cross block each other, who comes first goes first	Белгілер мен бағдаршамсыз: қиылысатын жолдар бір-бірін бөгейді, кім бірінші келсе, сол жүреді
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Төменде белгіленген кіреберістер: негізгі жол, оның көлігі бірінші жүреді, қалғандары жол береді; қарсы жақтан бұрылатындар тіке жүретіндерге жол береді
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Әр кіреберістің кіретін жолақтарына жеке бағдаршам, төмендегі фазаларда жасыл; қарсы жақтан бұрылатындар тіке жүретіндерге жол береді. Жақынға қойылған бағдаршам бастары сигналды одан алады
+Main road:	Негізгі:
+This arm is part of the main road	Бұл кіреберіс негізгі жолдың бөлігі
+Tick the arms of the main road	Негізгі жолдың кіреберістерін белгілеңіз
+Stage	Фаза
+This arm's lanes in have green in this stage	Осы кіреберістің кіретін жолақтарында осы фазада жасыл жанады
+How long its green lasts	Оның жасылы қанша уақыт жанады
+Remove this stage	Осы фазаны алып тастау
+Another stage at the end of the cycle	Цикл соңында тағы бір фаза
+Opposite arms together	Қарсылар бірге
+Back to the program given: arms facing each other green together, every other arm alone	Әдепкі бағдарламаға қайтару: қарама-қарсы кіреберістерде жасыл бірге жанады, қалғандарында біртіндеп
+How long the yellow shows after green	Жасылдан кейін сары қанша жанады
+Red all round	Бәріне қызыл
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Фазалар арасында қиылыс босауы үшін бәріне қызыл (соңғы секунд: келесілерге қызыл және сары)
+An arm has green in no stage: its traffic never goes	Кіреберісте ешбір фазада жасыл жоқ: оның көлігі ешқашан жүрмейді
+Climbs	Еңіс
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Кіреберіс ортадан сыртқа қанша көтеріледі (− түседі): кіреберістер әртүрлі биіктікте. Оның жол қосылатын ұшы сонша жоғары болады
+A lane for all traffic	Барлық көлік үшін жолақ
+Buses	Автобустар
+A bus lane: its surface red by the stop line	Автобус жолағы: тоқтау сызығының жанында қызылға боялған
+Bicycles	Велосипедтер
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Велосипед жолағы: жасылға боялған; көліктердің жолдары ол бойымен өтпейді (OMSI-де велосипедшілер жоқ)
+How high the kerb round this corner stands over the road; 0: level	Осы бұрыштағы жиектің жол үстіндегі биіктігі; 0: тең
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Жолдағы басқа беттің үлескісі: тас төсеніш, түрлі-түсті аймақ, трамвай төсемі
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Оның үстінің текстурасы: кез келген файл (сақтау кезінде қиылыстың жанына көшіріледі); онсыз: жаяу жолдардікі
+main road	негізгі
+give way	жол бер
+never green	жасыл жоқ
+green in stage	фазадағы жасыл

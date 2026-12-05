@@ -4880,3 +4880,73 @@ Click: give it to the picked faces	Klik: aan de gekozen vlakken geven
 Click: the whole shape wears it (the main texture)	Klik: de hele vorm draagt hem (de hoofdtextuur)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Een plaatje of een textuur aan de texturen van de vorm toevoegen (het wordt naast het object gekopieerd); de gekozen vlakken krijgen het
 Take the picked texture away: what wore it wears the main texture	De gekozen textuur weghalen: wat hem droeg, draagt de hoofdtextuur
+Give the junction a name first	Geef het kruispunt eerst een naam
+T junction on a main road	T-splitsing op een hoofdweg
+The road running through goes first; the side road gives way	De doorgaande weg gaat eerst; de zijweg geeft voorrang
+Crossroads with traffic lights	Kruispunt met verkeerslichten
+Turn lanes on every arm and lights in two stages, opposite arms together	Afslagstroken op elke tak en verkeerslichten in twee fasen, tegenover elkaar liggende takken samen
+not saved	niet opgeslagen
+No junction saved yet	Nog geen kruispunt opgeslagen
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Een eerder opgeslagen kruispunt openen om het te wijzigen (elke kopie op de kaarten verandert mee), of er een nemen uit de wegen op de kaart
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Het kruispunt als één eigen object opslaan in de contentmap (Ctrl+S): zijn oppervlakken, het pad van elke rijstrook en elk voetpad, zijn lichten en de punten waar wegen erop aansluiten. Het verschijnt in de objectencatalogus en wordt geplaatst als elk object, zo vaak je wilt; opnieuw opgeslagen verandert elke kopie mee
+Save it under another name: a junction of its own	Opslaan onder een andere naam: een eigen kruispunt
+Place on the map	Op de kaart plaatsen
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Opslaan en daarna kopieën plaatsen met het gereedschap Objecten: elke kopie klikt vast op de wegeinden in de buurt, gedraaid naar hen toe
+Click on the map to place the junction: it clicks onto the road ends near it	Klik op de kaart om het kruispunt te plaatsen: het klikt vast op de wegeinden in de buurt
+Build into the roads	In de wegen inbouwen
+One junction made for one place: the roads there are cut back or carried on to it	Eén kruispunt voor één plek: de wegen daar worden ingekort of doorgetrokken tot het kruispunt
+Instead of a saved object: build this junction into the roads at one place on the map	In plaats van een opgeslagen object: dit kruispunt op één plek van de kaart in de wegen inbouwen
+Junction saved	Kruispunt opgeslagen
+Save the junction	Het kruispunt opslaan
+Its name (the object's file is named after it):	Zijn naam (het bestand van het object is ernaar genoemd):
+Letters, digits, spaces; it shows in the objects' catalogue	Letters, cijfers, spaties; zo staat het in de objectencatalogus
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Er is al een kruispunt met deze naam opgeslagen: opslaan vervangt het en elke kopie ervan op de kaarten
+Save it under this name	Onder deze naam opslaan
+Do not save	Niet opslaan
+Could not read the junction	Kon het kruispunt niet lezen
+Change this junction (every copy)…	Dit kruispunt wijzigen (elke kopie)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Opent het opgeslagen kruispunt in de kruispunteditor: opnieuw opgeslagen verandert elke kopie ervan op de kaarten
+name it to save it	geef het een naam om het op te slaan
+The name it is saved under and shows by in the objects' catalogue	De naam waaronder het wordt opgeslagen en in de objectencatalogus staat
+Surfaces and kerbs	Oppervlakken en stoeprand
+Roadway	Rijbaan
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	De afbeelding van de rijbaan: elk textuurbestand (bij het opslaan naast het kruispunt gekopieerd); geen: het kruispuntasfalt van de editor
+Kerbs lowered at crossings	Stoeprand verlaagd bij oversteken
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Waar een zebrapad het voetpad raakt, daalt de stoeprand bijna tot de weg, met aan weerszijden een helling, voor kinderwagens en rolstoelen
+Trams turn too	Trams slaan ook af
+Tram tracks run from every arm with track into every other; off: only straight on	Tramsporen lopen van elke tak met spoor naar elke andere; uit: alleen rechtdoor
+as given	standaard
+Back to the picture given	Terug naar de standaardafbeelding
+Who goes first	Wie gaat eerst
+Nobody	Niemand
+No signs or lights: ways that cross block each other, who comes first goes first	Geen borden of lichten: kruisende routes blokkeren elkaar, wie het eerst komt gaat eerst
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	De hieronder aangevinkte takken zijn de hoofdweg: hun verkeer gaat eerst, de andere geven voorrang; wie kruisend afslaat geeft voorrang aan rechtdoorgaand verkeer
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Een licht voor de inkomende rijstroken van elke tak, groen in de onderstaande fasen; wie kruisend afslaat geeft voorrang aan rechtdoorgaand verkeer. Seinkoppen bij het kruispunt nemen hun licht ervan over
+Main road:	Hoofdweg:
+This arm is part of the main road	Deze tak is deel van de hoofdweg
+Tick the arms of the main road	Vink de takken van de hoofdweg aan
+Stage	Fase
+This arm's lanes in have green in this stage	De inkomende rijstroken van deze tak hebben groen in deze fase
+How long its green lasts	Hoelang zijn groen duurt
+Remove this stage	Deze fase verwijderen
+Another stage at the end of the cycle	Nog een fase aan het einde van de cyclus
+Opposite arms together	Tegenover elkaar liggende takken samen
+Back to the program given: arms facing each other green together, every other arm alone	Terug naar het standaardprogramma: takken tegenover elkaar tegelijk groen, elke andere tak apart
+How long the yellow shows after green	Hoelang geel brandt na groen
+Red all round	Overal rood
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Tussen de fasen rood voor iedereen zodat het kruispunt leegloopt (de laatste seconde rood en geel voor de volgende)
+An arm has green in no stage: its traffic never goes	Een tak heeft in geen enkele fase groen: zijn verkeer rijdt nooit
+Climbs	Stijgt
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Hoe de tak stijgt vanaf het midden naar buiten (− daalt): takken op verschillende hoogten. Zijn einde, waar de weg aansluit, ligt zoveel hoger
+A lane for all traffic	Een rijstrook voor al het verkeer
+Buses	Bussen
+A bus lane: its surface red by the stop line	Een busstrook: het wegdek rood bij de stopstreep
+Bicycles	Fietsen
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Een fietsstrook: het wegdek groen; geen autoroute loopt erlangs (OMSI heeft geen fietsers)
+How high the kerb round this corner stands over the road; 0: level	Hoe hoog de stoeprand rond deze hoek boven de weg staat; 0: gelijk
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Een stuk ander oppervlak op de weg gelegd: kasseien, een gekleurd vak, het tramlichaam
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	De afbeelding van de bovenkant: elk textuurbestand (bij het opslaan naast het kruispunt gekopieerd); geen: die van de voetpaden
+main road	hoofdweg
+give way	voorrang geven
+never green	nooit groen
+green in stage	groen in fase

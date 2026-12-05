@@ -15,6 +15,8 @@ use super::{FootTex, Junction, Way};
 const ASPHALT_M: f64 = 6.0;
 /// How far the markings lie over the roadway, and the skirt reaches down into the ground (m).
 const PAINT_LIFT: f64 = 0.012;
+/// How long the ramp either side of a lowered kerb is (m).
+const RAMP: f64 = 1.2;
 const SKIRT: f64 = 0.4;
 
 #[derive(Debug, Clone, PartialEq)]
@@ -25,7 +27,22 @@ pub enum Stuff {
     Kerb(Option<FootTex>),
     Skirt,
     Paint,
+    /// A lane's coloured surface (a bus lane's red, a cycle lane's green).
+    Tint([f32; 4]),
+    /// A surface of a picture of the person's (a file), laid by the metre.
+    Surface(String),
+    /// A tram's rails.
+    Rail,
 }
+
+/// A bus lane's and a cycle lane's surfaces.
+pub const BUS_RED: [f32; 4] = [0.62, 0.22, 0.2, 1.0];
+pub const CYCLE_GREEN: [f32; 4] = [0.25, 0.5, 0.3, 1.0];
+/// Metres one repeat of a surface of the person's covers.
+const SURFACE_M: f64 = 4.0;
+/// A tram track's gauge (between the rails' middles) and a rail's width (m).
+const GAUGE: f64 = 1.435;
+const RAIL_W: f64 = 0.08;
 
 /// A triangle of the junction (its frame), counter-clockwise seen from where it faces.
 #[derive(Debug, Clone)]
@@ -44,6 +61,9 @@ impl Stuff {
             Stuff::Kerb(_) => [0.80, 0.80, 0.77, 1.0],
             Stuff::Skirt => [0.45, 0.42, 0.38, 1.0],
             Stuff::Paint => [0.96, 0.96, 0.93, 1.0],
+            Stuff::Tint(c) => *c,
+            Stuff::Surface(_) => [0.56, 0.5, 0.44, 1.0],
+            Stuff::Rail => [0.42, 0.42, 0.45, 1.0],
         }
     }
 }
@@ -70,10 +90,15 @@ impl Junction {
         let up = DVec3::Z;
         let lift = |p: DVec2, h: f64| p.extend(self.rise(p) + h);
         // the roadway
+        // (where the arms climb, cut into pieces no longer than a few metres: the surface
+        // follows the heights between the arms, not straight lines from end to end)
+        let graded = self.arms.iter().any(|a| a.grade != 0.0);
         if let Some(tris) = triangulate(&plan.roadway) {
             for t in tris {
                 let p = t.map(|i| plan.roadway[i]);
-                out.extend(facing(p.map(|q| lift(q, 0.0)), p.map(|q| q / ASPHALT_M), up, &Stuff::Asphalt));
+                for p in if graded { split(p, 3.0) } else { vec![p] } {
+                    out.extend(facing(p.map(|q| lift(q, 0.0)), p.map(|q| q / ASPHALT_M), up, &Stuff::Asphalt));
+                }
             }
         }
         // the corners: footway, kerb face, skirt
@@ -84,14 +109,35 @@ impl Junction {
             let (walk, kerb) = (Stuff::Walk(tex.clone()), Stuff::Kerb(tex.clone()));
             let (u_k, u_o, u_t, u_f, v_m) = tex.as_ref().map(|t| (t.u_kerb, t.u_outer, t.u_top, t.u_foot, t.v_per_m)).unwrap_or((0.0, 1.0, 0.0, 0.0, 0.5));
             let m = c.kerb.len();
+            // (where a crossing meets the footway the kerb is lowered, a ramp either side)
+            let j = (k + 1) % n.max(1);
+            let dropped = |q: usize| -> f64 {
+                if !self.dropped_kerbs {
+                    return 0.0;
+                }
+                let p = c.kerb[q];
+                let mut f: f64 = 0.0;
+                for (arm, ap, kerb_x) in [(a, &plan.arms[k], plan.arms[k].gate_kerb.1), (b, &plan.arms[j], plan.arms[j].gate_kerb.0)] {
+                    let Some((c0, c1)) = ap.crosswalk else { continue };
+                    let (t, x) = arm.local(p);
+                    if (x - kerb_x).abs() > 0.3 && (x - ap.kerb(t).0).abs() > 0.3 && (x - ap.kerb(t).1).abs() > 0.3 {
+                        continue;
+                    }
+                    let inside = if t < c0 { 1.0 - (c0 - t) / RAMP } else if t > c1 { 1.0 - (t - c1) / RAMP } else { 1.0 };
+                    f = f.max(inside.clamp(0.0, 1.0));
+                }
+                f
+            };
+            let low = |q: usize| c.at(q).1 * (1.0 - 0.85 * dropped(q));
             for q in 0..m.saturating_sub(1) {
                 let (h0, h1) = (c.at(q).1, c.at(q + 1).1);
+                let (k0, k1) = (low(q), low(q + 1));
                 let (v0, v1) = (c.along[q] * v_m, c.along[q + 1] * v_m);
                 // (the roadway's side of the kerb: right of the way the corner runs)
                 let d = c.kerb[q + 1] - c.kerb[q];
                 let road_side = DVec2::new(d.y, -d.x).normalize_or_zero().extend(0.0);
                 if c.has_walk() {
-                    quad(&mut out, [lift(c.kerb[q], h0), lift(c.outer[q], h0), lift(c.outer[q + 1], h1), lift(c.kerb[q + 1], h1)], [DVec2::new(u_k, v0), DVec2::new(u_o, v0), DVec2::new(u_o, v1), DVec2::new(u_k, v1)], up, &walk);
+                    quad(&mut out, [lift(c.kerb[q], k0), lift(c.outer[q], h0), lift(c.outer[q + 1], h1), lift(c.kerb[q + 1], k1)], [DVec2::new(u_k, v0), DVec2::new(u_o, v0), DVec2::new(u_o, v1), DVec2::new(u_k, v1)], up, &walk);
                     let od = c.outer[q + 1] - c.outer[q];
                     if od.length() > 1e-6 {
                         let away = -DVec2::new(od.y, -od.x).normalize_or_zero().extend(0.0);
@@ -100,8 +146,8 @@ impl Junction {
                 } else if d.length() > 1e-6 {
                     quad(&mut out, [lift(c.kerb[q], h0), lift(c.kerb[q], -SKIRT), lift(c.kerb[q + 1], -SKIRT), lift(c.kerb[q + 1], h1)], [DVec2::new(u_k, v0), DVec2::new(u_k, v0), DVec2::new(u_k, v1), DVec2::new(u_k, v1)], -road_side, &Stuff::Skirt);
                 }
-                if h0 > 0.01 || h1 > 0.01 {
-                    quad(&mut out, [lift(c.kerb[q], 0.0), lift(c.kerb[q], h0), lift(c.kerb[q + 1], h1), lift(c.kerb[q + 1], 0.0)], [DVec2::new(u_f, v0), DVec2::new(u_t, v0), DVec2::new(u_t, v1), DVec2::new(u_f, v1)], road_side, &kerb);
+                if k0 > 0.01 || k1 > 0.01 {
+                    quad(&mut out, [lift(c.kerb[q], 0.0), lift(c.kerb[q], k0), lift(c.kerb[q + 1], k1), lift(c.kerb[q + 1], 0.0)], [DVec2::new(u_f, v0), DVec2::new(u_t, v0), DVec2::new(u_t, v1), DVec2::new(u_f, v1)], road_side, &kerb);
                 }
             }
         }
@@ -112,14 +158,29 @@ impl Junction {
         let (u_t, u_f, v_m) = tex.as_ref().map(|t| (t.u_top, t.u_foot, t.v_per_m)).unwrap_or((0.0, 0.0, 0.5));
         for isl in &plan.islands {
             let ring = &isl.pts;
-            if !isl.raised {
+            if !isl.raised && !isl.area {
                 hatch(&mut out, ring, &|p| lift(p, PAINT_LIFT));
+                continue;
+            }
+            let own = isl.surface.clone().map(Stuff::Surface);
+            if isl.area {
+                // (a patch of another surface laid on the road, under the paint)
+                if let Some(tris) = triangulate(ring) {
+                    let stuff = own.clone().unwrap_or(Stuff::Tint([0.5, 0.46, 0.42, 1.0]));
+                    for t in tris {
+                        let p = t.map(|i| ring[i]);
+                        out.extend(facing(p.map(|q| lift(q, PAINT_LIFT * 0.5)), p.map(|q| q / SURFACE_M), up, &stuff));
+                    }
+                }
                 continue;
             }
             if let Some(tris) = triangulate(ring) {
                 for t in tris {
                     let p = t.map(|i| ring[i]);
-                    out.extend(facing(p.map(|q| lift(q, top)), p.map(|q| q * v_m), up, &walk));
+                    match &own {
+                        Some(st) => out.extend(facing(p.map(|q| lift(q, top)), p.map(|q| q / SURFACE_M), up, st)),
+                        None => out.extend(facing(p.map(|q| lift(q, top)), p.map(|q| q * v_m), up, &walk)),
+                    }
                 }
             }
             // (the kerb faces outward: away from the island's inside)
@@ -214,6 +275,40 @@ impl Junction {
                 }
             }
         }
+        // bus and cycle lanes: their surfaces coloured from the stop line to where the layout ends
+        for (i, a) in self.arms.iter().enumerate() {
+            let Some(ap) = plan.arms.get(i) else { continue };
+            let start = ap.stop.map(|s| s.1).unwrap_or(ap.gate_t);
+            let end = ap.zone.max(start + 6.0).min(ap.reach);
+            for (g, l) in ap.gate.iter().enumerate() {
+                let tint = match l.kind {
+                    super::LaneKind::Bus => BUS_RED,
+                    super::LaneKind::Cycle => CYCLE_GREEN,
+                    super::LaneKind::General => continue,
+                };
+                let m = ap.mouth_of(g);
+                let x = |t: f64| m.map(|m| ap.lane_x(g, m, t)).unwrap_or(l.x);
+                let ts = ap.ts(start, end);
+                for w in ts.windows(2) {
+                    let (t0, t1) = (w[0], w[1]);
+                    let h = l.width / 2.0 - 0.15;
+                    let p = [a.at(t0, x(t0) - h), a.at(t1, x(t1) - h), a.at(t1, x(t1) + h), a.at(t0, x(t0) + h)];
+                    quad(&mut out, p.map(|q| lift(q, PAINT_LIFT * 0.6)), [DVec2::ZERO; 4], up, &Stuff::Tint(tint));
+                }
+            }
+        }
+        // a tram's rails along its ways
+        for w in self.tram_ways(plan) {
+            for side in [-GAUGE / 2.0, GAUGE / 2.0] {
+                for seg in w.pts.windows(2) {
+                    let d = (seg[1] - seg[0]).normalize_or_zero();
+                    let nrm = DVec2::new(-d.y, d.x);
+                    let (o0, o1) = (nrm * (side - RAIL_W / 2.0), nrm * (side + RAIL_W / 2.0));
+                    let p = [seg[0] + o0, seg[1] + o0, seg[1] + o1, seg[0] + o1];
+                    quad(&mut out, p.map(|q| lift(q, PAINT_LIFT * 1.2)), [DVec2::ZERO; 4], up, &Stuff::Rail);
+                }
+            }
+        }
         // crossings put anywhere, and over slip lanes
         for c in &plan.crossings {
             let u = (c.b - c.a).normalize_or_zero();
@@ -245,6 +340,17 @@ impl Junction {
         }
         s
     }
+}
+
+/// A triangle cut in four until no side is longer than `max` metres.
+fn split(t: [DVec2; 3], max: f64) -> Vec<[DVec2; 3]> {
+    let long = (t[1] - t[0]).length().max((t[2] - t[1]).length()).max((t[0] - t[2]).length());
+    if long <= max {
+        return vec![t];
+    }
+    let (a, b, c) = (t[0], t[1], t[2]);
+    let (ab, bc, ca) = ((a + b) / 2.0, (b + c) / 2.0, (c + a) / 2.0);
+    [[a, ab, ca], [ab, b, bc], [ca, bc, c], [ab, bc, ca]].into_iter().flat_map(|q| split(q, max)).collect()
 }
 
 /// A painted island: its outline and stripes across it.
@@ -353,6 +459,9 @@ pub fn model(tris: &[Tri], asphalt: Option<&Path>) -> (openmapper_mesh::Model, V
             // (the skirt is under the ground's edge: the footway's colour is enough)
             Stuff::Skirt => ("skirt".to_string(), None),
             Stuff::Paint => ("paint".to_string(), None),
+            Stuff::Tint(c) => (format!("tint {:.2} {:.2} {:.2}", c[0], c[1], c[2]), None),
+            Stuff::Surface(f) => (format!("surface {f}"), Some(PathBuf::from(f))),
+            Stuff::Rail => ("rail".to_string(), None),
         };
         let c = t.stuff.colour();
         let colour = if file.is_some() { [1.0, 1.0, 1.0, 1.0] } else { c };

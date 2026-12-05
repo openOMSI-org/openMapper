@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	Kattintás: megadása a kijelölt lapoknak
 Click: the whole shape wears it (the main texture)	Kattintás: az egész alakzat ezt viseli (fő textúra)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Kép vagy textúra hozzáadása az alakzat textúráihoz (az objektum mellé másolódik); a kijelölt lapok megkapják
 Take the picked texture away: what wore it wears the main texture	A kijelölt textúra eltávolítása: ami viselte, a fő textúrát kapja
+Give the junction a name first	Először add meg a csomópont nevét
+T junction on a main road	T alakú csomópont főúton
+The road running through goes first; the side road gives way	Az átmenő út halad elsőként; a mellékút elsőbbséget ad
+Crossroads with traffic lights	Kereszteződés jelzőlámpákkal
+Turn lanes on every arm and lights in two stages, opposite arms together	Kanyarodósávok minden ágon és jelzőlámpák két fázisban, a szemközti ágak együtt
+not saved	nincs mentve
+No junction saved yet	Még nincs mentett csomópont
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Korábban mentett csomópont megnyitása a módosításhoz (a térképeken minden másolata vele változik), vagy egy átvétele a térkép útjairól
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	A csomópont mentése egyetlen saját objektumként a tartalommappába (Ctrl+S): a felületei, minden sáv és járda útvonala, a lámpái és a pontok, ahol az utak csatlakoznak hozzá. Megjelenik az objektumok katalógusában, és úgy helyezhető le, mint bármely objektum, ahányszor csak akarod; újramentéskor minden másolat megváltozik
+Save it under another name: a junction of its own	Mentés más néven: önálló csomópont
+Place on the map	Lehelyezés a térképen
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Mentsd, majd helyezz le másolatokat az Objektumok eszközzel: mindegyik rápattan a közeli útvégekre, feléjük fordulva
+Click on the map to place the junction: it clicks onto the road ends near it	Kattints a térképre a csomópont lehelyezéséhez: rápattan a közeli útvégekre
+Build into the roads	Beépítés az utakba
+One junction made for one place: the roads there are cut back or carried on to it	Egy helyre készült csomópont: az ottani utakat megrövidíti vagy odáig meghosszabbítja
+Instead of a saved object: build this junction into the roads at one place on the map	Mentett objektum helyett: a csomópont beépítése az utakba a térkép egy pontján
+Junction saved	Csomópont mentve
+Save the junction	A csomópont mentése
+Its name (the object's file is named after it):	A neve (az objektum fájlját erről nevezzük el):
+Letters, digits, spaces; it shows in the objects' catalogue	Betűk, számjegyek, szóközök; így szerepel az objektumok katalógusában
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Ilyen nevű csomópont már el van mentve: a mentés lecseréli, és a térképeken minden másolatát is
+Save it under this name	Mentés ezen a néven
+Do not save	Mentés nélkül
+Could not read the junction	A csomópontot nem sikerült beolvasni
+Change this junction (every copy)…	A csomópont módosítása (minden másolat)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Megnyitja a mentett csomópontot a csomópontszerkesztőben: újramentve a térképeken minden másolata megváltozik
+name it to save it	nevezd el a mentéshez
+The name it is saved under and shows by in the objects' catalogue	A név, amelyen mentve van, és amely az objektumok katalógusában látszik
+Surfaces and kerbs	Felületek és szegélyek
+Roadway	Kocsiút
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	A kocsiút képe: bármely textúrafájl (mentéskor a csomópont mellé másolódik); nincs: a szerkesztő csomóponti aszfaltja
+Kerbs lowered at crossings	Szegély leengedve az átkelőknél
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Ahol gyalogátkelő találkozik a járdával, a szegély majdnem az útig leereszkedik, mindkét oldalán feljáróval, babakocsiknak és kerekesszékeknek
+Trams turn too	A villamosok is kanyarodnak
+Tram tracks run from every arm with track into every other; off: only straight on	A villamospályák minden pályás ágtól minden másikig futnak; ki: csak egyenesen
+as given	alapértelmezett
+Back to the picture given	Vissza az alapértelmezett képre
+Who goes first	Ki halad először
+Nobody	Senki
+No signs or lights: ways that cross block each other, who comes first goes first	Nincs tábla és lámpa: a keresztező útvonalak akadályozzák egymást, aki előbb ér oda, előbb halad
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Az alább bejelölt ágak a főút: forgalmuk halad először, a többiek elsőbbséget adnak; aki szembe kanyarodik, elsőbbséget ad az egyenesen haladóknak
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Minden ág bejövő sávjaihoz saját lámpa, zöld az alábbi fázisokban; aki szembe kanyarodik, elsőbbséget ad az egyenesen haladóknak. A csomópont közelében lehelyezett jelzőfejek tőle kapják a fényt
+Main road:	Főút:
+This arm is part of the main road	Ez az ág a főút része
+Tick the arms of the main road	Jelöld be a főút ágait
+Stage	Fázis
+This arm's lanes in have green in this stage	Ennek az ágnak a bejövő sávjai ebben a fázisban zöldet kapnak
+How long its green lasts	Meddig tart a zöldje
+Remove this stage	A fázis eltávolítása
+Another stage at the end of the cycle	Még egy fázis a ciklus végén
+Opposite arms together	Szemközti ágak együtt
+Back to the program given: arms facing each other green together, every other arm alone	Vissza az alapprogramra: a szemben lévő ágak együtt kapnak zöldet, a többi egyenként
+How long the yellow shows after green	Meddig világít a sárga a zöld után
+Red all round	Mindenhol piros
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	A fázisok között mindenkinek piros, hogy a csomópont kiürüljön (az utolsó másodperc piros és sárga a következőknek)
+An arm has green in no stage: its traffic never goes	Egy ág egyetlen fázisban sem kap zöldet: a forgalma soha nem indul
+Climbs	Emelkedik
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Mennyit emelkedik az ág a középponttól kifelé (− lejt): ágak különböző magasságon. A vége, ahol az út csatlakozik, ennyivel magasabban van
+A lane for all traffic	Sáv minden forgalomnak
+Buses	Buszok
+A bus lane: its surface red by the stop line	Buszsáv: a burkolata piros a megállóvonalnál
+Bicycles	Kerékpárok
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Kerékpársáv: a burkolata zöld; autók útvonala nem fut rajta (az OMSI-ban nincsenek kerékpárosok)
+How high the kerb round this corner stands over the road; 0: level	Milyen magasan áll a szegély e sarok körül az út fölött; 0: egy szintben
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Másik burkolat egy darabja az úton: kockakő, színes mező, villamospálya-ágy
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	A tetejének képe: bármely textúrafájl (mentéskor a csomópont mellé másolódik); nincs: a járdáké
+main road	főút
+give way	elsőbbséget ad
+never green	soha zöld
+green in stage	zöld a fázisban

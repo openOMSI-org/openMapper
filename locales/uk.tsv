@@ -4877,3 +4877,73 @@ Click: give it to the picked faces	Клік: дати її вибраним гр
 Click: the whole shape wears it (the main texture)	Клік: уся форма носить її (основна текстура)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Додати зображення або текстуру до текстур форми (вона копіюється до об'єкта); вибрані грані отримають її
 Take the picked texture away: what wore it wears the main texture	Прибрати вибрану текстуру: те, що її носило, отримає основну
+Give the junction a name first	Спочатку дайте перехрестю назву
+T junction on a main road	Т-подібне перехрестя на головній дорозі
+The road running through goes first; the side road gives way	Наскрізна дорога їде першою; другорядна поступається
+Crossroads with traffic lights	Хрестоподібне перехрестя зі світлофорами
+Turn lanes on every arm and lights in two stages, opposite arms together	Смуги повороту на кожному в’їзді та світлофори у дві фази, зустрічні разом
+not saved	не збережено
+No junction saved yet	Поки немає збережених перехресть
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Відкрити раніше збережене перехрестя, щоб змінити його (усі копії на картах зміняться разом із ним), або взяти з доріг на карті
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Зберегти перехрестя одним об'єктом у теці вмісту (Ctrl+S): поверхні, шляхи всіх смуг і тротуарів, світлофори та точки, де до нього приєднуються дороги. Він з'явиться в каталозі об'єктів і ставиться як будь-який об'єкт, скільки завгодно разів; при повторному збереженні змінюються всі копії
+Save it under another name: a junction of its own	Зберегти під іншою назвою: окреме перехрестя
+Place on the map	Поставити на карту
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Зберегти й ставити копії інструментом «Об'єкти»: кожна прилипає до кінців доріг поруч, повернувшись до них
+Click on the map to place the junction: it clicks onto the road ends near it	Клацніть на карті, щоб поставити перехрестя: воно прилипне до кінців доріг поруч
+Build into the roads	Вбудувати в дороги
+One junction made for one place: the roads there are cut back or carried on to it	Перехрестя для одного місця: дороги там обрізаються або продовжуються до нього
+Instead of a saved object: build this junction into the roads at one place on the map	Замість збереженого об'єкта: вбудувати перехрестя в дороги в одному місці карти
+Junction saved	Перехрестя збережено
+Save the junction	Зберегти перехрестя
+Its name (the object's file is named after it):	Його назва (за нею називається файл об'єкта):
+Letters, digits, spaces; it shows in the objects' catalogue	Літери, цифри, пробіли; так він називатиметься в каталозі об'єктів
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Перехрестя з такою назвою вже збережено: збереження замінить його та всі його копії на картах
+Save it under this name	Зберегти під цією назвою
+Do not save	Не зберігати
+Could not read the junction	Не вдалося прочитати перехрестя
+Change this junction (every copy)…	Змінити це перехрестя (усі копії)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Відкриває збережене перехрестя в редакторі: після збереження зміняться всі його копії на картах
+name it to save it	назвіть, щоб зберегти
+The name it is saved under and shows by in the objects' catalogue	Назва, під якою він зберігається і видимий у каталозі об'єктів
+Surfaces and kerbs	Поверхні та бордюри
+Roadway	Проїжджа частина
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Текстура проїжджої частини: будь-який файл (копіюється до перехрестя під час збереження); без неї: асфальт перехрестя з редактора
+Kerbs lowered at crossings	Бордюри знижено біля переходів
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Там, де пішохідний перехід підходить до тротуару, бордюр опускається майже до дороги, з пандусом з обох боків, для колясок
+Trams turn too	Трамваї повертають
+Tram tracks run from every arm with track into every other; off: only straight on	Трамвайні колії йдуть від кожного в’їзду з коліями до всіх інших; вимк.: лише прямо
+as given	за замовчуванням
+Back to the picture given	Повернути текстуру за замовчуванням
+Who goes first	Хто їде першим
+Nobody	Ніхто
+No signs or lights: ways that cross block each other, who comes first goes first	Без знаків і світлофорів: шляхи, що перетинаються, блокують один одного, хто перший, той і їде
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Позначені нижче в’їзди: головна дорога, її транспорт їде першим, інші поступаються; той, хто повертає через зустрічну, поступається тим, хто їде прямо
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Свій світлофор біля вхідних смуг кожного в’їзду, зелений у фазах нижче; той, хто повертає через зустрічну, поступається тим, хто їде прямо. Світлофорні голівки, поставлені поруч, беруть сигнал від нього
+Main road:	Головна:
+This arm is part of the main road	Цей в’їзд: частина головної дороги
+Tick the arms of the main road	Позначте в’їзди головної дороги
+Stage	Фаза
+This arm's lanes in have green in this stage	Вхідні смуги цього в’їзду в цій фазі мають зелений
+How long its green lasts	Скільки триває його зелений
+Remove this stage	Прибрати цю фазу
+Another stage at the end of the cycle	Ще одна фаза в кінці циклу
+Opposite arms together	Зустрічні разом
+Back to the program given: arms facing each other green together, every other arm alone	Повернути програму за замовчуванням: зустрічні в’їзди мають зелений разом, решта по одному
+How long the yellow shows after green	Скільки горить жовтий після зеленого
+Red all round	Червоний для всіх
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Між фазами червоний для всіх, щоб перехрестя звільнилося (остання секунда: червоний із жовтим для наступних)
+An arm has green in no stage: its traffic never goes	У в’їзду немає зеленого в жодній фазі: його транспорт ніколи не поїде
+Climbs	Ухил
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Наскільки в’їзд піднімається від центру назовні (− спускається): в’їзди на різній висоті. Його кінець, де приєднується дорога, на стільки вище
+A lane for all traffic	Смуга для всього транспорту
+Buses	Автобусів
+A bus lane: its surface red by the stop line	Автобусна смуга: біля стоп-лінії пофарбована в червоний
+Bicycles	Велосипедів
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Велосмуга: пофарбована в зелений; шляхи автомобілів по ній не йдуть (в OMSI немає велосипедистів)
+How high the kerb round this corner stands over the road; 0: level	Висота бордюру на цьому розі над дорогою; 0: врівень
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Ділянка іншого покриття на дорозі: бруківка, кольорова зона, трамвайне полотно
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Текстура його поверхні: будь-який файл (копіюється до перехрестя під час збереження); без неї: як у тротуарів
+main road	головна
+give way	поступись
+never green	немає зеленого
+green in stage	зелений у фазі

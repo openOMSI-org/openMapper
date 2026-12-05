@@ -4874,3 +4874,73 @@ Click: give it to the picked faces	按一下：套用到選取的面
 Click: the whole shape wears it (the main texture)	按一下：整個形狀使用它（主貼圖）
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	將圖片或貼圖新增到形狀的貼圖中（會複製到物件旁）；選取的面會使用它
 Take the picked texture away: what wore it wears the main texture	移除選取的貼圖：原本使用它的部分改用主貼圖
+Give the junction a name first	請先為路口命名
+T junction on a main road	主要道路上的T形路口
+The road running through goes first; the side road gives way	直行的道路優先通行，支路讓行
+Crossroads with traffic lights	設有紅綠燈的十字路口
+Turn lanes on every arm and lights in two stages, opposite arms together	每個進出口都有轉彎行車線，紅綠燈分兩個燈號階段，相對進出口同時放行
+not saved	未儲存
+No junction saved yet	尚未有已儲存的路口
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	開啟之前儲存的路口進行修改（地圖上的所有副本會隨之改變），或從地圖上的道路中取得
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	將路口作為單一物件儲存到內容資料夾 (Ctrl+S)：包括表面、每條行車線和行人路的路徑、紅綠燈，以及道路接入的點。它會出現在物件目錄中，可像其他物件一樣放置任意多次；再次儲存時所有副本都會改變
+Save it under another name: a junction of its own	另存為其他名稱：獨立的路口
+Place on the map	放置到地圖上
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	儲存後用「物件」工具放置副本：每個副本會吸附到附近的道路端點並轉向對齊
+Click on the map to place the junction: it clicks onto the road ends near it	點擊地圖放置路口：它會吸附到附近的道路端點
+Build into the roads	嵌入道路
+One junction made for one place: the roads there are cut back or carried on to it	僅用於一處的路口：該處的道路會被截短或延伸到路口
+Instead of a saved object: build this junction into the roads at one place on the map	取代已儲存的物件：將路口嵌入地圖上某一處的道路
+Junction saved	路口已儲存
+Save the junction	儲存路口
+Its name (the object's file is named after it):	名稱（物件檔案以此命名）：
+Letters, digits, spaces; it shows in the objects' catalogue	字母、數字、空格；它會以此名稱顯示在物件目錄中
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	已有同名路口：儲存將取代它及其在地圖上的所有副本
+Save it under this name	以此名稱儲存
+Do not save	不儲存
+Could not read the junction	無法讀取路口
+Change this junction (every copy)…	修改此路口（所有副本）…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	在路口編輯器中開啟已儲存的路口：再次儲存後，它在地圖上的所有副本都會改變
+name it to save it	命名後才能儲存
+The name it is saved under and shows by in the objects' catalogue	儲存時使用的名稱，亦是它在物件目錄中顯示的名稱
+Surfaces and kerbs	表面與路緣
+Roadway	行車道
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	行車道貼圖：任意貼圖檔案（儲存時會複製到路口旁）；無：編輯器的路口瀝青
+Kerbs lowered at crossings	斑馬線處降低路緣
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	斑馬線與行人路相接處，路緣降到幾乎與路面齊平，兩側設有斜台，方便嬰兒車和輪椅
+Trams turn too	電車也轉彎
+Tram tracks run from every arm with track into every other; off: only straight on	電車軌道從每個設有軌道的進出口通往其他所有進出口；關：只直行
+as given	預設
+Back to the picture given	還原預設貼圖
+Who goes first	誰先行
+Nobody	無
+No signs or lights: ways that cross block each other, who comes first goes first	無標誌和紅綠燈：交叉的路徑互相阻擋，先到者先行
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	下方剔選的進出口為主要道路：其車流優先，其他讓行；穿越對向車流轉彎的車輛讓行直行車輛
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	每個進出口的進入行車線各有一個紅綠燈，在下方燈號階段為綠燈；穿越對向車流轉彎的車輛讓行直行車輛。附近放置的燈頭從它取得訊號
+Main road:	主要道路：
+This arm is part of the main road	此進出口屬於主要道路
+Tick the arms of the main road	請剔選主要道路的進出口
+Stage	燈號階段
+This arm's lanes in have green in this stage	此進出口的進入行車線在此燈號階段為綠燈
+How long its green lasts	綠燈持續時間
+Remove this stage	移除此燈號階段
+Another stage at the end of the cycle	在週期末尾再加一個燈號階段
+Opposite arms together	相對同行
+Back to the program given: arms facing each other green together, every other arm alone	還原預設方案：相對的進出口同時綠燈，其餘進出口單獨放行
+How long the yellow shows after green	綠燈後黃燈亮多久
+Red all round	全紅
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	燈號階段之間所有方向亮紅燈，讓路口清空（最後一秒：下一階段亮紅燈加黃燈）
+An arm has green in no stage: its traffic never goes	有進出口在任何燈號階段都沒有綠燈：其車流永遠無法通行
+Climbs	斜度
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	進出口從中心向外爬升的幅度（−為下降）：進出口高度不同。道路接入的端點會相應抬高
+A lane for all traffic	供所有車輛使用的行車線
+Buses	巴士
+A bus lane: its surface red by the stop line	巴士專用線：停止線附近路面塗成紅色
+Bicycles	單車
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	單車徑：路面塗成綠色；沒有汽車路徑經過（OMSI中沒有單車騎士）
+How high the kerb round this corner stands over the road; 0: level	此轉角周圍的路緣高出路面的高度；0：齊平
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	鋪在道路上的另一種表面：鵝卵石、彩色區域、電車的軌道床
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	其頂面的貼圖：任意貼圖檔案（儲存時會複製到路口旁）；無：與行人路相同
+main road	主要道路
+give way	讓行
+never green	無綠燈
+green in stage	燈號階段綠燈

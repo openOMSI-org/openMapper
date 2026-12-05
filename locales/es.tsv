@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	Clic: dársela a las caras elegidas
 Click: the whole shape wears it (the main texture)	Clic: toda la forma la lleva (la textura principal)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Añadir una imagen o una textura a las texturas de la forma (se copia junto al objeto); las caras elegidas la reciben
 Take the picked texture away: what wore it wears the main texture	Quitar la textura elegida: lo que la llevaba lleva la textura principal
+Give the junction a name first	Dé primero un nombre al cruce
+T junction on a main road	Cruce en T en una carretera principal
+The road running through goes first; the side road gives way	La carretera que sigue de largo pasa primero; la secundaria cede el paso
+Crossroads with traffic lights	Cruce con semáforos
+Turn lanes on every arm and lights in two stages, opposite arms together	Carriles de giro en cada acceso y semáforos en dos fases, accesos opuestos juntos
+not saved	sin guardar
+No junction saved yet	Aún no hay cruces guardados
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Abrir un cruce guardado antes, para cambiarlo (todas las copias en los mapas cambian con él), o tomar uno de las carreteras del mapa
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Guardar el cruce como un objeto propio en la carpeta de contenido (Ctrl+S): sus superficies, el recorrido de cada carril y cada acera, sus semáforos y los puntos donde se unen las carreteras. Aparece en el catálogo de objetos y se coloca como cualquier objeto, todas las veces que se quiera; al guardarlo de nuevo, cambian todas las copias
+Save it under another name: a junction of its own	Guardar con otro nombre: un cruce propio
+Place on the map	Colocar en el mapa
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Guárdelo y luego coloque copias con la herramienta Objetos: cada una se ajusta a los extremos de carretera cercanos, girada hacia ellos
+Click on the map to place the junction: it clicks onto the road ends near it	Haga clic en el mapa para colocar el cruce: se ajusta a los extremos de carretera cercanos
+Build into the roads	Integrar en las carreteras
+One junction made for one place: the roads there are cut back or carried on to it	Un cruce hecho para un solo lugar: las carreteras de allí se acortan o se prolongan hasta él
+Instead of a saved object: build this junction into the roads at one place on the map	En lugar de un objeto guardado: integrar este cruce en las carreteras en un lugar del mapa
+Junction saved	Cruce guardado
+Save the junction	Guardar el cruce
+Its name (the object's file is named after it):	Su nombre (el archivo del objeto se llama así):
+Letters, digits, spaces; it shows in the objects' catalogue	Letras, cifras, espacios; así se llamará en el catálogo de objetos
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Ya hay un cruce guardado con este nombre: al guardar se sustituye, junto con todas sus copias en los mapas
+Save it under this name	Guardar con este nombre
+Do not save	No guardar
+Could not read the junction	No se pudo leer el cruce
+Change this junction (every copy)…	Cambiar este cruce (todas las copias)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Abre el cruce guardado en el editor de cruces: al guardarlo de nuevo, cambian todas sus copias en los mapas
+name it to save it	póngale nombre para guardarlo
+The name it is saved under and shows by in the objects' catalogue	El nombre con el que se guarda y aparece en el catálogo de objetos
+Surfaces and kerbs	Superficies y bordillos
+Roadway	Calzada
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Textura de la calzada: cualquier archivo de textura (se copia junto al cruce al guardarlo); ninguna: el asfalto de cruces del editor
+Kerbs lowered at crossings	Bordillos rebajados en los pasos
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Donde un paso de cebra llega a la acera, el bordillo baja casi al nivel de la calzada, con una rampa a cada lado, para cochecitos y sillas de ruedas
+Trams turn too	Los tranvías también giran
+Tram tracks run from every arm with track into every other; off: only straight on	Las vías de tranvía van de cada acceso con vía a todos los demás; desactivado: solo recto
+as given	por defecto
+Back to the picture given	Volver a la textura por defecto
+Who goes first	Quién pasa primero
+Nobody	Nadie
+No signs or lights: ways that cross block each other, who comes first goes first	Sin señales ni semáforos: las trayectorias que se cruzan se bloquean entre sí, pasa primero quien llega primero
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Los accesos marcados abajo son la carretera principal: su tráfico pasa primero, los demás ceden el paso; quien gira cruzando cede el paso al tráfico que sigue recto
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Un semáforo para los carriles de entrada de cada acceso, en verde en las fases de abajo; quien gira cruzando cede el paso al tráfico que sigue recto. Los semáforos colocados cerca del cruce toman su señal de él
+Main road:	Principal:
+This arm is part of the main road	Este acceso es parte de la carretera principal
+Tick the arms of the main road	Marque los accesos de la carretera principal
+Stage	Fase
+This arm's lanes in have green in this stage	Los carriles de entrada de este acceso tienen verde en esta fase
+How long its green lasts	Cuánto dura su verde
+Remove this stage	Quitar esta fase
+Another stage at the end of the cycle	Otra fase al final del ciclo
+Opposite arms together	Accesos opuestos juntos
+Back to the program given: arms facing each other green together, every other arm alone	Volver al programa por defecto: los accesos enfrentados en verde juntos, cada uno de los demás solo
+How long the yellow shows after green	Cuánto dura el amarillo tras el verde
+Red all round	Rojo para todos
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Entre fases, rojo para todos para que el cruce se despeje (último segundo: rojo y amarillo para los siguientes)
+An arm has green in no stage: its traffic never goes	Un acceso no tiene verde en ninguna fase: su tráfico nunca pasa
+Climbs	Pendiente
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Cuánto sube el acceso yendo del centro hacia fuera (− baja): accesos a distinta altura. Su extremo, donde se une la carretera, queda tanto más alto
+A lane for all traffic	Un carril para todo el tráfico
+Buses	Autobuses
+A bus lane: its surface red by the stop line	Un carril bus: su superficie es roja junto a la línea de detención
+Bicycles	Bicicletas
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Un carril bici: su superficie es verde; ninguna trayectoria de coches lo recorre (OMSI no tiene ciclistas)
+How high the kerb round this corner stands over the road; 0: level	Altura del bordillo de esta esquina sobre la calzada; 0: a ras
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Un parche de otra superficie sobre la carretera: adoquines, una zona de color, la plataforma de un tranvía
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Textura de su cara superior: cualquier archivo de textura (se copia junto al cruce al guardarlo); ninguna: la de las aceras
+main road	principal
+give way	ceda
+never green	nunca verde
+green in stage	verde en fase

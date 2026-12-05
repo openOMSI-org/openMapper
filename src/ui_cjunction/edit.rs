@@ -153,7 +153,7 @@ pub fn add_lane(j: &mut Junction, a: u32, l: u32, left: bool) -> Option<u32> {
             g.x += s * w;
         }
     }
-    lanes.push(GateLane { id, x: base.x + s * w, width: w, way: base.way, arrows: None });
+    lanes.push(GateLane { id, x: base.x + s * w, width: w, way: base.way, arrows: None, kind: base.kind });
     lanes.sort_by(|p, q| p.x.total_cmp(&q.x));
     Some(id)
 }
@@ -194,7 +194,7 @@ pub fn add_turn_lane(j: &mut Junction, a: u32, by_kerb: bool) -> Option<u32> {
         }
         bx
     };
-    lanes.push(GateLane { id, x, width: w, way: Way::In, arrows: Some(if by_kerb { kerb_turn } else { across }) });
+    lanes.push(GateLane { id, x, width: w, way: Way::In, arrows: Some(if by_kerb { kerb_turn } else { across }), ..Default::default() });
     lanes.sort_by(|p, q| p.x.total_cmp(&q.x));
     // (the lanes that were there give up that turn)
     let turn = if by_kerb { kerb_turn } else { across };
@@ -345,7 +345,7 @@ pub fn move_by(j: &mut Junction, sel: &Selection, v: DVec2) {
 /// A new island of `pts` (drawn), raised or painted.
 pub fn add_island(j: &mut Junction, pts: Vec<DVec2>, raised: bool) -> u32 {
     let id = j.new_id();
-    j.islands.push(Island { id, pts, raised, round: if raised { 0.5 } else { 0.0 } });
+    j.islands.push(Island { id, pts, raised, round: if raised { 0.5 } else { 0.0 }, ..Default::default() });
     id
 }
 

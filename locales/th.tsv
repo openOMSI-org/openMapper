@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	คลิก: ให้หน้าที่�
 Click: the whole shape wears it (the main texture)	คลิก: ทั้งรูปทรงใช้พื้นผิวนี้ (พื้นผิวหลัก)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	เพิ่มภาพหรือพื้นผิวลงในพื้นผิวของรูปทรง (คัดลอกไปไว้ข้างวัตถุ); หน้าที่เลือกจะได้รับพื้นผิวนั้น
 Take the picked texture away: what wore it wears the main texture	นำพื้นผิวที่เลือกออก: ส่วนที่ใช้อยู่จะใช้พื้นผิวหลักแทน
+Give the junction a name first	ตั้งชื่อทางแยกก่อน
+T junction on a main road	ทางแยกสามแพร่งบนถนนสายหลัก
+The road running through goes first; the side road gives way	ถนนที่ตรงผ่านไปก่อน ถนนข้างต้องให้ทาง
+Crossroads with traffic lights	ทางแยกสี่แพร่งพร้อมไฟจราจร
+Turn lanes on every arm and lights in two stages, opposite arms together	เลนเลี้ยวทุกแขนและไฟสองเฟส แขนตรงข้ามไปพร้อมกัน
+not saved	ยังไม่ได้บันทึก
+No junction saved yet	ยังไม่มีทางแยกที่บันทึกไว้
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	เปิดทางแยกที่เคยบันทึกไว้เพื่อแก้ไข (สำเนาทุกชิ้นบนแผนที่เปลี่ยนตาม) หรือเอามาจากถนนบนแผนที่
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	บันทึกทางแยกเป็นวัตถุชิ้นเดียวในโฟลเดอร์เนื้อหา (Ctrl+S): พื้นผิว เส้นทางของทุกเลนและทางเท้า ไฟจราจร และจุดที่ถนนมาต่อ ทางแยกจะแสดงในแค็ตตาล็อกวัตถุและวางได้เหมือนวัตถุอื่นกี่ครั้งก็ได้ เมื่อบันทึกซ้ำ สำเนาทุกชิ้นจะเปลี่ยนตาม
+Save it under another name: a junction of its own	บันทึกเป็นชื่ออื่น: ทางแยกแยกต่างหาก
+Place on the map	วางบนแผนที่
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	บันทึก แล้ววางสำเนาด้วยเครื่องมือวัตถุ: แต่ละชิ้นจะดูดติดปลายถนนที่อยู่ใกล้และหมุนให้ตรงกับถนน
+Click on the map to place the junction: it clicks onto the road ends near it	คลิกบนแผนที่เพื่อวางทางแยก: จะดูดติดปลายถนนที่อยู่ใกล้
+Build into the roads	ฝังลงในถนน
+One junction made for one place: the roads there are cut back or carried on to it	ทางแยกที่ทำสำหรับที่เดียว: ถนนตรงนั้นจะถูกตัดสั้นหรือต่อให้ถึงทางแยก
+Instead of a saved object: build this junction into the roads at one place on the map	แทนวัตถุที่บันทึกไว้: ฝังทางแยกนี้ลงในถนนที่จุดเดียวบนแผนที่
+Junction saved	บันทึกทางแยกแล้ว
+Save the junction	บันทึกทางแยก
+Its name (the object's file is named after it):	ชื่อ (ไฟล์วัตถุจะใช้ชื่อนี้):
+Letters, digits, spaces; it shows in the objects' catalogue	ตัวอักษร ตัวเลข และเว้นวรรค; ชื่อนี้จะแสดงในแค็ตตาล็อกวัตถุ
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	มีทางแยกชื่อนี้บันทึกไว้แล้ว: การบันทึกจะแทนที่มันและสำเนาทั้งหมดบนแผนที่
+Save it under this name	บันทึกด้วยชื่อนี้
+Do not save	ไม่บันทึก
+Could not read the junction	อ่านทางแยกไม่ได้
+Change this junction (every copy)…	แก้ไขทางแยกนี้ (ทุกสำเนา)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	เปิดทางแยกที่บันทึกไว้ในตัวแก้ไขทางแยก: เมื่อบันทึกซ้ำ สำเนาทุกชิ้นบนแผนที่จะเปลี่ยนตาม
+name it to save it	ตั้งชื่อเพื่อบันทึก
+The name it is saved under and shows by in the objects' catalogue	ชื่อที่ใช้บันทึกและแสดงในแค็ตตาล็อกวัตถุ
+Surfaces and kerbs	พื้นผิวและขอบทาง
+Roadway	ผิวถนน
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	พื้นผิวของผิวถนน: ไฟล์พื้นผิวใดก็ได้ (คัดลอกไว้ข้างทางแยกตอนบันทึก); ไม่ใส่: แอสฟัลต์ทางแยกของตัวแก้ไข
+Kerbs lowered at crossings	ลดขอบทางตรงทางข้าม
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	ตรงที่ทางม้าลายพบทางเท้า ขอบทางจะลดลงเกือบเสมอผิวถนน มีทางลาดสองข้าง สำหรับรถเข็นเด็กและรถเข็นวีลแชร์
+Trams turn too	รถรางก็เลี้ยว
+Tram tracks run from every arm with track into every other; off: only straight on	รางรถรางไปจากทุกแขนที่มีรางไปยังแขนอื่นที่มีรางทุกแขน; ปิด: ตรงไปเท่านั้น
+as given	ค่าเริ่มต้น
+Back to the picture given	กลับไปใช้พื้นผิวเริ่มต้น
+Who goes first	ใครไปก่อน
+Nobody	ไม่มี
+No signs or lights: ways that cross block each other, who comes first goes first	ไม่มีป้ายหรือไฟ: ทางที่ตัดกันขวางกัน ใครมาก่อนไปก่อน
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	แขนที่ติ๊กไว้ด้านล่างคือถนนสายหลัก: รถของแขนเหล่านี้ไปก่อน แขนอื่นให้ทาง; รถที่เลี้ยวตัดต้องให้ทางรถที่ไปตรง
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	ไฟจราจรหนึ่งชุดต่อเลนขาเข้าของแต่ละแขน เขียวในเฟสด้านล่าง; รถที่เลี้ยวตัดต้องให้ทางรถที่ไปตรง หัวสัญญาณที่วางใกล้ทางแยกจะรับสัญญาณจากไฟนี้
+Main road:	สายหลัก:
+This arm is part of the main road	แขนนี้เป็นส่วนหนึ่งของถนนสายหลัก
+Tick the arms of the main road	ติ๊กแขนของถนนสายหลัก
+Stage	เฟส
+This arm's lanes in have green in this stage	เลนขาเข้าของแขนนี้ได้ไฟเขียวในเฟสนี้
+How long its green lasts	ไฟเขียวของเฟสนี้นานเท่าไร
+Remove this stage	ลบเฟสนี้
+Another stage at the end of the cycle	อีกเฟสหนึ่งท้ายรอบ
+Opposite arms together	แขนตรงข้ามพร้อมกัน
+Back to the program given: arms facing each other green together, every other arm alone	กลับไปใช้โปรแกรมเริ่มต้น: แขนที่หันหน้าเข้าหากันเขียวพร้อมกัน แขนอื่นไปทีละแขน
+How long the yellow shows after green	ไฟเหลืองติดนานเท่าไรหลังไฟเขียว
+Red all round	แดงทุกทิศ
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	ระหว่างเฟส ไฟแดงทุกทิศเพื่อให้ทางแยกโล่ง (วินาทีสุดท้าย: แดงกับเหลืองสำหรับเฟสถัดไป)
+An arm has green in no stage: its traffic never goes	มีแขนที่ไม่ได้ไฟเขียวในเฟสใดเลย: รถของแขนนั้นจะไม่ได้ไป
+Climbs	ความลาดขึ้น
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	แขนไต่ขึ้นเท่าไรเมื่อออกจากศูนย์กลาง (− คือลง): แขนที่อยู่คนละระดับ ปลายแขนที่ถนนมาต่อจะสูงขึ้นเท่านั้น
+A lane for all traffic	เลนสำหรับรถทุกชนิด
+Buses	รถบัส
+A bus lane: its surface red by the stop line	เลนรถบัส: ผิวทาแดงตรงเส้นหยุด
+Bicycles	จักรยาน
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	เลนจักรยาน: ผิวทาเขียว; ไม่มีเส้นทางรถยนต์ผ่านเลนนี้ (OMSI ไม่มีนักปั่น)
+How high the kerb round this corner stands over the road; 0: level	ขอบทางรอบมุมนี้สูงกว่าถนนเท่าไร; 0: เสมอกัน
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	แผ่นพื้นผิวอื่นที่ปูบนถนน: หินปู กล่องสี ฐานรางรถราง
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	พื้นผิวด้านบน: ไฟล์พื้นผิวใดก็ได้ (คัดลอกไว้ข้างทางแยกตอนบันทึก); ไม่ใส่: เหมือนทางเท้า
+main road	สายหลัก
+give way	ให้ทาง
+never green	ไม่เคยเขียว
+green in stage	เขียวในเฟส

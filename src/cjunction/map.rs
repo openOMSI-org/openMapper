@@ -521,21 +521,83 @@ fn object_rel(doc: &Document, j: &Junction, asphalt: Option<&std::path::Path>) -
 /// Write the junction's object (its mesh, paths, helpers, and what it was made from beside
 /// it). Gives its path relative to the content folder.
 pub fn write_object(roots: &Roots, doc: &Document, j: &Junction, asphalt: Option<&std::path::Path>) -> anyhow::Result<String> {
-    let plan = j.plan();
-    anyhow::ensure!(super::geom::triangulate(&plan.roadway).is_some(), "{}", plan.problems.first().cloned().unwrap_or_else(|| tr("the junction's shape does not close", "форма перекрёстка не замыкается").to_string()));
     let rel = object_rel(doc, j, asphalt);
-    let (dir, _) = crate::editable::folder_of(roots, &rel);
     let sco = omsi_cfg::resolve_path(&roots.content, &rel);
     if sco.is_file() && Junction::spec_path(&sco).is_file() {
         return Ok(rel);
     }
+    write_at(roots, &rel, j, asphalt)?;
+    Ok(rel)
+}
+
+/// The folder saved junctions are kept in, under the content folder.
+pub const SAVED: &str = "Sceneryobjects\\openMapper\\Junctions";
+
+/// Where a junction saved under `name` is kept (`Sceneryobjects\openMapper\Junctions\<name>\<name>.sco`).
+pub fn asset_rel(name: &str) -> String {
+    let mut n = crate::editable::safe_name(name);
+    // (the old editor's custom junctions are `cj_…`: a saved one is never taken for one)
+    if n.to_lowercase().starts_with("cj_") {
+        n = format!("j_{n}");
+    }
+    format!("{SAVED}\\{n}\\{n}.sco")
+}
+
+/// The junctions saved so far: (name, path relative to the content folder), by name.
+pub fn saved(roots: &Roots) -> Vec<(String, String)> {
+    let dir = omsi_cfg::resolve_path(&roots.content, SAVED);
+    let mut out: Vec<(String, String)> = std::fs::read_dir(&dir)
+        .map(|rd| {
+            rd.flatten()
+                .filter_map(|e| {
+                    let n = e.file_name().to_string_lossy().to_string();
+                    let sco = e.path().join(format!("{n}.sco"));
+                    Junction::spec_path(&sco).is_file().then(|| {
+                        let name = Junction::read(&sco).map(|j| j.name).filter(|x| !x.is_empty()).unwrap_or_else(|| n.clone());
+                        (name, format!("{SAVED}\\{n}\\{n}.sco"))
+                    })
+                })
+                .collect()
+        })
+        .unwrap_or_default();
+    out.sort_by_key(|a| a.0.to_lowercase());
+    out
+}
+
+/// Save the junction as an object of its own, under its name: one `.sco` with its mesh, its
+/// textures beside it, every path, light and spline helper, and what it was made from (so it
+/// opens in the editor again). Every copy placed on a map takes the file as it is saved.
+/// Gives its path relative to the content folder.
+pub fn save_asset(roots: &Roots, j: &Junction, asphalt: Option<&std::path::Path>) -> anyhow::Result<String> {
+    anyhow::ensure!(!j.name.trim().is_empty(), "{}", tr("Give the junction a name first", "Сначала дайте перекрёстку имя"));
+    let rel = asset_rel(&j.name);
+    write_at(roots, &rel, j, asphalt)?;
+    Ok(rel)
+}
+
+/// The picture of the roadway: the junction's own, else the one given.
+fn asphalt_of(roots: &Roots, j: &Junction, asphalt: Option<&std::path::Path>) -> Option<std::path::PathBuf> {
+    match &j.asphalt {
+        Some(f) if std::path::Path::new(f).is_absolute() => Some(std::path::PathBuf::from(f)),
+        Some(f) => Some(roots.resolve(f)),
+        None => asphalt.map(std::path::Path::to_path_buf),
+    }
+}
+
+fn write_at(roots: &Roots, rel: &str, j: &Junction, asphalt: Option<&std::path::Path>) -> anyhow::Result<()> {
+    let plan = j.plan();
+    anyhow::ensure!(super::geom::triangulate(&plan.roadway).is_some(), "{}", plan.problems.first().cloned().unwrap_or_else(|| tr("the junction's shape does not close", "форма перекрёстка не замыкается").to_string()));
+    let (dir, _) = crate::editable::folder_of(roots, rel);
+    let sco = omsi_cfg::resolve_path(&roots.content, rel);
     let tris = j.triangles(&plan);
-    let (model, files) = super::mesh::model(&tris, asphalt);
+    let asphalt = asphalt_of(roots, j, asphalt);
+    let (model, files) = super::mesh::model(&tris, asphalt.as_deref());
     std::fs::create_dir_all(dir.join("texture"))?;
     for (src, name) in &files {
         let to = dir.join("texture").join(name);
-        if !to.exists() {
-            std::fs::copy(src, &to)?;
+        let src = if src.is_absolute() { src.clone() } else { roots.resolve(&src.to_string_lossy()) };
+        if src != to {
+            std::fs::copy(&src, &to)?;
             // (its settings and surface go with it)
             for ext in ["cfg", "surf"] {
                 let side = std::path::PathBuf::from(format!("{}.{ext}", src.display()));
@@ -547,10 +609,12 @@ pub fn write_object(roots: &Roots, doc: &Document, j: &Junction, asphalt: Option
     }
     let mut extra = j.helper_lines(&plan);
     extra.push_str(&Junction::path_lines(&j.paths(&plan)));
-    let src = crate::editable::Source { name: format!("{} ({})", tr("Junction", "Перекрёсток"), j.arms.len()), model, abs_height: true, extra, ..Default::default() };
-    crate::editable::save(roots, &rel, &src)?;
+    extra.push_str(&j.light_lines(&plan));
+    let name = if j.name.trim().is_empty() { format!("{} ({})", tr("Junction", "Перекрёсток"), j.arms.len()) } else { j.name.clone() };
+    let src = crate::editable::Source { name, model, abs_height: true, extra, ..Default::default() };
+    crate::editable::save(roots, rel, &src)?;
     crate::doc::safe::write_atomic(&Junction::spec_path(&sco), serde_json::to_string_pretty(j)?.as_bytes())?;
-    Ok(rel)
+    Ok(())
 }
 
 impl Editor {
@@ -810,7 +874,7 @@ mod tests {
         for l in lanes.iter_mut().filter(|l| l.way == super::super::Way::In) {
             l.x -= w;
         }
-        lanes.push(super::super::GateLane { id: 9, x: -w / 2.0, width: w, way: super::super::Way::In, arrows: Some(super::super::arrow::LEFT) });
+        lanes.push(super::super::GateLane { id: 9, x: -w / 2.0, width: w, way: super::super::Way::In, arrows: Some(super::super::arrow::LEFT), ..Default::default() });
         let mut d = Draft { junction: j, links: vec![None; 3], ..Default::default() };
         let joined = d.attach(ed.doc.as_ref().unwrap(), &mut assets, c);
         assert_eq!(joined, 2);
@@ -835,6 +899,49 @@ mod tests {
         let again = Draft::open(doc, &roots, k, id).unwrap();
         assert_eq!(again.junction.arms, d.junction.arms);
         assert!(again.links.iter().all(|l| l.is_some()));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+    #[test]
+    fn a_junction_saved_under_a_name_is_one_object_with_its_lights_rules_and_helpers() {
+        let (mut assets, roots, rel, dir) = fixture("asset");
+        let profile = Profile::read(&assets.spline_wait(&rel, 2000).unwrap(), false, false);
+        let mut j = Junction::default();
+        for h in [0.0, 90.0, 180.0, 270.0] {
+            j.arms.push(Arm { heading: h, road: rel.clone(), profile: profile.clone(), ..Default::default() });
+        }
+        j.sort();
+        j.arms[1].grade = 0.04;
+        j.control = super::super::Control::Lights;
+        // (unnamed, it is not saved)
+        assert!(save_asset(&roots, &j, None).is_err());
+        j.name = "cj_Market square".into();
+        let at = save_asset(&roots, &j, None).unwrap();
+        assert!(at.starts_with("Sceneryobjects\\openMapper\\Junctions\\j_cj_Market"), "{at}");
+        assert!(super::super::is_saved_junction(&at) && !super::super::is_creator_object(&at.to_lowercase()));
+        let sco = roots.resolve(&at);
+        let text = std::fs::read_to_string(&sco).unwrap();
+        assert_eq!(text.matches("[splinehelper]").count(), 4);
+        assert_eq!(text.matches("[traffic_light]").count(), 4, "a light for each arm");
+        assert!(text.matches("[use_traffic_light]").count() >= 8, "every way in waits at its light");
+        assert!(text.contains("[blockpath]"), "turning across gives way");
+        assert!(text.contains("[traffic_lights_group]"));
+        // read back as it was, listed by its name, and an object the editor knows with its
+        // helpers (which is how a copy placed on a map clicks onto the road ends)
+        assert_eq!(Junction::read(&sco).unwrap(), j);
+        assert_eq!(saved(&roots), vec![(j.name.clone(), at.clone())]);
+        let m = assets.object_wait(&at, 5000).expect("the saved object loads");
+        let plan = j.plan();
+        for (i, a) in j.arms.iter().enumerate() {
+            let e = a.at(plan.arms[i].reach, 0.0);
+            assert!(m.helpers.iter().any(|(h, _)| (h[0] as f64 - e.x).abs() < 0.2 && (h[1] as f64 - e.y).abs() < 0.2), "a helper at arm {i}'s end {e:?}: {:?}", m.helpers);
+        }
+        // the climbing arm's helper stands as high as its grade takes it
+        let e = j.arms[1].at(plan.arms[1].reach, 0.0);
+        assert!((j.rise(e) - 0.04 * plan.arms[1].reach).abs() < 0.02, "{} vs {}", j.rise(e), 0.04 * plan.arms[1].reach);
+        // saved again under its name: the same file, changed
+        j.arms[0].corner = 9.0;
+        assert_eq!(save_asset(&roots, &j, None).unwrap(), at);
+        assert_eq!(Junction::read(&sco).unwrap().arms[0].corner, 9.0);
         let _ = std::fs::remove_dir_all(&dir);
     }
 }

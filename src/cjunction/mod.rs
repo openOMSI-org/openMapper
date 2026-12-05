@@ -38,7 +38,8 @@ pub enum Way {
 }
 
 /// A lane where an arm meets its road: across the arm (m, right of its middle looking out),
-/// its height over the road's line, its width and kind (OMSI's: 0 cars, 1 pedestrians).
+/// its height over the road's line, its width and kind (OMSI's: 0 cars, 1 pedestrians, 2 rails:
+/// a tram's track).
 #[derive(Debug, Clone, Copy, PartialEq, Serialize, Deserialize)]
 pub struct Lane {
     pub x: f64,
@@ -109,7 +110,7 @@ impl Profile {
         let mut lanes: Vec<Lane> = def
             .paths
             .iter()
-            .filter(|p| p.kind == 0 || p.kind == 1)
+            .filter(|p| p.kind == 0 || p.kind == 1 || p.kind == 2)
             .map(|p| {
                 let way = match (p.direction, inward) {
                     (2, _) => Way::Both,
@@ -226,11 +227,50 @@ pub struct GateLane {
     pub way: Way,
     /// [`arrow`] bits; None: as the lane's place and the arms round give.
     pub arrows: Option<u8>,
+    /// Who it is for.
+    pub kind: LaneKind,
 }
 
 impl Default for GateLane {
     fn default() -> Self {
-        GateLane { id: 0, x: 0.0, width: 3.0, way: Way::In, arrows: None }
+        GateLane { id: 0, x: 0.0, width: 3.0, way: Way::In, arrows: None, kind: LaneKind::General }
+    }
+}
+
+/// Who a lane at the stop line is for.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default, Serialize, Deserialize)]
+pub enum LaneKind {
+    #[default]
+    General,
+    /// Buses only: its surface red, its ways through those of any lane.
+    Bus,
+    /// Bicycles: its surface green; no car's way runs along it (OMSI has no cyclists).
+    Cycle,
+}
+
+/// How traffic at the junction is ruled.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default, Serialize, Deserialize)]
+pub enum Control {
+    /// Nobody gives way: who comes first goes first (ways that cross block each other).
+    #[default]
+    Open,
+    /// The main road's arms go first; the others give way.
+    Priority,
+    /// Traffic lights: one light for each arm's lanes in, green in its stages.
+    Lights,
+}
+
+/// A stage of the light program: the arms whose lanes in have green, and for how long.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct Stage {
+    pub arms: Vec<u32>,
+    pub secs: f64,
+}
+
+impl Default for Stage {
+    fn default() -> Self {
+        Stage { arms: Vec::new(), secs: 20.0 }
     }
 }
 
@@ -266,11 +306,16 @@ pub struct Island {
     pub raised: bool,
     /// Its corners rounded this much (m).
     pub round: f64,
+    /// Not raised: a patch of another surface laid on the road (cobbles, a coloured box)
+    /// rather than hatching.
+    pub area: bool,
+    /// The picture of its top or its patch (a file); None: the footways' (or plain).
+    pub surface: Option<String>,
 }
 
 impl Default for Island {
     fn default() -> Self {
-        Island { id: 0, pts: Vec::new(), raised: true, round: 0.5 }
+        Island { id: 0, pts: Vec::new(), raised: true, round: 0.5, area: false, surface: None }
     }
 }
 
@@ -367,6 +412,10 @@ pub struct Arm {
     /// long that change takes. None: as the lanes need (none when they are the road's).
     pub hold: Option<f64>,
     pub taper: Option<f64>,
+    /// How the arm climbs going out (rise per metre; − falls): arms at different heights.
+    pub grade: f64,
+    /// The kerb round the corner after this arm this high (m) rather than the roads' own.
+    pub corner_kerb: Option<f64>,
 }
 
 impl Default for Arm {
@@ -390,6 +439,8 @@ impl Default for Arm {
             lanes: Vec::new(),
             hold: None,
             taper: None,
+            grade: 0.0,
+            corner_kerb: None,
         }
     }
 }
@@ -421,7 +472,7 @@ impl Arm {
         }
         let mut cars: Vec<&Lane> = self.profile.lanes.iter().filter(|l| l.kind == 0).collect();
         cars.sort_by(|a, b| a.x.total_cmp(&b.x));
-        cars.iter().enumerate().map(|(i, l)| GateLane { id: i as u32 + 1, x: l.x, width: l.width, way: if l.way == Way::Out { Way::Out } else { Way::In }, arrows: None }).collect()
+        cars.iter().enumerate().map(|(i, l)| GateLane { id: i as u32 + 1, x: l.x, width: l.width, way: if l.way == Way::Out { Way::Out } else { Way::In }, arrows: None, kind: LaneKind::General }).collect()
     }
 
     /// The lanes made the person's own, to be changed (the road's own taken as they are).
@@ -465,11 +516,48 @@ pub struct Junction {
     pub bends: Vec<(LinkKey, [f64; 2])>,
     /// The last name given to an arm, island or crossing.
     pub last_id: u32,
+    /// Its name, saved as an object of its own (`Sceneryobjects\openMapper\Junctions\<name>`).
+    pub name: String,
+    pub control: Control,
+    /// The main road's arms (with [`Control::Priority`]).
+    pub major: Vec<u32>,
+    /// The light program (with [`Control::Lights`]); empty: opposite arms together.
+    pub stages: Vec<Stage>,
+    /// Between stages: yellow, then red all round (s).
+    pub yellow: f64,
+    pub all_red: f64,
+    /// The roadway's picture (a file); None: the editor's junction asphalt.
+    pub asphalt: Option<String>,
+    /// The kerb lowered where a crossing meets the footway, with a ramp either side.
+    pub dropped_kerbs: bool,
+    /// Trams turn from every arm with track into every other (else only straight on).
+    pub tram_turns: bool,
 }
 
 impl Default for Junction {
     fn default() -> Self {
-        Junction { version: 2, arms: Vec::new(), crosswalk_width: 3.0, slope: [0.0, 0.0], left_hand: false, islands: Vec::new(), crossings: Vec::new(), cut: Vec::new(), added: Vec::new(), bends: Vec::new(), last_id: 0 }
+        Junction {
+            version: 3,
+            arms: Vec::new(),
+            crosswalk_width: 3.0,
+            slope: [0.0, 0.0],
+            left_hand: false,
+            islands: Vec::new(),
+            crossings: Vec::new(),
+            cut: Vec::new(),
+            added: Vec::new(),
+            bends: Vec::new(),
+            last_id: 0,
+            name: String::new(),
+            control: Control::Open,
+            major: Vec::new(),
+            stages: Vec::new(),
+            yellow: 3.0,
+            all_red: 2.0,
+            asphalt: None,
+            dropped_kerbs: true,
+            tram_turns: true,
+        }
     }
 }
 
@@ -478,6 +566,13 @@ impl Default for Junction {
 pub fn is_creator_object(file: &str) -> bool {
     let f = file.to_lowercase();
     f.contains("\\openmapper\\") && f.contains("\\cj_") && !f.contains("\\openmapper\\junctions\\")
+}
+
+/// Whether an object is a junction saved from the editor under a name
+/// (`Sceneryobjects\openMapper\Junctions\<name>\…`, not the old editor's `cj_…`).
+pub fn is_saved_junction(file: &str) -> bool {
+    let f = file.to_lowercase();
+    f.contains("\\openmapper\\junctions\\") && !f.contains("\\openmapper\\junctions\\cj_")
 }
 
 /// The least angle between two neighbouring arms the creator lets them have (degrees).

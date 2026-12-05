@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	Klik: dát ji vybraným stěnám
 Click: the whole shape wears it (the main texture)	Klik: celý tvar ji nosí (hlavní textura)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Přidat obrázek nebo texturu k texturám tvaru (zkopíruje se vedle objektu); dostanou ji vybrané stěny
 Take the picked texture away: what wore it wears the main texture	Odebrat vybranou texturu: co ji neslo, dostane hlavní texturu
+Give the junction a name first	Nejdřív dejte křižovatce jméno
+T junction on a main road	Křižovatka tvaru T na hlavní silnici
+The road running through goes first; the side road gives way	Průjezdná silnice jede první; vedlejší dává přednost
+Crossroads with traffic lights	Křižovatka se semafory
+Turn lanes on every arm and lights in two stages, opposite arms together	Odbočovací pruhy na každém rameni a semafory ve dvou fázích, protilehlá ramena společně
+not saved	neuloženo
+No junction saved yet	Zatím žádná uložená křižovatka
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Otevřít dříve uloženou křižovatku, abyste ji změnili (změní se s ní všechny kopie na mapách), nebo vzít jednu ze silnic na mapě
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Uložit křižovatku jako jeden samostatný objekt do složky obsahu (Ctrl+S): její povrchy, trasy všech pruhů a chodníků, její semafory a body, kde se k ní připojují silnice. Objeví se v katalogu objektů a umisťuje se jako každý objekt, kolikrát chcete; po novém uložení se změní všechny kopie
+Save it under another name: a junction of its own	Uložit pod jiným jménem: samostatná křižovatka
+Place on the map	Umístit na mapu
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Uložit a pak umisťovat kopie nástrojem Objekty: každá se přichytí ke koncům silnic poblíž, otočená k nim
+Click on the map to place the junction: it clicks onto the road ends near it	Klepněte na mapu a umístěte křižovatku: přichytí se ke koncům silnic poblíž
+Build into the roads	Vestavět do silnic
+One junction made for one place: the roads there are cut back or carried on to it	Křižovatka pro jedno místo: silnice tam se zkrátí nebo prodlouží až k ní
+Instead of a saved object: build this junction into the roads at one place on the map	Místo uloženého objektu: vestavět křižovatku do silnic na jednom místě mapy
+Junction saved	Křižovatka uložena
+Save the junction	Uložit křižovatku
+Its name (the object's file is named after it):	Její jméno (podle něj se jmenuje soubor objektu):
+Letters, digits, spaces; it shows in the objects' catalogue	Písmena, číslice, mezery; tak se bude jmenovat v katalogu objektů
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Křižovatka s tímto jménem už je uložena: uložení nahradí ji i všechny její kopie na mapách
+Save it under this name	Uložit pod tímto jménem
+Do not save	Neukládat
+Could not read the junction	Křižovatku se nepodařilo načíst
+Change this junction (every copy)…	Změnit tuto křižovatku (všechny kopie)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Otevře uloženou křižovatku v editoru křižovatek: po novém uložení se změní všechny její kopie na mapách
+name it to save it	pojmenujte ji pro uložení
+The name it is saved under and shows by in the objects' catalogue	Jméno, pod kterým se uloží a které je vidět v katalogu objektů
+Surfaces and kerbs	Povrchy a obrubníky
+Roadway	Vozovka
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Obrázek vozovky: libovolný soubor textury (při uložení zkopírován ke křižovatce); žádný: asfalt křižovatek z editoru
+Kerbs lowered at crossings	Snížené obrubníky u přechodů
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	Tam, kde přechod pro chodce končí u chodníku, obrubník klesá téměř k vozovce, s nájezdem po obou stranách, pro kočárky a vozíky
+Trams turn too	Tramvaje také odbočují
+Tram tracks run from every arm with track into every other; off: only straight on	Tramvajové koleje vedou z každého ramene s kolejemi do všech ostatních; vyp.: jen rovně
+as given	výchozí
+Back to the picture given	Zpět na výchozí obrázek
+Who goes first	Kdo jede první
+Nobody	Nikdo
+No signs or lights: ways that cross block each other, who comes first goes first	Bez značek a semaforů: protínající se cesty se blokují, kdo přijede první, jede první
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Níže zaškrtnutá ramena tvoří hlavní silnici: její provoz jede první, ostatní dávají přednost; kdo odbočuje přes protisměr, dává přednost provozu jedoucímu rovně
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Vlastní semafor pro vjezdové pruhy každého ramene, zelená ve fázích níže; kdo odbočuje přes protisměr, dává přednost provozu jedoucímu rovně. Návěstidla umístěná u křižovatky přebírají světlo z něj
+Main road:	Hlavní:
+This arm is part of the main road	Toto rameno je součástí hlavní silnice
+Tick the arms of the main road	Zaškrtněte ramena hlavní silnice
+Stage	Fáze
+This arm's lanes in have green in this stage	Vjezdové pruhy tohoto ramene mají v této fázi zelenou
+How long its green lasts	Jak dlouho trvá jeho zelená
+Remove this stage	Odebrat tuto fázi
+Another stage at the end of the cycle	Další fáze na konci cyklu
+Opposite arms together	Protilehlá ramena společně
+Back to the program given: arms facing each other green together, every other arm alone	Zpět na výchozí program: protilehlá ramena mají zelenou společně, každé další samo
+How long the yellow shows after green	Jak dlouho svítí žlutá po zelené
+Red all round	Červená pro všechny
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Mezi fázemi červená pro všechny, aby se křižovatka vyprázdnila (poslední sekunda červená se žlutou pro další)
+An arm has green in no stage: its traffic never goes	Rameno nemá zelenou v žádné fázi: jeho provoz nikdy nepojede
+Climbs	Stoupá
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	O kolik rameno stoupá od středu ven (− klesá): ramena v různých výškách. Jeho konec, kde se připojuje silnice, je o tolik výš
+A lane for all traffic	Pruh pro všechen provoz
+Buses	Autobusy
+A bus lane: its surface red by the stop line	Autobusový pruh: povrch červený u zastavovací čáry
+Bicycles	Kola
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Cyklistický pruh: povrch zelený; nevedou po něm cesty aut (v OMSI nejsou cyklisté)
+How high the kerb round this corner stands over the road; 0: level	Jak vysoko stojí obrubník kolem tohoto rohu nad vozovkou; 0: v rovině
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Plocha jiného povrchu položená na silnici: dlažební kostky, barevné pole, tramvajový pás
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Obrázek jeho horní plochy: libovolný soubor textury (při uložení zkopírován ke křižovatce); žádný: jako u chodníků
+main road	hlavní
+give way	dává přednost
+never green	nikdy zelená
+green in stage	zelená ve fázi

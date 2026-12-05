@@ -411,12 +411,13 @@ fn grid(p: &egui::Painter, view: &View) {
 /// The surfaces seen from above (the kerbs' faces stand on edge and are left out).
 fn surfaces(p: &egui::Painter, view: &View, tris: &[Tri]) {
     let mut mesh = egui::Mesh::default();
-    for pass in 0..3 {
+    for pass in 0..4 {
         for t in tris {
             let order = match t.stuff {
                 Stuff::Asphalt => 0,
-                Stuff::Walk(_) => 1,
-                Stuff::Paint => 2,
+                Stuff::Tint(_) | Stuff::Surface(_) => 1,
+                Stuff::Walk(_) => 2,
+                Stuff::Paint | Stuff::Rail => 3,
                 _ => continue,
             };
             if order != pass {
@@ -480,6 +481,20 @@ fn draw(cj: &ComplexJunctions, d: &Draft, p: &egui::Painter, view: &View, plan: 
         let joined = d.links.get(i).copied().flatten().is_some();
         if joined {
             p.text(end + Vec2::new(0.0, 14.0), Align2::CENTER_CENTER, tr("road", "дорога"), FontId::proportional(10.0), pal().text_dim);
+        }
+        // (who goes first, by the stop line: the main road, giving way, the light's stages)
+        let rule: Option<(String, Color32)> = match j.control {
+            crate::cjunction::Control::Open => None,
+            crate::cjunction::Control::Priority => Some(if j.major.contains(&a.id) { (tr("main road", "главная").to_string(), Color32::from_rgb(250, 210, 60)) } else { (tr("give way", "уступи").to_string(), Color32::from_rgb(240, 120, 110)) }),
+            crate::cjunction::Control::Lights => {
+                let on: Vec<String> = j.stages_now().iter().enumerate().filter(|(_, s)| s.arms.contains(&a.id)).map(|(k, _)| (k + 1).to_string()).collect();
+                Some(if on.is_empty() { (tr("never green", "нет зелёного").to_string(), Color32::from_rgb(240, 120, 110)) } else { (format!("{} {}", tr("green in stage", "зелёный в стадии"), on.join(", ")), Color32::from_rgb(110, 220, 120)) })
+            }
+        };
+        if let Some((text, col)) = rule {
+            let at = view.screen(a.at(ap.gate_t, ap.gate_kerb.0 - 1.5));
+            p.circle_filled(at, 4.0, col);
+            p.text(at + Vec2::new(6.0, 0.0), Align2::LEFT_CENTER, text, FontId::proportional(10.0), col);
         }
         // lanes
         let t0 = ap.stop.map(|s| s.1).unwrap_or(ap.gate_t);

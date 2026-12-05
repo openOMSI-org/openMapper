@@ -4879,3 +4879,73 @@ Click: give it to the picked faces	Clic: dona-la a les cares triades
 Click: the whole shape wears it (the main texture)	Clic: tota la forma la porta (la textura principal)
 Add a picture or a texture to the shape's textures (it is copied beside the object); the picked faces get it	Afegeix una imatge o una textura a les textures de la forma (es copia al costat de l'objecte); les cares triades la reben
 Take the picked texture away: what wore it wears the main texture	Treu la textura triada: el que la portava porta la textura principal
+Give the junction a name first	Posa primer un nom al creuament
+T junction on a main road	Creuament en T en una carretera principal
+The road running through goes first; the side road gives way	La carretera que continua passa primer; la secundària cedeix el pas
+Crossroads with traffic lights	Creuament amb semàfors
+Turn lanes on every arm and lights in two stages, opposite arms together	Carrils de gir a cada braç i semàfors en dues fases, braços oposats junts
+not saved	no desat
+No junction saved yet	Encara no hi ha cap creuament desat
+Open a junction saved before, to change it (every copy on the maps changes with it), or take one from the roads on the map	Obre un creuament desat abans, per canviar-lo (totes les còpies als mapes canvien amb ell), o agafa'n un de les carreteres del mapa
+Save the junction as one object of its own in the content folder (Ctrl+S): its surfaces, every lane's and footway's path, its lights and the points roads join it at. It shows in the objects' catalogue and is placed like any object, as many times as you like; saved again, every copy changes	Desa el creuament com un objecte propi a la carpeta de contingut (Ctrl+S): les seves superfícies, el recorregut de cada carril i cada vorera, els seus semàfors i els punts on s'hi uneixen les carreteres. Apareix al catàleg d'objectes i es col·loca com qualsevol objecte, tantes vegades com vulguis; en tornar-lo a desar, canvien totes les còpies
+Save it under another name: a junction of its own	Desa amb un altre nom: un creuament propi
+Place on the map	Col·loca al mapa
+Save it, then place copies with the Objects tool: each clicks onto the road ends near it, turned to meet them	Desa'l i després col·loca còpies amb l'eina Objectes: cadascuna s'ajusta als extrems de carretera propers, girada cap a ells
+Click on the map to place the junction: it clicks onto the road ends near it	Fes clic al mapa per col·locar el creuament: s'ajusta als extrems de carretera propers
+Build into the roads	Integra a les carreteres
+One junction made for one place: the roads there are cut back or carried on to it	Un creuament fet per a un sol lloc: les carreteres d'allà s'acurten o es prolonguen fins a ell
+Instead of a saved object: build this junction into the roads at one place on the map	En lloc d'un objecte desat: integra aquest creuament a les carreteres en un lloc del mapa
+Junction saved	Creuament desat
+Save the junction	Desa el creuament
+Its name (the object's file is named after it):	El seu nom (el fitxer de l'objecte es diu així):
+Letters, digits, spaces; it shows in the objects' catalogue	Lletres, xifres, espais; així es dirà al catàleg d'objectes
+A junction of this name is saved already: saving replaces it, and every copy of it on the maps	Ja hi ha un creuament desat amb aquest nom: en desar-lo se substitueix, amb totes les seves còpies als mapes
+Save it under this name	Desa amb aquest nom
+Do not save	No desis
+Could not read the junction	No s'ha pogut llegir el creuament
+Change this junction (every copy)…	Canvia aquest creuament (totes les còpies)…
+Opens the saved junction in the junction editor: saved again, every copy of it on the maps changes	Obre el creuament desat a l'editor de creuaments: en tornar-lo a desar, canvien totes les seves còpies als mapes
+name it to save it	posa-li nom per desar-lo
+The name it is saved under and shows by in the objects' catalogue	El nom amb què es desa i apareix al catàleg d'objectes
+Surfaces and kerbs	Superfícies i vorades
+Roadway	Calçada
+The roadway's picture: any texture file (copied beside the junction when it is saved); none: the editor's junction asphalt	Textura de la calçada: qualsevol fitxer de textura (es copia al costat del creuament en desar-lo); cap: l'asfalt de creuaments de l'editor
+Kerbs lowered at crossings	Vorades rebaixades als passos
+Where a zebra crossing meets the footway the kerb comes down nearly to the road, with a ramp either side, for prams and wheelchairs	On un pas de vianants arriba a la vorera, la vorada baixa gairebé al nivell de la calçada, amb una rampa a cada costat, per a cotxets i cadires de rodes
+Trams turn too	Els tramvies també giren
+Tram tracks run from every arm with track into every other; off: only straight on	Les vies de tramvia van de cada braç amb via a tots els altres; desactivat: només recte
+as given	per defecte
+Back to the picture given	Torna a la textura per defecte
+Who goes first	Qui passa primer
+Nobody	Ningú
+No signs or lights: ways that cross block each other, who comes first goes first	Sense senyals ni semàfors: els recorreguts que es creuen es bloquegen entre si, passa primer qui arriba primer
+The arms ticked below are the main road: their traffic goes first, the others give way; turning across gives way to traffic straight on	Els braços marcats a sota són la carretera principal: el seu trànsit passa primer, els altres cedeixen el pas; qui gira creuant cedeix el pas al trànsit que va recte
+A light for each arm's lanes in, green in the stages below; turning across gives way to traffic straight on. Signal heads placed near the junction take their light from it	Un semàfor per als carrils d'entrada de cada braç, en verd a les fases de sota; qui gira creuant cedeix el pas al trànsit que va recte. Els semàfors col·locats prop del creuament prenen el senyal d'ell
+Main road:	Principal:
+This arm is part of the main road	Aquest braç és part de la carretera principal
+Tick the arms of the main road	Marca els braços de la carretera principal
+Stage	Fase
+This arm's lanes in have green in this stage	Els carrils d'entrada d'aquest braç tenen verd en aquesta fase
+How long its green lasts	Quant dura el seu verd
+Remove this stage	Treu aquesta fase
+Another stage at the end of the cycle	Una altra fase al final del cicle
+Opposite arms together	Braços oposats junts
+Back to the program given: arms facing each other green together, every other arm alone	Torna al programa per defecte: els braços enfrontats en verd junts, cadascun dels altres sol
+How long the yellow shows after green	Quant dura el groc després del verd
+Red all round	Vermell per a tots
+Between stages, red for everyone so the junction clears (its last second red and yellow for the next)	Entre fases, vermell per a tots perquè el creuament es buidi (darrer segon: vermell i groc per als següents)
+An arm has green in no stage: its traffic never goes	Un braç no té verd en cap fase: el seu trànsit no passa mai
+Climbs	Pendent
+How the arm climbs going out from the centre (− falls): arms at different heights. Its end, where the road joins, is that much higher	Quant puja el braç anant del centre cap enfora (− baixa): braços a diferent altura. El seu extrem, on s'uneix la carretera, queda tant més alt
+A lane for all traffic	Un carril per a tot el trànsit
+Buses	Autobusos
+A bus lane: its surface red by the stop line	Un carril bus: la seva superfície és vermella vora la línia de detenció
+Bicycles	Bicicletes
+A cycle lane: its surface green; no car's way runs along it (OMSI has no cyclists)	Un carril bici: la seva superfície és verda; cap recorregut de cotxes hi passa (l'OMSI no té ciclistes)
+How high the kerb round this corner stands over the road; 0: level	Alçada de la vorada d'aquesta cantonada sobre la carretera; 0: a ras
+A patch of another surface laid on the road: cobbles, a coloured box, a tram's track bed	Un tros d'una altra superfície posat sobre la carretera: llambordes, una zona de color, la plataforma d'un tramvia
+Its top's picture: any texture file (copied beside the junction when it is saved); none: the footways'	Textura de la seva cara superior: qualsevol fitxer de textura (es copia al costat del creuament en desar-lo); cap: la de les voreres
+main road	principal
+give way	cedeix
+never green	mai verd
+green in stage	verd a la fase
