@@ -31,9 +31,8 @@ pub fn copied_profile() -> Option<String> {
     PROFILE.lock().ok().and_then(|p| p.clone())
 }
 
-/// MERGE HOOK (presets toolbox): "Save as preset…" for the selection. The preset system is
-/// being built on its own branch; at the merge this pushes its "save as preset" action instead.
-/// Until then the selection is kept for other maps as a saved group, the nearest thing there is.
+/// "Save as preset…" for the selection: the toolbox opens with the selection's preset form
+/// (`presets::save_selection_dialog`, run by the action).
 fn save_as_preset(actions: &mut Vec<Action>) {
     actions.push(Action::SavedGroups);
 }

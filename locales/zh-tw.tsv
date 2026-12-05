@@ -4817,12 +4817,12 @@ Choose the main texture first: a season's picture stands in for it	請先選擇�
 Choose the season's picture	選擇季節圖片
 Season's picture set	已設定季節圖片
 Pick a road, two lines (kerbs, road edges) or the splines round an outline first	請先選取一條道路、兩條線（路緣、路邊）或圍成輪廓的 Spline
-That spline has no width to make a shape of	該 Spline 沒有可構成形狀的寬度
+That spline has no width to make a shape of	該 Spline 沒有可構成形狀的闊度
 The picked splines do not make one outline: they have to join end to end (or pick two lines)	選取的 Spline 無法構成一個輪廓：它們必須首尾相連（或選取兩條線）
 Export to o3d	匯出為 o3d
 Exported to o3d	已匯出為 o3d
 Create shape from edges	由邊緣建立形狀
-A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	選取的道路和 Spline 之間的形狀：一條道路時為沿道路的整個寬度；兩條線（路緣、路邊）時為它們之間的空間；首尾相連圍成輪廓的 Spline 時為其圍住的區域
+A shape between the picked roads and splines: one road, its whole width along it; two lines (kerbs, road edges), the space between them; splines joining round an outline, what they close	選取的道路和 Spline 之間的形狀：一條道路時為沿道路的整個闊度；兩條線（路緣、路邊）時為它們之間的空間；首尾相連圍成輪廓的 Spline 時為其圍住的區域
 Draw shape	繪製形狀
 Mesh resolution (m)	網格解析度 (m)
 The shape's mesh as an .o3d, OMSI's own model format, its textures beside it	形狀的網格匯出為 .o3d（OMSI 自己的模型格式），貼圖放在旁邊

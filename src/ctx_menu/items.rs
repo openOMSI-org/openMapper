@@ -603,7 +603,6 @@ pub fn items(t: &Target, f: &Facts) -> Vec<Item> {
             v.push(on(Do::Hide, unless(f.objects > 0, tr("Only objects can be hidden", "Скрыть можно только объекты"))));
             v.push(ok(Do::Lock));
             v.push(Item::Sep);
-            // MERGE HOOK (presets toolbox): see `run::save_as_preset`
             v.push(ok(Do::SavePreset));
             v.push(ok(Do::ExportModel));
             v.push(Item::Sep);

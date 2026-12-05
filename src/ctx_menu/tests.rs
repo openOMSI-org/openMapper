@@ -225,8 +225,7 @@ fn the_clipboard_and_window_entries_ask_the_app() {
     assert!(matches!(&a[..], [Action::RevealAsset(r)] if r == "Sceneryobjects\\x.sco"));
     let (a, _) = act(&mut ed, Do::SplineEditor("Splines\\road.sli".into()), t, at);
     assert!(matches!(&a[..], [Action::SplineEditor(Some(_))]));
-    // MERGE HOOK (presets toolbox): until the presets are merged, "Save as preset…" keeps the
-    // selection as a saved group
+    // "Save as preset…" opens the toolbox on the selection's preset form
     let (a, _) = act(&mut ed, Do::SavePreset, Target::Many(2), at);
     assert!(matches!(a[..], [Action::SavedGroups]));
     // the coordinates go to the clipboard
