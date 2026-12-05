@@ -17,7 +17,7 @@ use crate::ui_shape::ShapeAction;
 
 impl App {
     /// Each frame, after the mesh's: the shape selected alone opened (or let go), where it
-    /// stands, what the cursor is on in the node mode, its mesh made again and its files
+    /// stands, what the cursor is on in the vertex mode, its mesh made again and its files
     /// written once a change has rested.
     pub(super) fn shape_frame(&mut self) {
         let Some(roots) = self.roots.clone() else { return };
@@ -26,7 +26,17 @@ impl App {
         {
             self.shape_hook(&h);
         }
-        // (the object's source is read by the mesh's session: a shape is one with strips)
+        // (an outline clicked out on the map: the shape made of it)
+        if let Some(pts) = self.ed.shape_new.take()
+            && let Err(e) = self.new_shape(&pts)
+        {
+            self.ed.error(e.to_string());
+        }
+        // (another tool chosen: the outline being clicked out is let go)
+        if self.ed.shape_drawing() && self.ed.tool != crate::editor::Tool::Select {
+            self.ed.shape_draw = None;
+        }
+        // (the object's source is read by the mesh's session: a shape is one with vertices of its own)
         let want = self.ed.mesh.as_ref().filter(|m| m.src.shape.is_some() && self.ed.selected == Some(m.inst) && self.ed.selection().len() == 1).map(|m| (m.rel.clone(), m.inst, m.src.clone()));
         let keep = match (&self.ed.shape, &want) {
             (Some(s), Some((rel, inst, _))) => s.rel.eq_ignore_ascii_case(rel) && s.inst == *inst,
@@ -110,8 +120,8 @@ impl App {
         }
     }
 
-    /// Into the node mode of the selected shape, or out of it: whether the selection is a
-    /// shape (a Tab on one never opens its mesh's edit mode, which the strips would undo).
+    /// Into the vertex mode of the selected shape, or out of it: whether the selection is a
+    /// shape (a Tab on one never opens its mesh's edit mode, which its vertices would undo).
     pub(super) fn shape_toggle(&mut self) -> bool {
         let Some(s) = self.ed.shape.as_mut().filter(|s| self.ed.selected == Some(s.inst)) else { return false };
         if s.editing {
@@ -129,9 +139,19 @@ impl App {
         true
     }
 
-    /// A key in the node mode: whether it was taken.
+    /// A key while an outline is clicked out, or in the vertex mode: whether it was taken.
     pub(super) fn shape_key(&mut self, code: KeyCode) -> bool {
         let (ctrl, shift) = (self.keys.ctrl, self.keys.shift);
+        if self.ed.shape_drawing() {
+            match code {
+                KeyCode::Escape | KeyCode::Backspace => {
+                    self.ed.shape_draw_back();
+                }
+                KeyCode::Enter | KeyCode::NumpadEnter => self.ed.finish_shape_draw(),
+                _ => return false,
+            }
+            return true;
+        }
         if code == KeyCode::Tab && !ctrl {
             return self.shape_toggle();
         }
@@ -145,13 +165,16 @@ impl App {
                     self.shape_toggle();
                 }
             }
-            KeyCode::Delete | KeyCode::Backspace => s.delete_selected(),
+            KeyCode::Delete | KeyCode::Backspace => {
+                if !s.delete_selected() && !s.sel.is_empty() {
+                    self.ed.toast(tr("The outline keeps three vertices at least", "У контура остаётся не меньше трёх вершин"));
+                }
+            }
             KeyCode::KeyZ if ctrl && shift => s.redo(),
             KeyCode::KeyZ if ctrl => s.undo(),
             KeyCode::KeyY if ctrl => s.redo(),
             KeyCode::KeyA if !ctrl => crate::ui_shape::select_all(s),
             KeyCode::KeyI if !ctrl => s.insert_after_selected(),
-            KeyCode::KeyN if !ctrl => crate::ui_shape::add_strip(s),
             _ => return false,
         }
         true
@@ -160,7 +183,12 @@ impl App {
     pub(super) fn shape_action(&mut self, a: ShapeAction) {
         let result = (|| -> anyhow::Result<()> {
             match a {
-                ShapeAction::New => self.new_shape()?,
+                ShapeAction::New => self.ed.start_shape_draw(None),
+                ShapeAction::Hole => {
+                    if let Some(inst) = self.ed.shape.as_ref().map(|s| s.inst) {
+                        self.ed.start_shape_draw(Some(inst));
+                    }
+                }
                 ShapeAction::ToggleEdit => {
                     self.shape_toggle();
                 }
@@ -186,19 +214,20 @@ impl App {
         }
     }
 
-    /// A new shape (three strips of three nodes, 6 m square) in the middle of the view, laid on
-    /// what is there, selected with its nodes being edited.
-    fn new_shape(&mut self) -> anyhow::Result<()> {
-        let Some(doc) = self.ed.doc.as_ref() else { return Ok(()) };
-        let c = self.cam.target.truncate();
-        let at = DVec3::new(c.x, c.y, doc.ground(c));
-        self.new_shape_at(at, CustomShape::grid(3, 3, 6.0, 6.0))
+    /// A new shape of the outline clicked out on the map (world points): its object stands in
+    /// the middle of them, selected with its vertices being edited.
+    fn new_shape(&mut self, pts: &[DVec3]) -> anyhow::Result<()> {
+        let n = pts.len().max(1) as f64;
+        let at = pts.iter().sum::<DVec3>() / n;
+        let shape = CustomShape::outline(pts.iter().map(|p| (*p - at).as_vec3()).collect());
+        self.new_shape_at(at, shape)
     }
 
     /// `OPENMAPPER_SHAPE=<dx>,<dy>[,<length>,<width>]` (with a map, at the 40th frame): a shape
-    /// along the road nearest that point from the map's middle (three strips of nine nodes,
-    /// 24 × 6 m), laid on it with Fit To Mesh; `OPENMAPPER_SHAPE_TEX=<picture>` lays that picture
-    /// on it, `OPENMAPPER_SHAPE_DONE` leaves the node mode. For checks with no one at the screen.
+    /// along the road nearest that point from the map's middle (an outline of 18 vertices,
+    /// 24 × 6 m), laid on it with Fit To Mesh; `OPENMAPPER_SHAPE_HOLE` cuts a hole in it and
+    /// raises a vertex inside, `OPENMAPPER_SHAPE_TEX=<picture>` lays that picture on it,
+    /// `OPENMAPPER_SHAPE_DONE` leaves the vertex mode. For checks with no one at the screen.
     fn shape_hook(&mut self, h: &str) {
         let v: Vec<f64> = h.split(',').filter_map(|x| x.trim().parse().ok()).collect();
         let Some(doc) = self.ed.doc.as_ref() else { return };
@@ -221,23 +250,18 @@ impl App {
             }
         }
         let Some((_, curve, mid)) = best else { return };
-        let strips: Vec<crate::shape::Strip> = [-0.5, 0.0, 0.5]
-            .iter()
-            .map(|f| crate::shape::Strip {
-                nodes: (0..9).map(|i| {
-                    let s = (mid - len / 2.0 + len * i as f64 / 8.0).clamp(0.0, curve.length);
-                    omsi_geometry::skewed_point(&curve, s, f * wid, 0.0).0
-                }).map(|q| q.as_vec3()).collect(),
-            })
-            .collect();
+        // (its outline: along the road's left side, back along its right)
+        let side = |f: f64| -> Vec<DVec3> { (0..9).map(|i| omsi_geometry::skewed_point(&curve, (mid - len / 2.0 + len * i as f64 / 8.0).clamp(0.0, curve.length), f * wid, 0.0).0).collect() };
+        let mut pts = side(-0.5);
+        pts.extend(side(0.5).into_iter().rev());
         let origin = curve.point_at(mid);
-        let mut shape = CustomShape::grid(2, 2, 1.0, 1.0);
-        shape.strips = strips.into_iter().map(|mut s| {
-            for q in &mut s.nodes {
-                *q -= origin.as_vec3();
-            }
-            s
-        }).collect();
+        let mut shape = CustomShape::outline(pts.iter().map(|q| (*q - origin).as_vec3()).collect());
+        // (a hole in the middle of it, and a vertex inside raised for a relief)
+        if std::env::var_os("OPENMAPPER_SHAPE_HOLE").is_some() {
+            let c = omsi_geometry::skewed_point(&curve, mid + len * 0.2, 0.0, 0.0).0 - origin;
+            shape.add_hole([(-1.0, -1.0), (1.0, -1.0), (1.0, 1.0), (-1.0, 1.0)].iter().map(|(x, y)| (c + DVec3::new(*x, *y, 0.0)).as_vec3()).collect());
+            shape.add_inner(glam::Vec3::new(0.0, 0.0, 0.5));
+        }
         shape.fit.step = 0.5;
         if let Some(lift) = std::env::var("OPENMAPPER_SHAPE_LIFT").ok().and_then(|v| v.parse().ok()) {
             shape.fit.offset = lift;
@@ -257,13 +281,13 @@ impl App {
         }
         if std::env::var_os("OPENMAPPER_CAM").is_none() {
             // (seen from the side, a little below the middle of the view)
-            self.cam.jump_to(origin + DVec3::new(0.0, 6.0, 0.0), 30.0);
+            self.cam.jump_to(origin + DVec3::new(0.0, -4.0, 0.0), 30.0);
             self.cam.pitch = 30.0;
         }
         log::info!("shape check: made at ({:.1}, {:.1}, {:.2}) on a road of radius {:.1}", origin.x, origin.y, origin.z, curve.radius);
     }
 
-    /// A new shape with its object's origin at `at`, put on the map, selected and its nodes
+    /// A new shape with its object's origin at `at`, put on the map, selected and its vertices
     /// being edited.
     fn new_shape_at(&mut self, at: DVec3, shape: CustomShape) -> anyhow::Result<()> {
         let Some(roots) = self.roots.clone() else { return Ok(()) };
@@ -272,7 +296,7 @@ impl App {
         let tex = editable::folder_of(&roots, &rel).0.join("texture");
         crate::shape_edit::write_uv_check(&tex)?;
         let Some(sel) = self.add_map_object_abs_pending(&roots, &rel, &src, at)? else {
-            anyhow::bail!("{}", tr("The middle of the view is outside the map", "Середина вида вне карты"));
+            anyhow::bail!("{}", tr("The shape lies outside the map", "Форма вне карты"));
         };
         self.lib.start_scan(&roots);
         self.ed.select(Some(sel));
@@ -282,7 +306,7 @@ impl App {
         self.ed.shape = Some(s);
         self.ed.set_tool(crate::editor::Tool::Select);
         self.ed.xform = crate::editor::Xform::Select;
-        self.ed.toast(tr("Custom shape made: drag its nodes, Ctrl+click adds one, Tab when done", "Произвольная форма создана: тащите узлы, Ctrl+клик добавляет узел, Tab — готово"));
+        self.ed.toast(tr("Custom shape made: drag its vertices, Ctrl+click adds one, Tab when done", "Произвольная форма создана: тащите вершины, Ctrl+клик добавляет вершину, Tab — готово"));
         Ok(())
     }
 
@@ -333,10 +357,10 @@ fn build(s: &mut Session, doc: Option<&crate::doc::Document>, assets: Option<&mu
     s.cover = cover;
 }
 
-/// The world box of the shape's nodes.
+/// The world box of the shape's vertices.
 fn world_box(s: &Session) -> (DVec2, DVec2) {
     let (mut lo, mut hi) = (DVec2::splat(f64::INFINITY), DVec2::splat(f64::NEG_INFINITY));
-    for (_, p) in s.shape().nodes() {
+    for (_, p) in s.shape().vertices() {
         let w = s.place.transform_point3(p.as_dvec3()).truncate();
         lo = lo.min(w);
         hi = hi.max(w);

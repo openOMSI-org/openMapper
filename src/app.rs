@@ -674,10 +674,11 @@ impl ApplicationHandler for App {
                                         self.ed.hover_ray(assets, &self.lib, o, d);
                                     }
                                 }
-                            } else if self.ed.shape_editing() {
-                                // (a custom shape's nodes: a press on a node, a line or a handle,
-                                // or a Ctrl+click putting a node in, is the editor's; else a box)
-                                let picks = on_gizmo || self.keys.ctrl || self.ed.shape.as_ref().is_some_and(|s| s.hover.is_some());
+                            } else if self.ed.shape_editing() || self.ed.shape_drawing() {
+                                // (a custom shape's vertices: a press on a vertex, an edge or a
+                                // handle, a Ctrl+click putting a vertex in, or a vertex of an
+                                // outline being clicked out, is the editor's; else a box)
+                                let picks = on_gizmo || self.keys.ctrl || self.ed.shape_drawing() || self.ed.shape.as_ref().is_some_and(|s| s.hover.is_some());
                                 if picks {
                                     self.mouse.left = true;
                                     self.mouse.press = self.mouse.pos;

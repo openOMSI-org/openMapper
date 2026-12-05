@@ -300,7 +300,7 @@ mod tests {
             inv.transform_point3(lay(cover, &ground, w, off)).as_vec3()
         };
         let mut s = shape.clone();
-        s.fit_nodes(&fit);
+        s.fit_vertices(&fit);
         let m = s.mesh(Some(&fit));
         m.positions.iter().map(|p| place.transform_point3(p.as_dvec3())).collect()
     }
@@ -311,8 +311,8 @@ mod tests {
         let mut a = assets();
         road(&mut a);
         let cover = Cover::gather(&doc, &mut a, DVec2::new(80.0, 40.0), DVec2::new(160.0, 140.0), None, [false; 3]);
-        // (a 6 m × 3 m plate, two strips of three nodes, its points cut to 0.5 m)
-        let mut shape = CustomShape::grid(2, 3, 6.0, 3.0);
+        // (a 6 m × 3 m plate of six vertices, its points cut to 0.5 m)
+        let mut shape = CustomShape::outline([(-3.0, -1.5), (0.0, -1.5), (3.0, -1.5), (3.0, 1.5), (0.0, 1.5), (-3.0, 1.5)].iter().map(|(x, y)| Vec3::new(*x, *y, 0.0)).collect());
         shape.fit.step = 0.5;
         // (dragged in steps along the road's centre, turned with it)
         for s in [10.0, 22.0, 30.0, 44.0] {
