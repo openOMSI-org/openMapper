@@ -4,6 +4,11 @@ Releases are tagged `v<version>`; the downloads are on the
 [Releases](https://github.com/turbo-devv/openMapper/releases) page, each with the notes of its
 version from this file.
 
+## 0.3.2 - 2026-12-05
+
+### Fixed
+- **Ground layers cut off at the bottom** (#165): with many ground textures the Paint tool's list ran past the bottom of the window and the last layers could not be reached. Past eight layers the list now scrolls in a box of its own, the layer chosen (or just added, moved or removed) is brought into view, and the whole Paint panel scrolls when the window is too short for it.
+
 ## 0.3.1 - 2026-12-04
 
 ### Changed

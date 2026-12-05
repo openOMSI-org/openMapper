@@ -62,7 +62,10 @@ fn tool_body(
         }
         Tool::Logic => logic_panel(ui, st, ed, lib, thumbs, wanted, actions),
         Tool::Terrain => terrain_panel(ui, st, ed, actions),
-        Tool::Paint => paint_panel(ui, st, ed, swatches, wanted_swatches, actions),
+        // (with many layers and the auto-paint below them it is taller than a short window)
+        Tool::Paint => {
+            egui::ScrollArea::vertical().id_salt("paint scroll").auto_shrink([false, true]).show(ui, |ui| paint_panel(ui, st, ed, swatches, wanted_swatches, actions));
+        }
         Tool::Tiles => {
             let n = ed.doc.as_ref().map(|d| d.tiles.len()).unwrap_or(0);
             ui.label(tr("Click beside the map to add a 300 × 300 m tile. Right-click a tile to remove it.", "Клик рядом с картой: добавить тайл 300 × 300 м. Правый клик по тайлу: удалить."));
@@ -694,32 +697,44 @@ pub(super) fn paint_panel(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, 
     let mut remove: Option<usize> = None;
     let mut move_layer: Option<bool> = None;
     let n = doc.global.ground_textures.len();
+    // (past 8 layers the list scrolls in a box of its own, so the buttons below stay next to
+    // it; the chosen layer is brought into view when it changes, by Add, a move or Remove)
+    const ROW: f32 = 38.0;
+    let seen_id = egui::Id::new("paint layer seen");
+    let seen = ui.data(|d| d.get_temp::<usize>(seen_id));
+    let reveal = seen != Some(ed.paint_layer);
+    ui.data_mut(|d| d.insert_temp(seen_id, ed.paint_layer));
     Frame::new().fill(pal().field).stroke(Stroke::new(1.0, pal().border)).show(ui, |ui| {
         ui.set_width(ui.available_width());
-        ui.spacing_mut().item_spacing.y = 0.0;
-        for i in 0..n {
-            let g = &doc.global.ground_textures[i];
-            let on = ed.paint_layer == i;
-            let (rect, resp) = ui.allocate_exact_size(Vec2::new(ui.available_width(), 38.0), Sense::click());
-            ui.painter().rect_filled(rect, CornerRadius::ZERO, pal().row_fill(on, resp.hovered(), false));
-            let sw = egui::Rect::from_min_size(rect.min + Vec2::new(3.0, 3.0), Vec2::splat(32.0));
-            match swatches.get(&g.texture.to_lowercase()) {
-                Some(h) => {
-                    egui::Image::new((h.id(), sw.size())).paint_at(ui, sw);
+        egui::ScrollArea::vertical().id_salt("ground layers").max_height(ROW * 8.0).auto_shrink([false, true]).show(ui, |ui| {
+            ui.spacing_mut().item_spacing.y = 0.0;
+            for i in 0..n {
+                let g = &doc.global.ground_textures[i];
+                let on = ed.paint_layer == i;
+                let (rect, resp) = ui.allocate_exact_size(Vec2::new(ui.available_width(), ROW), Sense::click());
+                if on && reveal {
+                    ui.scroll_to_rect(rect, None);
                 }
-                None => wanted.push(g.texture.clone()),
+                ui.painter().rect_filled(rect, CornerRadius::ZERO, pal().row_fill(on, resp.hovered(), false));
+                let sw = egui::Rect::from_min_size(rect.min + Vec2::new(3.0, 3.0), Vec2::splat(32.0));
+                match swatches.get(&g.texture.to_lowercase()) {
+                    Some(h) => {
+                        egui::Image::new((h.id(), sw.size())).paint_at(ui, sw);
+                    }
+                    None => wanted.push(g.texture.clone()),
+                }
+                let name = std::path::Path::new(&g.texture.replace('\\', "/")).file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_default();
+                ui.painter().text(rect.min + Vec2::new(42.0, 12.0), egui::Align2::LEFT_CENTER, name, egui::FontId::proportional(13.0), pal().row_text(on));
+                let sub = if i == 0 { tr("base ground", "основа").to_string() } else { format!("{} {}", tr("layer", "слой"), i) };
+                ui.painter().text(rect.min + Vec2::new(42.0, 27.0), egui::Align2::LEFT_CENTER, sub, egui::FontId::proportional(11.0), pal().text_dim);
+                if resp.hovered() {
+                    st.status_help = Some(g.texture.clone());
+                }
+                if resp.clicked() {
+                    ed.paint_layer = i;
+                }
             }
-            let name = std::path::Path::new(&g.texture.replace('\\', "/")).file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_default();
-            ui.painter().text(rect.min + Vec2::new(42.0, 12.0), egui::Align2::LEFT_CENTER, name, egui::FontId::proportional(13.0), pal().row_text(on));
-            let sub = if i == 0 { tr("base ground", "основа").to_string() } else { format!("{} {}", tr("layer", "слой"), i) };
-            ui.painter().text(rect.min + Vec2::new(42.0, 27.0), egui::Align2::LEFT_CENTER, sub, egui::FontId::proportional(11.0), pal().text_dim);
-            if resp.hovered() {
-                st.status_help = Some(g.texture.clone());
-            }
-            if resp.clicked() {
-                ed.paint_layer = i;
-            }
-        }
+        });
     });
     ui.horizontal(|ui| {
         if ui.button(icons::labelled(Icon::Add, tr("Add…", "Добавить…"))).clicked() {
