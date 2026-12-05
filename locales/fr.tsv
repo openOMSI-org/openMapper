@@ -4594,3 +4594,75 @@ Tile added:	Tuile ajoutée :
 Its ends are too close together	Ses extrémités sont trop proches
 There is a tile here already	Il y a déjà une tuile ici
 Only a free object can go onto a road	Seul un objet libre peut être placé sur une route
+files missing on this install:	fichiers manquants dans cette installation :
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	cliquez pour le poser ; R ou Ctrl+molette le tourne, Shift le pose librement, Esc termine
+Place preset	Placement du préréglage
+put down:	posés :
+the rest is off the map	le reste est hors de la carte
+joined to roads:	reliés aux routes :
+Save as preset…	Enregistrer comme préréglage…
+Toolbox…	Boîte à outils…
+Crossings	Passages piétons
+Nature	Nature
+Street furniture	Mobilier urbain
+Select what to keep as a preset in the view first	Sélectionnez d'abord dans la vue ce qu'il faut garder comme préréglage
+Toolbox	Boîte à outils
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Garder la sélection de la vue comme préréglage : objets, routes avec leurs liaisons, passages piétons, feux et voies
+Select what to keep in the view first	Sélectionnez d'abord dans la vue ce qu'il faut garder
+Take in presets shared as .ompreset files	Importer des préréglages partagés en fichiers .ompreset
+openMapper preset	Préréglage openMapper
+Presets taken in:	Préréglages importés :
+Read the presets folder again	Relire le dossier des préréglages
+Search by name, category or tag	Rechercher par nom, catégorie ou étiquette
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Aucun préréglage pour l'instant : sélectionnez des éléments dans la vue (un arrêt avec son abribus, un passage piéton avec ses feux) et enregistrez-les comme préréglage.
+Shapes	Formes
+Made by openMapper as objects of the map, to change after	Créées par openMapper comme objets de la carte, modifiables ensuite
+Putting down	Placement
+Stop putting it down (Esc)	Arrêter le placement (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Cliquez dans la vue pour le poser. R / Shift+R ou Ctrl+molette le tournent ; une extrémité libre de route proche l'accroche (Shift : poser librement)
+Missing on this install:	Manquants dans cette installation :
+Leave out what uses them	Omettre ce qui les utilise
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Sinon, ils vont quand même dans la carte, affichés comme marqueurs, et apparaissent une fois les fichiers installés
+Tags:	Étiquettes :
+objects:	objets :
+splines:	splines :
+Files missing on this install:	Fichiers manquants dans cette installation :
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Clic : le poser là où vous cliquez. Glisser sur la carte : le poser là. Clic droit : plus
+Put down	Poser
+Click in the view to put it down, as often as wanted	Cliquez dans la vue pour le poser, autant de fois que voulu
+Not a favourite	Retirer des favoris
+Favourite	Ajouter aux favoris
+Favourites are listed first	Les favoris sont listés en premier
+Rename, category, tags…	Renommer, catégorie, étiquettes…
+Change its name, category, tags and description	Modifier son nom, sa catégorie, ses étiquettes et sa description
+Update from the selection…	Mettre à jour depuis la sélection…
+What is selected in the view becomes this preset's content (its name and category stay)	La sélection de la vue devient le contenu de ce préréglage (son nom et sa catégorie restent)
+Select what it should hold in the view first	Sélectionnez d'abord dans la vue ce qu'il doit contenir
+Save it as one .ompreset file to share	L'enregistrer en un seul fichier .ompreset à partager
+Preset saved:	Préréglage enregistré :
+Move it to openMapper's bin	Le mettre dans la corbeille d'openMapper
+Update preset	Mettre à jour le préréglage
+Save as preset	Enregistrer comme préréglage
+drawing…	dessin…
+Picture from the view	Image de la vue
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Prendre le centre de la vue 3D comme image (cadrez d'abord la sélection : F la regarde)
+Plan picture	Image en plan
+Draw the picture from above again, as a plan	Redessiner l'image vue de dessus, en plan
+Bus stop with shelter	Arrêt de bus avec abribus
+Category	Catégorie
+Choose a category the toolbox has	Choisir une catégorie existante de la boîte à outils
+Tags	Étiquettes
+tram, shelter, city	tram, abribus, ville
+Words to find it by, separated by commas	Mots pour le retrouver, séparés par des virgules
+Keep it in the toolbox, for every map	Le garder dans la boîte à outils, pour toutes les cartes
+Give it a name first	Donnez-lui d'abord un nom
+Preset updated	Préréglage mis à jour
+Preset saved	Préréglage enregistré
+The preset could not be saved	Le préréglage n'a pas pu être enregistré
+Preset	Préréglage
+Presets of one category are listed together	Les préréglages d'une même catégorie sont listés ensemble
+Keep the changes	Garder les modifications
+Delete preset	Supprimer le préréglage
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	va dans la corbeille d'openMapper (content/openMapper/bin/presets), d'où il peut être récupéré.
+Move the preset to the bin	Mettre le préréglage à la corbeille
+Keep the preset	Garder le préréglage

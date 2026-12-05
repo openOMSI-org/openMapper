@@ -4596,3 +4596,75 @@ Tile added:	Kafelek dodany:
 Its ends are too close together	Jego końce są zbyt blisko siebie
 There is a tile here already	Jest tu już kafelek
 Only a free object can go onto a road	Na drogę można postawić tylko wolny obiekt
+files missing on this install:	brak plików w tej instalacji:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	kliknij, aby umieścić; R lub Ctrl+kółko obraca, Shift umieszcza swobodnie, Esc kończy
+Place preset	Ustawianie zestawu
+put down:	ustawiono:
+the rest is off the map	reszta jest poza mapą
+joined to roads:	połączono z drogami:
+Save as preset…	Zapisz jako zestaw…
+Toolbox…	Przybornik…
+Crossings	Przejścia dla pieszych
+Nature	Przyroda
+Street furniture	Mała architektura
+Select what to keep as a preset in the view first	Najpierw zaznacz w widoku to, co zachować jako zestaw
+Toolbox	Przybornik
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Zachowaj zaznaczone w widoku jako zestaw: obiekty, drogi z ich połączeniami, przejścia, sygnały i ścieżki
+Select what to keep in the view first	Najpierw zaznacz w widoku to, co zachować
+Take in presets shared as .ompreset files	Wczytaj zestawy udostępnione jako pliki .ompreset
+openMapper preset	Zestaw openMapper
+Presets taken in:	Wczytano zestawy:
+Read the presets folder again	Wczytaj ponownie folder zestawów
+Search by name, category or tag	Szukaj po nazwie, kategorii lub tagu
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Brak zestawów: zaznacz coś w widoku (przystanek z wiatą, przejście z sygnalizacją) i zapisz jako zestaw.
+Shapes	Kształty
+Made by openMapper as objects of the map, to change after	Utworzone przez openMapper jako obiekty mapy, do późniejszej zmiany
+Putting down	Ustawianie
+Stop putting it down (Esc)	Zakończ ustawianie (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Kliknij w widoku, aby umieścić. R / Shift+R lub Ctrl+kółko obraca; pobliski wolny koniec drogi go przyciąga (Shift: ustaw swobodnie)
+Missing on this install:	Brak w tej instalacji:
+Leave out what uses them	Pomiń to, co ich używa
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	W przeciwnym razie i tak trafią na mapę jako znaczniki i pojawią się po zainstalowaniu plików
+Tags:	Tagi:
+objects:	obiekty:
+splines:	spline'y:
+Files missing on this install:	Brak plików w tej instalacji:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Klik: umieść tam, gdzie klikniesz. Przeciągnij na mapę: umieść tam. Prawy klik: więcej
+Put down	Umieść
+Click in the view to put it down, as often as wanted	Klikaj w widoku, aby umieszczać, ile razy chcesz
+Not a favourite	Usuń z ulubionych
+Favourite	Dodaj do ulubionych
+Favourites are listed first	Ulubione są na początku listy
+Rename, category, tags…	Nazwa, kategoria, tagi…
+Change its name, category, tags and description	Zmień nazwę, kategorię, tagi i opis
+Update from the selection…	Aktualizuj z zaznaczenia…
+What is selected in the view becomes this preset's content (its name and category stay)	To, co jest zaznaczone w widoku, staje się zawartością tego zestawu (nazwa i kategoria zostają)
+Select what it should hold in the view first	Najpierw zaznacz w widoku, co ma zawierać
+Save it as one .ompreset file to share	Zapisz jako jeden plik .ompreset do udostępnienia
+Preset saved:	Zestaw zapisany:
+Move it to openMapper's bin	Przenieś do kosza openMapper
+Update preset	Aktualizacja zestawu
+Save as preset	Zapisz jako zestaw
+drawing…	rysowanie…
+Picture from the view	Obraz z widoku
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Użyj środka widoku 3D jako obrazu (najpierw skadruj zaznaczenie: F na nie patrzy)
+Plan picture	Obraz planu
+Draw the picture from above again, as a plan	Narysuj obraz ponownie z góry, jako plan
+Bus stop with shelter	Przystanek z wiatą
+Category	Kategoria
+Choose a category the toolbox has	Wybierz kategorię z przybornika
+Tags	Tagi
+tram, shelter, city	tramwaj, wiata, miasto
+Words to find it by, separated by commas	Słowa, po których go znajdziesz, oddzielone przecinkami
+Keep it in the toolbox, for every map	Zachowaj w przyborniku, dla każdej mapy
+Give it a name first	Najpierw nadaj nazwę
+Preset updated	Zestaw zaktualizowany
+Preset saved	Zestaw zapisany
+The preset could not be saved	Nie udało się zapisać zestawu
+Preset	Zestaw
+Presets of one category are listed together	Zestawy jednej kategorii są wyświetlane razem
+Keep the changes	Zachowaj zmiany
+Delete preset	Usuń zestaw
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	trafi do kosza openMapper (content/openMapper/bin/presets), skąd można go odzyskać.
+Move the preset to the bin	Przenieś zestaw do kosza
+Keep the preset	Zachowaj zestaw

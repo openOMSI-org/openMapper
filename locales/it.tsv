@@ -4596,3 +4596,75 @@ Tile added:	Tile aggiunto:
 Its ends are too close together	Le sue estremità sono troppo vicine
 There is a tile here already	Qui c'è già un tile
 Only a free object can go onto a road	Solo un oggetto libero può essere messo su una strada
+files missing on this install:	file mancanti in questa installazione:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	clicca per posizionarla; R o Ctrl+rotellina la ruota, Shift la posiziona liberamente, Esc termina
+Place preset	Posiziona preimpostazione
+put down:	posizionati:
+the rest is off the map	il resto è fuori dalla mappa
+joined to roads:	collegati alle strade:
+Save as preset…	Salva come preimpostazione…
+Toolbox…	Cassetta degli attrezzi…
+Crossings	Attraversamenti
+Nature	Natura
+Street furniture	Arredo urbano
+Select what to keep as a preset in the view first	Seleziona prima nella vista cosa tenere come preimpostazione
+Toolbox	Cassetta degli attrezzi
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Tieni la selezione della vista come preimpostazione: oggetti, strade con i loro collegamenti, attraversamenti, semafori e corsie
+Select what to keep in the view first	Seleziona prima nella vista cosa tenere
+Take in presets shared as .ompreset files	Importa preimpostazioni condivise come file .ompreset
+openMapper preset	Preimpostazione di openMapper
+Presets taken in:	Preimpostazioni importate:
+Read the presets folder again	Rileggi la cartella delle preimpostazioni
+Search by name, category or tag	Cerca per nome, categoria o tag
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Ancora nessuna preimpostazione: seleziona elementi nella vista (una fermata con la sua pensilina, un attraversamento con i suoi semafori) e salvali come preimpostazione.
+Shapes	Forme
+Made by openMapper as objects of the map, to change after	Create da openMapper come oggetti della mappa, da modificare poi
+Putting down	Posizionamento
+Stop putting it down (Esc)	Termina il posizionamento (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Clicca nella vista per posizionarla. R / Shift+R o Ctrl+rotellina la ruotano; un'estremità libera di strada vicina la aggancia (Shift: posiziona liberamente)
+Missing on this install:	Mancanti in questa installazione:
+Leave out what uses them	Ometti ciò che li usa
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Altrimenti vanno comunque nella mappa, mostrati come segnaposto, e appaiono una volta installati i file
+Tags:	Tag:
+objects:	oggetti:
+splines:	spline:
+Files missing on this install:	File mancanti in questa installazione:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Clic: posizionala dove clicchi. Trascina sulla mappa: mettila lì. Clic destro: altro
+Put down	Posiziona
+Click in the view to put it down, as often as wanted	Clicca nella vista per posizionarla, tutte le volte che vuoi
+Not a favourite	Togli dai preferiti
+Favourite	Aggiungi ai preferiti
+Favourites are listed first	I preferiti sono elencati per primi
+Rename, category, tags…	Rinomina, categoria, tag…
+Change its name, category, tags and description	Cambia nome, categoria, tag e descrizione
+Update from the selection…	Aggiorna dalla selezione…
+What is selected in the view becomes this preset's content (its name and category stay)	La selezione della vista diventa il contenuto di questa preimpostazione (nome e categoria restano)
+Select what it should hold in the view first	Seleziona prima nella vista cosa deve contenere
+Save it as one .ompreset file to share	Salvala come un unico file .ompreset da condividere
+Preset saved:	Preimpostazione salvata:
+Move it to openMapper's bin	Spostala nel cestino di openMapper
+Update preset	Aggiorna preimpostazione
+Save as preset	Salva come preimpostazione
+drawing…	disegno…
+Picture from the view	Immagine dalla vista
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Usa il centro della vista 3D come immagine (prima inquadra la selezione: F la guarda)
+Plan picture	Immagine in pianta
+Draw the picture from above again, as a plan	Ridisegna l'immagine dall'alto, come pianta
+Bus stop with shelter	Fermata dell'autobus con pensilina
+Category	Categoria
+Choose a category the toolbox has	Scegli una categoria già presente nella cassetta degli attrezzi
+Tags	Tag
+tram, shelter, city	tram, pensilina, città
+Words to find it by, separated by commas	Parole con cui trovarla, separate da virgole
+Keep it in the toolbox, for every map	Tienila nella cassetta degli attrezzi, per ogni mappa
+Give it a name first	Prima dalle un nome
+Preset updated	Preimpostazione aggiornata
+Preset saved	Preimpostazione salvata
+The preset could not be saved	Impossibile salvare la preimpostazione
+Preset	Preimpostazione
+Presets of one category are listed together	Le preimpostazioni della stessa categoria sono elencate insieme
+Keep the changes	Mantieni le modifiche
+Delete preset	Elimina preimpostazione
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	va nel cestino di openMapper (content/openMapper/bin/presets), da dove si può recuperare.
+Move the preset to the bin	Sposta la preimpostazione nel cestino
+Keep the preset	Mantieni la preimpostazione

@@ -4596,3 +4596,75 @@ Tile added:	타일 추가됨:
 Its ends are too close together	양 끝이 너무 가깝습니다
 There is a tile here already	여기에 이미 타일이 있습니다
 Only a free object can go onto a road	자유 오브젝트만 도로에 놓을 수 있습니다
+files missing on this install:	이 설치본에 없는 파일:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	클릭해서 놓기, R 또는 Ctrl+휠로 회전, Shift로 자유 배치, Esc로 끝내기
+Place preset	프리셋 놓기
+put down:	놓음:
+the rest is off the map	나머지는 맵 밖
+joined to roads:	도로에 연결:
+Save as preset…	프리셋으로 저장…
+Toolbox…	도구 상자…
+Crossings	횡단보도
+Nature	자연
+Street furniture	가로 시설물
+Select what to keep as a preset in the view first	먼저 뷰에서 프리셋으로 저장할 항목을 선택하세요
+Toolbox	도구 상자
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	뷰에서 선택한 항목을 프리셋으로 저장합니다: 오브젝트, 연결을 포함한 도로, 교차로, 신호, 경로
+Select what to keep in the view first	먼저 뷰에서 저장할 항목을 선택하세요
+Take in presets shared as .ompreset files	.ompreset 파일로 공유된 프리셋 가져오기
+openMapper preset	openMapper 프리셋
+Presets taken in:	가져온 프리셋:
+Read the presets folder again	프리셋 폴더 다시 읽기
+Search by name, category or tag	이름, 카테고리 또는 태그로 검색
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	아직 프리셋이 없습니다. 뷰에서 항목(쉼터가 있는 정류장, 신호등이 있는 교차로)을 선택해 프리셋으로 저장하세요.
+Shapes	도형
+Made by openMapper as objects of the map, to change after	openMapper가 맵 오브젝트로 만들며, 나중에 수정할 수 있습니다
+Putting down	놓는 중
+Stop putting it down (Esc)	놓기 중지 (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	뷰를 클릭해 놓습니다. R / Shift+R 또는 Ctrl+휠로 회전하며, 가까이 간 도로의 열린 끝에 붙습니다(Shift: 자유 배치)
+Missing on this install:	이 설치본에 없음:
+Leave out what uses them	해당 파일을 쓰는 항목은 빼기
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	끄면 그대로 맵에 들어가 마커로 표시되며, 파일을 설치하면 나타납니다
+Tags:	태그:
+objects:	오브젝트:
+splines:	스플라인:
+Files missing on this install:	이 설치본에 없는 파일:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	클릭: 클릭한 곳에 놓기. 맵으로 드래그: 그곳에 놓기. 오른쪽 클릭: 더 보기
+Put down	놓기
+Click in the view to put it down, as often as wanted	뷰를 클릭해 원하는 만큼 놓습니다
+Not a favourite	즐겨찾기에서 제거
+Favourite	즐겨찾기에 추가
+Favourites are listed first	즐겨찾기가 맨 앞에 표시됩니다
+Rename, category, tags…	이름, 카테고리, 태그…
+Change its name, category, tags and description	이름, 카테고리, 태그, 설명 바꾸기
+Update from the selection…	선택 항목으로 업데이트…
+What is selected in the view becomes this preset's content (its name and category stay)	뷰에서 선택한 항목이 이 프리셋의 내용이 됩니다(이름과 카테고리는 유지)
+Select what it should hold in the view first	먼저 뷰에서 담을 항목을 선택하세요
+Save it as one .ompreset file to share	공유용 .ompreset 파일 하나로 저장
+Preset saved:	프리셋 저장됨:
+Move it to openMapper's bin	openMapper 휴지통으로 이동
+Update preset	프리셋 업데이트
+Save as preset	프리셋으로 저장
+drawing…	그리는 중…
+Picture from the view	뷰에서 이미지 가져오기
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	3D 보기의 가운데를 이미지로 씁니다(먼저 선택 항목을 화면에 맞추세요: F로 바라보기)
+Plan picture	평면도
+Draw the picture from above again, as a plan	위에서 평면도로 이미지를 다시 그립니다
+Bus stop with shelter	쉼터가 있는 버스 정류장
+Category	카테고리
+Choose a category the toolbox has	도구 상자에 있는 카테고리 선택
+Tags	태그
+tram, shelter, city	트램, 쉼터, 도심
+Words to find it by, separated by commas	찾을 때 쓸 단어, 쉼표로 구분
+Keep it in the toolbox, for every map	도구 상자에 저장해 모든 맵에서 사용
+Give it a name first	먼저 이름을 지정하세요
+Preset updated	프리셋 업데이트됨
+Preset saved	프리셋 저장됨
+The preset could not be saved	프리셋을 저장할 수 없습니다
+Preset	프리셋
+Presets of one category are listed together	같은 카테고리의 프리셋은 함께 표시됩니다
+Keep the changes	변경 내용 저장
+Delete preset	프리셋 삭제
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	openMapper 휴지통(content/openMapper/bin/presets)으로 이동하며, 거기서 되돌릴 수 있습니다.
+Move the preset to the bin	프리셋을 휴지통으로 이동
+Keep the preset	프리셋 유지

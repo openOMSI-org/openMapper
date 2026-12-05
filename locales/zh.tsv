@@ -4592,3 +4592,75 @@ Tile added:	已添加图块：
 Its ends are too close together	两端太近
 There is a tile here already	此处已有图块
 Only a free object can go onto a road	只有自由物体才能放到道路上
+files missing on this install:	本机安装中缺少的文件：
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	点击放置；R 或 Ctrl+滚轮旋转，Shift 自由放置，Esc 结束
+Place preset	放置预设
+put down:	已放置：
+the rest is off the map	其余超出地图范围
+joined to roads:	已连接到道路：
+Save as preset…	保存为预设…
+Toolbox…	工具箱…
+Crossings	人行横道
+Nature	自然
+Street furniture	街道设施
+Select what to keep as a preset in the view first	请先在视图中选择要保存为预设的内容
+Toolbox	工具箱
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	将视图中所选内容保存为预设：物体、道路及其连接、路口、信号灯和路径
+Select what to keep in the view first	请先在视图中选择要保存的内容
+Take in presets shared as .ompreset files	导入以 .ompreset 文件分享的预设
+openMapper preset	openMapper 预设
+Presets taken in:	已导入预设：
+Read the presets folder again	重新读取预设文件夹
+Search by name, category or tag	按名称、类别或标签搜索
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	还没有预设：在视图中选择内容（带候车亭的公交站、带红绿灯的路口），然后将其保存为预设。
+Shapes	形状
+Made by openMapper as objects of the map, to change after	由 openMapper 生成为地图物体，之后可修改
+Putting down	正在放置
+Stop putting it down (Esc)	停止放置（Esc）
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	在视图中点击放置。R / Shift+R 或 Ctrl+滚轮旋转；靠近道路的自由端时会吸附上去（Shift：自由放置）
+Missing on this install:	本机安装中缺少：
+Leave out what uses them	不放置使用这些文件的内容
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	否则它们仍会放入地图，显示为标记，安装这些文件后即会出现
+Tags:	标签：
+objects:	物体：
+splines:	Spline线：
+Files missing on this install:	本机安装中缺少的文件：
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	点击：在点击处放置。拖到地图上：放在该处。右键：更多
+Put down	放置
+Click in the view to put it down, as often as wanted	在视图中点击放置，可重复任意次数
+Not a favourite	从收藏中移除
+Favourite	加入收藏
+Favourites are listed first	收藏的项目排在最前
+Rename, category, tags…	重命名、类别、标签…
+Change its name, category, tags and description	修改其名称、类别、标签和描述
+Update from the selection…	用所选内容更新…
+What is selected in the view becomes this preset's content (its name and category stay)	视图中所选内容成为此预设的内容（名称和类别保持不变）
+Select what it should hold in the view first	请先在视图中选择它应包含的内容
+Save it as one .ompreset file to share	保存为单个 .ompreset 文件以便分享
+Preset saved:	预设已保存：
+Move it to openMapper's bin	移入 openMapper 回收站
+Update preset	更新预设
+Save as preset	保存为预设
+drawing…	正在绘制…
+Picture from the view	从视图取图
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	以 3D 视图的中央部分作为图片（请先让所选内容进入画面：按 F 可对准它）
+Plan picture	平面图
+Draw the picture from above again, as a plan	重新从上方绘制图片，作为平面图
+Bus stop with shelter	带候车亭的公交站
+Category	类别
+Choose a category the toolbox has	选择工具箱中已有的类别
+Tags	标签
+tram, shelter, city	有轨电车, 候车亭, 城市
+Words to find it by, separated by commas	用于查找它的词语，以逗号分隔
+Keep it in the toolbox, for every map	保存到工具箱，供所有地图使用
+Give it a name first	请先为其命名
+Preset updated	预设已更新
+Preset saved	预设已保存
+The preset could not be saved	无法保存预设
+Preset	预设
+Presets of one category are listed together	同一类别的预设会列在一起
+Keep the changes	保留更改
+Delete preset	删除预设
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	将移入 openMapper 回收站（content/openMapper/bin/presets），可从那里取回。
+Move the preset to the bin	将预设移入回收站
+Keep the preset	保留预设

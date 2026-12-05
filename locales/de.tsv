@@ -4594,3 +4594,75 @@ Tile added:	Kachel hinzugefügt:
 Its ends are too close together	Seine Enden liegen zu nah beieinander
 There is a tile here already	Hier gibt es schon eine Kachel
 Only a free object can go onto a road	Nur ein freies Objekt kann auf eine Straße gesetzt werden
+files missing on this install:	in dieser Installation fehlende Dateien:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	Klicken zum Platzieren; R oder Strg+Mausrad dreht, Umschalt platziert frei, Esc beendet
+Place preset	Vorlage platzieren
+put down:	platziert:
+the rest is off the map	der Rest liegt außerhalb der Karte
+joined to roads:	an Straßen angeschlossen:
+Save as preset…	Als Vorlage speichern…
+Toolbox…	Werkzeugkasten…
+Crossings	Übergänge
+Nature	Natur
+Street furniture	Stadtmobiliar
+Select what to keep as a preset in the view first	Zuerst in der Ansicht auswählen, was als Vorlage behalten werden soll
+Toolbox	Werkzeugkasten
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Das in der Ansicht Ausgewählte als Vorlage behalten: Objekte, Straßen mit ihren Verknüpfungen, Übergänge, Ampeln und Pfade
+Select what to keep in the view first	Zuerst in der Ansicht auswählen, was behalten werden soll
+Take in presets shared as .ompreset files	Als .ompreset-Dateien geteilte Vorlagen übernehmen
+openMapper preset	openMapper-Vorlage
+Presets taken in:	Vorlagen übernommen:
+Read the presets folder again	Vorlagenordner neu einlesen
+Search by name, category or tag	Nach Name, Kategorie oder Tag suchen
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Noch keine Vorlagen: Wähle Dinge in der Ansicht aus (eine Haltestelle mit ihrem Wartehäuschen, einen Übergang mit seinen Ampeln) und speichere sie als Vorlage.
+Shapes	Formen
+Made by openMapper as objects of the map, to change after	Von openMapper als Kartenobjekte erstellt, danach änderbar
+Putting down	Platzieren
+Stop putting it down (Esc)	Platzieren beenden (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	In die Ansicht klicken, um sie zu platzieren. R / Umschalt+R oder Strg+Mausrad drehen sie; ein freies Straßenende in der Nähe fängt sie ein (Umschalt: frei platzieren)
+Missing on this install:	In dieser Installation fehlend:
+Leave out what uses them	Weglassen, was diese Dateien verwendet
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Sonst kommt es trotzdem in die Karte, als Marker angezeigt, und erscheint, sobald die Dateien installiert sind
+Tags:	Tags:
+objects:	Objekte:
+splines:	Splines:
+Files missing on this install:	In dieser Installation fehlende Dateien:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Klick: dort platzieren, wo geklickt wird. Auf die Karte ziehen: dort ablegen. Rechtsklick: mehr
+Put down	Platzieren
+Click in the view to put it down, as often as wanted	In die Ansicht klicken, um sie zu platzieren, beliebig oft
+Not a favourite	Aus Favoriten entfernen
+Favourite	Zu Favoriten hinzufügen
+Favourites are listed first	Favoriten stehen zuerst in der Liste
+Rename, category, tags…	Umbenennen, Kategorie, Tags…
+Change its name, category, tags and description	Name, Kategorie, Tags und Beschreibung ändern
+Update from the selection…	Aus der Auswahl aktualisieren…
+What is selected in the view becomes this preset's content (its name and category stay)	Das in der Ansicht Ausgewählte wird zum Inhalt dieser Vorlage (Name und Kategorie bleiben)
+Select what it should hold in the view first	Zuerst in der Ansicht auswählen, was sie enthalten soll
+Save it as one .ompreset file to share	Als eine .ompreset-Datei zum Teilen speichern
+Preset saved:	Vorlage gespeichert:
+Move it to openMapper's bin	In den openMapper-Papierkorb legen
+Update preset	Vorlage aktualisieren
+Save as preset	Als Vorlage speichern
+drawing…	wird gezeichnet…
+Picture from the view	Bild aus der Ansicht
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Die Mitte der 3D-Ansicht als Bild nehmen (zuerst die Auswahl einrahmen: F blickt darauf)
+Plan picture	Planbild
+Draw the picture from above again, as a plan	Das Bild erneut von oben als Plan zeichnen
+Bus stop with shelter	Haltestelle mit Wartehäuschen
+Category	Kategorie
+Choose a category the toolbox has	Eine vorhandene Kategorie des Werkzeugkastens wählen
+Tags	Tags
+tram, shelter, city	Straßenbahn, Wartehäuschen, Stadt
+Words to find it by, separated by commas	Wörter, unter denen sie zu finden ist, durch Kommas getrennt
+Keep it in the toolbox, for every map	Im Werkzeugkasten behalten, für jede Karte
+Give it a name first	Zuerst einen Namen vergeben
+Preset updated	Vorlage aktualisiert
+Preset saved	Vorlage gespeichert
+The preset could not be saved	Die Vorlage konnte nicht gespeichert werden
+Preset	Vorlage
+Presets of one category are listed together	Vorlagen einer Kategorie werden zusammen aufgelistet
+Keep the changes	Änderungen übernehmen
+Delete preset	Vorlage löschen
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	kommt in den Papierkorb von openMapper (content/openMapper/bin/presets), von wo sie zurückgeholt werden kann.
+Move the preset to the bin	Vorlage in den Papierkorb legen
+Keep the preset	Vorlage behalten

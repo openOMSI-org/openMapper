@@ -9,6 +9,10 @@ impl Editor {
         if self.doc.is_none() {
             return;
         }
+        if self.placing.is_some() {
+            self.place_preset(lib);
+            return;
+        }
         if let Some(snap) = &self.vertex_snap {
             let stage = snap.stage;
             let hover = snap.hover.or_else(|| {
@@ -364,6 +368,9 @@ impl Editor {
     /// A right click without a drag: what the tool was doing is called off; true when the
     /// view's menu is to open instead.
     pub fn right_click(&mut self) -> bool {
+        if self.placing.take().is_some() {
+            return false;
+        }
         if self.shape_draw_back() {
             return false;
         }
@@ -481,6 +488,10 @@ impl Editor {
 
     /// Turn what is placed or selected (degrees): a selection turns round its middle.
     pub fn rotate(&mut self, deg: f64) {
+        if let Some(p) = self.placing.as_mut() {
+            p.turn = roads::norm_deg(p.turn + deg);
+            return;
+        }
         match self.acts_as() {
             Tool::Objects => self.place_heading = self.snap_heading(roads::norm_deg(self.place_heading + deg)),
             _ => {
@@ -556,7 +567,7 @@ impl Editor {
 
     /// Whether the tool at hand places objects: R turns the one about to be placed, by a step.
     pub fn places_objects(&self) -> bool {
-        self.acts_as() == Tool::Objects
+        self.acts_as() == Tool::Objects || self.placing.is_some()
     }
 
     /// Whether a turn is being taken hold of by R.

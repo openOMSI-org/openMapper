@@ -4596,3 +4596,75 @@ Tile added:	Тайл дададзены:
 Its ends are too close together	Яго канцы занадта блізка
 There is a tile here already	Тут ужо ёсць тайл
 Only a free object can go onto a road	На дарогу можна паставіць толькі вольны аб'ект
+files missing on this install:	файлаў няма ў гэтай усталёўцы:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	пстрыкніце, каб паставіць; R або Ctrl+кола паварочвае, Shift ставіць свабодна, Esc завяршае
+Place preset	Устаноўка прэсэта
+put down:	пастаўлена:
+the rest is off the map	астатняе за картай
+joined to roads:	далучана да дарог:
+Save as preset…	Захаваць як прэсэт…
+Toolbox…	Інструментарый…
+Crossings	Пераходы
+Nature	Прырода
+Street furniture	Вулічнае абсталяванне
+Select what to keep as a preset in the view first	Спачатку вылучыце ў акне выгляду тое, што захаваць як прэсэт
+Toolbox	Інструментарый
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Захаваць вылучанае ў акне выгляду як прэсэт: аб'екты, дарогі з іх сувязямі, пераходы, святлафоры і шляхі
+Select what to keep in the view first	Спачатку вылучыце ў акне выгляду тое, што захаваць
+Take in presets shared as .ompreset files	Узяць прэсэты з файлаў .ompreset
+openMapper preset	Прэсэт openMapper
+Presets taken in:	Прэсэтаў дададзена:
+Read the presets folder again	Перачытаць тэчку прэсэтаў
+Search by name, category or tag	Пошук па назве, катэгорыі або пазнацы
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Прэсэтаў пакуль няма: вылучыце што-небудзь у акне выгляду (прыпынак з павільёнам, скрыжаванне са святлафорамі) і захавайце як прэсэт.
+Shapes	Фігуры
+Made by openMapper as objects of the map, to change after	Ствараюцца openMapper як аб'екты карты, іх можна мяняць потым
+Putting down	Ставіцца
+Stop putting it down (Esc)	Больш не ставіць (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Пстрыкніце ў акне выгляду, каб паставіць. R / Shift+R або Ctrl+кола паварочваюць; вольны канец дарогі побач прыцягвае яго (Shift: ставіць свабодна)
+Missing on this install:	Няма ў гэтай усталёўцы:
+Leave out what uses them	Не ставіць тое, што іх выкарыстоўвае
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Інакш яны ўсё роўна трапяць на карту, паказаныя маркерамі, і з'явяцца, калі файлы будуць усталяваны
+Tags:	Пазнакі:
+objects:	аб'ектаў:
+splines:	сплайнаў:
+Files missing on this install:	Файлаў няма ў гэтай усталёўцы:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Пстрычка: ставіць, куды пстрыкнеце. Перацягнуць на карту: паставіць туды. Правая пстрычка: яшчэ
+Put down	Паставіць
+Click in the view to put it down, as often as wanted	Пстрыкайце ў акне выгляду, каб ставіць, колькі заўгодна разоў
+Not a favourite	Прыбраць з абранага
+Favourite	У абранае
+Favourites are listed first	Абранае паказваецца першым
+Rename, category, tags…	Назва, катэгорыя, пазнакі…
+Change its name, category, tags and description	Змяніць назву, катэгорыю, пазнакі і апісанне
+Update from the selection…	Абнавіць з вылучанага…
+What is selected in the view becomes this preset's content (its name and category stay)	Вылучанае ў акне выгляду становіцца змесцівам гэтага прэсэта (назва і катэгорыя застаюцца)
+Select what it should hold in the view first	Спачатку вылучыце ў акне выгляду, што ён павінен змяшчаць
+Save it as one .ompreset file to share	Захаваць адным файлам .ompreset, каб падзяліцца
+Preset saved:	Прэсэт захаваны:
+Move it to openMapper's bin	Перамясціць у кошык openMapper
+Update preset	Абнавіць прэсэт
+Save as preset	Захаваць як прэсэт
+drawing…	малюецца…
+Picture from the view	Малюнак з выгляду
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Узяць сярэдзіну 3D-выгляду як малюнак (спачатку навядзіце выгляд на вылучанае: F)
+Plan picture	Малюнак-план
+Draw the picture from above again, as a plan	Зноў намаляваць малюнак зверху, як план
+Bus stop with shelter	Прыпынак з павільёнам
+Category	Катэгорыя
+Choose a category the toolbox has	Выбраць катэгорыю, якая ўжо ёсць
+Tags	Пазнакі
+tram, shelter, city	трамвай, павільён, горад
+Words to find it by, separated by commas	Словы для пошуку, праз коску
+Keep it in the toolbox, for every map	Захаваць у інструментарый, для любой карты
+Give it a name first	Спачатку дайце яму назву
+Preset updated	Прэсэт абноўлены
+Preset saved	Прэсэт захаваны
+The preset could not be saved	Не ўдалося захаваць прэсэт
+Preset	Прэсэт
+Presets of one category are listed together	Прэсэты адной катэгорыі паказваюцца разам
+Keep the changes	Захаваць змены
+Delete preset	Выдаліць прэсэт
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	перамесціцца ў кошык openMapper (content/openMapper/bin/presets), адкуль яго можна вярнуць.
+Move the preset to the bin	Перамясціць прэсэт у кошык
+Keep the preset	Пакінуць прэсэт

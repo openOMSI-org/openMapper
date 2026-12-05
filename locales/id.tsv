@@ -4596,3 +4596,75 @@ Tile added:	Tile ditambahkan:
 Its ends are too close together	Kedua ujungnya terlalu dekat
 There is a tile here already	Sudah ada tile di sini
 Only a free object can go onto a road	Hanya objek bebas yang bisa diletakkan di jalan
+files missing on this install:	file yang tidak ada di instalasi ini:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	klik untuk menaruh; R atau Ctrl+roda memutar, Shift menaruh bebas, Esc selesai
+Place preset	Letakkan preset
+put down:	ditaruh:
+the rest is off the map	sisanya di luar peta
+joined to roads:	tersambung ke jalan:
+Save as preset…	Simpan sebagai preset…
+Toolbox…	Kotak alat…
+Crossings	Penyeberangan
+Nature	Alam
+Street furniture	Perabot jalan
+Select what to keep as a preset in the view first	Pilih dulu di tampilan yang akan disimpan sebagai preset
+Toolbox	Kotak alat
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Simpan yang dipilih di tampilan sebagai preset: objek, jalan dengan sambungannya, penyeberangan, sinyal, dan jalur
+Select what to keep in the view first	Pilih dulu di tampilan yang akan disimpan
+Take in presets shared as .ompreset files	Ambil preset yang dibagikan sebagai file .ompreset
+openMapper preset	Preset openMapper
+Presets taken in:	Preset diambil:
+Read the presets folder again	Baca ulang folder preset
+Search by name, category or tag	Cari menurut nama, kategori, atau tag
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Belum ada preset: pilih sesuatu di tampilan (halte dengan naungannya, penyeberangan dengan lampunya) lalu simpan sebagai preset.
+Shapes	Bentuk
+Made by openMapper as objects of the map, to change after	Dibuat oleh openMapper sebagai objek peta, bisa diubah nanti
+Putting down	Menaruh
+Stop putting it down (Esc)	Berhenti menaruh (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Klik di tampilan untuk menaruh. R / Shift+R atau Ctrl+roda memutar; ujung bebas jalan yang didekati akan menangkapnya (Shift: letakkan bebas)
+Missing on this install:	Tidak ada di instalasi ini:
+Leave out what uses them	Lewati yang memakainya
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Jika tidak, tetap masuk ke peta, ditampilkan sebagai penanda, dan muncul setelah filenya terpasang
+Tags:	Tag:
+objects:	objek:
+splines:	spline:
+Files missing on this install:	File yang tidak ada di instalasi ini:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Klik: taruh di tempat yang diklik. Seret ke peta: taruh di sana. Klik kanan: lainnya
+Put down	Taruh
+Click in the view to put it down, as often as wanted	Klik di tampilan untuk menaruh, sesering yang diinginkan
+Not a favourite	Bukan favorit
+Favourite	Favorit
+Favourites are listed first	Favorit ditampilkan lebih dulu
+Rename, category, tags…	Ganti nama, kategori, tag…
+Change its name, category, tags and description	Ubah nama, kategori, tag, dan deskripsinya
+Update from the selection…	Perbarui dari pilihan…
+What is selected in the view becomes this preset's content (its name and category stay)	Yang dipilih di tampilan menjadi isi preset ini (nama dan kategorinya tetap)
+Select what it should hold in the view first	Pilih dulu di tampilan apa yang harus dimuatnya
+Save it as one .ompreset file to share	Simpan sebagai satu file .ompreset untuk dibagikan
+Preset saved:	Preset disimpan:
+Move it to openMapper's bin	Pindahkan ke bin openMapper
+Update preset	Perbarui preset
+Save as preset	Simpan sebagai preset
+drawing…	menggambar…
+Picture from the view	Gambar dari tampilan
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Ambil bagian tengah tampilan 3D sebagai gambar (bingkai dulu pilihannya: F melihat ke sana)
+Plan picture	Gambar denah
+Draw the picture from above again, as a plan	Gambar ulang dari atas, sebagai denah
+Bus stop with shelter	Halte bus dengan naungan
+Category	Kategori
+Choose a category the toolbox has	Pilih kategori yang ada di kotak alat
+Tags	Tag
+tram, shelter, city	trem, naungan, kota
+Words to find it by, separated by commas	Kata untuk menemukannya, dipisahkan koma
+Keep it in the toolbox, for every map	Simpan di kotak alat, untuk setiap peta
+Give it a name first	Beri nama dulu
+Preset updated	Preset diperbarui
+Preset saved	Preset disimpan
+The preset could not be saved	Preset tidak dapat disimpan
+Preset	Preset
+Presets of one category are listed together	Preset dengan kategori yang sama ditampilkan bersama
+Keep the changes	Simpan perubahan
+Delete preset	Hapus preset
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	masuk ke bin openMapper (content/openMapper/bin/presets), dan bisa diambil kembali dari sana.
+Move the preset to the bin	Pindahkan preset ke bin
+Keep the preset	Pertahankan preset

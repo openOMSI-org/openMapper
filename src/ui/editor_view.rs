@@ -71,7 +71,7 @@ pub fn editor(root: &mut egui::Ui, st: &mut UiState, u: EditorUi, actions: &mut 
     about(&ctx, st);
     st.check.window(&ctx, ed, lib, actions);
     st.find.window(&ctx, ed, lib, actions);
-    st.groups.window(&ctx, ed, lib);
+    st.groups.window(&ctx, ed, lib, actions);
     history_window(&ctx, st, ed, actions);
     st.merge.window(&ctx, ed, lib);
     crate::ui_palette::window(&ctx, st, ed, actions);
@@ -190,7 +190,10 @@ pub(super) fn menu_bar(root: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, c
                 if menu_item(ui, Icon::History, tr("Edit history…", "История правок…"), "", true) {
                     st.history_open = true;
                 }
-                if menu_item(ui, Icon::Inventory, tr("Groups for other maps…", "Группы для других карт…"), "", true) {
+                if menu_item(ui, Icon::Inventory, tr("Save as preset…", "Сохранить как пресет…"), "", any) {
+                    actions.push(Action::SavedGroups);
+                }
+                if menu_item(ui, Icon::Inventory, tr("Toolbox…", "Инструментарий…"), "", true) {
                     st.groups.open = true;
                 }
                 if menu_item(ui, Icon::Search, tr("Find in map…", "Поиск по карте…"), &key(Cmd::Find), true) {

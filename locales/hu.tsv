@@ -4596,3 +4596,75 @@ Tile added:	Csempe hozzáadva:
 Its ends are too close together	A végei túl közel vannak egymáshoz
 There is a tile here already	Itt már van csempe
 Only a free object can go onto a road	Útra csak szabad objektum helyezhető
+files missing on this install:	hiányzó fájlok ebben a telepítésben:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	kattints az elhelyezéshez; R vagy Ctrl+görgő forgat, Shift szabadon helyez, Esc befejez
+Place preset	Készlet elhelyezése
+put down:	elhelyezve:
+the rest is off the map	a többi a térképen kívül esik
+joined to roads:	utakhoz kötve:
+Save as preset…	Mentés készletként…
+Toolbox…	Eszköztár…
+Crossings	Gyalogátkelők
+Nature	Természet
+Street furniture	Utcabútorok
+Select what to keep as a preset in the view first	Előbb jelöld ki a nézetben, mit őrizzél meg készletként
+Toolbox	Eszköztár
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	A nézetben kijelöltek megőrzése készletként: objektumok, utak a kapcsolataikkal, gyalogátkelők, jelzők és sávok
+Select what to keep in the view first	Előbb jelöld ki a nézetben, mit őrizzél meg
+Take in presets shared as .ompreset files	.ompreset fájlként megosztott készletek beolvasása
+openMapper preset	openMapper-készlet
+Presets taken in:	Beolvasott készletek:
+Read the presets folder again	A készletmappa újraolvasása
+Search by name, category or tag	Keresés név, kategória vagy címke szerint
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Még nincsenek készletek: jelölj ki dolgokat a nézetben (egy megállót a váróval, egy átkelőt a lámpáival), és mentsd el őket készletként.
+Shapes	Alakzatok
+Made by openMapper as objects of the map, to change after	Az openMapper készíti a térkép objektumaiként, utólag módosíthatók
+Putting down	Elhelyezés
+Stop putting it down (Esc)	Elhelyezés befejezése (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Kattints a nézetbe az elhelyezéshez. R / Shift+R vagy Ctrl+görgő forgat; a közelébe kerülő szabad útvég elkapja (Shift: szabad elhelyezés)
+Missing on this install:	Hiányzik ebből a telepítésből:
+Leave out what uses them	Ami ezeket használja, maradjon ki
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Különben így is bekerülnek a térképre, jelölőként, és megjelennek, amint a fájlok telepítve vannak
+Tags:	Címkék:
+objects:	objektumok:
+splines:	splinek:
+Files missing on this install:	Hiányzó fájlok ebben a telepítésben:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Kattintás: elhelyezés ott, ahová kattintasz. Húzás a térképre: elhelyezés ott. Jobb kattintás: továbbiak
+Put down	Elhelyezés
+Click in the view to put it down, as often as wanted	Kattints a nézetbe az elhelyezéshez, ahányszor csak akarod
+Not a favourite	Nem kedvenc
+Favourite	Kedvenc
+Favourites are listed first	A kedvencek elöl szerepelnek
+Rename, category, tags…	Név, kategória, címkék…
+Change its name, category, tags and description	Név, kategória, címkék és leírás módosítása
+Update from the selection…	Frissítés a kijelölésből…
+What is selected in the view becomes this preset's content (its name and category stay)	A nézetben kijelöltek lesznek a készlet tartalma (a neve és a kategóriája marad)
+Select what it should hold in the view first	Előbb jelöld ki a nézetben, mit tartalmazzon
+Save it as one .ompreset file to share	Mentés egyetlen .ompreset fájlba megosztáshoz
+Preset saved:	Készlet mentve:
+Move it to openMapper's bin	Áthelyezés az openMapper kukájába
+Update preset	Készlet frissítése
+Save as preset	Mentés készletként
+drawing…	rajzolás…
+Picture from the view	Kép a nézetből
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	A 3D nézet közepe legyen a kép (előbb keretezd be a kijelölést: F ránéz)
+Plan picture	Alaprajzkép
+Draw the picture from above again, as a plan	A kép újrarajzolása felülről, alaprajzként
+Bus stop with shelter	Buszmegálló váróval
+Category	Kategória
+Choose a category the toolbox has	Válassz az eszköztár kategóriái közül
+Tags	Címkék
+tram, shelter, city	villamos, váró, város
+Words to find it by, separated by commas	Szavak, amelyekkel megtalálható, vesszővel elválasztva
+Keep it in the toolbox, for every map	Megőrzés az eszköztárban, minden térképhez
+Give it a name first	Előbb adj neki nevet
+Preset updated	Készlet frissítve
+Preset saved	Készlet mentve
+The preset could not be saved	A készletet nem sikerült menteni
+Preset	Készlet
+Presets of one category are listed together	Az egy kategóriába tartozó készletek együtt szerepelnek
+Keep the changes	A módosítások megtartása
+Delete preset	Készlet törlése
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	az openMapper kukájába kerül (content/openMapper/bin/presets), ahonnan visszavehető.
+Move the preset to the bin	A készlet áthelyezése a kukába
+Keep the preset	A készlet megtartása

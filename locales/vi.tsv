@@ -4596,3 +4596,75 @@ Tile added:	Đã thêm ô:
 Its ends are too close together	Hai đầu của nó quá gần nhau
 There is a tile here already	Đã có ô ở đây rồi
 Only a free object can go onto a road	Chỉ đối tượng tự do mới đặt lên đường được
+files missing on this install:	tệp bị thiếu trong bản cài này:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	nhấp để đặt; R hoặc Ctrl+con lăn để xoay, Shift để đặt tự do, Esc để kết thúc
+Place preset	Đặt mẫu đặt sẵn
+put down:	đã đặt:
+the rest is off the map	phần còn lại nằm ngoài bản đồ
+joined to roads:	đã nối vào đường:
+Save as preset…	Lưu thành mẫu đặt sẵn…
+Toolbox…	Hộp công cụ…
+Crossings	Vạch qua đường
+Nature	Thiên nhiên
+Street furniture	Tiện ích đường phố
+Select what to keep as a preset in the view first	Hãy chọn trước trong khung nhìn những gì cần lưu thành mẫu đặt sẵn
+Toolbox	Hộp công cụ
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Lưu những gì đang chọn trong khung nhìn thành mẫu đặt sẵn: đối tượng, đường cùng các liên kết, vạch qua đường, đèn tín hiệu và lối đi
+Select what to keep in the view first	Hãy chọn trước trong khung nhìn những gì cần lưu
+Take in presets shared as .ompreset files	Lấy các mẫu đặt sẵn được chia sẻ dưới dạng tệp .ompreset
+openMapper preset	Mẫu đặt sẵn openMapper
+Presets taken in:	Đã lấy mẫu đặt sẵn:
+Read the presets folder again	Đọc lại thư mục mẫu đặt sẵn
+Search by name, category or tag	Tìm theo tên, danh mục hoặc thẻ
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Chưa có mẫu đặt sẵn: hãy chọn các thứ trong khung nhìn (điểm dừng cùng nhà chờ, ngã tư cùng đèn) và lưu thành mẫu đặt sẵn.
+Shapes	Hình khối
+Made by openMapper as objects of the map, to change after	Do openMapper tạo thành đối tượng của bản đồ, có thể sửa sau
+Putting down	Đang đặt
+Stop putting it down (Esc)	Ngừng đặt (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Nhấp trong khung nhìn để đặt. R / Shift+R hoặc Ctrl+con lăn để xoay; đầu đường tự do ở gần sẽ bắt dính nó (Shift: đặt tự do)
+Missing on this install:	Thiếu trong bản cài này:
+Leave out what uses them	Bỏ qua những gì dùng chúng
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Nếu không, chúng vẫn được đưa vào bản đồ, hiện dưới dạng điểm đánh dấu, và sẽ xuất hiện khi tệp được cài
+Tags:	Thẻ:
+objects:	đối tượng:
+splines:	spline:
+Files missing on this install:	Tệp bị thiếu trong bản cài này:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Nhấp: đặt tại nơi bạn nhấp. Kéo vào bản đồ: đặt ở đó. Nhấp chuột phải: thêm
+Put down	Đặt
+Click in the view to put it down, as often as wanted	Nhấp trong khung nhìn để đặt, bao nhiêu lần cũng được
+Not a favourite	Bỏ khỏi mục yêu thích
+Favourite	Thêm vào mục yêu thích
+Favourites are listed first	Mục yêu thích được liệt kê trước
+Rename, category, tags…	Tên, danh mục, thẻ…
+Change its name, category, tags and description	Đổi tên, danh mục, thẻ và mô tả
+Update from the selection…	Cập nhật từ vùng chọn…
+What is selected in the view becomes this preset's content (its name and category stay)	Những gì đang chọn trong khung nhìn trở thành nội dung của mẫu đặt sẵn này (tên và danh mục giữ nguyên)
+Select what it should hold in the view first	Hãy chọn trước trong khung nhìn những gì nó cần chứa
+Save it as one .ompreset file to share	Lưu thành một tệp .ompreset để chia sẻ
+Preset saved:	Đã lưu mẫu đặt sẵn:
+Move it to openMapper's bin	Chuyển vào thùng bin của openMapper
+Update preset	Cập nhật mẫu đặt sẵn
+Save as preset	Lưu thành mẫu đặt sẵn
+drawing…	đang vẽ…
+Picture from the view	Ảnh từ khung nhìn
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Lấy phần giữa của khung nhìn 3D làm ảnh (hãy căn khung vùng chọn trước: F để nhìn vào nó)
+Plan picture	Ảnh mặt bằng
+Draw the picture from above again, as a plan	Vẽ lại ảnh từ trên xuống, dạng mặt bằng
+Bus stop with shelter	Điểm dừng xe buýt có nhà chờ
+Category	Danh mục
+Choose a category the toolbox has	Chọn một danh mục đã có trong hộp công cụ
+Tags	Thẻ
+tram, shelter, city	xe điện, nhà chờ, thành phố
+Words to find it by, separated by commas	Các từ để tìm nó, cách nhau bằng dấu phẩy
+Keep it in the toolbox, for every map	Lưu trong hộp công cụ, dùng cho mọi bản đồ
+Give it a name first	Hãy đặt tên trước
+Preset updated	Đã cập nhật mẫu đặt sẵn
+Preset saved	Đã lưu mẫu đặt sẵn
+The preset could not be saved	Không lưu được mẫu đặt sẵn
+Preset	Mẫu đặt sẵn
+Presets of one category are listed together	Các mẫu đặt sẵn cùng danh mục được liệt kê cùng nhau
+Keep the changes	Giữ các thay đổi
+Delete preset	Xóa mẫu đặt sẵn
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	sẽ được chuyển vào thùng bin của openMapper (content/openMapper/bin/presets), từ đó có thể lấy lại.
+Move the preset to the bin	Chuyển mẫu đặt sẵn vào thùng bin
+Keep the preset	Giữ mẫu đặt sẵn

@@ -1658,7 +1658,13 @@ impl App {
                 }
                 self.ed.paste(&self.lib);
             }
-            Action::SavedGroups => self.ui.groups.open = true,
+            Action::SavedGroups => {
+                // (with something selected: kept as a preset)
+                self.ui.groups.open = true;
+                if !self.ed.selection().is_empty() {
+                    crate::presets::save_selection_dialog(&mut self.ui, &mut self.ed, &self.lib);
+                }
+            }
             Action::Duplicate => self.ed.duplicate(&self.lib),
             Action::SelectAll => {
                 if self.crossing_holds() {

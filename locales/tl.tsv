@@ -4596,3 +4596,75 @@ Tile added:	Naidagdag ang tile:
 Its ends are too close together	Masyadong magkalapit ang mga dulo nito
 There is a tile here already	May tile na rito
 Only a free object can go onto a road	Libreng object lang ang puwedeng ilagay sa kalsada
+files missing on this install:	mga file na wala sa install na ito:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	i-click para ilagay; iniikot ito ng R o Ctrl+wheel, inilalagay ito nang malaya ng Shift, tinatapos ng Esc
+Place preset	Ilagay ang preset
+put down:	nailagay:
+the rest is off the map	nasa labas ng mapa ang iba
+joined to roads:	naidugtong sa mga kalsada:
+Save as preset…	I-save bilang preset…
+Toolbox…	Toolbox…
+Crossings	Mga tawiran
+Nature	Kalikasan
+Street furniture	Mga gamit sa kalye
+Select what to keep as a preset in the view first	Piliin muna sa view ang ise-save bilang preset
+Toolbox	Toolbox
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	I-save bilang preset ang napili sa view: mga object, mga kalsada kasama ang mga link nila, mga tawiran, signal at path
+Select what to keep in the view first	Piliin muna sa view ang ise-save
+Take in presets shared as .ompreset files	Kumuha ng mga preset na ibinahagi bilang .ompreset na file
+openMapper preset	Preset ng openMapper
+Presets taken in:	Mga preset na nakuha:
+Read the presets folder again	Basahin muli ang folder ng mga preset
+Search by name, category or tag	Maghanap ayon sa pangalan, kategorya o tag
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Wala pang preset: pumili ng mga bagay sa view (hintuan kasama ang silungan nito, tawiran kasama ang mga ilaw nito) at i-save bilang preset.
+Shapes	Mga hugis
+Made by openMapper as objects of the map, to change after	Ginawa ng openMapper bilang mga object ng mapa, para baguhin pagkatapos
+Putting down	Inilalagay
+Stop putting it down (Esc)	Itigil ang paglalagay (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	I-click sa view para ilagay ito. Iniikot ito ng R / Shift+R o Ctrl+wheel; sinasalo ito ng malayang dulo ng kalsada na malapitan nito (Shift: ilagay nang malaya)
+Missing on this install:	Wala sa install na ito:
+Leave out what uses them	Huwag isama ang gumagamit sa mga ito
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Kung hindi, mapupunta pa rin sila sa mapa, ipapakita bilang mga marker, at lilitaw kapag na-install na ang mga file
+Tags:	Mga tag:
+objects:	mga object:
+splines:	mga spline:
+Files missing on this install:	Mga file na wala sa install na ito:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Click: ilagay kung saan ka nag-click. I-drag sa mapa: ilagay doon. Right-click: higit pa
+Put down	Ilagay
+Click in the view to put it down, as often as wanted	I-click sa view para ilagay ito, gaano man kadalas
+Not a favourite	Alisin sa mga paborito
+Favourite	Idagdag sa mga paborito
+Favourites are listed first	Unang nakalista ang mga paborito
+Rename, category, tags…	Pangalan, kategorya, mga tag…
+Change its name, category, tags and description	Baguhin ang pangalan, kategorya, mga tag at paglalarawan nito
+Update from the selection…	I-update mula sa napili…
+What is selected in the view becomes this preset's content (its name and category stay)	Ang napili sa view ang magiging laman ng preset na ito (mananatili ang pangalan at kategorya nito)
+Select what it should hold in the view first	Piliin muna sa view ang dapat nitong laman
+Save it as one .ompreset file to share	I-save bilang isang .ompreset na file para maibahagi
+Preset saved:	Na-save ang preset:
+Move it to openMapper's bin	Ilipat sa bin ng openMapper
+Update preset	I-update ang preset
+Save as preset	I-save bilang preset
+drawing…	iginuguhit…
+Picture from the view	Larawan mula sa view
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Kunin ang gitna ng 3D view bilang larawan (i-frame muna ang napili: F ang tumitingin dito)
+Plan picture	Plan na larawan
+Draw the picture from above again, as a plan	Iguhit muli ang larawan mula sa itaas, bilang plan
+Bus stop with shelter	Hintuan ng bus na may silungan
+Category	Kategorya
+Choose a category the toolbox has	Pumili ng kategoryang nasa toolbox na
+Tags	Mga tag
+tram, shelter, city	tram, silungan, lungsod
+Words to find it by, separated by commas	Mga salitang panghanap dito, pinaghihiwalay ng kuwit
+Keep it in the toolbox, for every map	Itago sa toolbox, para sa bawat mapa
+Give it a name first	Bigyan muna ito ng pangalan
+Preset updated	Na-update ang preset
+Preset saved	Na-save ang preset
+The preset could not be saved	Hindi na-save ang preset
+Preset	Preset
+Presets of one category are listed together	Magkakasamang nakalista ang mga preset ng iisang kategorya
+Keep the changes	Itago ang mga pagbabago
+Delete preset	Burahin ang preset
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	ay mapupunta sa bin ng openMapper (content/openMapper/bin/presets), kung saan puwede itong bawiin.
+Move the preset to the bin	Ilipat ang preset sa bin
+Keep the preset	Panatilihin ang preset

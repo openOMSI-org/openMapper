@@ -50,6 +50,7 @@ impl Editor {
         x.show_technical = self.show_technical || self.tool == Tool::Logic;
         x.lanes_drawn = self.tool == Tool::Logic || self.show_lanes;
         x.hide = self.hide;
+        self.preset_extras(&mut x, cam, assets);
         // (the crossing being edited draws its own paths below, not the file's)
         let draft = self.crossing_draft.as_ref().map(|d| (d.0, d.1));
         // the AI's lanes: arrows the way traffic goes, ends green where joined, red where not

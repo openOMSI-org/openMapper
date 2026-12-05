@@ -4596,3 +4596,75 @@ Tile added:	เพิ่มไทล์แล้ว:
 Its ends are too close together	ปลายทั้งสองอยู่ใกล้กันเกินไป
 There is a tile here already	มีไทล์อยู่ที่นี่แล้ว
 Only a free object can go onto a road	วางบนถนนได้เฉพาะวัตถุอิสระ
+files missing on this install:	ไฟล์ที่ไม่มีในการติดตั้งนี้:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	คลิกเพื่อวาง; R หรือ Ctrl+ล้อเมาส์ หมุน, Shift วางอิสระ, Esc จบ
+Place preset	วางพรีเซ็ต
+put down:	วางแล้ว:
+the rest is off the map	ส่วนที่เหลืออยู่นอกแผนที่
+joined to roads:	เชื่อมกับถนน:
+Save as preset…	บันทึกเป็นพรีเซ็ต…
+Toolbox…	กล่องเครื่องมือ…
+Crossings	ทางม้าลาย
+Nature	ธรรมชาติ
+Street furniture	อุปกรณ์ริมถนน
+Select what to keep as a preset in the view first	เลือกสิ่งที่จะเก็บเป็นพรีเซ็ตในมุมมองก่อน
+Toolbox	กล่องเครื่องมือ
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	เก็บสิ่งที่เลือกในมุมมองเป็นพรีเซ็ต: วัตถุ ถนนพร้อมการเชื่อมต่อ ทางแยก สัญญาณ และเส้นทาง
+Select what to keep in the view first	เลือกสิ่งที่จะเก็บในมุมมองก่อน
+Take in presets shared as .ompreset files	นำเข้าพรีเซ็ตที่แชร์เป็นไฟล์ .ompreset
+openMapper preset	พรีเซ็ต openMapper
+Presets taken in:	นำเข้าพรีเซ็ตแล้ว:
+Read the presets folder again	อ่านโฟลเดอร์พรีเซ็ตใหม่
+Search by name, category or tag	ค้นหาตามชื่อ หมวดหมู่ หรือแท็ก
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	ยังไม่มีพรีเซ็ต: เลือกสิ่งต่าง ๆ ในมุมมอง (ป้ายรถพร้อมศาลา ทางแยกพร้อมไฟจราจร) แล้วบันทึกเป็นพรีเซ็ต
+Shapes	รูปทรง
+Made by openMapper as objects of the map, to change after	openMapper สร้างเป็นวัตถุของแผนที่ แก้ไขได้ภายหลัง
+Putting down	กำลังวาง
+Stop putting it down (Esc)	หยุดวาง (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	คลิกในมุมมองเพื่อวาง R / Shift+R หรือ Ctrl+ล้อเมาส์ หมุน; ปลายถนนที่ว่างที่เข้าใกล้จะดูดเข้าหา (Shift: วางอิสระ)
+Missing on this install:	ไม่มีในการติดตั้งนี้:
+Leave out what uses them	ไม่วางสิ่งที่ใช้ไฟล์เหล่านั้น
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	มิฉะนั้นจะยังถูกวางลงในแผนที่ แสดงเป็นเครื่องหมาย และจะปรากฏเมื่อติดตั้งไฟล์แล้ว
+Tags:	แท็ก:
+objects:	วัตถุ:
+splines:	สไปลน์:
+Files missing on this install:	ไฟล์ที่ไม่มีในการติดตั้งนี้:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	คลิก: วางตรงที่คลิก ลากลงแผนที่: วางตรงนั้น คลิกขวา: เพิ่มเติม
+Put down	วาง
+Click in the view to put it down, as often as wanted	คลิกในมุมมองเพื่อวาง กี่ครั้งก็ได้
+Not a favourite	เอาออกจากรายการโปรด
+Favourite	เพิ่มเข้ารายการโปรด
+Favourites are listed first	รายการโปรดจะแสดงก่อน
+Rename, category, tags…	ชื่อ หมวดหมู่ แท็ก…
+Change its name, category, tags and description	เปลี่ยนชื่อ หมวดหมู่ แท็ก และคำอธิบาย
+Update from the selection…	อัปเดตจากส่วนที่เลือก…
+What is selected in the view becomes this preset's content (its name and category stay)	สิ่งที่เลือกในมุมมองจะกลายเป็นเนื้อหาของพรีเซ็ตนี้ (ชื่อและหมวดหมู่คงเดิม)
+Select what it should hold in the view first	เลือกสิ่งที่พรีเซ็ตนี้ควรมีในมุมมองก่อน
+Save it as one .ompreset file to share	บันทึกเป็นไฟล์ .ompreset ไฟล์เดียวเพื่อแชร์
+Preset saved:	บันทึกพรีเซ็ตแล้ว:
+Move it to openMapper's bin	ย้ายไปถังขยะของ openMapper
+Update preset	อัปเดตพรีเซ็ต
+Save as preset	บันทึกเป็นพรีเซ็ต
+drawing…	กำลังวาด…
+Picture from the view	รูปจากมุมมอง
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	ใช้ส่วนกลางของมุมมอง 3D เป็นรูป (จัดส่วนที่เลือกให้อยู่ในภาพก่อน: F มองไปที่มัน)
+Plan picture	รูปแผนผัง
+Draw the picture from above again, as a plan	วาดรูปจากด้านบนใหม่เป็นแผนผัง
+Bus stop with shelter	ป้ายรถเมล์พร้อมศาลา
+Category	หมวดหมู่
+Choose a category the toolbox has	เลือกหมวดหมู่ที่มีในกล่องเครื่องมือ
+Tags	แท็ก
+tram, shelter, city	รถราง, ศาลา, เมือง
+Words to find it by, separated by commas	คำสำหรับค้นหา คั่นด้วยจุลภาค
+Keep it in the toolbox, for every map	เก็บไว้ในกล่องเครื่องมือ ใช้ได้กับทุกแผนที่
+Give it a name first	ตั้งชื่อก่อน
+Preset updated	อัปเดตพรีเซ็ตแล้ว
+Preset saved	บันทึกพรีเซ็ตแล้ว
+The preset could not be saved	บันทึกพรีเซ็ตไม่ได้
+Preset	พรีเซ็ต
+Presets of one category are listed together	พรีเซ็ตในหมวดหมู่เดียวกันจะแสดงไว้ด้วยกัน
+Keep the changes	เก็บการเปลี่ยนแปลง
+Delete preset	ลบพรีเซ็ต
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	จะไปอยู่ในถังขยะของ openMapper (content/openMapper/bin/presets) ซึ่งนำกลับมาได้
+Move the preset to the bin	ย้ายพรีเซ็ตไปถังขยะ
+Keep the preset	เก็บพรีเซ็ตไว้

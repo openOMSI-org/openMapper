@@ -119,6 +119,10 @@ impl App {
             let pick = roads.iter().find(|a| a.rel.to_lowercase().contains("2spur") && a.lanes.1 > 0).or_else(|| roads.first());
             self.ed.road_type = pick.map(|a| a.rel.clone());
         }
+        // the toolbox's pictures, drawn with the models' sizes
+        if let Some(a) = self.assets.as_mut() {
+            self.ui.groups.frame(a, &self.lib);
+        }
         // the editor
         let t_ed = Instant::now();
         // (while the crossing editor has a crossing open the map is held: nothing on it answers
@@ -283,7 +287,7 @@ impl App {
         };
         // (the overview map stays out of the map's picture)
         let minimap_open = self.ui.minimap.open;
-        if self.snapshot {
+        if self.snapshot || self.ui.groups.wants_view() {
             self.ui.minimap.open = false;
         }
         let mut guide: Vec<crate::ui_guide::Go> = Vec::new();
@@ -406,7 +410,8 @@ impl App {
         match view {
             Some((rect, hovered)) => {
                 self.view = rect;
-                self.mouse.over_ui = !hovered || g.egui_ctx.egui_is_using_pointer();
+                // (a preset dragged out of the toolbox: the view follows the pointer under it)
+                self.mouse.over_ui = !hovered || (g.egui_ctx.egui_is_using_pointer() && !self.ui.groups.dragging());
             }
             None => {
                 self.view = egui::Rect::NOTHING;
@@ -710,6 +715,14 @@ impl App {
                     Ok(()) => self.ed.toast(format!("{} {}", tr("Picture saved:", "Картинка сохранена:"), path.display())),
                     Err(e) => self.ed.error(format!("{}: {e}", tr("Could not save the picture", "Не удалось сохранить картинку"))),
                 }
+            }
+            // (the preset being saved takes its picture from the view)
+            if self.ui.groups.wants_view() {
+                let ppp = full.pixels_per_point;
+                let v = self.view;
+                let img = read_frame(&g.gpu, &frame.texture).unwrap_or_default();
+                self.ui.groups.take_view(img, [(v.min.x * ppp) as u32, (v.min.y * ppp) as u32, (v.width() * ppp) as u32, (v.height() * ppp) as u32]);
+                self.ui.minimap.open = minimap_open;
             }
             if let Some((path, at)) = &self.shot {
                 // (a running imagery load is waited for: it ends by itself)

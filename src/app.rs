@@ -711,6 +711,11 @@ impl ApplicationHandler for App {
                                 } else {
                                     self.ed.select_box = Some([self.mouse.pos, self.mouse.pos]);
                                 }
+                            } else if self.ed.placing().is_some() && !on_gizmo {
+                                // (a preset from the toolbox goes down where its ghost is)
+                                if let Some(assets) = self.assets.as_mut() {
+                                    self.ed.left_press(assets, &self.lib, self.keys.shift);
+                                }
                             } else if on_gizmo {
                                 self.mouse.left = true;
                                 self.mouse.press = self.mouse.pos;

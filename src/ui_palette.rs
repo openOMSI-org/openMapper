@@ -89,7 +89,8 @@ fn listed() -> Vec<Command> {
         cmd!(Icon::Delete, "Delete", "Удалить", "remove erase убрать стереть", "Del", |_, ed, _| ed.delete_selected()),
         cmd!(Icon::History, "Edit history…", "История правок…", "undo steps шаги", "", |st, _, _| st.history_open = true),
         cmd!(Icon::Deselect, "Deselect", "Снять выделение", "none clear ничего", "Esc", |_, ed, _| ed.select(None)),
-        cmd!(Icon::Inventory, "Groups for other maps…", "Группы для других карт…", "keep prefab template group сохранить шаблон группа", "", |st, _, _| st.groups.open = true),
+        cmd!(Icon::Inventory, "Toolbox…", "Инструментарий…", "presets prefab template group other maps building blocks пресеты шаблон группа другие карты", "", |st, _, _| st.groups.open = true),
+        cmd!(Icon::Inventory, "Save as preset…", "Сохранить как пресет…", "keep prefab template group other maps сохранить шаблон группа другие карты", "", |_, _, a| a.push(Action::SavedGroups)),
         cmd!(Icon::Search, "Find in map…", "Поиск по карте…", "search replace stop tile go to найти заменить остановка тайл перейти", "Ctrl+F", |st, _, _| st.find.show()),
         cmd!(Icon::Junction, "Make the junctions again", "Перестроить перекрёстки", "junction plate rebuild asphalt texture перекрёсток плита асфальт текстура", "", |_, ed, _| {
             let n = ed.remake_all_junctions();
@@ -478,7 +479,7 @@ mod tests {
     #[test]
     fn every_menu_and_key_command_is_found_once() {
         let mut p = Palette::default();
-        for (q, want) in [("move handles", "Move handles"), ("mesh", "Edit the mesh (vertices, edges, faces)"), ("ungroup", "Ungroup"), ("straight down", "Look straight down, north up"), ("other maps", "Groups for other maps…"), ("reload", "Reload from disk"), ("quit", "Quit"), ("deselect", "Deselect"), ("settings", "Settings…")] {
+        for (q, want) in [("move handles", "Move handles"), ("mesh", "Edit the mesh (vertices, edges, faces)"), ("ungroup", "Ungroup"), ("straight down", "Look straight down, north up"), ("other maps", "Toolbox…"), ("reload", "Reload from disk"), ("quit", "Quit"), ("deselect", "Deselect"), ("settings", "Settings…")] {
             p.query = q.into();
             assert!(p.found().contains(&want), "{q}: {:?}", p.found());
         }

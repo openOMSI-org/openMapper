@@ -4597,3 +4597,75 @@ Tile added:	Tegel toegevoegd:
 Its ends are too close together	De uiteinden liggen te dicht bij elkaar
 There is a tile here already	Hier is al een tegel
 Only a free object can go onto a road	Alleen een vrij object kan op een weg
+files missing on this install:	ontbrekende bestanden in deze installatie:
+click to put it down; R or Ctrl+wheel turns it, Shift puts it freely, Esc ends	klik om te plaatsen; R of Ctrl+wiel draait, Shift plaatst vrij, Esc stopt
+Place preset	Voorinstelling plaatsen
+put down:	geplaatst:
+the rest is off the map	de rest valt buiten de kaart
+joined to roads:	verbonden met wegen:
+Save as preset…	Opslaan als voorinstelling…
+Toolbox…	Gereedschapskist…
+Crossings	Oversteekplaatsen
+Nature	Natuur
+Street furniture	Straatmeubilair
+Select what to keep as a preset in the view first	Selecteer eerst in het beeld wat je als voorinstelling wilt bewaren
+Toolbox	Gereedschapskist
+Keep what is selected in the view as a preset: objects, roads with their links, crossings, signals and paths	Bewaar wat in het beeld geselecteerd is als voorinstelling: objecten, wegen met hun koppelingen, oversteekplaatsen, seinen en paden
+Select what to keep in the view first	Selecteer eerst in het beeld wat je wilt bewaren
+Take in presets shared as .ompreset files	Voorinstellingen inlezen die als .ompreset-bestanden gedeeld zijn
+openMapper preset	openMapper-voorinstelling
+Presets taken in:	Voorinstellingen ingelezen:
+Read the presets folder again	De map met voorinstellingen opnieuw inlezen
+Search by name, category or tag	Zoeken op naam, categorie of tag
+No presets yet: select things in the view (a stop with its shelter, a crossing with its lights) and save them as a preset.	Nog geen voorinstellingen: selecteer dingen in het beeld (een halte met wachthuisje, een oversteekplaats met verkeerslichten) en sla ze op als voorinstelling.
+Shapes	Vormen
+Made by openMapper as objects of the map, to change after	Door openMapper gemaakt als objecten van de kaart, daarna aan te passen
+Putting down	Plaatsen
+Stop putting it down (Esc)	Stoppen met plaatsen (Esc)
+Click in the view to put it down. R / Shift+R or Ctrl+wheel turn it; a free road end it comes near catches it (Shift: put it freely)	Klik in het beeld om te plaatsen. R / Shift+R of Ctrl+wiel draait; een vrij einde van een weg in de buurt vangt het (Shift: vrij plaatsen)
+Missing on this install:	Ontbreekt in deze installatie:
+Leave out what uses them	Weglaten wat ze gebruikt
+Otherwise they go into the map all the same, shown as markers, and appear once the files are installed	Anders komen ze toch in de kaart, als markeringen, en verschijnen ze zodra de bestanden geïnstalleerd zijn
+Tags:	Tags:
+objects:	objecten:
+splines:	splines:
+Files missing on this install:	Ontbrekende bestanden in deze installatie:
+Click: put it down where you click. Drag onto the map: put it there. Right-click: more	Klik: plaatsen waar je klikt. Slepen op de kaart: daar plaatsen. Rechtsklik: meer
+Put down	Plaatsen
+Click in the view to put it down, as often as wanted	Klik in het beeld om te plaatsen, zo vaak als je wilt
+Not a favourite	Geen favoriet
+Favourite	Favoriet
+Favourites are listed first	Favorieten staan bovenaan
+Rename, category, tags…	Naam, categorie, tags…
+Change its name, category, tags and description	Naam, categorie, tags en beschrijving wijzigen
+Update from the selection…	Bijwerken vanuit de selectie…
+What is selected in the view becomes this preset's content (its name and category stay)	Wat in het beeld geselecteerd is, wordt de inhoud van deze voorinstelling (naam en categorie blijven)
+Select what it should hold in the view first	Selecteer eerst in het beeld wat erin moet
+Save it as one .ompreset file to share	Opslaan als één .ompreset-bestand om te delen
+Preset saved:	Voorinstelling opgeslagen:
+Move it to openMapper's bin	Naar de bin van openMapper verplaatsen
+Update preset	Voorinstelling bijwerken
+Save as preset	Opslaan als voorinstelling
+drawing…	tekenen…
+Picture from the view	Afbeelding uit het beeld
+Take the middle of the 3D view as the picture (frame the selection first: F looks at it)	Het midden van het 3D-beeld als afbeelding nemen (kader eerst de selectie in: F kijkt ernaar)
+Plan picture	Plattegrondafbeelding
+Draw the picture from above again, as a plan	De afbeelding opnieuw van boven tekenen, als plattegrond
+Bus stop with shelter	Bushalte met wachthuisje
+Category	Categorie
+Choose a category the toolbox has	Kies een categorie uit de gereedschapskist
+Tags	Tags
+tram, shelter, city	tram, wachthuisje, stad
+Words to find it by, separated by commas	Woorden om het mee te vinden, gescheiden door komma's
+Keep it in the toolbox, for every map	In de gereedschapskist bewaren, voor elke kaart
+Give it a name first	Geef het eerst een naam
+Preset updated	Voorinstelling bijgewerkt
+Preset saved	Voorinstelling opgeslagen
+The preset could not be saved	De voorinstelling kon niet worden opgeslagen
+Preset	Voorinstelling
+Presets of one category are listed together	Voorinstellingen van één categorie staan bij elkaar
+Keep the changes	De wijzigingen bewaren
+Delete preset	Voorinstelling verwijderen
+goes to openMapper's bin (content/openMapper/bin/presets), where it can be taken back from.	gaat naar de bin van openMapper (content/openMapper/bin/presets), waar het teruggehaald kan worden.
+Move the preset to the bin	De voorinstelling naar de bin verplaatsen
+Keep the preset	De voorinstelling behouden
