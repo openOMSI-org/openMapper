@@ -1,0 +1,349 @@
+//! The app's side of custom shapes (`shape`, `shape_edit`): the selected shape's session kept
+//! at hand, laid again on what is under it when it moved (Fit To Mesh), its mesh made again
+//! with the models of what is under it, its files written once a change has rested; its keys,
+//! and what needs the content folder or a file dialog (a new shape, its texture).
+
+use glam::{DVec2, DVec3};
+use winit::keyboard::KeyCode;
+
+use super::App;
+use crate::doc::Sel;
+use crate::editable::{self, Source};
+use crate::i18n::tr;
+use crate::shape::CustomShape;
+use crate::shape_edit::Session;
+use crate::shape_fit::Cover;
+use crate::ui_shape::ShapeAction;
+
+impl App {
+    /// Each frame, after the mesh's: the shape selected alone opened (or let go), where it
+    /// stands, what the cursor is on in the node mode, its mesh made again and its files
+    /// written once a change has rested.
+    pub(super) fn shape_frame(&mut self) {
+        let Some(roots) = self.roots.clone() else { return };
+        if self.frames == 40
+            && let Ok(h) = std::env::var("OPENMAPPER_SHAPE")
+        {
+            self.shape_hook(&h);
+        }
+        // (the object's source is read by the mesh's session: a shape is one with strips)
+        let want = self.ed.mesh.as_ref().filter(|m| m.src.shape.is_some() && self.ed.selected == Some(m.inst) && self.ed.selection().len() == 1).map(|m| (m.rel.clone(), m.inst, m.src.clone()));
+        let keep = match (&self.ed.shape, &want) {
+            (Some(s), Some((rel, inst, _))) => s.rel.eq_ignore_ascii_case(rel) && s.inst == *inst,
+            // (the mesh's session not open yet, a frame after a write or a new shape)
+            (Some(s), None) => self.ed.selected == Some(s.inst) && self.ed.selection().len() == 1,
+            _ => false,
+        };
+        if !keep {
+            self.drop_shape();
+            if let Some((rel, inst, src)) = want {
+                let tex = editable::folder_of(&roots, &rel).0.join("texture");
+                self.ed.shape = Some(Session::of(src, &rel, inst, tex));
+            }
+        }
+        let view = self.ed.gizmo_view();
+        let (over_ui, held) = (self.mouse.over_ui, self.mouse.left);
+        let ed = &mut self.ed;
+        let Some(s) = ed.shape.as_mut() else { return };
+        // where its map object stands (it may have moved, or have gone by an undo)
+        let place = ed.doc.as_ref().and_then(|d| {
+            let Sel::Object(k, id) = s.inst else { return None };
+            let (k, o) = crate::selection::object_by_id(d, id).or_else(|| d.object(k, id).map(|o| (k, o)))?;
+            Some(editable::placement(d.object_world(k, o, s.src.abs_height), o.rot))
+        });
+        let Some(place) = place else {
+            s.editing = false;
+            return;
+        };
+        s.place = place;
+        if s.editing && ed.tool != crate::editor::Tool::Select {
+            s.editing = false;
+            s.sel.clear();
+        }
+        if s.editing && !over_ui && !held {
+            s.hover = view.as_ref().and_then(|v| s.pick(v));
+        } else if !s.editing {
+            s.hover = None;
+        }
+        let fit = s.shape().fit.on;
+        // (moved or turned with Fit To Mesh on: laid again where it is now)
+        if fit && !s.dragging() {
+            match s.laid_at {
+                Some(at) if at != place => s.changed(),
+                None => s.laid_at = Some(place),
+                _ => {}
+            }
+        }
+        if s.rebuild {
+            build(s, ed.doc.as_ref(), self.assets.as_mut(), ed.hide, held);
+        }
+        if held {
+            return;
+        }
+        let rel = s.rel.clone();
+        match s.write_if_due(&roots, false) {
+            Ok(true) => {
+                self.mesh_known = None;
+                self.forget_object(&rel);
+                // (the mesh's session reads the source again: it is the one the panel shows)
+                self.ed.mesh = None;
+            }
+            Ok(false) => {}
+            Err(e) => {
+                s.dirty = false;
+                self.ed.error(format!("{}: {e}", tr("Could not write the shape", "Не удалось записать форму")));
+            }
+        }
+    }
+
+    /// Let the shape's session go, what was changed written.
+    fn drop_shape(&mut self) {
+        let Some(mut s) = self.ed.shape.take() else { return };
+        let Some(roots) = self.roots.clone() else { return };
+        if s.rebuild {
+            build(&mut s, self.ed.doc.as_ref(), self.assets.as_mut(), self.ed.hide, false);
+        }
+        match s.write_if_due(&roots, true) {
+            Ok(true) => self.forget_object(&s.rel),
+            Ok(false) => {}
+            Err(e) => self.ed.error(format!("{}: {e}", tr("Could not write the shape", "Не удалось записать форму"))),
+        }
+    }
+
+    /// Into the node mode of the selected shape, or out of it: whether the selection is a
+    /// shape (a Tab on one never opens its mesh's edit mode, which the strips would undo).
+    pub(super) fn shape_toggle(&mut self) -> bool {
+        let Some(s) = self.ed.shape.as_mut().filter(|s| self.ed.selected == Some(s.inst)) else { return false };
+        if s.editing {
+            s.editing = false;
+            s.sel.clear();
+            s.hover = None;
+            return true;
+        }
+        s.editing = true;
+        if let Some(m) = self.ed.mesh.as_mut() {
+            m.editing = false;
+        }
+        self.ed.set_tool(crate::editor::Tool::Select);
+        self.ed.xform = crate::editor::Xform::Select;
+        true
+    }
+
+    /// A key in the node mode: whether it was taken.
+    pub(super) fn shape_key(&mut self, code: KeyCode) -> bool {
+        let (ctrl, shift) = (self.keys.ctrl, self.keys.shift);
+        if code == KeyCode::Tab && !ctrl {
+            return self.shape_toggle();
+        }
+        let Some(s) = self.ed.shape.as_mut().filter(|s| s.editing) else { return false };
+        match code {
+            KeyCode::Escape => {
+                if s.dragging() {
+                    s.cancel_drag();
+                    self.ed.stop_drag();
+                } else {
+                    self.shape_toggle();
+                }
+            }
+            KeyCode::Delete | KeyCode::Backspace => s.delete_selected(),
+            KeyCode::KeyZ if ctrl && shift => s.redo(),
+            KeyCode::KeyZ if ctrl => s.undo(),
+            KeyCode::KeyY if ctrl => s.redo(),
+            KeyCode::KeyA if !ctrl => crate::ui_shape::select_all(s),
+            KeyCode::KeyI if !ctrl => s.insert_after_selected(),
+            KeyCode::KeyN if !ctrl => crate::ui_shape::add_strip(s),
+            _ => return false,
+        }
+        true
+    }
+
+    pub(super) fn shape_action(&mut self, a: ShapeAction) {
+        let result = (|| -> anyhow::Result<()> {
+            match a {
+                ShapeAction::New => self.new_shape()?,
+                ShapeAction::ToggleEdit => {
+                    self.shape_toggle();
+                }
+                ShapeAction::PickTexture => self.shape_texture()?,
+                ShapeAction::MakePlain => {
+                    let Some(roots) = self.roots.clone() else { return Ok(()) };
+                    let Some(mut s) = self.ed.shape.take() else { return Ok(()) };
+                    if s.rebuild {
+                        s.build(None);
+                    }
+                    s.src.shape = None;
+                    editable::save(&roots, &s.rel, &s.src)?;
+                    self.mesh_known = None;
+                    self.ed.mesh = None;
+                    self.forget_object(&s.rel);
+                    self.ed.toast(tr("Now a plain mesh: Tab edits it", "Теперь обычный меш: Tab — редактирование"));
+                }
+            }
+            Ok(())
+        })();
+        if let Err(e) = result {
+            self.ed.error(e.to_string());
+        }
+    }
+
+    /// A new shape (three strips of three nodes, 6 m square) in the middle of the view, laid on
+    /// what is there, selected with its nodes being edited.
+    fn new_shape(&mut self) -> anyhow::Result<()> {
+        let Some(doc) = self.ed.doc.as_ref() else { return Ok(()) };
+        let c = self.cam.target.truncate();
+        let at = DVec3::new(c.x, c.y, doc.ground(c));
+        self.new_shape_at(at, CustomShape::grid(3, 3, 6.0, 6.0))
+    }
+
+    /// `OPENMAPPER_SHAPE=<dx>,<dy>[,<length>,<width>]` (with a map, at the 40th frame): a shape
+    /// along the road nearest that point from the map's middle (three strips of nine nodes,
+    /// 24 × 6 m), laid on it with Fit To Mesh; `OPENMAPPER_SHAPE_TEX=<picture>` lays that picture
+    /// on it, `OPENMAPPER_SHAPE_DONE` leaves the node mode. For checks with no one at the screen.
+    fn shape_hook(&mut self, h: &str) {
+        let v: Vec<f64> = h.split(',').filter_map(|x| x.trim().parse().ok()).collect();
+        let Some(doc) = self.ed.doc.as_ref() else { return };
+        let n = doc.tiles.len().max(1) as f64;
+        let centre = doc.tiles.keys().fold(DVec2::ZERO, |a, k| a + crate::doc::tile_origin(*k) + DVec2::splat(crate::doc::tile_size() * 0.5)) / n;
+        let p = centre + DVec2::new(v.first().copied().unwrap_or(0.0), v.get(1).copied().unwrap_or(0.0));
+        let (len, wid) = (v.get(2).copied().unwrap_or(24.0), v.get(3).copied().unwrap_or(6.0));
+        // (the nearest road's curve, and where along it the point is)
+        let mut best: Option<(f64, omsi_geometry::SplineCurve, f64)> = None;
+        for (k, t) in &doc.tiles {
+            for s in t.tile.splines.iter().filter(|s| !s.deleted && s.length > 1.0) {
+                let c = omsi_geometry::SplineCurve::from_map(s, crate::doc::tile_origin(*k));
+                for i in 0..=100 {
+                    let at = c.length * i as f64 / 100.0;
+                    let d = (c.point_at(at).truncate() - p).length();
+                    if best.as_ref().is_none_or(|b| d < b.0) {
+                        best = Some((d, c, at));
+                    }
+                }
+            }
+        }
+        let Some((_, curve, mid)) = best else { return };
+        let strips: Vec<crate::shape::Strip> = [-0.5, 0.0, 0.5]
+            .iter()
+            .map(|f| crate::shape::Strip {
+                nodes: (0..9).map(|i| {
+                    let s = (mid - len / 2.0 + len * i as f64 / 8.0).clamp(0.0, curve.length);
+                    omsi_geometry::skewed_point(&curve, s, f * wid, 0.0).0
+                }).map(|q| q.as_vec3()).collect(),
+            })
+            .collect();
+        let origin = curve.point_at(mid);
+        let mut shape = CustomShape::grid(2, 2, 1.0, 1.0);
+        shape.strips = strips.into_iter().map(|mut s| {
+            for q in &mut s.nodes {
+                *q -= origin.as_vec3();
+            }
+            s
+        }).collect();
+        shape.fit.step = 0.5;
+        if let Some(lift) = std::env::var("OPENMAPPER_SHAPE_LIFT").ok().and_then(|v| v.parse().ok()) {
+            shape.fit.offset = lift;
+        }
+        if let Err(e) = self.new_shape_at(origin, shape) {
+            log::warn!("shape check: {e}");
+            return;
+        }
+        if let (Ok(tex), Some(roots), Some(s)) = (std::env::var("OPENMAPPER_SHAPE_TEX"), self.roots.clone(), self.ed.shape.as_mut()) {
+            let (_, stem) = editable::folder_of(&roots, &s.rel);
+            if let Ok(name) = super::bring_picture(std::path::Path::new(&tex), &s.tex_dir, &format!("{stem}_texture")) {
+                s.apply(|sh, _| sh.texture = Some(name));
+            }
+        }
+        if std::env::var_os("OPENMAPPER_SHAPE_DONE").is_some() {
+            self.shape_toggle();
+        }
+        if std::env::var_os("OPENMAPPER_CAM").is_none() {
+            // (seen from the side, a little below the middle of the view)
+            self.cam.jump_to(origin + DVec3::new(0.0, 6.0, 0.0), 30.0);
+            self.cam.pitch = 30.0;
+        }
+        log::info!("shape check: made at ({:.1}, {:.1}, {:.2}) on a road of radius {:.1}", origin.x, origin.y, origin.z, curve.radius);
+    }
+
+    /// A new shape with its object's origin at `at`, put on the map, selected and its nodes
+    /// being edited.
+    fn new_shape_at(&mut self, at: DVec3, shape: CustomShape) -> anyhow::Result<()> {
+        let Some(roots) = self.roots.clone() else { return Ok(()) };
+        let src = Source { name: tr("Custom shape", "Произвольная форма").to_string(), model: shape.model(None), abs_height: true, shape: Some(shape), ..Default::default() };
+        let rel = editable::new_rel(&roots, &self.map_folder(), "Shape");
+        let tex = editable::folder_of(&roots, &rel).0.join("texture");
+        crate::shape_edit::write_uv_check(&tex)?;
+        let Some(sel) = self.add_map_object_abs_pending(&roots, &rel, &src, at)? else {
+            anyhow::bail!("{}", tr("The middle of the view is outside the map", "Середина вида вне карты"));
+        };
+        self.lib.start_scan(&roots);
+        self.ed.select(Some(sel));
+        let mut s = Session::of(src, &rel, sel, tex);
+        s.editing = true;
+        s.changed();
+        self.ed.shape = Some(s);
+        self.ed.set_tool(crate::editor::Tool::Select);
+        self.ed.xform = crate::editor::Xform::Select;
+        self.ed.toast(tr("Custom shape made: drag its nodes, Ctrl+click adds one, Tab when done", "Произвольная форма создана: тащите узлы, Ctrl+клик добавляет узел, Tab — готово"));
+        Ok(())
+    }
+
+    /// A picture chosen from a file laid on the selected shape.
+    fn shape_texture(&mut self) -> anyhow::Result<()> {
+        let Some(roots) = self.roots.clone() else { return Ok(()) };
+        if self.ed.shape.is_none() {
+            return Ok(());
+        }
+        let Some(file) = rfd::FileDialog::new().set_title(tr("Choose a picture or a texture", "Выберите картинку или текстуру")).add_filter(tr("Pictures", "Картинки"), &["png", "jpg", "jpeg", "bmp", "tga", "dds", "tif", "tiff", "webp"]).pick_file() else { return Ok(()) };
+        let img = crate::models::picture(None, Some(&file)).ok_or_else(|| anyhow::anyhow!("{}: {}", tr("cannot read the picture", "картинка не читается"), file.display()))?;
+        let Some(s) = self.ed.shape.as_mut() else { return Ok(()) };
+        let (_, stem) = editable::folder_of(&roots, &s.rel);
+        let name = super::bring_picture(&file, &s.tex_dir, &format!("{stem}_texture"))?;
+        let alpha = crate::models::alpha_of(&img);
+        s.apply(|sh, _| {
+            sh.texture = Some(name);
+            sh.alpha = alpha;
+        });
+        Ok(())
+    }
+}
+
+/// The shape's mesh made again: with Fit To Mesh on, laid on what is under it (gathered again
+/// for each new drag, and once it is a few seconds old; one drag keeps it).
+fn build(s: &mut Session, doc: Option<&crate::doc::Document>, assets: Option<&mut crate::assets::Assets>, hide: [bool; 3], held: bool) {
+    let fit = s.shape().fit.on;
+    if fit {
+        let (lo, hi) = world_box(s);
+        let old = !held && !s.dragging() && s.cover_at.elapsed().as_secs_f32() > 2.0;
+        let fresh = !s.cover_stale && !old && s.cover.as_ref().is_some_and(|c| c.contains(lo, hi));
+        if let (false, Some(doc), Some(assets)) = (fresh, doc, assets) {
+            s.cover = Some(Cover::gather(doc, assets, lo, hi, Some(s.inst), hide));
+            s.cover_stale = false;
+            s.cover_at = std::time::Instant::now();
+        }
+    }
+    let ground = |p: DVec2| doc.and_then(|d| d.height_at(p)).map(|h| h as f64);
+    let off = s.shape().fit.offset as f64;
+    let cover = s.cover.take();
+    match (&cover, fit) {
+        (Some(c), true) => {
+            let lay = |p: DVec3| crate::shape_fit::lay(c, &ground, p, off);
+            s.build(Some(&lay));
+        }
+        _ => s.build(None),
+    }
+    s.cover = cover;
+}
+
+/// The world box of the shape's nodes.
+fn world_box(s: &Session) -> (DVec2, DVec2) {
+    let (mut lo, mut hi) = (DVec2::splat(f64::INFINITY), DVec2::splat(f64::NEG_INFINITY));
+    for (_, p) in s.shape().nodes() {
+        let w = s.place.transform_point3(p.as_dvec3()).truncate();
+        lo = lo.min(w);
+        hi = hi.max(w);
+    }
+    if !lo.x.is_finite() {
+        let c = s.place.w_axis.truncate().truncate();
+        return (c, c);
+    }
+    (lo, hi)
+}

@@ -14,6 +14,11 @@ pub(super) fn tool_panel(
     wanted_swatches: &mut Vec<String>,
     actions: &mut Vec<Action>,
 ) {
+    if ed.shape_editing() {
+        section(ui, Icon::Shapes, tr("Edit custom shape", "Редактирование формы"));
+        Frame::new().inner_margin(Margin::same(8)).show(ui, |ui| crate::ui_shape::edit_panel(ui, ed, actions));
+        return;
+    }
     if ed.mesh.as_ref().map(|m| m.editing).unwrap_or(false) {
         section(ui, Icon::Model3d, tr("Edit mesh", "Редактирование меша"));
         Frame::new().inner_margin(Margin::same(8)).show(ui, |ui| crate::ui_mesh::edit_panel(ui, ed, &mut st.uv_open, &mut st.mesh_pics, actions));
@@ -53,6 +58,7 @@ fn tool_body(
                 crate::ui_mesh::primitives_grid(ui, actions);
                 crate::ui_mesh::lamp_makers(ui, &mut st.signal_lamps, actions);
                 crate::ui_mesh::extra_makers(ui, &mut st.makers, actions);
+                crate::ui_shape::makers(ui, actions);
                 if ed.poly_settings != st.makers {
                     ed.poly_settings = st.makers.clone();
                 }

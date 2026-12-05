@@ -13,7 +13,7 @@ impl App {
                 return;
             }
             // (the edit mode of a mesh takes its keys first, Blender's where it can)
-            if pressed && self.mesh_key(code) {
+            if pressed && (self.shape_key(code) || self.mesh_key(code)) {
                 return;
             }
             let held = [(Cmd::Forward, 0), (Cmd::Back, 1), (Cmd::Left, 2), (Cmd::Right, 3), (Cmd::TurnLeft, 4), (Cmd::TurnRight, 5)];

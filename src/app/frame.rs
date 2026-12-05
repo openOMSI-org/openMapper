@@ -182,6 +182,7 @@ impl App {
             }
         }
         self.mesh_frame();
+        self.shape_frame();
 
         let Some(mut g) = self.gfx.take() else { return };
         g.renderer.profile.add("editor", crate::render::profile::ms(t_ed));
