@@ -4436,3 +4436,143 @@ stop line at	stopstreep op
 moved by	verschoven met
 Show the whole junction (F)	Het hele kruispunt tonen (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Slepen (of rechts slepen): de weergave draaien, middelste knop slepen: verschuiven, wiel: zoomen
+N	N
+Painted paving	Geverfde verharding
+Verges and lawns	Bermen en gazons
+Squares and car parks	Pleinen en parkeerplaatsen
+Pavements and footpaths	Trottoirs en voetpaden
+Carriageways	Rijbanen
+Rail and tram tracks	Trein- en tramsporen
+Tram and trolleybus wires	Tram- en trolleybusbovenleiding
+Bus lines' ways	Routes van de buslijnen
+Stop names	Haltenamen
+Street names	Straatnamen
+Legend	Legenda
+Scale bar	Schaalbalk
+North arrow	Noordpijl
+Title	Titel
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Grond geverfd met asfalt, klinkers of grind: de straten en erven die sommige kaarten op het terrein verven in plaats van wegen te leggen
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Meren en rivieren: waar de grond onder het water van een tegel ligt, en splines met een watertextuur
+The grass strips of roads and objects (verges, central reservations, lawns)	De grasstroken van wegen en objecten (bermen, middenbermen, gazons)
+Paved ground with no traffic lanes: squares, car parks, yards	Verharde grond zonder rijstroken: pleinen, parkeerplaatsen, erven
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Trottoirs, stoepranden en voetpaden, zoals de profielen van de wegen en objecten ze leggen
+The carriageways at their real width, from the roads' profiles and the junction and street objects	De rijbanen op hun echte breedte, uit de profielen van de wegen en de kruispunt- en straatobjecten
+Each track's centre line, where its rail path runs	De hartlijn van elk spoor, waar zijn railpad loopt
+Footprints of the houses: the roofs of the map's objects seen from above	Plattegronden van de huizen: de daken van de objecten van de kaart, van bovenaf gezien
+Each tree as a crown of its size	Elke boom als een kruin van zijn eigen grootte
+Overhead wires: wire splines and openOMSI's trolleybus spans	Bovenleiding: draadsplines en de trolleybusoverspanningen van openOMSI
+Each line's way along the roads, in its own colour	De route van elke lijn over de wegen, in een eigen kleur
+The edges of the map's tiles	De randen van de tegels van de kaart
+A dot at every bus stop	Een stip bij elke bushalte
+Each stop's name, once for the stops on both sides of a road	De naam van elke halte, één keer voor de haltes aan beide kanten van een weg
+The names street signs carry, written along their streets	De namen op de straatnaambordjes, langs hun straten geschreven
+The key of the lines' colours and the layers shown	De sleutel van de lijnkleuren en de getoonde lagen
+A bar of a round length and the scale (1:N)	Een balk met een ronde lengte en de schaal (1:N)
+An arrow pointing north	Een pijl die naar het noorden wijst
+The map's name above the plan	De naam van de kaart boven het plan
+None (transparent)	Geen (transparant)
+Solid colour	Effen kleur
+Tile fill	Tegelvulling
+Fit to the area	Passend bij het gebied
+Portrait	Staand
+Landscape	Liggend
+Sans serif	Schreefloos
+Serif	Schreef
+Condensed	Smal
+Monospace	Monospace
+Detailed plan	Gedetailleerd plan
+Clean schematic	Strak schema
+Transit map	Netkaart
+Blueprint	Blauwdruk
+Print-friendly	Printvriendelijk
+Plan of the map	Plan van de kaart
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	De kaart van bovenaf, zoals ze gebouwd is: elke weg op zijn breedte met zijn trottoirs, de kruispunten en straten van objecten, huizen, water, sporen, de lijnen en de haltes. Opgeslagen als SVG met een laag voor elk soort ding, of als PNG.
+Area and page	Gebied en pagina
+Background	Achtergrond
+Line colours	Lijnkleuren
+Style	Stijl
+A style that comes with openMapper	Een stijl die bij openMapper hoort
+A style you saved	Een stijl die je hebt opgeslagen
+Start from a ready style: every setting below changes to it (the area stays)	Begin met een kant-en-klare stijl: alle instellingen hieronder nemen die van hem over (het gebied blijft)
+Name of your style	Naam van je stijl
+The name the style is saved under	De naam waaronder de stijl wordt opgeslagen
+Save style	Stijl opslaan
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Deze instellingen bewaren als je eigen stijl, die voortaan in de lijst staat (een stijl met dezelfde naam wordt vervangen)
+Delete this style of yours from the list	Deze eigen stijl uit de lijst verwijderen
+Save SVG…	SVG opslaan…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Het plan opslaan als SVG-tekening: elke laag een eigen groep om in Inkscape of Illustrator te bewerken, op zijn grootte op papier
+Save PNG…	PNG opslaan…
+Save the plan as a picture at the resolution beside	Het plan opslaan als afbeelding in de resolutie ernaast
+Dots per inch of the PNG: 96 for a screen, 300 for print	Punten per inch van de PNG: 96 voor een scherm, 300 voor afdrukken
+Page	Pagina
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	De grootte van de pagina op papier en de schaal; de langste zijde van de PNG in pixels (hoogstens 14000: een grotere pagina krijgt een lagere resolutie)
+Whole map	Hele kaart
+Every tile of the map	Elke tegel van de kaart
+Pick no tile (the whole map is shown until you pick one)	Geen tegel kiezen (de hele kaart wordt getoond tot je er een kiest)
+Forget the rectangle (the whole map is shown until you draw one)	De rechthoek vergeten (de hele kaart wordt getoond tot je er een tekent)
+Paper	Papier
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	De grootte van de pagina: zo groot als het gebied op schaal, of een papierformaat waarop het plan wordt ingepast
+Orientation	Afdrukstand
+Which way the paper lies; Automatic turns it to suit the area	Hoe het papier ligt; Automatisch draait het zoals het gebied het best past
+Automatic (1:5000)	Automatisch (1:5000)
+Fit to the paper	Passend op het papier
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Aan: het gebied vult het papier (met Passend bij het gebied: 1:5000). Uit: de schaal die je opgeeft, de pagina gecentreerd op het gebied
+Common scales	Gangbare schalen
+Margin	Marge
+The empty border round the plan	De lege rand rond het plan
+The map's name	Naam van de kaart
+The words above the plan (the map's name when left empty)	De tekst boven het plan (de naam van de kaart als het leeg blijft)
+No background: the plan on a transparent page, to lay over something else	Geen achtergrond: het plan op een transparante pagina, om over iets anders te leggen
+The paper's colour all over, the tiles not marked	Overal de papierkleur, de tegels niet gemarkeerd
+The paper's colour, and the map's tiles filled with a colour of their own	De papierkleur, en de tegels van de kaart gevuld met een eigen kleur
+The paper's colour (also the halo round the words)	De papierkleur (ook de halo rond de tekst)
+The colour the tiles are filled with	De kleur waarmee de tegels worden gevuld
+The colour of the tiles' edges	De kleur van de tegelranden
+Only the map's tiles	Alleen de tegels van de kaart
+Fill the tiles the map has; where it has none stays paper	De tegels vullen die de kaart heeft; waar ze er geen heeft, blijft het papier
+The whole rectangle	De hele rechthoek
+Fill every tile of the rectangle round the map, the gaps too	Elke tegel van de rechthoek rond de kaart vullen, ook de gaten
+Fill colour	Vulkleur
+Edge colour	Randkleur
+Edge width on paper (0: none)	Randdikte op papier (0: geen)
+Line colour	Lijnkleur
+Line width on paper	Lijndikte op papier
+Text colour	Tekstkleur
+The legend's panel	Het vlak van de legenda
+Its words and edge	Tekst en rand ervan
+Edge width on paper	Randdikte op papier
+The smallest a tree is drawn (bigger crowns at their size)	De kleinste maat waarop een boom wordt getekend (grotere kruinen op hun eigen grootte)
+The dot's size on paper	De grootte van de stip op papier
+Text size in points	Tekstgrootte in punten
+One edge round all the carriageways	Eén rand rond alle rijbanen
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Aan: de rand van de rijbanen wordt onder alle stukken getekend, zodat stukken en kruispunten naadloos aansluiten. Uit: elk stuk heeft zijn eigen rand
+A line's colour (taken in turn)	De kleur van een lijn (om de beurt gebruikt)
+Colour of line	Kleur van lijn
+Default colours	Standaardkleuren
+Give the lines the twenty colours they start with	De lijnen de twintig kleuren teruggeven waarmee ze beginnen
+Font	Lettertype
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	Het lettertype dat de SVG vraagt (het voorbeeld en de PNG gebruiken dat van de editor)
+Stop names in bold	Haltenamen vet
+Write the stops' names in bold letters	De namen van de haltes in vette letters schrijven
+Leave out labels that overlap	Overlappende labels weglaten
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Aan: een naam die een al geschreven naam (of een halte) zou bedekken, wordt verschoven of weggelaten. Uit: elke naam wordt geschreven
+The plan as it will be saved	Het plan zoals het wordt opgeslagen
+The whole map: pick tiles or drag a rectangle to say what goes on the page	De hele kaart: kies tegels of sleep een rechthoek om te bepalen wat op de pagina komt
+Look closer at the page (scroll to move about)	De pagina van dichterbij bekijken (scrollen om te verschuiven)
+Read the map again	Kaart opnieuw inlezen
+Read the map again for its plan (after editing it with the window open)	De kaart opnieuw inlezen voor het plan (na bewerken met het venster open)
+Reading the map's roads, objects and houses…	Wegen, objecten en huizen van de kaart inlezen…
+Opening…	Openen…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	De hele kaart komt op de pagina. Kies Tegels of Rechthoek om er een deel van te nemen.
+Click tiles to add them to the plan or take them away.	Klik op tegels om ze aan het plan toe te voegen of eruit te halen.
+Drag a rectangle round what goes on the page.	Sleep een rechthoek rond wat op de pagina komt.
+Click a tile to pick it or let it go	Klik op een tegel om hem te kiezen of los te laten
+Drag to draw the rectangle	Sleep om de rechthoek te tekenen
+The whole map	De hele kaart
+Only the tiles you pick: click them on the Map area tab of the preview	Alleen de tegels die je kiest: klik erop op het tabblad Kaartgebied van het voorbeeld
+A rectangle you draw: drag it out on the Map area tab of the preview	Een rechthoek die je tekent: sleep hem op het tabblad Kaartgebied van het voorbeeld
+Tiles picked:	Gekozen tegels:
+Drag a rectangle on the Map area tab	Sleep een rechthoek op het tabblad Kaartgebied
+Plan scale	Schaal van het plan
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Hoeveel keer kleiner het plan is dan de kaart (1:1000: een meter is een millimeter op papier; 1:5000: een vijfde daarvan)
+Map area	Kaartgebied

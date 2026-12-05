@@ -4435,3 +4435,143 @@ stop line at	stopplinje vid
 moved by	flyttad med
 Show the whole junction (F)	Visa hela korsningen (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Dra (eller högerdra): vrid vyn, mittendrag: panorera, hjul: zooma
+N	N
+Painted paving	Målad beläggning
+Verges and lawns	Vägrenar och gräsmattor
+Squares and car parks	Torg och parkeringar
+Pavements and footpaths	Trottoarer och gångvägar
+Carriageways	Körbanor
+Rail and tram tracks	Järnvägs- och spårvagnsspår
+Tram and trolleybus wires	Spårvagns- och trådbussledningar
+Bus lines' ways	Busslinjernas vägar
+Stop names	Hållplatsnamn
+Street names	Gatunamn
+Legend	Teckenförklaring
+Scale bar	Skalstock
+North arrow	Nordpil
+Title	Rubrik
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Mark målad med asfalt, gatsten eller grus: gatorna och gårdarna som vissa kartor målar på terrängen i stället för att lägga vägar
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Sjöar och floder: där marken ligger under en kartrutas vatten, och spliner med vattentextur
+The grass strips of roads and objects (verges, central reservations, lawns)	Gräsremsorna på vägar och objekt (vägrenar, mittremsor, gräsmattor)
+Paved ground with no traffic lanes: squares, car parks, yards	Belagd mark utan körfält: torg, parkeringar, gårdar
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Trottoarer, trottoarkanter och gångvägar, så som vägarnas och objektens profiler lägger dem
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Körbanorna i sin verkliga bredd, från vägarnas profiler och korsnings- och gatuobjekten
+Each track's centre line, where its rail path runs	Varje spårs mittlinje, där dess rälsbana går
+Footprints of the houses: the roofs of the map's objects seen from above	Husens fotavtryck: taken på kartans objekt sedda ovanifrån
+Each tree as a crown of its size	Varje träd som en krona i sin storlek
+Overhead wires: wire splines and openOMSI's trolleybus spans	Kontaktledningar: ledningsspliner och openOMSI:s trådbusspann
+Each line's way along the roads, in its own colour	Varje linjes väg längs vägarna, i sin egen färg
+The edges of the map's tiles	Kanterna på kartans kartrutor
+A dot at every bus stop	En prick vid varje busshållplats
+Each stop's name, once for the stops on both sides of a road	Varje hållplats namn, en gång för hållplatserna på båda sidor av en väg
+The names street signs carry, written along their streets	Namnen på gatuskyltarna, skrivna längs sina gator
+The key of the lines' colours and the layers shown	Förklaring till linjernas färger och de visade lagren
+A bar of a round length and the scale (1:N)	En stock med jämn längd och skalan (1:N)
+An arrow pointing north	En pil som pekar mot norr
+The map's name above the plan	Kartans namn ovanför planen
+None (transparent)	Ingen (genomskinlig)
+Solid colour	Enfärgad
+Tile fill	Kartrutefyllning
+Fit to the area	Anpassad till området
+Portrait	Stående
+Landscape	Liggande
+Sans serif	Sans serif
+Serif	Serif
+Condensed	Smal
+Monospace	Fast bredd
+Detailed plan	Detaljerad plan
+Clean schematic	Rent schema
+Transit map	Linjekarta
+Blueprint	Ritning
+Print-friendly	Utskriftsvänlig
+Plan of the map	Kartans plan
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	Kartan sedd ovanifrån, som den är byggd: varje väg i sin bredd med sina trottoarer, korsningarna och gatorna av objekt, hus, vatten, spår, linjerna och hållplatserna. Sparas som SVG med ett lager för varje sorts sak, eller som PNG.
+Area and page	Område och sida
+Background	Bakgrund
+Line colours	Linjefärger
+Style	Stil
+A style that comes with openMapper	En stil som följer med openMapper
+A style you saved	En stil du har sparat
+Start from a ready style: every setting below changes to it (the area stays)	Börja från en färdig stil: alla inställningar nedan ändras till dess (området stannar)
+Name of your style	Namn på din stil
+The name the style is saved under	Namnet som stilen sparas under
+Save style	Spara stil
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Behåll de här inställningarna som en egen stil, som från och med nu finns i listan (en med samma namn ersätts)
+Delete this style of yours from the list	Ta bort din egen stil från listan
+Save SVG…	Spara SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Spara planen som en SVG-ritning: varje lager en egen grupp att redigera i Inkscape eller Illustrator, i sin storlek på papper
+Save PNG…	Spara PNG…
+Save the plan as a picture at the resolution beside	Spara planen som en bild med upplösningen bredvid
+Dots per inch of the PNG: 96 for a screen, 300 for print	Punkter per tum för PNG-bilden: 96 för skärm, 300 för tryck
+Page	Sida
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	Sidans storlek på papper och dess skala; PNG-bildens längre sida i pixlar (högst 14000: en större sida görs med lägre upplösning)
+Whole map	Hela kartan
+Every tile of the map	Varje kartruta på kartan
+Pick no tile (the whole map is shown until you pick one)	Välj ingen kartruta (hela kartan visas tills du väljer en)
+Forget the rectangle (the whole map is shown until you draw one)	Glöm rektangeln (hela kartan visas tills du ritar en)
+Paper	Papper
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	Sidans storlek: lika stor som området i skalan, eller ett pappersformat som planen passas in på
+Orientation	Orientering
+Which way the paper lies; Automatic turns it to suit the area	Hur papperet ligger; Automatiskt vänder det efter området
+Automatic (1:5000)	Automatiskt (1:5000)
+Fit to the paper	Anpassa till papperet
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	På: området fyller papperet (med Anpassad till området: 1:5000). Av: skalan du anger, sidan centrerad på området
+Common scales	Vanliga skalor
+Margin	Marginal
+The empty border round the plan	Den tomma kanten runt planen
+The map's name	Kartans namn
+The words above the plan (the map's name when left empty)	Texten ovanför planen (kartans namn om den lämnas tom)
+No background: the plan on a transparent page, to lay over something else	Ingen bakgrund: planen på en genomskinlig sida, att lägga över något annat
+The paper's colour all over, the tiles not marked	Papperets färg överallt, kartrutorna inte markerade
+The paper's colour, and the map's tiles filled with a colour of their own	Papperets färg, och kartans kartrutor fyllda med en egen färg
+The paper's colour (also the halo round the words)	Papperets färg (även glorian runt texten)
+The colour the tiles are filled with	Färgen som kartrutorna fylls med
+The colour of the tiles' edges	Färgen på kartrutornas kanter
+Only the map's tiles	Bara kartans kartrutor
+Fill the tiles the map has; where it has none stays paper	Fyll de kartrutor som kartan har; där den inte har några blir det papper
+The whole rectangle	Hela rektangeln
+Fill every tile of the rectangle round the map, the gaps too	Fyll varje kartruta i rektangeln runt kartan, även luckorna
+Fill colour	Fyllnadsfärg
+Edge colour	Kantfärg
+Edge width on paper (0: none)	Kantbredd på papper (0: ingen)
+Line colour	Linjefärg
+Line width on paper	Linjebredd på papper
+Text colour	Textfärg
+The legend's panel	Teckenförklaringens panel
+Its words and edge	Dess text och kant
+Edge width on paper	Kantbredd på papper
+The smallest a tree is drawn (bigger crowns at their size)	Den minsta storlek ett träd ritas i (större kronor i sin storlek)
+The dot's size on paper	Punktens storlek på papper
+Text size in points	Textstorlek i punkter
+One edge round all the carriageways	En kant runt alla körbanor
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	På: körbanornas kant ritas under dem alla, så att bitar och korsningar möts utan skarvar. Av: varje bit har sin egen kant
+A line's colour (taken in turn)	En linjes färg (tas i tur och ordning)
+Colour of line	Färg för linje
+Default colours	Standardfärger
+Give the lines the twenty colours they start with	Ge linjerna de tjugo färger de börjar med
+Font	Typsnitt
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	Typsnittet som SVG-filen begär (förhandsvisningen och PNG-bilden använder redigerarens eget)
+Stop names in bold	Hållplatsnamn i fetstil
+Write the stops' names in bold letters	Skriv hållplatsernas namn i fetstil
+Leave out labels that overlap	Utelämna etiketter som överlappar
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	På: ett namn som skulle täcka ett redan skrivet (eller en hållplats) flyttas eller utelämnas. Av: alla namn skrivs
+The plan as it will be saved	Planen så som den kommer att sparas
+The whole map: pick tiles or drag a rectangle to say what goes on the page	Hela kartan: välj kartrutor eller dra en rektangel för att ange vad som kommer med på sidan
+Look closer at the page (scroll to move about)	Titta närmare på sidan (skrolla för att flytta runt)
+Read the map again	Läs in kartan igen
+Read the map again for its plan (after editing it with the window open)	Läs in kartan igen för planen (efter att du redigerat den med fönstret öppet)
+Reading the map's roads, objects and houses…	Läser kartans vägar, objekt och hus…
+Opening…	Öppnar…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	Hela kartan kommer med på sidan. Välj Kartrutor eller Rektangel för att ta en del av den.
+Click tiles to add them to the plan or take them away.	Klicka på kartrutor för att lägga till dem i planen eller ta bort dem.
+Drag a rectangle round what goes on the page.	Dra en rektangel runt det som ska med på sidan.
+Click a tile to pick it or let it go	Klicka på en kartruta för att välja den eller släppa den
+Drag to draw the rectangle	Dra för att rita rektangeln
+The whole map	Hela kartan
+Only the tiles you pick: click them on the Map area tab of the preview	Bara kartrutorna du väljer: klicka på dem på fliken Kartområde i förhandsvisningen
+A rectangle you draw: drag it out on the Map area tab of the preview	En rektangel du ritar: dra ut den på fliken Kartområde i förhandsvisningen
+Tiles picked:	Valda kartrutor:
+Drag a rectangle on the Map area tab	Dra en rektangel på fliken Kartområde
+Plan scale	Planens skala
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Hur många gånger mindre planen är än kartan (1:1000: en meter är en millimeter på papper; 1:5000: en femtedel av en)
+Map area	Kartområde

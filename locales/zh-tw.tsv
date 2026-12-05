@@ -4430,3 +4430,143 @@ stop line at	停止線位置
 moved by	移動量
 Show the whole junction (F)	顯示整個路口 (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	拖動（或右鍵拖動）：旋轉視角，中鍵拖動：平移，滾輪：縮放
+N	北
+Painted paving	繪製鋪面
+Verges and lawns	路肩與草地
+Squares and car parks	廣場與停車場
+Pavements and footpaths	行人路與小徑
+Carriageways	行車道
+Rail and tram tracks	鐵路與電車軌道
+Tram and trolleybus wires	電車與無軌電車架空線
+Bus lines' ways	巴士路線走向
+Stop names	站牌名稱
+Street names	街道名稱
+Legend	圖例
+Scale bar	比例尺
+North arrow	指北針
+Title	標題
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	以瀝青、石塊或碎石繪製的地面：有些地圖不鋪設道路，而是在地形上繪製出街道和庭院
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	湖泊與河流：地面低於圖塊水面之處，以及使用水面材質的Spline
+The grass strips of roads and objects (verges, central reservations, lawns)	道路與物件的草帶（路肩、中央分隔帶、草地）
+Paved ground with no traffic lanes: squares, car parks, yards	沒有行車線的鋪砌地面：廣場、停車場、庭院
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	按道路與物件剖面鋪設的行人路、路緣和小徑
+The carriageways at their real width, from the roads' profiles and the junction and street objects	按實際闊度繪製的行車道，取自道路剖面以及路口和街道物件
+Each track's centre line, where its rail path runs	每條軌道的中線，即其路軌路徑經過之處
+Footprints of the houses: the roofs of the map's objects seen from above	房屋輪廓：從上方看到的地圖物件屋頂
+Each tree as a crown of its size	每棵樹畫成與其大小相符的樹冠
+Overhead wires: wire splines and openOMSI's trolleybus spans	架空線：電線Spline和 openOMSI 的無軌電車架空線線段
+Each line's way along the roads, in its own colour	每條路線沿道路的走向，以各自的顏色表示
+The edges of the map's tiles	地圖圖塊的邊界
+A dot at every bus stop	每個站牌上的一個點
+Each stop's name, once for the stops on both sides of a road	每個站牌的名稱，道路兩側的站牌只寫一次
+The names street signs carry, written along their streets	路牌上的名稱，沿各自的街道書寫
+The key of the lines' colours and the layers shown	路線顏色與所顯示圖層的說明
+A bar of a round length and the scale (1:N)	一段整數長度的標尺及比例（1:N）
+An arrow pointing north	指向北方的箭頭
+The map's name above the plan	平面圖上方的地圖名稱
+None (transparent)	無（透明）
+Solid colour	單色
+Tile fill	圖塊填色
+Fit to the area	配合區域
+Portrait	直向
+Landscape	橫向
+Sans serif	無襯線
+Serif	襯線
+Condensed	窄體
+Monospace	等寬
+Detailed plan	詳細平面圖
+Clean schematic	簡潔示意圖
+Transit map	公共交通路線圖
+Blueprint	藍圖
+Print-friendly	適合列印
+Plan of the map	地圖平面圖
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	從上方看的地圖，按實際構造呈現：每條道路按其闊度連同行人路、由物件組成的路口和街道、房屋、水、軌道、路線和站牌。儲存為每類內容各佔一個圖層的 SVG，或儲存為 PNG。
+Area and page	區域與頁面
+Background	背景
+Line colours	路線顏色
+Style	樣式
+A style that comes with openMapper	openMapper 內建的樣式
+A style you saved	你儲存的樣式
+Start from a ready style: every setting below changes to it (the area stays)	從現成樣式開始：下方所有設定都會改為該樣式的設定（區域保持不變）
+Name of your style	你的樣式名稱
+The name the style is saved under	儲存樣式所用的名稱
+Save style	儲存樣式
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	將這些設定儲存為你自己的樣式，之後會在清單中出現（同名樣式會被取代）
+Delete this style of yours from the list	從清單中刪除你的這個樣式
+Save SVG…	儲存 SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	將平面圖儲存為 SVG 圖則：每個圖層各為一組，可在 Inkscape 或 Illustrator 中編輯，尺寸與紙上一致
+Save PNG…	儲存 PNG…
+Save the plan as a picture at the resolution beside	按旁邊的解像度將平面圖儲存為圖片
+Dots per inch of the PNG: 96 for a screen, 300 for print	PNG 的每英吋點數：螢幕用 96，列印用 300
+Page	頁面
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	頁面在紙上的尺寸及比例；PNG 長邊的像素數（最多 14000：更大的頁面會以較低解像度產生）
+Whole map	整張地圖
+Every tile of the map	地圖的所有圖塊
+Pick no tile (the whole map is shown until you pick one)	不選取圖塊（選取之前顯示整張地圖）
+Forget the rectangle (the whole map is shown until you draw one)	清除矩形（畫出之前顯示整張地圖）
+Paper	紙張
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	頁面尺寸：按比例與區域一樣大，或是平面圖要配合的紙張尺寸
+Orientation	方向
+Which way the paper lies; Automatic turns it to suit the area	紙張的擺放方向；「自動」會按區域轉動紙張
+Automatic (1:5000)	自動（1:5000）
+Fit to the paper	配合紙張
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	開：區域填滿紙張（選「配合區域」時為 1:5000）。關：使用你指定的比例，頁面以區域為中心
+Common scales	常用比例
+Margin	頁邊
+The empty border round the plan	平面圖四周的空白邊
+The map's name	地圖名稱
+The words above the plan (the map's name when left empty)	平面圖上方的文字（留空則為地圖名稱）
+No background: the plan on a transparent page, to lay over something else	無背景：平面圖放在透明頁面上，方便疊加到其他內容上
+The paper's colour all over, the tiles not marked	全頁為紙張顏色，不標示圖塊
+The paper's colour, and the map's tiles filled with a colour of their own	紙張顏色，地圖圖塊另以自己的顏色填色
+The paper's colour (also the halo round the words)	紙張顏色（亦是文字周圍光暈的顏色）
+The colour the tiles are filled with	圖塊的填色
+The colour of the tiles' edges	圖塊邊線的顏色
+Only the map's tiles	只限地圖的圖塊
+Fill the tiles the map has; where it has none stays paper	填滿地圖已有的圖塊；沒有圖塊之處保留紙張顏色
+The whole rectangle	整個矩形
+Fill every tile of the rectangle round the map, the gaps too	填滿地圖外接矩形中的所有圖塊，包括空缺之處
+Fill colour	填色
+Edge colour	邊線顏色
+Edge width on paper (0: none)	紙上的邊線闊度（0：無）
+Line colour	線條顏色
+Line width on paper	紙上的線條闊度
+Text colour	文字顏色
+The legend's panel	圖例底板
+Its words and edge	其文字與邊框
+Edge width on paper	紙上的邊線闊度
+The smallest a tree is drawn (bigger crowns at their size)	樹木繪畫的最小尺寸（較大的樹冠按實際大小）
+The dot's size on paper	點在紙上的大小
+Text size in points	文字大小（點）
+One edge round all the carriageways	所有行車道共用一條輪廓
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	開：行車道的輪廓畫在所有路段之下，路段與路口無縫銜接。關：每段各有自己的輪廓
+A line's colour (taken in turn)	路線的顏色（依次使用）
+Colour of line	此顏色的路線
+Default colours	預設顏色
+Give the lines the twenty colours they start with	還原路線最初的二十種顏色
+Font	字型
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	SVG 指定的字體（預覽與 PNG 使用編輯器本身的字型）
+Stop names in bold	站牌名稱用粗體
+Write the stops' names in bold letters	以粗體書寫站牌名稱
+Leave out labels that overlap	略去重疊的標籤
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	開：會遮住已寫名稱（或站牌）的名稱會被移開或略去。關：寫出所有名稱
+The plan as it will be saved	即將儲存的平面圖
+The whole map: pick tiles or drag a rectangle to say what goes on the page	整張地圖：選取圖塊或拖動畫出矩形，決定頁面上包含哪些內容
+Look closer at the page (scroll to move about)	放大查看頁面（捲動以移動）
+Read the map again	重新讀取地圖
+Read the map again for its plan (after editing it with the window open)	為平面圖重新讀取地圖（在視窗開啟時編輯過地圖之後）
+Reading the map's roads, objects and houses…	正在讀取地圖的道路、物件和房屋…
+Opening…	正在開啟…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	整張地圖都放在頁面上。選擇「圖塊」或「矩形」來選取其中一部分。
+Click tiles to add them to the plan or take them away.	點擊圖塊，將其加入平面圖或移除。
+Drag a rectangle round what goes on the page.	圍繞要放到頁面上的內容拖動畫出矩形。
+Click a tile to pick it or let it go	點擊圖塊以選取或取消選取
+Drag to draw the rectangle	拖動以畫出矩形
+The whole map	整張地圖
+Only the tiles you pick: click them on the Map area tab of the preview	只限你選取的圖塊：在預覽的「地圖區域」分頁上點擊它們
+A rectangle you draw: drag it out on the Map area tab of the preview	你畫出的矩形：在預覽的「地圖區域」分頁上拖動畫出
+Tiles picked:	已選取圖塊：
+Drag a rectangle on the Map area tab	在「地圖區域」分頁上拖動畫出矩形
+Plan scale	平面圖比例
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	平面圖比地圖縮小多少倍（1:1000：1 米在紙上即 1 毫米；1:5000：即五分之一毫米）
+Map area	地圖區域

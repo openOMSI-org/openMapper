@@ -4435,3 +4435,143 @@ stop line at	línia de detenció a
 moved by	desplaçat
 Show the whole junction (F)	Mostra tot el creuament (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Arrossega (o amb el botó dret): gira la vista, botó central: desplaça, roda: zoom
+N	N
+Painted paving	Paviment pintat
+Verges and lawns	Vorells i gespa
+Squares and car parks	Places i aparcaments
+Pavements and footpaths	Voreres i camins
+Carriageways	Calçades
+Rail and tram tracks	Vies de tren i de tramvia
+Tram and trolleybus wires	Cables aeris de tramvia i troleibús
+Bus lines' ways	Recorreguts de les línies d'autobús
+Stop names	Noms de les parades
+Street names	Noms dels carrers
+Legend	Llegenda
+Scale bar	Barra d'escala
+North arrow	Fletxa del nord
+Title	Títol
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Terra pintat amb asfalt, llambordes o grava: els carrers i patis que alguns mapes pinten sobre el terreny en lloc de posar-hi carreteres
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Llacs i rius: on el terra queda sota l'aigua d'una tessel·la, i splines amb textura d'aigua
+The grass strips of roads and objects (verges, central reservations, lawns)	Les franges d'herba de carreteres i objectes (vorells, mitjanes, gespa)
+Paved ground with no traffic lanes: squares, car parks, yards	Terra pavimentat sense carrils: places, aparcaments, patis
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Voreres, vorades i camins, tal com els posen els perfils de les carreteres i els objectes
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Les calçades a l'amplada real, segons els perfils de les carreteres i els objectes de creuament i de carrer
+Each track's centre line, where its rail path runs	L'eix de cada via, per on passa el seu recorregut de rail
+Footprints of the houses: the roofs of the map's objects seen from above	Plantes de les cases: les teulades dels objectes del mapa vistes des de dalt
+Each tree as a crown of its size	Cada arbre com una capçada de la seva mida
+Overhead wires: wire splines and openOMSI's trolleybus spans	Cable aeri: splines de cable i segments de troleibús d'openOMSI
+Each line's way along the roads, in its own colour	El recorregut de cada línia per les carreteres, amb el seu propi color
+The edges of the map's tiles	Les vores de les tessel·les del mapa
+A dot at every bus stop	Un punt a cada parada d'autobús
+Each stop's name, once for the stops on both sides of a road	El nom de cada parada, un sol cop per a les parades de les dues bandes d'una carretera
+The names street signs carry, written along their streets	Els noms de les plaques dels carrers, escrits al llarg dels seus carrers
+The key of the lines' colours and the layers shown	La clau dels colors de les línies i de les capes mostrades
+A bar of a round length and the scale (1:N)	Una barra d'una llargada rodona i l'escala (1:N)
+An arrow pointing north	Una fletxa que apunta al nord
+The map's name above the plan	El nom del mapa damunt del plànol
+None (transparent)	Cap (transparent)
+Solid colour	Color sòlid
+Tile fill	Farciment de tessel·les
+Fit to the area	Ajustat a l'àrea
+Portrait	Vertical
+Landscape	Horitzontal
+Sans serif	Sense serifa
+Serif	Amb serifa
+Condensed	Estreta
+Monospace	Monoespaiada
+Detailed plan	Plànol detallat
+Clean schematic	Esquema net
+Transit map	Mapa de transport
+Blueprint	Plànol tècnic
+Print-friendly	Per imprimir
+Plan of the map	Plànol del mapa
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	El mapa vist des de dalt, tal com està construït: cada carretera a la seva amplada amb les voreres, els creuaments i els carrers fets d'objectes, cases, aigua, vies, les línies i les parades. Es desa com a SVG amb una capa per a cada mena de cosa, o com a PNG.
+Area and page	Àrea i pàgina
+Background	Fons
+Line colours	Colors de les línies
+Style	Estil
+A style that comes with openMapper	Un estil que ve amb openMapper
+A style you saved	Un estil que has desat
+Start from a ready style: every setting below changes to it (the area stays)	Comença des d'un estil fet: tots els ajustos de sota passen als seus (l'àrea es manté)
+Name of your style	Nom del teu estil
+The name the style is saved under	El nom amb què es desa l'estil
+Save style	Desa l'estil
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Guarda aquests ajustos com un estil propi, que des d'ara apareixerà a la llista (se substitueix el que tingui el mateix nom)
+Delete this style of yours from the list	Suprimeix aquest estil teu de la llista
+Save SVG…	Desa SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Desa el plànol com a dibuix SVG: cada capa en un grup propi per editar-la a l'Inkscape o l'Illustrator, a la seva mida en paper
+Save PNG…	Desa PNG…
+Save the plan as a picture at the resolution beside	Desa el plànol com a imatge amb la resolució del costat
+Dots per inch of the PNG: 96 for a screen, 300 for print	Punts per polzada del PNG: 96 per a pantalla, 300 per a impressió
+Page	Pàgina
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	La mida de la pàgina en paper i la seva escala; el costat més llarg del PNG en píxels (com a màxim 14000: una pàgina més gran es fa amb menys resolució)
+Whole map	Mapa sencer
+Every tile of the map	Totes les tessel·les del mapa
+Pick no tile (the whole map is shown until you pick one)	No triar cap tessel·la (es mostra el mapa sencer fins que en triïs una)
+Forget the rectangle (the whole map is shown until you draw one)	Oblida el rectangle (es mostra el mapa sencer fins que en dibuixis un)
+Paper	Paper
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	La mida de la pàgina: tan gran com l'àrea a l'escala, o una mida de paper on s'encaixa el plànol
+Orientation	Orientació
+Which way the paper lies; Automatic turns it to suit the area	Com queda el paper; Automàtica el gira segons l'àrea
+Automatic (1:5000)	Automàtica (1:5000)
+Fit to the paper	Ajusta al paper
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Activat: l'àrea omple el paper (amb Ajustat a l'àrea: 1:5000). Desactivat: l'escala que indiquis, amb la pàgina centrada a l'àrea
+Common scales	Escales habituals
+Margin	Marge
+The empty border round the plan	La vora buida al voltant del plànol
+The map's name	Nom del mapa
+The words above the plan (the map's name when left empty)	El text damunt del plànol (el nom del mapa si es deixa buit)
+No background: the plan on a transparent page, to lay over something else	Sense fons: el plànol en una pàgina transparent, per posar-lo sobre una altra cosa
+The paper's colour all over, the tiles not marked	El color del paper a tot arreu, sense marcar les tessel·les
+The paper's colour, and the map's tiles filled with a colour of their own	El color del paper, i les tessel·les del mapa omplertes amb un color propi
+The paper's colour (also the halo round the words)	El color del paper (també l'halo al voltant dels textos)
+The colour the tiles are filled with	El color amb què s'omplen les tessel·les
+The colour of the tiles' edges	El color de les vores de les tessel·les
+Only the map's tiles	Només les tessel·les del mapa
+Fill the tiles the map has; where it has none stays paper	Omple les tessel·les que té el mapa; on no n'hi ha, queda el paper
+The whole rectangle	El rectangle sencer
+Fill every tile of the rectangle round the map, the gaps too	Omple totes les tessel·les del rectangle al voltant del mapa, també els buits
+Fill colour	Color d'emplenament
+Edge colour	Color de la vora
+Edge width on paper (0: none)	Gruix de la vora en paper (0: cap)
+Line colour	Color de la línia
+Line width on paper	Gruix de la línia en paper
+Text colour	Color del text
+The legend's panel	El fons de la llegenda
+Its words and edge	El seu text i la vora
+Edge width on paper	Gruix de la vora en paper
+The smallest a tree is drawn (bigger crowns at their size)	La mida més petita amb què es dibuixa un arbre (les capçades més grans, a la seva mida)
+The dot's size on paper	La mida del punt en paper
+Text size in points	Mida del text en punts
+One edge round all the carriageways	Una sola vora al voltant de totes les calçades
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Activat: la vora de les calçades es dibuixa sota totes, de manera que els trams i els creuaments s'uneixen sense costures. Desactivat: cada tram té la seva vora
+A line's colour (taken in turn)	El color d'una línia (agafat per torns)
+Colour of line	Color de la línia
+Default colours	Colors per defecte
+Give the lines the twenty colours they start with	Torna a les línies els vint colors amb què comencen
+Font	Tipus de lletra
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	El tipus de lletra que demana l'SVG (la previsualització i el PNG fan servir el de l'editor)
+Stop names in bold	Noms de parades en negreta
+Write the stops' names in bold letters	Escriu els noms de les parades en negreta
+Leave out labels that overlap	Omet les etiquetes que se superposen
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Activat: un nom que en taparia un de ja escrit (o una parada) es mou o s'omet. Desactivat: s'escriuen tots els noms
+The plan as it will be saved	El plànol tal com es desarà
+The whole map: pick tiles or drag a rectangle to say what goes on the page	El mapa sencer: tria tessel·les o arrossega un rectangle per dir què va a la pàgina
+Look closer at the page (scroll to move about)	Mira la pàgina més de prop (desplaça per moure't)
+Read the map again	Torna a llegir el mapa
+Read the map again for its plan (after editing it with the window open)	Torna a llegir el mapa per al plànol (després d'editar-lo amb la finestra oberta)
+Reading the map's roads, objects and houses…	Llegint les carreteres, els objectes i les cases del mapa…
+Opening…	Obrint…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	El mapa sencer va a la pàgina. Tria Tessel·les o Rectangle per agafar-ne una part.
+Click tiles to add them to the plan or take them away.	Fes clic a les tessel·les per afegir-les al plànol o treure-les.
+Drag a rectangle round what goes on the page.	Arrossega un rectangle al voltant del que va a la pàgina.
+Click a tile to pick it or let it go	Fes clic a una tessel·la per triar-la o deixar-la
+Drag to draw the rectangle	Arrossega per dibuixar el rectangle
+The whole map	El mapa sencer
+Only the tiles you pick: click them on the Map area tab of the preview	Només les tessel·les que triïs: fes-hi clic a la pestanya Àrea del mapa de la previsualització
+A rectangle you draw: drag it out on the Map area tab of the preview	Un rectangle que dibuixes: arrossega'l a la pestanya Àrea del mapa de la previsualització
+Tiles picked:	Tessel·les triades:
+Drag a rectangle on the Map area tab	Arrossega un rectangle a la pestanya Àrea del mapa
+Plan scale	Escala del plànol
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Quantes vegades és més petit el plànol que el mapa (1:1000: un metre és un mil·límetre en paper; 1:5000: una cinquena part de mil·límetre)
+Map area	Àrea del mapa

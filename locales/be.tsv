@@ -4435,3 +4435,143 @@ stop line at	стоп-лінія на
 moved by	зрушана на
 Show the whole junction (F)	Паказаць усё скрыжаванне (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Цягнуць (або правай кнопкай): круціць выгляд, сярэдняй: зрух, колца: маштаб
+N	Пн
+Painted paving	Афарбаванае пакрыццё
+Verges and lawns	Узбочыны і газоны
+Squares and car parks	Плошчы і стаянкі
+Pavements and footpaths	Тратуары і дарожкі
+Carriageways	Праезная частка
+Rail and tram tracks	Чыгуначныя і трамвайныя шляхі
+Tram and trolleybus wires	Трамвайная і тралейбусная кантактная сетка
+Bus lines' ways	Шляхі аўтобусных ліній
+Stop names	Назвы прыпынкаў
+Street names	Назвы вуліц
+Legend	Легенда
+Scale bar	Маштабная лінейка
+North arrow	Стрэлка поўначы
+Title	Загаловак
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Зямля, афарбаваная асфальтам, брукам або жвірам: вуліцы і двары, якія некаторыя карты малююць афарбоўкай замест дарог
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Азёры і рэкі: дзе зямля ніжэй за ваду тайла, і сплайны з тэкстурай вады
+The grass strips of roads and objects (verges, central reservations, lawns)	Травяныя палосы дарог і аб'ектаў (узбочыны, раздзяляльныя палосы, газоны)
+Paved ground with no traffic lanes: squares, car parks, yards	Замошчаныя месцы без палос руху: плошчы, стаянкі, двары
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Тратуары, бардзюры і дарожкі, як іх кладуць профілі дарог і аб'ектаў
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Праезная частка ў сапраўдную шырыню: па профілях дарог і аб'ектах скрыжаванняў і вуліц
+Each track's centre line, where its rail path runs	Вось кожнага шляху, там, дзе ідуць яго рэйкі
+Footprints of the houses: the roofs of the map's objects seen from above	Контуры дамоў: дахі аб'ектаў карты зверху
+Each tree as a crown of its size	Кожнае дрэва кронай свайго памеру
+Overhead wires: wire splines and openOMSI's trolleybus spans	Кантактная сетка: сплайны правадоў і пралёты тралейбуснай сеткі openOMSI
+Each line's way along the roads, in its own colour	Шлях кожнай лініі па дарогах, сваім колерам
+The edges of the map's tiles	Межы тайлаў карты
+A dot at every bus stop	Кропка на кожным прыпынку
+Each stop's name, once for the stops on both sides of a road	Назва кожнага прыпынку, адзін раз для прыпынкаў па абодва бакі дарогі
+The names street signs carry, written along their streets	Назвы з таблічак вуліц, уздоўж сваіх вуліц
+The key of the lines' colours and the layers shown	Тлумачэнне колераў ліній і паказаных пластоў
+A bar of a round length and the scale (1:N)	Лінейка круглай даўжыні і маштаб (1:N)
+An arrow pointing north	Стрэлка на поўнач
+The map's name above the plan	Назва карты над планам
+None (transparent)	Няма (празрысты)
+Solid colour	Суцэльны колер
+Tile fill	Заліўка тайлаў
+Fit to the area	Па памеры вобласці
+Portrait	Кніжная
+Landscape	Альбомная
+Sans serif	Без засечак
+Serif	З засечкамі
+Condensed	Вузкі
+Monospace	Монашырынны
+Detailed plan	Падрабязны план
+Clean schematic	Чыстая схема
+Transit map	Схема транспарту
+Blueprint	Чарцёж
+Print-friendly	Для друку
+Plan of the map	План карты
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	Карта зверху, як яна пабудавана: кожная дарога ў сваю шырыню з тратуарамі, скрыжаванні і вуліцы з аб'ектаў, дамы, вада, шляхі, лініі і прыпынкі. Захоўваецца як SVG з пластом для кожнага віду аб'ектаў або як PNG.
+Area and page	Вобласць і старонка
+Background	Фон
+Line colours	Колеры ліній
+Style	Стыль
+A style that comes with openMapper	Стыль, які ўваходзіць у openMapper
+A style you saved	Захаваны вамі стыль
+Start from a ready style: every setting below changes to it (the area stays)	Пачаць з гатовага стылю: усе налады ніжэй змяняюцца на яго (вобласць застаецца)
+Name of your style	Назва вашага стылю
+The name the style is saved under	Імя, пад якім захоўваецца стыль
+Save style	Захаваць стыль
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Захаваць гэтыя налады як свой стыль, ён з'явіцца ў спісе (стыль з той жа назвай замяняецца)
+Delete this style of yours from the list	Выдаліць гэты ваш стыль са спіса
+Save SVG…	Захаваць SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Захаваць план як малюнак SVG: кожны пласт асобнай групай для праўкі ў Inkscape або Illustrator, у памер на паперы
+Save PNG…	Захаваць PNG…
+Save the plan as a picture at the resolution beside	Захаваць план як выяву ў раздзяляльнасці, пазначанай справа
+Dots per inch of the PNG: 96 for a screen, 300 for print	Кропак на цалю для PNG: 96 для экрана, 300 для друку
+Page	Старонка
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	Памер старонкі на паперы і маштаб; доўгі бок PNG у пікселях (не больш за 14000: большая старонка робіцца з меншай раздзяляльнасцю)
+Whole map	Уся карта
+Every tile of the map	Усе тайлы карты
+Pick no tile (the whole map is shown until you pick one)	Не выбіраць тайлы (пакуль ніводзін не выбраны, паказана ўся карта)
+Forget the rectangle (the whole map is shown until you draw one)	Забыць прамавугольнік (пакуль яго няма, паказана ўся карта)
+Paper	Папера
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	Памер старонкі: па вобласці ў выбраным маштабе або фармат паперы, у які ўпісваецца план
+Orientation	Арыентацыя
+Which way the paper lies; Automatic turns it to suit the area	Як ляжыць аркуш; «Аўтаматычна» паварочвае яго па вобласці
+Automatic (1:5000)	Аўтаматычна (1:5000)
+Fit to the paper	Упісаць у аркуш
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Уключана: вобласць запаўняе аркуш (пры «Па памеры вобласці»: 1:5000). Выключана: зададзены маштаб, старонка па цэнтры вобласці
+Common scales	Звычайныя маштабы
+Margin	Палі
+The empty border round the plan	Пустая аблямоўка вакол плана
+The map's name	Назва карты
+The words above the plan (the map's name when left empty)	Тэкст над планам (назва карты, калі пуста)
+No background: the plan on a transparent page, to lay over something else	Без фону: план на празрыстай старонцы, каб накласці на нешта іншае
+The paper's colour all over, the tiles not marked	Колер паперы ўсюды, тайлы не вылучаны
+The paper's colour, and the map's tiles filled with a colour of their own	Колер паперы, а тайлы карты залітыя сваім колерам
+The paper's colour (also the halo round the words)	Колер паперы (і арэол вакол надпісаў)
+The colour the tiles are filled with	Колер заліўкі тайлаў
+The colour of the tiles' edges	Колер краёў тайлаў
+Only the map's tiles	Толькі тайлы карты
+Fill the tiles the map has; where it has none stays paper	Заліць тайлы, якія ёсць у карты; дзе іх няма, застаецца папера
+The whole rectangle	Увесь прамавугольнік
+Fill every tile of the rectangle round the map, the gaps too	Заліць усе тайлы прамавугольніка вакол карты, і пропускі таксама
+Fill colour	Колер заліўкі
+Edge colour	Колер контуру
+Edge width on paper (0: none)	Таўшчыня контуру на паперы (0: без яго)
+Line colour	Колер лініі
+Line width on paper	Таўшчыня лініі на паперы
+Text colour	Колер тэксту
+The legend's panel	Фон легенды
+Its words and edge	Яе тэкст і рамка
+Edge width on paper	Таўшчыня контуру на паперы
+The smallest a tree is drawn (bigger crowns at their size)	Найменшы памер дрэва (большыя кроны ў свой памер)
+The dot's size on paper	Памер кропкі на паперы
+Text size in points	Памер тэксту ў пунктах
+One edge round all the carriageways	Агульны контур праезнай часткі
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Уключана: контур праезнай часткі малюецца пад усімі кавалкамі, і яны са скрыжаваннямі стыкуюцца без швоў. Выключана: у кожнага кавалка свой контур
+A line's colour (taken in turn)	Колер лініі (па чарзе)
+Colour of line	Колер лініі
+Default colours	Колеры па змаўчанні
+Give the lines the twenty colours they start with	Вярнуць лініям дваццаць пачатковых колераў
+Font	Шрыфт
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	Гарнітура, якую задае SVG (прагляд і PNG выкарыстоўваюць шрыфт рэдактара)
+Stop names in bold	Назвы прыпынкаў тлустым
+Write the stops' names in bold letters	Пісаць назвы прыпынкаў тлустым шрыфтам
+Leave out labels that overlap	Прыбіраць надпісы, якія накладаюцца
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Уключана: надпіс, які закрыў бы ўжо напісаны (або прыпынак), зрушваецца або прыбіраецца. Выключана: пішуцца ўсе
+The plan as it will be saved	План у тым выглядзе, як ён будзе захаваны
+The whole map: pick tiles or drag a rectangle to say what goes on the page	Уся карта: выберыце тайлы або расцягніце прамавугольнік, каб задаць, што трапіць на старонку
+Look closer at the page (scroll to move about)	Разгледзець старонку бліжэй (пракрутка для перамяшчэння)
+Read the map again	Перачытаць карту
+Read the map again for its plan (after editing it with the window open)	Перачытаць карту для плана (пасля правак пры адкрытым акне)
+Reading the map's roads, objects and houses…	Чытанне дарог, аб'ектаў і дамоў карты…
+Opening…	Адкрыццё…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	На старонку ідзе ўся карта. Выберыце «Тайлы» або «Прамавугольнік», каб узяць яе частку.
+Click tiles to add them to the plan or take them away.	Пстрыкайце па тайлах, каб дадаць іх у план або прыбраць.
+Drag a rectangle round what goes on the page.	Расцягніце прамавугольнік вакол таго, што трапіць на старонку.
+Click a tile to pick it or let it go	Пстрычка па тайле выбірае яго або здымае выбар
+Drag to draw the rectangle	Цягніце, каб намаляваць прамавугольнік
+The whole map	Уся карта
+Only the tiles you pick: click them on the Map area tab of the preview	Толькі выбраныя тайлы: пстрыкайце па іх на ўкладцы «Вобласць карты» прагляду
+A rectangle you draw: drag it out on the Map area tab of the preview	Прамавугольнік, які вы малюеце: расцягніце яго на ўкладцы «Вобласць карты» прагляду
+Tiles picked:	Выбрана тайлаў:
+Drag a rectangle on the Map area tab	Расцягніце прамавугольнік на ўкладцы «Вобласць карты»
+Plan scale	Маштаб плана
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	У колькі разоў план меншы за карту (1:1000: метр — міліметр на паперы; 1:5000 — пятая частка міліметра)
+Map area	Вобласць карты

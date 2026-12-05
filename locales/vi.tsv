@@ -4435,3 +4435,143 @@ stop line at	vạch dừng tại
 moved by	dời
 Show the whole junction (F)	Hiện cả nút giao (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Kéo (hoặc kéo chuột phải): xoay góc nhìn, kéo chuột giữa: dịch chuyển, con lăn: thu phóng
+N	B
+Painted paving	Mặt lát được sơn
+Verges and lawns	Lề cỏ và bãi cỏ
+Squares and car parks	Quảng trường và bãi đỗ xe
+Pavements and footpaths	Vỉa hè và lối đi bộ
+Carriageways	Lòng đường
+Rail and tram tracks	Đường ray tàu hỏa và tàu điện
+Tram and trolleybus wires	Dây tàu điện và trolleybus
+Bus lines' ways	Lộ trình các tuyến
+Stop names	Tên điểm dừng
+Street names	Tên đường
+Legend	Chú giải
+Scale bar	Thước tỷ lệ
+North arrow	Mũi tên chỉ bắc
+Title	Tiêu đề
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Mặt đất sơn nhựa đường, đá lát hoặc sỏi: những con đường và sân mà một số bản đồ sơn lên địa hình thay vì đặt đường
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Hồ và sông: nơi mặt đất nằm dưới mặt nước của ô, và các spline đặt với texture nước
+The grass strips of roads and objects (verges, central reservations, lawns)	Các dải cỏ của đường và đối tượng (lề cỏ, dải phân cách giữa, bãi cỏ)
+Paved ground with no traffic lanes: squares, car parks, yards	Mặt đất lát không có làn xe: quảng trường, bãi đỗ xe, sân
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Vỉa hè, lề đường và lối đi bộ, theo cách biên dạng của đường và đối tượng đặt chúng
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Lòng đường theo bề rộng thật, từ biên dạng của đường và các đối tượng nút giao, đường phố
+Each track's centre line, where its rail path runs	Đường tim của mỗi ray, nơi đường ray của nó chạy qua
+Footprints of the houses: the roofs of the map's objects seen from above	Hình chiếu nhà: mái của các đối tượng trên bản đồ nhìn từ trên xuống
+Each tree as a crown of its size	Mỗi cây là một tán đúng kích thước của nó
+Overhead wires: wire splines and openOMSI's trolleybus spans	Dây điện trên cao: spline dây và các nhịp trolleybus của openOMSI
+Each line's way along the roads, in its own colour	Lộ trình của mỗi tuyến dọc theo đường, theo màu riêng
+The edges of the map's tiles	Viền các ô của bản đồ
+A dot at every bus stop	Một chấm tại mỗi điểm dừng xe buýt
+Each stop's name, once for the stops on both sides of a road	Tên mỗi điểm dừng, chỉ một lần cho các điểm dừng ở hai bên đường
+The names street signs carry, written along their streets	Tên trên biển tên đường, viết dọc theo con đường của chúng
+The key of the lines' colours and the layers shown	Chú thích màu các tuyến và các lớp được hiển thị
+A bar of a round length and the scale (1:N)	Một thước có độ dài chẵn và tỷ lệ (1:N)
+An arrow pointing north	Mũi tên chỉ về phía bắc
+The map's name above the plan	Tên bản đồ phía trên sơ đồ
+None (transparent)	Không (trong suốt)
+Solid colour	Màu đơn
+Tile fill	Tô màu ô
+Fit to the area	Vừa với vùng
+Portrait	Dọc
+Landscape	Ngang
+Sans serif	Không chân
+Serif	Có chân
+Condensed	Hẹp
+Monospace	Đơn cách
+Detailed plan	Sơ đồ chi tiết
+Clean schematic	Giản đồ gọn
+Transit map	Bản đồ giao thông công cộng
+Blueprint	Bản vẽ kỹ thuật
+Print-friendly	Thân thiện khi in
+Plan of the map	Sơ đồ bản đồ
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	Bản đồ nhìn từ trên xuống, đúng như được dựng: mỗi con đường theo bề rộng của nó cùng vỉa hè, các nút giao và đường phố làm từ đối tượng, nhà, nước, đường ray, các tuyến và điểm dừng. Lưu dưới dạng SVG với một lớp cho mỗi loại, hoặc dạng PNG.
+Area and page	Vùng và trang
+Background	Nền
+Line colours	Màu tuyến
+Style	Kiểu
+A style that comes with openMapper	Kiểu có sẵn trong openMapper
+A style you saved	Kiểu bạn đã lưu
+Start from a ready style: every setting below changes to it (the area stays)	Bắt đầu từ một kiểu có sẵn: mọi thiết lập bên dưới đổi theo nó (vùng giữ nguyên)
+Name of your style	Tên kiểu của bạn
+The name the style is saved under	Tên dùng để lưu kiểu
+Save style	Lưu kiểu
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Giữ các thiết lập này thành kiểu riêng của bạn, từ nay có trong danh sách (kiểu trùng tên sẽ bị thay thế)
+Delete this style of yours from the list	Xóa kiểu này của bạn khỏi danh sách
+Save SVG…	Lưu SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Lưu sơ đồ thành bản vẽ SVG: mỗi lớp là một nhóm riêng để sửa trong Inkscape hoặc Illustrator, đúng kích thước trên giấy
+Save PNG…	Lưu PNG…
+Save the plan as a picture at the resolution beside	Lưu sơ đồ thành ảnh với độ phân giải bên cạnh
+Dots per inch of the PNG: 96 for a screen, 300 for print	Số điểm mỗi inch của PNG: 96 cho màn hình, 300 để in
+Page	Trang
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	Kích thước trang trên giấy và tỷ lệ; cạnh dài của PNG tính bằng pixel (tối đa 14000: trang lớn hơn sẽ được tạo ở độ phân giải thấp hơn)
+Whole map	Toàn bộ bản đồ
+Every tile of the map	Mọi ô của bản đồ
+Pick no tile (the whole map is shown until you pick one)	Bỏ chọn mọi ô (toàn bộ bản đồ được hiển thị cho đến khi bạn chọn một ô)
+Forget the rectangle (the whole map is shown until you draw one)	Bỏ hình chữ nhật (toàn bộ bản đồ được hiển thị cho đến khi bạn vẽ một hình)
+Paper	Giấy
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	Kích thước trang: lớn bằng vùng theo tỷ lệ, hoặc một khổ giấy mà sơ đồ được thu vừa vào
+Orientation	Hướng
+Which way the paper lies; Automatic turns it to suit the area	Chiều đặt giấy; Tự động xoay nó cho hợp với vùng
+Automatic (1:5000)	Tự động (1:5000)
+Fit to the paper	Vừa với giấy
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Bật: vùng lấp đầy giấy (với "Vừa với vùng": 1:5000). Tắt: tỷ lệ bạn nhập, trang căn giữa vùng
+Common scales	Tỷ lệ thông dụng
+Margin	Lề
+The empty border round the plan	Khoảng trống quanh sơ đồ
+The map's name	Tên bản đồ
+The words above the plan (the map's name when left empty)	Dòng chữ phía trên sơ đồ (tên bản đồ nếu để trống)
+No background: the plan on a transparent page, to lay over something else	Không nền: sơ đồ trên trang trong suốt, để đặt chồng lên thứ khác
+The paper's colour all over, the tiles not marked	Màu giấy ở khắp nơi, các ô không được đánh dấu
+The paper's colour, and the map's tiles filled with a colour of their own	Màu giấy, và các ô của bản đồ được tô màu riêng
+The paper's colour (also the halo round the words)	Màu giấy (cũng là quầng sáng quanh chữ)
+The colour the tiles are filled with	Màu tô các ô
+The colour of the tiles' edges	Màu viền các ô
+Only the map's tiles	Chỉ các ô của bản đồ
+Fill the tiles the map has; where it has none stays paper	Tô các ô mà bản đồ có; chỗ không có ô vẫn là giấy
+The whole rectangle	Toàn bộ hình chữ nhật
+Fill every tile of the rectangle round the map, the gaps too	Tô mọi ô của hình chữ nhật bao quanh bản đồ, cả các chỗ trống
+Fill colour	Màu tô
+Edge colour	Màu viền
+Edge width on paper (0: none)	Độ dày viền trên giấy (0: không có)
+Line colour	Màu đường
+Line width on paper	Độ dày đường trên giấy
+Text colour	Màu chữ
+The legend's panel	Nền chú giải
+Its words and edge	Chữ và viền của nó
+Edge width on paper	Độ dày viền trên giấy
+The smallest a tree is drawn (bigger crowns at their size)	Kích thước nhỏ nhất khi vẽ cây (tán lớn hơn theo đúng kích thước)
+The dot's size on paper	Kích thước chấm trên giấy
+Text size in points	Cỡ chữ tính bằng point
+One edge round all the carriageways	Một đường viền chung quanh mọi lòng đường
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Bật: viền lòng đường được vẽ bên dưới tất cả, nên các đoạn và nút giao nối liền không có đường nối. Tắt: mỗi đoạn có viền riêng
+A line's colour (taken in turn)	Màu của một tuyến (lấy lần lượt)
+Colour of line	Màu của tuyến
+Default colours	Màu mặc định
+Give the lines the twenty colours they start with	Trả lại cho các tuyến hai mươi màu ban đầu
+Font	Phông chữ
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	Kiểu chữ mà SVG yêu cầu (bản xem trước và PNG dùng phông chữ của trình sửa)
+Stop names in bold	Tên điểm dừng in đậm
+Write the stops' names in bold letters	Viết tên điểm dừng bằng chữ đậm
+Leave out labels that overlap	Bỏ các nhãn chồng lên nhau
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Bật: tên nào che mất tên đã viết (hoặc điểm dừng) sẽ bị dời đi hoặc bỏ qua. Tắt: mọi tên đều được viết
+The plan as it will be saved	Sơ đồ như khi được lưu
+The whole map: pick tiles or drag a rectangle to say what goes on the page	Toàn bộ bản đồ: chọn ô hoặc kéo một hình chữ nhật để xác định phần nào nằm trên trang
+Look closer at the page (scroll to move about)	Xem trang gần hơn (cuộn để di chuyển)
+Read the map again	Đọc lại bản đồ
+Read the map again for its plan (after editing it with the window open)	Đọc lại bản đồ cho sơ đồ (sau khi sửa trong lúc cửa sổ đang mở)
+Reading the map's roads, objects and houses…	Đang đọc đường, đối tượng và nhà của bản đồ…
+Opening…	Đang mở…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	Toàn bộ bản đồ nằm trên trang. Chọn "Ô" hoặc "Hình chữ nhật" để lấy một phần.
+Click tiles to add them to the plan or take them away.	Nhấp vào các ô để thêm vào sơ đồ hoặc bỏ ra.
+Drag a rectangle round what goes on the page.	Kéo một hình chữ nhật quanh phần nằm trên trang.
+Click a tile to pick it or let it go	Nhấp vào một ô để chọn hoặc bỏ chọn
+Drag to draw the rectangle	Kéo để vẽ hình chữ nhật
+The whole map	Toàn bộ bản đồ
+Only the tiles you pick: click them on the Map area tab of the preview	Chỉ những ô bạn chọn: nhấp vào chúng trên thẻ Vùng bản đồ của bản xem trước
+A rectangle you draw: drag it out on the Map area tab of the preview	Hình chữ nhật bạn vẽ: kéo nó ra trên thẻ Vùng bản đồ của bản xem trước
+Tiles picked:	Ô đã chọn:
+Drag a rectangle on the Map area tab	Kéo một hình chữ nhật trên thẻ Vùng bản đồ
+Plan scale	Tỷ lệ sơ đồ
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Sơ đồ nhỏ hơn bản đồ bao nhiêu lần (1:1000: một mét thành một milimét trên giấy; 1:5000: một phần năm milimét)
+Map area	Vùng bản đồ

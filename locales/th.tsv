@@ -4435,3 +4435,143 @@ stop line at	เส้นหยุดที่
 moved by	ย้ายไป
 Show the whole junction (F)	แสดงทางแยกทั้งหมด (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	ลาก (หรือลากด้วยปุ่มขวา): หมุนมุมมอง, ลากปุ่มกลาง: เลื่อน, ลูกกลิ้ง: ซูม
+N	น
+Painted paving	พื้นผิวที่ระบายสี
+Verges and lawns	ไหล่ทางและสนามหญ้า
+Squares and car parks	ลานและที่จอดรถ
+Pavements and footpaths	ทางเท้าและทางเดิน
+Carriageways	ผิวจราจร
+Rail and tram tracks	รางรถไฟและรางรถราง
+Tram and trolleybus wires	สายไฟรถรางและโทรลลีย์บัส
+Bus lines' ways	เส้นทางของสายรถบัส
+Stop names	ชื่อป้ายหยุดรถ
+Street names	ชื่อถนน
+Legend	คำอธิบายสัญลักษณ์
+Scale bar	แถบมาตราส่วน
+North arrow	ลูกศรทิศเหนือ
+Title	ชื่อเรื่อง
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	พื้นที่ระบายสีเป็นยางมะตอย หินปูถนน หรือกรวด: ถนนและลานที่บางแผนที่ใช้การระบายสีบนภูมิประเทศแทนการวางถนน
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	ทะเลสาบและแม่น้ำ: ตรงที่พื้นดินอยู่ต่ำกว่าระดับน้ำของไทล์ และสไปลน์ที่ใช้เท็กซ์เจอร์น้ำ
+The grass strips of roads and objects (verges, central reservations, lawns)	แถบหญ้าของถนนและวัตถุ (ไหล่ทาง เกาะกลาง สนามหญ้า)
+Paved ground with no traffic lanes: squares, car parks, yards	พื้นปูที่ไม่มีช่องจราจร: ลาน ที่จอดรถ ลานบ้าน
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	ทางเท้า ขอบทาง และทางเดิน ตามที่โปรไฟล์ของถนนและวัตถุวางไว้
+The carriageways at their real width, from the roads' profiles and the junction and street objects	ผิวจราจรตามความกว้างจริง จากโปรไฟล์ถนน และวัตถุทางแยกและถนน
+Each track's centre line, where its rail path runs	เส้นกึ่งกลางของแต่ละราง ตรงที่เส้นทางรางวิ่งผ่าน
+Footprints of the houses: the roofs of the map's objects seen from above	รูปร่างของบ้าน: หลังคาของวัตถุในแผนที่เมื่อมองจากด้านบน
+Each tree as a crown of its size	ต้นไม้แต่ละต้นเป็นพุ่มตามขนาดของมัน
+Overhead wires: wire splines and openOMSI's trolleybus spans	สายไฟเหนือศีรษะ: สไปลน์สายไฟ และช่วงสายโทรลลีย์บัสของ openOMSI
+Each line's way along the roads, in its own colour	เส้นทางของแต่ละสายไปตามถนน ด้วยสีของสายนั้น
+The edges of the map's tiles	ขอบของไทล์ในแผนที่
+A dot at every bus stop	จุดที่ป้ายหยุดรถทุกป้าย
+Each stop's name, once for the stops on both sides of a road	ชื่อของแต่ละป้าย เขียนครั้งเดียวสำหรับป้ายทั้งสองฝั่งถนน
+The names street signs carry, written along their streets	ชื่อจากป้ายชื่อถนน เขียนไปตามถนนนั้น
+The key of the lines' colours and the layers shown	คำอธิบายสีของสายและชั้นที่แสดง
+A bar of a round length and the scale (1:N)	แถบความยาวเป็นตัวเลขกลมๆ และมาตราส่วน (1:N)
+An arrow pointing north	ลูกศรชี้ทิศเหนือ
+The map's name above the plan	ชื่อแผนที่เหนือแผนผัง
+None (transparent)	ไม่มี (โปร่งใส)
+Solid colour	สีทึบ
+Tile fill	เติมสีไทล์
+Fit to the area	พอดีกับพื้นที่
+Portrait	แนวตั้ง
+Landscape	แนวนอน
+Sans serif	ไม่มีเชิง
+Serif	มีเชิง
+Condensed	แบบแคบ
+Monospace	ความกว้างคงที่
+Detailed plan	แผนผังละเอียด
+Clean schematic	แผนภาพเรียบง่าย
+Transit map	แผนที่ขนส่ง
+Blueprint	พิมพ์เขียว
+Print-friendly	เหมาะกับการพิมพ์
+Plan of the map	แผนผังของแผนที่
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	แผนที่มองจากด้านบนตามที่สร้างไว้: ถนนแต่ละเส้นตามความกว้างพร้อมทางเท้า ทางแยกและถนนที่สร้างจากวัตถุ บ้าน น้ำ ราง สาย และป้ายหยุดรถ บันทึกเป็น SVG ที่มีชั้นแยกสำหรับแต่ละประเภท หรือเป็น PNG
+Area and page	พื้นที่และหน้า
+Background	พื้นหลัง
+Line colours	สีของสาย
+Style	สไตล์
+A style that comes with openMapper	สไตล์ที่มากับ openMapper
+A style you saved	สไตล์ที่คุณบันทึกไว้
+Start from a ready style: every setting below changes to it (the area stays)	เริ่มจากสไตล์สำเร็จรูป: การตั้งค่าด้านล่างทั้งหมดจะเปลี่ยนตามสไตล์นั้น (พื้นที่คงเดิม)
+Name of your style	ชื่อสไตล์ของคุณ
+The name the style is saved under	ชื่อที่ใช้บันทึกสไตล์
+Save style	บันทึกสไตล์
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	เก็บการตั้งค่าเหล่านี้เป็นสไตล์ของคุณเอง ซึ่งจะแสดงในรายการต่อจากนี้ (สไตล์ชื่อเดียวกันจะถูกแทนที่)
+Delete this style of yours from the list	ลบสไตล์นี้ของคุณออกจากรายการ
+Save SVG…	บันทึก SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	บันทึกแผนผังเป็นภาพวาด SVG: แต่ละชั้นเป็นกลุ่มของตัวเองเพื่อแก้ไขใน Inkscape หรือ Illustrator ในขนาดจริงบนกระดาษ
+Save PNG…	บันทึก PNG…
+Save the plan as a picture at the resolution beside	บันทึกแผนผังเป็นรูปภาพที่ความละเอียดด้านข้าง
+Dots per inch of the PNG: 96 for a screen, 300 for print	จุดต่อนิ้วของ PNG: 96 สำหรับหน้าจอ 300 สำหรับงานพิมพ์
+Page	หน้า
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	ขนาดหน้าบนกระดาษและมาตราส่วน; ด้านยาวของ PNG เป็นพิกเซล (สูงสุด 14000: หน้าที่ใหญ่กว่านี้จะสร้างที่ความละเอียดต่ำลง)
+Whole map	ทั้งแผนที่
+Every tile of the map	ทุกไทล์ของแผนที่
+Pick no tile (the whole map is shown until you pick one)	ไม่เลือกไทล์ (แสดงทั้งแผนที่จนกว่าจะเลือก)
+Forget the rectangle (the whole map is shown until you draw one)	ล้างสี่เหลี่ยมผืนผ้า (แสดงทั้งแผนที่จนกว่าจะวาดใหม่)
+Paper	กระดาษ
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	ขนาดหน้า: ใหญ่เท่าพื้นที่ตามมาตราส่วน หรือขนาดกระดาษที่ย่อแผนผังให้พอดี
+Orientation	การวางแนว
+Which way the paper lies; Automatic turns it to suit the area	ทิศทางวางกระดาษ; "อัตโนมัติ" จะหมุนให้เหมาะกับพื้นที่
+Automatic (1:5000)	อัตโนมัติ (1:5000)
+Fit to the paper	พอดีกับกระดาษ
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	เปิด: พื้นที่เต็มกระดาษ (เมื่อใช้ "พอดีกับพื้นที่": 1:5000) ปิด: ใช้มาตราส่วนที่คุณกำหนด หน้าอยู่กึ่งกลางพื้นที่
+Common scales	มาตราส่วนที่ใช้บ่อย
+Margin	ระยะขอบ
+The empty border round the plan	ขอบว่างรอบแผนผัง
+The map's name	ชื่อแผนที่
+The words above the plan (the map's name when left empty)	ข้อความเหนือแผนผัง (ถ้าเว้นว่างจะใช้ชื่อแผนที่)
+No background: the plan on a transparent page, to lay over something else	ไม่มีพื้นหลัง: แผนผังบนหน้าโปร่งใส สำหรับวางซ้อนบนสิ่งอื่น
+The paper's colour all over, the tiles not marked	สีกระดาษทั้งหน้า ไม่แสดงไทล์
+The paper's colour, and the map's tiles filled with a colour of their own	สีกระดาษ และเติมไทล์ของแผนที่ด้วยสีของมันเอง
+The paper's colour (also the halo round the words)	สีกระดาษ (เป็นสีขอบเรืองรอบตัวอักษรด้วย)
+The colour the tiles are filled with	สีที่ใช้เติมไทล์
+The colour of the tiles' edges	สีขอบของไทล์
+Only the map's tiles	เฉพาะไทล์ของแผนที่
+Fill the tiles the map has; where it has none stays paper	เติมไทล์ที่แผนที่มี ตรงที่ไม่มีไทล์จะเป็นสีกระดาษ
+The whole rectangle	ทั้งสี่เหลี่ยมผืนผ้า
+Fill every tile of the rectangle round the map, the gaps too	เติมทุกไทล์ในสี่เหลี่ยมผืนผ้ารอบแผนที่ รวมทั้งช่องว่าง
+Fill colour	สีเติม
+Edge colour	สีขอบ
+Edge width on paper (0: none)	ความหนาขอบบนกระดาษ (0: ไม่มี)
+Line colour	สีเส้น
+Line width on paper	ความหนาเส้นบนกระดาษ
+Text colour	สีข้อความ
+The legend's panel	พื้นของคำอธิบายสัญลักษณ์
+Its words and edge	ตัวอักษรและขอบของมัน
+Edge width on paper	ความหนาขอบบนกระดาษ
+The smallest a tree is drawn (bigger crowns at their size)	ขนาดเล็กสุดที่วาดต้นไม้ (พุ่มที่ใหญ่กว่าวาดตามขนาดจริง)
+The dot's size on paper	ขนาดจุดบนกระดาษ
+Text size in points	ขนาดตัวอักษรเป็นพอยต์
+One edge round all the carriageways	ขอบเดียวรอบผิวจราจรทั้งหมด
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	เปิด: ขอบผิวจราจรวาดใต้ทุกชิ้น ชิ้นถนนและทางแยกจึงต่อกันไม่มีรอยต่อ ปิด: แต่ละชิ้นมีขอบของตัวเอง
+A line's colour (taken in turn)	สีของสาย (ใช้ตามลำดับ)
+Colour of line	สีของสาย
+Default colours	สีเริ่มต้น
+Give the lines the twenty colours they start with	คืนสีเริ่มต้นยี่สิบสีให้สาย
+Font	ฟอนต์
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	แบบอักษรที่ SVG ระบุ (ตัวอย่างและ PNG ใช้ฟอนต์ของโปรแกรมแก้ไขเอง)
+Stop names in bold	ชื่อป้ายตัวหนา
+Write the stops' names in bold letters	เขียนชื่อป้ายด้วยตัวหนา
+Leave out labels that overlap	ละป้ายข้อความที่ทับกัน
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	เปิด: ชื่อที่จะบังชื่อที่เขียนไว้แล้ว (หรือป้ายหยุดรถ) จะถูกย้ายหรือละไว้ ปิด: เขียนทุกชื่อ
+The plan as it will be saved	แผนผังในแบบที่จะบันทึก
+The whole map: pick tiles or drag a rectangle to say what goes on the page	ทั้งแผนที่: เลือกไทล์หรือลากสี่เหลี่ยมผืนผ้าเพื่อกำหนดสิ่งที่อยู่บนหน้า
+Look closer at the page (scroll to move about)	ดูหน้าใกล้ขึ้น (เลื่อนเพื่อขยับไปมา)
+Read the map again	อ่านแผนที่ใหม่
+Read the map again for its plan (after editing it with the window open)	อ่านแผนที่ใหม่สำหรับแผนผัง (หลังแก้ไขแผนที่ขณะเปิดหน้าต่างไว้)
+Reading the map's roads, objects and houses…	กำลังอ่านถนน วัตถุ และบ้านของแผนที่…
+Opening…	กำลังเปิด…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	ทั้งแผนที่อยู่บนหน้า เลือก "ไทล์" หรือ "สี่เหลี่ยมผืนผ้า" เพื่อเลือกบางส่วน
+Click tiles to add them to the plan or take them away.	คลิกไทล์เพื่อเพิ่มเข้าแผนผังหรือเอาออก
+Drag a rectangle round what goes on the page.	ลากสี่เหลี่ยมผืนผ้ารอบสิ่งที่จะอยู่บนหน้า
+Click a tile to pick it or let it go	คลิกไทล์เพื่อเลือกหรือยกเลิกการเลือก
+Drag to draw the rectangle	ลากเพื่อวาดสี่เหลี่ยมผืนผ้า
+The whole map	ทั้งแผนที่
+Only the tiles you pick: click them on the Map area tab of the preview	เฉพาะไทล์ที่คุณเลือก: คลิกที่ไทล์ในแท็บ "พื้นที่แผนที่" ของตัวอย่าง
+A rectangle you draw: drag it out on the Map area tab of the preview	สี่เหลี่ยมผืนผ้าที่คุณวาด: ลากในแท็บ "พื้นที่แผนที่" ของตัวอย่าง
+Tiles picked:	ไทล์ที่เลือก:
+Drag a rectangle on the Map area tab	ลากสี่เหลี่ยมผืนผ้าในแท็บ "พื้นที่แผนที่"
+Plan scale	มาตราส่วนของแผนผัง
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	แผนผังเล็กกว่าแผนที่กี่เท่า (1:1000: 1 เมตรเท่ากับ 1 มิลลิเมตรบนกระดาษ; 1:5000: หนึ่งในห้าของ 1 มิลลิเมตร)
+Map area	พื้นที่แผนที่

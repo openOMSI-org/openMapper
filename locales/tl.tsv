@@ -4435,3 +4435,143 @@ stop line at	stop line sa
 moved by	inilipat ng
 Show the whole junction (F)	Ipakita ang buong junction (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Mag-drag (o right drag): ikot ng view, middle drag: pan, wheel: zoom
+N	H
+Painted paving	Pinintahang paving
+Verges and lawns	Mga gilid ng daan at damuhan
+Squares and car parks	Mga plaza at paradahan
+Pavements and footpaths	Mga bangketa at daanang pantao
+Carriageways	Mga daan ng sasakyan
+Rail and tram tracks	Mga riles ng tren at tram
+Tram and trolleybus wires	Mga wire ng tram at trolleybus
+Bus lines' ways	Mga ruta ng linya
+Stop names	Mga pangalan ng hintuan
+Street names	Mga pangalan ng kalye
+Legend	Legend
+Scale bar	Scale bar
+North arrow	Palaso ng hilaga
+Title	Pamagat
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Lupang pininturahan ng aspalto, cobblestone o graba: ang mga kalye at bakurang pinipintura ng ilang mapa sa lupa sa halip na maglagay ng kalsada
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Mga lawa at ilog: kung saan nasa ilalim ng tubig ng tile ang lupa, at mga spline na may texture ng tubig
+The grass strips of roads and objects (verges, central reservations, lawns)	Ang mga piraso ng damo ng mga kalsada at object (gilid ng daan, gitnang harang, damuhan)
+Paved ground with no traffic lanes: squares, car parks, yards	Sementadong lupa na walang lane ng trapiko: mga plaza, paradahan, bakuran
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Mga bangketa, kerb at daanang pantao, ayon sa paglalatag ng mga profile ng kalsada at object
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Ang mga daan ng sasakyan sa totoong lapad nila, mula sa mga profile ng kalsada at sa mga object ng junction at kalye
+Each track's centre line, where its rail path runs	Ang gitnang linya ng bawat track, kung saan dumaraan ang rail path nito
+Footprints of the houses: the roofs of the map's objects seen from above	Mga bakas ng bahay: ang mga bubong ng mga object ng mapa mula sa itaas
+Each tree as a crown of its size	Bawat puno bilang korona ayon sa laki nito
+Overhead wires: wire splines and openOMSI's trolleybus spans	Mga overhead wire: mga wire spline at mga span ng trolleybus ng openOMSI
+Each line's way along the roads, in its own colour	Ang ruta ng bawat linya sa mga kalsada, sa sarili nitong kulay
+The edges of the map's tiles	Ang mga gilid ng mga tile ng mapa
+A dot at every bus stop	Isang tuldok sa bawat hintuan ng bus
+Each stop's name, once for the stops on both sides of a road	Ang pangalan ng bawat hintuan, minsan lang para sa mga hintuan sa magkabilang panig ng kalsada
+The names street signs carry, written along their streets	Ang mga pangalan sa mga karatula ng kalye, nakasulat sa haba ng kanilang kalye
+The key of the lines' colours and the layers shown	Ang paliwanag ng mga kulay ng linya at ng mga layer na ipinapakita
+A bar of a round length and the scale (1:N)	Isang bar na may buong haba at ang scale (1:N)
+An arrow pointing north	Isang palasong nakaturo sa hilaga
+The map's name above the plan	Ang pangalan ng mapa sa itaas ng plano
+None (transparent)	Wala (transparent)
+Solid colour	Iisang kulay
+Tile fill	Pagpuno sa mga tile
+Fit to the area	Ayon sa lugar
+Portrait	Patayo
+Landscape	Pahiga
+Sans serif	Sans serif
+Serif	Serif
+Condensed	Siksik
+Monospace	Monospace
+Detailed plan	Detalyadong plano
+Clean schematic	Malinis na eskematiko
+Transit map	Mapa ng transit
+Blueprint	Blueprint
+Print-friendly	Pang-print
+Plan of the map	Plano ng mapa
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	Ang mapa mula sa itaas, ayon sa pagkakagawa nito: bawat kalsada sa lapad nito kasama ang mga bangketa, ang mga junction at kalyeng gawa sa mga object, mga bahay, tubig, mga track, ang mga linya at ang mga hintuan. Sine-save bilang SVG na may layer para sa bawat uri, o bilang PNG.
+Area and page	Lugar at pahina
+Background	Background
+Line colours	Mga kulay ng linya
+Style	Estilo
+A style that comes with openMapper	Estilong kasama ng openMapper
+A style you saved	Estilong ini-save mo
+Start from a ready style: every setting below changes to it (the area stays)	Magsimula sa handang estilo: susunod dito ang lahat ng setting sa ibaba (hindi nagbabago ang lugar)
+Name of your style	Pangalan ng estilo mo
+The name the style is saved under	Ang pangalan kung saan ise-save ang estilo
+Save style	I-save ang estilo
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Itabi ang mga setting na ito bilang sarili mong estilo, na makikita na sa listahan mula ngayon (napapalitan ang estilong may parehong pangalan)
+Delete this style of yours from the list	Burahin ang estilo mong ito sa listahan
+Save SVG…	I-save ang SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	I-save ang plano bilang SVG drawing: bawat layer ay sariling grupo na mae-edit sa Inkscape o Illustrator, sa laki nito sa papel
+Save PNG…	I-save ang PNG…
+Save the plan as a picture at the resolution beside	I-save ang plano bilang larawan sa resolution na nasa tabi
+Dots per inch of the PNG: 96 for a screen, 300 for print	Dots per inch ng PNG: 96 para sa screen, 300 para sa print
+Page	Pahina
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	Ang laki ng pahina sa papel at ang scale nito; ang mas mahabang gilid ng PNG sa pixel (hanggang 14000: ang mas malaking pahina ay ginagawa sa mas mababang resolution)
+Whole map	Buong mapa
+Every tile of the map	Bawat tile ng mapa
+Pick no tile (the whole map is shown until you pick one)	Walang piniling tile (buong mapa ang ipinapakita hanggang pumili ka ng isa)
+Forget the rectangle (the whole map is shown until you draw one)	Kalimutan ang parihaba (buong mapa ang ipinapakita hanggang gumuhit ka ng isa)
+Paper	Papel
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	Ang laki ng pahina: kasinlaki ng lugar sa scale, o isang laki ng papel na pinagkakasyahan ng plano
+Orientation	Oryentasyon
+Which way the paper lies; Automatic turns it to suit the area	Kung paano nakalatag ang papel; iniikot ito ng Awtomatiko para bumagay sa lugar
+Automatic (1:5000)	Awtomatiko (1:5000)
+Fit to the paper	Ikasya sa papel
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Naka-on: pinupuno ng lugar ang papel (kapag "Ayon sa lugar": 1:5000). Naka-off: ang scale na ibinigay mo, nakagitna ang pahina sa lugar
+Common scales	Karaniwang scale
+Margin	Margin
+The empty border round the plan	Ang bakanteng gilid sa paligid ng plano
+The map's name	Pangalan ng mapa
+The words above the plan (the map's name when left empty)	Ang teksto sa itaas ng plano (pangalan ng mapa kapag walang laman)
+No background: the plan on a transparent page, to lay over something else	Walang background: ang plano sa transparent na pahina, para ipatong sa ibang bagay
+The paper's colour all over, the tiles not marked	Kulay ng papel sa lahat, hindi minamarkahan ang mga tile
+The paper's colour, and the map's tiles filled with a colour of their own	Kulay ng papel, at may sariling kulay na pampuno ang mga tile ng mapa
+The paper's colour (also the halo round the words)	Kulay ng papel (pati ang halo sa paligid ng mga salita)
+The colour the tiles are filled with	Ang kulay na ipinupuno sa mga tile
+The colour of the tiles' edges	Ang kulay ng mga gilid ng tile
+Only the map's tiles	Mga tile lang ng mapa
+Fill the tiles the map has; where it has none stays paper	Punuin ang mga tile na mayroon ang mapa; nananatiling papel kung saan wala
+The whole rectangle	Buong parihaba
+Fill every tile of the rectangle round the map, the gaps too	Punuin ang bawat tile ng parihaba sa paligid ng mapa, pati ang mga puwang
+Fill colour	Kulay ng fill
+Edge colour	Kulay ng gilid
+Edge width on paper (0: none)	Lapad ng gilid sa papel (0: wala)
+Line colour	Kulay ng linya
+Line width on paper	Lapad ng linya sa papel
+Text colour	Kulay ng teksto
+The legend's panel	Panel ng legend
+Its words and edge	Ang mga salita at gilid nito
+Edge width on paper	Lapad ng gilid sa papel
+The smallest a tree is drawn (bigger crowns at their size)	Pinakamaliit na laki ng iginuguhit na puno (sa sariling laki ang mas malalaking korona)
+The dot's size on paper	Laki ng tuldok sa papel
+Text size in points	Laki ng teksto sa points
+One edge round all the carriageways	Iisang gilid sa paligid ng lahat ng daan ng sasakyan
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Naka-on: iginuguhit ang gilid ng daan ng sasakyan sa ilalim ng lahat, kaya walang tahi ang dugtungan ng mga piraso at junction. Naka-off: may sariling gilid ang bawat piraso
+A line's colour (taken in turn)	Kulay ng isang linya (salitan)
+Colour of line	Kulay ng linya
+Default colours	Mga default na kulay
+Give the lines the twenty colours they start with	Ibalik sa mga linya ang dalawampung kulay na una nilang taglay
+Font	Font
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	Ang typeface na hinihingi ng SVG (sariling font ng editor ang gamit ng preview at ng PNG)
+Stop names in bold	Naka-bold ang pangalan ng hintuan
+Write the stops' names in bold letters	Isulat nang naka-bold ang mga pangalan ng hintuan
+Leave out labels that overlap	Alisin ang mga label na nagpapatong
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Naka-on: inililipat o inaalis ang pangalang tatakip sa naisulat na (o sa isang hintuan). Naka-off: isinusulat ang bawat pangalan
+The plan as it will be saved	Ang plano kung paano ito ise-save
+The whole map: pick tiles or drag a rectangle to say what goes on the page	Buong mapa: pumili ng mga tile o mag-drag ng parihaba para sabihin kung ano ang ilalagay sa pahina
+Look closer at the page (scroll to move about)	Tingnan nang malapitan ang pahina (mag-scroll para gumalaw)
+Read the map again	Basahin muli ang mapa
+Read the map again for its plan (after editing it with the window open)	Basahin muli ang mapa para sa plano nito (pagkatapos itong i-edit habang bukas ang window)
+Reading the map's roads, objects and houses…	Binabasa ang mga kalsada, object at bahay ng mapa…
+Opening…	Binubuksan…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	Buong mapa ang ilalagay sa pahina. Piliin ang "Mga tile" o "Parihaba" para kumuha ng bahagi nito.
+Click tiles to add them to the plan or take them away.	I-click ang mga tile para idagdag sa plano o alisin.
+Drag a rectangle round what goes on the page.	Mag-drag ng parihaba sa paligid ng ilalagay sa pahina.
+Click a tile to pick it or let it go	I-click ang tile para piliin o bitawan
+Drag to draw the rectangle	Mag-drag para iguhit ang parihaba
+The whole map	Ang buong mapa
+Only the tiles you pick: click them on the Map area tab of the preview	Ang mga tile na pinili mo lang: i-click ang mga ito sa tab na Lugar ng mapa ng preview
+A rectangle you draw: drag it out on the Map area tab of the preview	Parihabang iginuguhit mo: i-drag ito sa tab na Lugar ng mapa ng preview
+Tiles picked:	Napiling tile:
+Drag a rectangle on the Map area tab	Mag-drag ng parihaba sa tab na Lugar ng mapa
+Plan scale	Scale ng plano
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Ilang ulit na mas maliit ang plano kaysa sa mapa (1:1000: ang isang metro ay isang milimetro sa papel; 1:5000: ikalima nito)
+Map area	Lugar ng mapa

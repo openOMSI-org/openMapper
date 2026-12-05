@@ -4435,3 +4435,143 @@ stop line at	linea di arresto a
 moved by	spostato di
 Show the whole junction (F)	Mostra tutto l'incrocio (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	Trascina (o col tasto destro): ruota la vista, tasto centrale: sposta, rotella: zoom
+N	N
+Painted paving	Pavimentazione colorata
+Verges and lawns	Banchine e prati
+Squares and car parks	Piazze e parcheggi
+Pavements and footpaths	Marciapiedi e sentieri
+Carriageways	Carreggiate
+Rail and tram tracks	Binari ferroviari e tranviari
+Tram and trolleybus wires	Linee aeree di tram e filobus
+Bus lines' ways	Percorsi delle linee bus
+Stop names	Nomi delle fermate
+Street names	Nomi delle vie
+Legend	Legenda
+Scale bar	Barra della scala
+North arrow	Freccia del nord
+Title	Titolo
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	Terreno colorato con asfalto, pavé o ghiaia: le strade e i cortili che alcune mappe colorano sul terreno invece di posare strade
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	Laghi e fiumi: dove il terreno sta sotto l'acqua di un tile, e spline posate con una texture d'acqua
+The grass strips of roads and objects (verges, central reservations, lawns)	Le strisce d'erba di strade e oggetti (banchine, spartitraffico, prati)
+Paved ground with no traffic lanes: squares, car parks, yards	Terreno pavimentato senza corsie: piazze, parcheggi, cortili
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	Marciapiedi, cordoli e sentieri, come li posano i profili di strade e oggetti
+The carriageways at their real width, from the roads' profiles and the junction and street objects	Le carreggiate alla loro larghezza reale, dai profili delle strade e dagli oggetti di incroci e vie
+Each track's centre line, where its rail path runs	L'asse di ogni binario, dove corre il suo percorso su rotaia
+Footprints of the houses: the roofs of the map's objects seen from above	Sagome delle case: i tetti degli oggetti della mappa visti dall'alto
+Each tree as a crown of its size	Ogni albero come una chioma della sua grandezza
+Overhead wires: wire splines and openOMSI's trolleybus spans	Linee aeree: spline dei fili e campate filoviarie di openOMSI
+Each line's way along the roads, in its own colour	Il percorso di ogni linea lungo le strade, nel suo colore
+The edges of the map's tiles	I bordi dei tile della mappa
+A dot at every bus stop	Un punto a ogni fermata del bus
+Each stop's name, once for the stops on both sides of a road	Il nome di ogni fermata, una volta sola per le fermate sui due lati di una strada
+The names street signs carry, written along their streets	I nomi delle targhe stradali, scritti lungo le loro vie
+The key of the lines' colours and the layers shown	La chiave dei colori delle linee e degli strati mostrati
+A bar of a round length and the scale (1:N)	Una barra di lunghezza tonda e la scala (1:N)
+An arrow pointing north	Una freccia che punta a nord
+The map's name above the plan	Il nome della mappa sopra la pianta
+None (transparent)	Nessuno (trasparente)
+Solid colour	Tinta unita
+Tile fill	Riempimento dei tile
+Fit to the area	Adattato all'area
+Portrait	Verticale
+Landscape	Orizzontale
+Sans serif	Senza grazie
+Serif	Con grazie
+Condensed	Stretto
+Monospace	Monospazio
+Detailed plan	Pianta dettagliata
+Clean schematic	Schema pulito
+Transit map	Mappa dei trasporti
+Blueprint	Cianografia
+Print-friendly	Adatto alla stampa
+Plan of the map	Pianta della mappa
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	La mappa vista dall'alto, così come è costruita: ogni strada alla sua larghezza con i suoi marciapiedi, gli incroci e le vie fatti di oggetti, le case, l'acqua, i binari, le linee e le fermate. Salvata come SVG con uno strato per ogni tipo di elemento, o come PNG.
+Area and page	Area e pagina
+Background	Sfondo
+Line colours	Colori delle linee
+Style	Stile
+A style that comes with openMapper	Uno stile incluso in openMapper
+A style you saved	Uno stile che hai salvato
+Start from a ready style: every setting below changes to it (the area stays)	Parti da uno stile pronto: tutte le impostazioni qui sotto passano alle sue (l'area resta)
+Name of your style	Nome del tuo stile
+The name the style is saved under	Il nome con cui lo stile viene salvato
+Save style	Salva stile
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	Tieni queste impostazioni come uno stile tuo, offerto nell'elenco d'ora in poi (uno con lo stesso nome viene sostituito)
+Delete this style of yours from the list	Elimina questo tuo stile dall'elenco
+Save SVG…	Salva SVG…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	Salva la pianta come disegno SVG: ogni strato in un gruppo a sé da modificare in Inkscape o Illustrator, alla sua grandezza su carta
+Save PNG…	Salva PNG…
+Save the plan as a picture at the resolution beside	Salva la pianta come immagine alla risoluzione qui accanto
+Dots per inch of the PNG: 96 for a screen, 300 for print	Punti per pollice del PNG: 96 per lo schermo, 300 per la stampa
+Page	Pagina
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	La grandezza della pagina su carta e la sua scala; il lato più lungo del PNG in pixel (al massimo 14000: una pagina più grande viene fatta a una risoluzione più bassa)
+Whole map	Mappa intera
+Every tile of the map	Ogni tile della mappa
+Pick no tile (the whole map is shown until you pick one)	Non scegliere nessun tile (finché non ne scegli uno si vede la mappa intera)
+Forget the rectangle (the whole map is shown until you draw one)	Dimentica il rettangolo (finché non ne disegni uno si vede la mappa intera)
+Paper	Carta
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	La grandezza della pagina: grande quanto l'area alla scala, o un formato di carta in cui la pianta viene adattata
+Orientation	Orientamento
+Which way the paper lies; Automatic turns it to suit the area	Come sta il foglio; Automatica lo gira in base all'area
+Automatic (1:5000)	Automatica (1:5000)
+Fit to the paper	Adatta al foglio
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	Attivo: l'area riempie il foglio (con Adattato all'area: 1:5000). Disattivo: la scala che indichi, con la pagina centrata sull'area
+Common scales	Scale comuni
+Margin	Margine
+The empty border round the plan	Il bordo vuoto attorno alla pianta
+The map's name	Nome della mappa
+The words above the plan (the map's name when left empty)	Il testo sopra la pianta (il nome della mappa se lasciato vuoto)
+No background: the plan on a transparent page, to lay over something else	Nessuno sfondo: la pianta su una pagina trasparente, da sovrapporre ad altro
+The paper's colour all over, the tiles not marked	Il colore della carta ovunque, i tile non evidenziati
+The paper's colour, and the map's tiles filled with a colour of their own	Il colore della carta, e i tile della mappa riempiti con un colore proprio
+The paper's colour (also the halo round the words)	Il colore della carta (anche l'alone attorno alle scritte)
+The colour the tiles are filled with	Il colore con cui si riempiono i tile
+The colour of the tiles' edges	Il colore dei bordi dei tile
+Only the map's tiles	Solo i tile della mappa
+Fill the tiles the map has; where it has none stays paper	Riempi i tile che la mappa ha; dove non ne ha, resta la carta
+The whole rectangle	L'intero rettangolo
+Fill every tile of the rectangle round the map, the gaps too	Riempi ogni tile del rettangolo attorno alla mappa, anche i vuoti
+Fill colour	Colore di riempimento
+Edge colour	Colore del bordo
+Edge width on paper (0: none)	Spessore del bordo su carta (0: nessuno)
+Line colour	Colore della linea
+Line width on paper	Spessore della linea su carta
+Text colour	Colore del testo
+The legend's panel	Il riquadro della legenda
+Its words and edge	Il suo testo e il bordo
+Edge width on paper	Spessore del bordo su carta
+The smallest a tree is drawn (bigger crowns at their size)	La grandezza minima con cui si disegna un albero (le chiome più grandi alla loro grandezza)
+The dot's size on paper	La grandezza del punto su carta
+Text size in points	Dimensione del testo in punti
+One edge round all the carriageways	Un solo bordo attorno a tutte le carreggiate
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	Attivo: il bordo delle carreggiate viene disegnato sotto tutte, così pezzi e incroci si uniscono senza giunture. Disattivo: ogni pezzo ha il suo bordo
+A line's colour (taken in turn)	Il colore di una linea (preso a turno)
+Colour of line	Colore della linea
+Default colours	Colori predefiniti
+Give the lines the twenty colours they start with	Ridai alle linee i venti colori con cui partono
+Font	Carattere
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	Il carattere richiesto dall'SVG (l'anteprima e il PNG usano quello dell'editor)
+Stop names in bold	Nomi delle fermate in grassetto
+Write the stops' names in bold letters	Scrivi i nomi delle fermate in grassetto
+Leave out labels that overlap	Ometti le etichette che si sovrappongono
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	Attivo: un nome che coprirebbe uno già scritto (o una fermata) viene spostato o omesso. Disattivo: ogni nome viene scritto
+The plan as it will be saved	La pianta come verrà salvata
+The whole map: pick tiles or drag a rectangle to say what goes on the page	La mappa intera: scegli i tile o trascina un rettangolo per dire cosa va sulla pagina
+Look closer at the page (scroll to move about)	Guarda la pagina più da vicino (scorri per spostarti)
+Read the map again	Rileggi la mappa
+Read the map again for its plan (after editing it with the window open)	Rileggi la mappa per la sua pianta (dopo averla modificata con la finestra aperta)
+Reading the map's roads, objects and houses…	Lettura di strade, oggetti e case della mappa…
+Opening…	Apertura…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	La mappa intera va sulla pagina. Scegli Tile o Rettangolo per prenderne una parte.
+Click tiles to add them to the plan or take them away.	Clicca sui tile per aggiungerli alla pianta o toglierli.
+Drag a rectangle round what goes on the page.	Trascina un rettangolo attorno a ciò che va sulla pagina.
+Click a tile to pick it or let it go	Clicca su un tile per sceglierlo o lasciarlo
+Drag to draw the rectangle	Trascina per disegnare il rettangolo
+The whole map	La mappa intera
+Only the tiles you pick: click them on the Map area tab of the preview	Solo i tile che scegli: cliccali nella scheda Area della mappa dell'anteprima
+A rectangle you draw: drag it out on the Map area tab of the preview	Un rettangolo che disegni: trascinalo nella scheda Area della mappa dell'anteprima
+Tiles picked:	Tile scelti:
+Drag a rectangle on the Map area tab	Trascina un rettangolo nella scheda Area della mappa
+Plan scale	Scala della pianta
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	Quante volte la pianta è più piccola della mappa (1:1000: un metro è un millimetro su carta; 1:5000: un quinto di millimetro)
+Map area	Area della mappa

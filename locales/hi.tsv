@@ -4435,3 +4435,143 @@ stop line at	स्टॉप लाइन यहाँ
 moved by	खिसका
 Show the whole junction (F)	पूरा जंक्शन दिखाएँ (F)
 Drag (or right drag): turn the view, middle drag: pan, wheel: zoom	खींचें (या दायाँ बटन खींचें): व्यू घुमाएँ, बीच का बटन खींचें: खिसकाएँ, व्हील: ज़ूम
+N	उ
+Painted paving	रंगा हुआ फ़र्श
+Verges and lawns	सड़क किनारे की घास और लॉन
+Squares and car parks	चौक और पार्किंग
+Pavements and footpaths	फ़ुटपाथ और पगडंडियाँ
+Carriageways	कैरिजवे
+Rail and tram tracks	रेल और ट्राम ट्रैक
+Tram and trolleybus wires	ट्राम और ट्रॉलीबस के तार
+Bus lines' ways	बस लाइनों के रास्ते
+Stop names	स्टॉप के नाम
+Street names	सड़कों के नाम
+Legend	संकेत सूची
+Scale bar	स्केल बार
+North arrow	उत्तर तीर
+Title	शीर्षक
+Ground painted with asphalt, cobbles or gravel: the streets and yards some maps paint on the terrain instead of laying roads	डामर, पत्थर या बजरी से रंगी ज़मीन: वे सड़कें और आँगन जिन्हें कुछ मैप सड़क बिछाने के बजाय भूभाग पर रंगकर बनाते हैं
+Lakes and rivers: where the ground lies under a tile's water, and splines laid with a water texture	झीलें और नदियाँ: जहाँ ज़मीन टाइल के पानी से नीचे है, और पानी की टेक्सचर वाले स्प्लाइन
+The grass strips of roads and objects (verges, central reservations, lawns)	सड़कों और ऑब्जेक्ट की घास की पट्टियाँ (किनारे, बीच के डिवाइडर, लॉन)
+Paved ground with no traffic lanes: squares, car parks, yards	बिना ट्रैफ़िक लेन वाली पक्की ज़मीन: चौक, पार्किंग, आँगन
+Pavements, kerbs and footpaths, as the roads' and objects' profiles lay them	फ़ुटपाथ, कर्ब और पगडंडियाँ, जैसे सड़कों और ऑब्जेक्ट की प्रोफ़ाइल उन्हें बिछाती हैं
+The carriageways at their real width, from the roads' profiles and the junction and street objects	असली चौड़ाई में कैरिजवे, सड़कों की प्रोफ़ाइल और जंक्शन व सड़क ऑब्जेक्ट से
+Each track's centre line, where its rail path runs	हर ट्रैक की मध्य रेखा, जहाँ उसका रेल पथ चलता है
+Footprints of the houses: the roofs of the map's objects seen from above	मकानों की रूपरेखा: ऊपर से दिखती मैप के ऑब्जेक्ट की छतें
+Each tree as a crown of its size	हर पेड़ अपने आकार के छत्र के रूप में
+Overhead wires: wire splines and openOMSI's trolleybus spans	ओवरहेड तार: तार स्प्लाइन और openOMSI के ट्रॉलीबस स्पैन
+Each line's way along the roads, in its own colour	सड़कों पर हर लाइन का रास्ता, उसके अपने रंग में
+The edges of the map's tiles	मैप की टाइलों के किनारे
+A dot at every bus stop	हर बस स्टॉप पर एक बिंदु
+Each stop's name, once for the stops on both sides of a road	हर स्टॉप का नाम, सड़क के दोनों ओर के स्टॉप के लिए एक ही बार
+The names street signs carry, written along their streets	सड़कों के नाम-पट्टों पर लिखे नाम, उनकी सड़कों के साथ-साथ
+The key of the lines' colours and the layers shown	लाइनों के रंगों और दिखाई गई लेयरों की कुंजी
+A bar of a round length and the scale (1:N)	एक गोल लंबाई की पट्टी और स्केल (1:N)
+An arrow pointing north	उत्तर की ओर इशारा करता तीर
+The map's name above the plan	प्लान के ऊपर मैप का नाम
+None (transparent)	कोई नहीं (पारदर्शी)
+Solid colour	ठोस रंग
+Tile fill	टाइल भराई
+Fit to the area	क्षेत्र के अनुसार
+Portrait	पोर्ट्रेट
+Landscape	लैंडस्केप
+Sans serif	सैंस सेरिफ़
+Serif	सेरिफ़
+Condensed	संकरा
+Monospace	मोनोस्पेस
+Detailed plan	विस्तृत प्लान
+Clean schematic	साफ़ योजनाचित्र
+Transit map	परिवहन मैप
+Blueprint	ब्लूप्रिंट
+Print-friendly	प्रिंट के अनुकूल
+Plan of the map	मैप का प्लान
+The map seen from above, as it is built: each road at its width with its pavements, the junctions and streets made of objects, houses, water, tracks, the lines and the stops. Saved as an SVG with a layer for each kind of thing, or as a PNG.	ऊपर से दिखता मैप, जैसा वह बना है: हर सड़क अपने फ़ुटपाथ के साथ अपनी चौड़ाई में, ऑब्जेक्ट से बने जंक्शन और सड़कें, मकान, पानी, ट्रैक, लाइनें और स्टॉप। हर तरह की चीज़ के लिए अलग लेयर वाले SVG के रूप में, या PNG के रूप में सहेजा जाता है।
+Area and page	क्षेत्र और पेज
+Background	पृष्ठभूमि
+Line colours	लाइनों के रंग
+Style	शैली
+A style that comes with openMapper	openMapper के साथ आने वाली शैली
+A style you saved	आपकी सहेजी शैली
+Start from a ready style: every setting below changes to it (the area stays)	किसी तैयार शैली से शुरू करें: नीचे की हर सेटिंग उसके अनुसार बदल जाती है (क्षेत्र वही रहता है)
+Name of your style	आपकी शैली का नाम
+The name the style is saved under	वह नाम जिससे शैली सहेजी जाती है
+Save style	शैली सहेजें
+Keep these settings as a style of your own, offered in the list from now on (one of the same name is replaced)	इन सेटिंग्स को अपनी शैली के रूप में रखें, जो अब से सूची में मिलेगी (उसी नाम वाली शैली बदल दी जाती है)
+Delete this style of yours from the list	अपनी यह शैली सूची से हटाएँ
+Save SVG…	SVG सहेजें…
+Save the plan as an SVG drawing: each layer a group of its own to edit in Inkscape or Illustrator, at its size on paper	प्लान को SVG ड्रॉइंग के रूप में सहेजें: हर लेयर अपना अलग समूह, Inkscape या Illustrator में संपादन के लिए, काग़ज़ पर असली आकार में
+Save PNG…	PNG सहेजें…
+Save the plan as a picture at the resolution beside	प्लान को बगल में दिए रिज़ॉल्यूशन पर चित्र के रूप में सहेजें
+Dots per inch of the PNG: 96 for a screen, 300 for print	PNG के प्रति इंच बिंदु: स्क्रीन के लिए 96, प्रिंट के लिए 300
+Page	पेज
+The page's size on paper and its scale; the PNG's longer side in pixels (at most 14000: a bigger page is made at a lower resolution)	काग़ज़ पर पेज का आकार और उसका स्केल; PNG की लंबी भुजा पिक्सेल में (अधिकतम 14000: बड़ा पेज कम रिज़ॉल्यूशन पर बनता है)
+Whole map	पूरा मैप
+Every tile of the map	मैप की हर टाइल
+Pick no tile (the whole map is shown until you pick one)	कोई टाइल न चुनें (जब तक आप कोई न चुनें, पूरा मैप दिखता है)
+Forget the rectangle (the whole map is shown until you draw one)	आयत भूल जाएँ (जब तक आप नया न खींचें, पूरा मैप दिखता है)
+Paper	काग़ज़
+The page's size: as big as the area at the scale, or a paper size the plan is fitted onto	पेज का आकार: स्केल पर क्षेत्र जितना बड़ा, या कोई काग़ज़ आकार जिसमें प्लान फ़िट किया जाता है
+Orientation	ओरिएंटेशन
+Which way the paper lies; Automatic turns it to suit the area	काग़ज़ किस तरह रखा है; "स्वचालित" उसे क्षेत्र के अनुसार घुमा देता है
+Automatic (1:5000)	स्वचालित (1:5000)
+Fit to the paper	काग़ज़ में फ़िट करें
+On: the area fills the paper (with Fit to the area: 1:5000). Off: the scale you give, the page centred on the area	चालू: क्षेत्र काग़ज़ को भर देता है ("क्षेत्र के अनुसार" के साथ: 1:5000)। बंद: आपका दिया स्केल, पेज क्षेत्र के बीच में
+Common scales	आम स्केल
+Margin	हाशिया
+The empty border round the plan	प्लान के चारों ओर खाली किनारा
+The map's name	मैप का नाम
+The words above the plan (the map's name when left empty)	प्लान के ऊपर के शब्द (ख़ाली छोड़ने पर मैप का नाम)
+No background: the plan on a transparent page, to lay over something else	कोई पृष्ठभूमि नहीं: पारदर्शी पेज पर प्लान, किसी और चीज़ के ऊपर रखने के लिए
+The paper's colour all over, the tiles not marked	हर जगह काग़ज़ का रंग, टाइलें चिह्नित नहीं
+The paper's colour, and the map's tiles filled with a colour of their own	काग़ज़ का रंग, और मैप की टाइलें अपने अलग रंग से भरी
+The paper's colour (also the halo round the words)	काग़ज़ का रंग (शब्दों के चारों ओर की आभा भी)
+The colour the tiles are filled with	वह रंग जिससे टाइलें भरी जाती हैं
+The colour of the tiles' edges	टाइलों के किनारों का रंग
+Only the map's tiles	केवल मैप की टाइलें
+Fill the tiles the map has; where it has none stays paper	मैप में मौजूद टाइलें भरें; जहाँ टाइल नहीं है वहाँ काग़ज़ रहता है
+The whole rectangle	पूरा आयत
+Fill every tile of the rectangle round the map, the gaps too	मैप के चारों ओर के आयत की हर टाइल भरें, ख़ाली जगहें भी
+Fill colour	भराई का रंग
+Edge colour	किनारे का रंग
+Edge width on paper (0: none)	काग़ज़ पर किनारे की मोटाई (0: कोई नहीं)
+Line colour	रेखा का रंग
+Line width on paper	काग़ज़ पर रेखा की मोटाई
+Text colour	पाठ का रंग
+The legend's panel	संकेत सूची का पैनल
+Its words and edge	उसके शब्द और किनारा
+Edge width on paper	काग़ज़ पर किनारे की मोटाई
+The smallest a tree is drawn (bigger crowns at their size)	पेड़ का सबसे छोटा बनाया जाने वाला आकार (बड़े छत्र अपने आकार में)
+The dot's size on paper	काग़ज़ पर बिंदु का आकार
+Text size in points	पॉइंट में पाठ का आकार
+One edge round all the carriageways	सभी कैरिजवे के चारों ओर एक किनारा
+On: the carriageways' edge is drawn under all of them, so pieces and junctions join without seams. Off: each piece has its own edge	चालू: कैरिजवे का किनारा उन सबके नीचे बनता है, ताकि टुकड़े और जंक्शन बिना जोड़ के मिलें। बंद: हर टुकड़े का अपना किनारा
+A line's colour (taken in turn)	किसी लाइन का रंग (बारी-बारी से)
+Colour of line	इस रंग की लाइन
+Default colours	डिफ़ॉल्ट रंग
+Give the lines the twenty colours they start with	लाइनों को उनके शुरुआती बीस रंग दें
+Font	फ़ॉन्ट
+The typeface the SVG asks for (the preview and the PNG use the editor's own)	SVG जो टाइपफ़ेस माँगता है (पूर्वावलोकन और PNG एडिटर का अपना फ़ॉन्ट इस्तेमाल करते हैं)
+Stop names in bold	स्टॉप के नाम बोल्ड में
+Write the stops' names in bold letters	स्टॉप के नाम मोटे अक्षरों में लिखें
+Leave out labels that overlap	ओवरलैप होने वाले लेबल छोड़ें
+On: a name that would cover one already written (or a stop) is moved or left out. Off: every name is written	चालू: जो नाम पहले से लिखे नाम (या किसी स्टॉप) को ढक देता, वह खिसकाया या छोड़ दिया जाता है। बंद: हर नाम लिखा जाता है
+The plan as it will be saved	प्लान जैसा वह सहेजा जाएगा
+The whole map: pick tiles or drag a rectangle to say what goes on the page	पूरा मैप: पेज पर क्या आएगा यह तय करने के लिए टाइलें चुनें या आयत खींचें
+Look closer at the page (scroll to move about)	पेज को पास से देखें (घूमने के लिए स्क्रॉल करें)
+Read the map again	मैप फिर से पढ़ें
+Read the map again for its plan (after editing it with the window open)	प्लान के लिए मैप फिर से पढ़ें (विंडो खुली रहते मैप संपादित करने के बाद)
+Reading the map's roads, objects and houses…	मैप की सड़कें, ऑब्जेक्ट और मकान पढ़े जा रहे हैं…
+Opening…	खुल रहा है…
+The whole map goes on the page. Choose Tiles or Rectangle to pick a part of it.	पूरा मैप पेज पर जाता है। उसका एक हिस्सा चुनने के लिए "टाइलें" या "आयत" चुनें।
+Click tiles to add them to the plan or take them away.	टाइलों को प्लान में जोड़ने या उससे हटाने के लिए उन पर क्लिक करें।
+Drag a rectangle round what goes on the page.	जो पेज पर जाना है उसके चारों ओर एक आयत खींचें।
+Click a tile to pick it or let it go	टाइल चुनने या छोड़ने के लिए उस पर क्लिक करें
+Drag to draw the rectangle	आयत बनाने के लिए खींचें
+The whole map	पूरा मैप
+Only the tiles you pick: click them on the Map area tab of the preview	केवल आपकी चुनी टाइलें: पूर्वावलोकन के "मैप क्षेत्र" टैब पर उन्हें क्लिक करें
+A rectangle you draw: drag it out on the Map area tab of the preview	आपका खींचा आयत: पूर्वावलोकन के "मैप क्षेत्र" टैब पर उसे खींचें
+Tiles picked:	चुनी गई टाइलें:
+Drag a rectangle on the Map area tab	"मैप क्षेत्र" टैब पर एक आयत खींचें
+Plan scale	प्लान का स्केल
+How many times smaller the plan is than the map (1:1000: a metre is a millimetre on paper; 1:5000: a fifth of one)	प्लान मैप से कितने गुना छोटा है (1:1000: एक मीटर काग़ज़ पर एक मिलीमीटर है; 1:5000: उसका पाँचवाँ हिस्सा)
+Map area	मैप क्षेत्र
