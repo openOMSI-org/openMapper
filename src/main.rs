@@ -136,6 +136,7 @@ mod ui_chrono;
 mod ui_mapsettings;
 mod ui_signals;
 mod ui_menu;
+mod ctx_menu;
 mod mark_spline;
 mod ui_markpaint;
 mod ui_mesh;

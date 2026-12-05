@@ -788,6 +788,8 @@ pub struct Editor {
     pub show_technical: bool,
     /// Layers hidden in the view, and so not picked either: trees, other objects, splines.
     pub hide: [bool; 3],
+    /// Things the right-click menu hid or locked for the session (`ctx_menu`).
+    pub view_marks: menu_ops::ViewMarks,
     /// The AI's lanes are drawn as arrows (always with the Logic tool).
     pub show_lanes: bool,
     /// The names of bus stops and start points float over them in the view.
@@ -995,6 +997,7 @@ impl Default for Editor {
             parking_start: None,
             show_technical: true,
             hide: [false; 3],
+            view_marks: Default::default(),
             show_lanes: false,
             show_names: true,
             pick_mode: false,
@@ -1698,6 +1701,7 @@ impl Editor {
         self.pending_rebuild.clear();
         self.pending_options.clear();
         self.pending_arms.clear();
+        self.view_marks.clear();
         self.paint_layer = if doc.global.ground_textures.len() > 1 { 1 } else { 0 };
         self.session_first_id = doc.global.next_id_code;
         let mut doc = doc;
@@ -1887,6 +1891,7 @@ mod road_edits;
 mod terrain;
 mod tiles;
 mod tools;
+pub mod menu_ops;
 
 mod streets;
 pub use streets::*;

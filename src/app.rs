@@ -797,7 +797,7 @@ impl ApplicationHandler for App {
                                     self.cam.jump_to(c, d);
                                 }
                             } else if menu {
-                                self.ui.view_menu = Some(crate::ui_menu::ViewMenu { at: egui::pos2(self.mouse.pos.0, self.mouse.pos.1), ground: self.ed.cursor });
+                                self.ui.view_menu = Some(crate::ui_menu::ViewMenu { at: egui::pos2(self.mouse.pos.0, self.mouse.pos.1), ground: self.ed.cursor, hit: self.ed.hover });
                             }
                         }
                     }

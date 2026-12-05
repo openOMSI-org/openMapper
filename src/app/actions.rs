@@ -392,7 +392,7 @@ impl App {
         // as if clicked on the ground at world gx, gy
         if let Some(v) = std::env::var("OPENMAPPER_MENU").ok().map(|c| c.split(',').filter_map(|x| x.trim().parse::<f64>().ok()).collect::<Vec<_>>()).filter(|v| v.len() == 2 || v.len() == 4) {
             let ground = (v.len() == 4).then(|| glam::DVec3::new(v[2], v[3], 0.0));
-            self.ui.view_menu = Some(crate::ui_menu::ViewMenu { at: egui::pos2(v[0] as f32, v[1] as f32), ground });
+            self.ui.view_menu = Some(crate::ui_menu::ViewMenu { at: egui::pos2(v[0] as f32, v[1] as f32), ground, hit: self.ed.selected });
         }
         // OPENMAPPER_RULER=x0,y0,x1,y1: the ruler laid between those points; OPENMAPPER_GRID=<step>:
         // grid snapping on, the cursor at the camera's target
