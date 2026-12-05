@@ -392,6 +392,10 @@ impl Editor {
                 }
             }
             Tool::Roads => {
+                // a bus bay where it would go
+                if self.bus_pocket && !self.drawing_paths() {
+                    self.bay_extras(&mut x, cam, w);
+                }
                 // the switches the track being drawn lays
                 for p in &self.switch_plans {
                     let o = DVec3::new(p.origin.x, p.origin.y, doc.ground(p.origin.truncate()));

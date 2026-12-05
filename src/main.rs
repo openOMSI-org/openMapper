@@ -67,6 +67,7 @@ mod osm_water;
 mod cjunction;
 mod parallel;
 mod path_rules;
+mod bay;
 mod pocket;
 mod fork;
 mod place;

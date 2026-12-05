@@ -333,9 +333,6 @@ impl RoadTypes {
                             if ui.button(icons::labelled(Icon::Check, tr("Create the road type", "Создать тип дороги"))).clicked() {
                                 match spec.write(&roots.content) {
                                     Ok(rel) => {
-                                        if spec.pocket > 0.0 {
-                                            ed.pocket_type = Some(rel.clone());
-                                        }
                                         ed.road_type = Some(rel.clone());
                                         ed.set_tool(crate::editor::Tool::Roads);
                                         self.picked = Some(rel);

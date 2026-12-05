@@ -4400,76 +4400,98 @@ fn pocket_fixture(tag: &str) -> (Assets, std::path::PathBuf, String, String) {
     (assets, dir, a, b)
 }
 
-#[test]
-fn a_bus_pocket_retypes_a_stretch_and_tapers_its_ends() {
-    let (mut assets, dir, plain, _) = pocket_fixture("lay");
+/// A bay laid with the cursor `x` m east of a road running north at x 150 (mirrored or not):
+/// the editor after it, and the road type's file.
+fn lay_bay(tag: &str, x: f64, mirror: bool) -> (Editor, Assets, std::path::PathBuf, String) {
+    let (mut assets, dir, plain, _) = pocket_fixture(tag);
     let mut doc = flat_map(1);
-    doc.dir = dir.join("content").join("maps").join("Pocket");
-    doc.tiles.get_mut(&(0, 0)).unwrap().tile.splines.push(MapSpline { file: plain.clone(), id: 1, pos: [150.0, 80.0, 0.0], heading: 0.0, length: 100.0, ..Default::default() });
+    doc.dir = dir.join("content").join("maps").join("Bay");
+    doc.tiles.get_mut(&(0, 0)).unwrap().tile.splines.push(MapSpline { file: plain.clone(), id: 1, pos: [150.0, 80.0, 0.0], heading: 0.0, length: 100.0, mirror, tex_offset: 7.0, ..Default::default() });
     let mut ed = Editor::default();
     ed.content_dir = Some(dir.join("content"));
     ed.open(doc);
     ed.set_tool(Tool::Roads);
     ed.bus_pocket = true;
-    ed.pocket_len = 12.0;
-    ed.cursor = Some(DVec3::new(150.0, 125.0, 0.0));
-    ed.pocket_click(&mut assets);
-    for _ in 0..30 { assets.poll(); ed.tick(&mut assets, 0.0, false); std::thread::sleep(std::time::Duration::from_millis(10)); }
-    let doc = ed.doc.as_ref().unwrap();
-    let t = &doc.tiles[&(0, 0)].tile;
-    // (the road was made in the road maker: the bay is that road with a pocket lane, not the type picked)
-    let pocket: Vec<_> = t.splines.iter().filter(|s| !s.deleted && !s.file.eq_ignore_ascii_case(&plain)).collect();
-    assert!(!pocket.is_empty(), "a stretch of the pocket's type");
-    assert!(pocket.iter().all(|s| s.file.to_lowercase().contains("bay")), "{:?}", pocket.iter().map(|s| &s.file).collect::<Vec<_>>());
-    // the full-width bay (the tapers' plates take the rest of the stretch)
-    let len: f64 = pocket.iter().map(|s| s.length).sum();
-    assert!((len - 12.0).abs() < 0.5, "{len}");
-    assert!(t.splines.iter().any(|s| !s.deleted && s.file.eq_ignore_ascii_case(&plain)), "the road stays beside it");
-    let plates = t.objects.iter().filter(|o| o.file.contains("junction_")).count();
-    assert_eq!(plates, 2, "a tapering plate at each end");
-    // undo gives the road back whole
-    ed.undo();
-    let t = &ed.doc.as_ref().unwrap().tiles[&(0, 0)].tile;
-    assert_eq!(t.splines.iter().filter(|s| !s.deleted).count(), 1);
-    assert_eq!(t.objects.iter().filter(|o| o.file.contains("junction_")).count(), 0);
-    let _ = std::fs::remove_dir_all(&dir);
+    ed.pocket_len = 20.0;
+    ed.pocket_width = 3.0;
+    ed.pocket_in_m = 15.0;
+    ed.pocket_alike = true;
+    ed.cursor = Some(DVec3::new(150.0 + x, 130.0, 0.0));
+    ed.plan_road(&mut assets);
+    assert!(ed.bay_problem().is_none(), "{:?}", ed.bay_problem());
+    ed.bay_click(&mut assets, &Library::default());
+    (ed, assets, dir, plain)
 }
 
-/// A bay is the road type's own text widened along the kerb its traffic keeps to (a road
-/// of the installation, with no spec beside it, as well): the lanes stay on the road's
-/// line, and the other side of the road stays where it was.
+/// The road beside the bay keeps its type; only the bay's stretch is the road's own type with
+/// the bay, the footway is laid round it from where the road's ends to where it starts again,
+/// the bus lane forks off the outer lane and joins it again, and one undo takes it all away.
 #[test]
-fn a_bus_pocket_widens_the_roads_own_type_on_its_kerb_side() {
-    let (mut assets, dir, plain, _) = pocket_fixture("lanes");
-    let content = dir.join("content");
-    // (the road is as a road of the installation: no spec beside it)
-    let _ = std::fs::remove_file(content.join("Splines").join("openMapper").join("Plain.road.json"));
-    let mut doc = flat_map(1);
-    doc.dir = content.join("maps").join("Pocket");
-    doc.tiles.get_mut(&(0, 0)).unwrap().tile.splines.push(MapSpline { file: plain.clone(), id: 1, pos: [150.0, 80.0, 0.0], heading: 0.0, length: 100.0, ..Default::default() });
-    let mut ed = Editor::default();
-    ed.content_dir = Some(content.clone());
-    ed.open(doc);
-    ed.set_tool(Tool::Roads);
-    ed.bus_pocket = true;
-    ed.pocket_len = 12.0;
-    ed.cursor = Some(DVec3::new(150.0, 125.0, 0.0));
-    ed.pocket_click(&mut assets);
-    for _ in 0..30 { assets.poll(); ed.tick(&mut assets, 0.0, false); std::thread::sleep(std::time::Duration::from_millis(10)); }
+fn a_bus_bay_keeps_the_road_and_lays_the_footway_round_it() {
+    for (x, key) in [(5.0, "_bay_r_"), (-5.0, "_bay_l_")] {
+        let (mut ed, _assets, dir, plain) = lay_bay(&format!("lay{key}"), x, false);
+        let side = x.signum();
+        let t = &ed.doc.as_ref().unwrap().tiles[&(0, 0)].tile;
+        let live: Vec<&MapSpline> = t.splines.iter().filter(|s| !s.deleted).collect();
+        let files: Vec<&String> = live.iter().map(|s| &s.file).collect();
+        // the road: its own type before and after (the stop centred on the cursor, 50 m in all)
+        let mut road: Vec<&&MapSpline> = live.iter().filter(|s| s.file.eq_ignore_ascii_case(&plain)).collect();
+        road.sort_by(|a, b| a.pos[1].total_cmp(&b.pos[1]));
+        assert_eq!(road.len(), 2, "{files:?}");
+        assert!((road[0].length - 25.0).abs() < 1e-6 && (road[1].pos[1] - 155.0).abs() < 1e-6, "{:?}", road.iter().map(|s| (s.pos, s.length)).collect::<Vec<_>>());
+        let stretch: Vec<&&MapSpline> = live.iter().filter(|s| s.file.contains(key)).collect();
+        assert_eq!(stretch.len(), 1, "{files:?}");
+        assert!((stretch[0].length - 50.0).abs() < 1e-6 && (stretch[0].pos[0] - 150.0).abs() < 1e-9, "on the road's own line");
+        assert_eq!((road[0].next_id, stretch[0].prev_id, stretch[0].next_id, road[1].prev_id), (stretch[0].id, road[0].id, road[1].id, stretch[0].id), "one chain");
+        assert!((stretch[0].tex_offset - 32.0).abs() < 1e-6, "its texture runs on");
+        // the footway: one chain from the road's kerb at the bay's start out and back to it
+        let walk: Vec<&&MapSpline> = live.iter().filter(|s| s.file.contains("_walk_")).collect();
+        assert!(walk.len() >= 5, "{files:?}");
+        let first = walk.iter().find(|s| s.prev_id == 0).unwrap();
+        assert!((first.pos[0] - (150.0 + 3.5 * side)).abs() < 1e-6 && (first.pos[1] - 105.0).abs() < 1e-6, "{:?}", first.pos);
+        assert!((first.tex_offset - 32.0).abs() < 1e-6, "the paving runs on from the road's");
+        let (mut cur, mut n, mut far) = (**first, 1, 0.0f64);
+        while cur.next_id != 0 {
+            cur = **walk.iter().find(|s| s.id == cur.next_id).unwrap();
+            far = far.max((cur.pos[0] - 150.0) * side);
+            n += 1;
+        }
+        assert_eq!(n, walk.len(), "all of it linked");
+        assert!((far - 6.5).abs() < 1e-6, "out by the depth: {far}");
+        let end = omsi_geometry::SplineCurve::from_map(cur, DVec2::ZERO).end_point();
+        assert!((end.x - (150.0 + 3.5 * side)).abs() < 1e-6 && (end.y - 155.0).abs() < 1e-6, "back on the kerb: {end}");
+        // the bus lane: off the outer lane (1.75 m out) and back on it
+        let lanes: Vec<&&MapSpline> = live.iter().filter(|s| s.file.contains("bay_lane")).collect();
+        assert!(!lanes.is_empty(), "{files:?}");
+        let l0 = lanes.iter().find(|s| s.prev_id == 0).unwrap();
+        let along = side > 0.0;
+        let (sx, sy) = if along { (150.0 + 1.75, 105.0) } else { (150.0 - 1.75, 155.0) };
+        assert!((l0.pos[0] - sx).abs() < 1e-6 && (l0.pos[1] - sy).abs() < 1e-6, "the lane starts where the traffic leaves the road's: {:?}", l0.pos);
+        // one step back: the road whole again, nothing else
+        ed.undo();
+        let t = &ed.doc.as_ref().unwrap().tiles[&(0, 0)].tile;
+        let live: Vec<&MapSpline> = t.splines.iter().filter(|s| !s.deleted).collect();
+        assert_eq!(live.len(), 1);
+        assert!((live[0].length - 100.0).abs() < 1e-9 && live[0].file == plain);
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+}
+
+/// A road drawn mirrored has its sides the other way round in its type: the bay is still cut
+/// in on the side the cursor is on, outwards.
+#[test]
+fn a_bus_bay_on_a_mirrored_road_goes_out_on_the_cursors_side() {
+    let (ed, mut assets, dir, _) = lay_bay("mirror", 5.0, true);
     let t = &ed.doc.as_ref().unwrap().tiles[&(0, 0)].tile;
-    let bay: Vec<_> = t.splines.iter().filter(|s| !s.deleted && s.file.to_lowercase().contains("_bay_right")).collect();
-    assert_eq!(bay.len(), 1, "{:?}", t.splines.iter().map(|s| &s.file).collect::<Vec<_>>());
-    assert!((bay[0].pos[0] - 150.0).abs() < 0.01, "lanes stay on the road's line: {:?}", bay[0].pos);
-    assert_eq!(t.objects.iter().filter(|o| o.file.contains("junction_")).count(), 2);
-    // the road's own text, widened on its right only
-    let own = omsi_cfg::vfs::read_text(&omsi_cfg::resolve_path(&content, &plain)).unwrap();
-    let made = omsi_cfg::vfs::read_text(&omsi_cfg::resolve_path(&content, &bay[0].file)).unwrap();
-    let m = assets.spline_wait(&bay[0].file, 5000).unwrap();
-    let o = assets.spline_wait(&plain, 5000).unwrap();
-    let (me, oe) = (crate::pocket::extent(&m).unwrap(), crate::pocket::extent(&o).unwrap());
-    assert!((me.0 - oe.0).abs() < 1e-3, "the left side stays: {me:?} {oe:?}");
-    assert!((me.1 - oe.1 - 3.0).abs() < 1e-3, "the right side is 3 m wider: {me:?} {oe:?}");
-    assert!(made.len() > own.len());
+    let live: Vec<&MapSpline> = t.splines.iter().filter(|s| !s.deleted).collect();
+    // (east of a road running north is its right, its type's left when mirrored)
+    assert!(live.iter().any(|s| s.file.contains("_bay_l_")), "{:?}", live.iter().map(|s| &s.file).collect::<Vec<_>>());
+    let walk: Vec<&&MapSpline> = live.iter().filter(|s| s.file.contains("_walk_")).collect();
+    assert!(walk.iter().all(|s| s.mirror && s.pos[0] >= 153.5 - 1e-6), "east of the kerb");
+    // the footway's type reaches out from its line to its left, drawn mirrored: east
+    let m = assets.spline_wait(&walk[0].file, 5000).unwrap();
+    let (lo, hi) = crate::pocket::extent(&m).unwrap();
+    assert!(lo < -2.0 && hi.abs() < 1e-3, "{lo} {hi}");
     let _ = std::fs::remove_dir_all(&dir);
 }
 
