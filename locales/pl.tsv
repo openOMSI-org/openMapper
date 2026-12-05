@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	splajn przewodu nie jest parą przewodów
 masts	słupy
 span wires	liny poprzeczne
 nothing holds it	nic go nie podtrzymuje
+The selection	Zaznaczenie
+What can be done to what is selected	Co można zrobić z zaznaczeniem
+Beside the map	Obok mapy
+Nothing here	Nic tu nie ma
+How high above the point the camera's eye is	Jak wysoko nad punktem jest oko kamery
+Words of its name or folder; empty: the same kind as this one	Słowa z nazwy lub folderu; puste: ten sam rodzaj co ten
+More: type more of its name	Więcej: wpisz więcej z nazwy
+Copy the file's path	Kopiuj ścieżkę pliku
+Its path in the content folder, as the map's files name it	Jego ścieżka w folderze zawartości, tak jak nazywają ją pliki mapy
+Hide	Ukryj
+Lock	Zablokuj
+Show what is hidden	Pokaż ukryte
+Unlock all	Odblokuj wszystko
+Same type on this tile	Takie same na tym kafelku
+Same type on the map	Takie same na całej mapie
+Along the nearest road	Wzdłuż najbliższej drogi
+Reset rotation	Zeruj obrót
+Reset scale	Zeruj skalę
+Put on the nearest road	Połóż na najbliższej drodze
+Level the ground under it	Wyrównaj teren pod nim
+Open its folder	Otwórz jego folder
+The whole road	Cała droga
+Join with the piece before	Połącz z poprzednim odcinkiem
+Straighten	Wyprostuj
+Make a junction here	Utwórz tu skrzyżowanie
+Bus bay here	Zatoka autobusowa tutaj
+Copy its profile	Kopiuj jego profil
+Same east	Ten sam wschód
+Same north	Ta sama północ
+Save as preset…	Zapisz jako preset…
+Measure from here	Zmierz stąd
+Turn round this point	Obracaj wokół tego punktu
+East, north, height	Wschód, północ, wysokość
+Tile and place on it	Kafelek i miejsce na nim
+Add a tile here	Dodaj tu kafelek
+Tile properties	Właściwości kafelka
+Export as OBJ…	Eksportuj jako OBJ…
+Remove the tile	Usuń kafelek
+Double-click	Podwójne kliknięcie
+The selection to the clipboard	Zaznaczenie do schowka
+The selection to the clipboard, taken off the map	Zaznaczenie do schowka, usunięte z mapy
+What was copied, put where the click was	To, co skopiowano, trafia tam, gdzie kliknięto
+A copy of the selection beside it	Kopia zaznaczenia obok niego
+The selection taken off the map (Undo brings it back)	Zaznaczenie usunięte z mapy (Cofnij je przywróci)
+Everything on the map	Wszystko na mapie
+The view moves to the selection	Widok przechodzi do zaznaczenia
+Keep these together: a click on one selects all of them	Trzymaj razem: kliknięcie jednego zaznacza wszystkie
+They are single things again	Znów są pojedynczymi elementami
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Wyłączone z widoku i z klikania, dopóki nie zostaną pokazane lub mapa nie zostanie zamknięta; pliki mapy się nie zmieniają
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Kliknięcia i ramki w widoku go pomijają, więc nie da się go przesunąć przez pomyłkę; do odblokowania lub zamknięcia mapy
+Everything hidden from this menu is drawn again and selected	Wszystko ukryte z tego menu jest znów rysowane i zaznaczone
+Everything locked from this menu can be clicked again and is selected	Wszystko zablokowane z tego menu można znów klikać i jest zaznaczone
+Every one of this type on the tile it stands on	Wszystkie takie na kafelku, na którym stoi
+This object takes this one's place, where it stands, turned so	Ten obiekt zajmuje jego miejsce, tam gdzie stoi, tak samo obrócony
+The selected roads become this type	Zaznaczone drogi stają się tym typem
+Facing north and standing upright, as it was made	Skierowany na północ i stojący prosto, tak jak go wykonano
+Back to the object it was a scaled copy of	Z powrotem do obiektu, którego był przeskalowaną kopią
+It becomes part of the nearest road's objects and follows the road from then on	Staje się częścią obiektów najbliższej drogi i odtąd podąża za drogą
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Ścieżki obiektu skrzyżowania lub węzła, jego blokady i program sygnalizacji świetlnej, edytowane na mapie
+Its file shown in the file manager	Jego plik pokazany w menedżerze plików
+Two pieces where the click was, still joined	Dwa odcinki tam, gdzie kliknięto, nadal połączone
+One piece again with the one before it, where the two make one curve	Znów jeden odcinek z poprzednim, jeśli razem tworzą jedną krzywą
+A straight line between its two ends; a road joined to it keeps its own shape	Prosta między jego dwoma końcami; dołączona do niego droga zachowuje swój kształt
+A flat polygon object inside the selected splines (a square, a car park)	Płaski wielokątny obiekt wewnątrz zaznaczonych splajnów (plac, parking)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Gdzie drogi się spotykają lub krzyżują w promieniu 25 m od kliknięcia, powstaje skrzyżowanie, tak jak robi to Auto-skrzyżowanie
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Zatoka autobusowa po tej stronie drogi, w którą kliknięto, z ustawieniami zatoki narzędzia Drogi
+Edit this spline's .sli: its cross-section, textures and paths	Edytuj .sli tego splajnu: przekrój, tekstury i ścieżki
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Zapamiętaj jego typ drogi: Typ drogi zaproponuje go dla innych dróg, a narzędzie Drogi będzie nim rysować
+Each moved east or west to the east of the one in the properties (a column)	Każdy przesunięty na wschód lub zachód do wschodniej współrzędnej tego z właściwości (kolumna)
+Each moved north or south to the north of the one in the properties (a row)	Każdy przesunięty na północ lub południe do północnej współrzędnej tego z właściwości (rząd)
+The selection kept to be placed again, here and in other maps	Zaznaczenie zachowane do ponownego umieszczania, tu i w innych mapach
+The selection written as a 3D model (OBJ, glTF, FBX and more)	Zaznaczenie zapisane jako model 3D (OBJ, glTF, FBX i inne)
+This object put where the click was	Ten obiekt ustawiony tam, gdzie kliknięto
+The ground round the click made level at its height there, blending back 6 m further out	Teren wokół kliknięcia wyrównany do jego wysokości w tym miejscu, z płynnym przejściem na kolejnych 6 m
+The ruler starts here: the next click ends it	Linijka zaczyna się tu: następne kliknięcie ją kończy
+The camera turns round this point from now on, the eye staying where it is	Kamera odtąd obraca się wokół tego punktu, a oko zostaje na miejscu
+The camera looks at this point from this height above it	Kamera patrzy na ten punkt z tej wysokości nad nim
+The coordinates of the point clicked, to the clipboard	Współrzędne klikniętego punktu do schowka
+Click the corners of a flat polygon object on the map	Kliknij narożniki płaskiego wielokątnego obiektu na mapie
+An empty tile where the click was, next to the map	Pusty kafelek tam, gdzie kliknięto, obok mapy
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Narzędzie Kafelki z wybranym tym kafelkiem: jego woda, lampy i zdjęcia po prawej
+The tile's ground, roads and objects written as an OBJ model	Teren, drogi i obiekty kafelka zapisane jako model OBJ
+The tile and everything on it taken off the map (Undo brings it back)	Kafelek i wszystko na nim usunięte z mapy (Cofnij je przywróci)
+Select more things like this one	Zaznacz więcej takich jak ten
+Another object in its place: search the catalogue	Inny obiekt na jego miejsce: szukaj w katalogu
+Align	Wyrównaj
+Turn, lean and line up	Obróć, przechyl i ustaw w linii
+It hangs on another object	Wisi na innym obiekcie
+Not under a tree or a hanging object	Nie pod drzewem ani wiszącym obiektem
+What it is: its type, file, place and size	Czym jest: typ, plik, miejsce i rozmiar
+Right-click on the road itself to cut it there	Kliknij prawym przyciskiem na samej drodze, by ją tam przeciąć
+Nothing runs on into its start	Nic nie wpada w jego początek
+Another road type for the selected roads: search the catalogue	Inny typ dla zaznaczonych dróg: szukaj w katalogu
+Straighten it, even its slope, lay it on the ground	Wyprostuj go, wyrównaj nachylenie, połóż na terenie
+It is straight already	Jest już prosty
+Height and grade	Wysokość i nachylenie
+Heights, gradients, cant and headings at its two ends	Wysokości, nachylenia, przechyłka i kierunki na jego dwóch końcach
+Rows of lamps, posts or trees along the road	Rzędy lamp, słupów lub drzew wzdłuż drogi
+The models are not loaded yet	Modele nie są jeszcze wczytane
+Right-click on the road where the bay is to be	Kliknij prawym przyciskiem na drodze tam, gdzie ma być zatoka
+Needs two or more roads in one chain	Potrzeba dwóch lub więcej dróg w jednym łańcuchu
+What can be done to the selected roads	Co można zrobić z zaznaczonymi drogami
+Only objects can be hidden	Ukryć można tylko obiekty
+Level the ground here	Wyrównaj tu teren
+The ground round the click made level, this far out	Teren wokół kliknięcia wyrównany, tak daleko
+The tile the click was on	Kafelek, na którym kliknięto
+Right-click on the ground to paste there	Kliknij prawym przyciskiem na terenie, by wkleić tam
+Select two or more things to group them	Zaznacz dwie lub więcej rzeczy, by je zgrupować
+It stands upright already	Stoi już prosto
+It is not turned	Nie jest obrócony
+It is not scaled	Nie jest przeskalowany
+Needs three or more objects	Potrzeba trzech lub więcej obiektów
+Needs two or more things	Potrzeba dwóch lub więcej rzeczy
+Needs two or more objects	Potrzeba dwóch lub więcej obiektów
+Place here	Postaw tutaj
+The object chosen in the catalogue or one used lately, put where the click was	Obiekt wybrany w katalogu lub ostatnio używany, ustawiony tam, gdzie kliknięto
+Look at this point from above, or turn round it	Patrz na ten punkt z góry lub obracaj się wokół niego
+Copy coordinates	Kopiuj współrzędne
+Where the click was, to the clipboard	Miejsce kliknięcia do schowka
+Hidden:	Ukryto:
+Locked:	Zablokowano:
+Shown again:	Znów widoczne:
+Unlocked:	Odblokowano:
+No roads meet or cross here	Tu nie spotykają się ani nie krzyżują żadne drogi
+Profile copied: Road type offers it for other roads	Profil skopiowany: Typ drogi zaproponuje go dla innych dróg
+Coordinates copied	Współrzędne skopiowane
+Tile added:	Kafelek dodany:
+Its ends are too close together	Jego końce są zbyt blisko siebie
+There is a tile here already	Jest tu już kafelek
+Only a free object can go onto a road	Na drogę można postawić tylko wolny obiekt

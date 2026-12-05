@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	a vezeték-spline nem vezetékpár
 masts	oszlopok
 span wires	keresztfeszítések
 nothing holds it	semmi sem tartja
+The selection	A kijelölt
+What can be done to what is selected	Mit lehet tenni a kijelölttel
+Beside the map	A térkép mellett
+Nothing here	Itt nincs semmi
+How high above the point the camera's eye is	Milyen magasan van a kamera szeme a pont felett
+Words of its name or folder; empty: the same kind as this one	Szavak a nevéből vagy mappájából; üres: ugyanilyen fajta, mint ez
+More: type more of its name	Több: írj be többet a nevéből
+Copy the file's path	Fájl útvonalának másolása
+Its path in the content folder, as the map's files name it	Az útvonala a tartalommappában, ahogy a térkép fájljai nevezik
+Hide	Elrejtés
+Lock	Zárolás
+Show what is hidden	Rejtett megjelenítése
+Unlock all	Összes feloldása
+Same type on this tile	Ugyanilyenek ezen a csempén
+Same type on the map	Ugyanilyenek az egész térképen
+Along the nearest road	A legközelebbi út mentén
+Reset rotation	Forgatás nullázása
+Reset scale	Méret nullázása
+Put on the nearest road	Ráhelyezés a legközelebbi útra
+Level the ground under it	Talaj kiegyenlítése alatta
+Open its folder	Mappájának megnyitása
+The whole road	Az egész út
+Join with the piece before	Csatlakoztatás az előző darabhoz
+Straighten	Kiegyenesítés
+Make a junction here	Csomópont készítése itt
+Bus bay here	Autóbuszöböl itt
+Copy its profile	Profiljának másolása
+Same east	Azonos kelet
+Same north	Azonos észak
+Save as preset…	Mentés előbeállításként…
+Measure from here	Mérés innen
+Turn round this point	Forgatás e pont körül
+East, north, height	Kelet, észak, magasság
+Tile and place on it	Csempe és hely rajta
+Add a tile here	Csempe hozzáadása itt
+Tile properties	Csempe tulajdonságai
+Export as OBJ…	Exportálás OBJ-ként…
+Remove the tile	Csempe eltávolítása
+Double-click	Dupla kattintás
+The selection to the clipboard	A kijelölt a vágólapra
+The selection to the clipboard, taken off the map	A kijelölt a vágólapra, levéve a térképről
+What was copied, put where the click was	A másolt dolog oda kerül, ahová kattintottál
+A copy of the selection beside it	A kijelölt másolata mellette
+The selection taken off the map (Undo brings it back)	A kijelölt levéve a térképről (a Visszavonás visszahozza)
+Everything on the map	Minden a térképen
+The view moves to the selection	A nézet a kijelöltre ugrik
+Keep these together: a click on one selects all of them	Együtt tartás: az egyikre kattintva mind kijelölődik
+They are single things again	Újra különálló dolgok
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Kimarad a nézetből és a kattintásból, amíg újra meg nem jelenítik vagy a térképet be nem zárják; a térkép fájljai nem változnak
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	A nézetben a kattintások és a keretek átmennek rajta, így véletlenül sem mozdítható el; a feloldásig vagy a térkép bezárásáig
+Everything hidden from this menu is drawn again and selected	Minden, amit ebből a menüből elrejtettek, újra látszik és ki van jelölve
+Everything locked from this menu can be clicked again and is selected	Minden, amit ebből a menüből zároltak, újra kattintható és ki van jelölve
+Every one of this type on the tile it stands on	Minden ilyen azon a csempén, amelyiken áll
+This object takes this one's place, where it stands, turned so	Ez az objektum az ő helyére kerül, ahol áll, ugyanúgy elforgatva
+The selected roads become this type	A kijelölt utak ilyen típusúak lesznek
+Facing north and standing upright, as it was made	Északra néz és egyenesen áll, ahogy készült
+Back to the object it was a scaled copy of	Vissza ahhoz az objektumhoz, amelynek méretezett másolata volt
+It becomes part of the nearest road's objects and follows the road from then on	A legközelebbi út objektumainak része lesz, és ezután követi az utat
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Egy kereszteződés- vagy csomópont-objektum útvonalai, blokkolása és jelzőlámpa-programja, a térképen szerkesztve
+Its file shown in the file manager	A fájlja megjelenik a fájlkezelőben
+Two pieces where the click was, still joined	Két darab ott, ahová kattintottál, még mindig összekötve
+One piece again with the one before it, where the two make one curve	Újra egy darab az előzővel, ha együtt egy görbét alkotnak
+A straight line between its two ends; a road joined to it keeps its own shape	Egyenes a két vége között; a hozzá csatlakozó út megtartja a saját alakját
+A flat polygon object inside the selected splines (a square, a car park)	Lapos sokszög alakú objektum a kijelölt spline-ok belsejében (tér, parkoló)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Ahol a kattintástól számított 25 m-en belül utak találkoznak vagy keresztezik egymást, csomópont készül, ahogy az Auto-csomópont készíti
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Autóbuszöböl az út azon oldalán, ahová kattintottál, az Utak eszköz öbölbeállításaival
+Edit this spline's .sli: its cross-section, textures and paths	Ennek a spline-nak a .sli fájlját szerkeszti: keresztmetszet, textúrák és útvonalak
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Megjegyzi az úttípusát: az Úttípus felkínálja más utakhoz, és az Utak eszköz ezzel rajzol
+Each moved east or west to the east of the one in the properties (a column)	Mindegyik keletre vagy nyugatra mozog a tulajdonságoknál látható keleti koordinátájára (oszlop)
+Each moved north or south to the north of the one in the properties (a row)	Mindegyik északra vagy délre mozog a tulajdonságoknál látható északi koordinátájára (sor)
+The selection kept to be placed again, here and in other maps	A kijelölt eltárolva az újbóli elhelyezéshez, itt és más térképeken
+The selection written as a 3D model (OBJ, glTF, FBX and more)	A kijelölt 3D modellként kiírva (OBJ, glTF, FBX és más)
+This object put where the click was	Ez az objektum oda kerül, ahová kattintottál
+The ground round the click made level at its height there, blending back 6 m further out	A kattintás körüli talaj az ottani magasságára egyenlítődik ki, további 6 m-en át simán visszaolvadva
+The ruler starts here: the next click ends it	A vonalzó itt kezdődik: a következő kattintás befejezi
+The camera turns round this point from now on, the eye staying where it is	A kamera ezután e pont körül forog, a szeme a helyén marad
+The camera looks at this point from this height above it	A kamera erre a pontra néz a felette lévő ilyen magasságból
+The coordinates of the point clicked, to the clipboard	A kattintott pont koordinátái a vágólapra
+Click the corners of a flat polygon object on the map	Kattints egy lapos sokszög alakú objektum sarkaira a térképen
+An empty tile where the click was, next to the map	Üres csempe ott, ahová kattintottál, a térkép mellett
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	A Csempék eszköz ezzel a csempével: vize, lámpái és képei jobbra
+The tile's ground, roads and objects written as an OBJ model	A csempe talaja, útjai és objektumai OBJ modellként kiírva
+The tile and everything on it taken off the map (Undo brings it back)	A csempe és minden rajta levő levéve a térképről (a Visszavonás visszahozza)
+Select more things like this one	Több ilyen kijelölése
+Another object in its place: search the catalogue	Másik objektum a helyére: keresés a katalógusban
+Align	Igazítás
+Turn, lean and line up	Forgatás, dőlés és sorba rendezés
+It hangs on another object	Egy másik objektumon lóg
+Not under a tree or a hanging object	Nem fa vagy lógó objektum alatt
+What it is: its type, file, place and size	Mi ez: típusa, fájlja, helye és mérete
+Right-click on the road itself to cut it there	Kattints jobb gombbal magára az útra, hogy ott elvágd
+Nothing runs on into its start	Semmi sem fut be az elejére
+Another road type for the selected roads: search the catalogue	Másik típus a kijelölt utakhoz: keresés a katalógusban
+Straighten it, even its slope, lay it on the ground	Kiegyenesítés, lejtésének kiegyenlítése, talajra fektetése
+It is straight already	Már egyenes
+Height and grade	Magasság és lejtés
+Heights, gradients, cant and headings at its two ends	Magasságok, lejtések, áthajlás és irányok a két végén
+Rows of lamps, posts or trees along the road	Lámpák, oszlopok vagy fák sorai az út mentén
+The models are not loaded yet	A modellek még nincsenek betöltve
+Right-click on the road where the bay is to be	Kattints jobb gombbal az úton, ahová az öböl kerül
+Needs two or more roads in one chain	Két vagy több út kell egy láncban
+What can be done to the selected roads	Mit lehet tenni a kijelölt utakkal
+Only objects can be hidden	Csak objektumot lehet elrejteni
+Level the ground here	Talaj kiegyenlítése itt
+The ground round the click made level, this far out	A kattintás körüli talaj kiegyenlítve, ilyen messzire
+The tile the click was on	A csempe, amelyre kattintottál
+Right-click on the ground to paste there	Kattints jobb gombbal a talajra, hogy oda illeszd be
+Select two or more things to group them	Jelölj ki két vagy több dolgot a csoportosításhoz
+It stands upright already	Már egyenesen áll
+It is not turned	Nincs elforgatva
+It is not scaled	Nincs átméretezve
+Needs three or more objects	Három vagy több objektum kell
+Needs two or more things	Két vagy több dolog kell
+Needs two or more objects	Két vagy több objektum kell
+Place here	Elhelyezés itt
+The object chosen in the catalogue or one used lately, put where the click was	A katalógusban kiválasztott vagy mostanában használt objektum oda kerül, ahová kattintottál
+Look at this point from above, or turn round it	Nézd ezt a pontot felülről, vagy forogj körülötte
+Copy coordinates	Koordináták másolása
+Where the click was, to the clipboard	A kattintás helye a vágólapra
+Hidden:	Elrejtve:
+Locked:	Zárolva:
+Shown again:	Újra látható:
+Unlocked:	Feloldva:
+No roads meet or cross here	Itt nem találkoznak és nem keresztezik egymást utak
+Profile copied: Road type offers it for other roads	Profil másolva: az Úttípus felkínálja más utakhoz
+Coordinates copied	Koordináták másolva
+Tile added:	Csempe hozzáadva:
+Its ends are too close together	A végei túl közel vannak egymáshoz
+There is a tile here already	Itt már van csempe
+Only a free object can go onto a road	Útra csak szabad objektum helyezhető

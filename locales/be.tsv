@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	сплайн провада: не пара �
 masts	мачты
 span wires	папярочыны
 nothing holds it	нічым не трымаецца
+The selection	Вылучанае
+What can be done to what is selected	Што можна зрабіць з вылучаным
+Beside the map	Побач з картай
+Nothing here	Тут нічога няма
+How high above the point the camera's eye is	Як высока над пунктам знаходзіцца вока камеры
+Words of its name or folder; empty: the same kind as this one	Словы з назвы або тэчкі; пуста: таго ж віду, што і гэты
+More: type more of its name	Яшчэ: увядзіце больш ад назвы
+Copy the file's path	Капіяваць шлях да файла
+Its path in the content folder, as the map's files name it	Яго шлях у тэчцы змесціва, як яго называюць файлы карты
+Hide	Схаваць
+Lock	Заблакаваць
+Show what is hidden	Паказаць схаванае
+Unlock all	Разблакаваць усё
+Same type on this tile	Такія ж на гэтым тайле
+Same type on the map	Такія ж на ўсёй карце
+Along the nearest road	Уздоўж бліжэйшай дарогі
+Reset rotation	Скінуць паварот
+Reset scale	Скінуць маштаб
+Put on the nearest road	Паставіць на бліжэйшую дарогу
+Level the ground under it	Выраўнаваць зямлю пад ім
+Open its folder	Адкрыць яго тэчку
+The whole road	Усю дарогу
+Join with the piece before	Злучыць з папярэднім кавалкам
+Straighten	Выпрастаць
+Make a junction here	Зрабіць скрыжаванне тут
+Bus bay here	Аўтобусная кішэня тут
+Copy its profile	Капіяваць яго профіль
+Same east	Аднолькавы ўсход
+Same north	Аднолькавая поўнач
+Save as preset…	Захаваць як прэсет…
+Measure from here	Вымераць адсюль
+Turn round this point	Круціць вакол гэтага пункта
+East, north, height	Усход, поўнач, вышыня
+Tile and place on it	Тайл і месца на ім
+Add a tile here	Дадаць тайл тут
+Tile properties	Уласцівасці тайла
+Export as OBJ…	Экспарт у OBJ…
+Remove the tile	Выдаліць тайл
+Double-click	Падвойная пстрычка
+The selection to the clipboard	Вылучанае ў буфер абмену
+The selection to the clipboard, taken off the map	Вылучанае ў буфер абмену, з карты прыбіраецца
+What was copied, put where the click was	Скапіяванае ставіцца туды, дзе была пстрычка
+A copy of the selection beside it	Копія вылучанага побач з ім
+The selection taken off the map (Undo brings it back)	Вылучанае прыбіраецца з карты (адмена верне)
+Everything on the map	Усё на карце
+The view moves to the selection	Выгляд пераходзіць да вылучанага
+Keep these together: a click on one selects all of them	Трымаць разам: пстрычка па адным вылучае ўсе
+They are single things again	Зноў асобныя рэчы
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Не відаць і не вылучаецца пстрычкай, пакуль не будзе паказана зноў або карта не закрыецца; файлы карты не мяняюцца
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Пстрычкі і рамкі ў выглядзе яго мінаюць, таму яго не зрушыць выпадкова; пакуль не разблакавана або карта не закрыта
+Everything hidden from this menu is drawn again and selected	Усё схаванае з гэтага меню зноў відаць і вылучана
+Everything locked from this menu can be clicked again and is selected	Усё заблакаванае з гэтага меню зноў вылучаецца пстрычкай і вылучана
+Every one of this type on the tile it stands on	Усе такія на тайле, дзе ён стаіць
+This object takes this one's place, where it stands, turned so	Гэты аб'ект становіцца на яго месца, гэтак жа павернуты
+The selected roads become this type	Вылучаныя дарогі становяцца гэтым тыпам
+Facing north and standing upright, as it was made	Глядзіць на поўнач і стаіць роўна, як быў зроблены
+Back to the object it was a scaled copy of	Назад да аб'екта, маштабаванай копіяй якога быў
+It becomes part of the nearest road's objects and follows the road from then on	Становіцца аб'ектам бліжэйшай дарогі і далей ідзе за ёй
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Шляхі аб'екта скрыжавання, блакіроўкі і праграма святлафора правяцца на карце
+Its file shown in the file manager	Яго файл паказваецца ў файлавым менеджары
+Two pieces where the click was, still joined	Два кавалкі там, дзе была пстрычка, усё яшчэ злучаныя
+One piece again with the one before it, where the two make one curve	Зноў адзін кавалак з папярэднім, калі разам яны ўтвараюць адну крывую
+A straight line between its two ends; a road joined to it keeps its own shape	Прамая паміж яго канцамі; далучаная дарога захоўвае сваю форму
+A flat polygon object inside the selected splines (a square, a car park)	Плоскі шматкутны аб'ект усярэдзіне вылучаных сплайнаў (плошча, парковка)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Дзе дарогі сустракаюцца або перасякаюцца ў межах 25 м ад пстрычкі, робіцца скрыжаванне, як гэта робіць аўта-скрыжаванне
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Аўтобусная кішэня з таго боку дарогі, дзе была пстрычка, з наладамі кішэні інструмента «Дарогі»
+Edit this spline's .sli: its cross-section, textures and paths	Правіць .sli гэтага сплайна: папярочны разрэз, тэкстуры і шляхі
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Запомніць тып дарогі: «Тып дарогі» прапануе яго для іншых дарог, а інструмент «Дарогі» малюе ім
+Each moved east or west to the east of the one in the properties (a column)	Кожны зрушаны на ўсход або захад да ўсходняй каардынаты таго, што ва ўласцівасцях (слупок)
+Each moved north or south to the north of the one in the properties (a row)	Кожны зрушаны на поўнач або поўдзень да паўночнай каардынаты таго, што ва ўласцівасцях (шэраг)
+The selection kept to be placed again, here and in other maps	Вылучанае захоўваецца, каб ставіць зноў, тут і ў іншых картах
+The selection written as a 3D model (OBJ, glTF, FBX and more)	Вылучанае запісваецца як 3D-мадэль (OBJ, glTF, FBX і інш.)
+This object put where the click was	Гэты аб'ект ставіцца туды, дзе была пстрычка
+The ground round the click made level at its height there, blending back 6 m further out	Зямля вакол пстрычкі выраўноўваецца на яе вышыні там, з пераходам яшчэ 6 м
+The ruler starts here: the next click ends it	Лінейка пачынаецца тут: наступная пстрычка яе завяршае
+The camera turns round this point from now on, the eye staying where it is	Камера далей круціцца вакол гэтага пункта, вока застаецца на месцы
+The camera looks at this point from this height above it	Камера глядзіць на гэты пункт з гэтай вышыні над ім
+The coordinates of the point clicked, to the clipboard	Каардынаты пункта пстрычкі ў буфер абмену
+Click the corners of a flat polygon object on the map	Пстрыкайце вуглы плоскага шматкутнага аб'екта на карце
+An empty tile where the click was, next to the map	Пусты тайл там, дзе была пстрычка, побач з картай
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Інструмент «Тайлы» з гэтым тайлам: яго вада, ліхтары і здымкі справа
+The tile's ground, roads and objects written as an OBJ model	Зямля, дарогі і аб'екты тайла запісваюцца як мадэль OBJ
+The tile and everything on it taken off the map (Undo brings it back)	Тайл і ўсё на ім прыбіраецца з карты (адмена верне)
+Select more things like this one	Вылучыць яшчэ такія ж
+Another object in its place: search the catalogue	Іншы аб'ект на яго месца: пошук у каталогу
+Align	Выраўнаваць
+Turn, lean and line up	Павярнуць, нахіліць і выстраіць
+It hangs on another object	Ён вісіць на іншым аб'екце
+Not under a tree or a hanging object	Не пад дрэвам і не пад падвешаным аб'ектам
+What it is: its type, file, place and size	Што гэта: тып, файл, месца і памер
+Right-click on the road itself to cut it there	Пстрыкніце правай кнопкай па самой дарозе, каб разрэзаць яе там
+Nothing runs on into its start	У яго пачатак нічога не ўваходзіць
+Another road type for the selected roads: search the catalogue	Іншы тып для вылучаных дарог: пошук у каталогу
+Straighten it, even its slope, lay it on the ground	Выпрастаць, выраўнаваць ухіл, пакласці на зямлю
+It is straight already	Ён ужо прамы
+Height and grade	Вышыня і ўхіл
+Heights, gradients, cant and headings at its two ends	Вышыні, ухілы, віраж і напрамкі на двух канцах
+Rows of lamps, posts or trees along the road	Шэрагі ліхтароў, слупоў або дрэў уздоўж дарогі
+The models are not loaded yet	Мадэлі яшчэ не загружаны
+Right-click on the road where the bay is to be	Пстрыкніце правай кнопкай па дарозе там, дзе патрэбна кішэня
+Needs two or more roads in one chain	Патрэбны дзве дарогі або больш у адным ланцужку
+What can be done to the selected roads	Што можна зрабіць з вылучанымі дарогамі
+Only objects can be hidden	Схаваць можна толькі аб'екты
+Level the ground here	Выраўнаваць зямлю тут
+The ground round the click made level, this far out	Зямля вакол пстрычкі выраўноўваецца на такой адлегласці
+The tile the click was on	Тайл, на якім была пстрычка
+Right-click on the ground to paste there	Пстрыкніце правай кнопкай па зямлі, каб уставіць туды
+Select two or more things to group them	Вылучыце дзве рэчы або больш, каб згрупаваць
+It stands upright already	Ён ужо стаіць роўна
+It is not turned	Ён не павернуты
+It is not scaled	Ён не маштабаваны
+Needs three or more objects	Патрэбны тры аб'екты або больш
+Needs two or more things	Патрэбны дзве рэчы або больш
+Needs two or more objects	Патрэбны два аб'екты або больш
+Place here	Паставіць тут
+The object chosen in the catalogue or one used lately, put where the click was	Аб'ект з каталога або нядаўна ўжыты ставіцца туды, дзе была пстрычка
+Look at this point from above, or turn round it	Глядзець на гэты пункт зверху або круціцца вакол яго
+Copy coordinates	Капіяваць каардынаты
+Where the click was, to the clipboard	Месца пстрычкі ў буфер абмену
+Hidden:	Схавана:
+Locked:	Заблакавана:
+Shown again:	Зноў відаць:
+Unlocked:	Разблакавана:
+No roads meet or cross here	Тут дарогі не сустракаюцца і не перасякаюцца
+Profile copied: Road type offers it for other roads	Профіль скапіяваны: «Тып дарогі» прапануе яго для іншых дарог
+Coordinates copied	Каардынаты скапіяваны
+Tile added:	Тайл дададзены:
+Its ends are too close together	Яго канцы занадта блізка
+There is a tile here already	Тут ужо ёсць тайл
+Only a free object can go onto a road	На дарогу можна паставіць толькі вольны аб'ект

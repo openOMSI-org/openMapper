@@ -551,7 +551,11 @@ impl Editor {
             log::warn!("pick {total:.0} ms: objects {t_obj:.0} (near {n_obj}), rows/attached {:.0}, copies {:.0}, splines {:.0} (swept {n_swept}), ground {gdist:.0} m", t_att1 - t_obj, t_att - t_att1, total - t_att);
         }
         stack.clear();
-        for (_, s) in all {
+        // (what the right-click menu hid or locked is passed by: the next one behind it counts)
+        let skip = |s: Sel| self.view_marks.skips(s);
+        best = best.filter(|b| !skip(b.1)).or_else(|| all.iter().copied().find(|(_, s)| !skip(*s) && matches!(s, Sel::Object(..) | Sel::Attached(..))));
+        sbest = sbest.filter(|b| !skip(b.3)).or_else(|| all.iter().find(|(_, s)| !skip(*s) && matches!(s, Sel::Spline(..))).map(|(t, s)| (*t, 0.0, 0.0, *s)));
+        for (_, s) in all.into_iter().filter(|(_, s)| !skip(*s)) {
             if !stack.contains(&s) {
                 stack.push(s);
             }

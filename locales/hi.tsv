@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	तार स्प्लाइन तार
 masts	खंभे
 span wires	आड़े तार
 nothing holds it	कुछ नहीं थामे
+The selection	चयन
+What can be done to what is selected	चुने हुए पर क्या किया जा सकता है
+Beside the map	मैप के बगल में
+Nothing here	यहाँ कुछ नहीं
+How high above the point the camera's eye is	कैमरे की आँख बिंदु से कितनी ऊँचाई पर है
+Words of its name or folder; empty: the same kind as this one	इसके नाम या फ़ोल्डर के शब्द; खाली: इसी तरह के
+More: type more of its name	और: इसके नाम के और अक्षर लिखें
+Copy the file's path	फ़ाइल का पाथ कॉपी करें
+Its path in the content folder, as the map's files name it	कंटेंट फ़ोल्डर में इसका पाथ, जैसा मैप की फ़ाइलें इसे नाम देती हैं
+Hide	छिपाएँ
+Lock	लॉक करें
+Show what is hidden	छिपा हुआ दिखाएँ
+Unlock all	सब अनलॉक करें
+Same type on this tile	इस टाइल पर वही प्रकार
+Same type on the map	मैप पर वही प्रकार
+Along the nearest road	सबसे पास की सड़क के साथ
+Reset rotation	घुमाव रीसेट करें
+Reset scale	स्केल रीसेट करें
+Put on the nearest road	सबसे पास की सड़क पर रखें
+Level the ground under it	इसके नीचे की ज़मीन समतल करें
+Open its folder	इसका फ़ोल्डर खोलें
+The whole road	पूरी सड़क
+Join with the piece before	पिछले टुकड़े से जोड़ें
+Straighten	सीधा करें
+Make a junction here	यहाँ जंक्शन बनाएँ
+Bus bay here	यहाँ बस बे
+Copy its profile	इसकी प्रोफ़ाइल कॉपी करें
+Same east	वही पूर्व
+Same north	वही उत्तर
+Save as preset…	प्रीसेट के रूप में सहेजें…
+Measure from here	यहाँ से नापें
+Turn round this point	इस बिंदु के चारों ओर घूमें
+East, north, height	पूर्व, उत्तर, ऊँचाई
+Tile and place on it	टाइल और उस पर जगह
+Add a tile here	यहाँ टाइल जोड़ें
+Tile properties	टाइल के गुण
+Export as OBJ…	OBJ के रूप में एक्सपोर्ट करें…
+Remove the tile	टाइल हटाएँ
+Double-click	डबल-क्लिक
+The selection to the clipboard	चयन क्लिपबोर्ड पर
+The selection to the clipboard, taken off the map	चयन क्लिपबोर्ड पर, मैप से हटाकर
+What was copied, put where the click was	जो कॉपी किया था, क्लिक की जगह पर रखा जाएगा
+A copy of the selection beside it	चयन की एक कॉपी उसके बगल में
+The selection taken off the map (Undo brings it back)	चयन मैप से हटाया गया (पूर्ववत करें से वापस आता है)
+Everything on the map	मैप पर सब कुछ
+The view moves to the selection	व्यू चयन पर चला जाता है
+Keep these together: a click on one selects all of them	इन्हें साथ रखें: एक पर क्लिक करने से सब चुने जाते हैं
+They are single things again	ये फिर अलग-अलग चीज़ें हो जाती हैं
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	व्यू और क्लिक से बाहर रहता है, जब तक फिर दिखाया न जाए या मैप बंद न हो; मैप की फ़ाइलें नहीं बदलतीं
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	व्यू में क्लिक और बॉक्स इसे छोड़ देते हैं, इसलिए यह गलती से हिल नहीं सकता; अनलॉक होने या मैप बंद होने तक
+Everything hidden from this menu is drawn again and selected	इस मेनू से छिपाई गई हर चीज़ फिर दिखती है और चुन ली जाती है
+Everything locked from this menu can be clicked again and is selected	इस मेनू से लॉक की गई हर चीज़ फिर क्लिक की जा सकती है और चुन ली जाती है
+Every one of this type on the tile it stands on	इस प्रकार की हर चीज़, उसी टाइल पर जिस पर यह खड़ी है
+This object takes this one's place, where it stands, turned so	यह ऑब्जेक्ट इसकी जगह लेता है, जहाँ यह खड़ा है, उसी घुमाव में
+The selected roads become this type	चुनी हुई सड़कें इस प्रकार की हो जाती हैं
+Facing north and standing upright, as it was made	उत्तर की ओर और सीधा खड़ा, जैसा बनाया गया था
+Back to the object it was a scaled copy of	उस ऑब्जेक्ट पर वापस जिसकी यह स्केल की हुई कॉपी थी
+It becomes part of the nearest road's objects and follows the road from then on	यह सबसे पास की सड़क के ऑब्जेक्ट का हिस्सा बन जाता है और आगे सड़क के साथ चलता है
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	क्रॉसिंग या जंक्शन ऑब्जेक्ट के पाथ, उसकी रुकावट और ट्रैफ़िक लाइट प्रोग्राम, मैप पर बदले जाते हैं
+Its file shown in the file manager	इसकी फ़ाइल फ़ाइल मैनेजर में दिखाई जाती है
+Two pieces where the click was, still joined	क्लिक की जगह पर दो टुकड़े, फिर भी जुड़े हुए
+One piece again with the one before it, where the two make one curve	पिछले टुकड़े के साथ फिर एक टुकड़ा, जहाँ दोनों मिलकर एक वक्र बनाते हैं
+A straight line between its two ends; a road joined to it keeps its own shape	इसके दोनों सिरों के बीच सीधी रेखा; इससे जुड़ी सड़क अपना आकार रखती है
+A flat polygon object inside the selected splines (a square, a car park)	चुनी हुई स्प्लाइन के अंदर एक सपाट पॉलीगॉन ऑब्जेक्ट (चौक, पार्किंग)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	जहाँ क्लिक के 25 m के भीतर सड़कें मिलती या कटती हैं, वहाँ जंक्शन बनता है, जैसे ऑटो-जंक्शन बनाता है
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	जिस सड़क के किनारे क्लिक हुआ वहाँ बस बे, सड़क टूल की बे सेटिंग के साथ
+Edit this spline's .sli: its cross-section, textures and paths	इस स्प्लाइन की .sli बदलें: उसका क्रॉस-सेक्शन, टेक्सचर और पाथ
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	इसका सड़क प्रकार याद रखें: फिर सड़क प्रकार इसे दूसरी सड़कों के लिए देता है, और सड़क टूल इसी से बनाता है
+Each moved east or west to the east of the one in the properties (a column)	हर एक पूर्व या पश्चिम में खिसकता है, गुणों वाले के पूर्व निर्देशांक पर (एक कॉलम)
+Each moved north or south to the north of the one in the properties (a row)	हर एक उत्तर या दक्षिण में खिसकता है, गुणों वाले के उत्तर निर्देशांक पर (एक पंक्ति)
+The selection kept to be placed again, here and in other maps	चयन फिर रखने के लिए सहेजा जाता है, यहाँ और दूसरे मैप में
+The selection written as a 3D model (OBJ, glTF, FBX and more)	चयन 3D मॉडल के रूप में लिखा जाता है (OBJ, glTF, FBX और अन्य)
+This object put where the click was	यह ऑब्जेक्ट क्लिक की जगह पर रखा जाता है
+The ground round the click made level at its height there, blending back 6 m further out	क्लिक के आसपास की ज़मीन वहाँ की ऊँचाई पर समतल की जाती है, और 6 m आगे तक धीरे-धीरे पहले जैसी हो जाती है
+The ruler starts here: the next click ends it	रूलर यहाँ से शुरू होता है: अगला क्लिक उसे खत्म करता है
+The camera turns round this point from now on, the eye staying where it is	कैमरा अब से इस बिंदु के चारों ओर घूमता है, आँख अपनी जगह रहती है
+The camera looks at this point from this height above it	कैमरा इस बिंदु को उसके ऊपर इस ऊँचाई से देखता है
+The coordinates of the point clicked, to the clipboard	क्लिक किए बिंदु के निर्देशांक, क्लिपबोर्ड पर
+Click the corners of a flat polygon object on the map	मैप पर सपाट पॉलीगॉन ऑब्जेक्ट के कोनों पर क्लिक करें
+An empty tile where the click was, next to the map	क्लिक की जगह पर खाली टाइल, मैप के बगल में
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	इस टाइल के चुने जाने के साथ टाइल टूल: इसका पानी, लैंप और इमेजरी दाईं ओर
+The tile's ground, roads and objects written as an OBJ model	टाइल की ज़मीन, सड़कें और ऑब्जेक्ट OBJ मॉडल के रूप में लिखे जाते हैं
+The tile and everything on it taken off the map (Undo brings it back)	टाइल और उस पर सब कुछ मैप से हटाया जाता है (पूर्ववत करें से वापस आता है)
+Select more things like this one	इस जैसी और चीज़ें चुनें
+Another object in its place: search the catalogue	इसकी जगह दूसरा ऑब्जेक्ट: कैटलॉग में खोजें
+Align	संरेखित करें
+Turn, lean and line up	घुमाएँ, झुकाएँ और कतार में लाएँ
+It hangs on another object	यह दूसरे ऑब्जेक्ट पर टँगा है
+Not under a tree or a hanging object	पेड़ या टँगे ऑब्जेक्ट के नीचे नहीं
+What it is: its type, file, place and size	यह क्या है: इसका प्रकार, फ़ाइल, जगह और आकार
+Right-click on the road itself to cut it there	वहाँ काटने के लिए सड़क पर ही राइट-क्लिक करें
+Nothing runs on into its start	इसकी शुरुआत से कुछ जुड़ा नहीं है
+Another road type for the selected roads: search the catalogue	चुनी हुई सड़कों के लिए दूसरा सड़क प्रकार: कैटलॉग में खोजें
+Straighten it, even its slope, lay it on the ground	इसे सीधा करें, ढलान बराबर करें, ज़मीन पर बिछाएँ
+It is straight already	यह पहले से सीधा है
+Height and grade	ऊँचाई और ढलान
+Heights, gradients, cant and headings at its two ends	इसके दोनों सिरों पर ऊँचाई, ग्रेडिएंट, कैंट और दिशाएँ
+Rows of lamps, posts or trees along the road	सड़क के साथ लैंप, खंभों या पेड़ों की कतारें
+The models are not loaded yet	मॉडल अभी लोड नहीं हुए
+Right-click on the road where the bay is to be	जहाँ बे बनानी है, सड़क पर राइट-क्लिक करें
+Needs two or more roads in one chain	एक कड़ी में दो या अधिक सड़कें चाहिए
+What can be done to the selected roads	चुनी हुई सड़कों पर क्या किया जा सकता है
+Only objects can be hidden	केवल ऑब्जेक्ट छिपाए जा सकते हैं
+Level the ground here	यहाँ ज़मीन समतल करें
+The ground round the click made level, this far out	क्लिक के आसपास की ज़मीन समतल, इतनी दूर तक
+The tile the click was on	जिस टाइल पर क्लिक हुआ
+Right-click on the ground to paste there	वहाँ चिपकाने के लिए ज़मीन पर राइट-क्लिक करें
+Select two or more things to group them	ग्रुप करने के लिए दो या अधिक चीज़ें चुनें
+It stands upright already	यह पहले से सीधा खड़ा है
+It is not turned	यह घुमाया नहीं गया है
+It is not scaled	यह स्केल नहीं किया गया है
+Needs three or more objects	तीन या अधिक ऑब्जेक्ट चाहिए
+Needs two or more things	दो या अधिक चीज़ें चाहिए
+Needs two or more objects	दो या अधिक ऑब्जेक्ट चाहिए
+Place here	यहाँ रखें
+The object chosen in the catalogue or one used lately, put where the click was	कैटलॉग में चुना गया या हाल में इस्तेमाल हुआ ऑब्जेक्ट, क्लिक की जगह पर रखा जाता है
+Look at this point from above, or turn round it	इस बिंदु को ऊपर से देखें, या इसके चारों ओर घूमें
+Copy coordinates	निर्देशांक कॉपी करें
+Where the click was, to the clipboard	क्लिक की जगह, क्लिपबोर्ड पर
+Hidden:	छिपाए गए:
+Locked:	लॉक किए गए:
+Shown again:	फिर दिखाए गए:
+Unlocked:	अनलॉक किए गए:
+No roads meet or cross here	यहाँ कोई सड़क मिलती या कटती नहीं
+Profile copied: Road type offers it for other roads	प्रोफ़ाइल कॉपी हुई: सड़क प्रकार इसे दूसरी सड़कों के लिए देता है
+Coordinates copied	निर्देशांक कॉपी हुए
+Tile added:	टाइल जोड़ी गई:
+Its ends are too close together	इसके सिरे बहुत पास-पास हैं
+There is a tile here already	यहाँ पहले से टाइल है
+Only a free object can go onto a road	केवल मुक्त ऑब्जेक्ट ही सड़क पर जा सकता है

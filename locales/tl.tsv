@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	ang wire spline ay hindi pares ng wire
 masts	mga poste
 span wires	mga span wire
 nothing holds it	walang humahawak dito
+The selection	Ang napili
+What can be done to what is selected	Ang magagawa sa napili
+Beside the map	Sa tabi ng mapa
+Nothing here	Walang narito
+How high above the point the camera's eye is	Gaano kataas ang mata ng kamera mula sa punto
+Words of its name or folder; empty: the same kind as this one	Mga salita ng pangalan o folder nito; walang laman: kapareho ng isang ito
+More: type more of its name	Higit pa: mag-type pa ng pangalan nito
+Copy the file's path	Kopyahin ang path ng file
+Its path in the content folder, as the map's files name it	Ang path nito sa content folder, ayon sa pangalan ng mga file ng mapa
+Hide	Itago
+Lock	I-lock
+Show what is hidden	Ipakita ang mga nakatago
+Unlock all	I-unlock lahat
+Same type on this tile	Parehong uri sa tile na ito
+Same type on the map	Parehong uri sa mapa
+Along the nearest road	Kasama ng pinakamalapit na kalsada
+Reset rotation	I-reset ang pag-ikot
+Reset scale	I-reset ang scale
+Put on the nearest road	Ilagay sa pinakamalapit na kalsada
+Level the ground under it	Patagin ang lupa sa ilalim nito
+Open its folder	Buksan ang folder nito
+The whole road	Ang buong kalsada
+Join with the piece before	Ikabit sa naunang piraso
+Straighten	Ituwid
+Make a junction here	Gumawa ng junction dito
+Bus bay here	Bus bay dito
+Copy its profile	Kopyahin ang profile nito
+Same east	Parehong silangan
+Same north	Parehong hilaga
+Save as preset…	I-save bilang preset…
+Measure from here	Sukatin mula rito
+Turn round this point	Umikot sa puntong ito
+East, north, height	Silangan, hilaga, taas
+Tile and place on it	Tile at lugar dito
+Add a tile here	Magdagdag ng tile dito
+Tile properties	Properties ng tile
+Export as OBJ…	I-export bilang OBJ…
+Remove the tile	Alisin ang tile
+Double-click	Double-click
+The selection to the clipboard	Ang napili, sa clipboard
+The selection to the clipboard, taken off the map	Ang napili, sa clipboard, inalis sa mapa
+What was copied, put where the click was	Ang nakopya, ilalagay kung nasaan ang click
+A copy of the selection beside it	Kopya ng napili sa tabi nito
+The selection taken off the map (Undo brings it back)	Ang napili, inalis sa mapa (maibabalik ng Undo)
+Everything on the map	Lahat sa mapa
+The view moves to the selection	Lilipat ang view sa napili
+Keep these together: a click on one selects all of them	Panatilihing magkakasama ang mga ito: ang pag-click sa isa ay pipili sa lahat
+They are single things again	Magkakahiwalay na ulit ang mga ito
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Hindi isinasama sa view at sa mga click hanggang maipakitang muli o magsara ang mapa; hindi nababago ang mga file ng mapa
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Nilalampasan ito ng mga click at box sa view, kaya hindi ito basta magagalaw; hanggang ma-unlock o magsara ang mapa
+Everything hidden from this menu is drawn again and selected	Lahat ng itinago mula sa menu na ito ay iguguhit muli at mapipili
+Everything locked from this menu can be clicked again and is selected	Lahat ng na-lock mula sa menu na ito ay maki-click muli at mapipili
+Every one of this type on the tile it stands on	Bawat isa sa ganitong uri sa tile na kinatatayuan nito
+This object takes this one's place, where it stands, turned so	Ang object na ito ang pumapalit sa lugar nito, kung saan ito nakatayo, nakaikot nang ganoon
+The selected roads become this type	Magiging ganitong uri ang mga napiling kalsada
+Facing north and standing upright, as it was made	Nakaharap sa hilaga at tuwid na nakatayo, gaya ng pagkagawa rito
+Back to the object it was a scaled copy of	Balik sa object na pinagmulan nitong naka-scale na kopya
+It becomes part of the nearest road's objects and follows the road from then on	Magiging bahagi ito ng mga object ng pinakamalapit na kalsada at susunod na sa kalsada
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Ang mga path ng crossing o junction object, ang blocking at traffic light program nito, ine-edit sa mapa
+Its file shown in the file manager	Ipapakita ang file nito sa file manager
+Two pieces where the click was, still joined	Dalawang piraso kung nasaan ang click, magkakabit pa rin
+One piece again with the one before it, where the two make one curve	Isang piraso ulit kasama ang nauna, kung saan nagiging isang kurba ang dalawa
+A straight line between its two ends; a road joined to it keeps its own shape	Tuwid na linya sa pagitan ng dalawang dulo nito; ang kalsadang nakakabit dito ay nananatili ang sariling hugis
+A flat polygon object inside the selected splines (a square, a car park)	Isang patag na polygon object sa loob ng mga napiling spline (plaza, paradahan)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Kung saan nagtatagpo o nagkakrus ang mga kalsada sa loob ng 25 m ng click, gagawa ng junction, gaya ng ginagawa ng Auto-Junction
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Bus bay sa gilid ng kalsadang na-click, gamit ang mga setting ng bay ng Roads tool
+Edit this spline's .sli: its cross-section, textures and paths	I-edit ang .sli ng spline na ito: ang cross-section, mga texture at path nito
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Tandaan ang uri ng kalsada nito: iaalok ito ng Road type sa ibang kalsada, at gagamitin ito ng Roads tool sa pagguhit
+Each moved east or west to the east of the one in the properties (a column)	Bawat isa ay ililipat sa silangan o kanluran patungo sa silangan ng nasa properties (isang column)
+Each moved north or south to the north of the one in the properties (a row)	Bawat isa ay ililipat sa hilaga o timog patungo sa hilaga ng nasa properties (isang row)
+The selection kept to be placed again, here and in other maps	Itatabi ang napili para mailagay muli, dito at sa ibang mapa
+The selection written as a 3D model (OBJ, glTF, FBX and more)	Isusulat ang napili bilang 3D model (OBJ, glTF, FBX at iba pa)
+This object put where the click was	Ilalagay ang object na ito kung nasaan ang click
+The ground round the click made level at its height there, blending back 6 m further out	Papatagin ang lupa sa paligid ng click sa taas nito roon, at unti-unting babalik sa dati hanggang 6 m palabas
+The ruler starts here: the next click ends it	Dito magsisimula ang ruler: ang susunod na click ang magtatapos nito
+The camera turns round this point from now on, the eye staying where it is	Mula ngayon, iikot ang kamera sa puntong ito, nananatili ang mata sa kinalalagyan nito
+The camera looks at this point from this height above it	Tinitingnan ng kamera ang puntong ito mula sa taas na ito
+The coordinates of the point clicked, to the clipboard	Ang coordinates ng na-click na punto, sa clipboard
+Click the corners of a flat polygon object on the map	I-click ang mga sulok ng patag na polygon object sa mapa
+An empty tile where the click was, next to the map	Walang laman na tile kung nasaan ang click, katabi ng mapa
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Ang Tiles tool na napili ang tile na ito: ang tubig, ilaw at imagery nito sa kanan
+The tile's ground, roads and objects written as an OBJ model	Isusulat bilang OBJ model ang lupa, kalsada at object ng tile
+The tile and everything on it taken off the map (Undo brings it back)	Aalisin sa mapa ang tile at lahat ng nasa ibabaw nito (maibabalik ng Undo)
+Select more things like this one	Pumili ng mas marami pang katulad nito
+Another object in its place: search the catalogue	Ibang object sa lugar nito: maghanap sa catalogue
+Align	I-align
+Turn, lean and line up	Ikot, sandal at ihanay
+It hangs on another object	Nakasabit ito sa ibang object
+Not under a tree or a hanging object	Hindi sa ilalim ng puno o nakasabit na object
+What it is: its type, file, place and size	Ano ito: ang uri, file, lugar at laki nito
+Right-click on the road itself to cut it there	Mag-right-click sa mismong kalsada para putulin doon
+Nothing runs on into its start	Walang tumutuloy sa simula nito
+Another road type for the selected roads: search the catalogue	Ibang uri ng kalsada para sa mga napiling kalsada: maghanap sa catalogue
+Straighten it, even its slope, lay it on the ground	Ituwid, pantayin ang slope, ilapat sa lupa
+It is straight already	Tuwid na ito
+Height and grade	Taas at grade
+Heights, gradients, cant and headings at its two ends	Mga taas, gradient, cant at heading sa dalawang dulo nito
+Rows of lamps, posts or trees along the road	Mga hanay ng ilaw, poste o puno sa tabi ng kalsada
+The models are not loaded yet	Hindi pa na-load ang mga model
+Right-click on the road where the bay is to be	Mag-right-click sa kalsada kung saan ilalagay ang bay
+Needs two or more roads in one chain	Kailangan ng dalawa o higit pang kalsada sa isang kadena
+What can be done to the selected roads	Ang magagawa sa mga napiling kalsada
+Only objects can be hidden	Mga object lang ang maitatago
+Level the ground here	Patagin ang lupa rito
+The ground round the click made level, this far out	Pinatag ang lupa sa paligid ng click, hanggang sa layong ito
+The tile the click was on	Ang tile na kinalalagyan ng click
+Right-click on the ground to paste there	Mag-right-click sa lupa para mag-paste doon
+Select two or more things to group them	Pumili ng dalawa o higit pa para i-group
+It stands upright already	Nakatayo na itong tuwid
+It is not turned	Hindi ito nakaikot
+It is not scaled	Hindi ito naka-scale
+Needs three or more objects	Kailangan ng tatlo o higit pang object
+Needs two or more things	Kailangan ng dalawa o higit pang bagay
+Needs two or more objects	Kailangan ng dalawa o higit pang object
+Place here	Ilagay dito
+The object chosen in the catalogue or one used lately, put where the click was	Ang object na napili sa catalogue o ginamit kamakailan, ilalagay kung nasaan ang click
+Look at this point from above, or turn round it	Tingnan ang puntong ito mula sa itaas, o umikot dito
+Copy coordinates	Kopyahin ang coordinates
+Where the click was, to the clipboard	Kung nasaan ang click, sa clipboard
+Hidden:	Itinago:
+Locked:	Na-lock:
+Shown again:	Ipinakitang muli:
+Unlocked:	Na-unlock:
+No roads meet or cross here	Walang kalsadang nagtatagpo o nagkakrus dito
+Profile copied: Road type offers it for other roads	Nakopya ang profile: iaalok ito ng Road type sa ibang kalsada
+Coordinates copied	Nakopya ang coordinates
+Tile added:	Naidagdag ang tile:
+Its ends are too close together	Masyadong magkalapit ang mga dulo nito
+There is a tile here already	May tile na rito
+Only a free object can go onto a road	Libreng object lang ang puwedeng ilagay sa kalsada

@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	spline drátu není dvojice drátů
 masts	stožáry
 span wires	příčná lana
 nothing holds it	nic ho nedrží
+The selection	Výběr
+What can be done to what is selected	Co lze s výběrem udělat
+Beside the map	Vedle mapy
+Nothing here	Nic tu není
+How high above the point the camera's eye is	Jak vysoko nad bodem je oko kamery
+Words of its name or folder; empty: the same kind as this one	Slova z názvu nebo složky; prázdné: stejný druh jako tento
+More: type more of its name	Více: napište více z názvu
+Copy the file's path	Kopírovat cestu k souboru
+Its path in the content folder, as the map's files name it	Jeho cesta ve složce obsahu, tak jak ji jmenují soubory mapy
+Hide	Skrýt
+Lock	Zamknout
+Show what is hidden	Zobrazit skryté
+Unlock all	Odemknout vše
+Same type on this tile	Stejné na této dlaždici
+Same type on the map	Stejné na celé mapě
+Along the nearest road	Podél nejbližší silnice
+Reset rotation	Vynulovat otočení
+Reset scale	Vynulovat měřítko
+Put on the nearest road	Položit na nejbližší silnici
+Level the ground under it	Vyrovnat terén pod ním
+Open its folder	Otevřít jeho složku
+The whole road	Celá silnice
+Join with the piece before	Spojit s předchozím úsekem
+Straighten	Narovnat
+Make a junction here	Vytvořit zde křižovatku
+Bus bay here	Autobusový záliv zde
+Copy its profile	Kopírovat jeho profil
+Same east	Stejný východ
+Same north	Stejný sever
+Save as preset…	Uložit jako předvolbu…
+Measure from here	Měřit odtud
+Turn round this point	Otáčet kolem tohoto bodu
+East, north, height	Východ, sever, výška
+Tile and place on it	Dlaždice a místo na ní
+Add a tile here	Přidat zde dlaždici
+Tile properties	Vlastnosti dlaždice
+Export as OBJ…	Exportovat jako OBJ…
+Remove the tile	Odstranit dlaždici
+Double-click	Dvojklik
+The selection to the clipboard	Výběr do schránky
+The selection to the clipboard, taken off the map	Výběr do schránky, odebraný z mapy
+What was copied, put where the click was	Zkopírované se vloží tam, kam se kliklo
+A copy of the selection beside it	Kopie výběru vedle něj
+The selection taken off the map (Undo brings it back)	Výběr odebraný z mapy (Zpět ho vrátí)
+Everything on the map	Vše na mapě
+The view moves to the selection	Pohled se přesune k výběru
+Keep these together: a click on one selects all of them	Držet pohromadě: klik na jeden vybere všechny
+They are single things again	Zase jednotlivé věci
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Vynecháno z pohledu i z klikání, dokud se znovu nezobrazí nebo nezavře mapa; soubory mapy se nemění
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Kliky a rámečky v pohledu ho míjejí, takže ho nelze posunout omylem; do odemknutí nebo zavření mapy
+Everything hidden from this menu is drawn again and selected	Vše skryté z této nabídky se znovu vykreslí a vybere
+Everything locked from this menu can be clicked again and is selected	Vše zamknuté z této nabídky lze znovu klikat a je vybráno
+Every one of this type on the tile it stands on	Všechny tohoto typu na dlaždici, na které stojí
+This object takes this one's place, where it stands, turned so	Tento objekt zaujme jeho místo, kde stojí, stejně otočený
+The selected roads become this type	Vybrané silnice se stanou tímto typem
+Facing north and standing upright, as it was made	Směřuje na sever a stojí rovně, tak jak byl vytvořen
+Back to the object it was a scaled copy of	Zpět k objektu, jehož zvětšenou či zmenšenou kopií byl
+It becomes part of the nearest road's objects and follows the road from then on	Stane se součástí objektů nejbližší silnice a dál ji sleduje
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Cesty objektu křižovatky, jeho blokování a program semaforu, upravované na mapě
+Its file shown in the file manager	Jeho soubor zobrazený ve správci souborů
+Two pieces where the click was, still joined	Dva úseky tam, kde se kliklo, stále spojené
+One piece again with the one before it, where the two make one curve	Zase jeden úsek s předchozím, kde spolu tvoří jednu křivku
+A straight line between its two ends; a road joined to it keeps its own shape	Přímka mezi jeho dvěma konci; připojená silnice si ponechá svůj tvar
+A flat polygon object inside the selected splines (a square, a car park)	Plochý polygonový objekt uvnitř vybraných splinů (náměstí, parkoviště)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Kde se silnice setkávají nebo kříží do 25 m od kliknutí, vznikne křižovatka, jak je vytváří Auto-křižovatky
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Autobusový záliv na straně silnice, na kterou se kliklo, s nastavením zálivu nástroje Silnice
+Edit this spline's .sli: its cross-section, textures and paths	Upravit .sli tohoto splinu: průřez, textury a cesty
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Zapamatovat si jeho typ silnice: Typ silnice ho nabídne pro jiné silnice a nástroj Silnice jím kreslí
+Each moved east or west to the east of the one in the properties (a column)	Každý posunutý na východ nebo západ na východní souřadnici toho ve vlastnostech (sloupec)
+Each moved north or south to the north of the one in the properties (a row)	Každý posunutý na sever nebo jih na severní souřadnici toho ve vlastnostech (řada)
+The selection kept to be placed again, here and in other maps	Výběr uložený k opětovnému umístění, zde i v jiných mapách
+The selection written as a 3D model (OBJ, glTF, FBX and more)	Výběr zapsaný jako 3D model (OBJ, glTF, FBX a další)
+This object put where the click was	Tento objekt umístěný tam, kam se kliklo
+The ground round the click made level at its height there, blending back 6 m further out	Terén kolem kliknutí vyrovnaný na jeho výšku v tom místě, s plynulým přechodem dalších 6 m
+The ruler starts here: the next click ends it	Pravítko začíná zde: další kliknutí ho ukončí
+The camera turns round this point from now on, the eye staying where it is	Kamera se odteď otáčí kolem tohoto bodu, oko zůstává na místě
+The camera looks at this point from this height above it	Kamera se dívá na tento bod z této výšky nad ním
+The coordinates of the point clicked, to the clipboard	Souřadnice kliknutého bodu do schránky
+Click the corners of a flat polygon object on the map	Klikejte na rohy plochého polygonového objektu na mapě
+An empty tile where the click was, next to the map	Prázdná dlaždice tam, kde se kliklo, vedle mapy
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Nástroj Dlaždice s touto dlaždicí: její voda, lampy a snímky vpravo
+The tile's ground, roads and objects written as an OBJ model	Terén, silnice a objekty dlaždice zapsané jako model OBJ
+The tile and everything on it taken off the map (Undo brings it back)	Dlaždice a vše na ní odebrané z mapy (Zpět ji vrátí)
+Select more things like this one	Vybrat další podobné
+Another object in its place: search the catalogue	Jiný objekt na jeho místo: hledat v katalogu
+Align	Zarovnat
+Turn, lean and line up	Otočit, naklonit a seřadit
+It hangs on another object	Visí na jiném objektu
+Not under a tree or a hanging object	Ne pod stromem ani visícím objektem
+What it is: its type, file, place and size	Co to je: typ, soubor, místo a velikost
+Right-click on the road itself to cut it there	Klikněte pravým tlačítkem na samotnou silnici, abyste ji tam přeřízli
+Nothing runs on into its start	Nic na jeho začátek nenavazuje
+Another road type for the selected roads: search the catalogue	Jiný typ pro vybrané silnice: hledat v katalogu
+Straighten it, even its slope, lay it on the ground	Narovnat ji, vyrovnat sklon, položit na terén
+It is straight already	Je už rovná
+Height and grade	Výška a sklon
+Heights, gradients, cant and headings at its two ends	Výšky, sklony, převýšení a směry na jeho dvou koncích
+Rows of lamps, posts or trees along the road	Řady lamp, sloupů nebo stromů podél silnice
+The models are not loaded yet	Modely ještě nejsou načteny
+Right-click on the road where the bay is to be	Klikněte pravým tlačítkem na silnici tam, kde má záliv být
+Needs two or more roads in one chain	Potřeba dvou nebo více silnic v jednom řetězci
+What can be done to the selected roads	Co lze udělat s vybranými silnicemi
+Only objects can be hidden	Skrýt lze jen objekty
+Level the ground here	Vyrovnat terén zde
+The ground round the click made level, this far out	Terén kolem kliknutí vyrovnaný, takto daleko
+The tile the click was on	Dlaždice, na které se kliklo
+Right-click on the ground to paste there	Klikněte pravým tlačítkem na terén, abyste tam vložili
+Select two or more things to group them	Vyberte dvě nebo více věcí, abyste je seskupili
+It stands upright already	Už stojí rovně
+It is not turned	Není otočený
+It is not scaled	Není změněno měřítko
+Needs three or more objects	Potřeba tří nebo více objektů
+Needs two or more things	Potřeba dvou nebo více věcí
+Needs two or more objects	Potřeba dvou nebo více objektů
+Place here	Umístit zde
+The object chosen in the catalogue or one used lately, put where the click was	Objekt vybraný v katalogu nebo nedávno použitý, umístěný tam, kam se kliklo
+Look at this point from above, or turn round it	Dívat se na tento bod shora, nebo se kolem něj otáčet
+Copy coordinates	Kopírovat souřadnice
+Where the click was, to the clipboard	Místo kliknutí do schránky
+Hidden:	Skryto:
+Locked:	Zamknuto:
+Shown again:	Znovu zobrazeno:
+Unlocked:	Odemknuto:
+No roads meet or cross here	Žádné silnice se tu nesetkávají ani nekříží
+Profile copied: Road type offers it for other roads	Profil zkopírován: Typ silnice ho nabídne pro jiné silnice
+Coordinates copied	Souřadnice zkopírovány
+Tile added:	Dlaždice přidána:
+Its ends are too close together	Jeho konce jsou příliš blízko u sebe
+There is a tile here already	Dlaždice už tu je
+Only a free object can go onto a road	Na silnici lze umístit jen volný objekt

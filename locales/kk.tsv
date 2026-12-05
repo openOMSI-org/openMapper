@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	сым сплайны жұп сым емес
 masts	діңгектер
 span wires	көлденең сымдар
 nothing holds it	ештеңе ұстамайды
+The selection	Таңдалған
+What can be done to what is selected	Таңдалғанмен не істеуге болады
+Beside the map	Картаның жанында
+Nothing here	Мұнда ештеңе жоқ
+How high above the point the camera's eye is	Камера көзі нүктеден қаншалықты биікте
+Words of its name or folder; empty: the same kind as this one	Атауынан немесе қалтасынан сөздер; бос: осыған ұқсас түрі
+More: type more of its name	Тағы: атауынан көбірек енгізіңіз
+Copy the file's path	Файл жолын көшіру
+Its path in the content folder, as the map's files name it	Оның мазмұн қалтасындағы жолы, карта файлдары атайтындай
+Hide	Жасыру
+Lock	Бекіту
+Show what is hidden	Жасырылғанды көрсету
+Unlock all	Барлығының бекітуін алу
+Same type on this tile	Осы тайлдағы дәл сондайлар
+Same type on the map	Бүкіл картадағы дәл сондайлар
+Along the nearest road	Ең жақын жол бойымен
+Reset rotation	Бұруды тастау
+Reset scale	Масштабты тастау
+Put on the nearest road	Ең жақын жолға қою
+Level the ground under it	Астындағы жерді тегістеу
+Open its folder	Оның қалтасын ашу
+The whole road	Бүкіл жол
+Join with the piece before	Алдыңғы бөлікпен қосу
+Straighten	Түзету
+Make a junction here	Осы жерде қиылыс жасау
+Bus bay here	Мұнда автобус қалтасы
+Copy its profile	Оның профилін көшіру
+Same east	Бірдей шығыс
+Same north	Бірдей солтүстік
+Save as preset…	Пресет ретінде сақтау…
+Measure from here	Осы жерден өлшеу
+Turn round this point	Осы нүктені айналдыра бұру
+East, north, height	Шығыс, солтүстік, биіктік
+Tile and place on it	Тайл және оның үстіндегі орын
+Add a tile here	Осы жерге тайл қосу
+Tile properties	Тайл қасиеттері
+Export as OBJ…	OBJ ретінде экспорттау…
+Remove the tile	Тайлды жою
+Double-click	Екі рет басу
+The selection to the clipboard	Таңдалғанды алмасу буферіне
+The selection to the clipboard, taken off the map	Таңдалғанды алмасу буферіне, картадан алынады
+What was copied, put where the click was	Көшірілген нәрсе басылған жерге қойылады
+A copy of the selection beside it	Таңдалғанның көшірмесі оның қасына
+The selection taken off the map (Undo brings it back)	Таңдалған картадан алынады (Болдырмау қайтарады)
+Everything on the map	Картадағы барлығы
+The view moves to the selection	Көрініс таңдалғанға ауысады
+Keep these together: a click on one selects all of them	Бірге ұстау: біреуін басу бәрін таңдайды
+They are single things again	Қайтадан жеке заттар
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Қайта көрсетілгенше немесе карта жабылғанша көріністе де, басуда да жоқ; карта файлдары өзгермейді
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Көріністегі басулар мен жақтаулар оны айналып өтеді, сондықтан оны кездейсоқ жылжыту мүмкін емес; бекітуі алынғанша немесе карта жабылғанша
+Everything hidden from this menu is drawn again and selected	Осы мәзірден жасырылғанның бәрі қайта сызылады және таңдалады
+Everything locked from this menu can be clicked again and is selected	Осы мәзірден бекітілгеннің бәрін қайта басуға болады және таңдалады
+Every one of this type on the tile it stands on	Ол тұрған тайлдағы осы түрдің барлығы
+This object takes this one's place, where it stands, turned so	Бұл нысан оның орнына, ол тұрған жерге, дәл солай бұрылып тұрады
+The selected roads become this type	Таңдалған жолдар осы түрге айналады
+Facing north and standing upright, as it was made	Солтүстікке қарап, түзу тұр, жасалғандай
+Back to the object it was a scaled copy of	Масштабталған көшірмесі болған нысанға қайту
+It becomes part of the nearest road's objects and follows the road from then on	Ең жақын жолдың нысанына айналады және одан әрі жолды ілесіп жүреді
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Қиылыс нысанының жолдары, оның бөгеуі мен бағдаршам бағдарламасы картада өңделеді
+Its file shown in the file manager	Оның файлы файл менеджерінде көрсетіледі
+Two pieces where the click was, still joined	Басылған жерде екі бөлік, әлі де қосылған
+One piece again with the one before it, where the two make one curve	Алдыңғысымен қайтадан бір бөлік, екеуі бір қисық жасайтын жерде
+A straight line between its two ends; a road joined to it keeps its own shape	Оның екі ұшының арасындағы түзу; оған қосылған жол өз пішінін сақтайды
+A flat polygon object inside the selected splines (a square, a car park)	Таңдалған сплайндардың ішінде жазық көпбұрышты нысан (алаң, тұрақ)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Басқан жерден 25 м ішінде жолдар түйісетін немесе қиылысатын жерде Авто-қиылыс жасайтындай қиылыс жасалады
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Жолдың басылған жағында «Жолдар» құралының қалта параметрлері бар автобус қалтасы
+Edit this spline's .sli: its cross-section, textures and paths	Осы сплайнның .sli файлын өңдеу: қимасы, текстуралары және жолдары
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Оның жол түрін есте сақтау: «Жол түрі» оны басқа жолдарға ұсынады, «Жолдар» құралы онымен сызады
+Each moved east or west to the east of the one in the properties (a column)	Әрқайсысы қасиеттердегінің шығыс координатасына шығысқа немесе батысқа жылжытылады (баған)
+Each moved north or south to the north of the one in the properties (a row)	Әрқайсысы қасиеттердегінің солтүстік координатасына солтүстікке немесе оңтүстікке жылжытылады (қатар)
+The selection kept to be placed again, here and in other maps	Таңдалған қайта қою үшін сақталады, осында және басқа карталарда
+The selection written as a 3D model (OBJ, glTF, FBX and more)	Таңдалған 3D модель ретінде жазылады (OBJ, glTF, FBX және т.б.)
+This object put where the click was	Бұл нысан басылған жерге қойылады
+The ground round the click made level at its height there, blending back 6 m further out	Басқан жердің айналасындағы жер сондағы биіктікке тегістеледі, одан әрі 6 м ішінде біртіндеп өтеді
+The ruler starts here: the next click ends it	Сызғыш осы жерден басталады: келесі басу оны аяқтайды
+The camera turns round this point from now on, the eye staying where it is	Камера енді осы нүктені айналып бұрылады, көз орнында қалады
+The camera looks at this point from this height above it	Камера осы нүктеге оның үстіндегі осы биіктіктен қарайды
+The coordinates of the point clicked, to the clipboard	Басылған нүктенің координаталары алмасу буферіне
+Click the corners of a flat polygon object on the map	Картада жазық көпбұрышты нысанның бұрыштарын басыңыз
+An empty tile where the click was, next to the map	Басылған жерде бос тайл, картаның жанында
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Осы тайлы бар «Тайлдар» құралы: оның суы, шамдары және суреттері оң жақта
+The tile's ground, roads and objects written as an OBJ model	Тайлдың жері, жолдары және нысандары OBJ моделі ретінде жазылады
+The tile and everything on it taken off the map (Undo brings it back)	Тайл және оның үстіндегінің бәрі картадан алынады (Болдырмау қайтарады)
+Select more things like this one	Осыған ұқсас тағы таңдау
+Another object in its place: search the catalogue	Оның орнына басқа нысан: каталогтан іздеу
+Align	Туралау
+Turn, lean and line up	Бұру, еңкейту және тізбектеу
+It hangs on another object	Ол басқа нысанға ілулі тұр
+Not under a tree or a hanging object	Ағаштың немесе ілулі нысанның астында емес
+What it is: its type, file, place and size	Бұл не: түрі, файлы, орны және өлшемі
+Right-click on the road itself to cut it there	Жолды сол жерден кесу үшін жолдың өзін тінтуірдің оң жағымен басыңыз
+Nothing runs on into its start	Оның басына ештеңе кірмейді
+Another road type for the selected roads: search the catalogue	Таңдалған жолдарға басқа түр: каталогтан іздеу
+Straighten it, even its slope, lay it on the ground	Түзету, еңісін теңестіру, жерге жатқызу
+It is straight already	Ол әлдеқашан түзу
+Height and grade	Биіктік және еңіс
+Heights, gradients, cant and headings at its two ends	Екі ұшындағы биіктіктер, еңістер, виражды көтеру және бағыттар
+Rows of lamps, posts or trees along the road	Жол бойындағы шамдар, діңгектер немесе ағаштар қатарлары
+The models are not loaded yet	Модельдер әлі жүктелмеген
+Right-click on the road where the bay is to be	Қалта қажет жердегі жолды тінтуірдің оң жағымен басыңыз
+Needs two or more roads in one chain	Бір тізбектегі екі не одан көп жол қажет
+What can be done to the selected roads	Таңдалған жолдармен не істеуге болады
+Only objects can be hidden	Тек нысандарды жасыруға болады
+Level the ground here	Осы жердегі жерді тегістеу
+The ground round the click made level, this far out	Басқан жердің айналасындағы жер осыншалықты қашықтыққа тегістеледі
+The tile the click was on	Басылған тайл
+Right-click on the ground to paste there	Сол жерге қою үшін жерді тінтуірдің оң жағымен басыңыз
+Select two or more things to group them	Топтау үшін екі не одан көп затты таңдаңыз
+It stands upright already	Ол әлдеқашан түзу тұр
+It is not turned	Ол бұрылмаған
+It is not scaled	Ол масштабталмаған
+Needs three or more objects	Үш не одан көп нысан қажет
+Needs two or more things	Екі не одан көп зат қажет
+Needs two or more objects	Екі не одан көп нысан қажет
+Place here	Осы жерге қою
+The object chosen in the catalogue or one used lately, put where the click was	Каталогта таңдалған немесе жуырда қолданылған нысан басылған жерге қойылады
+Look at this point from above, or turn round it	Осы нүктеге жоғарыдан қарау немесе оны айналып бұрылу
+Copy coordinates	Координаталарды көшіру
+Where the click was, to the clipboard	Басылған жер алмасу буферіне
+Hidden:	Жасырылды:
+Locked:	Бекітілді:
+Shown again:	Қайта көрсетілді:
+Unlocked:	Бекітуі алынды:
+No roads meet or cross here	Мұнда жолдар түйіспейді де, қиылыспайды да
+Profile copied: Road type offers it for other roads	Профиль көшірілді: «Жол түрі» оны басқа жолдарға ұсынады
+Coordinates copied	Координаталар көшірілді
+Tile added:	Тайл қосылды:
+Its ends are too close together	Оның ұштары тым жақын
+There is a tile here already	Мұнда тайл бұрыннан бар
+Only a free object can go onto a road	Жолға тек еркін нысанды қоюға болады

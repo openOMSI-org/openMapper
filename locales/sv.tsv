@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	ledningssplinen är inget trådpar
 masts	stolpar
 span wires	tvärlinor
 nothing holds it	ingenting håller den
+The selection	Markeringen
+What can be done to what is selected	Vad som kan göras med det markerade
+Beside the map	Bredvid kartan
+Nothing here	Inget här
+How high above the point the camera's eye is	Hur högt över punkten kamerans öga är
+Words of its name or folder; empty: the same kind as this one	Ord i namnet eller mappen; tomt: samma sort som den här
+More: type more of its name	Mer: skriv mer av namnet
+Copy the file's path	Kopiera filens sökväg
+Its path in the content folder, as the map's files name it	Dess sökväg i innehållsmappen, som kartans filer anger den
+Hide	Dölj
+Lock	Lås
+Show what is hidden	Visa det dolda
+Unlock all	Lås upp alla
+Same type on this tile	Samma typ på den här kartrutan
+Same type on the map	Samma typ på kartan
+Along the nearest road	Längs närmaste väg
+Reset rotation	Återställ rotation
+Reset scale	Återställ skala
+Put on the nearest road	Lägg på närmaste väg
+Level the ground under it	Jämna ut marken under den
+Open its folder	Öppna dess mapp
+The whole road	Hela vägen
+Join with the piece before	Förena med delen före
+Straighten	Räta ut
+Make a junction here	Skapa en korsning här
+Bus bay here	Hållplatsficka här
+Copy its profile	Kopiera dess profil
+Same east	Samma öst
+Same north	Samma nord
+Save as preset…	Spara som förval…
+Measure from here	Mät härifrån
+Turn round this point	Vrid kring den här punkten
+East, north, height	Öst, nord, höjd
+Tile and place on it	Kartruta och plats på den
+Add a tile here	Lägg till en kartruta här
+Tile properties	Kartrutans egenskaper
+Export as OBJ…	Exportera som OBJ…
+Remove the tile	Ta bort kartrutan
+Double-click	Dubbelklick
+The selection to the clipboard	Markeringen till urklipp
+The selection to the clipboard, taken off the map	Markeringen till urklipp, borttagen från kartan
+What was copied, put where the click was	Det som kopierades, placerat där du klickade
+A copy of the selection beside it	En kopia av markeringen bredvid den
+The selection taken off the map (Undo brings it back)	Markeringen borttagen från kartan (Ångra tar tillbaka den)
+Everything on the map	Allt på kartan
+The view moves to the selection	Vyn flyttas till markeringen
+Keep these together: a click on one selects all of them	Håll ihop dessa: ett klick på en markerar alla
+They are single things again	De är enskilda saker igen
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Utelämnade ur vyn och från klick tills de visas igen eller kartan stängs; kartfilerna ändras inte
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Klick och rutor i vyn går förbi det, så det inte kan flyttas av misstag; tills det låses upp eller kartan stängs
+Everything hidden from this menu is drawn again and selected	Allt som dolts från den här menyn ritas igen och markeras
+Everything locked from this menu can be clicked again and is selected	Allt som låsts från den här menyn kan klickas igen och markeras
+Every one of this type on the tile it stands on	Alla av den här typen på kartrutan den står på
+This object takes this one's place, where it stands, turned so	Det här objektet tar den här ersättarens plats, där det står, vridet så
+The selected roads become this type	De markerade vägarna blir den här typen
+Facing north and standing upright, as it was made	Riktat mot norr och upprätt, som det gjordes
+Back to the object it was a scaled copy of	Tillbaka till objektet det var en skalad kopia av
+It becomes part of the nearest road's objects and follows the road from then on	Det blir en del av närmaste vägs objekt och följer vägen därefter
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Banorna i ett korsningsobjekt, dess blockering och trafikljusprogram, redigerade på kartan
+Its file shown in the file manager	Dess fil visad i filhanteraren
+Two pieces where the click was, still joined	Två delar där du klickade, fortfarande förenade
+One piece again with the one before it, where the two make one curve	En del igen med den före, där de två bildar en kurva
+A straight line between its two ends; a road joined to it keeps its own shape	En rak linje mellan dess två ändar; en väg ansluten till den behåller sin egen form
+A flat polygon object inside the selected splines (a square, a car park)	Ett platt polygonobjekt inuti de markerade splinesen (ett torg, en parkering)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Där vägar möts eller korsas inom 25 m från klicket skapas en korsning, som Auto-korsning gör
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	En hållplatsficka på den sida av vägen som klickades, med hållplatsfickans inställningar från Vägverktyget
+Edit this spline's .sli: its cross-section, textures and paths	Redigera den här splinens .sli: tvärsnitt, texturer och banor
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Kom ihåg dess vägtyp: Vägtyp erbjuder den sedan för andra vägar och Vägverktyget ritar med den
+Each moved east or west to the east of the one in the properties (a column)	Var och en flyttas åt öst eller väst till östvärdet för den i egenskaperna (en kolumn)
+Each moved north or south to the north of the one in the properties (a row)	Var och en flyttas åt norr eller söder till nordvärdet för den i egenskaperna (en rad)
+The selection kept to be placed again, here and in other maps	Markeringen sparad för att placeras igen, här och i andra kartor
+The selection written as a 3D model (OBJ, glTF, FBX and more)	Markeringen skriven som 3D-modell (OBJ, glTF, FBX med flera)
+This object put where the click was	Det här objektet placerat där du klickade
+The ground round the click made level at its height there, blending back 6 m further out	Marken kring klicket jämnad ut till höjden där, med mjuk övergång 6 m längre ut
+The ruler starts here: the next click ends it	Linjalen börjar här: nästa klick avslutar den
+The camera turns round this point from now on, the eye staying where it is	Kameran vrids från nu kring den här punkten, ögat stannar där det är
+The camera looks at this point from this height above it	Kameran tittar på den här punkten från den här höjden över den
+The coordinates of the point clicked, to the clipboard	Koordinaterna för den klickade punkten, till urklipp
+Click the corners of a flat polygon object on the map	Klicka på hörnen av ett platt polygonobjekt på kartan
+An empty tile where the click was, next to the map	En tom kartruta där du klickade, bredvid kartan
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Kartrutverktyget med den här kartrutan vald: dess vatten, lampor och bilder till höger
+The tile's ground, roads and objects written as an OBJ model	Kartrutans mark, vägar och objekt skrivna som OBJ-modell
+The tile and everything on it taken off the map (Undo brings it back)	Kartrutan och allt på den borttaget från kartan (Ångra tar tillbaka den)
+Select more things like this one	Markera fler saker som den här
+Another object in its place: search the catalogue	Ett annat objekt på dess plats: sök i katalogen
+Align	Justera
+Turn, lean and line up	Vrid, luta och rikta in
+It hangs on another object	Det hänger på ett annat objekt
+Not under a tree or a hanging object	Inte under ett träd eller ett hängande objekt
+What it is: its type, file, place and size	Vad det är: dess typ, fil, plats och storlek
+Right-click on the road itself to cut it there	Högerklicka på själva vägen för att klippa den där
+Nothing runs on into its start	Inget fortsätter in i dess början
+Another road type for the selected roads: search the catalogue	En annan vägtyp för de markerade vägarna: sök i katalogen
+Straighten it, even its slope, lay it on the ground	Räta ut den, jämna ut dess lutning, lägg den på marken
+It is straight already	Den är redan rak
+Height and grade	Höjd och lutning
+Heights, gradients, cant and headings at its two ends	Höjder, lutningar, tvärfall och riktningar vid dess två ändar
+Rows of lamps, posts or trees along the road	Rader av lyktor, stolpar eller träd längs vägen
+The models are not loaded yet	Modellerna är inte inlästa ännu
+Right-click on the road where the bay is to be	Högerklicka på vägen där fickan ska ligga
+Needs two or more roads in one chain	Kräver två eller fler vägar i en kedja
+What can be done to the selected roads	Vad som kan göras med de markerade vägarna
+Only objects can be hidden	Bara objekt kan döljas
+Level the ground here	Jämna ut marken här
+The ground round the click made level, this far out	Marken kring klicket jämnad ut, så här långt ut
+The tile the click was on	Kartrutan som klickades på
+Right-click on the ground to paste there	Högerklicka på marken för att klistra in där
+Select two or more things to group them	Markera två eller fler saker för att gruppera dem
+It stands upright already	Den står redan upprätt
+It is not turned	Den är inte vriden
+It is not scaled	Den är inte skalad
+Needs three or more objects	Kräver tre eller fler objekt
+Needs two or more things	Kräver två eller fler saker
+Needs two or more objects	Kräver två eller fler objekt
+Place here	Placera här
+The object chosen in the catalogue or one used lately, put where the click was	Objektet valt i katalogen eller ett nyligen använt, placerat där du klickade
+Look at this point from above, or turn round it	Titta på den här punkten uppifrån, eller vrid kring den
+Copy coordinates	Kopiera koordinater
+Where the click was, to the clipboard	Där du klickade, till urklipp
+Hidden:	Dolt:
+Locked:	Låst:
+Shown again:	Visas igen:
+Unlocked:	Upplåst:
+No roads meet or cross here	Inga vägar möts eller korsas här
+Profile copied: Road type offers it for other roads	Profilen kopierad: Vägtyp erbjuder den för andra vägar
+Coordinates copied	Koordinater kopierade
+Tile added:	Kartruta tillagd:
+Its ends are too close together	Dess ändar är för nära varandra
+There is a tile here already	Det finns redan en kartruta här
+Only a free object can go onto a road	Bara ett fritt objekt kan läggas på en väg

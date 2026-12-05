@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	tel spline'ı bir tel çifti değil
 masts	direkler
 span wires	enine askı telleri
 nothing holds it	hiçbir şey tutmuyor
+The selection	Seçim
+What can be done to what is selected	Seçilene neler yapılabilir
+Beside the map	Haritanın yanına
+Nothing here	Burada hiçbir şey yok
+How high above the point the camera's eye is	Kameranın gözü noktanın ne kadar yukarısında
+Words of its name or folder; empty: the same kind as this one	Adındaki veya klasöründeki sözcükler; boşsa: bununla aynı türden
+More: type more of its name	Daha fazla: adından daha çok yazın
+Copy the file's path	Dosyanın yolunu kopyala
+Its path in the content folder, as the map's files name it	Haritanın dosyalarının adlandırdığı şekliyle içerik klasöründeki yolu
+Hide	Gizle
+Lock	Kilitle
+Show what is hidden	Gizlenenleri göster
+Unlock all	Tümünün kilidini aç
+Same type on this tile	Bu karoda aynı tür
+Same type on the map	Haritada aynı tür
+Along the nearest road	En yakın yol boyunca
+Reset rotation	Dönüşü sıfırla
+Reset scale	Ölçeği sıfırla
+Put on the nearest road	En yakın yola koy
+Level the ground under it	Altındaki zemini düzle
+Open its folder	Klasörünü aç
+The whole road	Yolun tamamı
+Join with the piece before	Önceki parçayla birleştir
+Straighten	Düzleştir
+Make a junction here	Burada kavşak yap
+Bus bay here	Burada otobüs cebi
+Copy its profile	Profilini kopyala
+Same east	Aynı doğu
+Same north	Aynı kuzey
+Save as preset…	Hazır ayar olarak kaydet…
+Measure from here	Buradan ölç
+Turn round this point	Bu noktanın etrafında dön
+East, north, height	Doğu, kuzey, yükseklik
+Tile and place on it	Karo ve üzerindeki yer
+Add a tile here	Buraya karo ekle
+Tile properties	Karo özellikleri
+Export as OBJ…	OBJ olarak dışa aktar…
+Remove the tile	Karoyu kaldır
+Double-click	Çift tıklama
+The selection to the clipboard	Seçim panoya
+The selection to the clipboard, taken off the map	Seçim panoya, haritadan alınarak
+What was copied, put where the click was	Kopyalanan, tıklanan yere konur
+A copy of the selection beside it	Seçimin yanında bir kopyası
+The selection taken off the map (Undo brings it back)	Seçim haritadan alınır (Geri al geri getirir)
+Everything on the map	Haritadaki her şey
+The view moves to the selection	Görünüm seçime gider
+Keep these together: a click on one selects all of them	Bunları bir arada tutar: birine tıklamak hepsini seçer
+They are single things again	Yeniden tek tek şeyler olurlar
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Yeniden gösterilene veya harita kapanana kadar görünümde ve tıklamalarda yok sayılır; harita dosyaları değişmez
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Görünümdeki tıklamalar ve kutular onu atlar, böylece yanlışlıkla taşınamaz; kilidi açılana veya harita kapanana kadar
+Everything hidden from this menu is drawn again and selected	Bu menüden gizlenen her şey yeniden çizilir ve seçilir
+Everything locked from this menu can be clicked again and is selected	Bu menüden kilitlenen her şeye yeniden tıklanabilir ve seçilir
+Every one of this type on the tile it stands on	Bu türden, durduğu karodaki her biri
+This object takes this one's place, where it stands, turned so	Bu nesne, durduğu yerde, böyle döndürülmüş olarak bunun yerini alır
+The selected roads become this type	Seçili yollar bu tür olur
+Facing north and standing upright, as it was made	Kuzeye bakar ve dik durur, yapıldığı gibi
+Back to the object it was a scaled copy of	Ölçeklenmiş kopyası olduğu nesneye geri döner
+It becomes part of the nearest road's objects and follows the road from then on	En yakın yolun nesnelerinin parçası olur ve bundan sonra yolu izler
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Bir geçit veya kavşak nesnesinin yolları, engellemesi ve trafik ışığı programı, haritada düzenlenir
+Its file shown in the file manager	Dosyası dosya yöneticisinde gösterilir
+Two pieces where the click was, still joined	Tıklanan yerde iki parça, hâlâ bağlı
+One piece again with the one before it, where the two make one curve	Önceki parçayla yeniden tek parça, ikisinin tek bir eğri oluşturduğu yerde
+A straight line between its two ends; a road joined to it keeps its own shape	İki ucu arasında düz bir çizgi; ona bağlı bir yol kendi şeklini korur
+A flat polygon object inside the selected splines (a square, a car park)	Seçili spline'ların içinde düz bir çokgen nesne (bir meydan, bir otopark)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Tıklamanın 25 m çevresinde yolların buluştuğu veya kesiştiği yerde, Oto-Kavşak gibi bir kavşak yapılır
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Tıklanan yol kenarında, Yollar aracının cep ayarlarıyla bir otobüs cebi
+Edit this spline's .sli: its cross-section, textures and paths	Bu spline'ın .sli dosyasını düzenle: enine kesit, dokular ve yollar
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Yol türünü hatırla: Yol türü onu başka yollar için sunar ve Yollar aracı onunla çizer
+Each moved east or west to the east of the one in the properties (a column)	Her biri özelliklerdeki olanın doğusuna doğru doğuya veya batıya taşınır (bir sütun)
+Each moved north or south to the north of the one in the properties (a row)	Her biri özelliklerdeki olanın kuzeyine doğru kuzeye veya güneye taşınır (bir satır)
+The selection kept to be placed again, here and in other maps	Seçim, burada ve diğer haritalarda yeniden yerleştirilmek üzere saklanır
+The selection written as a 3D model (OBJ, glTF, FBX and more)	Seçim 3D model olarak yazılır (OBJ, glTF, FBX ve daha fazlası)
+This object put where the click was	Bu nesne tıklanan yere konur
+The ground round the click made level at its height there, blending back 6 m further out	Tıklamanın çevresindeki zemin oradaki yüksekliğe düzlenir, 6 m ötede eski haline karışır
+The ruler starts here: the next click ends it	Cetvel burada başlar: sonraki tıklama onu bitirir
+The camera turns round this point from now on, the eye staying where it is	Kamera bundan sonra bu noktanın etrafında döner, göz olduğu yerde kalır
+The camera looks at this point from this height above it	Kamera bu noktaya, üzerindeki bu yükseklikten bakar
+The coordinates of the point clicked, to the clipboard	Tıklanan noktanın koordinatları panoya
+Click the corners of a flat polygon object on the map	Haritada düz bir çokgen nesnenin köşelerine tıklayın
+An empty tile where the click was, next to the map	Tıklanan yerde, haritanın yanında boş bir karo
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Bu karo seçili olarak Karolar aracı: suyu, lambaları ve görüntüleri sağda
+The tile's ground, roads and objects written as an OBJ model	Karonun zemini, yolları ve nesneleri OBJ modeli olarak yazılır
+The tile and everything on it taken off the map (Undo brings it back)	Karo ve üzerindeki her şey haritadan alınır (Geri al geri getirir)
+Select more things like this one	Buna benzer daha fazla şey seç
+Another object in its place: search the catalogue	Yerine başka bir nesne: kataloğu ara
+Align	Hizala
+Turn, lean and line up	Döndür, eğ ve hizala
+It hangs on another object	Başka bir nesneye asılı
+Not under a tree or a hanging object	Ağacın veya asılı bir nesnenin altında değil
+What it is: its type, file, place and size	Ne olduğu: türü, dosyası, yeri ve boyutu
+Right-click on the road itself to cut it there	Orada kesmek için yolun kendisine sağ tıklayın
+Nothing runs on into its start	Başlangıcına hiçbir şey devam etmiyor
+Another road type for the selected roads: search the catalogue	Seçili yollar için başka bir yol türü: kataloğu ara
+Straighten it, even its slope, lay it on the ground	Düzleştir, eğimini bile düzelt, zemine yatır
+It is straight already	Zaten düz
+Height and grade	Yükseklik ve eğim
+Heights, gradients, cant and headings at its two ends	İki ucundaki yükseklikler, eğimler, yan eğim ve yönler
+Rows of lamps, posts or trees along the road	Yol boyunca lamba, direk veya ağaç sıraları
+The models are not loaded yet	Modeller henüz yüklenmedi
+Right-click on the road where the bay is to be	Cebin olacağı yere, yola sağ tıklayın
+Needs two or more roads in one chain	Tek zincirde iki veya daha fazla yol gerekir
+What can be done to the selected roads	Seçili yollara neler yapılabilir
+Only objects can be hidden	Yalnızca nesneler gizlenebilir
+Level the ground here	Burada zemini düzle
+The ground round the click made level, this far out	Tıklamanın çevresindeki zemin düzlenir, bu kadar uzağa
+The tile the click was on	Tıklanan karo
+Right-click on the ground to paste there	Oraya yapıştırmak için zemine sağ tıklayın
+Select two or more things to group them	Gruplamak için iki veya daha fazla şey seçin
+It stands upright already	Zaten dik duruyor
+It is not turned	Döndürülmemiş
+It is not scaled	Ölçeklenmemiş
+Needs three or more objects	Üç veya daha fazla nesne gerekir
+Needs two or more things	İki veya daha fazla şey gerekir
+Needs two or more objects	İki veya daha fazla nesne gerekir
+Place here	Buraya yerleştir
+The object chosen in the catalogue or one used lately, put where the click was	Katalogda seçilen veya yakınlarda kullanılan nesne, tıklanan yere konur
+Look at this point from above, or turn round it	Bu noktaya yukarıdan bak veya etrafında dön
+Copy coordinates	Koordinatları kopyala
+Where the click was, to the clipboard	Tıklanan yer, panoya
+Hidden:	Gizlendi:
+Locked:	Kilitlendi:
+Shown again:	Yeniden gösterildi:
+Unlocked:	Kilidi açıldı:
+No roads meet or cross here	Burada hiçbir yol buluşmuyor veya kesişmiyor
+Profile copied: Road type offers it for other roads	Profil kopyalandı: Yol türü onu başka yollar için sunar
+Coordinates copied	Koordinatlar kopyalandı
+Tile added:	Karo eklendi:
+Its ends are too close together	Uçları birbirine çok yakın
+There is a tile here already	Burada zaten bir karo var
+Only a free object can go onto a road	Yalnızca serbest bir nesne yola konabilir

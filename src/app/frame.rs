@@ -333,7 +333,7 @@ impl App {
             crate::ui_edit::paint_cut(&ctx, &self.ed, &self.cam, self.view);
             crate::ui_vcs::paint(&ctx, &self.ui.vcs, &self.ed, &self.cam, self.view);
             crate::collab::presence::paint(&ctx, &self.collab, &self.ed, &self.cam, self.view);
-            crate::ui_menu::show(&ctx, &mut self.ui.view_menu, &mut self.ed, &self.lib, &mut actions);
+            crate::ui_menu::show(&ctx, &mut self.ui.view_menu, &mut crate::ctx_menu::Run { ed: &mut self.ed, lib: &self.lib, assets: self.assets.as_mut(), cam: Some(&mut self.cam), actions: &mut actions, clipboard: None }, &self.ui.recent_assets);
             crate::ui_edit::road_entry(&ctx, &mut self.ed, self.view, &mut actions);
             if self.ed.doc.is_some() {
                 if let Some(doc) = self.ed.doc.as_ref() {

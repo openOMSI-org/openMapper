@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	가선 스플라인이 전선 한 쌍이 아
 masts	지주
 span wires	횡단 지지선
 nothing holds it	받치는 것이 없음
+The selection	선택 항목
+What can be done to what is selected	선택 항목에 할 수 있는 작업
+Beside the map	맵 옆
+Nothing here	여기에는 아무것도 없습니다
+How high above the point the camera's eye is	이 지점에서 카메라 시점까지의 높이
+Words of its name or folder; empty: the same kind as this one	이름 또는 폴더의 단어. 비워 두면 이것과 같은 종류
+More: type more of its name	더 보기: 이름을 더 입력하세요
+Copy the file's path	파일 경로 복사
+Its path in the content folder, as the map's files name it	맵 파일이 부르는 방식의 콘텐츠 폴더 내 경로
+Hide	숨기기
+Lock	잠그기
+Show what is hidden	숨긴 항목 표시
+Unlock all	모두 잠금 해제
+Same type on this tile	이 타일의 같은 유형
+Same type on the map	맵 전체의 같은 유형
+Along the nearest road	가장 가까운 도로를 따라
+Reset rotation	회전 초기화
+Reset scale	크기 초기화
+Put on the nearest road	가장 가까운 도로에 놓기
+Level the ground under it	아래 지면 평탄화
+Open its folder	폴더 열기
+The whole road	도로 전체
+Join with the piece before	앞 조각과 연결
+Straighten	직선화
+Make a junction here	여기에 교차로 만들기
+Bus bay here	여기에 버스 베이
+Copy its profile	프로필 복사
+Same east	동쪽 맞추기
+Same north	북쪽 맞추기
+Save as preset…	프리셋으로 저장…
+Measure from here	여기서부터 측정
+Turn round this point	이 지점을 중심으로 회전
+East, north, height	동쪽, 북쪽, 높이
+Tile and place on it	타일과 그 위의 위치
+Add a tile here	여기에 타일 추가
+Tile properties	타일 속성
+Export as OBJ…	OBJ로 내보내기…
+Remove the tile	타일 제거
+Double-click	더블 클릭
+The selection to the clipboard	선택 항목을 클립보드로
+The selection to the clipboard, taken off the map	선택 항목을 클립보드로 (맵에서는 제거됨)
+What was copied, put where the click was	복사한 내용을 클릭한 위치에 놓습니다
+A copy of the selection beside it	선택 항목의 복사본을 바로 옆에 만듭니다
+The selection taken off the map (Undo brings it back)	선택 항목을 맵에서 제거합니다(실행 취소로 되돌릴 수 있음)
+Everything on the map	맵의 모든 것
+The view moves to the selection	뷰를 선택 항목으로 이동합니다
+Keep these together: a click on one selects all of them	함께 묶기: 하나를 클릭하면 모두 선택됩니다
+They are single things again	다시 각각 따로인 항목이 됩니다
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	다시 표시하거나 맵을 닫을 때까지 뷰와 클릭에서 제외됩니다. 맵 파일은 바뀌지 않습니다
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	뷰의 클릭과 상자 선택이 이를 지나가므로 실수로 옮길 일이 없습니다. 잠금을 풀거나 맵을 닫을 때까지 유지됩니다
+Everything hidden from this menu is drawn again and selected	이 메뉴로 숨긴 모든 항목이 다시 보이고 선택됩니다
+Everything locked from this menu can be clicked again and is selected	이 메뉴로 잠근 모든 항목을 다시 클릭할 수 있고 선택됩니다
+Every one of this type on the tile it stands on	이것이 놓인 타일의 같은 유형 전부
+This object takes this one's place, where it stands, turned so	이 오브젝트가 이것이 있던 자리에 같은 방향으로 대신 놓입니다
+The selected roads become this type	선택한 도로가 이 유형이 됩니다
+Facing north and standing upright, as it was made	만들어진 그대로 북쪽을 향해 똑바로 섭니다
+Back to the object it was a scaled copy of	크기를 조절한 복사본의 원본 오브젝트로 되돌립니다
+It becomes part of the nearest road's objects and follows the road from then on	가장 가까운 도로의 오브젝트가 되어 이후 도로를 따라갑니다
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	교차로 오브젝트의 경로, 차단, 신호등 프로그램을 맵에서 편집합니다
+Its file shown in the file manager	파일 관리자에서 해당 파일을 표시합니다
+Two pieces where the click was, still joined	클릭한 위치에서 두 조각으로 나누되 연결은 유지됩니다
+One piece again with the one before it, where the two make one curve	둘이 하나의 곡선을 이룰 때, 앞 조각과 다시 한 조각으로 합칩니다
+A straight line between its two ends; a road joined to it keeps its own shape	양 끝을 잇는 직선으로 만듭니다. 연결된 도로는 자기 모양을 유지합니다
+A flat polygon object inside the selected splines (a square, a car park)	선택한 스플라인 안쪽의 평평한 다각형 오브젝트(광장, 주차장)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	클릭 지점 25 m 이내에서 도로가 만나거나 교차하는 곳에 자동 교차로처럼 교차로를 만듭니다
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	클릭한 쪽 도로변에 도로 도구의 베이 설정으로 버스 베이를 만듭니다
+Edit this spline's .sli: its cross-section, textures and paths	이 스플라인의 .sli 편집: 단면, 텍스처, 경로
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	도로 유형을 기억합니다. 이후 '도로 유형'에서 다른 도로에 제안하고 도로 도구도 이것으로 그립니다
+Each moved east or west to the east of the one in the properties (a column)	각각을 속성에 있는 것의 동쪽 좌표로 동서 방향 이동(열)
+Each moved north or south to the north of the one in the properties (a row)	각각을 속성에 있는 것의 북쪽 좌표로 남북 방향 이동(행)
+The selection kept to be placed again, here and in other maps	선택 항목을 저장해 이 맵과 다른 맵에서 다시 놓을 수 있습니다
+The selection written as a 3D model (OBJ, glTF, FBX and more)	선택 항목을 3D 모델로 저장합니다(OBJ, glTF, FBX 등)
+This object put where the click was	이 오브젝트를 클릭한 위치에 놓습니다
+The ground round the click made level at its height there, blending back 6 m further out	클릭 주변 지면을 그 지점 높이로 평탄화하고 6 m 바깥까지 부드럽게 이어 줍니다
+The ruler starts here: the next click ends it	여기서 측정을 시작합니다: 다음 클릭에서 끝납니다
+The camera turns round this point from now on, the eye staying where it is	이제부터 카메라가 이 지점을 중심으로 회전하며 시점은 그대로입니다
+The camera looks at this point from this height above it	카메라가 이 지점 위의 이 높이에서 지점을 바라봅니다
+The coordinates of the point clicked, to the clipboard	클릭한 지점의 좌표를 클립보드로
+Click the corners of a flat polygon object on the map	맵에서 평평한 다각형 오브젝트의 모서리를 클릭하세요
+An empty tile where the click was, next to the map	클릭한 위치, 맵 옆에 빈 타일
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	이 타일을 선택한 타일 도구: 물, 가로등, 영상은 오른쪽에
+The tile's ground, roads and objects written as an OBJ model	타일의 지면, 도로, 오브젝트를 OBJ 모델로 저장합니다
+The tile and everything on it taken off the map (Undo brings it back)	타일과 그 위의 모든 것을 맵에서 제거합니다(실행 취소로 되돌릴 수 있음)
+Select more things like this one	이것과 비슷한 항목 더 선택
+Another object in its place: search the catalogue	그 자리에 다른 오브젝트: 카탈로그 검색
+Align	정렬
+Turn, lean and line up	회전, 기울이기, 줄 맞추기
+It hangs on another object	다른 오브젝트에 매달려 있습니다
+Not under a tree or a hanging object	나무나 매달린 오브젝트 아래가 아닙니다
+What it is: its type, file, place and size	정보: 유형, 파일, 위치, 크기
+Right-click on the road itself to cut it there	도로 자체를 오른쪽 클릭하면 그 위치에서 자릅니다
+Nothing runs on into its start	시작 부분으로 이어지는 것이 없습니다
+Another road type for the selected roads: search the catalogue	선택한 도로의 다른 도로 유형: 카탈로그 검색
+Straighten it, even its slope, lay it on the ground	직선화, 경사 고르기, 지면에 붙이기
+It is straight already	이미 직선입니다
+Height and grade	높이와 경사
+Heights, gradients, cant and headings at its two ends	양 끝의 높이, 경사, 캔트, 방향
+Rows of lamps, posts or trees along the road	도로를 따라 늘어선 가로등, 기둥, 나무 줄
+The models are not loaded yet	모델이 아직 로드되지 않았습니다
+Right-click on the road where the bay is to be	베이를 둘 위치의 도로를 오른쪽 클릭하세요
+Needs two or more roads in one chain	한 줄로 이어진 도로가 둘 이상 필요합니다
+What can be done to the selected roads	선택한 도로에 할 수 있는 작업
+Only objects can be hidden	오브젝트만 숨길 수 있습니다
+Level the ground here	여기 지면 평탄화
+The ground round the click made level, this far out	클릭 주변 지면을 이 범위까지 평탄화합니다
+The tile the click was on	클릭한 타일
+Right-click on the ground to paste there	지면을 오른쪽 클릭하면 그곳에 붙여넣습니다
+Select two or more things to group them	그룹화하려면 둘 이상을 선택하세요
+It stands upright already	이미 똑바로 서 있습니다
+It is not turned	회전되어 있지 않습니다
+It is not scaled	크기가 조절되지 않았습니다
+Needs three or more objects	오브젝트가 셋 이상 필요합니다
+Needs two or more things	둘 이상이 필요합니다
+Needs two or more objects	오브젝트가 둘 이상 필요합니다
+Place here	여기에 놓기
+The object chosen in the catalogue or one used lately, put where the click was	카탈로그에서 고른 오브젝트 또는 최근 사용한 것을 클릭한 위치에 놓습니다
+Look at this point from above, or turn round it	이 지점을 위에서 보거나 그 주위를 돕니다
+Copy coordinates	좌표 복사
+Where the click was, to the clipboard	클릭한 위치를 클립보드로
+Hidden:	숨김:
+Locked:	잠김:
+Shown again:	다시 표시됨:
+Unlocked:	잠금 해제됨:
+No roads meet or cross here	여기서 만나거나 교차하는 도로가 없습니다
+Profile copied: Road type offers it for other roads	프로필을 복사했습니다. '도로 유형'에서 다른 도로에 제안합니다
+Coordinates copied	좌표를 복사했습니다
+Tile added:	타일 추가됨:
+Its ends are too close together	양 끝이 너무 가깝습니다
+There is a tile here already	여기에 이미 타일이 있습니다
+Only a free object can go onto a road	자유 오브젝트만 도로에 놓을 수 있습니다

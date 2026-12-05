@@ -4466,3 +4466,133 @@ the wire spline is no pair of wires	o spline do fio não é um par de fios
 masts	postes
 span wires	cabos transversais
 nothing holds it	nada o sustenta
+The selection	A seleção
+What can be done to what is selected	O que se pode fazer com a seleção
+Beside the map	Ao lado do mapa
+Nothing here	Aqui não há nada
+How high above the point the camera's eye is	A que altura acima do ponto fica o olho da câmera
+Words of its name or folder; empty: the same kind as this one	Palavras do nome ou da pasta; vazio: do mesmo tipo que este
+More: type more of its name	Mais: digite mais do nome
+Copy the file's path	Copiar o caminho do arquivo
+Its path in the content folder, as the map's files name it	Seu caminho na pasta de conteúdo, como os arquivos do mapa o chamam
+Hide	Ocultar
+Lock	Bloquear
+Show what is hidden	Mostrar o que está oculto
+Unlock all	Desbloquear tudo
+Same type on this tile	Mesmo tipo neste bloco
+Same type on the map	Mesmo tipo no mapa
+Along the nearest road	Ao longo da estrada mais próxima
+Reset rotation	Redefinir a rotação
+Reset scale	Redefinir a escala
+Put on the nearest road	Colocar na estrada mais próxima
+Level the ground under it	Nivelar o terreno sob ele
+Open its folder	Abrir a pasta dele
+The whole road	A estrada inteira
+Join with the piece before	Unir ao trecho anterior
+Straighten	Endireitar
+Make a junction here	Criar um cruzamento aqui
+Bus bay here	Baia de ônibus aqui
+Copy its profile	Copiar o perfil dele
+Same east	Mesmo leste
+Same north	Mesmo norte
+Save as preset…	Salvar como predefinição…
+Measure from here	Medir daqui
+Turn round this point	Girar em torno deste ponto
+East, north, height	Leste, norte, altura
+Tile and place on it	Bloco e local nele
+Add a tile here	Adicionar um bloco aqui
+Tile properties	Propriedades do bloco
+Export as OBJ…	Exportar como OBJ…
+Remove the tile	Remover o bloco
+Double-click	Clique duplo
+The selection to the clipboard	A seleção para a área de transferência
+The selection to the clipboard, taken off the map	A seleção para a área de transferência, retirada do mapa
+What was copied, put where the click was	O que foi copiado é colocado onde o clique foi dado
+A copy of the selection beside it	Uma cópia da seleção ao lado
+The selection taken off the map (Undo brings it back)	A seleção é retirada do mapa (Desfazer a traz de volta)
+Everything on the map	Tudo no mapa
+The view moves to the selection	A vista vai para a seleção
+Keep these together: a click on one selects all of them	Manter juntos: um clique em um seleciona todos
+They are single things again	Voltam a ser coisas individuais
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Fora da vista e dos cliques até ser mostrado de novo ou o mapa ser fechado; os arquivos do mapa não mudam
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Cliques e caixas na vista passam por ele, então não pode ser movido por engano; até ser desbloqueado ou o mapa ser fechado
+Everything hidden from this menu is drawn again and selected	Tudo o que foi ocultado por este menu é desenhado de novo e selecionado
+Everything locked from this menu can be clicked again and is selected	Tudo o que foi bloqueado por este menu pode ser clicado de novo e fica selecionado
+Every one of this type on the tile it stands on	Todos deste tipo no bloco em que ele está
+This object takes this one's place, where it stands, turned so	Este objeto toma o lugar deste, onde ele está, girado da mesma forma
+The selected roads become this type	As estradas selecionadas passam a ser deste tipo
+Facing north and standing upright, as it was made	Voltado para o norte e na vertical, como foi feito
+Back to the object it was a scaled copy of	De volta ao objeto do qual era uma cópia escalada
+It becomes part of the nearest road's objects and follows the road from then on	Passa a fazer parte dos objetos da estrada mais próxima e a acompanha daí em diante
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	Os caminhos de um objeto de cruzamento, seu bloqueio e seu programa de semáforos, editados no mapa
+Its file shown in the file manager	Seu arquivo mostrado no gerenciador de arquivos
+Two pieces where the click was, still joined	Dois trechos onde o clique foi dado, ainda unidos
+One piece again with the one before it, where the two make one curve	De novo um só trecho com o anterior, onde os dois formam uma curva
+A straight line between its two ends; a road joined to it keeps its own shape	Uma linha reta entre suas duas extremidades; uma estrada ligada a ele mantém a própria forma
+A flat polygon object inside the selected splines (a square, a car park)	Um objeto poligonal plano dentro dos splines selecionados (uma praça, um estacionamento)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Onde estradas se encontram ou cruzam a até 25 m do clique, é criado um cruzamento, como faz o Cruzamento automático
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Uma baia de ônibus no lado da estrada em que o clique foi dado, com as configurações de baia da ferramenta Estradas
+Edit this spline's .sli: its cross-section, textures and paths	Editar o .sli deste spline: seção transversal, texturas e caminhos
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Lembrar o tipo de estrada dela: «Tipo de estrada» passa a oferecê-lo para outras estradas, e a ferramenta Estradas desenha com ele
+Each moved east or west to the east of the one in the properties (a column)	Cada um movido para leste ou oeste até a coordenada leste do que está nas propriedades (uma coluna)
+Each moved north or south to the north of the one in the properties (a row)	Cada um movido para norte ou sul até a coordenada norte do que está nas propriedades (uma linha)
+The selection kept to be placed again, here and in other maps	A seleção é salva para ser colocada de novo, aqui e em outros mapas
+The selection written as a 3D model (OBJ, glTF, FBX and more)	A seleção gravada como modelo 3D (OBJ, glTF, FBX e mais)
+This object put where the click was	Este objeto é colocado onde o clique foi dado
+The ground round the click made level at its height there, blending back 6 m further out	O terreno ao redor do clique é nivelado na altura dele ali, com transição por mais 6 m
+The ruler starts here: the next click ends it	A régua começa aqui: o próximo clique a termina
+The camera turns round this point from now on, the eye staying where it is	A câmera passa a girar em torno deste ponto, com o olho ficando onde está
+The camera looks at this point from this height above it	A câmera olha para este ponto a partir desta altura acima dele
+The coordinates of the point clicked, to the clipboard	As coordenadas do ponto clicado para a área de transferência
+Click the corners of a flat polygon object on the map	Clique nos cantos de um objeto poligonal plano no mapa
+An empty tile where the click was, next to the map	Um bloco vazio onde o clique foi dado, ao lado do mapa
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	A ferramenta Blocos com este bloco escolhido: água, postes e imagens à direita
+The tile's ground, roads and objects written as an OBJ model	O terreno, as estradas e os objetos do bloco gravados como modelo OBJ
+The tile and everything on it taken off the map (Undo brings it back)	O bloco e tudo o que há nele são retirados do mapa (Desfazer os traz de volta)
+Select more things like this one	Selecionar mais coisas como esta
+Another object in its place: search the catalogue	Outro objeto no lugar dele: buscar no catálogo
+Align	Alinhar
+Turn, lean and line up	Girar, inclinar e alinhar
+It hangs on another object	Está pendurado em outro objeto
+Not under a tree or a hanging object	Não está sob uma árvore nem um objeto pendurado
+What it is: its type, file, place and size	O que é: tipo, arquivo, local e tamanho
+Right-click on the road itself to cut it there	Clique com o botão direito na própria estrada para cortá-la ali
+Nothing runs on into its start	Nada chega ao início dele
+Another road type for the selected roads: search the catalogue	Outro tipo de estrada para as estradas selecionadas: buscar no catálogo
+Straighten it, even its slope, lay it on the ground	Endireitar, uniformizar a inclinação, assentar no terreno
+It is straight already	Ele já é reto
+Height and grade	Altura e declive
+Heights, gradients, cant and headings at its two ends	Alturas, inclinações, superelevação e direções nas duas extremidades
+Rows of lamps, posts or trees along the road	Fileiras de postes de luz, estacas ou árvores ao longo da estrada
+The models are not loaded yet	Os modelos ainda não foram carregados
+Right-click on the road where the bay is to be	Clique com o botão direito na estrada onde a baia vai ficar
+Needs two or more roads in one chain	Precisa de duas ou mais estradas em uma cadeia
+What can be done to the selected roads	O que se pode fazer com as estradas selecionadas
+Only objects can be hidden	Só objetos podem ser ocultados
+Level the ground here	Nivelar o terreno aqui
+The ground round the click made level, this far out	O terreno ao redor do clique é nivelado até esta distância
+The tile the click was on	O bloco em que o clique foi dado
+Right-click on the ground to paste there	Clique com o botão direito no terreno para colar ali
+Select two or more things to group them	Selecione duas ou mais coisas para agrupá-las
+It stands upright already	Já está na vertical
+It is not turned	Não está girado
+It is not scaled	Não está escalado
+Needs three or more objects	Precisa de três ou mais objetos
+Needs two or more things	Precisa de duas ou mais coisas
+Needs two or more objects	Precisa de dois ou mais objetos
+Place here	Colocar aqui
+The object chosen in the catalogue or one used lately, put where the click was	O objeto escolhido no catálogo ou um usado recentemente, colocado onde o clique foi dado
+Look at this point from above, or turn round it	Olhar para este ponto de cima ou girar em torno dele
+Copy coordinates	Copiar coordenadas
+Where the click was, to the clipboard	O local do clique para a área de transferência
+Hidden:	Oculto:
+Locked:	Bloqueado:
+Shown again:	Mostrado de novo:
+Unlocked:	Desbloqueado:
+No roads meet or cross here	Nenhuma estrada se encontra ou cruza aqui
+Profile copied: Road type offers it for other roads	Perfil copiado: «Tipo de estrada» o oferece para outras estradas
+Coordinates copied	Coordenadas copiadas
+Tile added:	Bloco adicionado:
+Its ends are too close together	As extremidades dele estão muito próximas
+There is a tile here already	Já há um bloco aqui
+Only a free object can go onto a road	Só um objeto livre pode ser colocado em uma estrada

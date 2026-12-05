@@ -545,6 +545,7 @@ impl Editor {
         }
         self.selection_extras(&mut x, cam, w, assets);
         x.resized = self.scale_preview.clone();
+        x.resized.extend(self.view_marks.hidden.iter().map(|s| (*s, DVec3::ZERO)));
         if let (Some(m), Some(view)) = (self.mesh.as_ref().filter(|m| m.editing), self.gizmo_view.as_ref()) {
             m.extras(view, &mut x);
             if !m.tex_preview || m.xray {

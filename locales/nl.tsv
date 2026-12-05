@@ -4467,3 +4467,133 @@ the wire spline is no pair of wires	de draadspline is geen draadpaar
 masts	masten
 span wires	dwarsdraden
 nothing holds it	niets draagt het
+The selection	De selectie
+What can be done to what is selected	Wat er met de selectie kan gebeuren
+Beside the map	Naast de kaart
+Nothing here	Hier niets
+How high above the point the camera's eye is	Hoe hoog boven het punt het oog van de camera zit
+Words of its name or folder; empty: the same kind as this one	Woorden uit de naam of map; leeg: hetzelfde soort als dit
+More: type more of its name	Meer: typ meer van de naam
+Copy the file's path	Pad van het bestand kopiëren
+Its path in the content folder, as the map's files name it	Het pad in de contentmap, zoals de bestanden van de kaart het noemen
+Hide	Verbergen
+Lock	Vergrendelen
+Show what is hidden	Verborgene tonen
+Unlock all	Alles ontgrendelen
+Same type on this tile	Zelfde type op deze tegel
+Same type on the map	Zelfde type op de kaart
+Along the nearest road	Langs de dichtstbijzijnde weg
+Reset rotation	Rotatie herstellen
+Reset scale	Schaal herstellen
+Put on the nearest road	Op de dichtstbijzijnde weg zetten
+Level the ground under it	Grond eronder egaliseren
+Open its folder	Map openen
+The whole road	De hele weg
+Join with the piece before	Verbinden met het vorige stuk
+Straighten	Rechtmaken
+Make a junction here	Hier een kruispunt maken
+Bus bay here	Bushaven hier
+Copy its profile	Profiel kopiëren
+Same east	Zelfde oost
+Same north	Zelfde noord
+Save as preset…	Opslaan als voorinstelling…
+Measure from here	Meten vanaf hier
+Turn round this point	Om dit punt draaien
+East, north, height	Oost, noord, hoogte
+Tile and place on it	Tegel en plaats erop
+Add a tile here	Hier een tegel toevoegen
+Tile properties	Tegeleigenschappen
+Export as OBJ…	Exporteren als OBJ…
+Remove the tile	De tegel verwijderen
+Double-click	Dubbelklik
+The selection to the clipboard	De selectie naar het klembord
+The selection to the clipboard, taken off the map	De selectie naar het klembord, van de kaart gehaald
+What was copied, put where the click was	Het gekopieerde, neergezet waar werd geklikt
+A copy of the selection beside it	Een kopie van de selectie ernaast
+The selection taken off the map (Undo brings it back)	De selectie van de kaart gehaald (Ongedaan maken brengt haar terug)
+Everything on the map	Alles op de kaart
+The view moves to the selection	De weergave gaat naar de selectie
+Keep these together: a click on one selects all of them	Houd deze bij elkaar: een klik op één selecteert ze allemaal
+They are single things again	Het zijn weer losse dingen
+Left out of the view and of clicks until shown again or the map is closed; the map files are not changed	Buiten de weergave en klikken gehouden tot ze weer worden getoond of de kaart wordt gesloten; de kaartbestanden veranderen niet
+Clicks and boxes in the view pass it by, so it cannot be moved by mistake; until unlocked or the map is closed	Klikken en kaders in de weergave gaan eraan voorbij, zodat het niet per ongeluk kan worden verplaatst; tot het wordt ontgrendeld of de kaart wordt gesloten
+Everything hidden from this menu is drawn again and selected	Alles wat via dit menu is verborgen wordt weer getekend en geselecteerd
+Everything locked from this menu can be clicked again and is selected	Alles wat via dit menu is vergrendeld kan weer worden aangeklikt en wordt geselecteerd
+Every one of this type on the tile it stands on	Alle objecten van dit type op de tegel waarop het staat
+This object takes this one's place, where it stands, turned so	Dit object neemt de plaats van dit object in, waar het staat, zo gedraaid
+The selected roads become this type	De geselecteerde wegen krijgen dit type
+Facing north and standing upright, as it was made	Naar het noorden gericht en rechtop, zoals gemaakt
+Back to the object it was a scaled copy of	Terug naar het object waarvan het een geschaalde kopie was
+It becomes part of the nearest road's objects and follows the road from then on	Het wordt onderdeel van de objecten van de dichtstbijzijnde weg en volgt de weg voortaan
+The paths of a crossing or junction object, its blocking and its traffic light program, edited on the map	De paden van een kruising of kruispuntobject, de blokkering en het verkeerslichtprogramma, bewerkt op de kaart
+Its file shown in the file manager	Het bestand getoond in de bestandsbeheerder
+Two pieces where the click was, still joined	Twee stukken waar werd geklikt, nog verbonden
+One piece again with the one before it, where the two make one curve	Weer één stuk met het vorige, waar de twee één bocht vormen
+A straight line between its two ends; a road joined to it keeps its own shape	Een rechte lijn tussen de twee uiteinden; een daaraan verbonden weg behoudt zijn eigen vorm
+A flat polygon object inside the selected splines (a square, a car park)	Een vlak veelhoekobject binnen de geselecteerde splines (een plein, een parkeerplaats)
+Where roads meet or cross within 25 m of the click, a junction is made, as Auto-Junction makes them	Waar wegen binnen 25 m van de klik samenkomen of kruisen, wordt een kruispunt gemaakt, zoals Auto-kruispunt ze maakt
+A bus bay on the side of the road that was clicked, with the bay settings of the Roads tool	Een bushaven aan de kant van de weg waarop werd geklikt, met de bushaveninstellingen van het Wegen-gereedschap
+Edit this spline's .sli: its cross-section, textures and paths	Het .sli van deze spline bewerken: dwarsprofiel, texturen en paden
+Remember its road type: Road type then offers it for other roads, and the Roads tool draws with it	Het wegtype onthouden: Wegtype biedt het dan aan voor andere wegen en het Wegen-gereedschap tekent ermee
+Each moved east or west to the east of the one in the properties (a column)	Elk verplaatst naar het oosten of westen tot het oosten van die in de eigenschappen (een kolom)
+Each moved north or south to the north of the one in the properties (a row)	Elk verplaatst naar het noorden of zuiden tot het noorden van die in de eigenschappen (een rij)
+The selection kept to be placed again, here and in other maps	De selectie bewaard om opnieuw te plaatsen, hier en in andere kaarten
+The selection written as a 3D model (OBJ, glTF, FBX and more)	De selectie geschreven als 3D-model (OBJ, glTF, FBX en meer)
+This object put where the click was	Dit object neergezet waar werd geklikt
+The ground round the click made level at its height there, blending back 6 m further out	De grond rond de klik egaal gemaakt op de hoogte daar, vloeiend terug naar het oude niveau 6 m verder
+The ruler starts here: the next click ends it	De liniaal begint hier: de volgende klik beëindigt hem
+The camera turns round this point from now on, the eye staying where it is	De camera draait voortaan om dit punt, het oog blijft waar het is
+The camera looks at this point from this height above it	De camera kijkt naar dit punt vanaf deze hoogte erboven
+The coordinates of the point clicked, to the clipboard	De coördinaten van het aangeklikte punt, naar het klembord
+Click the corners of a flat polygon object on the map	Klik op de hoeken van een vlak veelhoekobject op de kaart
+An empty tile where the click was, next to the map	Een lege tegel waar werd geklikt, naast de kaart
+The Tiles tool with this tile picked: its water, lamps and imagery on the right	Het Tegels-gereedschap met deze tegel gekozen: water, lampen en beeldmateriaal rechts
+The tile's ground, roads and objects written as an OBJ model	De grond, wegen en objecten van de tegel geschreven als OBJ-model
+The tile and everything on it taken off the map (Undo brings it back)	De tegel en alles erop van de kaart gehaald (Ongedaan maken brengt hem terug)
+Select more things like this one	Meer dingen zoals dit selecteren
+Another object in its place: search the catalogue	Een ander object op zijn plaats: zoek in de catalogus
+Align	Uitlijnen
+Turn, lean and line up	Draaien, hellen en uitlijnen
+It hangs on another object	Het hangt aan een ander object
+Not under a tree or a hanging object	Niet onder een boom of een hangend object
+What it is: its type, file, place and size	Wat het is: type, bestand, plaats en grootte
+Right-click on the road itself to cut it there	Klik met rechts op de weg zelf om hem daar door te knippen
+Nothing runs on into its start	Er loopt niets door naar het begin
+Another road type for the selected roads: search the catalogue	Een ander wegtype voor de geselecteerde wegen: zoek in de catalogus
+Straighten it, even its slope, lay it on the ground	Maak hem recht, ook zijn helling, leg hem op de grond
+It is straight already	Het is al recht
+Height and grade	Hoogte en helling
+Heights, gradients, cant and headings at its two ends	Hoogten, hellingen, overhelling en richtingen aan de twee uiteinden
+Rows of lamps, posts or trees along the road	Rijen lantaarns, palen of bomen langs de weg
+The models are not loaded yet	De modellen zijn nog niet geladen
+Right-click on the road where the bay is to be	Klik met rechts op de weg waar de bushaven moet komen
+Needs two or more roads in one chain	Vereist twee of meer wegen in één keten
+What can be done to the selected roads	Wat er met de geselecteerde wegen kan gebeuren
+Only objects can be hidden	Alleen objecten kunnen worden verborgen
+Level the ground here	Grond hier egaliseren
+The ground round the click made level, this far out	De grond rond de klik egaal gemaakt, zo ver naar buiten
+The tile the click was on	De tegel waarop werd geklikt
+Right-click on the ground to paste there	Klik met rechts op de grond om daar te plakken
+Select two or more things to group them	Selecteer twee of meer dingen om ze te groeperen
+It stands upright already	Het staat al rechtop
+It is not turned	Het is niet gedraaid
+It is not scaled	Het is niet geschaald
+Needs three or more objects	Vereist drie of meer objecten
+Needs two or more things	Vereist twee of meer dingen
+Needs two or more objects	Vereist twee of meer objecten
+Place here	Hier plaatsen
+The object chosen in the catalogue or one used lately, put where the click was	Het in de catalogus gekozen of onlangs gebruikte object, neergezet waar werd geklikt
+Look at this point from above, or turn round it	Kijk van boven naar dit punt, of draai eromheen
+Copy coordinates	Coördinaten kopiëren
+Where the click was, to the clipboard	Waar werd geklikt, naar het klembord
+Hidden:	Verborgen:
+Locked:	Vergrendeld:
+Shown again:	Weer getoond:
+Unlocked:	Ontgrendeld:
+No roads meet or cross here	Hier komen geen wegen samen of kruisen elkaar
+Profile copied: Road type offers it for other roads	Profiel gekopieerd: Wegtype biedt het aan voor andere wegen
+Coordinates copied	Coördinaten gekopieerd
+Tile added:	Tegel toegevoegd:
+Its ends are too close together	De uiteinden liggen te dicht bij elkaar
+There is a tile here already	Hier is al een tegel
+Only a free object can go onto a road	Alleen een vrij object kan op een weg
